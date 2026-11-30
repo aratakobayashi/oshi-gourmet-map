@@ -301242,5 +301242,143 @@
     "tmdb_id": 57952,
     "tmdb_type": "tv",
     "program": "ぶらり途中下車の旅"
+  },
+  {
+    "id": "machichuka-828fec27-20261123",
+    "name": "香新",
+    "genre": "chuka",
+    "prefecture": "埼玉県",
+    "city": "さいたま市中央区",
+    "address": "埼玉県さいたま市中央区下落合4-7-11",
+    "lat": 35.886532,
+    "lng": 139.626221,
+    "source_video_title": "町中華で飲ろうぜ #435 さいたま 与野編（2026-11-23 BS-TBS）",
+    "visited_date": "2026-11-23",
+    "members": [
+      "玉袋筋太郎"
+    ],
+    "groups": [
+      "machichuka"
+    ],
+    "group": "machichuka",
+    "description": "玉袋筋太郎が『町中華で飲ろうぜ』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/machichuka/store/0435-01/",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg",
+    "tmdb_id": 273426,
+    "tmdb_type": "tv",
+    "program": "町中華で飲ろうぜ",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110101/11019877/",
+    "tabelog_verified": true
+  },
+  {
+    "id": "machichuka-ee60bebe-20261123",
+    "name": "三ツ木屋食堂",
+    "genre": "chuka",
+    "prefecture": "埼玉県",
+    "city": "さいたま市中央区",
+    "address": "埼玉県さいたま市中央区円阿弥2-9-21",
+    "lat": 35.887722,
+    "lng": 139.611221,
+    "source_video_title": "町中華で飲ろうぜ #435 さいたま 与野編（2026-11-23 BS-TBS）",
+    "visited_date": "2026-11-23",
+    "members": [
+      "玉袋筋太郎"
+    ],
+    "groups": [
+      "machichuka"
+    ],
+    "group": "machichuka",
+    "description": "玉袋筋太郎が『町中華で飲ろうぜ』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/machichuka/store/0435-02/",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg",
+    "tmdb_id": 273426,
+    "tmdb_type": "tv",
+    "program": "町中華で飲ろうぜ",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110101/11014934/",
+    "tabelog_verified": true
+  },
+  {
+    "id": "machichuka-94002321-20261123",
+    "name": "てんだん",
+    "genre": "chuka",
+    "prefecture": "埼玉県",
+    "city": "さいたま市岩槻区",
+    "address": "埼玉県さいたま市岩槻区加倉1-19-1",
+    "lat": 35.947441,
+    "lng": 139.690216,
+    "source_video_title": "町中華で飲ろうぜ #436 さいたま 岩槻編（2026-11-23 BS-TBS）",
+    "visited_date": "2026-11-23",
+    "members": [
+      "谷口彩菜"
+    ],
+    "groups": [
+      "machichuka"
+    ],
+    "group": "machichuka",
+    "description": "谷口彩菜が『町中華で飲ろうぜ』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/machichuka/store/0436-01/",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg",
+    "tmdb_id": 273426,
+    "tmdb_type": "tv",
+    "program": "町中華で飲ろうぜ",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110103/11008843/",
+    "tabelog_verified": true
+  },
+  {
+    "id": "machichuka-e8c354ab-20261123",
+    "name": "たつのこ",
+    "genre": "chuka",
+    "prefecture": "埼玉県",
+    "city": "さいたま市岩槻区",
+    "address": "埼玉県さいたま市岩槻区本丸2-17-24",
+    "lat": 35.955685,
+    "lng": 139.704147,
+    "source_video_title": "町中華で飲ろうぜ #436 さいたま 岩槻編（2026-11-23 BS-TBS）",
+    "visited_date": "2026-11-23",
+    "members": [
+      "谷口彩菜"
+    ],
+    "groups": [
+      "machichuka"
+    ],
+    "group": "machichuka",
+    "description": "谷口彩菜が『町中華で飲ろうぜ』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/machichuka/store/0436-02/",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg",
+    "tmdb_id": 273426,
+    "tmdb_type": "tv",
+    "program": "町中華で飲ろうぜ",
+    "tabelog_url": "https://tabelog.com/saitama/A1101/A110103/11006896/",
+    "tabelog_verified": true
+  },
+  {
+    "id": "sakaba_horoki-2da8f977-20261123",
+    "name": "肴とお酒 うえだ",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "東京都板橋区板橋1-46-11 1F",
+    "lat": 35.747829,
+    "lng": 139.718277,
+    "source_video_title": "吉田類の酒場放浪記 #1329 新板橋「肴とお酒 うえだ」（2026-11-23 BS-TBS）",
+    "visited_date": "2026-11-23",
+    "members": [
+      "吉田類"
+    ],
+    "groups": [
+      "sakaba_horoki"
+    ],
+    "group": "sakaba_horoki",
+    "description": "吉田類が『吉田類の酒場放浪記』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/sakaba/shop/1329.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg",
+    "tmdb_id": 227203,
+    "tmdb_type": "tv",
+    "program": "吉田類の酒場放浪記"
   }
 ]
