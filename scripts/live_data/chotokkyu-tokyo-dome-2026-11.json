@@ -25,5 +25,24 @@
   "2026-11-25": "開場16:00／開演18:00",
   "2026-11-26": "開場16:00／開演18:00"
  },
- "note": "超特急初の東京ドーム公演。11/26は追加公演。12/25の「超特急×DISH//」は2組の共演のため除外"
+ "note": "超特急初の東京ドーム公演。11/26は追加公演。12/25の「超特急×DISH//」は2組の共演のため除外",
+ "setlist": [
+  {
+   "title": "11月26日公演",
+   "parts": [
+    [
+     "本編",
+     "走れ!!!!超特急／Burn!／Superstar／宇宙ドライブ／Gravitation／Kiss Me Baby／NINE LIVES／Dance Dance Dancing！／JOKER FACE×POKER FACE [Mashup]／The End For Beginning／need you／シャンディ／Seventh Heaven／Love again／キャラメルハート／FLASHBACK／Starlight（Vocal only）／Velvet Venom／エトランス・フィーバー／超えてアバンチュール／ガチ夢中！／Bloody Night／POLICEMEN／Secret Express／超ネバギバDANCE／ikki!!!!!i!!／ジュブナイラー／Believe × Believe／Shake body／バッタマン／a kind of love／Drawイッパツ！／Hero／Billion Beats"
+    ],
+    [
+     "アンコール",
+     "My Buddy／MEMORIAる／gr8est journey／Signal"
+    ]
+   ],
+   "src": [
+    "モデルプレス（11月26日公演のライブレポート）",
+    "https://mdpr.jp/music/detail/4883603"
+   ]
+  }
+ ]
 }

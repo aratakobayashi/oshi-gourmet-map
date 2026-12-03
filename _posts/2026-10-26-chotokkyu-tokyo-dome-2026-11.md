@@ -1,8 +1,8 @@
 ---
 layout: post
-title: 超特急 東京ドーム公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
+title: 超特急 東京ドーム公演2026 セトリ・参戦ガイド｜座席・アクセス・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-11-27'
+last_modified_at: '2026-12-03'
 checked_at: '2026-11-25'
 checked_label: 公演の日程と会場のルール
 description: 『超特急 BULLET TRAIN 1st DOME LIVE Signal』の東京ドーム公演（2026年11月25日（水）・26日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に超特急のメンバーが行ったお店が7軒をまとめました。日程は2026年11月25日時点の公式発表です。
@@ -82,7 +82,12 @@ thumbnail: /assets/img/posts/chotokkyu-tokyo-dome-2026-11/thumb.webp
 
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
-<p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<details class="setl">
+  <summary>11月26日公演のセットリスト（ネタバレ注意）</summary>
+  <p><b>本編</b>：走れ!!!!超特急／Burn!／Superstar／宇宙ドライブ／Gravitation／Kiss Me Baby／NINE LIVES／Dance Dance Dancing！／JOKER FACE×POKER FACE [Mashup]／The End For Beginning／need you／シャンディ／Seventh Heaven／Love again／キャラメルハート／FLASHBACK／Starlight（Vocal only）／Velvet Venom／エトランス・フィーバー／超えてアバンチュール／ガチ夢中！／Bloody Night／POLICEMEN／Secret Express／超ネバギバDANCE／ikki!!!!!i!!／ジュブナイラー／Believe × Believe／Shake body／バッタマン／a kind of love／Drawイッパツ！／Hero／Billion Beats</p>
+  <p><b>アンコール</b>：My Buddy／MEMORIAる／gr8est journey／Signal</p>
+  <p class="note">出典：<a href="https://mdpr.jp/music/detail/4883603" target="_blank" rel="noopener">モデルプレス（11月26日公演のライブレポート）</a></p>
+</details>
 {% include live-list.html group="chotokkyu" title="超特急のこれからの公演" %}
 </section>{% endif %}
 

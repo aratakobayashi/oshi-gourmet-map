@@ -321,7 +321,7 @@ def build(slug, ctx):
              f'{gl}のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>')
     # 公演までの日数（app.js が data-d から書き換える。JSが動かなくても日程が読める）と、章へのボタン
     b.append(f'<p class="live-cd" data-d="{dates[0]}" data-e="{dates[-1]}"><b>公演日</b>{dl}</p>')
-    jumps = ([('after', 'セトリ')] if ended else []) + [('date', '日程')] + ([('tickets', 'チケット')] if spec.get('tickets') else []) + [('access', '行き方')] + ([('seats', '座席')] if tiers else []) \
+    jumps = ([('after', 'セトリ' if spec.get('setlist') else '公演のあと')] if ended else []) + [('date', '日程')] + ([('tickets', 'チケット')] if spec.get('tickets') else []) + [('access', '行き方')] + ([('seats', '座席')] if tiers else []) \
         + ([('rules', '持ち込み')] if (rules or prep) else []) + [('stay', '泊まる'), ('seichi', '近くの聖地')]
     b.append('<nav class="live-jump" aria-label="この記事の章">' + ''.join(f'<a class="chip chip--area" href="#{i}">{t}</a>' for i, t in jumps) + '</nav>')
     b.append(stay_box(vname, hk, hj, top=True))
