@@ -2,10 +2,10 @@
 layout: post
 title: ももいろクローバーZ（ももクロ） アリーナツアー2027「VOGUE AND ROMANCE」まとめ｜ぴあアリーナMM・ワールド記念ホール・有明アリーナの日程・時刻・セトリ・近くのホテル
 date: '2026-11-23'
-last_modified_at: '2026-11-25'
-checked_at: '2026-11-23'
+last_modified_at: '2026-12-03'
+checked_at: '2026-12-03'
 checked_label: 公演の日程
-description: MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”（ぴあアリーナMM 2027年3月20日（土）・21日（日）、ワールド記念ホール 2027年4月24日（土）・25日（日）、有明アリーナ 2027年5月8日（土）・9日（日））の日程と会場、会場ごとの近い宿と近くのももいろクローバーZの聖地、公演のあとのセットリストをまとめました。日程は2026年11月23日時点の公式発表です。
+description: MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”（ぴあアリーナMM 2027年3月20日（土）・21日（日）、ワールド記念ホール 2027年4月24日（土）・25日（日）、有明アリーナ 2027年5月8日（土）・9日（日））の日程と会場、会場ごとの近い宿と近くのももいろクローバーZの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
 group: momoclo
 genre: ライブ
 article_type: tourhub
@@ -42,18 +42,18 @@ sources:
   url: https://www.momoclo.net/arenatour2027/qa.html
 faq:
 - q: MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”の日程と会場は？
-  a: ぴあアリーナMM（2027年3月20日（土）・21日（日））、ワールド記念ホール（2027年4月24日（土）・25日（日））、有明アリーナ（2027年5月8日（土）・9日（日））です。2026年11月23日時点の公式発表で、変わることがあります。
+  a: ぴあアリーナMM（2027年3月20日（土）・21日（日））、ワールド記念ホール（2027年4月24日（土）・25日（日））、有明アリーナ（2027年5月8日（土）・9日（日））です。2026年12月3日時点の公式発表で、変わることがあります。
 - q: 開場・開演の時刻は？
   a: 3月20日は開場16:30・開演17:30、3月21日は開場15:30・開演16:30、4月24日は開場16:30・開演17:30、4月25日は開場15:30・開演16:30、5月8日は開場16:30・開演17:30、5月9日は開場15:30・開演16:30です（時刻はももクロ公式の特設サイトより）。発表されていない公演の時刻は、ももいろクローバーZの公式サイトで確かめてください。
 - q: セットリストは？
   a: ツアーは2027年3月20日のぴあアリーナMMからです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。
 - q: チケットの受付は？
-  a: このページの「チケットの受付」に、会場ごとの受付の種類・期間・対象を公式のお知らせへのリンクつきで載せています（2026年11月23日時点）。値段や席ごとの条件は公式のお知らせで確かめてください。
+  a: このページの「チケットの受付」に、会場ごとの受付の種類・期間・対象を公式のお知らせへのリンクつきで載せています（2026年12月3日時点）。値段や席ごとの条件は公式のお知らせで確かめてください。
 - q: 会場の近くの宿は？
   a: このページの会場ごとの「会場から近い宿」に、楽天トラベルの宿を会場から近い順に載せています。会場ごとの「近くのホテル」のページでは、最寄り駅ごとにさらに多くの宿を見られます。
 pr: true
 summary:
-- MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”はぴあアリーナMM 2027年3月20日（土）・21日（日）、ワールド記念ホール 2027年4月24日（土）・25日（日）、有明アリーナ 2027年5月8日（土）・9日（日）の3会場・6公演（2026年11月23日時点の公式発表）
+- MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”はぴあアリーナMM 2027年3月20日（土）・21日（日）、ワールド記念ホール 2027年4月24日（土）・25日（日）、有明アリーナ 2027年5月8日（土）・9日（日）の3会場・6公演（2026年12月3日時点の公式発表）
 - '発表されている時刻: 3月20日は開場16:30・開演17:30、3月21日は開場15:30・開演16:30、4月24日は開場16:30・開演17:30、4月25日は開場15:30・開演16:30、5月8日は開場16:30・開演17:30、5月9日は開場15:30・開演16:30'
 - 会場ごとに、会場から近い宿（楽天トラベル）と宿の検索、近くのももいろクローバーZの聖地、参戦ガイドをまとめています
 - セットリストは公演のあと、大手報道のライブレポートに載ったものだけを出典つきで載せます
@@ -108,7 +108,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#tickets">🎫 チケット</a><a class="chip chip--area" href="#v-pia-arena-mm">🏟 ぴあアリーナMM</a><a class="chip chip--area" href="#v-kobe-world-kinen-hall">🏟 ワールド記念ホール</a><a class="chip chip--area" href="#v-ariake-arena">🏟 有明アリーナ</a><a class="chip chip--area" href="#goods">🛍 グッズ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
 
-<p>ももいろクローバーZ（ももクロ）の『MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”』は、2027年3月3日発売の8枚目のアルバム『VOGUE AND ROMANCE』を携えた、約5年ぶりのアルバムツアーです（公式発表）。ぴあアリーナMM・ワールド記念ホール・有明アリーナの3会場・6公演で、どの会場も1日目「Chronostasis」と2日目「Singularity」で内容が違います。日程と時刻、チケットの受付、会場ごとの近い宿と近くの聖地をこのページにまとめます（2026年11月23日時点）。</p>
+<p>ももいろクローバーZ（ももクロ）の『MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”』は、2027年3月3日発売の8枚目のアルバム『VOGUE AND ROMANCE』を携えた、約5年ぶりのアルバムツアーです（公式発表）。ぴあアリーナMM・ワールド記念ホール・有明アリーナの3会場・6公演で、どの会場も1日目「Chronostasis」と2日目「Singularity」で内容が違います。日程と時刻、チケットの受付、会場ごとの近い宿と近くの聖地をこのページにまとめます（2026年12月3日時点）。</p>
 
 <h2 id="schedule">📅 日程と会場</h2>
 
@@ -123,21 +123,21 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 
 <p class="note">時刻はももクロ公式の特設サイトより。終演予定は1日目（Chronostasis）が20:00、2日目（Singularity）が19:00です。</p>
 
-<p class="note">日程は<a href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">ぴあアリーナMM公演の公式発表</a>・<a href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">ワールド記念ホール公演の公式発表</a>・<a href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">有明アリーナ公演の公式発表</a>より（2026年11月23日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程は<a href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">ぴあアリーナMM公演の公式発表</a>・<a href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">ワールド記念ホール公演の公式発表</a>・<a href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">有明アリーナ公演の公式発表</a>より（2026年12月3日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="tickets">🎫 チケットの受付</h2>
 
-<p>会場ごとのチケットの受付です（2026年11月23日時点の公式発表）。受付中のものは期限に気をつけてください。</p>
+<p>会場ごとのチケットの受付です（2026年12月3日時点の公式発表）。受付中のものは期限に気をつけてください。</p>
 
 <h3 class="fl-h3">ぴあアリーナMM（2027年3月20日（土）・21日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-20T18:00" data-e="2026-11-25T23:59"><span class="tk__st">受付中</span><b class="tk__n">プレオーダー（抽選・イープラス）</b><span class="tk__p">11月20日（金）18:00〜11月25日（水）23:59</span><span class="tk__w">どなたでも・指定席・着席指定席（お子様ファミリー席は別の受付）。当落は11月28日13:00から</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261120_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売</b><span class="tk__p">未発表（2026年11月25日時点）</span><a class="tk__go" href="https://www.momoclo.net/arenatour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.momoclo.net/arenatour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-10-17T18:00" data-e="2026-10-25T23:59"><span class="tk__st">終了</span><b class="tk__n">ANGEL EYES会員先行（抽選）</b><span class="tk__p">10月17日（土）18:00〜10月25日（日）23:59</span><span class="tk__w">ファンクラブ ANGEL EYES の会員（同行者は会員でなくてよい）・指定席・着席指定席・お子様ファミリー席。顔写真の登録が必要</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-20T18:00" data-e="2026-11-25T23:59"><span class="tk__st">終了</span><b class="tk__n">プレオーダー（抽選・イープラス）</b><span class="tk__p">11月20日（金）18:00〜11月25日（水）23:59</span><span class="tk__w">どなたでも・指定席・着席指定席（お子様ファミリー席は別の受付）。当落は11月28日13:00から</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261120_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -145,12 +145,12 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 <h3 class="fl-h3">ワールド記念ホール（2027年4月24日（土）・25日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-20T18:00" data-e="2026-11-25T23:59"><span class="tk__st">受付中</span><b class="tk__n">プレオーダー（抽選・イープラス）</b><span class="tk__p">11月20日（金）18:00〜11月25日（水）23:59</span><span class="tk__w">どなたでも・指定席・着席指定席（お子様ファミリー席は別の受付）。当落は11月28日13:00から</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261120_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売</b><span class="tk__p">未発表（2026年11月25日時点）</span><a class="tk__go" href="https://www.momoclo.net/arenatour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.momoclo.net/arenatour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-10-17T18:00" data-e="2026-10-25T23:59"><span class="tk__st">終了</span><b class="tk__n">ANGEL EYES会員先行（抽選）</b><span class="tk__p">10月17日（土）18:00〜10月25日（日）23:59</span><span class="tk__w">ファンクラブ ANGEL EYES の会員（同行者は会員でなくてよい）・指定席・着席指定席・お子様ファミリー席。顔写真の登録が必要</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-20T18:00" data-e="2026-11-25T23:59"><span class="tk__st">終了</span><b class="tk__n">プレオーダー（抽選・イープラス）</b><span class="tk__p">11月20日（金）18:00〜11月25日（水）23:59</span><span class="tk__w">どなたでも・指定席・着席指定席（お子様ファミリー席は別の受付）。当落は11月28日13:00から</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261120_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -158,12 +158,12 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 <h3 class="fl-h3">有明アリーナ（2027年5月8日（土）・9日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-20T18:00" data-e="2026-11-25T23:59"><span class="tk__st">受付中</span><b class="tk__n">プレオーダー（抽選・イープラス）</b><span class="tk__p">11月20日（金）18:00〜11月25日（水）23:59</span><span class="tk__w">どなたでも・指定席・着席指定席（お子様ファミリー席は別の受付）。当落は11月28日13:00から</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261120_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売</b><span class="tk__p">未発表（2026年11月25日時点）</span><a class="tk__go" href="https://www.momoclo.net/arenatour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.momoclo.net/arenatour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-10-17T18:00" data-e="2026-10-25T23:59"><span class="tk__st">終了</span><b class="tk__n">ANGEL EYES会員先行（抽選）</b><span class="tk__p">10月17日（土）18:00〜10月25日（日）23:59</span><span class="tk__w">ファンクラブ ANGEL EYES の会員（同行者は会員でなくてよい）・指定席・着席指定席・お子様ファミリー席。顔写真の登録が必要</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261017_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-20T18:00" data-e="2026-11-25T23:59"><span class="tk__st">終了</span><b class="tk__n">プレオーダー（抽選・イープラス）</b><span class="tk__p">11月20日（金）18:00〜11月25日（水）23:59</span><span class="tk__w">どなたでも・指定席・着席指定席（お子様ファミリー席は別の受付）。当落は11月28日13:00から</span><a class="tk__go" href="https://www.momoclo.net/archives/news/261120_01" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">指定席・着席指定席は1回4枚まで。3歳未満は大人1人につき1人まで膝の上で見られます（席が要る場合はチケットが必要）。ファンクラブのチケットはANGEL EYESのIC会員証で顔認証入場、プレイガイドのチケットは紙のチケットと顔写真付きの身分証明書で入場します。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -242,7 +242,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 
 <h2 id="goods">🛍 グッズ</h2>
 
-<div class="fl-goods"><div><b>ツアーグッズ</b><span>特設サイトのグッズのページは「COMING SOON」（2026年11月23日時点）。公式のQ&amp;Aでは、各会場で開場前から先行販売があり（開始時刻は会場ごとに違う）、終演後30分ほども販売すると案内されています（<a href="https://www.momoclo.net/arenatour2027/goods.html" target="_blank" rel="noopener">公式のお知らせ</a>）</span></div><div><b>ファンクラブのブース</b><span>各会場にANGEL EYESのブースがあり、終演後30分ほども開いています（公式のQ&amp;A）（<a href="https://www.momoclo.net/arenatour2027/qa.html" target="_blank" rel="noopener">公式のお知らせ</a>）</span></div></div>
+<div class="fl-goods"><div><b>ツアーグッズ</b><span>特設サイトのグッズのページは「COMING SOON」（2026年12月3日時点）。公式のQ&amp;Aでは、各会場で開場前から先行販売があり（開始時刻は会場ごとに違う）、終演後30分ほども販売すると案内されています（<a href="https://www.momoclo.net/arenatour2027/goods.html" target="_blank" rel="noopener">公式のお知らせ</a>）</span></div><div><b>ファンクラブのブース</b><span>各会場にANGEL EYESのブースがあり、終演後30分ほども開いています（公式のQ&amp;A）（<a href="https://www.momoclo.net/arenatour2027/qa.html" target="_blank" rel="noopener">公式のお知らせ</a>）</span></div></div>
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -262,6 +262,6 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 
 {% include live-list.html group="momoclo" title="ももいろクローバーZのこれからの公演（参戦ガイド）" %}
 
-<p class="note">このページは2026年11月23日に、ももいろクローバーZ公式サイトの発表で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
+<p class="note">このページは2026年12月3日に、ももいろクローバーZ公式サイトの発表で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
 
 </div>

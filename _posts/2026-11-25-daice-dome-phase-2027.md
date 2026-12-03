@@ -2,7 +2,7 @@
 layout: post
 title: Da-iCE（ダイス） 初のドーム公演2027「DAY DOME PHASE」まとめ｜東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-11-25'
-last_modified_at: '2026-11-25'
+last_modified_at: '2026-12-03'
 checked_at: '2026-11-25'
 checked_label: 公演の日程
 description: Da-iCE DAY DOME PHASE 2027（東京ドーム 2027年2月4日（木）、京セラドーム大阪 2027年2月13日（土）・14日（日））の日程と会場、会場ごとの近い宿と近くのDa-iCEの聖地、公演のあとのセットリストをまとめました。日程は2026年11月25日時点の公式発表です。

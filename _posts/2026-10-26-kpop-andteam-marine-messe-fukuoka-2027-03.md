@@ -2,10 +2,10 @@
 layout: post
 title: '&TEAM（エンティーム） マリンメッセ福岡 B館公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地'
 date: '2026-10-26'
-last_modified_at: '2026-11-27'
-checked_at: '2026-11-25'
+last_modified_at: '2026-12-03'
+checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
-description: '&TEAM『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のマリンメッセ福岡 B館公演（2027年3月20日（土）・21日（日）・22日（月））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に&TEAMのメンバーが行ったお店が1軒をまとめました。日程は2026年11月25日時点の公式発表です。'
+description: '&TEAM『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のマリンメッセ福岡 B館公演（2027年3月20日（土）・21日（日）・22日（月））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に&TEAMのメンバーが行ったお店が1軒をまとめました。日程は2026年12月3日時点の公式発表です。'
 group: kpop_andteam
 genre: ライブ
 article_type: live
@@ -44,18 +44,18 @@ shop_ids:
 - kpop_andteam-6013199c-20240229
 faq:
 - q: '&TEAMのマリンメッセ福岡 B館公演はいつですか？'
-  a: 2027年3月20日（土）・21日（日）・22日（月）です（2026-2027 &TEAM CONCERT TOUR 'Mark on You'）。3月20日は開場16:00／開演17:00。3月21日は開場15:00／開演16:00。3月22日は開場15:00／開演16:00。2026年11月25日時点の公式発表で、変わることがあります。最新は&TEAMの公式サイトで確かめてください。
+  a: 2027年3月20日（土）・21日（日）・22日（月）です（2026-2027 &TEAM CONCERT TOUR 'Mark on You'）。3月20日は開場16:00／開演17:00。3月21日は開場15:00／開演16:00。3月22日は開場15:00／開演16:00。2026年12月3日時点の公式発表で、変わることがあります。最新は&TEAMの公式サイトで確かめてください。
 - q: マリンメッセ福岡 B館の最寄り駅はどこですか？
   a: 福岡市地下鉄 呉服町駅です（徒歩15分）。福岡市地下鉄 中洲川端駅からは徒歩18分。
 - q: マリンメッセ福岡 B館の近くに&TEAMの聖地はありますか？
   a: 会場から10km以内に1軒あります。有吉商店 渡辺通り店（約2.5km）などです。距離は直線距離です。
 - q: '&TEAMのマリンメッセ福岡 B館公演のチケットの受付は？'
-  a: LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）（11月7日〜11月15日）があります（2026年11月25日時点の公式発表）。プレミアムシート アップグレード抽選は「詳細は後日」（2026年11月25日時点）。一般発売（アリーナ公演）は未発表（2026年11月25日時点）。くわしい条件と値段は公式のお知らせで確かめてください。
+  a: LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）（11月7日〜11月15日）、LUNÉ Membership 会員2次先行（抽選・アリーナ公演）（12月2日〜12月9日）があります（2026年12月3日時点の公式発表）。プレミアムシート アップグレード抽選は1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）。一般発売（アリーナ公演）は未発表（2026年12月3日時点）。くわしい条件と値段は公式のお知らせで確かめてください。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、マリンメッセ福岡 B館から近い順に宿を載せています（楽天トラベル）。「マリンメッセ福岡 B館周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- '&TEAM『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のマリンメッセ福岡 B館公演は2027年3月20日（土）・21日（日）・22日（月）（2026年11月25日時点の公式発表）'
+- '&TEAM『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のマリンメッセ福岡 B館公演は2027年3月20日（土）・21日（日）・22日（月）（2026年12月3日時点の公式発表）'
 - 最寄り駅は福岡市地下鉄 呉服町駅（徒歩15分）。福岡市地下鉄 中洲川端駅からは徒歩18分
 - 会場から10km以内に&TEAMのメンバーが行ったお店が1軒。会場からの近さ順に載せています
 events:
@@ -95,7 +95,7 @@ thumbnail: /assets/img/posts/kpop-andteam-marine-messe-fukuoka-2027-03/thumb.web
 {% include live-list.html group="kpop_andteam" title="&amp;TEAMのこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>&TEAM</strong>『2026-2027 &amp;TEAM CONCERT TOUR 'Mark on You'』の<strong>マリンメッセ福岡 B館</strong>公演は、<strong>2027年3月20日（土）・21日（日）・22日（月）</strong>です（<a href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式の公演情報</a>・2026年11月25日時点）。この記事では、マリンメッセ福岡 B館への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、&TEAMのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>&TEAM</strong>『2026-2027 &amp;TEAM CONCERT TOUR 'Mark on You'』の<strong>マリンメッセ福岡 B館</strong>公演は、<strong>2027年3月20日（土）・21日（日）・22日（月）</strong>です（<a href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月3日時点）。この記事では、マリンメッセ福岡 B館への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、&TEAMのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-03-20" data-e="2027-03-22"><b>公演日</b>2027年3月20日（土）・21日（日）・22日（月）</p>
 
@@ -127,15 +127,16 @@ thumbnail: /assets/img/posts/kpop-andteam-marine-messe-fukuoka-2027-03/thumb.web
 
 <p class="note">会場はマリンメッセ福岡のB館で、A館とは別の建物です。この記事の行き方・座席・持ち込みはA館の会場ガイドのもので、宿や近くの店の距離もA館から測っています。入口などは公式の案内で確かめてください。</p>
 
-<p class="note">日程・時刻は2026年11月25日時点の<a href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程・時刻は2026年12月3日時点の<a href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="tickets">チケットの受付</h2>
 
-<p>マリンメッセ福岡 B館公演のチケットの受付です（2026年11月25日時点の公式発表）。</p>
+<p>マリンメッセ福岡 B館公演のチケットの受付です（2026年12月3日時点の公式発表）。</p>
 
 <ol class="tk-list">
-  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">「詳細は後日」（2026年11月25日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年11月25日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">

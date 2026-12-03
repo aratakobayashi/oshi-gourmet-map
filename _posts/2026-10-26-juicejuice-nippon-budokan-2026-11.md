@@ -2,7 +2,7 @@
 layout: post
 title: Juice=Juice 日本武道館公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-11-27'
+last_modified_at: '2026-12-03'
 checked_at: '2026-10-26'
 checked_label: 公演の日程と会場のルール
 description: 『Juice=Juice Room Tour 2026 「5ROOMS」』の日本武道館公演（2026年11月6日（金））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にJuice=Juiceのメンバーが行ったお店が3軒をまとめました。日程は2026年10月26日時点の公式発表です。
@@ -67,6 +67,7 @@ thumbnail: /assets/img/posts/juicejuice-nippon-budokan-2026-11/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p><b>11月6日公演（オリコン）</b>：5つの「部屋」で構成した全27曲・約2時間30分の公演。1曲目は「ギラめきな！」、本編の最後は「盛れ！ミ・アモーレ」で、アンコールでは新曲「華麗なるリベンジャー」を初披露したと報じられています（全曲のセットリストは報道に載っていません）。（<a href="https://www.oricon.co.jp/news/2490941/full/" target="_blank" rel="noopener">公式のお知らせ</a>）</p>
 {% include live-list.html group="juicejuice" title="Juice=Juiceのこれからの公演" %}
 </section>{% endif %}
 
@@ -74,7 +75,7 @@ thumbnail: /assets/img/posts/juicejuice-nippon-budokan-2026-11/thumb.webp
 
 <p class="live-cd" data-d="2026-11-06" data-e="2026-11-06"><b>公演日</b>2026年11月6日（金）</p>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#after">セトリ</a><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#after">公演のあと</a><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 日本武道館周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>

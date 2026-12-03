@@ -3,7 +3,7 @@
  "group": "kpop_andteam",
  "tour": "2026-2027 &TEAM CONCERT TOUR 'Mark on You'",
  "official_url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
- "checked_at": "2026-11-26",
+ "checked_at": "2026-12-03",
  "sources": [
   {
    "label": "HYBE JAPAN（&TEAM CONCERT TOUR 'Mark on You' 公演ページ）",
@@ -44,12 +44,20 @@
    "url": "https://www.andteam-official.jp/news/a19339147e37"
   },
   {
+   "name": "LUNÉ Membership 会員2次先行（抽選・アリーナ公演）",
+   "start": "2026-12-02T13:00",
+   "end": "2026-12-09T23:59",
+   "who": "LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）",
+   "what": "指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から",
+   "url": "https://www.andteam-official.jp/news/4ad91edf9365"
+  },
+  {
    "name": "プレミアムシート アップグレード抽選",
    "start": "",
    "end": "",
    "who": "",
    "url": "https://www.andteam-official.jp/news/a19339147e37",
-   "note": "「詳細は後日」（2026年11月25日時点）"
+   "note": "1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）"
   },
   {
    "name": "一般発売（アリーナ公演）",
@@ -57,7 +65,7 @@
    "end": "",
    "who": "",
    "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
-   "note": "未発表（2026年11月25日時点）"
+   "note": "未発表（2026年12月3日時点）"
   }
  ],
  "tickets_note": "チケットはローソン・ミニストップで発券する紙のチケットです。3歳以上はチケットが必要で、3歳未満は入れません。プレミアムシートの一般販売はありません。"
