@@ -1,0 +1,239 @@
+{
+ "slug": "key-to-lit-live",
+ "group": "keytolit",
+ "name": "KEY TO LIT",
+ "color": "#7c3aed",
+ "checked_at": "2026-12-04",
+ "title": "キテレツ（KEY TO LIT）ライブ・ツアーまとめ｜これまでのツアーの会場・セトリ・定番曲と次の公演",
+ "description": "キテレツ（KEY TO LIT）のライブ・ツアーを、大手報道と公式YouTubeで確かめた事実だけでまとめました。初のアリーナツアー「WAKE UP THE FOOL」（2025年・5都市20公演）と「NEO CLASSICS」（2026年・5都市21公演）の会場と日程、報道に載ったセットリスト、オリジナル曲、公式のライブ映像、次の公演まで。次のツアーが発表されたら、日程と会場ごとの参戦ガイドを足します。",
+ "answer": "<p><b>キテレツ（KEY TO LIT）の次のツアーは、2026年12月4日時点で発表されていません。</b>これまでのツアーは、初のアリーナツアー「WAKE UP THE FOOL」（2025年9月〜11月・5都市20公演・約20万3000人）と「NEO CLASSICS」（2026年7月〜10月・5都市21公演・約23万8000人）の2つです（<a href=\"https://realsound.jp/2025/11/post-2218729.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>・<a href=\"https://realsound.jp/2026/08/post-2503110.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。12月9日にシングル『KEY TERUYA2 ～キテルヤツ～』でCDデビューします（<a href=\"https://www.billboard-japan.com/d_news/detail/166384\" target=\"_blank\" rel=\"noopener\">Billboard JAPAN</a>）。</p><p class=\"note\">メンバーとメンバーカラーは<a href=\"/guide/key-to-lit-profile/\">キテレツ（KEY TO LIT）メンバー5人のメンバーカラー・読み方</a>へ。</p>",
+ "intro": "キテレツ（KEY TO LIT）のライブに行きたい人のためのページです。これまでのツアーの会場・日程・セットリスト、ライブで歌われるオリジナル曲、公式のライブ映像を、大手報道と公式YouTubeで確かめた事実だけでまとめました。次のツアーが発表されたら、このページに日程と会場ごとの参戦ガイドを足します。",
+ "next_text": "2026年12月4日時点で、KEY TO LIT単独の次のツアー・コンサートは発表されていません。デビュー後の予定として、12月31日の「COUNTDOWN CONCERT 2026-2027 STARTO to WORLD」（東京ドーム・複数のグループが出演）の本編に初めて出演し（<a href=\"https://www.daily.co.jp/gossip/2026/11/30/0021087649.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>）、2027年2月にはデビューシングルの発売記念イベント・ハイタッチ会（大阪・愛知・東京。抽選）があります（<a href=\"https://www.thefirsttimes.jp/news/0000919174/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。単独の公演が発表されたら、下に参戦ガイドが出ます。",
+ "tours": [
+  {
+   "name": "KEY TO LIT Arena Tour 2025 WAKE UP THE FOOL（5都市20公演）",
+   "text": "結成後はじめてのライブで、初のアリーナツアー。2025年9月20日の大阪城ホールから、新潟・千葉・福岡・北海道を回り、約20万3000人の動員が予定されました。10月5日の千葉公演の日は1万1000人が集まり、全25曲を披露しています",
+   "src": [
+    "Real Sound",
+    "https://realsound.jp/2025/11/post-2218729.html"
+   ],
+   "stops": [
+    {
+     "city": "大阪",
+     "venue": "大阪城ホール",
+     "venue_key": "osaka-jo-hall",
+     "dates": "9月20日から"
+    },
+    {
+     "city": "新潟",
+     "venue": "—",
+     "dates": "—"
+    },
+    {
+     "city": "千葉",
+     "venue": "LaLa arena TOKYO-BAY",
+     "venue_key": "lala-arena-tokyo-bay",
+     "dates": "10月5日まで"
+    },
+    {
+     "city": "福岡",
+     "venue": "—",
+     "dates": "—"
+    },
+    {
+     "city": "北海道",
+     "venue": "—",
+     "dates": "—"
+    }
+   ],
+   "note": "会場名と日程は、大手報道で確かめられた分だけ載せています（「—」は報道に載っていないもの）。会場名と日程は大手報道で確かめられた分だけ載せています。千葉公演の人数と曲数は<a href=\"https://www.daily.co.jp/gossip/2025/10/06/0019556562.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>より。"
+  },
+  {
+   "name": "KEY TO LIT Arena Tour 2026 NEO CLASSICS（5都市21公演）",
+   "text": "ジュニアとして最後のツアー。2026年7月11日の新潟から10月まで、新潟・兵庫・東京・福岡・宮城の5都市21公演で、約23万8000人の動員が予定されました。東京・有明アリーナは、CDデビューが発表されて最初の公演でした",
+   "src": [
+    "Real Sound",
+    "https://realsound.jp/2026/08/post-2503110.html"
+   ],
+   "stops": [
+    {
+     "city": "新潟",
+     "venue": "—",
+     "dates": "7月11日から"
+    },
+    {
+     "city": "兵庫",
+     "venue": "—",
+     "dates": "—"
+    },
+    {
+     "city": "東京",
+     "venue": "有明アリーナ",
+     "venue_key": "ariake-arena",
+     "dates": "8月23日まで"
+    },
+    {
+     "city": "福岡",
+     "venue": "—",
+     "dates": "—"
+    },
+    {
+     "city": "宮城",
+     "venue": "—",
+     "dates": "—"
+    }
+   ],
+   "note": "会場名と日程は、大手報道で確かめられた分だけ載せています（「—」は報道に載っていないもの）。日程と都市は<a href=\"https://www.thefirsttimes.jp/news/0000866032/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://mdpr.jp/news/detail/4833570\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>、東京公演は<a href=\"https://www.daily.co.jp/gossip/2026/08/24/0020740225.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>より。"
+  }
+ ],
+ "other_lives": [
+  [
+   "増上寺でのファンクラブ限定イベント（2026年8月17日）",
+   "ミュージックビデオの公開収録として行われたイベントで、「KITERETSU FIRE」を披露したあと、プロジェクションマッピングでCDデビューが発表され、「KEY 2 LIGHT」を初披露しました",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000866032/"
+  ]
+ ],
+ "setlists": [
+  {
+   "title": "WAKE UP THE FOOL 2025年10月5日 昼公演（LaLa arena TOKYO-BAY）",
+   "parts": [
+    [
+     "本編",
+     "Feeling Good（overture）／WAKE UP THE FOOL［新曲］／Cry out（Snow Man）／FIRE BEAT（Kis-My-Ft2）／Keep the faith（KAT-TUN）／こっから（SixTONES）／Top Checker（Coming Century feat.井ノ原快彦）／Peak（KAT-TUN）／シャレオツ（SMAP）／Love Situation（嵐）／華麗なる逆襲（SMAP）／あおりメドレー（One and Only・Real Face#2・アンセム）／Wash Your Hands（Twenty★Twenty）／KITERETSU FIRE［新曲］／Special Order（SixTONES）／嵐メドレー（SUNRISE日本・果てない空・truth・Believe・マイガール・One Love・A・RA・SHI）／Battery（SMAP）／雪白の月（DOMOTO）／DON'T U EVER STOP（KAT-TUN）／A.D.D.I.C.T.（Kis-My-Ft2）／CALL（DREAM BOYS）／$10（SMAP）／Burn Down［新曲］"
+    ],
+    [
+     "アンコール",
+     "五里霧中（嵐）／ズッコケ男道（SUPER EIGHT）"
+    ]
+   ],
+   "src": [
+    "モデルプレス（ライブレポート）",
+    "https://mdpr.jp/music/detail/4650922"
+   ]
+  }
+ ],
+ "songs": {
+  "heading": "ライブで歌われるオリジナル曲",
+  "text": "報道で、ライブで歌われたことがわかっているKEY TO LITのオリジナル曲です。「KITERETSU FIRE」は猪狩蒼弥さん（THE GARRY）が作詞作曲した自己紹介のラップで、ライブではコール＆レスポンスがあります（<a href=\"https://realsound.jp/2026/10/post-2559504.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。2026年のツアーの有明アリーナ公演は「Act-Show」で始まり、本編の最後は「WAKE UP THE FOOL」でした（<a href=\"https://mdpr.jp/news/detail/4833570\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "list": [
+   "KITERETSU FIRE",
+   "WAKE UP THE FOOL",
+   "Burn Down",
+   "KEY 2 LIGHT",
+   "Never Fade Love",
+   "HIT THE DRUM"
+  ],
+  "note": "「KEY 2 LIGHT」「Never Fade Love」「HIT THE DRUM」は2026年のツアーで披露（<a href=\"https://realsound.jp/2026/08/post-2503110.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。デビューシングル『KEY TERUYA2 ～キテルヤツ～』には「KEY 2 LIGHT」「Never Fade Love」も入ります（<a href=\"https://www.thefirsttimes.jp/news/0000919174/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。"
+ },
+ "videos_text": "ジュニアCHANNELの公式のライブ映像です。曲の流れや客席の雰囲気、ペンライトの色がわかります。",
+ "videos": [
+  [
+   "H8BEhVmxc4U",
+   "KITERETSU FIRE",
+   "Arena Tour 2025 WAKE UP THE FOOL より"
+  ],
+  [
+   "AaaveWWM9nE",
+   "Burn Down",
+   "Arena Tour 2025 WAKE UP THE FOOL より"
+  ],
+  [
+   "LlJeXxCwG4M",
+   "A•RA•SHI（嵐）",
+   "Arena Tour 2025 WAKE UP THE FOOL より"
+  ],
+  [
+   "QXxIIbPOU7Q",
+   "華麗なる逆襲（SMAP）",
+   "Arena Tour 2025 WAKE UP THE FOOL より"
+  ],
+  [
+   "57V50MOYeno",
+   "Never Fade Love",
+   "Arena Tour 2026 NEO CLASSICS より"
+  ],
+  [
+   "z12U3ZWckqU",
+   "Strawberry Breakfast（SixTONES）",
+   "Arena Tour 2026 NEO CLASSICS より"
+  ],
+  [
+   "87Y9Npzx8Ks",
+   "KEY 2 LIGHT",
+   "初披露Special Live"
+  ]
+ ],
+ "matome_url": "/articles/2026/10/18/keytolit-gourmet-matome/",
+ "profile_url": "/guide/key-to-lit-profile/",
+ "sources": [
+  [
+   "Real Sound（WAKE UP THE FOOL 千葉公演レポート）",
+   "https://realsound.jp/2025/11/post-2218729.html"
+  ],
+  [
+   "モデルプレス（WAKE UP THE FOOL セットリスト）",
+   "https://mdpr.jp/music/detail/4650922"
+  ],
+  [
+   "デイリースポーツ（WAKE UP THE FOOL 千葉公演）",
+   "https://www.daily.co.jp/gossip/2025/10/06/0019556562.shtml"
+  ],
+  [
+   "THE FIRST TIMES（増上寺イベント・NEO CLASSICS の日程）",
+   "https://www.thefirsttimes.jp/news/0000866032/"
+  ],
+  [
+   "Real Sound（NEO CLASSICS 有明アリーナ公演）",
+   "https://realsound.jp/2026/08/post-2503110.html"
+  ],
+  [
+   "モデルプレス（NEO CLASSICS 有明アリーナ公演）",
+   "https://mdpr.jp/news/detail/4833570"
+  ],
+  [
+   "デイリースポーツ（NEO CLASSICS 東京公演）",
+   "https://www.daily.co.jp/gossip/2026/08/24/0020740225.shtml"
+  ],
+  [
+   "Billboard JAPAN（デビューシングル）",
+   "https://www.billboard-japan.com/d_news/detail/166384"
+  ],
+  [
+   "THE FIRST TIMES（デビューシングルの収録内容・発売記念イベント）",
+   "https://www.thefirsttimes.jp/news/0000919174/"
+  ],
+  [
+   "デイリースポーツ（カウントダウンコンサート）",
+   "https://www.daily.co.jp/gossip/2026/11/30/0021087649.shtml"
+  ]
+ ],
+ "summary": [
+  "次のツアーは2026年12月4日時点で未発表。12月31日のカウントダウンコンサート（東京ドーム・複数グループ）の本編に初出演、2027年2月にデビューシングルの発売記念イベント（大阪・愛知・東京・抽選）",
+  "これまでのツアーは「WAKE UP THE FOOL」（2025年・5都市20公演・約20万3000人）と「NEO CLASSICS」（2026年・5都市21公演・約23万8000人）",
+  "2025年10月5日の千葉公演のセットリスト（モデルプレス）と、ライブで歌われたオリジナル曲（KITERETSU FIRE・WAKE UP THE FOOL・Burn Down など）",
+  "ジュニアCHANNELの公式ライブ映像7本で予習できる"
+ ],
+ "faq": [
+  [
+   "キテレツ（KEY TO LIT）の次のツアーはいつですか？",
+   "2026年12月4日時点で、KEY TO LIT単独の次のツアーは発表されていません。12月31日には東京ドームのカウントダウンコンサート（複数のグループが出演）の本編に初出演します（デイリースポーツ）。"
+  ],
+  [
+   "キテレツのこれまでのツアーは？",
+   "2025年の初のアリーナツアー「WAKE UP THE FOOL」（大阪城ホールから5都市20公演）と、2026年の「NEO CLASSICS」（新潟から5都市21公演）です（Real Sound）。"
+  ],
+  [
+   "キテレツのライブのセトリは？",
+   "2025年10月5日のLaLa arena TOKYO-BAY 昼公演の全曲のセットリストがモデルプレスに載っています。このページの「セットリスト」にまとめています（ネタバレ注意）。"
+  ],
+  [
+   "キテレツのペンライトの色は？",
+   "メンバーカラーは、岩﨑大昇＝白、井上瑞稀＝赤、中村嶺亜＝ピンク、猪狩蒼弥＝緑、佐々木大光＝青です（デイリースポーツ）。"
+  ],
+  [
+   "キテレツの代表曲は？",
+   "猪狩蒼弥さんが作詞作曲した「KITERETSU FIRE」です。ライブではコール＆レスポンスがあり、2025年のツアーの公式パフォーマンス映像は1000万回を超えています（Real Sound）。"
+  ]
+ ]
+}

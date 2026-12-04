@@ -605,5 +605,32 @@
    "大阪 1.4〜"
   ],
   "out": "assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb"
+ },
+ "key-to-lit-live": {
+  "color": "#7c3aed",
+  "group": "keytolit",
+  "logo_text": "キテレツ",
+  "logo_sub": "KEY TO LIT",
+  "bg": [
+   "#1a0b2e",
+   "#2e1065",
+   "#0b0414"
+  ],
+  "lights": [
+   "#ffffff",
+   "#dc2626",
+   "#ec4899",
+   "#16a34a",
+   "#2563eb"
+  ],
+  "label": "ライブ・ツアーまとめ",
+  "title": "KEY TO LIT",
+  "sub": "キテレツのライブ\nこれまでと次の公演",
+  "chips": [
+   "2度のアリーナツアー",
+   "セトリ",
+   "オリジナル曲",
+   "ライブ映像"
+  ]
  }
 }
