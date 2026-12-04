@@ -41,11 +41,14 @@ def build(slug):
     ckl = f'{ck[:4]}年{int(ck[5:7])}月{int(ck[8:])}日'
     b = [f'<div class="pf" style="--pc:{color}">']
     b.append(f'<div class="pf-answer">{d["answer"]}</div>')
-    jumps = [('next', '📅 次の公演'), ('tours', '🏟 これまでのツアー'), ('setlist', '🎵 セトリ'), ('songs', '🎶 定番曲'),
+    jumps = [('next', '📅 次の公演'), ('tours', '🏟 これまでのツアー'), ('show', '✨ どんなライブ？'), ('enjoy', '🔦 楽しみ方'), ('setlist', '🎵 セトリ'), ('songs', '🎶 定番曲'),
              ('videos', '🎬 ライブ映像'), ('venues', '🏨 会場と宿'), ('seichi', '🍽 聖地')]
-    jumps = [j for j in jumps if not (j[0] == 'videos' and not d.get('videos')) and not (j[0] == 'songs' and not d.get('songs'))]
+    need = {'videos': 'videos', 'songs': 'songs', 'show': 'highlights', 'enjoy': 'enjoy'}
+    jumps = [j for j in jumps if j[0] not in need or d.get(need[j[0]])]
     b.append('<nav class="live-jump" aria-label="この記事の章">' + ''.join(f'<a class="chip chip--area" href="#{i}">{t}</a>' for i, t in jumps) + '</nav>')
     b.append(f'<p>{d["intro"]}</p>')
+    if d.get('nums'):
+        b.append('<div class="pf-nums">' + ''.join(f'<div><b>{esc(v)}<small>{esc(u)}</small></b><span>{x}</span></div>' for v, u, x in d['nums']) + '</div>')
 
     # 次の公演（参戦ガイドがあれば live-list が出す。なければ「未発表」の文）
     b.append('<h2 id="next">📅 次の公演</h2>')
@@ -57,6 +60,10 @@ def build(slug):
     for t in d['tours']:
         b.append(f'<h3 class="fl-h3">{esc(t["name"])}</h3>')
         b.append(f'<p>{t["text"]}（{ext(t["src"][1], esc(t["src"][0]))}）</p>')
+        # ツアーの道のり（時系列。都市・会場・日程）
+        b.append('<ol class="fl-flow">\n' + ''.join(
+            f'  <li><i>{esc(x["dates"] if x["dates"] != "—" else "")}</i><b>{esc(x.get("city", ""))}</b><span>{esc(x["venue"]) if x["venue"] != "—" else "会場は報道に載っていません"}</span></li>\n'
+            for x in t['stops']) + '</ol>')
         rows = []
         for s in t['stops']:
             vk = s.get('venue_key')
@@ -64,13 +71,36 @@ def build(slug):
             if vk and os.path.exists(os.path.join(ROOT, '_guides', f'{vk}.html')):
                 vn = f'<a href="/guide/{vk}/">{vn}</a>'
             rows.append(f'<tr><td>{esc(s.get("city", ""))}</td><td>{vn}</td><td>{esc(s["dates"])}</td></tr>')
-        b.append('<table>\n  <thead><tr><th>都市</th><th>会場</th><th>日程</th></tr></thead>\n  <tbody>\n    '
-                 + '\n    '.join(rows) + '\n  </tbody>\n</table>')
+        links = [x for x in t['stops'] if x.get('venue_key') and os.path.exists(os.path.join(ROOT, '_guides', f'{x["venue_key"]}.html'))]
+        if links:
+            b.append('<p class="note">会場ガイド：' + '・'.join(f'<a href="/guide/{x["venue_key"]}/">{esc(x["venue"])}</a>' for x in links) + '</p>')
         if t.get('note'):
             b.append(f'<p class="note">{t["note"]}</p>')
     for t, x, lab, u in d.get('other_lives') or []:
         b.append(f'<h3 class="fl-h3">{esc(t)}</h3>')
         b.append(f'<p>{x}（{ext(u, esc(lab))}）</p>')
+
+    # どんなライブ？（報道に載った演出・見どころ）
+    if d.get('highlights'):
+        b.append('<h2 id="show">✨ どんなライブ？</h2>')
+        if d.get('highlights_lead'):
+            b.append(f'<p>{d["highlights_lead"]}</p>')
+        for t in d['highlights']:
+            b.append(f'<h3 class="fl-h3">{esc(t["title"])}</h3>')
+            b.append('<div class="fl-goods">' + ''.join(f'<div><b>{esc(h)}</b><span>{x}（{ext(u, esc(lab))}）</span></div>' for h, x, lab, u in t['items']) + '</div>')
+    # ライブの楽しみ方（ペンライトの色・コール・アンコールの呼び声など。報道の事実だけ）
+    if d.get('enjoy'):
+        e = d['enjoy']
+        b.append('<h2 id="enjoy">🔦 ライブの楽しみ方</h2>')
+        b.append(f'<p>{e["text"]}</p>')
+        if e.get('colors'):
+            b.append('<ol class="fl-colors">' + ''.join(f'<li style="--c:{c}">{esc(n)}</li>' for n, c in e['colors']) + '</ol>')
+            if e.get('colors_note'):
+                b.append(f'<p class="note">{e["colors_note"]}</p>')
+        if e.get('tips'):
+            b.append('<ol class="fl-three">\n' + ''.join(f'  <li><b>{esc(t)}</b><span>{x}</span></li>\n' for t, x in e['tips']) + '</ol>')
+        if e.get('note'):
+            b.append(f'<p class="note">{e["note"]}</p>')
 
     # セトリ（大手報道に載ったものだけ）
     b.append('<h2 id="setlist">🎵 セットリスト（報道に載った公演）</h2>')
