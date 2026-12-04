@@ -62,7 +62,7 @@ def build(slug):
         b.append(f'<p>{t["text"]}（{ext(t["src"][1], esc(t["src"][0]))}）</p>')
         # ツアーの道のり（時系列。都市・会場・日程）
         b.append('<ol class="fl-flow">\n' + ''.join(
-            f'  <li><i>{esc(x["dates"] if x["dates"] != "—" else "")}</i><b>{esc(x.get("city", ""))}</b><span>{esc(x["venue"]) if x["venue"] != "—" else "会場は報道に載っていません"}</span></li>\n'
+            f'  <li><i>{esc(x["dates"] if x["dates"] != "—" else "")}</i><b>{esc(x.get("city", ""))}</b><span>{esc(x["venue"]) if x["venue"] != "—" else "会場は確かめられていません"}</span></li>\n'
             for x in t['stops']) + '</ol>')
         rows = []
         for s in t['stops']:
