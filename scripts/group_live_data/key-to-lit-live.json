@@ -12,7 +12,7 @@
  "tours": [
   {
    "name": "KEY TO LIT Arena Tour 2025 WAKE UP THE FOOL（5都市20公演）",
-   "text": "結成後はじめてのライブで、初のアリーナツアー。2025年9月20日の大阪城ホールから、新潟・千葉・福岡・北海道を回り、約20万3000人の動員が予定されました。10月5日の千葉公演の日は1万1000人が集まり、全25曲を披露しています",
+   "text": "結成後はじめてのライブで、初のアリーナツアー。2025年9月20日の大阪城ホールから、新潟・千葉・福岡を回り、11月1日の北海道・真駒内セキスイハイムアイスアリーナがファイナル。約20万3000人の動員が予定されました。千葉公演の最終日（10月5日）は1万1000人が集まり、全25曲を披露しています",
    "src": [
     "Real Sound",
     "https://realsound.jp/2025/11/post-2218729.html"
@@ -33,20 +33,21 @@
      "city": "千葉",
      "venue": "LaLa arena TOKYO-BAY",
      "venue_key": "lala-arena-tokyo-bay",
-     "dates": "10月5日まで"
+     "dates": "10月2日〜5日（7公演）"
     },
     {
      "city": "福岡",
-     "venue": "—",
-     "dates": "—"
+     "venue": "マリンメッセ福岡A館",
+     "venue_key": "marine-messe-fukuoka",
+     "dates": "10月11日・12日"
     },
     {
      "city": "北海道",
-     "venue": "—",
-     "dates": "—"
+     "venue": "真駒内セキスイハイムアイスアリーナ",
+     "dates": "10月31日・11月1日（ファイナル）"
     }
    ],
-   "note": "会場名と日程は、大手報道で確かめられた分だけ載せています（「—」は報道に載っていないもの）。会場名と日程は大手報道で確かめられた分だけ載せています。千葉公演の人数と曲数は<a href=\"https://www.daily.co.jp/gossip/2025/10/06/0019556562.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>より。"
+   "note": "会場名と日程は、会場の公式サイトと大手報道で確かめられた分だけ載せています（「—」は確かめられなかったもの）。千葉は<a href=\"https://lalaarenatokyo-bay.com/event/1879/\" target=\"_blank\" rel=\"noopener\">LaLa arena TOKYO-BAYの公式サイト</a>、福岡と北海道は<a href=\"https://realsound.jp/2025/10/post-2184273_2.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>、千葉公演の人数と曲数は<a href=\"https://www.daily.co.jp/gossip/2025/10/06/0019556562.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>より。"
   },
   {
    "name": "KEY TO LIT Arena Tour 2026 NEO CLASSICS（5都市21公演）",
@@ -63,14 +64,15 @@
     },
     {
      "city": "兵庫",
-     "venue": "—",
-     "dates": "—"
+     "venue": "GLION ARENA KOBE",
+     "venue_key": "glion-arena-kobe",
+     "dates": "7月31日〜8月2日（5公演）"
     },
     {
      "city": "東京",
      "venue": "有明アリーナ",
      "venue_key": "ariake-arena",
-     "dates": "8月23日まで"
+     "dates": "8月20日〜23日（7公演）"
     },
     {
      "city": "福岡",
@@ -83,7 +85,7 @@
      "dates": "—"
     }
    ],
-   "note": "会場名と日程は、大手報道で確かめられた分だけ載せています（「—」は報道に載っていないもの）。日程と都市は<a href=\"https://www.thefirsttimes.jp/news/0000866032/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://mdpr.jp/news/detail/4833570\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>、東京公演は<a href=\"https://www.daily.co.jp/gossip/2026/08/24/0020740225.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>より。"
+   "note": "会場名と日程は、会場の公式サイトと大手報道で確かめられた分だけ載せています（「—」は確かめられなかったもの）。兵庫は<a href=\"https://www.totteikobe.jp/event/article/26420\" target=\"_blank\" rel=\"noopener\">GLION ARENA KOBEの公式サイト</a>、東京は<a href=\"https://ariake-arena.tokyo/event-archive/\" target=\"_blank\" rel=\"noopener\">有明アリーナの公式サイト</a>と<a href=\"https://www.daily.co.jp/gossip/2026/08/17/0020717016.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>、新潟の初日は<a href=\"https://mdpr.jp/news/detail/4833570\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>より。"
   }
  ],
  "other_lives": [
@@ -206,6 +208,22 @@
   [
    "デイリースポーツ（カウントダウンコンサート）",
    "https://www.daily.co.jp/gossip/2026/11/30/0021087649.shtml"
+  ],
+  [
+   "Real Sound（WAKE UP THE FOOL 福岡・北海道公演）",
+   "https://realsound.jp/2025/10/post-2184273_2.html"
+  ],
+  [
+   "LaLa arena TOKYO-BAY 公式サイト（イベント情報）",
+   "https://lalaarenatokyo-bay.com/event/1879/"
+  ],
+  [
+   "GLION ARENA KOBE 公式サイト（イベント情報）",
+   "https://www.totteikobe.jp/event/article/26420"
+  ],
+  [
+   "有明アリーナ 公式サイト（イベントアーカイブ）",
+   "https://ariake-arena.tokyo/event-archive/"
   ]
  ],
  "summary": [
@@ -221,7 +239,7 @@
   ],
   [
    "キテレツのこれまでのツアーは？",
-   "2025年の初のアリーナツアー「WAKE UP THE FOOL」（大阪城ホールから5都市20公演）と、2026年の「NEO CLASSICS」（新潟から5都市21公演）です（Real Sound）。"
+   "2025年の初のアリーナツアー「WAKE UP THE FOOL」（大阪城ホールから、千葉 LaLa arena TOKYO-BAY・福岡 マリンメッセ福岡A館などを回り、北海道 真駒内セキスイハイムアイスアリーナがファイナルの5都市20公演）と、2026年の「NEO CLASSICS」（新潟から、兵庫 GLION ARENA KOBE・東京 有明アリーナなど5都市21公演）です（Real Sound・各会場の公式サイト）。"
   ],
   [
    "キテレツのライブのセトリは？",
@@ -235,5 +253,129 @@
    "キテレツの代表曲は？",
    "猪狩蒼弥さんが作詞作曲した「KITERETSU FIRE」です。ライブではコール＆レスポンスがあり、2025年のツアーの公式パフォーマンス映像は1000万回を超えています（Real Sound）。"
   ]
- ]
+ ],
+ "nums": [
+  [
+   "41",
+   "公演",
+   "2つのアリーナツアーの合計（20公演＋21公演）"
+  ],
+  [
+   "約44",
+   "万人",
+   "2つのツアーの動員の予定の合計（約20万3000人＋約23万8000人）"
+  ],
+  [
+   "31",
+   "曲",
+   "2026年8月23日 有明アリーナ公演の曲数（メドレーを含む。デイリースポーツ）"
+  ],
+  [
+   "1000",
+   "万回超",
+   "「KITERETSU FIRE」の2025年ツアーの公式映像の再生回数（Real Sound）"
+  ]
+ ],
+ "highlights_lead": "大手報道のライブレポートに書かれた演出です。",
+ "highlights": [
+  {
+   "title": "2025年「WAKE UP THE FOOL」",
+   "items": [
+    [
+     "「天」の巨大オブジェで始まる",
+     "岩﨑大昇さんのソロとメンバーのシルエットで幕が開き、「奇天烈」のネオンサインの「天」の文字が巨大なオブジェとして登場",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4650922"
+    ],
+    [
+     "炎と特効",
+     "炎の演出が多く、「Burn Down」では特効が7回。KAT-TUNの「DON'T U EVER STOP」では、最後にシャンデリアが落ちてくる演出",
+     "Real Sound",
+     "https://realsound.jp/2025/11/post-2218729.html"
+    ],
+    [
+     "ペンライトを消す和のコーナー",
+     "「Battery」（SMAP）では画面の案内でペンライトを消し、電飾の衣装のメンバーが「天」から吊られて登場",
+     "Real Sound",
+     "https://realsound.jp/2025/11/post-2218729.html"
+    ],
+    [
+     "ローラースケートで",
+     "「雪白の月」（DOMOTO）では、岩﨑大昇さんと井上瑞稀さんが歌い、猪狩蒼弥さんがローラースケートで滑る",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4650922"
+    ]
+   ]
+  },
+  {
+   "title": "2026年「NEO CLASSICS」",
+   "items": [
+    [
+     "ステージの両側に「奇天烈」",
+     "「奇天烈」のセットがステージの両側に置かれ、客席は5色のペンライトで埋まった",
+     "モデルプレス",
+     "https://mdpr.jp/news/detail/4833570"
+    ],
+    [
+     "子どものころの写真が踊る",
+     "メンバーの子どものころの写真をAIで動かし、本人たちと一緒に踊る映像の演出",
+     "モデルプレス",
+     "https://mdpr.jp/news/detail/4833570"
+    ],
+    [
+     "ハライチ岩井勇気さんのコント",
+     "コントのコーナーは、ハライチの岩井勇気さんが書いたもの",
+     "Real Sound",
+     "https://realsound.jp/2026/08/post-2503110.html"
+    ],
+    [
+     "トロッコで会場を一周",
+     "夏の曲のメドレーでは、スタンド席の近くをトロッコで回った。36人のジュニアも出演",
+     "Real Sound",
+     "https://realsound.jp/2026/08/post-2503110.html"
+    ]
+   ]
+  }
+ ],
+ "enjoy": {
+  "text": "ライブでは、推しのメンバーカラーにペンライトを光らせます。メンバーカラーは次の5色です（<a href=\"https://www.daily.co.jp/gossip/2025/10/06/0019556562.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>）。",
+  "colors": [
+   [
+    "白（岩﨑大昇）",
+    "#ffffff"
+   ],
+   [
+    "赤（井上瑞稀）",
+    "#dc2626"
+   ],
+   [
+    "ピンク（中村嶺亜）",
+    "#ec4899"
+   ],
+   [
+    "緑（猪狩蒼弥）",
+    "#16a34a"
+   ],
+   [
+    "青（佐々木大光）",
+    "#2563eb"
+   ]
+  ],
+  "colors_note": "色の見本はイメージです。佐々木大光さんの色は報道では「タイコーズブルー（青）」と書かれています。",
+  "tips": [
+   [
+    "「KITERETSU FIRE」はコール＆レスポンス",
+    "猪狩蒼弥さんが作った自己紹介のラップで、客席とのコール＆レスポンスがあります（<a href=\"https://realsound.jp/2026/10/post-2559504.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。公式のライブ映像で流れを見ておくと安心です"
+   ],
+   [
+    "アンコールの呼び声は「キーテ！おねがい」",
+    "2025年のツアーでは、アンコールを呼ぶ声が「キーテ！おねがい」でした（<a href=\"https://realsound.jp/2025/11/post-2218729.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+   ],
+   [
+    "ペンライトを消す場面がある",
+    "2025年のツアーの和のコーナーでは、画面の案内でペンライトを消しました（<a href=\"https://realsound.jp/2025/11/post-2218729.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。画面の案内を見ておきましょう"
+   ]
+  ],
+  "note": "撮影・うちわの大きさ・声出しなどの決まりは、大手報道には載っていません。公演ごとの公式の注意事項で確かめてください。"
+ }
 }
