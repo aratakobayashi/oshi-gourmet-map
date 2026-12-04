@@ -97,6 +97,23 @@ OLD_NAMES = {'nippon-gaishi-hall': '日本ガイシホール', 'saitama-super-ar
              'kobe-world-kinen-hall': '神戸ワールド記念ホール'}
 
 
+# 検索でよく使われる呼び名（Search Console の検索語から。旧名は OLD_NAMES）
+ALIASES = {'nippon-budokan': '武道館', 'yoyogi-national-gymnasium': '代々木第一体育館', 'musashino-forest-sport-plaza': '京王アリーナ',
+           'marine-messe-fukuoka': 'マリンメッセ', 'tokyo-garden-theater': 'ガーデンシアター', 'hokkai-kitaeru': 'きたえーる',
+           'k-arena-yokohama': 'Kアリーナ', 'lala-arena-tokyo-bay': 'ららアリーナ', 'mizuho-paypay-dome': 'PayPayドーム',
+           'kyocera-dome-osaka': '京セラドーム', 'glion-arena-kobe': 'ジーライオンアリーナ神戸', 'shizuoka-ecopa-arena': 'エコパ',
+           'xebio-arena-sendai': 'ゼビオアリーナ', 'ig-arena': '愛知国際アリーナ', 'anabuki-arena-kagawa': '香川県立アリーナ',
+           'toyota-arena-tokyo': 'トヨタアリーナ東京', 'vantelin-dome-nagoya': 'ナゴヤドーム', 'aichi-sky-expo': '愛知県国際展示場'}
+
+
+def station_notes(key):
+    """会場データ（公式で確かめた駅と出口・徒歩分）。{'笠寺駅': ['JR 笠寺駅から：徒歩約3分'], ...}"""
+    p = os.path.join(ROOT, 'scripts/venue_data', key + '.json')
+    if not os.path.exists(p):
+        return []
+    return [(x['name'], x.get('exit') or '') for x in J(f'scripts/venue_data/{key}.json').get('stations', []) if x.get('exit')]
+
+
 def build(key, venues, hotels, vnear):
     vh = hotels.get(key) or {}
     allh = vh.get('all') or []
@@ -108,7 +125,9 @@ def build(key, venues, hotels, vnear):
     v = venues[key]
     vname = v['name']
     old = OLD_NAMES.get(key)
+    alias = ALIASES.get(key)
     tname = f'{vname}（旧 {old}）' if old else vname   # 題名・説明には旧名も（旧名で探す人が多い）
+    also = '・'.join(x for x in (alias, old) if x)
     at = vh.get('at') or TODAY
     atl = f'{at[:4]}年{int(at[5:7])}月'
     n = len(allh)
@@ -134,13 +153,15 @@ def build(key, venues, hotels, vnear):
 
     st_txt = '・'.join(sname(s) for s in top_st[:3])
     hub_txt = '・'.join(sname(x['name']) for x in hubs)
+    # 題名の頭は「会場名 近くのホテル・周辺の宿」（検索語の形。2026-12-04 Search Console から）
+    rng = '1km以内' if far < 1000 else f'{dist(far).replace("約", "")}以内'
     if hubs:
-        title = f'{tname}の近くのホテル｜会場から近い宿{n}軒と{hub_txt}周辺の宿{nhub}軒（行き方つき）'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒＋{hub_txt}周辺{nhub}軒｜会場への行き方つき'
     elif st_txt:
-        title = f'{tname}の近くのホテル｜会場から近い宿{n}軒を最寄り駅ごとに（{st_txt}）'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒｜会場から{rng}・最寄り駅ごと（{st_txt}）'
     else:
-        title = f'{tname}の近くのホテル｜会場から近い宿{n}軒（最寄り駅・アクセスつき）'
-    desc = (f'{tname}でライブがある日に泊まる宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒｜会場から{rng}（最寄り駅・アクセスつき）'
+    desc = (f'{tname}{"（" + alias + "）" if alias else ""}の近くのホテル・周辺の宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
             f'（いちばん遠い宿で{dist(far)}・直線距離）を、最寄り駅ごとに、宿が案内しているアクセスと一緒にまとめました'
             + (f'。会場のまわりの宿が少ないので、{hub_txt}の近くの宿{nhub}軒と、そこから会場への行き方も載せています' if hubs else '')
             + f'（{atl}時点）。')
@@ -178,14 +199,24 @@ def build(key, venues, hotels, vnear):
     b = [f'<p>{esc(vname)}でライブがある日に、終演後の移動を少なくしたい人へ。楽天トラベルに載っている宿のうち、'
          f'会場から近い順に{n}軒を、最寄り駅ごとにまとめました。それぞれの宿が案内しているアクセス（駅から徒歩何分か）も載せています。'
          f'宿の名前を押すと、楽天トラベルの宿のページが開きます。</p>']
+    top5 = allh[:5]
+    b.append(f'<div class="vhotels vhotels--top5">\n  <h2 class="vhotels__h" id="near">{esc(vname)}からいちばん近い宿{len(top5)}軒<span>会場からの直線距離</span><small class="stay-in__pr">PR</small></h2>\n  <ul>')
+    b += [row(h) for h in top5]
+    b.append('  </ul>\n</div>')
+    if also:
+        b.append(f'<p class="note">{esc(vname)}は「{esc(also)}」とも呼ばれます。</p>')
     if len(sections) > 1 or hubs:
         b.append('<nav class="live-jump" aria-label="最寄り駅で選ぶ">' + ''.join(
             f'<a class="chip chip--area" href="#st{i + 1}">{esc(sname(s)) if s else "そのほか"}<span class="cnt">{len(hs)}</span></a>'
             for i, (s, _, hs) in enumerate(sections)) + ''.join(
             f'<a class="chip chip--area" href="#hub{i + 1}">{esc(sname(x["name"]))}周辺<span class="cnt">{len(x["hotels"])}</span></a>'
             for i, x in enumerate(hubs)) + '</nav>')
-    b.append('<h2 id="hotels">最寄り駅ごとの宿</h2>')
+    b.append(f'<h2 id="hotels">{esc(vname)}周辺のホテルを最寄り駅で選ぶ</h2>')
+    notes = station_notes(key)
     for i, (s, label, hs) in enumerate(sections):
+        nt = [f'{nm}から会場へ：{ex}' for nm, ex in notes if s and sname(s) in nm.replace(' ', '')]
+        if nt:
+            b.append(f'<p class="vhotels__st" id="st{i + 1}h">🚉 ' + '／'.join(esc(x) for x in nt) + f'（{esc(vname)}の公式の案内より）</p>')
         b.append(f'<div class="vhotels vhotels--full" id="st{i + 1}">\n  <h3 class="vhotels__h">{esc(label)}<span>{len(hs)}軒・会場から近い順</span><small class="stay-in__pr">PR</small></h3>\n  <ul>')
         b += [row(h) for h in hs]
         b.append('  </ul>\n</div>')
