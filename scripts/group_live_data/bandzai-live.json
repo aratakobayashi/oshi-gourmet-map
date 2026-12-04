@@ -1,0 +1,443 @@
+{
+ "slug": "bandzai-live",
+ "group": "bandzai",
+ "name": "B&ZAI",
+ "color": "#b45309",
+ "checked_at": "2026-12-04",
+ "title": "B&ZAI（バンザイ）ライブ・ツアーまとめ｜First Beat・ROCK'N'DOL・日本武道館・Summer Beatの会場・セトリと次の公演",
+ "description": "B&ZAI（バンザイ）のライブを、大手報道・会場の公式サイト・公式YouTubeで確かめた事実だけでまとめました。初の単独ライブ「First Beat」、初のホールツアー「ROCK'N'DOL」、デビュー前のグループでは約31年ぶりの日本武道館公演、夏の「Summer Beat」の会場と日程、全曲のセットリスト3公演、8人のバンドとアクロバットの見どころ、メンバーカラーとコール、公式のライブ映像、次の公演まで。",
+ "answer": "<p><b>B&amp;ZAI（バンザイ）の次の単独ライブは、2026年12月4日時点で発表されていません。</b>これまでの単独ライブは、初の単独ライブ「First Beat」（2025年6月・ぴあアリーナMM・約3万人）、初のホールツアー「ROCK'N'DOL」（2026年2月〜4月・全国10か所29公演）とその日本武道館公演（2026年5月）、夏の「Summer Beat」（2026年7月〜8月・Kanadevia Hall・17公演）です（<a href=\"https://mdpr.jp/music/detail/4595806\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://mdpr.jp/music/detail/4737605\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://realsound.jp/2026/08/post-2478261.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。</p><p class=\"note\">メンバーとメンバーカラー・担当楽器は<a href=\"/guide/bandzai-profile/\">B&amp;ZAI（バンザイ）メンバー8人のメンバーカラー・読み方・担当楽器</a>へ。</p>",
+ "intro": "B&amp;ZAI（バンザイ）のライブに行きたい人のためのページです。これまでのライブの会場・日程・セットリスト、8人のバンドとアクロバットの見どころ、ペンライトの色とコール、公式のライブ映像を、大手報道・会場の公式サイト・公式YouTubeで確かめた事実だけでまとめました。次の公演が発表されたら、このページに日程と会場ごとの参戦ガイドを足します。",
+ "next_text": "2026年12月4日時点で、B&amp;ZAI単独の次のライブは発表されていません。12月31日には、カウントダウンコンサートの前に配信される「COUNTDOWN ジュニアLIVE」に出演します（<a href=\"https://mdpr.jp/music/detail/4885263\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。単独の公演が発表されたら、下に参戦ガイドが出ます。",
+ "nums": [
+  [
+   "約3",
+   "万人",
+   "初の単独ライブ「First Beat」（ぴあアリーナMM・3公演）の動員"
+  ],
+  [
+   "29",
+   "公演",
+   "初のホールツアー「ROCK'N'DOL」（全国10か所）"
+  ],
+  [
+   "約31",
+   "年ぶり",
+   "デビュー前のグループの日本武道館単独公演（モデルプレス）"
+  ],
+  [
+   "17",
+   "公演",
+   "夏の単独ライブ「Summer Beat」（Kanadevia Hall・10日間）"
+  ]
+ ],
+ "tours": [
+  {
+   "name": "B&ZAI LIVE 2025 First Beat（初の単独ライブ）",
+   "text": "結成から約4か月で行った初の単独ライブ。2日間3公演で約3万人が集まりました。ライブ中のMCで、今野大輝さんがリーダーに選ばれています",
+   "src": [
+    "モデルプレス",
+    "https://mdpr.jp/music/detail/4595806"
+   ],
+   "stops": [
+    {
+     "city": "神奈川",
+     "venue": "ぴあアリーナMM",
+     "venue_key": "pia-arena-mm",
+     "dates": "2025年6月25日・26日（3公演）"
+    }
+   ],
+   "note": "人数は<a href=\"https://mdpr.jp/music/detail/4595806\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://www.thefirsttimes.jp/news/0000642422/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>、公演の日は<a href=\"https://realsound.jp/2025/06/post-2071281.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>より。"
+  },
+  {
+   "name": "B&ZAI LIVE TOUR 2026 -ROCK'N'DOL-（全国10か所29公演）",
+   "text": "初の全国ホールツアー。2月6日の北海道から4月25日まで、全国10か所29公演で約8万3200人の動員が予定され、全公演が完売しました。東京ガーデンシアター公演のアンコールで、日本武道館公演がサプライズ発表されました",
+   "src": [
+    "モデルプレス",
+    "https://mdpr.jp/music/detail/4737605"
+   ],
+   "stops": [
+    {
+     "city": "北海道",
+     "venue": "—",
+     "dates": "2月6日から"
+    },
+    {
+     "city": "東京",
+     "venue": "東京ガーデンシアター",
+     "venue_key": "tokyo-garden-theater",
+     "dates": "2月26日・27日（3公演）"
+    },
+    {
+     "city": "大阪",
+     "venue": "オリックス劇場",
+     "dates": "—"
+    },
+    {
+     "city": "ほか7か所",
+     "venue": "—",
+     "dates": "4月25日まで"
+    }
+   ],
+   "note": "会場名と日程は、会場の公式サイトと大手報道で確かめられた分だけ載せています（「—」は確かめられなかったもの）。東京は<a href=\"https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/4425/\" target=\"_blank\" rel=\"noopener\">東京ガーデンシアターの公式サイト</a>（26日 開場17:00・開演18:00、27日 13:00・17:30開演）、全公演完売は<a href=\"https://www.daily.co.jp/gossip/2026/02/28/0020069875.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>、北海道の初日は<a href=\"https://realsound.jp/2026/03/post-2322639.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>より。"
+  },
+  {
+   "name": "B&ZAI LIVE TOUR 2026 -ROCK'N'DOL- in 日本武道館",
+   "text": "ホールツアーの追加公演として、日本武道館で単独公演。デビュー前のグループの日本武道館単独公演は約31年ぶりです。SUPER EIGHTの大倉忠義さんが実現と演出に関わり、5月8日の公演を見に来ました",
+   "src": [
+    "モデルプレス",
+    "https://mdpr.jp/music/detail/4778469"
+   ],
+   "stops": [
+    {
+     "city": "東京",
+     "venue": "日本武道館",
+     "venue_key": "nippon-budokan",
+     "dates": "2026年5月8日・9日（3公演）"
+    }
+   ],
+   "note": "日程と時刻（8日18:00、9日12:00・17:00開演）は<a href=\"https://mdpr.jp/music/detail/4738239\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>、大倉忠義さんのことは<a href=\"https://mdpr.jp/music/detail/4778382\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>より。"
+  },
+  {
+   "name": "B&ZAI LIVE 2026 Summer Beat（10日間17公演）",
+   "text": "大倉忠義さんからの直接のオファーで決まった夏の単独ライブ。東京・Kanadevia Hallで10日間17公演を行いました",
+   "src": [
+    "Real Sound",
+    "https://realsound.jp/2026/08/post-2478261.html"
+   ],
+   "stops": [
+    {
+     "city": "東京",
+     "venue": "Kanadevia Hall",
+     "dates": "2026年7月25日〜8月4日（17公演）"
+    }
+   ],
+   "note": "日程と開演時刻は<a href=\"https://mdpr.jp/music/detail/4778490\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>より。"
+  }
+ ],
+ "other_lives": [
+  [
+   "SUMMER SONIC 2025（初出演）",
+   "2025年8月17日、SUMMER SONIC 2025 東京のPACIFIC STAGEに初出演",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000665650/"
+  ],
+  [
+   "ばんざいとなつやすみ（2025年8月）",
+   "EX THEATER ROPPONGIで9公演・1万6200人。歌とトークとゲームのイベントで、「なつ♡あい」をはじめて全編で披露しました",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4619700"
+  ]
+ ],
+ "highlights_lead": "大手報道のライブレポートに書かれた見どころです。歌とダンスに加えて、8人が楽器を弾くバンドと、アクロバットがあるのがB&amp;ZAIのライブです。",
+ "highlights": [
+  {
+   "title": "8人のバンド",
+   "items": [
+    [
+     "担当楽器",
+     "橋本涼さん（ボーカル・ギター）、矢花黎さん（ベース・バンドマスター）、今野大輝さん（ギター・ボーカル）、菅田琳寧さん（ギター・サックス）、本髙克樹さん（キーボード）、鈴木悠仁さん（ボーカル・ギター）、川﨑星輝さん（ドラム）、稲葉通陽さん（バイオリン・トランペット）",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4778469"
+    ]
+   ]
+  },
+  {
+   "title": "「First Beat」（2025年）",
+   "items": [
+    [
+     "ダンスからバンドへ",
+     "Snow Manの「Cry out」は途中でダンスからバンド演奏に切り替わり、菅田琳寧さん・川﨑星輝さん・稲葉通陽さんがバク転",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4595806"
+    ],
+    [
+     "トロッコとローラースケート",
+     "夏の曲のメドレーではトロッコで会場を回り、「ディア ハイヒール」では橋本涼さんがローラースケート",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4595806"
+    ]
+   ]
+  },
+  {
+   "title": "日本武道館公演（2026年）",
+   "items": [
+    [
+     "宙を舞うアクロバット",
+     "「KISS'N'DOL」で、川﨑星輝さんが菅田琳寧さん・稲葉通陽さんに持ち上げられて空中で回転",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4778469"
+    ],
+    [
+     "三味線とベース投げ",
+     "「ツキヨミ」で矢花黎さんが三味線を弾き、「象」ではベースを投げて受け取り、曲が終わったあとも約40秒バンドが演奏を続けました",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4778469"
+    ]
+   ]
+  },
+  {
+   "title": "「Summer Beat」（2026年）",
+   "items": [
+    [
+     "大きなブランコで登場",
+     "8人が大きなブランコに乗って登場。川﨑星輝さん・菅田琳寧さんの布を使ったフライングも",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4820908"
+    ],
+    [
+     "ジュニアの歴史をたどる",
+     "ジュニアのマンションのセットを再現し、舞台『DREAM BOYS』『SUMMARY』の曲などでジュニアの歴史をたどるコーナーがありました",
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4820908"
+    ]
+   ]
+  }
+ ],
+ "enjoy": {
+  "text": "ライブでは、推しのメンバーカラーにペンライトを光らせます。メンバーカラーは、2025年4月に決まった次の8色で、前のグループでの色を引き継いでいます（<a href=\"https://mdpr.jp/news/detail/4536223\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "colors": [
+   [
+    "青（橋本涼）",
+    "#2563eb"
+   ],
+   [
+    "白（矢花黎）",
+    "#ffffff"
+   ],
+   [
+    "ピンク（今野大輝）",
+    "#ec4899"
+   ],
+   [
+    "赤（菅田琳寧）",
+    "#dc2626"
+   ],
+   [
+    "緑（本髙克樹）",
+    "#16a34a"
+   ],
+   [
+    "オレンジ（鈴木悠仁）",
+    "#f97316"
+   ],
+   [
+    "水色（川﨑星輝）",
+    "#38bdf8"
+   ],
+   [
+    "ハニーイエロー（稲葉通陽）",
+    "#f5c542"
+   ]
+  ],
+  "colors_note": "色の見本はイメージです。ファンの呼び名は「BaetZ」です（<a href=\"https://mdpr.jp/music/detail/4778382\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "tips": [
+   [
+    "アンコールは「B&ZAI！B&ZAI！」",
+    "アンコールを呼ぶ声は「B&amp;ZAI！B&amp;ZAI！」（<a href=\"https://mdpr.jp/music/detail/4820908\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+   ],
+   [
+    "「なつ♡あい」はコールの曲",
+    "グループ名を呼ぶコールがある曲です（<a href=\"https://realsound.jp/2026/06/post-2413856.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+   ],
+   [
+    "最後はみんなで「B&ZAI！」",
+    "最後のあいさつでは、拍手のあと、手を挙げてみんなで「B&amp;ZAI！」と叫びました（<a href=\"https://mdpr.jp/music/detail/4595806\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+   ]
+  ],
+  "note": "撮影・うちわの大きさ・声出しなどの決まりは、大手報道には載っていません。公演ごとの公式の注意事項で確かめてください。"
+ },
+ "setlists": [
+  {
+   "title": "First Beat 2025年6月26日 昼公演（ぴあアリーナMM）",
+   "parts": [
+    [
+     "本編",
+     "SHAKE（SMAP）／FIRE BEAT（Kis-My-Ft2）／NOROSHI（SUPER EIGHT）／truth（嵐）／LOVE, HOLIDAY.（TOKIO）／Boom-Pow-Wow!（SixTONES）／YSSB（WEST.）／SIX SENSES（KAT-TUN）／ディア ハイヒール（中島健人）／KISS KISS KISS（KAT-TUN）／マスカラ（SixTONES）／Entertainment（Hey! Say! JUMP）／Cry out（Snow Man）／BML［新曲］／なにもの（King & Prince）／僕が僕のすべて（嵐）／夏メドレー（BANG! BANG! バカンス!・罪と夏・渚のお姉サマー・ハダシの未来・Ho! サマー・T.W.L・Summer上々!!・サマー・ステーション・恋のABO）／ムラサキ（赤西仁）／You're Liar♡（藤ヶ谷太輔）／ファタール（GEMN）／BAND inst／Something from Nothing（SixTONES）／Sometimes（TOKIO）／象（SUPER EIGHT）／First Beat［新曲］"
+    ],
+    [
+     "アンコール",
+     "さぁ生きまくれ! wonderful life!（A.B.C-Z）／明日へのYELL（Hey! Say! JUMP）"
+    ]
+   ],
+   "src": [
+    "モデルプレス（セットリスト）",
+    "https://mdpr.jp/music/detail/4595806"
+   ]
+  },
+  {
+   "title": "ROCK'N'DOL in 日本武道館 2026年5月9日 昼公演",
+   "parts": [
+    [
+     "本編",
+     "なつ♡あい／SHAKE（SMAP）／パリピポアンセム（WEST.）／weeeek（NEWS）／Ready for B&ZAI／Masquerade（Hey! Say! JUMP）／YOU（KAT-TUN）／KISS'N'DOL／CANDY MY LOVE（CANDY EIGHT）・シンデレラガール（King & Prince）／Puppy Boo（Hey! Say! JUMP）／恋のABO（NEWS）／T.W.L（SUPER EIGHT）／Ain't No Dream Over／なにもの（King & Prince）／さぁ生きまくれ！wonderful life！（A.B.C-Z）／T.A.B.O.O（櫻井翔）／ツキヨミ（King & Prince）／狼青年（Hey! Say! JUMP）／Triangle（SMAP）／アンセム（SixTONES）／First Beat／LOVE YOU ONLY（TOKIO）／無責任ヒーロー（SUPER EIGHT）／Love so sweet（嵐）／BLACK FIRE（NEWS）／象（SUPER EIGHT）／Braver"
+    ],
+    [
+     "アンコール",
+     "なつ♡あい／JUMBO（TOKIO）／衝動 Never end"
+    ]
+   ],
+   "src": [
+    "モデルプレス（セットリスト）",
+    "https://mdpr.jp/music/detail/4778469"
+   ]
+  },
+  {
+   "title": "Summer Beat 2026年7月28日 昼公演（Kanadevia Hall）",
+   "parts": [
+    [
+     "本編",
+     "Ain't No Dream Over／Summer上々!!（A.B.C-Z）・キ・ス・ウ・マ・イ 〜KISS YOUR MIND〜（Kis-My-Ft2）／Ready for B&ZAI／三銃士（NEWS）／Bonnie Butterfly（KinKi Kids）／まいったネ 今夜（少年隊）／つなぐ（嵐）／Put On a Happy Face／Next Dream（舞台「DREAM BOYS」より）／SUMMARY（舞台「SUMMARY」より）・勇気100%（光GENJI）／サマー・ステーション（King & Prince）／Summer Paradise（ジュニア）／SUMMER TIME（NEWS）／なつ♡あい／夏のハイドレンジア（timelesz）／KISS'N'DOL／Crazy Moon〜キミ・ハ・ムテキ〜（嵐）／EMPIRE（Snow Man）／First Beat／BLACK FIRE（NEWS）／Oh Yeah!（嵐）／衝動Never end"
+    ],
+    [
+     "アンコール",
+     "ノーマター・マター（KAT-TUN）／Braver"
+    ]
+   ],
+   "src": [
+    "モデルプレス（セットリスト）",
+    "https://mdpr.jp/music/detail/4820908"
+   ]
+  }
+ ],
+ "songs": {
+  "heading": "ライブで歌われるオリジナル曲",
+  "text": "B&amp;ZAIのオリジナル曲です。「First Beat」は初の単独ライブで初披露した最初のオリジナル曲、「衝動 Never end」は8人全員が楽器を弾く曲です（<a href=\"https://mdpr.jp/music/detail/4737605\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "list": [
+   "First Beat",
+   "BML",
+   "なつ♡あい",
+   "Ready for B&ZAI",
+   "KISS'N'DOL",
+   "Ain't No Dream Over",
+   "衝動 Never end",
+   "Braver"
+  ],
+  "note": "「なつ♡あい」はマイナビ サマフェス ROPPONGI SUNNY BEATSのテーマ曲、「Braver」は日本武道館公演で初披露（<a href=\"https://mdpr.jp/music/detail/4778469\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。"
+ },
+ "videos_text": "ジュニアCHANNELの公式のライブ映像です。バンド演奏とアクロバットがよくわかります。",
+ "videos": [
+  [
+   "6ItK-vqYXAw",
+   "衝動Never end",
+   "LIVE TOUR 2026 -ROCK'N'DOL- in 日本武道館 より"
+  ],
+  [
+   "q_lNkzv0eA4",
+   "Braver",
+   "LIVE TOUR 2026 -ROCK'N'DOL- in 日本武道館 より"
+  ],
+  [
+   "bMM9d5h2ne8",
+   "KISS'N'DOL",
+   "LIVE TOUR 2026 -ROCK'N'DOL- より"
+  ],
+  [
+   "BFqDnAx_xMg",
+   "First Beat",
+   "B&ZAI LIVE 2025 First Beat より"
+  ],
+  [
+   "a1CVYNPyH7k",
+   "象（SUPER EIGHT）",
+   "LIVE 2025 First Beat より"
+  ],
+  [
+   "Nz_oGX_Cn5c",
+   "なつ♡あい",
+   "PIA MUSIC COMPLEX 2025 -ぴあフェス- より"
+  ],
+  [
+   "qay6r3hHOFo",
+   "EMPIRE（Snow Man）",
+   "LIVE 2026 Summer Beat より"
+  ]
+ ],
+ "profile_url": "/guide/bandzai-profile/",
+ "sources": [
+  [
+   "モデルプレス（メンバーカラー・First Beat の発表）",
+   "https://mdpr.jp/news/detail/4536223"
+  ],
+  [
+   "モデルプレス（First Beat セットリスト・レポート）",
+   "https://mdpr.jp/music/detail/4595806"
+  ],
+  [
+   "Real Sound（First Beat レポート）",
+   "https://realsound.jp/2025/06/post-2071281.html"
+  ],
+  [
+   "THE FIRST TIMES（First Beat）",
+   "https://www.thefirsttimes.jp/news/0000642422/"
+  ],
+  [
+   "モデルプレス（ROCK'N'DOL 東京ガーデンシアター公演）",
+   "https://mdpr.jp/music/detail/4737605"
+  ],
+  [
+   "Real Sound（ROCK'N'DOL レポート）",
+   "https://realsound.jp/2026/03/post-2322639.html"
+  ],
+  [
+   "デイリースポーツ（ROCK'N'DOL 全公演完売）",
+   "https://www.daily.co.jp/gossip/2026/02/28/0020069875.shtml"
+  ],
+  [
+   "東京ガーデンシアター 公式サイト（ROCK'N'DOL）",
+   "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/4425/"
+  ],
+  [
+   "モデルプレス（日本武道館公演の発表）",
+   "https://mdpr.jp/music/detail/4738239"
+  ],
+  [
+   "モデルプレス（日本武道館公演 セットリスト・レポート）",
+   "https://mdpr.jp/music/detail/4778469"
+  ],
+  [
+   "モデルプレス（日本武道館公演 大倉忠義）",
+   "https://mdpr.jp/music/detail/4778382"
+  ],
+  [
+   "モデルプレス（Summer Beat の日程）",
+   "https://mdpr.jp/music/detail/4778490"
+  ],
+  [
+   "モデルプレス（Summer Beat セットリスト・レポート）",
+   "https://mdpr.jp/music/detail/4820908"
+  ],
+  [
+   "Real Sound（Summer Beat）",
+   "https://realsound.jp/2026/08/post-2478261.html"
+  ]
+ ],
+ "summary": [
+  "次の単独ライブは2026年12月4日時点で未発表。12月31日の「COUNTDOWN ジュニアLIVE」に出演",
+  "これまでの単独ライブは「First Beat」（2025年・ぴあアリーナMM・約3万人）、ホールツアー「ROCK'N'DOL」（2026年・全国10か所29公演）、日本武道館公演（2026年5月・デビュー前のグループで約31年ぶり）、「Summer Beat」（2026年・Kanadevia Hall・17公演）",
+  "全曲のセットリスト3公演（モデルプレス）と、8人のバンド・アクロバット・三味線などの見どころ",
+  "メンバーカラーは8色。アンコールは「B&ZAI！B&ZAI！」"
+ ],
+ "faq": [
+  [
+   "B&ZAI（バンザイ）の次のライブはいつですか？",
+   "2026年12月4日時点で、B&ZAI単独の次のライブは発表されていません。"
+  ],
+  [
+   "B&ZAIのこれまでのライブは？",
+   "初の単独ライブ「First Beat」（2025年6月・ぴあアリーナMM）、初のホールツアー「ROCK'N'DOL」（2026年2月〜4月・全国10か所29公演）と日本武道館公演（2026年5月）、「Summer Beat」（2026年7月〜8月・Kanadevia Hall）です（モデルプレス・Real Sound）。"
+  ],
+  [
+   "B&ZAIのライブのセトリは？",
+   "「First Beat」（2025年6月26日）、日本武道館公演（2026年5月9日）、「Summer Beat」（2026年7月28日）の全曲がモデルプレスに載っています。このページの「セットリスト」にまとめています（ネタバレ注意）。"
+  ],
+  [
+   "B&ZAIのペンライトの色は？",
+   "メンバーカラーは、橋本涼＝青、矢花黎＝白、今野大輝＝ピンク、菅田琳寧＝赤、本髙克樹＝緑、鈴木悠仁＝オレンジ、川﨑星輝＝水色、稲葉通陽＝ハニーイエローです（モデルプレス）。"
+  ],
+  [
+   "B&ZAIの日本武道館公演はすごいことなのですか？",
+   "デビュー前のグループの日本武道館単独公演は約31年ぶりと報じられました（モデルプレス）。"
+  ]
+ ]
+}
