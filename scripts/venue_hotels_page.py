@@ -92,14 +92,23 @@ body{{margin:0}}
 </div></body></html>'''
 
 
+OLD_NAMES = {'nippon-gaishi-hall': '日本ガイシホール', 'saitama-super-arena': 'さいたまスーパーアリーナ',
+             'musashino-forest-sport-plaza': '武蔵野の森総合スポーツプラザ', 'sapporo-dome': '札幌ドーム',
+             'kobe-world-kinen-hall': '神戸ワールド記念ホール'}
+
+
 def build(key, venues, hotels, vnear):
     vh = hotels.get(key) or {}
     allh = vh.get('all') or []
-    if len(allh) < MIN_HOTELS:
+    hubs = vh.get('hubs') or []
+    nhub = sum(len(x['hotels']) for x in hubs)
+    if len(allh) + nhub < MIN_HOTELS or not allh:
         print(key, f'宿が{len(allh)}軒なので作らない')
         return None
     v = venues[key]
     vname = v['name']
+    old = OLD_NAMES.get(key)
+    tname = f'{vname}（旧 {old}）' if old else vname   # 題名・説明には旧名も（旧名で探す人が多い）
     at = vh.get('at') or TODAY
     atl = f'{at[:4]}年{int(at[5:7])}月'
     n = len(allh)
@@ -118,27 +127,39 @@ def build(key, venues, hotels, vnear):
     if rest:
         sections.append(('', 'そのほかの駅が最寄りの宿' if big else '会場から近い宿', rest))
     top_st = sorted(big, key=lambda s: -len(groups[s]))
-    near1, near2 = allh[0], allh[1]
+    near1, near2 = allh[0], (allh[1] if len(allh) > 1 else None)
     has_guide = os.path.exists(os.path.join(ROOT, '_guides', f'{key}.html'))
     vn = vnear.get(key) or {}
     hk, hj = vn.get('hk') or vname, vn.get('hj') or ''
 
     st_txt = '・'.join(sname(s) for s in top_st[:3])
-    title = (f'{vname}の近くのホテル｜会場から近い宿{n}軒を最寄り駅ごとに（{st_txt}）' if st_txt
-             else f'{vname}の近くのホテル｜会場から近い宿{n}軒（最寄り駅・アクセスつき）')
-    desc = (f'{vname}でライブがある日に泊まる宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
-            f'（いちばん遠い宿で{dist(far)}・直線距離）を、最寄り駅ごとに、宿が案内しているアクセスと一緒にまとめました（{atl}時点）。')
-    summary = [f'{vname}からいちばん近いのは{near1["n"]}（{dist(near1["m"])}）、次が{near2["n"]}（{dist(near2["m"])}）。距離は会場からの直線距離',
+    hub_txt = '・'.join(sname(x['name']) for x in hubs)
+    if hubs:
+        title = f'{tname}の近くのホテル｜会場から近い宿{n}軒と{hub_txt}周辺の宿{nhub}軒（行き方つき）'
+    elif st_txt:
+        title = f'{tname}の近くのホテル｜会場から近い宿{n}軒を最寄り駅ごとに（{st_txt}）'
+    else:
+        title = f'{tname}の近くのホテル｜会場から近い宿{n}軒（最寄り駅・アクセスつき）'
+    desc = (f'{tname}でライブがある日に泊まる宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
+            f'（いちばん遠い宿で{dist(far)}・直線距離）を、最寄り駅ごとに、宿が案内しているアクセスと一緒にまとめました'
+            + (f'。会場のまわりの宿が少ないので、{hub_txt}の近くの宿{nhub}軒と、そこから会場への行き方も載せています' if hubs else '')
+            + f'（{atl}時点）。')
+    summary = [f'{vname}からいちばん近いのは{near1["n"]}（{dist(near1["m"])}）' + (f'、次が{near2["n"]}（{dist(near2["m"])}）' if near2 else '') + '。距離は会場からの直線距離',
                f'この記事では、楽天トラベルに載っている宿を会場から近い順に{n}軒（いちばん遠い宿で{dist(far)}）、最寄り駅ごとに載せています（{atl}時点）']
+    for x in hubs:
+        summary.append(f'会場のまわりの宿は多くありません。{sname(x["name"])}の近くの宿も{len(x["hotels"])}軒載せています（{x["access"]}）')
     if top_st:
         summary.append('最寄り駅で多いのは ' + '、'.join(f'{sname(s)}（{len(groups[s])}軒）' for s in top_st[:3]))
     summary.append('料金・空室は日によって変わるので、楽天トラベルの宿のページで確かめてください')
 
     faq = [{'q': f'{vname}からいちばん近い宿はどこですか？',
-            'a': f'楽天トラベルに載っている宿では、{near1["n"]}（会場から{dist(near1["m"])}・直線距離）です。次が{near2["n"]}（{dist(near2["m"])}）です（{atl}時点）。'}]
+            'a': f'楽天トラベルに載っている宿では、{near1["n"]}（会場から{dist(near1["m"])}・直線距離）です。' + (f'次が{near2["n"]}（{dist(near2["m"])}）です' if near2 else '会場から3km以内の宿はこの1軒です') + f'（{atl}時点）。'}]
     if top_st:
         faq.append({'q': f'{vname}の近くの宿は、どの駅の近くに多いですか？',
                     'a': f'この記事に載せた{n}軒では、最寄り駅が' + '、'.join(f'{sname(s)}の宿が{len(groups[s])}軒' for s in top_st[:3]) + f'です（{atl}時点・楽天トラベルの情報）。'})
+    for x in hubs:
+        faq.append({'q': f'{vname}の近くに宿が少ないときは、どこに泊まればいいですか？',
+                    'a': f'{sname(x["name"])}の近くに泊まる方法があります。{sname(x["name"])}からは{x["access"]}です（{vname}の公式サイトの案内より）。この記事に{sname(x["name"])}から1km以内の宿を{len(x["hotels"])}軒載せています（{atl}時点・楽天トラベルの情報）。'})
     faq.append({'q': '宿の料金や空室はこの記事でわかりますか？',
                 'a': '料金・空室は日によって変わるので載せていません。宿の名前を押すと楽天トラベルの宿のページが開くので、そこで泊まる日の料金と空室を確かめてください。'})
     if has_guide:
@@ -157,16 +178,27 @@ def build(key, venues, hotels, vnear):
     b = [f'<p>{esc(vname)}でライブがある日に、終演後の移動を少なくしたい人へ。楽天トラベルに載っている宿のうち、'
          f'会場から近い順に{n}軒を、最寄り駅ごとにまとめました。それぞれの宿が案内しているアクセス（駅から徒歩何分か）も載せています。'
          f'宿の名前を押すと、楽天トラベルの宿のページが開きます。</p>']
-    if len(sections) > 1:
+    if len(sections) > 1 or hubs:
         b.append('<nav class="live-jump" aria-label="最寄り駅で選ぶ">' + ''.join(
             f'<a class="chip chip--area" href="#st{i + 1}">{esc(sname(s)) if s else "そのほか"}<span class="cnt">{len(hs)}</span></a>'
-            for i, (s, _, hs) in enumerate(sections)) + '</nav>')
+            for i, (s, _, hs) in enumerate(sections)) + ''.join(
+            f'<a class="chip chip--area" href="#hub{i + 1}">{esc(sname(x["name"]))}周辺<span class="cnt">{len(x["hotels"])}</span></a>'
+            for i, x in enumerate(hubs)) + '</nav>')
     b.append('<h2 id="hotels">最寄り駅ごとの宿</h2>')
     for i, (s, label, hs) in enumerate(sections):
         b.append(f'<div class="vhotels vhotels--full" id="st{i + 1}">\n  <h3 class="vhotels__h">{esc(label)}<span>{len(hs)}軒・会場から近い順</span><small class="stay-in__pr">PR</small></h3>\n  <ul>')
         b += [row(h) for h in hs]
         b.append('  </ul>\n</div>')
-    b.append(f'<p class="note vhotels__credit">宿の情報は{atl}時点の楽天トラベルの情報です。距離は{esc(vname)}からの直線距離で、歩く距離とは違います。'
+    for i, x in enumerate(hubs):
+        hn = sname(x['name'])
+        b.append(f'<h2 id="hub{i + 1}">{esc(hn)}の近くに泊まる</h2>')
+        b.append(f'<p>{esc(vname)}のまわりは宿が多くないので、{esc(hn)}の近くに泊まって電車やバスで行く方法もあります。'
+                 f'<strong>{esc(hn)}からは{esc(x["access"])}</strong>です（{esc(vname)}の公式サイトの案内より。くわしくは'
+                 + (f'<a href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a>' if has_guide else '会場の公式サイト') + '）。</p>')
+        b.append(f'<div class="vhotels vhotels--full">\n  <h3 class="vhotels__h">{esc(hn)}から1km以内の宿<span>{len(x["hotels"])}軒・駅から近い順</span><small class="stay-in__pr">PR</small></h3>\n  <ul>')
+        b += [row(h).replace('<small>' + dist(h['m']), '<small>駅から' + dist(h['m'])) for h in x['hotels']]
+        b.append('  </ul>\n</div>')
+    b.append(f'<p class="note vhotels__credit">宿の情報は{atl}時点の楽天トラベルの情報です。距離は{esc(vname)}（大きな駅の近くの宿は駅）からの直線距離で、歩く距離とは違います。'
              '最寄り駅とアクセスは各宿の案内です。料金・空室は楽天トラベルで確かめてください。'
              '<a href="https://developers.rakuten.com/" target="_blank">Supported by Rakuten Developers</a></p>')
 

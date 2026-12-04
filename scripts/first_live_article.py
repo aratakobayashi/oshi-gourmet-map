@@ -208,10 +208,9 @@ def build(gid):
         hk, hj = vn.get('hk') or vname, vn.get('hj') or ''
         live = ('{% for p in site.posts %}{% if p.article_type == \'live\' and p.group == \'' + d['group'] + '\' and p.venue_key == \'' + key +
                 '\' %}<a class="btn" href="{{ p.url }}">' + esc(name) + ' ' + esc(vname) + '公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}')
-        hotels = (f'<a class="btn" href="/guide/{key}/hotels/">{esc(vname)}の近くのホテル（最寄り駅ごと）</a>'
-                  if os.path.exists(os.path.join(ROOT, '_guides', f'{key}-hotels.html')) else '')
         b.append(f'<div class="fl-venue" id="stay-{key}">\n  <p class="fl-venue__h"><b>{esc(vname)}</b><span>{jdate(sh["dates"])}</span></p>\n'
-                 f'  <div class="btn-row">{live}{hotels}<a class="btn" href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a></div>\n'
+                 f'  {{% include hotels-link.html key="{key}" %}}\n'
+                 f'  <div class="btn-row">{live}<a class="btn" href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a></div>\n'
                  '  <div class="stay-in">\n    <p class="stay-in__h"><span aria-hidden="true">🛏</span> ' + esc(hk) + '周辺に泊まる<small class="stay-in__pr">PR</small></p>\n    <div class="btn-row">\n'
                  + (f'      {{% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={hj}" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}}\n' if hj else '')
                  + f'      {{% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query={urllib.parse.quote(hk)}" label="楽天トラベルで探す" class="btn" service="rakuten" %}}\n'

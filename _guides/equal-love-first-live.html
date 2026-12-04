@@ -2,7 +2,7 @@
 title: =LOVE（イコラブ）ライブ初参戦ガイド｜ペンライトの色・コール・定番曲・入場と本人確認・グッズ・ドーム公演
 description: =LOVE（イコールラブ）のライブにはじめて行く人のために、公式の案内で確かめたことをまとめました。東京ドーム公演（2027年1月19日・20日）とバンテリンドーム ナゴヤ公演（2月24日・25日）の日程、顔写真付き電子チケットと本人確認書類、席の種類、ペンライトの決まり、撮影、コールと予習の動画、大手報道のセットリストから見た定番曲、グッズの買い方、会場の近くの宿まで。
 date: '2026-11-07'
-last_modified_at: '2026-12-03'
+last_modified_at: '2026-12-04'
 guide_category: firstlive
 group: equal_love
 thumbnail: /assets/img/guide/equal-love-first-live.webp
@@ -247,7 +247,8 @@ faq:
 
 <div class="fl-venue" id="stay-tokyo-dome">
   <p class="fl-venue__h"><b>東京ドーム</b><span>2027年1月19日（火）・20日（水）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' %}<a class="btn" href="{{ p.url }}">=LOVE 東京ドーム公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/tokyo-dome/hotels/">東京ドームの近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="tokyo-dome" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' %}<a class="btn" href="{{ p.url }}">=LOVE 東京ドーム公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> 東京ドーム周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -259,7 +260,8 @@ faq:
 
 <div class="fl-venue" id="stay-vantelin-dome-nagoya">
   <p class="fl-venue__h"><b>バンテリンドーム ナゴヤ</b><span>2027年2月24日（水）・25日（木）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' %}<a class="btn" href="{{ p.url }}">=LOVE バンテリンドーム ナゴヤ公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/vantelin-dome-nagoya/hotels/">バンテリンドーム ナゴヤの近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="vantelin-dome-nagoya" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' %}<a class="btn" href="{{ p.url }}">=LOVE バンテリンドーム ナゴヤ公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> バンテリンドーム ナゴヤ周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">

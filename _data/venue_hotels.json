@@ -103,7 +103,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "名古屋",
+    "access": "名鉄名古屋駅からミュースカイ（特別車両）で中部国際空港駅まで最速28分。乗車券のほかに特別車両券が必要",
+    "hotels": [
+     {
+      "n": "名古屋マリオットアソシアホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D12543",
+      "m": 140,
+      "st": "名古屋",
+      "ac": "新幹線到着⇒名古屋駅直結★フロント15階 または、中部国際空港⇒名鉄特急約30分⇒名古屋駅直結★フロント15階",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/12543.jpg"
+     },
+     {
+      "n": "名古屋ＪＲゲートタワーホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158556",
+      "m": 160,
+      "st": "名古屋",
+      "ac": "★ＪＲ名古屋駅直結★新幹線到着⇒駅コンコース⇒エレベーターでフロント15階■□■セントレア⇒名鉄特急で約30分⇒名古屋駅",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/158556.jpg"
+     },
+     {
+      "n": "三交イン名古屋新幹線口ＡＮＮＥＸ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164885",
+      "m": 190,
+      "st": "名古屋",
+      "ac": "JR名古屋駅太閤通口 大型ビジョン左！徒歩1分 エスカ地下出口(E4)出てすぐ！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/164885.jpg"
+     },
+     {
+      "n": "三交イン名古屋新幹線口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10658",
+      "m": 190,
+      "st": "名古屋",
+      "ac": "JR名古屋駅新幹線口（太閤通口）より徒歩1分・名古屋駅地下街エスカＥ4番出口すぐ",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/10658.jpg"
+     },
+     {
+      "n": "名古屋フラワーホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D3095",
+      "m": 210,
+      "st": "名古屋",
+      "ac": "JR名古屋駅・あおなみ線名古屋駅 　新幹線側出口（太閤通り南口）より徒歩30秒！（新幹線の駅ホームがホテル玄関目の前）",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/3095.jpg"
+     },
+     {
+      "n": "東横ＩＮＮ名古屋駅新幹線口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108396",
+      "m": 220,
+      "st": "名古屋",
+      "ac": "JR名古屋駅から徒歩3分、中部国際空港から名鉄ミュースカイ利用で30分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/108396.jpg"
+     },
+     {
+      "n": "ミユキステーションホテル名古屋",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11229",
+      "m": 240,
+      "st": "名古屋",
+      "ac": "JR新幹線名古屋駅から徒歩１分♪（地下から）エスカ地下街Ｅ１左側出口目前♪",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/11229.jpg"
+     },
+     {
+      "n": "名古屋サミットホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D609",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "ＪＲ「名古屋駅」新幹線口(太閤通口)より徒歩２分、ビックカメラ(名古屋駅西店)の裏側。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/609.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル名古屋新幹線口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106198",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "JR名古屋駅太閤通口（新幹線口）より徒歩約3分！近鉄・名鉄名古屋駅より徒歩約13分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/106198.jpg"
+     },
+     {
+      "n": "エコホテル名古屋",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130629",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "ＪＲ　名古屋駅から徒歩で１分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/130629.jpg"
+     },
+     {
+      "n": "ホテル　プリズム",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184834",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "名古屋駅新幹線口から徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/184834.jpg"
+     },
+     {
+      "n": "第一富士ホテル名古屋駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D811",
+      "m": 270,
+      "st": "名古屋",
+      "ac": "ＪＲ「名古屋駅」新幹線・太閤通口より徒歩３分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/811.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 19
  },
  "ariake-arena": {
   "hotels": [
@@ -393,7 +498,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "asue-arena-osaka": {
   "hotels": [
@@ -683,7 +789,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "belluna-dome": {
   "hotels": [
@@ -797,10 +904,122 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "池袋",
+    "access": "西武池袋線（急行）で西所沢駅まで約26分、西武狭山線に乗り換えて西武球場前駅まで約6分",
+    "hotels": [
+     {
+      "n": "ＴＯＭＡＲＩＥ　ＳＫＹ　ＴＥＲＲＡＣＥ　ＩＫＥＢＵＫＵＲＯ／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D169189",
+      "m": 10,
+      "st": "下板橋",
+      "ac": "下板橋駅から徒歩で約５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/169189.jpg"
+     },
+     {
+      "n": "ｈｏｔｅｌ　ｈｉｓｏｃａ　ｉｋｅｂｕｋｕｒｏ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183423",
+      "m": 210,
+      "st": "池袋",
+      "ac": "池袋駅西口（南）から徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/183423.jpg"
+     },
+     {
+      "n": "ＤＥＬ　ｓｔｙｌｅ　池袋東口　ｂｙ　Ｄａｉｗａ　Ｒｏｙｎｅｔ　Ｈｏｔｅｌ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181677",
+      "m": 220,
+      "st": "池袋",
+      "ac": "「池袋駅」東口(南）より徒歩約2分・「池袋駅」40番出口より徒歩約30秒(夜間通行不可)",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/181677.jpg"
+     },
+     {
+      "n": "ホテルサンシティ池袋",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7599",
+      "m": 260,
+      "st": "池袋",
+      "ac": "池袋駅西口（北）30秒 （20a出口）※池袋駅西口（北）20a出口は階段のみでございます",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/7599.jpg"
+     },
+     {
+      "n": "池袋ロイヤルホテル　東口店",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29229",
+      "m": 280,
+      "st": "池袋",
+      "ac": "ＪＲ池袋駅東口より出て右側にある西武デパート沿いに約250ｍ歩きマツモトキヨシの右隣り、西武池袋駅西武南口より1分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/29229.jpg"
+     },
+     {
+      "n": "ホテルメトロポリタン",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D388",
+      "m": 300,
+      "st": "池袋",
+      "ac": "池袋駅西口より徒歩３分、東京駅より地下鉄で17分、羽田空港へのリムジンバス（有料）がホテル正面玄関にて発着します。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/388.jpg"
+     },
+     {
+      "n": "ホテル　アーバン＜ＨＯＴＥＬ　ＵＲＢＡＮ＞",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D17743",
+      "m": 330,
+      "st": "池袋",
+      "ac": "JR山手線池袋駅西口より徒歩2分　地下道『1ｂ出口（有楽町線寄り）』から徒歩１分※22時以降の最寄出口は『C7』",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/17743.jpg"
+     },
+     {
+      "n": "Ｔａｂｉｓｔ　ホテルテトラ池袋",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10646",
+      "m": 340,
+      "st": "池袋［西武］",
+      "ac": "ＪＲ・西武線・東武線・地下鉄（丸ノ内線・有楽町線・副都心線）「池袋駅」より徒歩４分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/10646.jpg"
+     },
+     {
+      "n": "第一イン池袋",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D610",
+      "m": 340,
+      "st": "池袋",
+      "ac": "ＪＲ池袋駅東口徒歩2分と絶好のロケーション",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/610.jpg"
+     },
+     {
+      "n": "ホテルストリックス東京",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1386",
+      "m": 370,
+      "st": "池袋",
+      "ac": "池袋西口C6出口から徒歩1分！！大通りに面しているので場所が分かりやすい！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/1386.jpg"
+     },
+     {
+      "n": "サウナ＆ホテル　かるまる池袋【男性専用】",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178578",
+      "m": 390,
+      "st": "池袋",
+      "ac": "ＪＲ山手線／東京メトロ　池袋駅　西口Ｃ６出口より徒歩にて約３０秒",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/178578.jpg"
+     },
+     {
+      "n": "池袋セントラルホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70749",
+      "m": 410,
+      "st": "池袋",
+      "ac": "池袋駅東口北から徒歩約4分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/70749.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 20
  },
  "hokkai-kitaeru": {
   "hotels": [
+   {
+    "n": "ＨＯＴＥＬ　Ｔｏｎｉｅｒ　Ｔｏｙｏｈｉｒａ８・９",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203116",
+    "m": 440,
+    "st": "学園前（北海道）",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203116.jpg"
+   },
    {
     "n": "１８６平米の広々マンション／豊平公園駅７分／最大１３名・４部屋／駐車場３台／二世帯・グループ向／民泊",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201389",
@@ -835,16 +1054,17 @@
     "m": 480,
     "st": "豊平公園",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/190974.jpg"
-   },
-   {
-    "n": "カプリス豊平公園３０１／民泊",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189439",
-    "m": 520,
-    "st": "豊平公園",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/189439.jpg"
    }
   ],
   "all": [
+   {
+    "n": "ＨＯＴＥＬ　Ｔｏｎｉｅｒ　Ｔｏｙｏｈｉｒａ８・９",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203116",
+    "m": 440,
+    "st": "学園前（北海道）",
+    "ac": "学園前駅(北海道)より徒歩で約8分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203116.jpg"
+   },
    {
     "n": "１８６平米の広々マンション／豊平公園駅７分／最大１３名・４部屋／駐車場３台／二世帯・グループ向／民泊",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201389",
@@ -1038,56 +1258,49 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/179658.jpg"
    },
    {
-    "n": "Ｊｓｔｙｌｅ　ＳＴＡＹ　Ｓａｐｐｏｒｏ／民泊",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D174491",
-    "m": 1040,
-    "st": "中の島",
-    "ac": "中の島駅より徒歩にて約２分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/174491.jpg"
+    "n": "サナンド／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D173325",
+    "m": 1110,
+    "st": "白石（北海道）",
+    "ac": "白石駅より徒歩にて約２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/173325.jpg"
    },
    {
-    "n": "メープルコート平岸／民泊",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D174149",
-    "m": 1070,
-    "st": "平岸（北海道）",
-    "ac": "平岸駅より徒歩にて約２分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/174149.jpg"
+    "n": "ＧＡＲＤＥＮＳ　ＳＴＡＹ（ガーデンズステイ）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191750",
+    "m": 1140,
+    "st": "東札幌",
+    "ac": "東西線東札幌駅徒歩1分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/191750.jpg"
    },
    {
-    "n": "さくら館／民泊",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D194844",
-    "m": 1080,
-    "st": "菊水",
-    "ac": "菊水駅から徒歩で約３分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/194844.jpg"
-   },
-   {
-    "n": "ＫＩＹＡＺＡ　ＨＯＭＥ　札幌／民泊",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D174591",
-    "m": 1100,
+    "n": "ＧＵＥＳＴ　ＨＯＵＳＥ　ＥＡＲＴＨ　－ＴＨＥ　ＳＵＮ－／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D185996",
+    "m": 1200,
     "st": "美園",
-    "ac": "美園駅より徒歩にて約３分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/174591.jpg"
+    "ac": "美園駅から徒歩で約２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/185996.jpg"
    },
    {
-    "n": "ＨＡＮＡ　１０２／民泊",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195675",
-    "m": 1100,
-    "st": "菊水",
-    "ac": "菊水駅より徒歩で3分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/195675.jpg"
+    "n": "ＡＭＳ平岸１１　４０２号室／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189742",
+    "m": 1290,
+    "st": "平岸（北海道）",
+    "ac": "平岸駅から徒歩で約１分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/189742.jpg"
    },
    {
-    "n": "ＨＡＮＡ　１０７／民泊",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195676",
-    "m": 1100,
-    "st": "菊水",
-    "ac": "菊水駅より徒歩で3分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/195676.jpg"
+    "n": "ＡＭＳ平岸６０３号室／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D185544",
+    "m": 1290,
+    "st": "平岸（北海道）",
+    "ac": "平岸駅から徒歩で約１分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/185544.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "k-arena-yokohama": {
   "hotels": [
@@ -1377,7 +1590,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "kobe-world-kinen-hall": {
   "hotels": [
@@ -1491,7 +1705,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "三宮",
+    "access": "三宮駅でポートライナーに乗り換え、5つ目の市民広場駅まで約10分",
+    "hotels": [
+     {
+      "n": "神戸三宮東急ＲＥＩホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D528",
+      "m": 130,
+      "st": "三ノ宮",
+      "ac": "ホテル周辺工事中の為、交通規制あり。詳しくは公式HP（重要なお知らせ）をご確認ください。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/528.jpg"
+     },
+     {
+      "n": "東横ＩＮＮ神戸三宮駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D193553",
+      "m": 130,
+      "st": "三ノ宮",
+      "ac": "神戸市営地下鉄「三宮駅」東出口2徒歩2分　JR神戸線三ノ宮駅中央口から徒歩3分　 阪急・阪神神戸三宮駅から徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/193553.jpg"
+     },
+     {
+      "n": "ＢＲＥＮＺＡ　ＨＯＴＥＬ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166541",
+      "m": 170,
+      "st": "三ノ宮",
+      "ac": "ＪＲ三ノ宮駅東口より徒歩にて約3分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/166541.jpg"
+     },
+     {
+      "n": "レムプラス神戸三宮",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181517",
+      "m": 190,
+      "st": "阪急三宮",
+      "ac": "阪急神戸線「神戸三宮駅」東改札口、JR「三ノ宮駅」西口直結／地下鉄「三宮駅」下車→阪急電車連絡口から2階で直結",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/181517.jpg"
+     },
+     {
+      "n": "相鉄フレッサイン　神戸三宮",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172261",
+      "m": 200,
+      "st": "三ノ宮",
+      "ac": "ＪＲ線「三ノ宮駅」より徒歩３分。阪急・阪神線「神戸三宮駅」より徒歩4分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/172261.jpg"
+     },
+     {
+      "n": "住友不動産ホテル　ヴィラフォンテーヌ神戸三宮",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141282",
+      "m": 280,
+      "st": "三宮",
+      "ac": "【ＪＲ三ノ宮駅より徒歩4分】兵庫県内最高層ビル「シティタワー神戸三宮」隣接／スーパー・コンビニ・薬局やレストランが至近",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/141282.jpg"
+     },
+     {
+      "n": "アパホテル〈神戸三宮〉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D39415",
+      "m": 280,
+      "st": "阪急三宮",
+      "ac": "JR神戸線三ノ宮駅東口から5分。新幹線新神戸駅から電車で約10分。神戸三宮駅もすぐ（阪神7分・阪急8分・地下鉄7分）",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/39415.jpg"
+     },
+     {
+      "n": "コンフォートホテルＥＲＡ神戸三宮",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167683",
+      "m": 290,
+      "st": "三ノ宮",
+      "ac": "阪神電車「神戸三宮」駅A23出口より徒歩約4分◆ＪＲ「三ノ宮」駅東口より徒歩にて約５分◆ベイエリアの観光の拠点に最適",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/167683.jpg"
+     },
+     {
+      "n": "北上ホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D6120",
+      "m": 300,
+      "st": "三宮",
+      "ac": "JR三ノ宮駅より徒歩4分。神戸空港より20分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/6120.jpg"
+     },
+     {
+      "n": "サンサイドホテル神戸三宮",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D3117",
+      "m": 320,
+      "st": "三宮",
+      "ac": "ＪＲ三ノ宮駅・阪神神戸三宮駅から東へ徒歩約５分。阪神高速＜生田川I.C＞から5分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/3117.jpg"
+     },
+     {
+      "n": "Ｍｉｎａｔｏ　Ｈｕｔｔｅ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158892",
+      "m": 340,
+      "st": "三ノ宮",
+      "ac": "ＪＲ三ノ宮駅東口から徒歩約４分、主要各線三宮駅より徒歩５分、新幹線新神戸駅より徒歩１０分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/158892.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル神戸三宮",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D52991",
+      "m": 350,
+      "st": "三宮",
+      "ac": "JR「三ノ宮駅」より徒歩約7分。阪急・阪神・地下鉄「三宮駅」より徒歩約5～8分。神戸空港よりポートライナーで約30分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/52991.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 20
  },
  "kyocera-dome-osaka": {
   "hotels": [
@@ -1781,7 +2100,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "lala-arena-tokyo-bay": {
   "hotels": [
@@ -2014,6 +2334,38 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/192788.jpg"
    },
    {
+    "n": "ｓｕｉｔｅ．　Ｆｕｎａｂａｓｈｉ【ＬＡＧＯＯＮ１】　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203943",
+    "m": 1930,
+    "st": "京成船橋",
+    "ac": "京成船橋駅から徒歩で7分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203943.jpg"
+   },
+   {
+    "n": "ｓｕｉｔｅ．　Ｆｕｎａｂａｓｈｉ【ＳＡＫＵＲＡ１】　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203956",
+    "m": 1930,
+    "st": "京成船橋",
+    "ac": "京成船橋駅から徒歩で7分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203956.jpg"
+   },
+   {
+    "n": "ｓｕｉｔｅ．　Ｆｕｎａｂａｓｈｉ【ＬＡＧＯＯＮ２】　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203957",
+    "m": 1930,
+    "st": "京成船橋",
+    "ac": "京成船橋駅から徒歩で7分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203957.jpg"
+   },
+   {
+    "n": "ｓｕｉｔｅ．　Ｆｕｎａｂａｓｈｉ【ＳＡＫＵＲＡ２】　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203958",
+    "m": 1930,
+    "st": "京成船橋",
+    "ac": "京成船橋駅から徒歩で7分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203958.jpg"
+   },
+   {
     "n": "サンホテル船橋",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182574",
     "m": 2100,
@@ -2036,26 +2388,11 @@
     "st": "船橋",
     "ac": "JR船橋駅北口より徒歩3分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/184600.jpg"
-   },
-   {
-    "n": "トーセイホテル＆セミナー幕張",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179005",
-    "m": 2850,
-    "st": "新習志野",
-    "ac": "ＪＲ　京葉線　新習志野駅より徒歩にて約２分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/179005.jpg"
-   },
-   {
-    "n": "（Ｆ０６３）リリー西船橋１０１号室　＾",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195549",
-    "m": 2890,
-    "st": "海神",
-    "ac": "海神駅より徒歩で4分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/195549.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "makuhari-messe": {
   "hotels": [
@@ -2233,7 +2570,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 16
  },
  "marine-messe-fukuoka": {
   "hotels": [
@@ -2394,6 +2732,14 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/109083.jpg"
    },
    {
+    "n": "ＨＯＴＥＬ　ＬＩＶＲＡ　ＨＡＫＡＴＡ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203072",
+    "m": 750,
+    "st": "呉服町（福岡）",
+    "ac": "呉服町駅(福岡県)より徒歩で約10分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203072.jpg"
+   },
+   {
     "n": "グランドベース博多－Ⅰ",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181270",
     "m": 760,
@@ -2512,18 +2858,11 @@
     "st": "中洲川端",
     "ac": "中洲川端駅より徒歩8分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/202112.jpg"
-   },
-   {
-    "n": "ホテルリファレンス呉服町コンドミニアム",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D198355",
-    "m": 1060,
-    "st": "呉服町（福岡）",
-    "ac": "地下鉄箱崎線呉服町駅より徒歩4分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/198355.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "mizuho-paypay-dome": {
   "hotels": [
@@ -2545,7 +2884,7 @@
     "n": "童夢のほとり　＾",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201445",
     "m": 440,
-    "st": "",
+    "st": "唐人町",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/201445.jpg"
    },
    {
@@ -2591,7 +2930,7 @@
     "n": "童夢のほとり　＾",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201445",
     "m": 440,
-    "st": "",
+    "st": "唐人町",
     "ac": "唐人町駅から徒歩で2分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/201445.jpg"
    },
@@ -2780,7 +3119,7 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/193546.jpg"
    },
    {
-    "n": "福岡プリンスホテル　ももち浜（２０２６年３月１７日開業）",
+    "n": "福岡プリンスホテル　ももち浜",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196538",
     "m": 1110,
     "st": "西新",
@@ -2813,7 +3152,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "musashino-forest-sport-plaza": {
   "hotels": [
@@ -2898,7 +3238,7 @@
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108994",
     "m": 1430,
     "st": "多磨",
-    "ac": "西武多摩川線　多磨駅から徒歩１分／京王線　飛田給駅からバス・タクシー約７分／中央高速の調布ＩＣより府中方面約２．５ｋｍ",
+    "ac": "西武多摩川線　多磨駅から徒歩２分／京王線　飛田給駅からバス・タクシー約７分／中央高速の調布ＩＣより府中方面約２．５ｋｍ",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/108994.jpg"
    },
    {
@@ -2983,7 +3323,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "新宿",
+    "access": "京王線で飛田給駅まで、特急で調布駅まで行き快速・各駅停車に乗り換えて約26分（特急が臨時停車する日は約20分）",
+    "hotels": [
+     {
+      "n": "安心お宿　Ｔｏｋｙｏ　Ｍａｎ　新宿駅南口店",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147662",
+      "m": 210,
+      "st": "新宿",
+      "ac": "新宿駅東南口より徒歩90秒！/バスタ新宿より徒歩90秒！/新宿3丁目駅徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/147662.jpg"
+     },
+     {
+      "n": "景雲荘",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D31557",
+      "m": 290,
+      "st": "新宿",
+      "ac": "新宿駅南口を出て右へ。最初の交差点を左へ。マクドナルドさんを通り過ぎて最初のT字路を右に入って50ｍ。駅より4分です。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/31557.jpg"
+     },
+     {
+      "n": "ＪＲ九州ホテルブラッサム新宿",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D146877",
+      "m": 300,
+      "st": "新宿",
+      "ac": "JR／小田急線／京王線、新宿駅「南口」、バスタ新宿からも徒歩3分。都営地下鉄大江戸線／新宿線、新宿駅「4」出口徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/146877.jpg"
+     },
+     {
+      "n": "ホテルサンルートプラザ新宿",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18297",
+      "m": 310,
+      "st": "新宿",
+      "ac": "JR新宿駅南口、バスタ新宿より徒歩3分、JR代々木駅徒歩7分、大江戸線新宿駅Ａ１出口隣接",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/18297.jpg"
+     },
+     {
+      "n": "小田急ホテルセンチュリーサザンタワー",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1356",
+      "m": 350,
+      "st": "新宿",
+      "ac": "JR 小田急線 京王線新宿駅南口より徒歩3分  都営地下鉄新宿駅A1出口から徒歩1分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/1356.jpg"
+     },
+     {
+      "n": "新宿ビジネスホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15308",
+      "m": 370,
+      "st": "",
+      "ac": "JR新宿駅南口・バスタ新宿から徒歩5分／東京メトロ丸ノ内線・副都心線、都営新宿線「新宿三丁目駅」E5出口から徒歩1分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/15308.jpg"
+     },
+     {
+      "n": "ＡＰＡＲＴＭＥＮＴ　ＨＯＴＥＬ　ＳＨＩＮＪＵＫＵ（アパートメントホテル　シンジュク）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180424",
+      "m": 380,
+      "st": "新宿",
+      "ac": "新宿駅　新南口より徒歩にて約４分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/180424.jpg"
+     },
+     {
+      "n": "Ｈｏｔｅｌ＆Ｃｏ．　Ｓａｇａｍｉ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D153463",
+      "m": 380,
+      "st": "新宿",
+      "ac": "【ＪＲ】新宿駅：徒歩約３分 【高速バス】バスタ新宿：徒歩約３分【地下鉄】新宿三丁目駅（Ｅ５出口）：徒歩約１分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/153463.jpg"
+     },
+     {
+      "n": "かどやホテル＜東京都＞",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11230",
+      "m": 410,
+      "st": "新宿",
+      "ac": "ＪＲ・小田急・京王「新宿駅」西口より徒歩３分、バスタ新宿より徒歩7分の好立地！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/11230.jpg"
+     },
+     {
+      "n": "エブリネット新宿ＩＩ／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195558",
+      "m": 410,
+      "st": "新宿三丁目",
+      "ac": "新宿三丁目駅より徒歩で4分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/195558.jpg"
+     },
+     {
+      "n": "ＨＯＴＥＬ　ＫＡＢＵＫＩ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187965",
+      "m": 500,
+      "st": "新宿",
+      "ac": "新宿駅より徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/187965.jpg"
+     },
+     {
+      "n": "ＷＰＵ　ＨＯＴＥＬ　ＳＨＩＮＪＵＫＵ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188073",
+      "m": 520,
+      "st": "新宿",
+      "ac": "新宿駅から徒歩6分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/188073.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 27
  },
  "nippon-budokan": {
   "hotels": [
@@ -3273,7 +3718,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "nippon-gaishi-hall": {
   "hotels": [
@@ -3387,7 +3833,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "名古屋",
+    "access": "JR東海道本線（岡崎・豊橋方面）で笠寺駅まで約11分（普通列車で4駅）。笠寺駅から会場まで徒歩約3分",
+    "hotels": [
+     {
+      "n": "名古屋マリオットアソシアホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D12543",
+      "m": 140,
+      "st": "名古屋",
+      "ac": "新幹線到着⇒名古屋駅直結★フロント15階 または、中部国際空港⇒名鉄特急約30分⇒名古屋駅直結★フロント15階",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/12543.jpg"
+     },
+     {
+      "n": "名古屋ＪＲゲートタワーホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158556",
+      "m": 160,
+      "st": "名古屋",
+      "ac": "★ＪＲ名古屋駅直結★新幹線到着⇒駅コンコース⇒エレベーターでフロント15階■□■セントレア⇒名鉄特急で約30分⇒名古屋駅",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/158556.jpg"
+     },
+     {
+      "n": "三交イン名古屋新幹線口ＡＮＮＥＸ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164885",
+      "m": 190,
+      "st": "名古屋",
+      "ac": "JR名古屋駅太閤通口 大型ビジョン左！徒歩1分 エスカ地下出口(E4)出てすぐ！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/164885.jpg"
+     },
+     {
+      "n": "三交イン名古屋新幹線口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10658",
+      "m": 190,
+      "st": "名古屋",
+      "ac": "JR名古屋駅新幹線口（太閤通口）より徒歩1分・名古屋駅地下街エスカＥ4番出口すぐ",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/10658.jpg"
+     },
+     {
+      "n": "名古屋フラワーホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D3095",
+      "m": 210,
+      "st": "名古屋",
+      "ac": "JR名古屋駅・あおなみ線名古屋駅 　新幹線側出口（太閤通り南口）より徒歩30秒！（新幹線の駅ホームがホテル玄関目の前）",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/3095.jpg"
+     },
+     {
+      "n": "東横ＩＮＮ名古屋駅新幹線口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108396",
+      "m": 220,
+      "st": "名古屋",
+      "ac": "JR名古屋駅から徒歩3分、中部国際空港から名鉄ミュースカイ利用で30分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/108396.jpg"
+     },
+     {
+      "n": "ミユキステーションホテル名古屋",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11229",
+      "m": 240,
+      "st": "名古屋",
+      "ac": "JR新幹線名古屋駅から徒歩１分♪（地下から）エスカ地下街Ｅ１左側出口目前♪",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/11229.jpg"
+     },
+     {
+      "n": "名古屋サミットホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D609",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "ＪＲ「名古屋駅」新幹線口(太閤通口)より徒歩２分、ビックカメラ(名古屋駅西店)の裏側。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/609.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル名古屋新幹線口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106198",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "JR名古屋駅太閤通口（新幹線口）より徒歩約3分！近鉄・名鉄名古屋駅より徒歩約13分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/106198.jpg"
+     },
+     {
+      "n": "エコホテル名古屋",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130629",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "ＪＲ　名古屋駅から徒歩で１分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/130629.jpg"
+     },
+     {
+      "n": "ホテル　プリズム",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184834",
+      "m": 260,
+      "st": "名古屋",
+      "ac": "名古屋駅新幹線口から徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/184834.jpg"
+     },
+     {
+      "n": "第一富士ホテル名古屋駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D811",
+      "m": 270,
+      "st": "名古屋",
+      "ac": "ＪＲ「名古屋駅」新幹線・太閤通口より徒歩３分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/811.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 20
  },
  "nissan-stadium": {
   "hotels": [
@@ -3605,7 +4156,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 21
  },
  "osaka-jo-hall": {
   "hotels": [
@@ -3895,7 +4447,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "pia-arena-mm": {
   "hotels": [
@@ -4185,7 +4738,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "qa-stadium-miyagi": {
   "hotels": [
@@ -4238,7 +4792,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "仙台",
+    "access": "コンサートによっては仙台駅東口からシャトルバスが出る（料金・時間は主催者の案内で）。タクシーなら約40分（公式サイトの目安）",
+    "hotels": [
+     {
+      "n": "ホテルメトロポリタン仙台イースト",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160731",
+      "m": 110,
+      "st": "仙台",
+      "ac": "ＪＲ　仙台駅　東口より徒歩約０分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/160731.jpg"
+     },
+     {
+      "n": "ホテルメトロポリタン仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D389",
+      "m": 180,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅西口より徒歩１分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/389.jpg"
+     },
+     {
+      "n": "スーパーホテル仙台駅東口天然温泉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191668",
+      "m": 220,
+      "st": "仙台",
+      "ac": "仙台駅東口より徒歩で約５分/北部名掛丁自由通路」を通り出口を出てから徒歩2分/高速バス「仙台駅前」のりばから徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/191668.jpg"
+     },
+     {
+      "n": "ホテルメトロポリタンベース仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197693",
+      "m": 230,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/197693.jpg"
+     },
+     {
+      "n": "ホテルモントレ仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19512",
+      "m": 270,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩3分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/19512.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D107697",
+      "m": 280,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅東口より徒歩約２分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/107697.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル仙台西口　ＰＲＥＭＩＥＲ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183802",
+      "m": 290,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩4分、地下鉄仙台駅西1番出口隣接",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/183802.jpg"
+     },
+     {
+      "n": "アパホテル〈ＴＫＰ仙台駅北〉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168213",
+      "m": 300,
+      "st": "仙台",
+      "ac": "JR仙台駅西口から「仙台駅北部名掛丁自由通路」を通り徒歩3分。東北自動車道　仙台宮城インターチェンジから車で約11分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/168213.jpg"
+     },
+     {
+      "n": "仙台ワシントンホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D142873",
+      "m": 320,
+      "st": "仙台",
+      "ac": "●徒歩：JR仙台駅西口より約3分●車：仙台宮城ICより約15分●空港：仙台空港アクセス線で仙台駅まで約25分●",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/142873.jpg"
+     },
+     {
+      "n": "リッチモンドホテルプレミア仙台駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70912",
+      "m": 320,
+      "st": "仙台",
+      "ac": "◆JR仙台駅徒歩3分◆地下鉄仙台駅出口徒歩0分◆ビジネス・観光に好立地◆東宝ビルの5階がフロント◆制震構造で安心安全◆",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/70912.jpg"
+     },
+     {
+      "n": "ホテル　グリーンウエル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14358",
+      "m": 330,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅西口より徒歩３分。仙台PARCO2、E Beans裏手。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/14358.jpg"
+     },
+     {
+      "n": "ホテルユニサイト仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11318",
+      "m": 350,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅から徒歩３分／東北自動車道　仙台宮城ＩＣから車で約１５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/11318.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 15
  },
  "saitama-super-arena": {
   "hotels": [
@@ -4528,7 +5187,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "sapporo-dome": {
   "hotels": [
@@ -4689,6 +5349,14 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/186777.jpg"
    },
    {
+    "n": "深呼吸する宿　札幌・南郷（Ｂｒｅａｔｈ　Ｓｔａｙ　Ｓａｐｐｏｒｏ）／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203925",
+    "m": 2760,
+    "st": "南郷７丁目",
+    "ac": "南郷７丁目駅から徒歩で2分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203925.jpg"
+   },
+   {
     "n": "サンコート本郷通ガーデンヒルズ　　ＳＵＮ－ＨＧ／民泊",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D170557",
     "m": 2760,
@@ -4716,7 +5384,7 @@
     "n": "Ｊ－Ｓｔａｒ　８０２／民泊",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201423",
     "m": 2960,
-    "st": "",
+    "st": "南郷７丁目",
     "ac": "南郷７丁目駅から徒歩で2分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/201423.jpg"
    },
@@ -4730,7 +5398,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "さっぽろ",
+    "access": "地下鉄東豊線のさっぽろ駅から福住駅まで約13分、福住駅から徒歩約10分",
+    "hotels": [
+     {
+      "n": "ホテルルートイン　札幌駅前北口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D56806",
+      "m": 130,
+      "st": "札幌",
+      "ac": "ＪＲ札幌駅下車、北口より徒歩１分。新千歳空港からJR線快速列車で４０分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/56806.jpg"
+     },
+     {
+      "n": "ＪＲタワーホテル日航札幌",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76941",
+      "m": 150,
+      "st": "札幌",
+      "ac": "札幌駅直結",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/76941.jpg"
+     },
+     {
+      "n": "京急ＥＸホテル札幌",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182561",
+      "m": 160,
+      "st": "札幌",
+      "ac": "札幌駅北口（西改札）より徒歩1分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/182561.jpg"
+     },
+     {
+      "n": "ＪＲ東日本ホテルメッツ　プレミア　札幌",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167971",
+      "m": 220,
+      "st": "札幌",
+      "ac": "ＪＲ札幌駅北口(東口側）徒歩約２分（代々木ゼミナールの隣）",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/167971.jpg"
+     },
+     {
+      "n": "ホテルマイステイズ札幌アスペン",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D625",
+      "m": 240,
+      "st": "札幌",
+      "ac": "■ＪＲ札幌駅より徒歩２分　■地下鉄さっぽろ駅より徒歩５分　■札幌駅前バスターミナルより徒歩５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/625.jpg"
+     },
+     {
+      "n": "京王プレリアホテル札幌",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172272",
+      "m": 260,
+      "st": "札幌",
+      "ac": "ＪＲ札幌駅北口より徒歩にて約３分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/172272.jpg"
+     },
+     {
+      "n": "札幌ワシントンホテルプラザ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183497",
+      "m": 260,
+      "st": "札幌",
+      "ac": "JR札幌駅より徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/183497.jpg"
+     },
+     {
+      "n": "ホテルマイステイズ札幌駅北口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68288",
+      "m": 270,
+      "st": "札幌",
+      "ac": "ＪＲ札幌駅北口（北大側出口）から徒歩2分で駅近＆快適アクセス♪／地下鉄さっぽろ駅（南北線・東豊線）からも徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/68288.jpg"
+     },
+     {
+      "n": "東横ＩＮＮ札幌駅北口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108414",
+      "m": 270,
+      "st": "札幌",
+      "ac": "ＪＲ札幌駅　北口徒歩２分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/108414.jpg"
+     },
+     {
+      "n": "ホテルグレイスリー札幌",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D635",
+      "m": 280,
+      "st": "札幌",
+      "ac": "札幌駅地下街（アピア・フードウォーク）より直結。JR札幌駅南口より徒歩1分とアクセス抜群。北海道読売新聞ビル7階",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/635.jpg"
+     },
+     {
+      "n": "アパホテル＆リゾート〈札幌駅前〉（２０２７年３月４日ＯＰＥＮ）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D202513",
+      "m": 310,
+      "st": "札幌",
+      "ac": "JR千歳線・JR函館本線「札幌駅」（北口※西コンコース）徒歩4分、札幌市営地下鉄「さっぽろ駅」（12番出口）から徒歩3分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/202513.jpg"
+     },
+     {
+      "n": "コンフォートホテルＥＲＡ札幌北口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196705",
+      "m": 330,
+      "st": "札幌",
+      "ac": "JR「札幌」駅から徒歩約5分◆札樽自動車道札幌北ICより約17分◆新千歳空港より快速エアポートで札幌駅まで約40分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/196705.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 32
  },
  "shizuoka-ecopa-arena": {
   "hotels": [
@@ -4753,7 +5526,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "掛川",
+    "access": "JR東海道本線で愛野駅まで約4分。愛野駅から会場まで徒歩約15分",
+    "hotels": [
+     {
+      "n": "掛川ステーションホテル（くれたけホテルチェーン）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D144539",
+      "m": 90,
+      "st": "掛川",
+      "ac": "ＪＲ掛川駅南口より徒歩０分！東名掛川インターからも車で５分！アクセスは抜群です。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/144539.jpg"
+     },
+     {
+      "n": "掛川ターミナルホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D17889",
+      "m": 110,
+      "st": "掛川",
+      "ac": "ＪＲ掛川駅北口歩0分／東名高速掛川ＩＣより５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/17889.jpg"
+     },
+     {
+      "n": "掛川グランドホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7752",
+      "m": 160,
+      "st": "掛川",
+      "ac": "☆ＪＲ掛川駅南口徒歩１分☆東名高速掛川ICより車５分☆富士山静岡空港より車30分☆エコパより車で15分☆",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/7752.jpg"
+     },
+     {
+      "n": "ホテルアイシス掛川　掛川駅前店（ＢＢＨホテルグループ）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D79374",
+      "m": 180,
+      "st": "掛川",
+      "ac": "JR掛川駅北口・天竜浜名湖鉄道掛川駅より徒歩１～2分（西側線路沿い）",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/79374.jpg"
+     },
+     {
+      "n": "東横ＩＮＮ掛川駅新幹線南口",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130231",
+      "m": 210,
+      "st": "掛川",
+      "ac": "JR東海道新幹線掛川駅より徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/130231.jpg"
+     },
+     {
+      "n": "ホテル玄　掛川",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D37470",
+      "m": 250,
+      "st": "掛川",
+      "ac": "掛川駅(JR新幹線、東海道本線、天竜浜名湖鉄道)より徒歩3分／東名高速道路 掛川ICより車で約5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/37470.jpg"
+     },
+     {
+      "n": "ホテルリブマックス掛川駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164954",
+      "m": 250,
+      "st": "掛川",
+      "ac": "ＪＲ　掛川駅「北口」より徒歩3分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/164954.jpg"
+     },
+     {
+      "n": "くれたけイン掛川",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19250",
+      "m": 260,
+      "st": "掛川",
+      "ac": "ＪＲ掛川駅より徒歩２分・天竜浜名湖線掛川駅より徒歩３分／東名高速道路掛川ＩＣより車で５分【無料駐車場あり】",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/19250.jpg"
+     },
+     {
+      "n": "ホテル掛川ヒルズ（ＢＢＨホテルグループ）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70366",
+      "m": 270,
+      "st": "掛川",
+      "ac": "●掛川駅南口徒歩２分●東名掛川IC車で３分●駅近で駐車場無料●つま恋＆エコパは車で１０分●コンビニ１分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/70366.jpg"
+     },
+     {
+      "n": "スマイルホテル掛川",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19275",
+      "m": 310,
+      "st": "掛川",
+      "ac": "ＪＲ掛川駅より徒歩２分／東名・掛川ＩＣよりお車で２分/富士山静岡空港よりシャトルバスで掛川駅まで３５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/19275.jpg"
+     },
+     {
+      "n": "田原屋旅館",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15831",
+      "m": 320,
+      "st": "掛川",
+      "ac": "東海道新幹線及びＪＲ東海道本線掛川駅より徒歩５分／東名掛川ＩＣより６分/",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/15831.jpg"
+     },
+     {
+      "n": "ロイヤルイン掛川（ステーションホテル２）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D40559",
+      "m": 330,
+      "st": "掛川",
+      "ac": "JR東海道本線 掛川駅北口より徒歩約4分★掛川ICより車で約5分★東海道新幹線　掛川駅徒歩約4分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/40559.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 13
  },
  "tokyo-dome": {
   "hotels": [
@@ -5043,7 +5921,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "tokyo-garden-theater": {
   "hotels": [
@@ -5269,7 +6148,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 22
  },
  "vantelin-dome-nagoya": {
   "hotels": [
@@ -5559,7 +6439,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "xebio-arena-sendai": {
   "hotels": [
@@ -5710,10 +6591,123 @@
     "st": "仙台",
     "ac": "ＪＲ　仙台駅から徒歩5分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/40550.jpg"
+   },
+   {
+    "n": "リバーサイドビュー２０１／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203907",
+    "m": 2950,
+    "st": "南仙台",
+    "ac": "南仙台駅から徒歩で7分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203907.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "仙台",
+    "access": "JRで長町駅まで約5分、地下鉄南北線（富沢行）で長町駅まで約8分",
+    "hotels": [
+     {
+      "n": "ホテルメトロポリタン仙台イースト",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160731",
+      "m": 110,
+      "st": "仙台",
+      "ac": "ＪＲ　仙台駅　東口より徒歩約０分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/160731.jpg"
+     },
+     {
+      "n": "ホテルメトロポリタン仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D389",
+      "m": 180,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅西口より徒歩１分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/389.jpg"
+     },
+     {
+      "n": "スーパーホテル仙台駅東口天然温泉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191668",
+      "m": 220,
+      "st": "仙台",
+      "ac": "仙台駅東口より徒歩で約５分/北部名掛丁自由通路」を通り出口を出てから徒歩2分/高速バス「仙台駅前」のりばから徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/191668.jpg"
+     },
+     {
+      "n": "ホテルメトロポリタンベース仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197693",
+      "m": 230,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/197693.jpg"
+     },
+     {
+      "n": "ホテルモントレ仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19512",
+      "m": 270,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩3分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/19512.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D107697",
+      "m": 280,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅東口より徒歩約２分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/107697.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル仙台西口　ＰＲＥＭＩＥＲ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183802",
+      "m": 290,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩4分、地下鉄仙台駅西1番出口隣接",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/183802.jpg"
+     },
+     {
+      "n": "アパホテル〈ＴＫＰ仙台駅北〉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168213",
+      "m": 300,
+      "st": "仙台",
+      "ac": "JR仙台駅西口から「仙台駅北部名掛丁自由通路」を通り徒歩3分。東北自動車道　仙台宮城インターチェンジから車で約11分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/168213.jpg"
+     },
+     {
+      "n": "仙台ワシントンホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D142873",
+      "m": 320,
+      "st": "仙台",
+      "ac": "●徒歩：JR仙台駅西口より約3分●車：仙台宮城ICより約15分●空港：仙台空港アクセス線で仙台駅まで約25分●",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/142873.jpg"
+     },
+     {
+      "n": "リッチモンドホテルプレミア仙台駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70912",
+      "m": 320,
+      "st": "仙台",
+      "ac": "◆JR仙台駅徒歩3分◆地下鉄仙台駅出口徒歩0分◆ビジネス・観光に好立地◆東宝ビルの5階がフロント◆制震構造で安心安全◆",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/70912.jpg"
+     },
+     {
+      "n": "ホテル　グリーンウエル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14358",
+      "m": 330,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅西口より徒歩３分。仙台PARCO2、E Beans裏手。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/14358.jpg"
+     },
+     {
+      "n": "ホテルユニサイト仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11318",
+      "m": 350,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅から徒歩３分／東北自動車道　仙台宮城ＩＣから車で約１５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/11318.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 26
  },
  "yokohama-arena": {
   "hotels": [
@@ -5939,7 +6933,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 22
  },
  "yoyogi-national-gymnasium": {
   "hotels": [
@@ -6229,7 +7224,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-07"
+  "at": "2026-12-04",
+  "n": 30
  },
  "glion-arena-kobe": {
   "hotels": [
@@ -6519,7 +7515,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-26"
+  "at": "2026-12-04",
+  "n": 30
  },
  "toyota-arena-tokyo": {
   "hotels": [
@@ -6705,7 +7702,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-26"
+  "at": "2026-12-04",
+  "n": 17
  },
  "ig-arena": {
   "hotels": [
@@ -6995,7 +7993,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-26"
+  "at": "2026-12-04",
+  "n": 30
  },
  "sekisui-heim-super-arena": {
   "hotels": [
@@ -7063,7 +8062,112 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-26"
+  "at": "2026-12-04",
+  "hubs": [
+   {
+    "name": "仙台",
+    "access": "コンサートによっては仙台駅東口からシャトルバスが出る（料金・時間は主催者の案内で）。タクシーなら約40分（公式サイトの目安）",
+    "hotels": [
+     {
+      "n": "ホテルメトロポリタン仙台イースト",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160731",
+      "m": 110,
+      "st": "仙台",
+      "ac": "ＪＲ　仙台駅　東口より徒歩約０分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/160731.jpg"
+     },
+     {
+      "n": "ホテルメトロポリタン仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D389",
+      "m": 180,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅西口より徒歩１分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/389.jpg"
+     },
+     {
+      "n": "スーパーホテル仙台駅東口天然温泉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191668",
+      "m": 220,
+      "st": "仙台",
+      "ac": "仙台駅東口より徒歩で約５分/北部名掛丁自由通路」を通り出口を出てから徒歩2分/高速バス「仙台駅前」のりばから徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/191668.jpg"
+     },
+     {
+      "n": "ホテルメトロポリタンベース仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197693",
+      "m": 230,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/197693.jpg"
+     },
+     {
+      "n": "ホテルモントレ仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19512",
+      "m": 270,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩3分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/19512.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D107697",
+      "m": 280,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅東口より徒歩約２分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/107697.jpg"
+     },
+     {
+      "n": "ダイワロイネットホテル仙台西口　ＰＲＥＭＩＥＲ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183802",
+      "m": 290,
+      "st": "仙台",
+      "ac": "JR仙台駅西口より徒歩4分、地下鉄仙台駅西1番出口隣接",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/183802.jpg"
+     },
+     {
+      "n": "アパホテル〈ＴＫＰ仙台駅北〉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168213",
+      "m": 300,
+      "st": "仙台",
+      "ac": "JR仙台駅西口から「仙台駅北部名掛丁自由通路」を通り徒歩3分。東北自動車道　仙台宮城インターチェンジから車で約11分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/168213.jpg"
+     },
+     {
+      "n": "仙台ワシントンホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D142873",
+      "m": 320,
+      "st": "仙台",
+      "ac": "●徒歩：JR仙台駅西口より約3分●車：仙台宮城ICより約15分●空港：仙台空港アクセス線で仙台駅まで約25分●",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/142873.jpg"
+     },
+     {
+      "n": "リッチモンドホテルプレミア仙台駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70912",
+      "m": 320,
+      "st": "仙台",
+      "ac": "◆JR仙台駅徒歩3分◆地下鉄仙台駅出口徒歩0分◆ビジネス・観光に好立地◆東宝ビルの5階がフロント◆制震構造で安心安全◆",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/70912.jpg"
+     },
+     {
+      "n": "ホテル　グリーンウエル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14358",
+      "m": 330,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅西口より徒歩３分。仙台PARCO2、E Beans裏手。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/14358.jpg"
+     },
+     {
+      "n": "ホテルユニサイト仙台",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11318",
+      "m": 350,
+      "st": "仙台",
+      "ac": "ＪＲ仙台駅から徒歩３分／東北自動車道　仙台宮城ＩＣから車で約１５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/11318.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 16
  },
  "anabuki-arena-kagawa": {
   "hotels": [
@@ -7353,6 +8457,7 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-11-26"
+  "at": "2026-12-04",
+  "n": 30
  }
 }
