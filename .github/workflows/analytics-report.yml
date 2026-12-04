@@ -1,0 +1,51 @@
+# GA4 と Search Console の数字を毎週取り出し、成果物（artifact「analytics」）として残す（bonsai-catalog と同じ仕組み）。
+# Claude がこの成果物を読んで、サイトの改善に使う（数字はリポジトリには入れない）。
+# このリポジトリは公開なので、実行ページの Summary には「取れたか・取れなかったか」だけを出し、検索語やページの数字は出さない。
+# 必要な Secrets：GOOGLE_SA_KEY（Google Cloud のサービスアカウントの鍵の JSON。GA4・Search Console には閲覧だけの権限で招待する）
+# 任意の Variables：GA4_PROPERTY_ID（空なら測定ID G-PFYMG6S0Q1 から探す）・GSC_SITE（空なら sc-domain:… や https://gourmet.oshikatsu-guide.com/ から探す）
+name: Analytics report
+
+on:
+  schedule:
+    # 毎週月曜の 6:23（日本時間）
+    - cron: '23 21 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: analytics-report
+  cancel-in-progress: true
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 数字を取り出す
+        run: node scripts/analytics/report.mjs > /dev/null
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+          GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
+          GSC_SITE: ${{ vars.GSC_SITE }}
+      - name: 取れたかどうかだけを表示する
+        if: ${{ always() }}
+        run: |
+          if [ -f analytics-out/summary.md ]; then
+            echo "数字を取り出しました（成果物「analytics」）。中身はここには出しません。" >> "$GITHUB_STEP_SUMMARY"
+            sed -n '/^## 取れなかったもの/,$p' analytics-out/summary.md >> "$GITHUB_STEP_SUMMARY"
+            ls analytics-out >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: 成果物として残す（90日）
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: analytics
+          path: analytics-out/
+          retention-days: 90
+          if-no-files-found: ignore
