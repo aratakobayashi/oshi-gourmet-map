@@ -1203,3 +1203,8 @@ a.badge { min-height: 32px; }
 /* 「はじめてのライブ」: メンバーの生年月日・アルバムの「ツアーで披露」 */
 .fl-members small { display: block; font-size: 11px; font-weight: 400; opacity: .75; }
 .fl-tracks small { margin-left: auto; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; white-space: nowrap; color: #fff; background: color-mix(in srgb, var(--pc) 55%, transparent); }
+
+/* 紹介ページの冒頭の答え（検索で探される「メンバー・読み方・メンバーカラー」にすぐ答える） */
+.pf-answer { margin: 0 0 var(--s-6); padding: 16px 18px; border-left: 4px solid var(--pc, var(--accent)); background: var(--surface); border-radius: var(--r-md); }
+.pf-answer p { margin: 0; line-height: 1.9; }
+.pf-answer .note { margin-top: 8px; }
