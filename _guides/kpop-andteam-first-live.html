@@ -2,7 +2,7 @@
 title: '&TEAM（エンティーム）ライブ初参戦ガイド｜応援方法・ライトスティック・紙チケットと本人確認・グッズ・アリーナ公演2027'
 description: '&TEAM（エンティーム）のライブにはじめて行く人のために、公式の案内で確かめたことをまとめました。『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のアリーナ公演（GLION ARENA KOBE・IGアリーナ・ぴあアリーナMM・あなぶきアリーナ香川・マリンメッセ福岡 B館・セキスイハイムスーパーアリーナ。2027年2月〜3月）の開場・開演、紙のチケットと本人確認の3点、席の種類、決まり、電源を入れるだけで演出に参加できる公式ライトスティック、公式の応援方法と動画、グッズ、会場の近くの宿まで。'
 date: '2026-11-25'
-last_modified_at: '2026-12-03'
+last_modified_at: '2026-12-04'
 guide_category: firstlive
 group: kpop_andteam
 thumbnail: /assets/img/guide/kpop-andteam-first-live.webp
@@ -218,7 +218,8 @@ faq:
 
 <div class="fl-venue" id="stay-glion-arena-kobe">
   <p class="fl-venue__h"><b>GLION ARENA KOBE</b><span>2027年2月3日（水）・4日（木）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' %}<a class="btn" href="{{ p.url }}">&amp;TEAM GLION ARENA KOBE公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/glion-arena-kobe/hotels/">GLION ARENA KOBEの近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/glion-arena-kobe/">GLION ARENA KOBE ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="glion-arena-kobe" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' %}<a class="btn" href="{{ p.url }}">&amp;TEAM GLION ARENA KOBE公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/glion-arena-kobe/">GLION ARENA KOBE ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> GLION ARENA KOBE周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -230,7 +231,8 @@ faq:
 
 <div class="fl-venue" id="stay-ig-arena">
   <p class="fl-venue__h"><b>IGアリーナ</b><span>2027年2月6日（土）・7日（日）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' %}<a class="btn" href="{{ p.url }}">&amp;TEAM IGアリーナ公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/ig-arena/hotels/">IGアリーナの近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/ig-arena/">IGアリーナ ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="ig-arena" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' %}<a class="btn" href="{{ p.url }}">&amp;TEAM IGアリーナ公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/ig-arena/">IGアリーナ ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> IGアリーナ周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -242,7 +244,8 @@ faq:
 
 <div class="fl-venue" id="stay-pia-arena-mm">
   <p class="fl-venue__h"><b>ぴあアリーナMM</b><span>2027年2月13日（土）・14日（日）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' %}<a class="btn" href="{{ p.url }}">&amp;TEAM ぴあアリーナMM公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/pia-arena-mm/hotels/">ぴあアリーナMMの近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/pia-arena-mm/">ぴあアリーナMM ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="pia-arena-mm" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' %}<a class="btn" href="{{ p.url }}">&amp;TEAM ぴあアリーナMM公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/pia-arena-mm/">ぴあアリーナMM ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> ぴあアリーナMM周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -254,7 +257,8 @@ faq:
 
 <div class="fl-venue" id="stay-anabuki-arena-kagawa">
   <p class="fl-venue__h"><b>あなぶきアリーナ香川</b><span>2027年2月27日（土）・28日（日）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' %}<a class="btn" href="{{ p.url }}">&amp;TEAM あなぶきアリーナ香川公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/anabuki-arena-kagawa/hotels/">あなぶきアリーナ香川の近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/anabuki-arena-kagawa/">あなぶきアリーナ香川 ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="anabuki-arena-kagawa" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' %}<a class="btn" href="{{ p.url }}">&amp;TEAM あなぶきアリーナ香川公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/anabuki-arena-kagawa/">あなぶきアリーナ香川 ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> あなぶきアリーナ香川周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -266,7 +270,8 @@ faq:
 
 <div class="fl-venue" id="stay-marine-messe-fukuoka">
   <p class="fl-venue__h"><b>マリンメッセ福岡 B館</b><span>2027年3月20日（土）・21日（日）・22日（月）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' %}<a class="btn" href="{{ p.url }}">&amp;TEAM マリンメッセ福岡 B館公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/marine-messe-fukuoka/hotels/">マリンメッセ福岡 B館の近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡 B館 ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="marine-messe-fukuoka" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' %}<a class="btn" href="{{ p.url }}">&amp;TEAM マリンメッセ福岡 B館公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡 B館 ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> マリンメッセ福岡A館周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -278,6 +283,7 @@ faq:
 
 <div class="fl-venue" id="stay-sekisui-heim-super-arena">
   <p class="fl-venue__h"><b>セキスイハイムスーパーアリーナ</b><span>2027年3月26日（金）・27日（土）</span></p>
+  {% include hotels-link.html key="sekisui-heim-super-arena" %}
   <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'sekisui-heim-super-arena' %}<a class="btn" href="{{ p.url }}">&amp;TEAM セキスイハイムスーパーアリーナ公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> セキスイハイムスーパーアリーナ周辺に泊まる<small class="stay-in__pr">PR</small></p>

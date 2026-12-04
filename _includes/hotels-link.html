@@ -1,9 +1,10 @@
 {%- comment -%}
   会場のホテルのページ（/guide/<会場>/hotels/。scripts/venue_hotels_page.py）への案内。ページがある会場だけ出す。
   楽天のデータの箱（venue-hotels.html）の外に置く（規約: APIのデータを出す部分に楽天以外へのリンクを置かない）
+  宿の予約につながるいちばんの入口なので、文字だけのリンクではなく目立つ箱にする（2026-12-04。GA4 で楽天のクリックの多くがホテルのページから）
   使い方: {% include hotels-link.html key="tokyo-dome" %}
 {%- endcomment -%}
 {%- assign _hp = site.guides | where: "venue_key", include.key | where: "guide_category", "hotels" | first -%}
-{%- if _hp and page.url != _hp.url %}{% assign _hn = site.data.venue_hotels[include.key].all.size %}
-<p class="hotels-link"><a href="{{ _hp.url | relative_url }}">{{ site.data.venues[include.key].name }}の近くのホテルを最寄り駅ごとに見る{% if _hn %}（{{ _hn }}軒）{% endif %}</a></p>
+{%- if _hp and page.url != _hp.url %}{% assign _hd = site.data.venue_hotels[include.key] %}{% assign _hn = _hd.n | default: _hd.all.size %}
+<a class="hotels-cta" href="{{ _hp.url | relative_url }}"><span class="hotels-cta__i" aria-hidden="true">🏨</span><span class="hotels-cta__b"><b>{{ site.data.venues[include.key].name }}の近くのホテル{% if _hn %}{{ _hn }}軒{% endif %}を見る</b><small>会場から近い順・最寄り駅ごと{% if _hd.hubs %}・{{ _hd.hubs[0].name }}駅周辺の宿も{% endif %}</small></span><span class="hotels-cta__go" aria-hidden="true">›</span></a>
 {%- endif %}

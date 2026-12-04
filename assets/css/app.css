@@ -1114,8 +1114,13 @@ a.badge { min-height: 32px; }
 .prose .vhotels__h { flex-wrap: wrap; margin: 0 0 4px; font-size: 16px; }
 .vhotels__h .stay-in__pr { flex: none; white-space: nowrap; }
 .vhotels--full .vhotels__h span { order: 3; flex-basis: 100%; }
-.hotels-link { margin: calc(-1 * var(--s-4)) 0 var(--s-6); text-align: right; font-size: 14px; font-weight: 700; }
-.hotels-link a::after { content: " ›"; }
+.hotels-cta { display: flex; align-items: center; gap: var(--s-3); margin: 0 0 var(--s-6); padding: 14px 16px; border: 2px solid var(--accent); border-radius: var(--r-md); background: var(--surface); color: var(--ink); text-decoration: none; }
+.hotels-cta:hover { background: var(--accent-soft); }
+.hotels-cta__i { font-size: 28px; line-height: 1; }
+.hotels-cta__b { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.hotels-cta__b b { font-size: 16px; line-height: 1.4; }
+.hotels-cta__b small { font-size: 13px; color: var(--ink-2); }
+.hotels-cta__go { font-size: 28px; color: var(--accent); font-weight: 700; }
 .vhotels__credit { margin-top: calc(-1 * var(--s-2)); }
 .vhotels__note { margin: 6px 0 0; font-size: 11px; line-height: 1.6; color: var(--ink-2); }
 

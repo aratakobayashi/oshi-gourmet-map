@@ -2,7 +2,7 @@
 layout: post
 title: ももいろクローバーZ（ももクロ） アリーナツアー2027「VOGUE AND ROMANCE」まとめ｜ぴあアリーナMM・ワールド記念ホール・有明アリーナの日程・時刻・セトリ・近くのホテル
 date: '2026-11-23'
-last_modified_at: '2026-12-03'
+last_modified_at: '2026-12-04'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”（ぴあアリーナMM 2027年3月20日（土）・21日（日）、ワールド記念ホール 2027年4月24日（土）・25日（日）、有明アリーナ 2027年5月8日（土）・9日（日））の日程と会場、会場ごとの近い宿と近くのももいろクローバーZの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。

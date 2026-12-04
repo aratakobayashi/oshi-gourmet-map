@@ -2,7 +2,7 @@
 title: Snow Man（スノーマン）ライブ初参戦ガイド｜メンバーカラー・定番曲・予習のライブ映像・5大ドームツアー2026-2027
 description: Snow Man（スノーマン）のライブにはじめて行く人のために、大手報道と公式YouTubeで確かめたことをまとめました。『Snow Man DOME TOUR 2026-2027 ALL SUITE』（バンテリンドーム ナゴヤ・みずほPayPayドーム福岡・東京ドーム・京セラドーム大阪）の開演時刻、9人のメンバーとメンバーカラー、アルバム『AMENITY』、前回のドームツアーとスタジアムの様子、定番曲、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。
 date: '2026-11-26'
-last_modified_at: '2026-12-03'
+last_modified_at: '2026-12-04'
 guide_category: firstlive
 group: snowman
 thumbnail: /assets/img/guide/snowman-first-live.webp
@@ -201,7 +201,8 @@ faq:
 
 <div class="fl-venue" id="stay-mizuho-paypay-dome">
   <p class="fl-venue__h"><b>みずほPayPayドーム福岡</b><span>2026年12月4日（金）・5日（土）・6日（日）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'mizuho-paypay-dome' %}<a class="btn" href="{{ p.url }}">Snow Man みずほPayPayドーム福岡公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/mizuho-paypay-dome/hotels/">みずほPayPayドーム福岡の近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡 ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="mizuho-paypay-dome" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'mizuho-paypay-dome' %}<a class="btn" href="{{ p.url }}">Snow Man みずほPayPayドーム福岡公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡 ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> みずほPayPayドーム福岡周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -213,7 +214,8 @@ faq:
 
 <div class="fl-venue" id="stay-tokyo-dome">
   <p class="fl-venue__h"><b>東京ドーム</b><span>2026年12月23日（水）・24日（木）・25日（金）・26日（土）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'tokyo-dome' %}<a class="btn" href="{{ p.url }}">Snow Man 東京ドーム公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/tokyo-dome/hotels/">東京ドームの近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="tokyo-dome" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'tokyo-dome' %}<a class="btn" href="{{ p.url }}">Snow Man 東京ドーム公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> 東京ドーム周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">
@@ -225,7 +227,8 @@ faq:
 
 <div class="fl-venue" id="stay-kyocera-dome-osaka">
   <p class="fl-venue__h"><b>京セラドーム大阪</b><span>2027年1月4日（月）・5日（火）・6日（水）・7日（木）</span></p>
-  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'kyocera-dome-osaka' %}<a class="btn" href="{{ p.url }}">Snow Man 京セラドーム大阪公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/kyocera-dome-osaka/hotels/">京セラドーム大阪の近くのホテル（最寄り駅ごと）</a><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
+  {% include hotels-link.html key="kyocera-dome-osaka" %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'kyocera-dome-osaka' %}<a class="btn" href="{{ p.url }}">Snow Man 京セラドーム大阪公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> 京セラドーム大阪周辺に泊まる<small class="stay-in__pr">PR</small></p>
     <div class="btn-row">

@@ -2,7 +2,7 @@
 layout: post
 title: BE:FIRST（ビーファースト） 5th Anniversary DOME TOUR 2027まとめ｜東京ドーム・京セラドーム大阪・みずほPayPayドーム福岡・ベルーナドームの日程・時刻・セトリ・近くのホテル
 date: '2026-11-23'
-last_modified_at: '2026-12-03'
+last_modified_at: '2026-12-04'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: BE:FIRST 5th Anniversary DOME TOUR 2027（東京ドーム 2027年1月11日（月）・12日（火）、京セラドーム大阪 2027年1月16日（土）・17日（日）、みずほPayPayドーム福岡 2027年2月13日（土）・14日（日）、ベルーナドーム 2027年3月6日（土）・7日（日））の日程と会場、会場ごとの近い宿と近くのBE:FIRSTの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -151,7 +151,7 @@ thumbnail: /assets/img/posts/befirst-dome-tour-2027/thumb.webp
 <h3 class="fl-h3">東京ドーム（2027年1月11日（月）・12日（火））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-soon" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">これから</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">受付中</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売・公式リセール</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（4）</summary>
@@ -167,7 +167,7 @@ thumbnail: /assets/img/posts/befirst-dome-tour-2027/thumb.webp
 <h3 class="fl-h3">京セラドーム大阪（2027年1月16日（土）・17日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-soon" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">これから</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">受付中</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売・公式リセール</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（4）</summary>
@@ -183,7 +183,7 @@ thumbnail: /assets/img/posts/befirst-dome-tour-2027/thumb.webp
 <h3 class="fl-h3">みずほPayPayドーム福岡（2027年2月13日（土）・14日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-soon" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">これから</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">受付中</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売・公式リセール</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（4）</summary>
@@ -199,7 +199,7 @@ thumbnail: /assets/img/posts/befirst-dome-tour-2027/thumb.webp
 <h3 class="fl-h3">ベルーナドーム（2027年3月6日（土）・7日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-soon" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">これから</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-03T18:00" data-e="2026-12-10T23:59"><span class="tk__st">受付中</span><b class="tk__n">アップグレード抽選（SS席）</b><span class="tk__p">12月3日（木）18:00〜12月10日（木）23:59</span><span class="tk__w">BESTY・B-Town先行で一般指定席に当選・入金した人・SS席（特典つき・当日渡し。同行者もBESTYかB-Townの会員。即時決済のみ。当落は12月18日17:00から。SS席の一般販売はなし）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/news/63/" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売・公式リセール</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://befirst.tokyo/tour/dometour2027/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（4）</summary>

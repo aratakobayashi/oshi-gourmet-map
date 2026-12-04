@@ -2,7 +2,7 @@
 layout: post
 title: ENHYPEN（エンハイフン） BLOOD SAGA IN JAPAN ドームツアー2026-2027まとめ｜東京ドーム・バンテリンドーム ナゴヤ・みずほPayPayドーム福岡・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-11-23'
-last_modified_at: '2026-12-03'
+last_modified_at: '2026-12-04'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN（東京ドーム 2026年12月1日（火）・2日（水）、バンテリンドーム ナゴヤ 2026年12月26日（土）・27日（日）、みずほPayPayドーム福岡 2027年2月6日（土）・7日（日）、京セラドーム大阪 2027年2月19日（金）・20日（土））の日程と会場、会場ごとの近い宿と近くのENHYPENの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
