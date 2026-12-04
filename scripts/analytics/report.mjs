@@ -184,7 +184,7 @@ try {
   summary.push('', '### クリックの多い検索語（上位20）', '')
   queries.slice(0, 20).forEach(r => summary.push(`- ${r.query}：クリック ${r.clicks}・表示 ${r.impressions}・順位 ${r.position}`))
   summary.push('', '### 「ホテル・宿」を含む検索語（上位20）', '')
-  queries.filter(r => /ホテル|宿|泊|hotel/i.test(r.query)).slice(0, 20).forEach(r => summary.push(`- ${r.query}：クリック ${r.clicks}・表示 ${r.impressions}・順位 ${r.position}`))
+  queries.filter(r => /ホテル|宿泊|泊ま|hotel/i.test(r.query)).slice(0, 20).forEach(r => summary.push(`- ${r.query}：クリック ${r.clicks}・表示 ${r.impressions}・順位 ${r.position}`))
   summary.push('', '### 表示は多いのにクリックが少ない検索語（伸びしろ）', '')
   queries.filter(r => r.impressions >= 100 && r.ctr < 2).sort((a, b) => b.impressions - a.impressions).slice(0, 20)
     .forEach(r => summary.push(`- ${r.query}：表示 ${r.impressions}・クリック率 ${r.ctr}%・順位 ${r.position}`))
