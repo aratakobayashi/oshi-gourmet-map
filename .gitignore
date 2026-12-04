@@ -16,3 +16,4 @@ __pycache__/
 scripts/cache/
 scripts/.cache/
 .claude/worktrees/
+analytics-out/

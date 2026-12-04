@@ -309,6 +309,13 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - 出典が確かめられない店・どの店舗か分からない店（差し入れ・インスタの写真だけ等）は載せない
 - グループを広げる範囲（2026-10-12 決定）: アイドルを優先しつつ、芸人・タレントが出るグルメ番組（酒場放浪記・町中華で飲ろうぜ・オモウマい店・せっかくグルメ など。番組ごとに1グループ）も足す。食べ歩き系YouTuber（SUSURU TV. など）は後回し。目標はグループ数・店数とも今の2倍以上
 
+## 数字の取り出し（2026-12-04〜。.github/workflows/analytics-report.yml）
+- 毎週月曜 日本時間6:23（手動は Actions → Analytics report → Run workflow）に `scripts/analytics/report.mjs` が GA4（Data API）と Search Console（Search Analytics API）から直近28日と前の28日の数字を取り出し、成果物（artifact「analytics」・90日）に JSON と summary.md を残す。bonsai-catalog と同じ仕組み（外部ライブラリなし・サービスアカウントの JWT）
+- 必要: Secrets の `GOOGLE_SA_KEY`（読み取り専用のサービスアカウントの鍵の JSON。GA4 のプロパティに「閲覧者」、Search Console に「制限付き」ユーザーとして招待）。Variables の GA4_PROPERTY_ID・GSC_SITE は任意（空なら探す）
+- 公開リポジトリなので、実行ページの Summary とログには数字を出さない（取れたかどうかとファイル名だけ）。成果物は GitHub にログインした人なら見られる点に注意
+- 取り出すもの: GA4＝合計・日別・ページ・流入元・ランディングページ・イベント・端末・affiliate_click のページ別／リンク先ドメイン別（楽天・じゃらん・一休＝収益あり、食べログ・ホットペッパー＝なし）／ドメイン×ページ・ホテルのページへの流入・カスタム定義 link_place・aff_service（登録されていれば）。Search Console＝検索語・ページ・検索語×ページ・日別・端末と、summary に「ホテル・宿」を含む検索語・伸びしろ・8〜20位
+- Claude が読むとき: `gh api repos/aratakobayashi/oshi-gourmet-map/actions/artifacts` で最新の analytics を探し、archive_download_url を取って scratchpad に展開して読む
+
 ## 週1回の自動更新（2026-10-13〜。.github/workflows/weekly-update.yml）
 - 毎週月曜 日本時間5:50ごろ（手動は Actions → Weekly update → Run workflow。dry_run にチェックで書き込みなし）。`scripts/weekly/run.py` が情報源ごとに新しい回の店を候補にし、`scripts/merge_candidates.py`（国土地理院で番地まで一致・同じグループの重複なし・画像あり）を通った店だけ data/shops.json に足す → `build_pages.sh --no-commit` → `check_articles.py --strict`（エラーなら commit しない）→ main に commit・push → 同じワークフローでサイトを作って公開（GITHUB_TOKEN の push では deploy-site.yml が動かないため）。足した店が0件なら commit しない
 - YouTube の channels に 裏なんばちゃん【NMB48公式】（name_address。概要欄の「店名：」「場所：〒…」「出演：」。2026-10-20）。場所が地図リンクだけの回は見送り（Summary に「住所が地図のリンクだけ」）
