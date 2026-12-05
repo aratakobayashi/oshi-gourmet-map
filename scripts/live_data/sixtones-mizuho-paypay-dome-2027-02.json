@@ -1,0 +1,29 @@
+{
+ "slug": "sixtones-mizuho-paypay-dome-2027-02",
+ "group": "sixtones",
+ "tour": "SixTONES ドームツアー「1’MM AHEAD」",
+ "official_url": "https://www.sixtones.jp/live/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "SixTONES公式サイト（LIVE：1’MM AHEAD 日程と開演時刻）",
+   "url": "https://www.sixtones.jp/live/"
+  },
+  {
+   "label": "SixTONES公式サイト（ドームツアー決定のお知らせ）",
+   "url": "https://www.sixtones.jp/news/484/"
+  }
+ ],
+ "venue_key": "mizuho-paypay-dome",
+ "venue_official": "みずほPayPayドーム福岡",
+ "pref": "",
+ "dates": [
+  "2027-02-20",
+  "2027-02-21"
+ ],
+ "times": {
+  "2027-02-20": "開演18:00",
+  "2027-02-21": "開演17:00"
+ },
+ "public_note": "日程と開演の時刻はSixTONES公式サイトより。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

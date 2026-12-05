@@ -2,10 +2,10 @@
 layout: post
 title: LE SSERAFIM（ルセラ） 京セラドーム大阪公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-04'
-checked_at: '2026-11-25'
+last_modified_at: '2026-12-05'
+checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
-description: LE SSERAFIM『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』の京セラドーム大阪公演（2026年12月19日（土）・20日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年11月25日時点の公式発表です。
+description: LE SSERAFIM『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』の京セラドーム大阪公演（2026年12月19日（土）・20日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
 group: kpop_lesserafim
 genre: ライブ
 article_type: live
@@ -25,10 +25,10 @@ tags:
 - 遠征
 - 聖地巡礼
 sources:
-- label: LE SSERAFIM公式（HYBE JAPAN 公演特設ページ）
+- label: HYBE JAPAN（京セラドーム大阪公演ページ）
   url: https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka
-- label: HYBE JAPAN EVENTS
-  url: https://www.hybejapan.events/
+- label: LE SSERAFIM JAPAN公式（開催決定のお知らせ）
+  url: https://www.le-sserafim.jp/news/0fbf87ba1d6c
 - label: 京セラドーム大阪公式サイト（アクセス）
   url: https://www.kyoceradome-osaka.jp/access/
 - label: 施設概要（ドームデータ）
@@ -38,16 +38,18 @@ sources:
 shop_ids: []
 faq:
 - q: LE SSERAFIMの京セラドーム大阪公演はいつですか？
-  a: 2026年12月19日（土）・20日（日）です（2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA）。12月19日は開場15:00／開演17:00。12月20日は開場14:00／開演16:00。2026年11月25日時点の公式発表で、変わることがあります。最新はLE SSERAFIMの公式サイトで確かめてください。
+  a: 2026年12月19日（土）・20日（日）です（2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA）。12月19日は開場15:00／開演17:00。12月20日は開場14:00／開演16:00。2026年12月5日時点の公式発表で、変わることがあります。最新はLE SSERAFIMの公式サイトで確かめてください。
 - q: 京セラドーム大阪の最寄り駅はどこですか？
   a: 地下鉄 ドーム前千代崎駅です（1番出口・徒歩すぐ）。阪神 ドーム前駅からは1・2出口・徒歩すぐ。JR 大正駅からは徒歩約7分。
 - q: 京セラドーム大阪に持ち込めないものは？
   a: 会場のルールで、飲食物（持ち込み遠慮）、凍らせたペットボトル、1,000mlを超えるペットボトル、ビン・缶、ペット、危険物・クーラーボックスは持ち込めません。うちわ・ペンライト・双眼鏡などの扱いは公演ごとに主催者が決めるので、LE SSERAFIMの公式の案内で確かめてください。
+- q: LE SSERAFIMの京セラドーム大阪公演のチケットの受付は？
+  a: FEARNOT Membership (JP) 会員先行（9月4日〜9月10日）、FEARNOT Membership (JP) 会員2次先行（9月18日〜9月24日）、ローチケ LEncoreカード会員・プレリクエスト抽選先行（9月25日〜10月5日）、VIP席アップグレード抽選（10月16日〜10月21日）、一般先行（10月10日〜。予定枚数に達し次第終了）、一般発売（11月7日〜。予定枚数に達し次第終了）があります（2026年12月5日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、京セラドーム大阪から近い順に宿を載せています（楽天トラベル）。「京セラドーム大阪周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- LE SSERAFIM『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』の京セラドーム大阪公演は2026年12月19日（土）・20日（日）（2026年11月25日時点の公式発表）
+- LE SSERAFIM『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』の京セラドーム大阪公演は2026年12月19日（土）・20日（日）（2026年12月5日時点の公式発表）
 - 最寄り駅は地下鉄 ドーム前千代崎駅（1番出口・徒歩すぐ）。阪神 ドーム前駅からは1・2出口・徒歩すぐ
 - '会場のルールで持ち込めないもの: 飲食物（持ち込み遠慮）、凍らせたペットボトル、1,000mlを超えるペットボトル、ビン・缶（公演ごとの案内も確かめる）'
 - 会場の近くのほかの推しの聖地
@@ -78,11 +80,11 @@ thumbnail: /assets/img/posts/kpop-lesserafim-kyocera-dome-osaka-2026-12/thumb.we
 {% include live-list.html group="kpop_lesserafim" title="LE SSERAFIMのこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>LE SSERAFIM</strong>『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』の<strong>京セラドーム大阪</strong>公演は、<strong>2026年12月19日（土）・20日（日）</strong>です（<a href="https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka" target="_blank" rel="noopener">公式の公演情報</a>・2026年11月25日時点）。この記事では、京セラドーム大阪への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、LE SSERAFIMのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>LE SSERAFIM</strong>『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』の<strong>京セラドーム大阪</strong>公演は、<strong>2026年12月19日（土）・20日（日）</strong>です（<a href="https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月5日時点）。この記事では、京セラドーム大阪への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、LE SSERAFIMのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2026-12-19" data-e="2026-12-20"><b>公演日</b>2026年12月19日（土）・20日（日）</p>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#tickets">チケット</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 京セラドーム大阪周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
@@ -94,6 +96,8 @@ thumbnail: /assets/img/posts/kpop-lesserafim-kyocera-dome-osaka-2026-12/thumb.we
 
 {% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
 
+<p class="first-live">はじめてLE SSERAFIMのライブに行くなら：<a href="/guide/kpop-lesserafim-first-live/">ルセラのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -103,7 +107,27 @@ thumbnail: /assets/img/posts/kpop-lesserafim-kyocera-dome-osaka-2026-12/thumb.we
 
 <p>会場：<strong>京セラドーム大阪</strong>（大阪府）。公演名：2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA。</p>
 
-<p class="note">日程・時刻は2026年11月25日時点の<a href="https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
+<p class="note">12月20日の公演は、ABEMAで無料生中継されます（公式のお知らせ）。</p>
+
+<p class="note">日程・時刻は2026年12月5日時点の<a href="https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
+
+<h2 id="tickets">チケットの受付</h2>
+
+<p>京セラドーム大阪公演のチケットの受付です（2026年12月5日時点の公式発表）。</p>
+
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-10-10T13:00" data-e=""><span class="tk__st">発売中</span><b class="tk__n">一般先行</b><span class="tk__p">10月10日（土）13:00〜（予定枚数に達し次第終了）</span><span class="tk__w">どなたでも・先着（1公演4枚まで）</span><a class="tk__go" href="https://www.le-sserafim.jp/news/332313879668" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-11-07T10:00" data-e=""><span class="tk__st">発売中</span><b class="tk__n">一般発売</b><span class="tk__p">11月7日（土）10:00〜（予定枚数に達し次第終了）</span><span class="tk__w">どなたでも・先着（1公演4枚まで）</span><a class="tk__go" href="https://www.le-sserafim.jp/news/332313879668" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+<details class="tk-done"><summary>終わった受付（4）</summary>
+<ol class="tk-list">
+  <li class="tk is-done" data-s="2026-09-04T13:00" data-e="2026-09-10T23:59"><span class="tk__st">終了</span><b class="tk__n">FEARNOT Membership (JP) 会員先行</b><span class="tk__p">9月4日（金）13:00〜9月10日（木）23:59</span><span class="tk__w">ファンクラブ FEARNOT Membership (JP) の会員（同行者は会員でなくてよい）・抽選</span><a class="tk__go" href="https://www.le-sserafim.jp/news/34281e5b5c57" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-09-18T17:00" data-e="2026-09-24T23:59"><span class="tk__st">終了</span><b class="tk__n">FEARNOT Membership (JP) 会員2次先行</b><span class="tk__p">9月18日（金）17:00〜9月24日（木）23:59</span><span class="tk__w">FEARNOT Membership (JP) の会員・抽選</span><a class="tk__go" href="https://www.le-sserafim.jp/news/cbabb5124a09" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-09-25T17:00" data-e="2026-10-05T23:59"><span class="tk__st">終了</span><b class="tk__n">ローチケ LEncoreカード会員・プレリクエスト抽選先行</b><span class="tk__p">9月25日（金）17:00〜10月5日（月）23:59</span><span class="tk__w">ローソンチケット・抽選（1公演4枚まで）</span><a class="tk__go" href="https://www.le-sserafim.jp/news/c3c8ff82cde6" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-16T17:00" data-e="2026-10-21T23:59"><span class="tk__st">終了</span><b class="tk__n">VIP席アップグレード抽選</b><span class="tk__p">10月16日（金）17:00〜10月21日（水）23:59</span><span class="tk__w">会員先行で指定席に当選・入金した人（同行者もJPの会員）・VIP席（アリーナエリアとサウンドチェックイベントつき）</span><a class="tk__go" href="https://www.le-sserafim.jp/news/f466a777ff2d" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+</details>
+<p class="note">3歳以上はチケットが必要で、3歳未満は入れません。ファンクラブの受付のチケットはローソン・ミニストップで発券する紙のチケットです。転売・譲渡は禁止（家族・友人へ渡すのも不可）。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="access">会場への行き方</h2>
 
@@ -151,7 +175,7 @@ thumbnail: /assets/img/posts/kpop-lesserafim-kyocera-dome-osaka-2026-12/thumb.we
 
 <h2 id="seichi">会場の近くのLE SSERAFIMの聖地</h2>
 
-<p>2026年11月時点で、大阪府にLE SSERAFIMのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12時点で、大阪府にLE SSERAFIMのメンバーが行ったお店は登録されていません。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 
@@ -183,6 +207,7 @@ thumbnail: /assets/img/posts/kpop-lesserafim-kyocera-dome-osaka-2026-12/thumb.we
 
 <ul>
   <li><a href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/kpop-lesserafim-first-live/">ルセラのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.kpop_lesserafim.u }}">LE SSERAFIMのお店一覧</a>（グループのページ）</li>
 </ul>
 

@@ -1,0 +1,29 @@
+{
+ "slug": "sixtones-sapporo-dome-2027-03",
+ "group": "sixtones",
+ "tour": "SixTONES ドームツアー「1’MM AHEAD」",
+ "official_url": "https://www.sixtones.jp/live/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "SixTONES公式サイト（LIVE：1’MM AHEAD 日程と開演時刻）",
+   "url": "https://www.sixtones.jp/live/"
+  },
+  {
+   "label": "SixTONES公式サイト（ドームツアー決定のお知らせ）",
+   "url": "https://www.sixtones.jp/news/484/"
+  }
+ ],
+ "venue_key": "sapporo-dome",
+ "venue_official": "大和ハウス プレミストドーム",
+ "pref": "",
+ "dates": [
+  "2027-03-06",
+  "2027-03-07"
+ ],
+ "times": {
+  "2027-03-06": "開演18:00",
+  "2027-03-07": "開演15:00"
+ },
+ "public_note": "日程と開演の時刻はSixTONES公式サイトより。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

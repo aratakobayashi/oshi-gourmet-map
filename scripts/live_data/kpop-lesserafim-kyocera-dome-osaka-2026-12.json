@@ -3,15 +3,15 @@
  "group": "kpop_lesserafim",
  "tour": "2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA",
  "official_url": "https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka",
- "checked_at": "2026-11-25",
+ "checked_at": "2026-12-05",
  "sources": [
   {
-   "label": "LE SSERAFIM公式（HYBE JAPAN 公演特設ページ）",
+   "label": "HYBE JAPAN（京セラドーム大阪公演ページ）",
    "url": "https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka"
   },
   {
-   "label": "HYBE JAPAN EVENTS",
-   "url": "https://www.hybejapan.events/"
+   "label": "LE SSERAFIM JAPAN公式（開催決定のお知らせ）",
+   "url": "https://www.le-sserafim.jp/news/0fbf87ba1d6c"
   }
  ],
  "venue_key": "kyocera-dome-osaka",
@@ -25,5 +25,59 @@
   "2026-12-19": "開場15:00／開演17:00",
   "2026-12-20": "開場14:00／開演16:00"
  },
- "note": "2026年夏の日本ツアー（PUREFLOW IN JAPAN）の追加公演"
+ "note": "2026年夏の日本ツアー（PUREFLOW IN JAPAN）の追加公演",
+ "tickets": [
+  {
+   "name": "FEARNOT Membership (JP) 会員先行",
+   "start": "2026-09-04T13:00",
+   "end": "2026-09-10T23:59",
+   "who": "ファンクラブ FEARNOT Membership (JP) の会員（同行者は会員でなくてよい）",
+   "what": "抽選",
+   "url": "https://www.le-sserafim.jp/news/34281e5b5c57"
+  },
+  {
+   "name": "FEARNOT Membership (JP) 会員2次先行",
+   "start": "2026-09-18T17:00",
+   "end": "2026-09-24T23:59",
+   "who": "FEARNOT Membership (JP) の会員",
+   "what": "抽選",
+   "url": "https://www.le-sserafim.jp/news/cbabb5124a09"
+  },
+  {
+   "name": "ローチケ LEncoreカード会員・プレリクエスト抽選先行",
+   "start": "2026-09-25T17:00",
+   "end": "2026-10-05T23:59",
+   "who": "ローソンチケット",
+   "what": "抽選（1公演4枚まで）",
+   "url": "https://www.le-sserafim.jp/news/c3c8ff82cde6"
+  },
+  {
+   "name": "VIP席アップグレード抽選",
+   "start": "2026-10-16T17:00",
+   "end": "2026-10-21T23:59",
+   "who": "会員先行で指定席に当選・入金した人（同行者もJPの会員）",
+   "what": "VIP席（アリーナエリアとサウンドチェックイベントつき）",
+   "url": "https://www.le-sserafim.jp/news/f466a777ff2d"
+  },
+  {
+   "name": "一般先行",
+   "start": "2026-10-10T13:00",
+   "end": "",
+   "who": "どなたでも",
+   "what": "先着（1公演4枚まで）",
+   "note": "予定枚数に達し次第終了",
+   "url": "https://www.le-sserafim.jp/news/332313879668"
+  },
+  {
+   "name": "一般発売",
+   "start": "2026-11-07T10:00",
+   "end": "",
+   "who": "どなたでも",
+   "what": "先着（1公演4枚まで）",
+   "note": "予定枚数に達し次第終了",
+   "url": "https://www.le-sserafim.jp/news/332313879668"
+  }
+ ],
+ "tickets_note": "3歳以上はチケットが必要で、3歳未満は入れません。ファンクラブの受付のチケットはローソン・ミニストップで発券する紙のチケットです。転売・譲渡は禁止（家族・友人へ渡すのも不可）。",
+ "public_note": "12月20日の公演は、ABEMAで無料生中継されます（公式のお知らせ）。"
 }

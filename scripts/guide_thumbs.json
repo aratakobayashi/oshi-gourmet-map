@@ -773,5 +773,162 @@
   "logo_text": "Juliet",
   "logo_sub": "DOME",
   "out": "assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb"
+ },
+ "kpop-lesserafim-first-live": {
+  "color": "#0ea5e9",
+  "group": "kpop_lesserafim",
+  "bg": [
+   "#04182a",
+   "#0a2f4f",
+   "#020c16"
+  ],
+  "lights": [
+   "#e0f2fe",
+   "#7dd3fc",
+   "#38bdf8",
+   "#f0abfc",
+   "#ffffff"
+  ],
+  "label": "はじめてのライブ",
+  "title": "ルセラ",
+  "sub": "ルセラのライブに\nはじめて行く人へ",
+  "chips": [
+   "京セラドーム",
+   "本人確認",
+   "ライトスティック",
+   "予習の曲"
+  ],
+  "logo_text": "OSAKA",
+  "logo_sub": "FIRST LIVE"
+ },
+ "sixtones-dome-tour-2027-1mm-ahead": {
+  "color": "#7c3aed",
+  "group": "sixtones",
+  "bg": [
+   "#0b0b1a",
+   "#1e1b3a",
+   "#05050d"
+  ],
+  "lights": [
+   "#7c3aed",
+   "#ffffff",
+   "#f0abfc",
+   "#7dd3fc"
+  ],
+  "label": "ツアーまとめ",
+  "title": "SixTONES",
+  "sub": "DOME TOUR 2027\n1’MM AHEAD",
+  "chips": [
+   "福岡 2.20〜",
+   "東京 4.18〜20",
+   "近くの宿"
+  ],
+  "logo_text": "AHEAD",
+  "logo_sub": "TOUR",
+  "out": "assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb"
+ },
+ "naniwa-dome-live-2026-2027": {
+  "color": "#f97316",
+  "group": "naniwa",
+  "bg": [
+   "#0b0b1a",
+   "#1e1b3a",
+   "#05050d"
+  ],
+  "lights": [
+   "#f97316",
+   "#ffffff",
+   "#f0abfc",
+   "#7dd3fc"
+  ],
+  "label": "ツアーまとめ",
+  "title": "なにわ男子",
+  "sub": "DOME LIVE 2026-2027\nND⁵+",
+  "chips": [
+   "大阪 12.31・1.1",
+   "東京 1.15・16",
+   "近くの宿"
+  ],
+  "logo_text": "ND5+",
+  "logo_sub": "TOUR",
+  "out": "assets/img/posts/naniwa-dome-live-2026-2027/thumb"
+ },
+ "travisjapan-jewelry-basket-2027": {
+  "color": "#0ea5e9",
+  "group": "travisjapan",
+  "bg": [
+   "#0b0b1a",
+   "#1e1b3a",
+   "#05050d"
+  ],
+  "lights": [
+   "#0ea5e9",
+   "#ffffff",
+   "#f0abfc",
+   "#7dd3fc"
+  ],
+  "label": "ツアーまとめ",
+  "title": "トラジャ",
+  "sub": "Concert Tour 2027\nJewelry Basket",
+  "chips": [
+   "横浜 1.4〜",
+   "7会場",
+   "近くの宿"
+  ],
+  "logo_text": "JEWELRY",
+  "logo_sub": "TOUR",
+  "out": "assets/img/posts/travisjapan-jewelry-basket-2027/thumb"
+ },
+ "sakurazaka46-arena-tour-2027": {
+  "color": "#e11d48",
+  "group": "sakurazaka46",
+  "bg": [
+   "#0b0b1a",
+   "#1e1b3a",
+   "#05050d"
+  ],
+  "lights": [
+   "#e11d48",
+   "#ffffff",
+   "#f0abfc",
+   "#7dd3fc"
+  ],
+  "label": "ツアーまとめ",
+  "title": "櫻坂46",
+  "sub": "ARENA TOUR 2027",
+  "chips": [
+   "名古屋 3.10〜",
+   "さいたま 4.21・22",
+   "近くの宿"
+  ],
+  "logo_text": "ARENA",
+  "logo_sub": "TOUR",
+  "out": "assets/img/posts/sakurazaka46-arena-tour-2027/thumb"
+ },
+ "kpop-aespa-synk-complaexity-in-japan-2027": {
+  "color": "#a855f7",
+  "group": "kpop_aespa",
+  "bg": [
+   "#0b0b1a",
+   "#1e1b3a",
+   "#05050d"
+  ],
+  "lights": [
+   "#a855f7",
+   "#ffffff",
+   "#f0abfc",
+   "#7dd3fc"
+  ],
+  "label": "ツアーまとめ",
+  "title": "aespa",
+  "sub": "LIVE TOUR 2027\nin JAPAN",
+  "chips": [
+   "東京 3.6・7",
+   "大阪 4.3・4",
+   "近くの宿"
+  ],
+  "logo_text": "SYNK",
+  "logo_sub": "TOUR",
+  "out": "assets/img/posts/kpop-aespa-synk-complaexity-in-japan-2027/thumb"
  }
 }

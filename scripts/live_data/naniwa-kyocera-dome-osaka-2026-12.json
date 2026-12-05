@@ -1,0 +1,29 @@
+{
+ "slug": "naniwa-kyocera-dome-osaka-2026-12",
+ "group": "naniwa",
+ "tour": "なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～",
+ "official_url": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2026&monthId=12&cat=concert",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "京セラドーム大阪 スケジュール（日程・開演）",
+   "url": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2026&monthId=12&cat=concert"
+  },
+  {
+   "label": "モデルプレス（ドームライブの日程）",
+   "url": "https://mdpr.jp/music/detail/4866963"
+  }
+ ],
+ "venue_key": "kyocera-dome-osaka",
+ "venue_official": "京セラドーム大阪",
+ "pref": "",
+ "dates": [
+  "2026-12-31",
+  "2027-01-01"
+ ],
+ "times": {
+  "2026-12-31": "開演22:00",
+  "2027-01-01": "開演18:00"
+ },
+ "public_note": "12月31日は22:00開演の年越し公演で、18歳未満は保護者の承諾書と同伴が必要と案内されています（京セラドーム大阪のスケジュール）。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}
