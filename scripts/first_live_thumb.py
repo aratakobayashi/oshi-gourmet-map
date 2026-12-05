@@ -46,7 +46,8 @@ def page(d, img_b64):
     logo = (f'<div class="logo"><img src="data:image/jpeg;base64,{img_b64}" alt=""></div>' if img_b64 else
             f'<div class="logo logo--txt"><b>{e(d.get("logo_text", t))}</b><small>{e(d.get("logo_sub", ""))}</small></div>')
     bg = d.get('bg', ['#2a0f22', '#3b0f2c', '#16091a'])
-    size = 150 if len(t) <= 6 else (116 if len(t) <= 9 else 92)
+    tw = sum(1 if ord(c) > 255 else .6 for c in t)  # 全角1・半角0.6で幅を見積もる
+    size = 150 if tw <= 4 else (116 if tw <= 5.6 else 92)
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>
 body{{margin:0}}
 #t{{position:relative;width:1200px;height:675px;overflow:hidden;font-family:"IPAPGothic","IPAGothic","Hiragino Sans","Noto Sans JP",sans-serif;

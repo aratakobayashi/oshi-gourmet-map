@@ -217,13 +217,19 @@ def build(gid):
                  '    </div>\n  </div>\n</div>')
     b.append(f'{{% include live-list.html group="{d["group"]}" title="{esc(name)}のこれからの公演（参戦ガイド）" %}}')
 
-    b.append(f'<h2 id="seichi">🍽 ライブの前後に、メンバーが行ったお店へ</h2>')
-    b.append(f'<p>{esc(name)}のメンバーが番組やYouTubeで訪れたお店を、このサイトで{{{{ site.data.group_ix.{d["group"]}.n }}}}軒載せています。会場の近くのお店は、各公演の参戦ガイドの「会場の近くの{esc(name)}の聖地」にまとめています。</p>')
+    has_shops = d['group'] in J('_data/group_ix.json')
+    if has_shops:
+        b.append(f'<h2 id="seichi">🍽 ライブの前後に、メンバーが行ったお店へ</h2>')
+        b.append(f'<p>{esc(name)}のメンバーが番組やYouTubeで訪れたお店を、このサイトで{{{{ site.data.group_ix.{d["group"]}.n }}}}軒載せています。会場の近くのお店は、各公演の参戦ガイドの「会場の近くの{esc(name)}の聖地」にまとめています。</p>')
+    else:
+        # まだお店のないグループ: 会場の近くの、ほかの推しの聖地を出す
+        b.append('<h2 id="seichi">🍽 ライブの前後に、会場の近くの推しの聖地へ</h2>')
+        b.append(f'<p>{esc(name)}のメンバーが訪れたお店は、このサイトにはまだありません。会場の近くにある、ほかのアイドルやテレビ番組の聖地を並べました。</p>')
     # 会場ごとに、近くのグループの店3軒（3km以内が3軒未満なら10kmまで）
     sys.path.insert(0, os.path.join(ROOT, 'scripts'))
     import tour_article as TA
     S_, cards_ = J('data/shops.json'), J('_data/shop_cards.json')
-    own = [x for x in S_ if d['group'] in (x.get('groups') or [x.get('group')]) and not x.get('closed') and x.get('lat') and x.get('lng')
+    own = [x for x in S_ if (not has_shops or d['group'] in (x.get('groups') or [x.get('group')])) and not x.get('closed') and x.get('lat') and x.get('lng')
            and x['id'] in cards_ and not x.get('location_unverified')]
     for sh in shows:
         v_ = venues[sh['venue_key']]
@@ -237,8 +243,11 @@ def build(gid):
         b.append(f'<h3 class="fl-h3">{esc(sh.get("venue_name") or v_["name"])}の近く（{r_}km以内に{len(near)}軒）</h3>')
         b.append('<ul class="wrs">' + ''.join(
             f'<li class="wr">{{% include wr-open.html id="{x["id"]}" %}}<span class="wr__k">{TA.ym(x.get("visited_date"))}</span><b class="wr__name">{esc(x["name"])}</b>'
-            f'<span class="wr__t">{esc(TA.row_text(x, km_, d["group"]))}</span>{{% include wr-close.html id="{x["id"]}" %}}</li>' for km_, x in near[:3]) + '</ul>')
-    b.append(f'<div class="pf-cta">\n  <p>{esc(name)}の聖地を探す</p>\n  <span>メンバーが行ったお店を、地図やまとめ記事で。</span>\n'
+            f'<span class="wr__t">{esc(TA.row_text(x, km_, d["group"] if has_shops else (x.get("group") or "")))}</span>{{% include wr-close.html id="{x["id"]}" %}}</li>' for km_, x in near[:3]) + '</ul>')
+    if not has_shops:
+        b.append('<div class="pf-cta">\n  <p>推しの聖地を探す</p>\n  <span>アイドル・芸人・番組が行ったお店を、地図で。</span>\n  <a class="btn" href="/shops/?view=map">地図でお店を探す</a>\n</div>')
+    else:
+      b.append(f'<div class="pf-cta">\n  <p>{esc(name)}の聖地を探す</p>\n  <span>メンバーが行ったお店を、地図やまとめ記事で。</span>\n'
              + (f'  <a class="btn" href="{d["matome_url"]}">{esc(name)}の聖地巡礼まとめ</a>\n' if d.get('matome_url') else '')
              + f'  <a class="btn" href="/shops/?g={d["group"]}&amp;view=map">地図で{esc(name)}のお店を見る</a>\n</div>')
 

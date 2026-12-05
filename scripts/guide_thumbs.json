@@ -982,5 +982,84 @@
   "logo_text": "XG",
   "logo_sub": "DOME",
   "out": "assets/img/posts/xg-the-core-final-dome-2027/thumb"
+ },
+ "sixtones-first-live": {
+  "color": "#7c3aed",
+  "group": "sixtones",
+  "bg": [
+   "#0b0b1a",
+   "#1e1b3a",
+   "#05050d"
+  ],
+  "lights": [
+   "#ef4444",
+   "#ec4899",
+   "#ffffff",
+   "#facc15",
+   "#22c55e",
+   "#3b82f6"
+  ],
+  "label": "はじめてのライブ",
+  "title": "SixTONES",
+  "sub": "ストーンズのライブに\nはじめて行く人へ",
+  "chips": [
+   "ドームツアー2027",
+   "メンバーカラー6色",
+   "定番曲13曲",
+   "ライブ映像"
+  ]
+ },
+ "naniwa-first-live": {
+  "color": "#f97316",
+  "group": "naniwa",
+  "bg": [
+   "#1a0b05",
+   "#3a1e0b",
+   "#0d0502"
+  ],
+  "lights": [
+   "#ef4444",
+   "#f97316",
+   "#ec4899",
+   "#8b5cf6",
+   "#facc15",
+   "#3b82f6",
+   "#22c55e"
+  ],
+  "label": "はじめてのライブ",
+  "title": "なにわ男子",
+  "sub": "なにわ男子のライブに\nはじめて行く人へ",
+  "chips": [
+   "年越しドーム",
+   "メンバーカラー7色",
+   "定番曲11曲",
+   "ライブ映像"
+  ]
+ },
+ "kpop-txt-first-live": {
+  "color": "#38bdf8",
+  "group": "kpop_txt",
+  "bg": [
+   "#06142b",
+   "#0b2a4d",
+   "#030817"
+  ],
+  "lights": [
+   "#38bdf8",
+   "#ffffff",
+   "#a5b4fc",
+   "#7dd3fc"
+  ],
+  "label": "はじめてのライブ",
+  "title": "TXT",
+  "sub": "TXTのライブに\nはじめて行く人へ",
+  "chips": [
+   "本人確認",
+   "Welcomeシート",
+   "応援方法",
+   "ライトスティック"
+  ],
+  "logo_text": "TXT",
+  "logo_sub": "FIRST LIVE"
  }
 }

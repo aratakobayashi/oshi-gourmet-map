@@ -41,6 +41,8 @@ faq:
   a: 12月19日は開場15:00・開演17:00、12月20日は開場14:00・開演16:00、1月7日は開場16:00・開演18:00、1月8日は開場16:00・開演18:00、1月30日は開場15:00・開演17:00、1月31日は開場14:00・開演16:00、2月20日は開場15:00・開演17:00、2月21日は開場15:00・開演17:00です（日程と時刻はHYBE JAPANの公演ページより）。発表されていない公演の時刻は、TOMORROW X TOGETHERの公式サイトで確かめてください。
 - q: セットリストは？
   a: セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。
+- q: チケットの受付は？
+  a: このページの「チケットの受付」に、会場ごとの受付の種類・期間・対象を公式のお知らせへのリンクつきで載せています（2026年12月5日時点）。値段や席ごとの条件は公式のお知らせで確かめてください。
 - q: 会場の近くの宿は？
   a: このページの会場ごとの「会場から近い宿」に、楽天トラベルの宿を会場から近い順に載せています。会場ごとの「近くのホテル」のページでは、最寄り駅ごとにさらに多くの宿を見られます。
 pr: true
@@ -110,7 +112,7 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
   <p class="live-cd" data-d="2026-12-19" data-e="2026-12-20"><b>公演日</b>2026年12月19日（土）・20日（日）</p>
 </section>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡</a><a class="chip chip--area" href="#v-tokyo-dome">🏟 東京ドーム</a><a class="chip chip--area" href="#v-kyocera-dome-osaka">🏟 京セラドーム大阪</a><a class="chip chip--area" href="#v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#tickets">🎫 チケット</a><a class="chip chip--area" href="#v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡</a><a class="chip chip--area" href="#v-tokyo-dome">🏟 東京ドーム</a><a class="chip chip--area" href="#v-kyocera-dome-osaka">🏟 京セラドーム大阪</a><a class="chip chip--area" href="#v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
 
 <p>TOMORROW X TOGETHER（TXT）のワールドツアー『STEAL THE WIND』の日本公演は、2026年12月19日のみずほPayPayドーム福岡から、東京ドーム・京セラドーム大阪・2027年2月21日のバンテリンドーム ナゴヤまで、4大ドーム・8公演です（HYBE JAPANの公演ページ）。日程と開場・開演の時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます（2026年12月5日時点）。</p>
 
@@ -130,6 +132,83 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
 <p class="note">日程と時刻はHYBE JAPANの公演ページより。</p>
 
 <p class="note">日程は<a href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">みずほPayPayドーム福岡公演の公式発表</a>・<a href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">東京ドーム公演の公式発表</a>・<a href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">京セラドーム大阪公演の公式発表</a>・<a href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">バンテリンドーム ナゴヤ公演の公式発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
+
+<h2 id="tickets">🎫 チケットの受付</h2>
+
+<p>会場ごとのチケットの受付です（2026年12月5日時点の公式発表）。受付中のものは期限に気をつけてください。</p>
+
+<h3 class="fl-h3">みずほPayPayドーム福岡（2026年12月19日（土）・20日（日））</h3>
+
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-11-21T13:00" data-e=""><span class="tk__st">発売中</span><b class="tk__n">一般発売</b><span class="tk__p">11月21日（土）13:00〜（予定枚数に達し次第終了）</span><span class="tk__w">ローチケ・イープラス・チケットぴあ・LINEチケットなど（1公演4枚まで）・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+<details class="tk-done"><summary>終わった受付（7）</summary>
+<ol class="tk-list">
+  <li class="tk is-done" data-s="2026-09-15T13:00" data-e="2026-09-23T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 会員先行</b><span class="tk__p">9月15日（火）13:00〜9月23日（水）23:59</span><span class="tk__w">ファンクラブ MOA MEMBERSHIP (JP) の会員（1会員1公演4枚まで。同行者は会員でなくてよい）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-05T13:00" data-e="2026-10-08T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 2次先行</b><span class="tk__p">10月5日（月）13:00〜10月8日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選（Welcomeシートは対象外）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-14T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">ローチケ LEncoreカード会員・プレリクエスト</b><span class="tk__p">10月14日（水）13:00〜10月19日（月）23:59</span><span class="tk__w">ローチケの受付・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-16T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">長期会員 プレミアムシート アップグレード最速抽選</b><span class="tk__p">10月16日（金）13:00〜10月19日（月）23:59</span><span class="tk__w">入会4年目（更新3回以上）または2023年12月21日までに入会した会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-22T13:00" data-e="2026-10-25T23:59"><span class="tk__st">終了</span><b class="tk__n">プレイガイド先行</b><span class="tk__p">10月22日（木）13:00〜10月25日（日）23:59</span><span class="tk__w">ローチケ・イープラス（チケットぴあは10月23日11:00から）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-27T13:00" data-e="2026-10-29T23:59"><span class="tk__st">終了</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">10月27日（火）13:00〜10月29日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">特別先着</b><span class="tk__p">11月7日（土）13:00〜11月16日（月）23:59</span><span class="tk__w">公演ページの案内のとおり・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+</details>
+<p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
+
+<h3 class="fl-h3">東京ドーム（2027年1月7日（木）・8日（金））</h3>
+
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-11-21T13:00" data-e=""><span class="tk__st">発売中</span><b class="tk__n">一般発売</b><span class="tk__p">11月21日（土）13:00〜（予定枚数に達し次第終了）</span><span class="tk__w">ローチケ・イープラス・チケットぴあ・LINEチケットなど（1公演4枚まで）・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+<details class="tk-done"><summary>終わった受付（8）</summary>
+<ol class="tk-list">
+  <li class="tk is-done" data-s="2026-09-15T13:00" data-e="2026-09-23T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 会員先行</b><span class="tk__p">9月15日（火）13:00〜9月23日（水）23:59</span><span class="tk__w">ファンクラブ MOA MEMBERSHIP (JP) の会員（1会員1公演4枚まで。同行者は会員でなくてよい）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-05T13:00" data-e="2026-10-08T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 2次先行</b><span class="tk__p">10月5日（月）13:00〜10月8日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選（Welcomeシートは対象外）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-14T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">ローチケ LEncoreカード会員・プレリクエスト</b><span class="tk__p">10月14日（水）13:00〜10月19日（月）23:59</span><span class="tk__w">ローチケの受付・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-16T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">長期会員 プレミアムシート アップグレード最速抽選</b><span class="tk__p">10月16日（金）13:00〜10月19日（月）23:59</span><span class="tk__w">入会4年目（更新3回以上）または2023年12月21日までに入会した会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-22T13:00" data-e="2026-10-25T23:59"><span class="tk__st">終了</span><b class="tk__n">プレイガイド先行</b><span class="tk__p">10月22日（木）13:00〜10月25日（日）23:59</span><span class="tk__w">ローチケ・イープラス（チケットぴあは10月23日11:00から）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-27T13:00" data-e="2026-10-29T23:59"><span class="tk__st">終了</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">10月27日（火）13:00〜10月29日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">特別先着</b><span class="tk__p">11月7日（土）13:00〜11月16日（月）23:59</span><span class="tk__w">公演ページの案内のとおり・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-28T13:00" data-e="2026-11-30T23:59"><span class="tk__st">終了</span><b class="tk__n">東京公演 プレミアムシート アップグレード追加抽選</b><span class="tk__p">11月28日（土）13:00〜11月30日（月）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選（結果は12月8日18:00から）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+</details>
+<p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
+
+<h3 class="fl-h3">京セラドーム大阪（2027年1月30日（土）・31日（日））</h3>
+
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-11-21T13:00" data-e=""><span class="tk__st">発売中</span><b class="tk__n">一般発売</b><span class="tk__p">11月21日（土）13:00〜（予定枚数に達し次第終了）</span><span class="tk__w">ローチケ・イープラス・チケットぴあ・LINEチケットなど（1公演4枚まで）・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+<details class="tk-done"><summary>終わった受付（7）</summary>
+<ol class="tk-list">
+  <li class="tk is-done" data-s="2026-09-15T13:00" data-e="2026-09-23T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 会員先行</b><span class="tk__p">9月15日（火）13:00〜9月23日（水）23:59</span><span class="tk__w">ファンクラブ MOA MEMBERSHIP (JP) の会員（1会員1公演4枚まで。同行者は会員でなくてよい）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-05T13:00" data-e="2026-10-08T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 2次先行</b><span class="tk__p">10月5日（月）13:00〜10月8日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選（Welcomeシートは対象外）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-14T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">ローチケ LEncoreカード会員・プレリクエスト</b><span class="tk__p">10月14日（水）13:00〜10月19日（月）23:59</span><span class="tk__w">ローチケの受付・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-16T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">長期会員 プレミアムシート アップグレード最速抽選</b><span class="tk__p">10月16日（金）13:00〜10月19日（月）23:59</span><span class="tk__w">入会4年目（更新3回以上）または2023年12月21日までに入会した会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-22T13:00" data-e="2026-10-25T23:59"><span class="tk__st">終了</span><b class="tk__n">プレイガイド先行</b><span class="tk__p">10月22日（木）13:00〜10月25日（日）23:59</span><span class="tk__w">ローチケ・イープラス（チケットぴあは10月23日11:00から）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-27T13:00" data-e="2026-10-29T23:59"><span class="tk__st">終了</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">10月27日（火）13:00〜10月29日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">特別先着</b><span class="tk__p">11月7日（土）13:00〜11月16日（月）23:59</span><span class="tk__w">公演ページの案内のとおり・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+</details>
+<p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
+
+<h3 class="fl-h3">バンテリンドーム ナゴヤ（2027年2月20日（土）・21日（日））</h3>
+
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-11-21T13:00" data-e=""><span class="tk__st">発売中</span><b class="tk__n">一般発売</b><span class="tk__p">11月21日（土）13:00〜（予定枚数に達し次第終了）</span><span class="tk__w">ローチケ・イープラス・チケットぴあ・LINEチケットなど（1公演4枚まで）・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+<details class="tk-done"><summary>終わった受付（7）</summary>
+<ol class="tk-list">
+  <li class="tk is-done" data-s="2026-09-15T13:00" data-e="2026-09-23T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 会員先行</b><span class="tk__p">9月15日（火）13:00〜9月23日（水）23:59</span><span class="tk__w">ファンクラブ MOA MEMBERSHIP (JP) の会員（1会員1公演4枚まで。同行者は会員でなくてよい）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-05T13:00" data-e="2026-10-08T23:59"><span class="tk__st">終了</span><b class="tk__n">MOA MEMBERSHIP (JP) 2次先行</b><span class="tk__p">10月5日（月）13:00〜10月8日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選（Welcomeシートは対象外）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-14T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">ローチケ LEncoreカード会員・プレリクエスト</b><span class="tk__p">10月14日（水）13:00〜10月19日（月）23:59</span><span class="tk__w">ローチケの受付・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-16T13:00" data-e="2026-10-19T23:59"><span class="tk__st">終了</span><b class="tk__n">長期会員 プレミアムシート アップグレード最速抽選</b><span class="tk__p">10月16日（金）13:00〜10月19日（月）23:59</span><span class="tk__w">入会4年目（更新3回以上）または2023年12月21日までに入会した会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-22T13:00" data-e="2026-10-25T23:59"><span class="tk__st">終了</span><b class="tk__n">プレイガイド先行</b><span class="tk__p">10月22日（木）13:00〜10月25日（日）23:59</span><span class="tk__w">ローチケ・イープラス（チケットぴあは10月23日11:00から）・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-27T13:00" data-e="2026-10-29T23:59"><span class="tk__st">終了</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">10月27日（火）13:00〜10月29日（木）23:59</span><span class="tk__w">MOA MEMBERSHIP (JP) の会員・抽選</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">特別先着</b><span class="tk__p">11月7日（土）13:00〜11月16日（月）23:59</span><span class="tk__w">公演ページの案内のとおり・先着</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+</details>
+<p class="note">3歳以上はチケットが必要で、3歳未満は入れません。チケットはすべてローソン・ミニストップで発券する紙のチケットです。プレミアムシートはファンクラブ会員だけのアップグレード（アリーナ席の保証・専用の商品・優先入場レーン）。Welcomeシートは「初めて参加される方」向けのスタンド後方の席（数量限定）。ステージサイド体感席（東京・大阪・愛知）は演出が見えにくいことがある席です。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡（2026年12月19日（土）・20日（日））</h2>
 
@@ -216,6 +295,16 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
 <p>セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+<p>前回の日本ドームツアーのライブレポートに出てくる曲（大手報道から）：</p>
+
+<ul class="setl-top"><li>LO$ER=LO♡ER</li><li>きっとずっと</li><li>Can&#x27;t Stop</li><li>Danger</li><li>Upside Down Kiss</li><li>Growing Pain</li><li>ひとりの夜</li><li>0X1=LOVESONG [Japanese Ver.]</li><li>CROWN [Japanese Ver.]</li><li>星の詩 [Japanese Ver.]</li><li>MOA Diary [Japanese Ver.]</li><li>永遠に光れ</li><li>I&#x27;ll See You There Tomorrow</li></ul>
+
+<div class="pf-cta">
+  <p>TOMORROW X TOGETHERのライブにはじめて行く人へ</p>
+  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
+  <a class="btn" href="/guide/kpop-txt-first-live/">TOMORROW X TOGETHERのライブ初参戦ガイド（ペンライトの色・コール）</a>
+</div>
 
 {% include live-list.html group="kpop_txt" title="TOMORROW X TOGETHERのこれからの公演（参戦ガイド）" %}
 

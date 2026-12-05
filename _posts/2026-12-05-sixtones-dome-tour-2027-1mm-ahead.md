@@ -130,6 +130,7 @@ events:
   door: ''
   venue_key: kyocera-dome-osaka
   url: https://www.sixtones.jp/live/
+thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
 ---
 <div class="pf fl" style="--pc:#7c3aed">
 
@@ -289,6 +290,16 @@ events:
 <p>セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+<p>スタジアムツアーのファイナルと前回のドームツアーの両方で歌われた曲（大手報道のセットリストから）：</p>
+
+<ul class="setl-top"><li>こっから</li><li>Good Luck!</li><li>この星のHIKARI</li><li>S.I.X</li><li>ABARERO</li><li>アンセム</li><li>希望の唄</li><li>Call me</li><li>Need you</li><li>Bang Bang Bangin&#x27;</li><li>DON-DON-DON</li><li>WHIP THAT</li><li>BE CRAZY</li></ul>
+
+<div class="pf-cta">
+  <p>SixTONESのライブにはじめて行く人へ</p>
+  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
+  <a class="btn" href="/guide/sixtones-first-live/">ストーンズのライブ初参戦ガイド（ペンライトの色・コール）</a>
+</div>
 
 {% include live-list.html group="sixtones" title="SixTONESのこれからの公演（参戦ガイド）" %}
 

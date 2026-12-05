@@ -95,6 +95,8 @@ thumbnail: /assets/img/posts/sixtones-mizuho-paypay-dome-2027-02/thumb.webp
 
 {% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}
 
+<p class="first-live">はじめてSixTONESのライブに行くなら：<a href="/guide/sixtones-first-live/">ストーンズのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'sixtones-dome-tour-2027-1mm-ahead' %}{{ p.url }}{% endif %}{% endfor %}">ストーンズ ドームツアー2027「1’MM AHEAD」まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
@@ -173,6 +175,7 @@ thumbnail: /assets/img/posts/sixtones-mizuho-paypay-dome-2027-02/thumb.webp
 
 <ul>
   <li><a href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡 ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/sixtones-first-live/">ストーンズのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'sixtones-dome-tour-2027-1mm-ahead' %}{{ p.url }}{% endif %}{% endfor %}">ストーンズ ドームツアー2027「1’MM AHEAD」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.sixtones.u }}">SixTONESのお店一覧</a>（グループのページ）</li>
 </ul>

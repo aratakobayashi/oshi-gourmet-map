@@ -1,0 +1,157 @@
+{
+ "slug": "kpop-txt-first-live",
+ "group": "kpop_txt",
+ "name": "TXT",
+ "kana": "トゥモロー・バイ・トゥギャザー",
+ "aka": "TOMORROW X TOGETHER",
+ "color": "#38bdf8",
+ "checked_at": "2026-12-05",
+ "title": "TXT（TOMORROW X TOGETHER）ライブ初参戦ガイド｜応援法・ライトスティック・本人確認・Welcomeシート・ドームツアー「STEAL THE WIND」",
+ "description": "TXT（TOMORROW X TOGETHER）の日本のライブにはじめて行く人のために、公式の案内で確かめたことをまとめました。『TOMORROW X TOGETHER WORLD TOUR〈STEAL THE WIND〉IN JAPAN』（みずほPayPayドーム福岡 2026年12月19日・20日・東京ドーム 2027年1月7日・8日・京セラドーム大阪 1月30日・31日・バンテリンドーム ナゴヤ 2月20日・21日）の開場・開演、紙のチケットと本人確認、席の種類（はじめての人向けのWelcomeシートも）、応援グッズの決まり、公式ライトスティック、公式の応援方法、グッズとポップアップストア、会場の近くの宿まで。",
+ "shows": [
+  {"label": "みずほPayPayドーム福岡", "title": "TOMORROW X TOGETHER WORLD TOUR〈STEAL THE WIND〉IN JAPAN", "venue_key": "mizuho-paypay-dome", "dates": ["2026-12-19", "2026-12-20"], "open": "15:00", "start": "17:00", "src": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan", "src_label": "HYBE JAPANの公演ページ", "time_note": "12月20日は開場14:00・開演16:00"},
+  {"label": "東京ドーム", "title": "TOMORROW X TOGETHER WORLD TOUR〈STEAL THE WIND〉IN JAPAN", "venue_key": "tokyo-dome", "dates": ["2027-01-07", "2027-01-08"], "open": "16:00", "start": "18:00", "src": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan", "src_label": "HYBE JAPANの公演ページ"},
+  {"label": "京セラドーム大阪", "title": "TOMORROW X TOGETHER WORLD TOUR〈STEAL THE WIND〉IN JAPAN", "venue_key": "kyocera-dome-osaka", "dates": ["2027-01-30", "2027-01-31"], "open": "15:00", "start": "17:00", "src": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan", "src_label": "HYBE JAPANの公演ページ", "time_note": "1月31日は開場14:00・開演16:00"},
+  {"label": "バンテリンドーム ナゴヤ", "title": "TOMORROW X TOGETHER WORLD TOUR〈STEAL THE WIND〉IN JAPAN", "venue_key": "vantelin-dome-nagoya", "dates": ["2027-02-20", "2027-02-21"], "open": "15:00", "start": "17:00", "src": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan", "src_label": "HYBE JAPANの公演ページ"}
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}\">TXT STEAL THE WIND IN JAPAN ドームツアーまとめ（日程・時刻・会場の宿）</a>",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">TXT ドームツアーまとめ「チケットの受付」</a>",
+ "intro": "TXT（TOMORROW X TOGETHER）の日本のライブに、はじめて行く人のためのページです。チケットの受け取りから入場、本人確認、席の種類、応援グッズの決まり、ライトスティック、応援方法、グッズ、帰りの宿まで、<strong>公式の案内で確かめたこと</strong>だけをまとめました。",
+ "entry_lead": "このツアーのチケットは、すべて<strong>日本国内のローソン・ミニストップで発券する紙のチケット</strong>です。チケットに書かれた名前の本人しか入れず、転売・譲渡（家族や友人に無料でゆずるのも）は禁止です。",
+ "three": [
+  ["チケットを発券しておく", "チケットはすべてローソン・ミニストップで発券する紙のチケット。名前の本人しか入れない"],
+  ["本人確認の準備", "ファンクラブ先行のチケットは①会員証「ONLINE MEMBERSHIP CARD」（スクリーンショット不可。Weverseアプリでオフライン保存がおすすめ）②顔写真付きの身分証明書1点。プレミアムシートは全員、指定席はランダムに確認"],
+  ["応援は公式グッズを胸の高さで", "うちわ・ライトスティックは胸の高さで。公式でない光るもの・音が出るもの、本人の写真を使った手作りの応援グッズは使えない"]
+ ],
+ "three_more": {
+  "q": "使える身分証明書は？",
+  "a": "顔写真付きの学生証・パスポート・顔写真付きのマイナンバーカード・運転免許証・顔写真付きのクレジットカード・在留カード・顔写真付きの障害者手帳の7種類のうち1点です。パスポート以外は日本で発行されたもので、コピー・期限切れは使えません（HYBE JAPANの公演ページより）。"
+ },
+ "flow": [
+  ["前日まで", "チケットと身分証明書の準備", "チケットを発券。身分証明書と会員証（ファンクラブのチケット）を確かめる。ライトスティックの電池（単4形3本）も"],
+  ["{open}", "開場", "手荷物の検査あり。カメラなど撮影・録音ができる機器・危険物は持ち込めない。荷物の預かりはないので、スーツケースはコインロッカーへ"],
+  ["{start}", "開演", "撮影・録音・配信は禁止（スマホはマナーモードにしてかばんへ）。マスクなしで声援・歌唱をしてよい（公式の案内）"],
+  ["終演後", "帰る・泊まる", "終演の時刻は未発表。東京は平日（木曜・金曜）の夜の公演なので、遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"]
+ ],
+ "check": [
+  ["ticket", "チケット（ローソン・ミニストップで発券した紙のチケット）"],
+  ["id", "顔写真付きの身分証明書（原本）"],
+  ["member", "ONLINE MEMBERSHIP CARD（ファンクラブのチケットの人）"],
+  ["light", "公式ライトスティック（単4形電池3本）"],
+  ["bag", "荷物は少なめに（スーツケースはコインロッカーへ）"]
+ ],
+ "seats_lead": "日本公演の席の種類です（<a href=\"https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  ["指定席", "ふつうの指定席。1公演4枚まで"],
+  ["Welcomeシート", "「初めて参加される方」向けに新しく作られた、スタンド後方の席（数量限定）"],
+  ["ステージサイド体感席（東京・大阪・愛知）", "ステージのいちばん端の席。演出が見えにくい・見えないことがある"],
+  ["プレミアムシート", "ファンクラブ会員だけのアップグレード。アリーナ席の保証・専用の商品・優先入場レーンつき（一般には売らない）"]
+ ],
+ "seats_note": "3歳以上はチケットが必要で、3歳未満は入れません。車椅子の人は、公演の1週間前までに各公演の問い合わせ先に連絡します。",
+ "rules": {
+  "ng_items": ["カメラ・撮影機能付きの双眼鏡・録音機など", "危険物", "公式でない光るもの・音が出る応援グッズ", "本人の写真などを使った手作りの応援グッズ", "まわりの迷惑になる大きさの応援グッズ"],
+  "ng_acts": ["撮影・録音・ライブ配信", "うちわやライトスティックを胸より上に上げる", "ファン有志の企画", "花や差し入れなどの贈り物", "空港や会場での入待ち・出待ち"],
+  "ok": ["マスクなしで声援・歌唱をしてよい（公式の案内）", "ファンクラブ先行の同行者は会員でなくてもよい"],
+  "note": "出典：<a href=\"https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>（注意事項）。公演の日は撮影のカメラが入り、客席が映ることがあります。"
+ },
+ "penlight": {
+  "heading": "ペンライト（公式ライトスティック）",
+  "text": "公式のライトスティックは「OFFICIAL LIGHT STICK」（VER.1・VER.2）です。電池は単4形3本（別売り）で、新しい電池で約3時間使えます（Weverse Shop）。同じツアーのソウル公演では、無線で光る演出に対応するのはVer.2だけで、アプリ「TXT Official Light Stick Ver.2」で座席を登録すると案内されました。<strong>日本公演で座席の登録や無線の演出があるかは、2026年12月5日時点では案内がありません。</strong>",
+  "colors": [],
+  "modes": ["電池は単4形3本（別売り）。新しい電池で約3時間", "ソウル公演では、無線の演出はVer.2だけ（Ver.1は非対応）", "ソウル公演では、アプリで自分で座席を登録（会場にも登録のブース）"],
+  "note": "出典：<a href=\"https://shop.weverse.io/ko/shop/KRW/sales/44513\" target=\"_blank\" rel=\"noopener\">Weverse Shop（OFFICIAL LIGHT STICK）</a>・<a href=\"https://weverse.io/txt/notice/40871?hl=ja\" target=\"_blank\" rel=\"noopener\">ソウル公演のお知らせ（Weverse）</a>。日本公演の案内が出たら、公式のお知らせで確かめてください。"
+ },
+ "members": {
+  "list": ["SOOBIN（スビン）", "YEONJUN（ヨンジュン）", "BEOMGYU（ボムギュ）", "TAEHYUN（テヒョン）", "HUENINGKAI（ヒュニンカイ）"],
+  "colors": {},
+  "birth": {"SOOBIN（スビン）": "2000年12月5日", "YEONJUN（ヨンジュン）": "1999年9月13日", "BEOMGYU（ボムギュ）": "2001年3月13日", "TAEHYUN（テヒョン）": "2002年2月5日", "HUENINGKAI（ヒュニンカイ）": "2002年8月14日"},
+  "note": "5人組。並びと生年月日は<a href=\"https://txt-official.jp/profile/SOOBIN\" target=\"_blank\" rel=\"noopener\">日本公式サイトのプロフィール</a>より。公式サイトにメンバーカラーの案内はありません。ファンの呼び名は「MOA」（ファンクラブ「MOA MEMBERSHIP」）。"
+ },
+ "call": {
+  "text": "K-POPのライブでは、曲に合わせてメンバーの名前などを声に出す<strong>応援法（ファンチャント）</strong>があります。TXTは日本公式サイトに<a href=\"https://txt-official.jp/fanchant\" target=\"_blank\" rel=\"noopener\"><strong>公式の応援方法</strong></a>のページがあり、新曲「Angel Bite」や日本の曲「セツナハナビ」など12曲がのっています。公演では、マスクなしで声援・歌唱をしてよいと案内されています。",
+  "memo": "はじめてなら、まず公式の応援方法のページで、新しいミニアルバムの曲と日本の曲の応援法を覚えておくのが近道です。歌詞と掛け声は公式のページで確かめてください。",
+  "channel": "TOMORROW X TOGETHER",
+  "videos": [
+   ["eOj92mF0-Eo", "Angel Bite", "Performance Film（ツアー前に出た新曲）"],
+   ["M9G4guYg-i8", "Angel Bite", "Official MV（HYBE LABELS）"],
+   ["Tg076GY2a-Q", "セツナハナビ", "Official MV（HYBE LABELS）"],
+   ["9IKVHLmluko", "STEAL THE WIND", "Photo & VCR Shoot Sketch"],
+   ["W20KXXANmBY", "Sugar Rush Ride", "ACT : PROMISE IN SEOUL のステージ"],
+   ["bsKe_P8cjrw", "Song of the Stars（星の詩）", "ACT : TOMORROW IN SEOUL のステージ"]
+  ]
+ },
+ "setlist": {
+  "intro": "このツアー（STEAL THE WIND）のセットリストは、大手報道にはまだ載っていません。そこで、前回の日本ドームツアー「ACT : TOMORROW IN JAPAN」の京セラドーム大阪公演（2026年2月）のライブレポート（THE FIRST TIMES）に出てくる曲を並べました。全曲かどうかは分かりませんが、予習の手がかりになります。",
+  "top_label": "前回の日本ドームツアーのライブレポートに出てくる曲（大手報道から）",
+  "top": ["LO$ER=LO♡ER", "きっとずっと", "Can't Stop", "Danger", "Upside Down Kiss", "Growing Pain", "ひとりの夜", "0X1=LOVESONG [Japanese Ver.]", "CROWN [Japanese Ver.]", "星の詩 [Japanese Ver.]", "MOA Diary [Japanese Ver.]", "永遠に光れ", "I'll See You There Tomorrow"],
+  "two": "このうち「Can't Stop」「Upside Down Kiss」は、日本公式サイトの応援方法のページにものっています。",
+  "sets": [
+   {
+    "title": "ACT : TOMORROW IN JAPAN（2026年2月 京セラドーム大阪）",
+    "parts": [
+     ["報道に出てくる曲（本編）", "LO$ER=LO♡ER・きっとずっと・Can't Stop・Danger・Upside Down Kiss・Growing Pain・ひとりの夜・0X1=LOVESONG feat. 幾田りら [Japanese Ver.]・ソロ曲（テヒョン Bird of Night／スビン Sunday Driver／ヒュニンカイ Dance With You／ヨンジュン Ghost Girl・Talk To You／ボムギュ Take My Half・Panic（日替わり））・CROWN [Japanese Ver.]（バラード）・星の詩 [Japanese Ver.] ほか（全曲は報道されていません）"],
+     ["アンコール", "MOA Diary [Japanese Ver.]・永遠に光れ・I'll See You There Tomorrow"]
+    ],
+    "src": ["THE FIRST TIMES", "https://www.thefirsttimes.jp/report/0000762397/", "一部"]
+   }
+  ]
+ },
+ "past_lead": "どんなツアーなのか、公式と大手報道で伝えられたことです。",
+ "past": [
+  ["「STEAL THE WIND」はどんなツアー？", "5回目のワールドツアーで、これまでの「ACT」シリーズのあとの新しい物語のはじまり。テーマは「風」。アジア・日本・北米・ヨーロッパを回る", "Real Sound", "https://realsound.jp/2026/08/post-2503958.html"],
+  ["ソウルで始まった（2026年11月）", "初日はソウルのKSPO DOME（11月13日〜15日）。新曲「Angel Bite」のパフォーマンスがここで初めて披露された", "THE FIRST TIMES", "https://www.thefirsttimes.jp/news/0000922859/"],
+  ["3度目の日本ドームツアー", "日本では3度目のドームツアー。前回の「ACT : TOMORROW IN JAPAN」は初の5大ドームツアーで、日本で35万人以上を集めた", "THE FIRST TIMES", "https://www.thefirsttimes.jp/news/0000882119/"],
+  ["生中継とライブビューイング", "東京の1月8日は WOWOW・Lemino で生中継、福岡の12月20日は全国の映画館でライブビューイング", "TXT日本公式サイト", "https://txt-official.jp/news/46f66b5bba57"]
+ ],
+ "album": {
+  "title": "PERFECT STORM",
+  "text": "2026年11月に出た9枚目のミニアルバム『PERFECT STORM』のタイトル曲が「Angel Bite」です（<a href=\"https://txt-official.jp/discography/9e30d49ade32\" target=\"_blank\" rel=\"noopener\">日本公式サイト</a>・<a href=\"https://www.thefirsttimes.jp/news/0000922859/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。日本の曲では、2026年8月のシングル「セツナハナビ」も公式の応援方法のページにのっています。",
+  "tracks": ["Storm is…", "Angel Bite（タイトル曲）", "Higher Love", "Sweetest Escape", "Touch the Sky", "Hate It or Love It"],
+  "live_songs": [],
+  "note": "曲順は<a href=\"https://txt-official.jp/discography/9e30d49ade32\" target=\"_blank\" rel=\"noopener\">日本公式サイトのディスコグラフィ</a>より。日本公演のセットリストは大手報道にまだ載っていないので、「ツアーで披露」の印は付けていません。"
+ },
+ "goods": [
+  ["ツアーグッズの事前予約", "Weverse Shopのアプリで予約（ファンクラブ会員先行 2026年11月24日〜26日・一般 11月27日〜29日）。会場での販売は「詳細は別途」で、12月5日時点では未発表（<a href=\"https://txt-official.jp/news/250b79c331d9\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"],
+  ["POP-UP STORE", "福岡（2026年12月11日〜21日 福岡PARCO）・東京（12月23日〜2027年1月11日。12月31日〜1月2日は休み）・大阪（1月16日〜31日）・愛知（予定）。入店はWeverse Spotの予約（<a href=\"https://txt-official.jp/news/c770aef192cb\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"],
+  ["「THE MAGIC WORLD」", "公演の前日に各都市で開かれる、入場無料のランタンのイベント（本人は出ません）。福岡 12月18日・東京 1月6日・大阪 1月29日・愛知 2月19日（<a href=\"https://txt-official.jp/news/64e2fa6963fc\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"]
+ ],
+ "official_links": [
+  ["日本公式サイト", "https://txt-official.jp/", "お知らせ・応援方法・プロフィール"],
+  ["公演ページ（HYBE JAPAN）", "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan", "日程・席・受付・注意事項"],
+  ["公式の応援方法", "https://txt-official.jp/fanchant", "曲ごとの応援法"],
+  ["公式YouTube", "https://www.youtube.com/@TXT_bighit", "ライブ映像・MV"]
+ ],
+ "stay_text": "東京の1月7日・8日は平日（木曜・金曜）の18:00開演、ほかの会場は土日の公演です。終演の時刻は発表されていません。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  ["HYBE JAPAN（STEAL THE WIND IN JAPAN 公演ページ）", "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"],
+  ["TXT日本公式サイト（開催のお知らせ）", "https://txt-official.jp/news/1a822f341f30"],
+  ["TXT日本公式サイト（生中継）", "https://txt-official.jp/news/46f66b5bba57"],
+  ["TXT日本公式サイト（ライブビューイング）", "https://txt-official.jp/news/02856476e271"],
+  ["TXT日本公式サイト（ツアーグッズ）", "https://txt-official.jp/news/250b79c331d9"],
+  ["TXT日本公式サイト（POP-UP STORE）", "https://txt-official.jp/news/c770aef192cb"],
+  ["TXT日本公式サイト（THE MAGIC WORLD）", "https://txt-official.jp/news/64e2fa6963fc"],
+  ["TXT日本公式サイト（応援方法）", "https://txt-official.jp/fanchant"],
+  ["TXT日本公式サイト（プロフィール）", "https://txt-official.jp/profile/SOOBIN"],
+  ["TXT日本公式サイト（PERFECT STORM）", "https://txt-official.jp/discography/9e30d49ade32"],
+  ["Weverse Shop（OFFICIAL LIGHT STICK）", "https://shop.weverse.io/ko/shop/KRW/sales/44513"],
+  ["Weverse（ソウル公演のライトスティックのお知らせ）", "https://weverse.io/txt/notice/40871?hl=ja"],
+  ["Real Sound（STEAL THE WIND）", "https://realsound.jp/2026/08/post-2503958.html"],
+  ["THE FIRST TIMES（日本ドームツアー）", "https://www.thefirsttimes.jp/news/0000882119/"],
+  ["THE FIRST TIMES（ソウル公演・Angel Bite）", "https://www.thefirsttimes.jp/news/0000922859/"],
+  ["THE FIRST TIMES（ACT : TOMORROW IN JAPAN 京セラドーム大阪）", "https://www.thefirsttimes.jp/report/0000762397/"]
+ ],
+ "summary": [
+  "日本のドームツアーは4会場8公演。みずほPayPayドーム福岡（12月19日・20日）・東京ドーム（2027年1月7日・8日）・京セラドーム大阪（1月30日・31日）・バンテリンドーム ナゴヤ（2月20日・21日）。土曜は17:00開演、日曜は16:00か17:00、東京は18:00（HYBE JAPANの公演ページ）",
+  "チケットはすべてローソン・ミニストップで発券する紙のチケット。ファンクラブ先行のチケットは会員証と顔写真付きの身分証明書で本人確認",
+  "はじめて行く人向けの「Welcomeシート」（スタンド後方・数量限定）がある",
+  "公式の応援方法のページに「Angel Bite」「セツナハナビ」など12曲。マスクなしで声援・歌唱をしてよい",
+  "公式ライトスティックは単4形電池3本。日本公演の座席登録・無線の演出の案内は12月5日時点でまだない"
+ ],
+ "faq": [
+  ["TXTのドームツアーの開場・開演は何時ですか？", "福岡の12月19日・大阪の1月30日・名古屋の2日間は開場15:00・開演17:00、福岡の12月20日と大阪の1月31日は開場14:00・開演16:00、東京の2日間は開場16:00・開演18:00です（HYBE JAPANの公演ページ）。"],
+  ["本人確認には何が必要ですか？", "ファンクラブ先行のチケットは、会員証「ONLINE MEMBERSHIP CARD」（スクリーンショット不可）と、顔写真付きの身分証明書1点（学生証・パスポート・マイナンバーカード・運転免許証・クレジットカード・在留カード・障害者手帳。パスポート以外は日本で発行されたもの）です。プレミアムシートは全員、指定席はランダムに確認されます。"],
+  ["Welcomeシートとは？", "このツアーで新しく作られた、「初めて参加される方」向けのスタンド後方の席です（数量限定）。くわしくは公演ページの案内で確かめてください。"],
+  ["応援法（ファンチャント）はどこで覚えられますか？", "TXT日本公式サイトの「応援方法」のページに、Angel Bite・セツナハナビ・Can't Stop・Upside Down Kiss など12曲の応援法がのっています。"],
+  ["TXTのメンバーカラーは？", "日本公式サイトにメンバーカラーの案内はありません。ペンライトは公式ライトスティックを使います。"]
+ ]
+}
