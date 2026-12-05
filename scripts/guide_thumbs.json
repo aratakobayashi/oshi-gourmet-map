@@ -689,5 +689,31 @@
    "8人のバンド",
    "ライブ映像"
   ]
+ },
+ "hinatazaka46-hinakuri-2026": {
+  "color": "#38bdf8",
+  "group": "hinatazaka46",
+  "bg": [
+   "#04203a",
+   "#0b3a63",
+   "#021220"
+  ],
+  "lights": [
+   "#7dd3fc",
+   "#38bdf8",
+   "#e0f2fe",
+   "#bae6fd",
+   "#0ea5e9",
+   "#f0f9ff"
+  ],
+  "label": "ツアーまとめ",
+  "title": "日向坂46",
+  "sub": "ARENA TOUR\nひなくり2026",
+  "chips": [
+   "東京 12.9〜11",
+   "名古屋 12.22〜24",
+   "近くの宿"
+  ],
+  "out": "assets/img/posts/hinatazaka46-hinakuri-2026/thumb"
  }
 }
