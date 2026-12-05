@@ -39,7 +39,10 @@ layout: default
   </a>
 </div>
 {%- endif %}
-<div class="wrap">{% include live-list.html group=key title="これからの公演の参戦ガイド" %}</div>
+{%- comment -%} 次の公演の会場の近くのホテルへの入口（宿の予約につなぐ。2026-12-05） {%- endcomment -%}
+{%- assign _gtoday = site.time | date: "%Y-%m-%d" %}{% assign _gnx = nil %}
+{%- assign _gnls = site.posts | where: "article_type", "live" | where: "group", key | sort: "live_end" %}{% for p in _gnls %}{% if p.live_end >= _gtoday %}{% assign _gnx = p %}{% break %}{% endif %}{% endfor %}
+<div class="wrap">{% include live-list.html group=key title="これからの公演の参戦ガイド" %}{% if _gnx %}{% include hotels-link.html key=_gnx.venue_key %}{% endif %}</div>
 {%- comment -%} ライブに行く人の入口: はじめてのライブ（_guides・firstlive）とツアーまとめ（_posts・tourhub。終わっていないもの） {%- endcomment -%}
 {%- assign _fl = site.guides | where: "group", key | where: "guide_category", "firstlive" | first %}
 {%- assign _lv = site.guides | where: "group", key | where: "guide_category", "lives" | first %}

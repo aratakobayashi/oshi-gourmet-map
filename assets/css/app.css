@@ -1208,3 +1208,15 @@ a.badge { min-height: 32px; }
 .pf-answer { margin: 0 0 var(--s-6); padding: 16px 18px; border-left: 4px solid var(--pc, var(--accent)); background: var(--surface); border-radius: var(--r-md); }
 .pf-answer p { margin: 0; line-height: 1.9; }
 .pf-answer .note { margin-top: 8px; }
+
+/* グループの次のライブ（_includes/next-live.html。紹介ページ・グループページ） */
+.nlive { margin: var(--s-4) 0 var(--s-6); padding: 14px 16px; border-radius: var(--r-md); background: var(--accent-soft); }
+.nlive__h { margin: 0 0 8px; font-weight: 700; font-size: 15px; }
+.nlive__go { display: flex; align-items: center; gap: var(--s-3); padding: 12px 14px; margin: 0 0 10px; border-radius: var(--r-md); background: var(--surface); color: var(--ink); text-decoration: none; }
+.nlive__go span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.nlive__go small { font-size: 13px; color: var(--ink-2); }
+.nlive__go b { font-size: 16px; line-height: 1.4; }
+.nlive__go em { font-style: normal; font-size: 13px; color: var(--ink-2); }
+.nlive__go i { font-style: normal; font-size: 26px; color: var(--accent); font-weight: 700; }
+.nlive .hotels-cta { margin-bottom: 10px; }
+.nlive__sub { display: block; font-size: 14px; font-weight: 700; color: var(--accent); }

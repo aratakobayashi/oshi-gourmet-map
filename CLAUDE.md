@@ -358,6 +358,11 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - ツアー記事（article_type: tour）: 公式サイト（starto.jp の公演ページ・各グループ公式）で確かめた今後の公演だけ。終わった公演・未発表の公演は載せない。会場の近くにグループの店が1軒もないツアーは作らない（=LOVE名古屋・櫻坂46・上方フェス・なにわ男子ららアリーナは見送り）。2026-10-19 に7本: Snow Man・SixTONES・Hey! Say! JUMP・Kis-My-Ft2・Number_i・超特急・日向坂46。日程が変わったら scripts/tour_data の JSON を直して tour_article.py を実行
 - メンバー別記事（article_type: member）: 行った店（studio_only を除く）が30軒前後以上のメンバー30人（Snow Man 9人・SixTONES 6人・King & Prince 2人・WEST. 4人・Hey! Say! JUMP 3人・よにの3人（山田涼介・菊池風磨・二宮和也は複数グループ）・=LOVE 大谷映美里・HiHi Jets 2人）。店が増えたら member_article.py で作り直せる
 
+## 宿への入口（2026-12-05）
+- GA4（11/4〜12/1）で楽天のクリック377回のうち8割がホテルのページから。楽天トラベルの予約は11/1〜12/5で5件（報酬は宿代の約1%）。そのため人の多いページからホテルのページへの入口を増やす
+- `_includes/next-live.html group=…`: グループの次の公演（参戦ガイド＋会場のホテルのページ＋はじめてのライブ）。次の公演がなければライブ・ツアーまとめ（guide_category: lives）への入口。紹介ページ（guide_category: profile。front matter に group を付ける）・まとめ記事（matome）・メンバー別記事（member）の冒頭に出る。グループページは次の公演の会場の hotels-link
+- GA4 のカスタム定義 link_place は2026-12-05に登録済み（それ以降のクリックだけ場所が分かる）
+
 ## ライブ・宿の計画（2026-11-06 決定。一つずつ進める）
 - 目的: ライブに行くファンが「グループ名＋会場」「会場＋ホテル」などで探したときに来てもらい、宿の予約（楽天トラベル・じゃらん）につなぐ。見る数字は Search Console（参戦ガイド・会場ガイドの表示・クリック・順位）・GA4 の affiliate_click（link_place で どの箱か: hotel_list / stay_top / stay / shop_row / shop_page）・楽天とバリューコマースの報酬
 - 方針: 事実だけ（宿名・距離・最寄り駅・公式の公演情報）。料金・空室・口コミ点数・体験談・おすすめ順位は書かない。1ページ＝1つの検索の意図。公演の1〜2か月前までに出す。既存URLは変えない
