@@ -175,7 +175,7 @@ thumbnail: /assets/img/posts/kpop-lesserafim-kyocera-dome-osaka-2026-12/thumb.we
 
 <h2 id="seichi">会場の近くのLE SSERAFIMの聖地</h2>
 
-<p>2026年12時点で、大阪府にLE SSERAFIMのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、大阪府にLE SSERAFIMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

@@ -148,7 +148,7 @@ thumbnail: /assets/img/posts/travisjapan-aichi-sky-expo-2027-02/thumb.webp
 
 <h2 id="seichi">会場の近くのTravis Japanの聖地</h2>
 
-<p>2026年12時点で、にTravis Japanのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、会場の近くにTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

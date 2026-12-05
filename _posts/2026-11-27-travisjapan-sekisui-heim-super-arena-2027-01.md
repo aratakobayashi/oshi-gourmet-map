@@ -152,7 +152,7 @@ thumbnail: /assets/img/posts/travisjapan-sekisui-heim-super-arena-2027-01/thumb.
 
 <h2 id="seichi">会場の近くのTravis Japanの聖地</h2>
 
-<p>2026年11月時点で、宮城県にTravis Japanのメンバーが行ったお店は登録されていません。</p>
+<p>2026年11月時点で、宮城県にTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

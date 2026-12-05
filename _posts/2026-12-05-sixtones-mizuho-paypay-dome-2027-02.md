@@ -141,7 +141,7 @@ thumbnail: /assets/img/posts/sixtones-mizuho-paypay-dome-2027-02/thumb.webp
 
 <h2 id="seichi">会場の近くのSixTONESの聖地</h2>
 
-<p>2026年12時点で、にSixTONESのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、会場の近くにSixTONESのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

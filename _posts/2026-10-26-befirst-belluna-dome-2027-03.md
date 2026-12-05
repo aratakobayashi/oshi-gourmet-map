@@ -2,7 +2,7 @@
 layout: post
 title: BE:FIRST（ビーファースト） ベルーナドーム公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-05'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: 『BE:FIRST 5th Anniversary DOME TOUR 2027』のベルーナドーム公演（2027年3月6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。
@@ -163,7 +163,7 @@ thumbnail: /assets/img/posts/befirst-belluna-dome-2027-03/thumb.webp
 
 <h2 id="seichi">会場の近くのBE:FIRSTの聖地</h2>
 
-<p>2026年12時点で、埼玉県にBE:FIRSTのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、埼玉県にBE:FIRSTのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

@@ -1,0 +1,26 @@
+{
+ "slug": "kpop-txt-steal-the-wind-in-japan-2026",
+ "group": "kpop_txt",
+ "series": "STEAL THE WIND",
+ "series_long": "TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN",
+ "title_core": "ドームツアー「STEAL THE WIND」",
+ "lives": [
+  "kpop-txt-mizuho-paypay-dome-2026-12",
+  "kpop-txt-tokyo-dome-2027-01",
+  "kpop-txt-kyocera-dome-osaka-2027-01",
+  "kpop-txt-vantelin-dome-nagoya-2027-02"
+ ],
+ "lead": "TOMORROW X TOGETHER（TXT）のワールドツアー『STEAL THE WIND』の日本公演は、2026年12月19日のみずほPayPayドーム福岡から、東京ドーム・京セラドーム大阪・2027年2月21日のバンテリンドーム ナゴヤまで、4大ドーム・8公演です（HYBE JAPANの公演ページ）。日程と開場・開演の時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます",
+ "nagoya_note": "日程と時刻はHYBE JAPANの公演ページより。",
+ "times_src": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan",
+ "sources": [
+  [
+   "HYBE JAPAN（STEAL THE WIND IN JAPAN 公演ページ）",
+   "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  ]
+ ],
+ "checked_at": "2026-12-05",
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。"
+}

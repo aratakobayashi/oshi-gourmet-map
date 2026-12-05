@@ -1,0 +1,25 @@
+{
+ "slug": "kpop-txt-tokyo-dome-2027-01",
+ "group": "kpop_txt",
+ "tour": "TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN",
+ "official_url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "HYBE JAPAN（STEAL THE WIND IN JAPAN 公演ページ）",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  }
+ ],
+ "venue_key": "tokyo-dome",
+ "venue_official": "東京ドーム",
+ "pref": "",
+ "dates": [
+  "2027-01-07",
+  "2027-01-08"
+ ],
+ "times": {
+  "2027-01-07": "開場16:00／開演18:00",
+  "2027-01-08": "開場16:00／開演18:00"
+ },
+ "public_note": "日程と時刻はHYBE JAPANの公演ページより。"
+}

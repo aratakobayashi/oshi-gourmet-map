@@ -1,0 +1,29 @@
+{
+ "slug": "xg-kyocera-dome-osaka-2027-02",
+ "group": "xg",
+ "tour": "XG WORLD TOUR: THE CORE FINAL \"1\"＆\"7\"",
+ "official_url": "https://www.thefirsttimes.jp/?p=852438",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "THE FIRST TIMES（ドーム公演の日程と開演）",
+   "url": "https://www.thefirsttimes.jp/?p=852438"
+  },
+  {
+   "label": "京セラドーム大阪 スケジュール",
+   "url": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=02&cat=concert"
+  }
+ ],
+ "venue_key": "kyocera-dome-osaka",
+ "venue_official": "京セラドーム大阪",
+ "pref": "",
+ "dates": [
+  "2027-02-27",
+  "2027-02-28"
+ ],
+ "times": {
+  "2027-02-27": "開演17:00",
+  "2027-02-28": "開演17:00"
+ },
+ "public_note": "日程と開演の時刻はTHE FIRST TIMESの報道と会場の公式サイトより。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。公式の案内で確かめてください。"
+}

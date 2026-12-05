@@ -1,0 +1,25 @@
+{
+ "slug": "kpop-txt-kyocera-dome-osaka-2027-01",
+ "group": "kpop_txt",
+ "tour": "TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN",
+ "official_url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "HYBE JAPAN（STEAL THE WIND IN JAPAN 公演ページ）",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  }
+ ],
+ "venue_key": "kyocera-dome-osaka",
+ "venue_official": "京セラドーム大阪",
+ "pref": "",
+ "dates": [
+  "2027-01-30",
+  "2027-01-31"
+ ],
+ "times": {
+  "2027-01-30": "開場15:00／開演17:00",
+  "2027-01-31": "開場14:00／開演16:00"
+ },
+ "public_note": "日程と時刻はHYBE JAPANの公演ページより。"
+}

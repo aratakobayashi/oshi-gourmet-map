@@ -1,0 +1,29 @@
+{
+ "slug": "milk-osaka-jo-hall-2026-12",
+ "group": "milk",
+ "tour": "M!LK アリーナツアー『シャカリキレボリューション』",
+ "official_url": "https://www.osaka-johall.com/event/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "大阪城ホール イベント情報（日程・時刻）",
+   "url": "https://www.osaka-johall.com/event/"
+  },
+  {
+   "label": "モデルプレス（アリーナツアーの日程）",
+   "url": "https://mdpr.jp/music/detail/4729092"
+  }
+ ],
+ "venue_key": "osaka-jo-hall",
+ "venue_official": "大阪城ホール",
+ "pref": "",
+ "dates": [
+  "2026-12-25",
+  "2026-12-26"
+ ],
+ "times": {
+  "2026-12-25": "開場16:00／開演17:00",
+  "2026-12-26": "1回目 開場11:30／開演12:30、2回目 開場16:30／開演17:30"
+ },
+ "public_note": "日程と時刻は大阪城ホールの公式サイトより。チケットの受付は公式の案内で確かめてください。"
+}

@@ -142,7 +142,7 @@ thumbnail: /assets/img/posts/heysayjump-mizuho-paypay-dome-2026-12/thumb.webp
 
 <h2 id="seichi">会場の近くのHey! Say! JUMPの聖地</h2>
 
-<p>2026年12時点で、福岡県にHey! Say! JUMPのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、福岡県にHey! Say! JUMPのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 
