@@ -104,6 +104,10 @@ body_class: has-sticky
         {%- if s.visited_date %}<div><dt>{% if is_drama %}放送{% else %}訪問{% endif %}</dt><dd>{{ s.visited_date | date: "%Y年%-m月%-d日" }}</dd></div>{% endif %}
         {%- if s.members %}<div><dt>{% if s.group == 'kodoku_no_gurume' %}登場人物{% else %}メンバー{% endif %}</dt><dd>{{ s.members | join: '・' }}</dd></div>{% endif %}
       </dl>
+      {%- if c.vv %}
+      <p class="venue-chip"><span aria-hidden="true">🎤</span> {{ c.vv[1] }}から直線で約{% if c.vv[2] < 1000 %}{{ c.vv[2] }}m{% else %}{{ c.vv[2] | divided_by: 100 | divided_by: 10.0 }}km{% endif %}のお店</p>
+      {%- assign _svk = c.vv[0] %}{% include hotels-link.html key=_svk %}
+      {%- endif %}
 
       <div class="shop__cols">
         <section class="section">
@@ -142,6 +146,7 @@ body_class: has-sticky
         </section>
         {%- endif %}
       </div>
+      {%- assign _svk = c.vv[0] %}{% unless s.closed %}{% include next-live.html group=s.group skip=_svk %}{% endunless %}
     </div>
 
     {%- if has_go %}
@@ -179,7 +184,6 @@ body_class: has-sticky
             {% include affiliate-link.html url=jalan_url label="じゃらん" class="btn btn--accent" service="jalan" %}
             {% include affiliate-link.html url=rakuten_url label="楽天トラベル" class="btn" service="rakuten" %}
           </div>
-          <div style="margin-top:12px">{% include hotels-link.html key=_vk %}</div>
         </div>
         {%- elsif c.hk %}
         <div class="action__group">
