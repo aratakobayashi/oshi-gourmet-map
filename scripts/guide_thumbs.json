@@ -773,5 +773,32 @@
   "logo_text": "Juliet",
   "logo_sub": "DOME",
   "out": "assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb"
+ },
+ "kpop-lesserafim-first-live": {
+  "color": "#0ea5e9",
+  "group": "kpop_lesserafim",
+  "bg": [
+   "#04182a",
+   "#0a2f4f",
+   "#020c16"
+  ],
+  "lights": [
+   "#e0f2fe",
+   "#7dd3fc",
+   "#38bdf8",
+   "#f0abfc",
+   "#ffffff"
+  ],
+  "label": "はじめてのライブ",
+  "title": "ルセラ",
+  "sub": "ルセラのライブに\nはじめて行く人へ",
+  "chips": [
+   "京セラドーム",
+   "本人確認",
+   "ライトスティック",
+   "予習の曲"
+  ],
+  "logo_text": "OSAKA",
+  "logo_sub": "FIRST LIVE"
  }
 }

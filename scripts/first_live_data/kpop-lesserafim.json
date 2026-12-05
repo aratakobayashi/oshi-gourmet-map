@@ -1,0 +1,407 @@
+{
+ "slug": "kpop-lesserafim-first-live",
+ "group": "kpop_lesserafim",
+ "name": "LE SSERAFIM",
+ "kana": "ルセラフィム",
+ "aka": "ルセラ",
+ "color": "#0ea5e9",
+ "checked_at": "2026-12-05",
+ "title": "LE SSERAFIM（ルセラフィム）ライブ初参戦ガイド｜本人確認・ライトスティック・予習の曲・京セラドーム大阪公演2026",
+ "description": "LE SSERAFIM（ルセラフィム）の日本のライブにはじめて行く人のために、公式の案内で確かめたことをまとめました。『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』（2026年12月19日・20日）の開場・開演、紙のチケットと本人確認、席の種類、持ち込みと応援グッズの決まり、公式ライトスティック、予習の曲とライブ映像、グッズとポップアップストア、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "京セラドーム大阪",
+   "title": "2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA",
+   "venue_key": "kyocera-dome-osaka",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "open": "15:00",
+   "start": "17:00",
+   "src": "https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka",
+   "src_label": "HYBE JAPANの公演ページ",
+   "time_note": "12月20日は開場14:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-lesserafim-kyocera-dome-osaka-2026-12' %}{{ p.url }}{% endif %}{% endfor %}\">LE SSERAFIM 京セラドーム大阪公演 参戦ガイド（座席・アクセス・宿）</a>",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-lesserafim-kyocera-dome-osaka-2026-12' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">LE SSERAFIM 京セラドーム大阪公演の「チケットの受付」</a>",
+ "intro": "LE SSERAFIM（ルセラフィム）の日本のライブに、はじめて行く人のためのページです。チケットの受け取りから入場、本人確認、席の種類、応援グッズの決まり、ライトスティック、予習の曲、グッズ、帰りの宿まで、<strong>公式の案内で確かめたこと</strong>だけをまとめました。公式は「初の京セラドーム大阪公演」と案内しています。",
+ "entry_lead": "ファンクラブの受付で当たったチケットは、ローソン・ミニストップで発券する<strong>紙のチケット</strong>です。プレイガイドや一般販売で買った人は、それぞれのプレイガイドの案内に従います。",
+ "three": [
+  [
+   "本人確認の3点セット",
+   "ファンクラブのチケットは①会員証かWeverseのONLINE MEMBERSHIP CARD（スクリーンショット不可）②顔写真付きの身分証明書1点③チケット。ほかの受付のチケットでも身分証明書を確かめることがある"
+  ],
+  [
+   "応援は公式グッズを胸の高さで",
+   "うちわ・LIGHT STICKは胸の高さで。公式でない光るもの・音が出るもの、アーティストの肖像を使った応援グッズ、大きすぎるものは使えない"
+  ],
+  [
+   "荷物は少なく",
+   "会場で荷物は預かってもらえない。スーツケースは近くのコインロッカーへ。入場のときに手荷物の検査がある"
+  ]
+ ],
+ "three_more": {
+  "q": "使える身分証明書は？",
+  "a": "顔写真付きの学生証・パスポート・顔写真付きのマイナンバーカード・運転免許証・顔写真付きのクレジットカード・在留カード・顔写真付きの障害者手帳のどれか1点です（コピー・期限切れは不可）。チケットの氏名の下の『001』は会員本人、『002』〜『004』は同行者が持ちます。VIP席はサウンドチェックの入場のときに全員が確認されます（<a href=\"https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka\" target=\"_blank\" rel=\"noopener\">公演ページの注意事項</a>）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットと身分証明書の準備",
+   "チケットを発券。身分証明書と会員証（ファンクラブのチケット）を確かめる。ライトスティックの電池（単4形アルカリ3本・同じブランドの新品）も"
+  ],
+  [
+   "{open}",
+   "開場",
+   "手荷物の検査あり。カメラ・録音機器・危険物は持ち込めない。VIP席はサウンドチェックのため開場の約1時間前から入場（入ったら外に出られない）"
+  ],
+  [
+   "{start}",
+   "開演",
+   "撮影・録音・配信は禁止（スマホはマナーモードにしてかばんへ）。声援・歌唱はしてよい（公式の案内）"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。19日は土曜の夜（17:00開演）。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（ファンクラブはローソン・ミニストップで発券した紙のチケット）"
+  ],
+  [
+   "id",
+   "顔写真付きの身分証明書（原本）"
+  ],
+  [
+   "member",
+   "会員証かONLINE MEMBERSHIP CARD（ファンクラブのチケットの人）"
+  ],
+  [
+   "light",
+   "公式ライトスティック（単4形アルカリ電池3本）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（スーツケースはコインロッカーへ）"
+  ]
+ ],
+ "seats_lead": "京セラドーム大阪公演の席の種類です（<a href=\"https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "指定席",
+   "ふつうの指定席。1公演4枚まで"
+  ],
+  [
+   "VIP席",
+   "アリーナエリアの席とサウンドチェックイベントつき。ファンクラブ会員だけのアップグレード抽選で決まる（一般には売らない）"
+  ]
+ ],
+ "seats_note": "3歳以上はチケットが必要で、3歳未満は入れません。",
+ "rules": {
+  "ng_items": [
+   "カメラ・撮影機能付き双眼鏡・録音機などの電子機器",
+   "危険物",
+   "LE SSERAFIM公式でない光るもの・音が出る応援グッズ",
+   "アーティストの肖像を使った応援グッズ・大きすぎる応援グッズ"
+  ],
+  "ng_acts": [
+   "撮影・録音・ライブ配信",
+   "うちわやLIGHT STICKを胸より上に上げる",
+   "転売・譲渡（家族・友人へ渡すのも、お金のやり取りがなくても不可）",
+   "花・プレゼント・差し入れ（手紙はファンクラブのブースだけ）",
+   "有志の企画・入待ち・出待ち"
+  ],
+  "ok": [
+   "声援・歌唱はしてよい。マスクは個人の判断（公式の案内）",
+   "ファンクラブ受付の同行者は会員でなくてもよい（VIP席を除く）"
+  ],
+  "note": "出典：<a href=\"https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ（ATTENTION）</a>。"
+ },
+ "penlight": {
+  "heading": "ペンライト（公式ライトスティック）",
+  "text": "公式のライトスティックは「LE SSERAFIM OFFICIAL LIGHT STICK」で、アプリ「LE SSERAFIM Light Stick」でスマホとつなぎます。夏の日本ツアー（神奈川公演）では、アプリでペアリングと座席の登録をして、開場から公演中は<strong>無線で自動的に色が変わる演出</strong>がありました（<a href=\"https://www.le-sserafim.jp/news/8a139e9c5073\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>。単4形アルカリ電池3本・同じブランドの新品で）。<strong>京セラドーム大阪公演で同じ演出があるかは、2026年12月5日時点では案内されていません。</strong>",
+  "colors": [],
+  "modes": [
+   "アプリ「LE SSERAFIM Light Stick」でペアリング",
+   "夏のツアーでは座席の登録も",
+   "無線の演出中は自分で色を変えられない",
+   "電池は単4形アルカリ3本（同じブランドの新品）"
+  ],
+  "note": "出典：<a href=\"https://www.le-sserafim.jp/news/8a139e9c5073\" target=\"_blank\" rel=\"noopener\">LE SSERAFIM JAPAN公式（夏の日本ツアーのライトスティックの案内）</a>。公式の使い方の動画は YouTube の「OFFICIAL LIGHT STICK User Guide」。"
+ },
+ "members": {
+  "list": [
+   "KIM CHAEWON",
+   "SAKURA",
+   "HUH YUNJIN",
+   "KAZUHA",
+   "HONG EUNCHAE"
+  ],
+  "colors": {},
+  "note": "5人組です。読みはキム・チェウォン、サクラ、ホ・ユンジン、カズハ、ホン・ウンチェ。生年月日は<a href=\"https://www.thefirsttimes.jp/column/0000541560/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。公式サイトにメンバーカラーの案内はありません。ファンの呼び名は「FEARNOT（ピオナ）」。",
+  "birth": {
+   "KIM CHAEWON": "2000年8月1日",
+   "SAKURA": "1998年3月19日",
+   "HUH YUNJIN": "2001年10月8日",
+   "KAZUHA": "2003年8月9日",
+   "HONG EUNCHAE": "2006年11月10日"
+  }
+ },
+ "call": {
+  "text": "K-POPのライブでは、曲に合わせてメンバーの名前などを声に出す<strong>応援法（ファンチャント）</strong>がありますが、LE SSERAFIMの日本公式サイトと京セラドーム大阪の公演ページには、<strong>応援法の案内は見当たりませんでした</strong>（2026年12月5日時点）。公演では声援・歌唱をしてよいと案内されています。曲の流れは、公式YouTubeのツアーのステージ映像（Stage Cam）で予習できます。",
+  "memo": "はじめてなら、下の公式のステージ映像で、ツアーの雰囲気と曲を見ておくのが近道です。",
+  "channel": "LE SSERAFIM",
+  "videos": [
+   [
+    "ox9Bw-lmn6s",
+    "BOOMPALA",
+    "PUREFLOW IN INCHEON（Stage Cam）"
+   ],
+   [
+    "fsYCvJYQSr8",
+    "Irony",
+    "PUREFLOW IN INCHEON（Stage Cam）"
+   ],
+   [
+    "tKKughQTZcM",
+    "Saki (feat. Aliyah's Interlude)",
+    "PUREFLOW IN US（Stage Cam）"
+   ],
+   [
+    "lqbpC5J6cJ4",
+    "Made My Night・ICONIC BY MISTAKE",
+    "PUREFLOW IN US（Stage Cam）"
+   ],
+   [
+    "Vd_6qHp8rXw",
+    "CRAZY",
+    "EASY CRAZY HOT ENCORE IN SEOUL（Stage Cam）"
+   ],
+   [
+    "71eqoeSHgo0",
+    "OFFICIAL LIGHT STICK User Guide",
+    "公式ライトスティックの使い方"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "夏の日本ツアー「PUREFLOW IN JAPAN」の全曲のセットリストは大手報道に載っていないため、Kアリーナ横浜公演（2026年7月30日）のライブレポートに出てくる曲を並べました。京セラドーム大阪公演で同じ曲が歌われるかは分かりませんが、予習の手がかりになります。前回のドーム公演（東京ドーム）のセットリストも下に載せています。",
+  "top_label": "夏の日本ツアーのライブレポートに出てくる曲（大手報道から）",
+  "top": [
+   "CELEBRATION",
+   "Need Your Company",
+   "Sonder",
+   "Trust Exercise",
+   "Perfect Night",
+   "EASY",
+   "BOOMPALA",
+   "ANTIFRAGILE",
+   "Irony",
+   "CRAZY",
+   "SPAGHETTI",
+   "UNFORGIVEN",
+   "Creatures",
+   "Pureflow",
+   "FEARLESS",
+   "iffy iffy",
+   "Smart"
+  ],
+  "two": "このうち、前回の東京ドーム公演でも歌われたのは、Perfect Night・EASY・ANTIFRAGILE・CRAZY・SPAGHETTI・UNFORGIVEN・FEARLESS・Smart です。",
+  "sets": [
+   {
+    "title": "EASY CRAZY HOT ENCORE IN TOKYO DOME（2025年11月18日 東京ドーム）",
+    "parts": [
+     [
+      "本編",
+      "（Intro Performance）Born Fire／Ash／HOT／Come Over／EASY／Swan Song／Flash Forward／Blue Flame／So Cynical (Badum)／Impurities／The Great Mermaid／Pearlies (My oyster is the world)／No Celestial／Smart／Fire in the belly／SPAGHETTI (Member ver.)／Eve, Psyche & The Bluebeard's wife／CRAZY／1-800-hot-n-fun／FEARLESS／UNFORGIVEN (feat. Nile Rodgers)／ANTIFRAGILE"
+     ],
+     [
+      "アンコール",
+      "Kawaii (Prod. Gen Hoshino)／DIFFERENT／Perfect Night／No Return／CRAZY (EDM ver.)"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/k-enta/detail/4682232",
+     ""
+    ]
+   }
+  ]
+ },
+ "goods": [
+  [
+   "ツアーグッズの事前予約",
+   "Weverse Shopで2026年11月24日〜28日（終了）。会場とPOP UP STOREでも売る予定で、会場販売の日時は後日発表（<a href=\"https://www.le-sserafim.jp/news/1fefc4b122c0\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ],
+  [
+   "POP UP STORE",
+   "心斎橋PARCO 9F EVENT SPACEで2026年12月9日〜20日の10:00〜20:00。12月9日・10日は終日予約制、11日〜20日は13時まで予約制で、13時からは予約なしで入れる（予約はWeverse Spot。<a href=\"https://www.le-sserafim.jp/news/281a764b180f\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ],
+  [
+   "ファンクラブのブース",
+   "会場限定のプレゼント（事前予約・当日のチケットを持つ会員）と、だれでも使えるスタンプ・ファンレターの受付（<a href=\"https://www.le-sserafim.jp/news/e9a43545d436\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>。運営時間は後日案内）"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「FEARNOT Membership (JP)」です。会場にファンクラブのブースがあり、ファンレターを受け付けます（<a href=\"https://www.le-sserafim.jp/news/e9a43545d436\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。",
+ "official_links": [
+  [
+   "日本公式サイト",
+   "https://www.le-sserafim.jp/",
+   "お知らせ・チケット"
+  ],
+  [
+   "公演ページ（HYBE JAPAN）",
+   "https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka",
+   "日程・席・受付・注意事項"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@LE_SSERAFIM",
+   "ステージ映像・MV"
+  ]
+ ],
+ "stay_text": "12月19日は土曜の17:00開演、20日は日曜の16:00開演です。終演の時刻は発表されていません。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "HYBE JAPAN（京セラドーム大阪公演ページ）",
+   "https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（開催決定）",
+   "https://www.le-sserafim.jp/news/0fbf87ba1d6c"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（会員先行）",
+   "https://www.le-sserafim.jp/news/34281e5b5c57"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（一般先行・一般発売）",
+   "https://www.le-sserafim.jp/news/332313879668"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（ライトスティックの案内・夏の日本ツアー）",
+   "https://www.le-sserafim.jp/news/8a139e9c5073"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（グッズ）",
+   "https://www.le-sserafim.jp/news/1fefc4b122c0"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（POP UP STORE）",
+   "https://www.le-sserafim.jp/news/281a764b180f"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（ファンクラブのブース）",
+   "https://www.le-sserafim.jp/news/e9a43545d436"
+  ],
+  [
+   "LE SSERAFIM JAPAN公式（ABEMAの生中継）",
+   "https://www.le-sserafim.jp/news/52e962f013ca"
+  ],
+  [
+   "THE FIRST TIMES（メンバーと生年月日）",
+   "https://www.thefirsttimes.jp/column/0000541560/"
+  ],
+  [
+   "モデルプレス（PUREFLOW IN JAPAN Kアリーナ横浜）",
+   "https://mdpr.jp/k-enta/detail/4823401"
+  ],
+  [
+   "THE FIRST TIMES（Kアリーナ横浜3公演）",
+   "https://www.thefirsttimes.jp/report/0000857036/"
+  ],
+  [
+   "モデルプレス（東京ドーム公演のセットリスト）",
+   "https://mdpr.jp/k-enta/detail/4682232"
+  ]
+ ],
+ "summary": [
+  "京セラドーム大阪公演は2026年12月19日（土）開場15:00・開演17:00、20日（日）開場14:00・開演16:00（HYBE JAPANの公演ページ）。グループ初の京セラドーム大阪",
+  "ファンクラブのチケットは紙のチケット。入場時に本人確認があることがあり、顔写真付きの身分証明書が必要。VIP席は全員確認",
+  "うちわ・LIGHT STICKは胸の高さで。公式でない光るもの・音が出るもの、肖像を使った応援グッズは禁止。荷物の預かりはない",
+  "夏の日本ツアーでは無線で色が変わるライトスティックの演出があった（京セラでの有無は未発表）",
+  "12月20日はABEMAで無料生中継。心斎橋PARCOでPOP UP STORE（12月9日〜20日）"
+ ],
+ "faq": [
+  [
+   "LE SSERAFIMの京セラドーム大阪公演の開場・開演は何時ですか？",
+   "12月19日（土）が開場15:00・開演17:00、12月20日（日）が開場14:00・開演16:00です（HYBE JAPANの公演ページより）。"
+  ],
+  [
+   "入場に必要なものは？",
+   "チケットと顔写真付きの身分証明書です。ファンクラブの受付のチケットは、会員証かWeverseのONLINE MEMBERSHIP CARD（スクリーンショット不可）も持っていきます。"
+  ],
+  [
+   "チケットはまだ買えますか？",
+   "ファンクラブとプレイガイドの先行は終わり、2026年11月7日10:00から一般発売（先着・予定枚数に達し次第終了）が始まっています。受付の種類は参戦ガイドの「チケットの受付」にまとめています。転売・譲渡は禁止です。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "公式の「LE SSERAFIM OFFICIAL LIGHT STICK」です。公式でない光るもの・音が出るものは使えません。夏の日本ツアーでは無線で色が変わる演出がありましたが、京セラドーム大阪で同じ演出があるかは12月5日時点で案内されていません。"
+  ],
+  [
+   "応援法（ファンチャント）はありますか？",
+   "日本公式サイトと公演ページには、応援法の案内は見当たりませんでした（12月5日時点）。声援・歌唱はしてよいと案内されています。公式YouTubeのステージ映像で曲の流れを予習できます。"
+  ],
+  [
+   "行けない人は見られますか？",
+   "12月20日の公演は、ABEMAで無料生中継されます（見逃し配信なし。公式のお知らせより）。"
+  ]
+ ],
+ "past_lead": "どんなライブなのか、大手報道で伝えられた夏の日本ツアーと前回のドーム公演の様子です。",
+ "past": [
+  [
+   "夏の日本ツアー「PUREFLOW IN JAPAN」（2026年）",
+   "大阪城ホール・Kアリーナ横浜・エコパアリーナ・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館の5都市11公演。アンコールの「iffy iffy」では撮影できる時間があった（京セラでもあるかは未発表）",
+   "モデルプレス",
+   "https://mdpr.jp/k-enta/detail/4823401"
+  ],
+  [
+   "前回のドーム公演「EASY CRAZY HOT」東京ドーム（2025年）",
+   "グループ初の東京ドーム単独公演。アンコールの「Kawaii」ではマイメロディ・クロミと共演した",
+   "モデルプレス",
+   "https://mdpr.jp/k-enta/detail/4682232"
+  ],
+  [
+   "Kアリーナ横浜の3公演",
+   "「Creatures」「Pureflow」など、アルバム『PUREFLOW pt.1』の曲を中心に",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000857036/"
+  ]
+ ],
+ "album": {
+  "title": "'PUREFLOW' pt.1",
+  "text": "ツアーの名前になっている2nd Studio Album『'PUREFLOW' pt.1』（韓国 2026年5月22日・日本 6月1日発売）です（<a href=\"https://www.le-sserafim.jp/discography/a2687ad9b231\" target=\"_blank\" rel=\"noopener\">公式のディスコグラフィ</a>）。タイトル曲は「BOOMPALA」。9月には2nd Single Album『Made My Night』（Made My Night・AEIOU）も出ています。",
+  "tracks": [
+   "Pureflow",
+   "BOOMPALA",
+   "CELEBRATION",
+   "Creatures",
+   "iffy iffy",
+   "Need Your Company",
+   "Sonder",
+   "Saki (feat. Aliyah's Interlude)",
+   "Irony",
+   "Trust Exercise",
+   "Liminal Space"
+  ],
+  "live_songs": [
+   "Pureflow",
+   "BOOMPALA",
+   "CELEBRATION",
+   "Creatures",
+   "iffy iffy",
+   "Need Your Company",
+   "Sonder",
+   "Saki (feat. Aliyah's Interlude)",
+   "Irony",
+   "Trust Exercise"
+  ],
+  "note": "「ツアーで披露」は、夏の日本ツアーのライブレポート（<a href=\"https://mdpr.jp/k-enta/detail/4823401\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://www.thefirsttimes.jp/report/0000857036/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://realsound.jp/2026/08/post-2482995.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）に出てくる曲です。"
+ }
+}
