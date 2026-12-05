@@ -2,7 +2,7 @@
 layout: post
 title: Number_i（ナンバーアイ） LIVE TOUR No.III 2026-2027まとめ｜京セラドーム大阪・東京ドーム・バンテリンドーム ナゴヤ・みずほPayPayドーム福岡の日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-05'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: Number_i LIVE TOUR No.Ⅲ（京セラドーム大阪 2026年12月2日（水）、東京ドーム 2026年12月9日（水）・10日（木）、バンテリンドーム ナゴヤ 2027年1月9日（土）・10日（日）・11日（月）、みずほPayPayドーム福岡 2027年1月16日（土）・17日（日））の日程と会場、会場ごとの近い宿と近くのNumber_iの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -146,14 +146,14 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li class="is-past"><span class="tl-d"><b>12.2</b><small>水</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2026-12-02' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.9</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.10</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>1回目 開場 10:30／開演 12:30、2回目 開場 17:00／開演 19:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.11</b><small>月</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.16</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.17</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.2</b><small>水</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2026-12-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.9</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.10</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>1回目 開場 10:30／開演 12:30、2回目 開場 17:00／開演 19:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.11</b><small>月</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.16</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.17</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">開演の時刻はTOBE公式、開場の時刻はモデルプレスの報道（2026年10月26日）によります。バンテリンドーム ナゴヤの1月10日は1日2回公演です。</p>
@@ -219,7 +219,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は 地下鉄長堀鶴見緑地線のドーム前千代崎駅と阪神なんば線のドーム前駅（どちらも徒歩すぐ）。JR大正駅・地下鉄中央線の九条駅からも歩ける</li><li>入場ゲートは3F。2Fのスタジアムモールからは球場内に直接入れないので、外の階段やエレベーターで3Fへ</li><li>飲食物の持ち込みは遠慮するよう案内あり。危険物・ペット・ビン・缶・凍らせたものや1,000mlを超えるペットボトル・クーラーボックスは持ち込めない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2026-12-02' %}{{ p.url }}{% endif %}{% endfor %}">Number_i 京セラドーム大阪公演 参戦ガイド</a><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2026-12-02' %}{{ p.url }}{% endif %}{% endfor %}">Number_i（ナンバーアイ） 京セラドーム大阪公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 京セラドーム大阪の近くに泊まる</h3>
@@ -239,7 +239,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は JR・都営三田線の水道橋駅、東京メトロの後楽園駅、都営大江戸線の春日駅の4つ</li><li>場内は完全キャッシュレス。現金は使えないので、カードや電子マネーを用意しておく</li><li>コインロッカーは交通系ICカード払いのみで数に限りあり。大きな荷物は駅やホテルに預けるのがおすすめ</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}">Number_i 東京ドーム公演 参戦ガイド</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}">Number_i（ナンバーアイ） 東京ドーム公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのNumber_iの聖地（10km以内に5軒）</h3>
@@ -265,7 +265,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は地下鉄名城線・ゆとりーとラインのナゴヤドーム前矢田駅（1番出入口から徒歩約5分）。JR中央線・名鉄瀬戸線の大曽根駅からは徒歩約15分</li><li>クレジットカード・電子マネー・コード決済が使える。場内でチャージはできないので、前もってチャージしておく</li><li>コインロッカーは2階コンコースに5か所。100円硬貨のみで数に限りあり、ほかの荷物預かりはない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}">Number_i バンテリンドーム ナゴヤ公演 参戦ガイド</a><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}">Number_i（ナンバーアイ） バンテリンドーム ナゴヤ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのNumber_iの聖地（10km以内に1軒）</h3>
@@ -289,7 +289,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は福岡市地下鉄空港線の唐人町駅。3番出口から徒歩約15分</li><li>天神・博多駅・福岡空港からは西鉄バスも使える。イベント開催日は天神・博多から直行の臨時バスが出る</li><li>飲食物・ビン・缶・ペット（補助犬をのぞく）・危険物は持ち込めない。コンサート時の持ち込みは主催者の案内を確認</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">Number_i みずほPayPayドーム福岡公演 参戦ガイド</a><a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">Number_i（ナンバーアイ） みずほPayPayドーム福岡公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 みずほPayPayドーム福岡の近くに泊まる</h3>

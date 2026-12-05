@@ -122,6 +122,7 @@ events:
   door: ''
   venue_key: kyocera-dome-osaka
   url: https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=01&cat=concert
+thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
 ---
 <div class="pf fl" style="--pc:#ef4444">
 
@@ -140,16 +141,16 @@ events:
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>12.12</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.13</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.19</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.20</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.29</b><small>火</small></span><span class="tl-v"><b>東京ドーム</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.30</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.1</b><small>金</small></span><span class="tl-v"><b>東京ドーム</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.10</b><small>日</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.11</b><small>月</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.12</b><small>火</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.12</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.13</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.19</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.20</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.29</b><small>火</small></span><span class="tl-v"><b>東京ドーム</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.30</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.1</b><small>金</small></span><span class="tl-v"><b>東京ドーム</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.10</b><small>日</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.11</b><small>月</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.12</b><small>火</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">福岡・名古屋・大阪の日程と開演の時刻は、各会場の公式サイトのイベント情報より。東京ドームの時刻と、全会場の開場の時刻は確かめられませんでした（2026年12月5日時点）。STARTO ENTERTAINMENTの公式サイトで確かめてください。</p>
@@ -161,7 +162,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は福岡市地下鉄空港線の唐人町駅。3番出口から徒歩約15分</li><li>天神・博多駅・福岡空港からは西鉄バスも使える。イベント開催日は天神・博多から直行の臨時バスが出る</li><li>飲食物・ビン・缶・ペット（補助犬をのぞく）・危険物は持ち込めない。コンサート時の持ち込みは主催者の案内を確認</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP みずほPayPayドーム福岡公演 参戦ガイド</a><a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP みずほPayPayドーム福岡公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 みずほPayPayドーム福岡の近くに泊まる</h3>
@@ -181,7 +182,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は地下鉄名城線・ゆとりーとラインのナゴヤドーム前矢田駅（1番出入口から徒歩約5分）。JR中央線・名鉄瀬戸線の大曽根駅からは徒歩約15分</li><li>クレジットカード・電子マネー・コード決済が使える。場内でチャージはできないので、前もってチャージしておく</li><li>コインロッカーは2階コンコースに5か所。100円硬貨のみで数に限りあり、ほかの荷物預かりはない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP バンテリンドーム ナゴヤ公演 参戦ガイド</a><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP バンテリンドーム ナゴヤ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 バンテリンドーム ナゴヤの近くに泊まる</h3>
@@ -201,7 +202,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は JR・都営三田線の水道橋駅、東京メトロの後楽園駅、都営大江戸線の春日駅の4つ</li><li>場内は完全キャッシュレス。現金は使えないので、カードや電子マネーを用意しておく</li><li>コインロッカーは交通系ICカード払いのみで数に限りあり。大きな荷物は駅やホテルに預けるのがおすすめ</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP 東京ドーム公演 参戦ガイド</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP 東京ドーム公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのHey! Say! JUMPの聖地（3km以内に5軒）</h3>
@@ -227,7 +228,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は 地下鉄長堀鶴見緑地線のドーム前千代崎駅と阪神なんば線のドーム前駅（どちらも徒歩すぐ）。JR大正駅・地下鉄中央線の九条駅からも歩ける</li><li>入場ゲートは3F。2Fのスタジアムモールからは球場内に直接入れないので、外の階段やエレベーターで3Fへ</li><li>飲食物の持ち込みは遠慮するよう案内あり。危険物・ペット・ビン・缶・凍らせたものや1,000mlを超えるペットボトル・クーラーボックスは持ち込めない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP 京セラドーム大阪公演 参戦ガイド</a><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-01-12' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP 京セラドーム大阪公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 京セラドーム大阪の近くに泊まる</h3>

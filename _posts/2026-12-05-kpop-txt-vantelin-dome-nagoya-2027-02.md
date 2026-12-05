@@ -1,6 +1,6 @@
 ---
 layout: post
-title: TOMORROW X TOGETHER バンテリンドーム ナゴヤ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
+title: TOMORROW X TOGETHER（TXT） バンテリンドーム ナゴヤ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
 last_modified_at: '2026-12-05'
 checked_at: '2026-12-05'
@@ -16,6 +16,7 @@ live_dates:
 live_end: '2027-02-21'
 tags:
 - TOMORROW X TOGETHER
+- TXT
 - TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN
 - バンテリンドーム ナゴヤ
 - ライブ
@@ -74,7 +75,7 @@ thumbnail: /assets/img/posts/kpop-txt-vantelin-dome-nagoya-2027-02/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
-<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}">TOMORROW X TOGETHER ドームツアー「STEAL THE WIND」まとめ</a></p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}">TXT ドームツアー「STEAL THE WIND」まとめ</a></p>
 {% include live-list.html group="kpop_txt" title="TOMORROW X TOGETHERのこれからの公演" %}
 </section>{% endif %}
 
@@ -94,9 +95,9 @@ thumbnail: /assets/img/posts/kpop-txt-vantelin-dome-nagoya-2027-02/thumb.webp
 
 {% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
 
-<p class="first-live">はじめてTOMORROW X TOGETHERのライブに行くなら：<a href="/guide/kpop-txt-first-live/">TOMORROW X TOGETHERのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+<p class="first-live">はじめてTOMORROW X TOGETHERのライブに行くなら：<a href="/guide/kpop-txt-first-live/">TXTのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
-<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}">TOMORROW X TOGETHER ドームツアー「STEAL THE WIND」まとめ</a></p>
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}">TXT ドームツアー「STEAL THE WIND」まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -206,8 +207,8 @@ thumbnail: /assets/img/posts/kpop-txt-vantelin-dome-nagoya-2027-02/thumb.webp
 
 <ul>
   <li><a href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
-  <li><a href="/guide/kpop-txt-first-live/">TOMORROW X TOGETHERのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
-  <li><a href="{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}">TOMORROW X TOGETHER ドームツアー「STEAL THE WIND」まとめ</a>（全会場の日程・時刻・セトリ）</li>
+  <li><a href="/guide/kpop-txt-first-live/">TXTのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'kpop-txt-steal-the-wind-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}">TXT ドームツアー「STEAL THE WIND」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はバンテリンドーム ナゴヤの公式サイトにもとづきます。</p>

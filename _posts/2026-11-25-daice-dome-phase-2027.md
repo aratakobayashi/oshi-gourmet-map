@@ -2,7 +2,7 @@
 layout: post
 title: Da-iCE（ダイス） 初のドーム公演2027「DAY DOME PHASE」まとめ｜東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-11-25'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-05'
 checked_at: '2026-11-25'
 checked_label: 公演の日程
 description: Da-iCE DAY DOME PHASE 2027（東京ドーム 2027年2月4日（木）、京セラドーム大阪 2027年2月13日（土）・14日（日））の日程と会場、会場ごとの近い宿と近くのDa-iCEの聖地、公演のあとのセットリストをまとめました。日程は2026年11月25日時点の公式発表です。
@@ -91,9 +91,9 @@ thumbnail: /assets/img/posts/daice-dome-phase-2027/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>2.4</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.13</b><small>土</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.14</b><small>日</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 13:00／開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.4</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ダイス 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.13</b><small>土</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ダイス 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.14</b><small>日</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 13:00／開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ダイス 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">時刻はDa-iCE公式のスケジュールより。京セラドーム大阪の2月14日は昼の公演（開場13:00・開演15:00）です。</p>
@@ -137,7 +137,7 @@ thumbnail: /assets/img/posts/daice-dome-phase-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は JR・都営三田線の水道橋駅、東京メトロの後楽園駅、都営大江戸線の春日駅の4つ</li><li>場内は完全キャッシュレス。現金は使えないので、カードや電子マネーを用意しておく</li><li>コインロッカーは交通系ICカード払いのみで数に限りあり。大きな荷物は駅やホテルに預けるのがおすすめ</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}">Da-iCE 東京ドーム公演 参戦ガイド</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}">Da-iCE（ダイス） 東京ドーム公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 東京ドームの近くに泊まる</h3>
@@ -157,7 +157,7 @@ thumbnail: /assets/img/posts/daice-dome-phase-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は 地下鉄長堀鶴見緑地線のドーム前千代崎駅と阪神なんば線のドーム前駅（どちらも徒歩すぐ）。JR大正駅・地下鉄中央線の九条駅からも歩ける</li><li>入場ゲートは3F。2Fのスタジアムモールからは球場内に直接入れないので、外の階段やエレベーターで3Fへ</li><li>飲食物の持ち込みは遠慮するよう案内あり。危険物・ペット・ビン・缶・凍らせたものや1,000mlを超えるペットボトル・クーラーボックスは持ち込めない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">Da-iCE 京セラドーム大阪公演 参戦ガイド</a><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'daice' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">Da-iCE（ダイス） 京セラドーム大阪公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 京セラドーム大阪の近くに泊まる</h3>
