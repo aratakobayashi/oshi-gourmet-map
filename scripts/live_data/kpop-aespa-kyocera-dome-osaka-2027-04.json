@@ -1,0 +1,25 @@
+{
+ "slug": "kpop-aespa-kyocera-dome-osaka-2027-04",
+ "group": "kpop_aespa",
+ "tour": "2027 aespa LIVE TOUR – SYNK : COMPLæXITY in JAPAN",
+ "official_url": "https://aespa-official.jp/news/dometour2027-fc/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "aespa日本公式サイト（ドームツアー ファンクラブ先行のお知らせ）",
+   "url": "https://aespa-official.jp/news/dometour2027-fc/"
+  }
+ ],
+ "venue_key": "kyocera-dome-osaka",
+ "venue_official": "京セラドーム大阪",
+ "pref": "",
+ "dates": [
+  "2027-04-03",
+  "2027-04-04"
+ ],
+ "times": {
+  "2027-04-03": "開場16:30／開演18:30",
+  "2027-04-04": "開場14:00／開演16:00"
+ },
+ "public_note": "日程と時刻はaespa日本公式サイトより。"
+}

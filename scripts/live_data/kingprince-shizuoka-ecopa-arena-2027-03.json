@@ -1,0 +1,29 @@
+{
+ "slug": "kingprince-shizuoka-ecopa-arena-2027-03",
+ "group": "kingprince",
+ "tour": "King & Prince LIVE TOUR 2027",
+ "official_url": "https://www.ecopa.jp/event_list/detail/29638",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "エコパアリーナ イベント情報（日程・開演）",
+   "url": "https://www.ecopa.jp/event_list/detail/29638"
+  },
+  {
+   "label": "モデルプレス（ツアーの発表）",
+   "url": "https://mdpr.jp/music/detail/4867787"
+  }
+ ],
+ "venue_key": "shizuoka-ecopa-arena",
+ "venue_official": "エコパアリーナ",
+ "pref": "",
+ "dates": [
+  "2027-03-13",
+  "2027-03-14"
+ ],
+ "times": {
+  "2027-03-13": "開演18:00",
+  "2027-03-14": "1回目 開演13:00、2回目 開演18:00"
+ },
+ "public_note": "日程と開演の時刻はエコパアリーナの公式サイトより。ほかの会場の日程は、2026年12月5日時点で大手報道・会場の公式サイトで確かめられていません。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

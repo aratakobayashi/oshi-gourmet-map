@@ -1,0 +1,29 @@
+{
+ "slug": "travisjapan-yokohama-arena-2027-01",
+ "group": "travisjapan",
+ "tour": "Travis Japan Concert Tour 2027 Jewelry Basket",
+ "official_url": "https://barks.jp/news/1105186/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "BARKS（ツアーの全日程と開演時刻）",
+   "url": "https://barks.jp/news/1105186/"
+  }
+ ],
+ "venue_key": "yokohama-arena",
+ "venue_official": "横浜アリーナ",
+ "pref": "",
+ "dates": [
+  "2027-01-04",
+  "2027-01-05",
+  "2027-01-06",
+  "2027-01-07"
+ ],
+ "times": {
+  "2027-01-04": "開演18:00",
+  "2027-01-05": "1回目 開演13:00、2回目 開演18:00",
+  "2027-01-06": "開演18:00",
+  "2027-01-07": "1回目 開演13:00、2回目 開演18:00"
+ },
+ "public_note": "日程と開演の時刻はBARKSの報道より（全7会場）。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

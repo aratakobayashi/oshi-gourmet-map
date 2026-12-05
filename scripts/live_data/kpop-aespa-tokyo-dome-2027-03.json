@@ -1,0 +1,25 @@
+{
+ "slug": "kpop-aespa-tokyo-dome-2027-03",
+ "group": "kpop_aespa",
+ "tour": "2027 aespa LIVE TOUR – SYNK : COMPLæXITY in JAPAN",
+ "official_url": "https://aespa-official.jp/news/dometour2027-fc/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "aespa日本公式サイト（ドームツアー ファンクラブ先行のお知らせ）",
+   "url": "https://aespa-official.jp/news/dometour2027-fc/"
+  }
+ ],
+ "venue_key": "tokyo-dome",
+ "venue_official": "東京ドーム",
+ "pref": "",
+ "dates": [
+  "2027-03-06",
+  "2027-03-07"
+ ],
+ "times": {
+  "2027-03-06": "開場16:30／開演18:30",
+  "2027-03-07": "開場14:00／開演16:00"
+ },
+ "public_note": "日程と時刻はaespa日本公式サイトより。"
+}
