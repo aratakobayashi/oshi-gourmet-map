@@ -43,6 +43,7 @@ layout: default
       {%- if gx and gx.n > n_shops and n_shops > 0 %}
       <a class="livecount" href="{{ gx.u | relative_url }}"><span>{{ glabel }}が訪れたお店は現在<b>{{ gx.n }}軒</b>。この記事ではそのうち{{ n_shops }}軒を紹介しています。</span><span class="livecount__go">すべて見る →</span></a>
       {%- endif %}
+      {%- if page.group and page.article_type == 'matome' or page.group and page.article_type == 'member' %}{% include next-live.html group=page.group %}{% endif %}
       {%- capture _notes %}
       <p class="notice">掲載情報は{{ page.last_modified_at | default: page.date | date: "%Y年%-m月" }}時点のものです。閉店・移転していることがあるので、行く前にお店の最新情報を確かめてください。</p>
       {%- if page.checked_at and page.sources %}

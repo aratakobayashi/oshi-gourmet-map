@@ -36,6 +36,7 @@ layout: default
       {%- if page.summary %}
       <div class="points"><b>この記事の要点</b><ul>{% for item in page.summary %}<li>{{ item }}</li>{% endfor %}</ul></div>
       {%- endif %}
+      {%- if page.guide_category == 'profile' and page.group %}{% include next-live.html group=page.group %}{% endif %}
       {%- if page.guide_category == 'venue' %}{% include venue-stay.html compact=true %}{% include venue-hotels.html key=page.slug limit=3 top=true %}{% include hotels-link.html key=page.slug %}{% include live-list.html venue=page.slug title="この会場でこれからある公演" %}{% endif %}
       {%- if page.checked_at %}
       {%- if page.sources.size > 5 %}
