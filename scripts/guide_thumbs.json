@@ -689,5 +689,89 @@
    "8人のバンド",
    "ライブ映像"
   ]
+ },
+ "hinatazaka46-hinakuri-2026": {
+  "color": "#38bdf8",
+  "group": "hinatazaka46",
+  "bg": [
+   "#04203a",
+   "#0b3a63",
+   "#021220"
+  ],
+  "lights": [
+   "#7dd3fc",
+   "#38bdf8",
+   "#e0f2fe",
+   "#bae6fd",
+   "#0ea5e9",
+   "#f0f9ff"
+  ],
+  "label": "ツアーまとめ",
+  "title": "日向坂46",
+  "sub": "ARENA TOUR\nひなくり2026",
+  "chips": [
+   "東京 12.9〜11",
+   "名古屋 12.22〜24",
+   "近くの宿"
+  ],
+  "out": "assets/img/posts/hinatazaka46-hinakuri-2026/thumb"
+ },
+ "heysayjump-first-live": {
+  "color": "#ef4444",
+  "group": "heysayjump",
+  "bg": [
+   "#2a0610",
+   "#4a0b1c",
+   "#14030a"
+  ],
+  "lights": [
+   "#ef4444",
+   "#ec4899",
+   "#2563eb",
+   "#84cc16",
+   "#8b5cf6",
+   "#f97316",
+   "#facc15"
+  ],
+  "label": "はじめてのライブ",
+  "title": "ジャンプ",
+  "sub": "ジャンプのライブに\nはじめて行く人へ",
+  "chips": [
+   "ドームツアー",
+   "メンバーカラー",
+   "前回のセトリ",
+   "ライブ映像"
+  ],
+  "logo_text": "Juliet",
+  "logo_sub": "FIRST LIVE"
+ },
+ "heysayjump-dome-tour-2026-2027-juliet": {
+  "color": "#ef4444",
+  "group": "heysayjump",
+  "bg": [
+   "#2a0610",
+   "#4a0b1c",
+   "#14030a"
+  ],
+  "lights": [
+   "#ef4444",
+   "#ec4899",
+   "#2563eb",
+   "#84cc16",
+   "#8b5cf6",
+   "#f97316",
+   "#facc15"
+  ],
+  "label": "ツアーまとめ",
+  "title": "ジャンプ",
+  "sub": "DOME TOUR 2026-2027\nJuliet",
+  "chips": [
+   "福岡 12.12〜",
+   "東京 12.29〜1.1",
+   "近くの宿"
+  ],
+  "logo_text": "Juliet",
+  "logo_sub": "DOME",
+  "out": "assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb"
  }
 }

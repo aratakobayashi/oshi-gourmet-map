@@ -1,0 +1,51 @@
+{
+ "slug": "heysayjump-dome-tour-2026-2027-juliet",
+ "group": "heysayjump",
+ "series": "Juliet",
+ "series_long": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+ "title_core": "ドームツアー2026-2027「Juliet」",
+ "lives": [
+  "heysayjump-mizuho-paypay-dome-2026-12",
+  "heysayjump-vantelin-dome-nagoya-2026-12",
+  "heysayjump-tokyo-dome-2026-12",
+  "heysayjump-kyocera-dome-osaka-2027-01"
+ ],
+ "checked_at": "2026-12-05",
+ "first_live": "heysayjump-first-live",
+ "lead": "Hey! Say! JUMP（ジャンプ）の『Hey! Say! JUMP DOME TOUR 2026-2027 Juliet』は、2026年11月11日発売の13枚目のアルバム『Juliet』を携えた4大ドームツアーです（Real Sound）。12月12日のみずほPayPayドーム福岡から、バンテリンドーム ナゴヤ、年末年始の東京ドーム、2027年1月の京セラドーム大阪まで4都市10公演。アルバムは髙木雄也と伊野尾慧がはじめてグループのアルバムを監修し、2027年はデビュー20周年の年です。日程と開演の時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます",
+ "nagoya_note": "福岡・名古屋・大阪の日程と開演の時刻は、各会場の公式サイトのイベント情報より。東京ドームの時刻と、全会場の開場の時刻は確かめられませんでした（2026年12月5日時点）。STARTO ENTERTAINMENTの公式サイトで確かめてください。",
+ "times_src": [
+  "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/",
+  "https://www.nagoya-dome.co.jp/enjoy/",
+  "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=01&cat=concert"
+ ],
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "ドームツアーは2026年12月12日の福岡からです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "sources": [
+  [
+   "モデルプレス（12月12日から4都市を巡るドームツアー）",
+   "https://mdpr.jp/news/detail/4877050"
+  ],
+  [
+   "THE FIRST TIMES（来月12日から4都市）",
+   "https://www.thefirsttimes.jp/news/0000919102/"
+  ],
+  [
+   "みずほPayPayドーム福岡 イベント情報（日程・開演）",
+   "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/"
+  ],
+  [
+   "バンテリンドーム ナゴヤ イベントカレンダー（日程・開演）",
+   "https://www.nagoya-dome.co.jp/enjoy/"
+  ],
+  [
+   "京セラドーム大阪 スケジュール（日程・開演）",
+   "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=01&cat=concert"
+  ],
+  [
+   "Real Sound（アルバム『Juliet』）",
+   "https://realsound.jp/2026/10/post-2570953.html"
+  ]
+ ]
+}

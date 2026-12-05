@@ -1,0 +1,32 @@
+{
+ "slug": "heysayjump-kyocera-dome-osaka-2027-01",
+ "group": "heysayjump",
+ "tour": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+ "official_url": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=01&cat=concert",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "京セラドーム大阪のスケジュール（日程・開演時刻）",
+   "url": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=01&cat=concert"
+  },
+  {
+   "label": "モデルプレス（ドームツアー「Juliet」・12月12日から4都市）",
+   "url": "https://mdpr.jp/news/detail/4877050"
+  }
+ ],
+ "venue_key": "kyocera-dome-osaka",
+ "venue_official": "京セラドーム大阪",
+ "pref": "大阪府",
+ "dates": [
+  "2027-01-10",
+  "2027-01-11",
+  "2027-01-12"
+ ],
+ "times": {
+  "2027-01-10": "開演17:00",
+  "2027-01-11": "開演17:00",
+  "2027-01-12": "開演16:00"
+ },
+ "public_note": "日程と開演の時刻は会場の公式サイトのイベント情報より。開場の時刻とチケットの受付は、会場の案内にも大手報道にも見つかりませんでした（2026年12月5日時点）。公式の案内で確かめてください。",
+ "note": "starto.jp は ClaudeBot を拒否のため未読。会場の公式サイトで日程・開演を確認（2026-12-05）"
+}

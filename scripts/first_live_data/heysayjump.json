@@ -1,0 +1,400 @@
+{
+ "slug": "heysayjump-first-live",
+ "group": "heysayjump",
+ "name": "Hey! Say! JUMP",
+ "kana": "ヘイセイジャンプ",
+ "aka": "ジャンプ",
+ "color": "#ef4444",
+ "checked_at": "2026-12-05",
+ "title": "Hey! Say! JUMP（ジャンプ）ライブ初参戦ガイド｜メンバーカラー・前回のセトリ・予習のライブ映像・ドームツアー2026-2027「Juliet」",
+ "description": "Hey! Say! JUMP（ジャンプ）のライブにはじめて行く人のために、会場の公式サイト・大手報道・公式YouTubeで確かめたことをまとめました。『Hey! Say! JUMP DOME TOUR 2026-2027 Juliet』（福岡・名古屋・東京・大阪の4都市10公演）の開演時刻、メンバーとメンバーカラー、アルバム『Juliet』の曲目、前回のドームツアー「S say」のセットリスト、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
+ "shows": [
+  {
+   "label": "みずほPayPayドーム福岡",
+   "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+   "venue_key": "mizuho-paypay-dome",
+   "dates": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/",
+   "src_label": "会場の公式サイト",
+   "time_note": "12月13日は開演15:00"
+  },
+  {
+   "label": "バンテリンドーム ナゴヤ",
+   "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+   "venue_key": "vantelin-dome-nagoya",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "open": "",
+   "start": "17:00",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/",
+   "src_label": "会場の公式サイト",
+   "time_note": "12月20日は開演15:00"
+  },
+  {
+   "label": "東京ドーム",
+   "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+   "venue_key": "tokyo-dome",
+   "dates": [
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-01"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://starto.jp/s/p/live/10602",
+   "src_label": "公式の案内",
+   "time_note": "時刻は公式の案内で"
+  },
+  {
+   "label": "京セラドーム大阪",
+   "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+   "venue_key": "kyocera-dome-osaka",
+   "dates": [
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12"
+   ],
+   "open": "",
+   "start": "17:00",
+   "src": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=01&cat=concert",
+   "src_label": "会場の公式サイト",
+   "time_note": "1月12日は開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'heysayjump-dome-tour-2026-2027-juliet' %}{{ p.url }}{% endif %}{% endfor %}\">ジャンプ ドームツアー2026-2027「Juliet」まとめ（日程・時刻・セトリ）</a>",
+ "intro": "Hey! Say! JUMP（ジャンプ）のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、アルバムと前回のツアーのセットリスト、予習のライブ映像、帰りの宿までを、<strong>会場の公式サイト・大手報道・公式YouTubeで確かめたこと</strong>だけでまとめました。",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>STARTO ENTERTAINMENTの公式の案内</strong>で確かめてください（このサイトでは公式サイトの中身を読んでいないため、会場の公式サイトと大手報道で確かめられたことだけを載せています）。",
+ "three": [
+  [
+   "開演の時刻を確かめる",
+   "福岡は12月12日18:00・13日15:00、名古屋は19日17:00・20日15:00、大阪は1月10日・11日17:00・12日16:00（各会場の公式サイト）。東京ドームと開場の時刻は公式の案内で"
+  ],
+  [
+   "推しのメンバーカラーを決める",
+   "山田涼介は赤・知念侑李はピンク・伊野尾慧は青・薮宏太は黄緑・髙木雄也は紫・有岡大貴はオレンジ・八乙女光は黄色（デイリースポーツ）"
+  ],
+  [
+   "アルバム『Juliet』で予習",
+   "2026年11月11日発売。ツアーはこのアルバムを携えて回る。公式YouTubeには前回のツアーのライブ映像も"
+  ]
+ ],
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "チケットの受け取り方・本人確認・持ち込みの決まりは公式の案内で"
+  ],
+  [
+   "{start}",
+   "開演",
+   "開場の時刻は公式の案内で確かめる"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。年末年始の東京ドームや、平日（1月12日・火曜）の大阪は、遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "身分証明書（本人確認があるかは公式の案内で）"
+  ],
+  [
+   "light",
+   "ペンライト（推しのメンバーカラー）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（4会場それぞれの会場ガイドに）"
+  ],
+  "ng_acts": [
+   "公演ごとの決まり（撮影・応援グッズなど）は、公式の案内で確かめる"
+  ],
+  "ok": [
+   "前回のドームツアー「S say」では、無線で光り方が変わるペンライトが使われ、開演前にスマホと連動させる設定の案内があったと報じられました（Real Sound）"
+  ],
+  "note": "このツアーの持ち込み・撮影・声出しの決まりは、大手報道では見つかりませんでした（2026年12月5日時点）。出典：<a href=\"https://realsound.jp/2026/01/post-2269793.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "ジャンプのメンバーカラーは、<strong>山田涼介が赤・知念侑李がピンク・伊野尾慧が青・薮宏太が黄緑・髙木雄也が紫・有岡大貴がオレンジ・八乙女光が黄色</strong>です（<a href=\"https://www.daily.co.jp/gossip/2022/09/19/0015652196.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>・2022年の記事）。前回のドームツアー「S say」では、無線で光り方が変わるペンライトが「SUPER CRUISIN'」でメンバーカラーに変わる演出がありました（<a href=\"https://mdpr.jp/music/detail/4706048\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。このツアーのペンライトについての報道は、2026年12月5日時点では見つかりませんでした。",
+  "colors": [
+   [
+    "赤（山田涼介）",
+    "#ef4444"
+   ],
+   [
+    "ピンク（知念侑李）",
+    "#ec4899"
+   ],
+   [
+    "青（伊野尾慧）",
+    "#2563eb"
+   ],
+   [
+    "黄緑（薮宏太）",
+    "#84cc16"
+   ],
+   [
+    "紫（髙木雄也）",
+    "#8b5cf6"
+   ],
+   [
+    "オレンジ（有岡大貴）",
+    "#f97316"
+   ],
+   [
+    "黄色（八乙女光）",
+    "#facc15"
+   ]
+  ],
+  "note": "色の見本はイメージです。メンバーカラーの出典：<a href=\"https://www.daily.co.jp/gossip/2022/09/19/0015652196.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>（2022年。当時の中島裕翔は水色）。"
+ },
+ "members": {
+  "list": [
+   "山田涼介",
+   "知念侑李",
+   "伊野尾慧",
+   "薮宏太",
+   "髙木雄也",
+   "有岡大貴",
+   "八乙女光"
+  ],
+  "colors": {
+   "山田涼介": "#ef4444",
+   "知念侑李": "#ec4899",
+   "伊野尾慧": "#2563eb",
+   "薮宏太": "#84cc16",
+   "髙木雄也": "#8b5cf6",
+   "有岡大貴": "#f97316",
+   "八乙女光": "#facc15"
+  },
+  "note": "7人組です（<a href=\"https://mdpr.jp/music/detail/4706048\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。生年月日とメンバーカラーは<a href=\"https://www.daily.co.jp/gossip/2022/09/19/0015652196.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>より。アルバム『Juliet』は髙木雄也と伊野尾慧がはじめてグループのアルバムを監修しました（<a href=\"https://realsound.jp/2026/10/post-2570953.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。",
+  "birth": {
+   "山田涼介": "1993年5月9日",
+   "知念侑李": "1993年11月30日",
+   "伊野尾慧": "1990年6月22日",
+   "薮宏太": "1990年1月31日",
+   "髙木雄也": "1990年3月26日",
+   "有岡大貴": "1991年4月15日",
+   "八乙女光": "1990年12月2日"
+  }
+ },
+ "call": {
+  "text": "ジャンプの公式YouTubeには、<strong>コールの練習動画は見当たりませんでした</strong>（2026年12月5日時点）。声出しの決まりは公式の案内で確かめてください。曲の流れや客席の雰囲気は、公式YouTubeのライブ映像で予習できます。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で、曲の流れや客席の雰囲気を見ておくのが確実です。",
+  "channel": "Hey! Say! JUMP",
+  "videos": [
+   [
+    "qGUppBHORZY",
+    "ハニカミ",
+    "DOME TOUR 2025-2026 S say より"
+   ],
+   [
+    "iY1liRy1t4Q",
+    "encore",
+    "DOME TOUR 2025-2026 S say より"
+   ],
+   [
+    "TEI2pVmszI0",
+    "NERD",
+    "LIVE TOUR 2024-2025 H⁺ より"
+   ],
+   [
+    "_22611DJcAM",
+    "eek!!",
+    "JUMPARTY より"
+   ],
+   [
+    "FfHL_7JMBD8",
+    "DEAR MY LOVER",
+    "PULL UP! より"
+   ],
+   [
+    "GBRlonqKiV8",
+    "S say（ツアーの予告映像）",
+    "DOME TOUR 2025-2026 S say"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "前回のドームツアー「S say」の東京ドーム公演（2026年1月1日）のセットリストです（大手報道のライブレポートより）。新しいアルバム『Juliet』の曲が中心になるはずなので全部は重なりませんが、アンコールの定番や盛り上がる曲の予習に。",
+  "top_label": "前回のドームツアー「S say」東京ドーム公演のアンコール（大手報道のセットリストから）",
+  "top": [
+   "パレードは終わらない -Life is an Adventure-",
+   "君だけの 1 ページ",
+   "Serenity",
+   "White Love"
+  ],
+  "sets": [
+   {
+    "title": "DOME TOUR 2025-2026 S say（2026年1月1日 東京ドーム）",
+    "parts": [
+     [
+      "本編",
+      "UMP／ウィークエンダー／eek!!／SUPER CRUISIN'／encore／GHOST／cowboy／Scale It Up／Deep night 君思う／ウラオモテ／RUN THIS WORLD／ファンファーレ!／MATSURI☆FEVER／我 I Need You／ときめくあなた／ハニカミ／つなぐ手と手／シアティカ／メロリ／劇的 LOVE／Come On A My House／ネガティブファイター／サンダーソニア／DEAR MY LOVER（オーケストラ ver）／Give Me Love／Magic Power／Entertainment／愛よ、僕を導いてゆけ（オーケストラ ver）／Symphony／未来線"
+     ],
+     [
+      "アンコール",
+      "パレードは終わらない -Life is an Adventure-／君だけの 1 ページ／Serenity／White Love"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4706048",
+     ""
+    ]
+   }
+  ]
+ },
+ "goods": [
+  [
+   "ドームツアーのグッズ",
+   "2026年12月5日時点では、大手報道は見つかりませんでした。公式の案内で確かめてください"
+  ]
+ ],
+ "official_links": [
+  [
+   "公演情報（STARTO ENTERTAINMENT）",
+   "https://starto.jp/s/p/live/10602",
+   "日程・チケット・注意事項"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@heysayjump",
+   "ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "福岡・名古屋は土日、東京ドームは12月29日・30日と元日、大阪は1月10日（日）・11日（月・祝）・12日（火）です。終演の時刻は報じられていません。年末年始や連休は宿が早く埋まりやすいので、遠くから行く人や続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "matome_url": "/articles/2026/05/21/heysayjump-gourmet-matome/",
+ "sources": [
+  [
+   "モデルプレス（ドームツアー「Juliet」）",
+   "https://mdpr.jp/news/detail/4877050"
+  ],
+  [
+   "みずほPayPayドーム福岡 イベント情報",
+   "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/"
+  ],
+  [
+   "バンテリンドーム ナゴヤ イベントカレンダー",
+   "https://www.nagoya-dome.co.jp/enjoy/"
+  ],
+  [
+   "京セラドーム大阪 スケジュール",
+   "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=01&cat=concert"
+  ],
+  [
+   "デイリースポーツ（メンバーカラー・生年月日）",
+   "https://www.daily.co.jp/gossip/2022/09/19/0015652196.shtml"
+  ],
+  [
+   "モデルプレス（S say 東京ドーム セットリスト・7人）",
+   "https://mdpr.jp/music/detail/4706048"
+  ],
+  [
+   "Real Sound（S say 東京ドームのライブレポート）",
+   "https://realsound.jp/2026/01/post-2269793.html"
+  ],
+  [
+   "Real Sound（アルバム『Juliet』）",
+   "https://realsound.jp/2026/10/post-2570953.html"
+  ],
+  [
+   "BARKS（『Juliet』の収録曲）",
+   "https://barks.jp/news/1102329/"
+  ],
+  [
+   "Real Sound（2027年は20周年）",
+   "https://realsound.jp/book/2026/11/post-2589751.html"
+  ]
+ ],
+ "summary": [
+  "ドームツアー「Juliet」は 福岡 2026年12月12日（土）開演18:00・13日（日）15:00、名古屋 19日（土）17:00・20日（日）15:00、東京ドーム 12月29日・30日・2027年1月1日、大阪 1月10日（日）・11日（月・祝）17:00・12日（火）16:00（各会場の公式サイト）",
+  "メンバーカラーは 山田涼介＝赤・知念侑李＝ピンク・伊野尾慧＝青・薮宏太＝黄緑・髙木雄也＝紫・有岡大貴＝オレンジ・八乙女光＝黄色（デイリースポーツ）",
+  "ツアーは2026年11月11日発売のアルバム『Juliet』を携えて回る。髙木雄也と伊野尾慧がはじめて監修",
+  "前回のドームツアー「S say」東京ドーム公演のセトリは大手報道に。公式YouTubeにライブ映像",
+  "入場・チケット・会場での決まりは、STARTO ENTERTAINMENTの公式の案内で確かめる"
+ ],
+ "faq": [
+  [
+   "ジャンプのドームツアーの開演は何時ですか？",
+   "みずほPayPayドーム福岡は2026年12月12日が18:00・13日が15:00、バンテリンドーム ナゴヤは19日が17:00・20日が15:00、京セラドーム大阪は2027年1月10日・11日が17:00・12日が16:00です（各会場の公式サイトのイベント情報）。東京ドームの時刻と開場の時刻は、公式の案内で確かめてください。"
+  ],
+  [
+   "ジャンプのメンバーカラーは？",
+   "山田涼介が赤、知念侑李がピンク、伊野尾慧が青、薮宏太が黄緑、髙木雄也が紫、有岡大貴がオレンジ、八乙女光が黄色です（デイリースポーツの記事より）。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年11月11日発売の13枚目のアルバム『Juliet』です。ツアーはこのアルバムを携えて回ります。髙木雄也と伊野尾慧がはじめてグループのアルバムを監修しました（Real Sound）。"
+  ],
+  [
+   "前回のドームツアーはどんなライブでしたか？",
+   "「S say」は4都市10公演。2026年1月1日の東京ドーム公演はアンコールを含む全33曲で、オーケストラ版の曲や、無線で光り方が変わるペンライトがメンバーカラーに変わる演出がありました（モデルプレス・Real Sound）。"
+  ],
+  [
+   "チケットや入場の決まりは？",
+   "このサイトでは会場の公式サイトと大手報道で確かめられたことだけを載せていて、チケットの受付・入場・持ち込みの決まりは見つかりませんでした（2026年12月5日時点）。STARTO ENTERTAINMENTの公式の案内で確かめてください。"
+  ]
+ ],
+ "past_lead": "どんなライブなのか、大手報道で伝えられた前回までのドームツアーの様子です。",
+ "past": [
+  [
+   "前回のドームツアー「S say」（2025-2026年）",
+   "4都市10公演で、有岡大貴が演出。2026年1月1日の東京ドーム公演はアンコールを含む全33曲で、オーケストラ版の「DEAR MY LOVER」「愛よ、僕を導いてゆけ」も。無線で光り方が変わるペンライトが「SUPER CRUISIN'」でメンバーカラーに",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4706048"
+  ],
+  [
+   "スマホと連動するペンライト",
+   "「S say」では、開演前にペンライトをスマホと連動させる設定の案内があり、設定していないペンライトは黄緑に光ったと報じられた",
+   "Real Sound",
+   "https://realsound.jp/2026/01/post-2269793.html"
+  ],
+  [
+   "前々回のツアー「H⁺」（2024-2025年）",
+   "4大ドーム10公演。東京ドームは12月29日・30日・元日の3公演で、年末年始の東京ドームはここ数年の恒例になっている",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4392405"
+  ]
+ ],
+ "album": {
+  "title": "Juliet",
+  "text": "2026年11月11日発売の13枚目のアルバム『Juliet』は、髙木雄也と伊野尾慧がはじめてグループのアルバムを監修した作品です（<a href=\"https://realsound.jp/2026/10/post-2570953.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。ツアーはこのアルバムを携えて回ります。全形態に入っている曲は次のとおりで、通常盤にはボーナストラック「確信犯」も入っています。",
+  "tracks": [
+   "再会愛 Lie 期待して Cry",
+   "逃避行船",
+   "Fractal Heart",
+   "＆Juliet",
+   "GO BANANAS!",
+   "CUE CUE CUTE",
+   "ハニカミ",
+   "I LOVE YOUのエビデンス",
+   "TRUE",
+   "IMPACT",
+   "Romeo & Juliet+"
+  ],
+  "live_songs": [
+   "ハニカミ"
+  ],
+  "note": "「ツアーで披露」は、前回のドームツアー「S say」の東京ドーム公演（2026年1月1日）のセットリスト（<a href=\"https://mdpr.jp/music/detail/4706048\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）に入っていた曲です。「Romeo & Juliet+」は5枚目のシングル「瞳のスクリーン」に入っていた「Romeo & Juliet」を新しく録り直したもの。収録曲の出典：<a href=\"https://barks.jp/news/1102329/\" target=\"_blank\" rel=\"noopener\">BARKS</a>・<a href=\"https://realsound.jp/2026/10/post-2570953.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>。"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "heysayjump-mizuho-paypay-dome-2026-12",
+ "group": "heysayjump",
+ "tour": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+ "official_url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "みずほPayPayドーム福岡のイベント情報（日程・開演時刻）",
+   "url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/"
+  },
+  {
+   "label": "モデルプレス（ドームツアー「Juliet」・12月12日から4都市）",
+   "url": "https://mdpr.jp/news/detail/4877050"
+  }
+ ],
+ "venue_key": "mizuho-paypay-dome",
+ "venue_official": "みずほPayPayドーム福岡",
+ "pref": "福岡県",
+ "dates": [
+  "2026-12-12",
+  "2026-12-13"
+ ],
+ "times": {
+  "2026-12-12": "開演18:00",
+  "2026-12-13": "開演15:00"
+ },
+ "public_note": "日程と開演の時刻は会場の公式サイトのイベント情報より。開場の時刻とチケットの受付は、会場の案内にも大手報道にも見つかりませんでした（2026年12月5日時点）。公式の案内で確かめてください。",
+ "note": "starto.jp は ClaudeBot を拒否のため未読。会場の公式サイトで日程・開演を確認（2026-12-05）"
+}

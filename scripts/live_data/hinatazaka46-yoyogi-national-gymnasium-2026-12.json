@@ -3,11 +3,15 @@
  "group": "hinatazaka46",
  "tour": "日向坂46 ARENA TOUR「ひなくり2026」",
  "official_url": "https://www.hinatazaka46.com/s/official/news/detail/E00916",
- "checked_at": "2026-11-25",
+ "checked_at": "2026-12-05",
  "sources": [
   {
-   "label": "オリコンニュース（ひなくり2026 開催決定）",
-   "url": "https://www.oricon.co.jp/news/2470417/full/"
+   "label": "モデルプレス（ひなくり2026 開催決定・日程と時刻 2026-07-27）",
+   "url": "https://mdpr.jp/news/detail/4820523"
+  },
+  {
+   "label": "モデルプレス（12月4日の発表：配信・森本茉莉の卒業セレモニー）",
+   "url": "https://mdpr.jp/music/detail/4888182"
   }
  ],
  "venue_key": "yoyogi-national-gymnasium",
@@ -21,7 +25,8 @@
  "times": {
   "2026-12-09": "開場16:30／開演18:00",
   "2026-12-10": "開場16:30／開演18:00",
-  "2026-12-11": "開場16:30／開演18:00"
+  "2026-12-11": "開場17:30／開演18:30"
  },
- "note": "日向坂46公式サイトは robots.txt で ClaudeBot を拒否しているため読まず、オリコンで確認（official_url は scripts/tour_data にある既存の公式ページ・今回は未読）。会場名・時刻はオリコン記事の表記"
+ "note": "日向坂46公式サイトは robots.txt で ClaudeBot を拒否・オリコンは403のため、モデルプレス・RBB TODAY・ザテレビジョンで確認（2026-12-05）",
+ "public_note": "12月11日は森本茉莉の卒業セレモニーの日です（モデルプレス）。12月11日の時刻は、7月の開催発表では開場16:30／開演18:00でしたが、12月4日の発表を伝える報道では開場17:30／開演18:30になっています。行く前に公式の案内で確かめてください。"
 }

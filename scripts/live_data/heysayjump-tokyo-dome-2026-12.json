@@ -1,0 +1,23 @@
+{
+ "slug": "heysayjump-tokyo-dome-2026-12",
+ "group": "heysayjump",
+ "tour": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+ "official_url": "https://starto.jp/s/p/live/10602",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "モデルプレス（ドームツアー「Juliet」・12月12日から4都市）",
+   "url": "https://mdpr.jp/news/detail/4877050"
+  }
+ ],
+ "venue_key": "tokyo-dome",
+ "venue_official": "東京ドーム",
+ "pref": "東京都",
+ "dates": [
+  "2026-12-29",
+  "2026-12-30",
+  "2027-01-01"
+ ],
+ "public_note": "日程は2026年10月の公式発表のときのものです。開場・開演の時刻は、会場の公式サイト（東京ドーム）と大手報道では確かめられませんでした（2026年12月5日時点）。行く前に公式の案内で確かめてください。",
+ "note": "日程は2026-10-19 の tour_data（当時の公式ページ）。東京ドームの公式サイトは ClaudeBot に404を返すため未確認"
+}

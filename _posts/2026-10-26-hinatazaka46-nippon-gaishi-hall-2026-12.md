@@ -2,10 +2,10 @@
 layout: post
 title: 日向坂46 クロコくんホール公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-04'
-checked_at: '2026-11-25'
+last_modified_at: '2026-12-05'
+checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
-description: 『日向坂46 ARENA TOUR「ひなくり2026」』のクロコくんホール公演（2026年12月22日（火）・23日（水）・24日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年11月25日時点の公式発表です。
+description: 『日向坂46 ARENA TOUR「ひなくり2026」』のクロコくんホール公演（2026年12月22日（火）・23日（水）・24日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
 group: hinatazaka46
 genre: ライブ
 article_type: live
@@ -25,8 +25,10 @@ tags:
 - 遠征
 - 聖地巡礼
 sources:
-- label: オリコンニュース（ひなくり2026 開催決定）
-  url: https://www.oricon.co.jp/news/2470417/full/
+- label: モデルプレス（ひなくり2026 開催決定・日程と時刻 2026-07-27）
+  url: https://mdpr.jp/news/detail/4820523
+- label: モデルプレス（12月4日の発表：配信・森本茉莉の卒業セレモニー）
+  url: https://mdpr.jp/music/detail/4888182
 - label: クロコくんホール公式サイト（NGKスポーツプラザ）
   url: https://www.nespa.or.jp/sports-plaza/hall/
 - label: 周辺情報、アクセス
@@ -36,33 +38,33 @@ sources:
 shop_ids: []
 faq:
 - q: 日向坂46のクロコくんホール公演はいつですか？
-  a: 2026年12月22日（火）・23日（水）・24日（木）です（日向坂46 ARENA TOUR「ひなくり2026」）。12月22日は開場16:30／開演18:00。12月23日は開場16:30／開演18:00。12月24日は開場16:30／開演18:00。2026年11月25日時点の公式発表で、変わることがあります。最新は日向坂46の公式サイトで確かめてください。
+  a: 2026年12月22日（火）・23日（水）・24日（木）です（日向坂46 ARENA TOUR「ひなくり2026」）。12月22日は開場17:30／開演18:30。12月23日は開場17:30／開演18:30。12月24日は開場17:30／開演18:30。2026年12月5日時点の公式発表で、変わることがあります。最新は日向坂46の公式サイトで確かめてください。
 - q: クロコくんホールの最寄り駅はどこですか？
   a: JR 笠寺駅です（徒歩約3分）。名鉄本線 本笠寺駅からは徒歩約15分。名鉄常滑線 大江駅からは徒歩約15分。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、クロコくんホールから近い順に宿を載せています（楽天トラベル）。「クロコくんホール周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『日向坂46 ARENA TOUR「ひなくり2026」』のクロコくんホール公演は2026年12月22日（火）・23日（水）・24日（木）（2026年11月25日時点の公式発表）
+- 『日向坂46 ARENA TOUR「ひなくり2026」』のクロコくんホール公演は2026年12月22日（火）・23日（水）・24日（木）（2026年12月5日時点の公式発表）
 - 最寄り駅はJR 笠寺駅（徒歩約3分）。名鉄本線 本笠寺駅からは徒歩約15分
 - 会場の近くのほかの推しの聖地
 events:
 - name: 日向坂46 ARENA TOUR「ひなくり2026」
   date: '2026-12-22'
-  start: '18:00'
-  door: '16:30'
+  start: '18:30'
+  door: '17:30'
   venue_key: nippon-gaishi-hall
   url: https://www.hinatazaka46.com/s/official/news/detail/E00916
 - name: 日向坂46 ARENA TOUR「ひなくり2026」
   date: '2026-12-23'
-  start: '18:00'
-  door: '16:30'
+  start: '18:30'
+  door: '17:30'
   venue_key: nippon-gaishi-hall
   url: https://www.hinatazaka46.com/s/official/news/detail/E00916
 - name: 日向坂46 ARENA TOUR「ひなくり2026」
   date: '2026-12-24'
-  start: '18:00'
-  door: '16:30'
+  start: '18:30'
+  door: '17:30'
   venue_key: nippon-gaishi-hall
   url: https://www.hinatazaka46.com/s/official/news/detail/E00916
 thumbnail: /assets/img/posts/hinatazaka46-nippon-gaishi-hall-2026-12/thumb.webp
@@ -76,10 +78,11 @@ thumbnail: /assets/img/posts/hinatazaka46-nippon-gaishi-hall-2026-12/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'hinatazaka46-hinakuri-2026' %}{{ p.url }}{% endif %}{% endfor %}">日向坂46 アリーナツアー「ひなくり2026」まとめ</a></p>
 {% include live-list.html group="hinatazaka46" title="日向坂46のこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>日向坂46</strong>『日向坂46 ARENA TOUR「ひなくり2026」』の<strong>クロコくんホール</strong>公演は、<strong>2026年12月22日（火）・23日（水）・24日（木）</strong>です（<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">公式の公演情報</a>・2026年11月25日時点）。この記事では、クロコくんホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、日向坂46のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>日向坂46</strong>『日向坂46 ARENA TOUR「ひなくり2026」』の<strong>クロコくんホール</strong>公演は、<strong>2026年12月22日（火）・23日（水）・24日（木）</strong>です（<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月5日時点）。この記事では、クロコくんホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、日向坂46のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2026-12-22" data-e="2026-12-24"><b>公演日</b>2026年12月22日（火）・23日（水）・24日（木）</p>
 
@@ -95,17 +98,21 @@ thumbnail: /assets/img/posts/hinatazaka46-nippon-gaishi-hall-2026-12/thumb.webp
 
 {% include venue-hotels.html key="nippon-gaishi-hall" limit=3 top=true %}{% include hotels-link.html key="nippon-gaishi-hall" %}
 
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'hinatazaka46-hinakuri-2026' %}{{ p.url }}{% endif %}{% endfor %}">日向坂46 アリーナツアー「ひなくり2026」まとめ</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
-  <li><b>2026年12月22日（火）</b><span>開場16:30／開演18:00</span></li>
-  <li><b>2026年12月23日（水）</b><span>開場16:30／開演18:00</span></li>
-  <li><b>2026年12月24日（木）</b><span>開場16:30／開演18:00</span></li>
+  <li><b>2026年12月22日（火）</b><span>開場17:30／開演18:30</span></li>
+  <li><b>2026年12月23日（水）</b><span>開場17:30／開演18:30</span></li>
+  <li><b>2026年12月24日（木）</b><span>開場17:30／開演18:30</span></li>
 </ul>
 
 <p>会場：<strong>クロコくんホール</strong>（愛知県）。公演名：日向坂46 ARENA TOUR「ひなくり2026」。</p>
 
-<p class="note">日程・時刻は2026年11月25日時点の<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
+<p class="note">時刻は、7月の開催発表では開場16:30／開演18:00でしたが、12月4日の発表を伝える報道（モデルプレス・ザテレビジョン）では開場17:30／開演18:30になっています。行く前に公式の案内で確かめてください。</p>
+
+<p class="note">日程・時刻は2026年12月5日時点の<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
 
 <h2 id="access">会場への行き方</h2>
 
@@ -149,7 +156,7 @@ thumbnail: /assets/img/posts/hinatazaka46-nippon-gaishi-hall-2026-12/thumb.webp
 
 <h2 id="seichi">会場の近くの日向坂46の聖地</h2>
 
-<p>2026年11月時点で、愛知県に日向坂46のメンバーが行ったお店は登録されていません。</p>
+<p>2026年12時点で、愛知県に日向坂46のメンバーが行ったお店は登録されていません。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 
@@ -181,6 +188,7 @@ thumbnail: /assets/img/posts/hinatazaka46-nippon-gaishi-hall-2026-12/thumb.webp
 
 <ul>
   <li><a href="/guide/nippon-gaishi-hall/">クロコくんホール ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'hinatazaka46-hinakuri-2026' %}{{ p.url }}{% endif %}{% endfor %}">日向坂46 アリーナツアー「ひなくり2026」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.hinatazaka46.u }}">日向坂46のお店一覧</a>（グループのページ）</li>
 </ul>
 

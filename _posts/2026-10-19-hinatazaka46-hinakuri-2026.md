@@ -1,87 +1,161 @@
 ---
 layout: post
-title: 『日向坂46 ARENA TOUR「ひなくり2026」』×聖地巡礼｜会場ごとの近くの推しグルメと泊まる場所
+title: 日向坂46 アリーナツアー「ひなくり2026」まとめ｜ワールド記念ホール・国立代々木競技場第一体育館・クロコくんホールの日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-10-19'
-checked_at: '2026-10-19'
-checked_label: ツアーの日程と会場
-description: 日向坂46のツアー『日向坂46 ARENA TOUR「ひなくり2026」』（2026年11月21日〜12月24日・3会場・9公演）の会場ごとに、日向坂46のメンバーが番組やYouTubeで訪れたお店を会場から近い順に6軒まとめました。会場はワールド記念ホール・国立代々木競技場第一体育館・クロコくんホール。会場の近くに泊まる宿の探し方と、各会場のライブ参戦ガイドもあわせて。
+last_modified_at: '2026-12-05'
+checked_at: '2026-12-05'
+checked_label: 公演の日程
+description: 日向坂46 ARENA TOUR「ひなくり2026」（ワールド記念ホール 2026年11月21日（土）・22日（日）・23日（月）、国立代々木競技場第一体育館 2026年12月9日（水）・10日（木）・11日（金）、クロコくんホール 2026年12月22日（火）・23日（水）・24日（木））の日程と会場、会場ごとの近い宿と近くの日向坂46の聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
 group: hinatazaka46
-genre: まとめ
-article_type: tour
+genre: ライブ
+article_type: tourhub
+live_dates:
+- '2026-11-21'
+- '2026-11-22'
+- '2026-11-23'
+- '2026-12-09'
+- '2026-12-10'
+- '2026-12-11'
+- '2026-12-22'
+- '2026-12-23'
+- '2026-12-24'
+live_end: '2026-12-24'
 tags:
 - 日向坂46
 - 日向坂46 ARENA TOUR「ひなくり2026」
-- ツアー
-- 遠征
-- 聖地巡礼
-- ロケ地
 - ワールド記念ホール
 - 国立代々木競技場第一体育館
 - クロコくんホール
-- 金村美玖
-- 渡辺莉奈
-- 佐々木美玲
-- 丹生明里
-- 髙橋未来虹
+- ライブ
+- ドーム公演
+- 日程
+- セトリ
+- 遠征
 sources:
-- label: 日向坂46公式（ARENA TOUR「ひなくり2026」開催決定）
-  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
-shop_ids:
-- hinatazaka46-cdf0d467-
-- hinatazaka46-kuro-
-- hinatazaka46-597b4460-
-- hinatazaka46-35fceb88-
-- hinatazaka46-f9ce9946-20250715
-- hinatazaka46-db1f58b6-20241223
+- label: モデルプレス（ひなくり2026 開催決定・日程と時刻）
+  url: https://mdpr.jp/news/detail/4820523
+- label: THE FIRST TIMES（約4年ぶりの開催）
+  url: https://www.thefirsttimes.jp/news/0000853898/
+- label: モデルプレス（神戸公演の初日・19thシングル発表）
+  url: https://mdpr.jp/music/detail/4881002
+- label: モデルプレス（配信と森本茉莉の卒業セレモニー）
+  url: https://mdpr.jp/music/detail/4888182
+- label: ザテレビジョン（12月4日の発表）
+  url: https://thetv.jp/news/detail/1464258/
+- label: モデルプレス（森本茉莉の卒業発表）
+  url: https://mdpr.jp/news/detail/4841393
 faq:
-- q: 日向坂46の『日向坂46 ARENA TOUR「ひなくり2026」』の会場と日程は？
-  a: 2026年11月21日〜12月24日に3会場・9公演です。ワールド記念ホール（11月21日・11月22日・11月23日）、国立代々木競技場第一体育館（12月9日・12月10日・12月11日）、クロコくんホール（12月22日・12月23日・12月24日）。日程は2026年10月19日時点の公式発表で、変わることがあります。最新は公式サイトで確かめてください。
-- q: 国立代々木競技場第一体育館の近くで日向坂46の聖地はありますか？
-  a: 会場から10km以内に6軒あります。ストロベリーマニア原宿店（約0.6km）、鉄板焼き 玄 KURO（約2.6km）、プラスヴィーガニック自由が丘（約6.5km）などです。会場からの距離は直線距離です。
-- q: ワールド記念ホール・クロコくんホールの近くに日向坂46の聖地はありますか？
-  a: 2026年10月時点で、会場から10km以内に日向坂46のメンバーが行ったお店は登録されていません。ほかの推しが訪れたお店は会場ガイドと「お店を探す」の地図で見られます。
-- q: 会場の近くに泊まる宿はどう探せばいいですか？
-  a: この記事の会場ごとの「泊まる」から、じゃらん・楽天トラベルで会場名を検索できます。遠征の交通や持ち物は「ライブ遠征の準備チェックリスト」にまとめています。
+- q: 日向坂46 ARENA TOUR「ひなくり2026」の日程と会場は？
+  a: ワールド記念ホール（2026年11月21日（土）・22日（日）・23日（月））、国立代々木競技場第一体育館（2026年12月9日（水）・10日（木）・11日（金））、クロコくんホール（2026年12月22日（火）・23日（水）・24日（木））です。2026年12月5日時点の公式発表で、変わることがあります。
+- q: 開場・開演の時刻は？
+  a: 11月21日は開場16:00・開演17:30、11月22日は開場16:00・開演17:30、11月23日は開場16:00・開演17:30、12月9日は開場16:30・開演18:00、12月10日は開場16:30・開演18:00、12月11日は開場17:30・開演18:30、12月22日は開場17:30・開演18:30、12月23日は開場17:30・開演18:30、12月24日は開場17:30・開演18:30です（日程と時刻はモデルプレスの報道より）。発表されていない公演の時刻は、日向坂46の公式サイトで確かめてください。
+- q: セットリストは？
+  a: 神戸公演（11月21日〜23日）のセットリストは、大手報道のライブレポートには載っていません（2026年12月5日時点）。載ったときだけ、出典つき・ネタバレ注意の閉じた形で載せます。
+- q: 会場の近くの宿は？
+  a: このページの会場ごとの「会場から近い宿」に、楽天トラベルの宿を会場から近い順に載せています。会場ごとの「近くのホテル」のページでは、最寄り駅ごとにさらに多くの宿を見られます。
 pr: true
-thumbnail_video_id: ctL0FLB8RN4
 summary:
-- 『日向坂46 ARENA TOUR「ひなくり2026」』は2026年11月21日〜12月24日、3会場・9公演（2026年10月19日時点の公式発表）
-- 会場の近くに日向坂46のメンバーが行ったお店があるのは1会場。あわせて6軒を会場から近い順に載せています
-- 会場ごとに、宿の探し方（じゃらん・楽天トラベル）と、持ち込み・座席が分かるライブ参戦ガイドへの案内つき
+- 日向坂46 ARENA TOUR「ひなくり2026」はワールド記念ホール 2026年11月21日（土）・22日（日）・23日（月）、国立代々木競技場第一体育館 2026年12月9日（水）・10日（木）・11日（金）、クロコくんホール 2026年12月22日（火）・23日（水）・24日（木）の3会場・9公演（2026年12月5日時点の公式発表）
+- '発表されている時刻: 11月21日は開場16:00・開演17:30、11月22日は開場16:00・開演17:30、11月23日は開場16:00・開演17:30、12月9日は開場16:30・開演18:00、12月10日は開場16:30・開演18:00、12月11日は開場17:30・開演18:30、12月22日は開場17:30・開演18:30、12月23日は開場17:30・開演18:30、12月24日は開場17:30・開演18:30'
+- 会場ごとに、会場から近い宿（楽天トラベル）と宿の検索、近くの日向坂46の聖地、参戦ガイドをまとめています
+- セットリストは公演のあと、大手報道のライブレポートに載ったものだけを出典つきで載せます
+events:
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-11-21'
+  start: '17:30'
+  door: '16:00'
+  venue_key: kobe-world-kinen-hall
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-11-22'
+  start: '17:30'
+  door: '16:00'
+  venue_key: kobe-world-kinen-hall
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-11-23'
+  start: '17:30'
+  door: '16:00'
+  venue_key: kobe-world-kinen-hall
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-12-09'
+  start: '18:00'
+  door: '16:30'
+  venue_key: yoyogi-national-gymnasium
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-12-10'
+  start: '18:00'
+  door: '16:30'
+  venue_key: yoyogi-national-gymnasium
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-12-11'
+  start: '18:30'
+  door: '17:30'
+  venue_key: yoyogi-national-gymnasium
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-12-22'
+  start: '18:30'
+  door: '17:30'
+  venue_key: nippon-gaishi-hall
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-12-23'
+  start: '18:30'
+  door: '17:30'
+  venue_key: nippon-gaishi-hall
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
+- name: 日向坂46 ARENA TOUR「ひなくり2026」
+  date: '2026-12-24'
+  start: '18:30'
+  door: '17:30'
+  venue_key: nippon-gaishi-hall
+  url: https://www.hinatazaka46.com/s/official/news/detail/E00916
 ---
-<div class="pf" style="--pc:#f59e0b">
+<div class="pf fl" style="--pc:#f59e0b">
 
+<section class="fl-hero" aria-label="次の公演">
+  <p class="fl-hero__k">NEXT · 国立代々木競技場第一体育館</p>
+  <p class="fl-hero__v">ひなくり2026</p>
+  <p class="fl-hero__t">日向坂46 ARENA TOUR「ひなくり2026」　3会場・9公演</p>
+  <div class="fl-hero__days"><div><b>12.9</b><small>水</small></div><div><b>12.10</b><small>木</small></div><div><b>12.11</b><small>金</small></div></div>
+  <p class="live-cd" data-d="2026-12-09" data-e="2026-12-11"><b>公演日</b>2026年12月9日（水）・10日（木）・11日（金）</p>
+</section>
 
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#v-kobe-world-kinen-hall">🏟 ワールド記念ホール</a><a class="chip chip--area" href="#v-yoyogi-national-gymnasium">🏟 国立代々木競技場第一体育館</a><a class="chip chip--area" href="#v-nippon-gaishi-hall">🏟 クロコくんホール</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
 
-<p><strong>日向坂46</strong>のツアー『日向坂46 ARENA TOUR「ひなくり2026」』は、2026年11月21日〜12月24日に3会場で全9公演が行われます（<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">公式の公演情報</a>・2026年10月19日時点）。遠征の日は、会場の近くにある推しの聖地を巡るチャンスです。</p>
+<p>日向坂46のクリスマスライブ「ひなくり」は、2022年の有明アリーナ以来、約4年ぶりの開催です（THE FIRST TIMES）。『日向坂46 ARENA TOUR「ひなくり2026」』は神戸・東京・名古屋の3都市9公演で、11月21日のワールド記念ホール（神戸）から始まりました。初日には19thシングル「アーカイブ」（2027年1月20日発売）の発売が発表され、12月11日の代々木公演では三期生・森本茉莉の卒業セレモニーがあります（モデルプレス）。日程と時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます（2026年12月5日時点）。</p>
 
-<p>この記事では、会場ごとに<strong>日向坂46のメンバーが番組やYouTubeで訪れたお店</strong>を会場から近い順に並べました（6軒）。お店ごとに、どの回で誰が行ったか・頼んだ物・会場からの直線距離が分かります。会場の近くに泊まる宿の探し方と、持ち込みや座席が分かるライブ参戦ガイドもあわせてどうぞ。</p>
+<h2 id="schedule">📅 日程と会場</h2>
 
-<div class="cnav">
-<p class="cnav__h">会場で選ぶ</p>
-<div class="cnav__list"><a href="#v1"><span>ワールド記念ホール<small>11/21・11/22・11/23</small></span></a><a href="#v2"><span>国立代々木競技場第一体育館<small>12/9・12/10・12/11／聖地6軒</small></span></a><a href="#v3"><span>クロコくんホール<small>12/22・12/23・12/24</small></span></a></div>
+<ol class="tl-sched">
+  <li class="is-past"><span class="tl-d"><b>11.21</b><small>土</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:00／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2026-11-23' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>11.22</b><small>日</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:00／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2026-11-23' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>11.23</b><small>月</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:00／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2026-11-23' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.11</b><small>金</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.22</b><small>火</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.23</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>12.24</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+</ol>
+
+<p class="note">日程と時刻はモデルプレスの報道より。12月11日と名古屋の3公演は、7月の発表（開場16:30／開演18:00）のあと、12月4日の報道で開場17:30／開演18:30になっています。行く前に日向坂46の公式サイトで確かめてください。</p>
+
+<p class="note">日程は<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">ワールド記念ホール公演の公式発表</a>・<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">国立代々木競技場第一体育館公演の公式発表</a>・<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">クロコくんホール公演の公式発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
+
+<h2 id="v-kobe-world-kinen-hall">🏟 ワールド記念ホール（2026年11月21日（土）・22日（日）・23日（月））</h2>
+
+<div class="fl-venue">
+  <p class="fl-venue__h"><b>会場のポイント</b></p>
+  <ul><li>最寄り駅はポートライナーの市民広場駅。改札を出て左の西出口から徒歩約3分</li><li>三宮（JR・阪神・阪急・地下鉄）でポートライナーに乗り換え、5つ目の市民広場駅まで約10分</li><li>ホールにはコインロッカーも来場者用の駐車場もない。荷物は預けてから、公共交通機関で</li></ul>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2026-11-23' %}{{ p.url }}{% endif %}{% endfor %}">日向坂46 ワールド記念ホール公演 参戦ガイド</a><a class="btn" href="/guide/kobe-world-kinen-hall/">ワールド記念ホール ライブ参戦ガイド</a></div>
 </div>
 
-<h2>日程と会場</h2>
-
-<figure class="fig"><img src="/assets/img/posts/hinatazaka46-hinakuri-2026/tour.svg" alt="日向坂46 ARENA TOUR「ひなくり2026」の会場を日付順に並べた図。ワールド記念ホール（11/21・11/22・11/23）、国立代々木競技場第一体育館（12/9・12/10・12/11）、クロコくんホール（12/22・12/23・12/24）" width="420" height="270" loading="lazy" decoding="async"><figcaption>会場と日程は公式の公演情報（2026年10月19日時点）。右の札は、会場から3km（少ない会場は10km）以内にある日向坂46の聖地の数</figcaption></figure>
-
-<ul>
-  <li><a href="#v1"><strong>ワールド記念ホール</strong></a>（兵庫県）：11月21日（土）、11月22日（日）、11月23日（月）</li>
-  <li><a href="#v2"><strong>国立代々木競技場第一体育館</strong></a>（東京都）：12月9日（水）、12月10日（木）、12月11日（金）</li>
-  <li><a href="#v3"><strong>クロコくんホール</strong></a>（愛知県）：12月22日（火）、12月23日（水）、12月24日（木）</li>
-</ul>
-
-<p class="note">日程は変わることがあります。最新の公演情報は<a href="https://www.hinatazaka46.com/s/official/news/detail/E00916" target="_blank" rel="noopener">公式サイト</a>で確かめてください。チケットの申し込み方法や値段はこの記事では扱いません。</p>
-
-<h2 id="v1">ワールド記念ホール（11月21日・11月22日・11月23日）の近くの聖地</h2>
-
-<p>2026年10月時点で、会場から10km以内に日向坂46のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地はこちらです。</p>
-
-<div class="ensei__shops">{% include mini.html id="news_okaeri-3e7b28a3-20260724" m=3320 from="会場から" %}{% include mini.html id="otonatabi-b08dece7-20250607" m=3340 from="会場から" %}{% include mini.html id="otonatabi-7db17d8e-20250607" m=3340 from="会場から" %}</div>
-
-<div class="btn-row"><a class="btn" href="/guide/kobe-world-kinen-hall/">ワールド記念ホールのライブ参戦ガイド</a><a class="btn" href="/shops/?near=34.663981,135.210142&amp;nl=%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E8%A8%98%E5%BF%B5%E3%83%9B%E3%83%BC%E3%83%AB">地図で会場の近くのお店</a></div>
+<h3 class="fl-h3">🛏 ワールド記念ホールの近くに泊まる</h3>
 
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> ワールド記念ホール周辺に泊まる<small class="stay-in__pr">PR</small></p>
@@ -91,27 +165,23 @@ summary:
   </div>
 </div>
 
-<h2 id="v2">国立代々木競技場第一体育館（12月9日・12月10日・12月11日）の近くの聖地</h2>
+{% include venue-hotels.html key="kobe-world-kinen-hall" limit=3 top=true %}{% include hotels-link.html key="kobe-world-kinen-hall" %}
 
-<p>会場から10km以内にある日向坂46のメンバーが行ったお店を、近い順に6軒。距離は会場からの直線距離です。</p>
+<h2 id="v-yoyogi-national-gymnasium">🏟 国立代々木競技場第一体育館（2026年12月9日（水）・10日（木）・11日（金））</h2>
 
-<ul class="wrs">
+<div class="fl-venue">
+  <p class="fl-venue__h"><b>会場のポイント</b></p>
+  <ul><li>最寄り駅は JR原宿駅と東京メトロ明治神宮前駅（どちらも徒歩5分）。代々木公園駅は徒歩10分、渋谷駅は徒歩15分</li><li>主な入退場口は原宿口。原宿門から敷地に入り、まっすぐ進んだところにある</li><li>第一体育館にコインロッカーはない。大きな荷物は駅やホテルに預けておく</li></ul>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}">日向坂46 国立代々木競技場第一体育館公演 参戦ガイド</a><a class="btn" href="/guide/yoyogi-national-gymnasium/">国立代々木競技場第一体育館 ライブ参戦ガイド</a></div>
+</div>
 
-  <li class="wr">{% include wr-open.html id="hinatazaka46-cdf0d467-" %}<span class="wr__k"></span><b class="wr__name">ストロベリーマニア原宿店</b><span class="wr__t">『日向の休日（3rdシングル特典映像）』／東村芽依（渋谷区 神宮前・会場から約630m）</span>{% include wr-close.html id="hinatazaka46-cdf0d467-" %}</li>
+<h3 class="fl-h3">🍽 会場の近くの日向坂46の聖地（10km以内に6軒）</h3>
 
-  <li class="wr">{% include wr-open.html id="hinatazaka46-kuro-" %}<span class="wr__k"></span><b class="wr__name">鉄板焼き 玄 KURO</b><span class="wr__t">『自撮りTV（けやき坂46時代の特典映像）』／佐々木美玲（新宿区 左門町・会場から約2.6km）</span>{% include wr-close.html id="hinatazaka46-kuro-" %}</li>
+<ul class="wrs"><li class="wr">{% include wr-open.html id="hinatazaka46-cdf0d467-" %}<span class="wr__k"></span><b class="wr__name">ストロベリーマニア原宿店</b><span class="wr__t">『日向の休日（3rdシングル特典映像）』／東村芽依（渋谷区 神宮前・会場から約630m）</span>{% include wr-close.html id="hinatazaka46-cdf0d467-" %}</li><li class="wr">{% include wr-open.html id="hinatazaka46-kuro-" %}<span class="wr__k"></span><b class="wr__name">鉄板焼き 玄 KURO</b><span class="wr__t">『自撮りTV（けやき坂46時代の特典映像）』／佐々木美玲（新宿区 左門町・会場から約2.6km）</span>{% include wr-close.html id="hinatazaka46-kuro-" %}</li><li class="wr">{% include wr-open.html id="hinatazaka46-597b4460-" %}<span class="wr__k"></span><b class="wr__name">プラスヴィーガニック自由が丘</b><span class="wr__t">『自撮りTV（けやき坂46時代の特典映像）』／宮田愛萌（東京都・会場から約6.5km）</span>{% include wr-close.html id="hinatazaka46-597b4460-" %}</li></ul>
 
-  <li class="wr">{% include wr-open.html id="hinatazaka46-597b4460-" %}<span class="wr__k"></span><b class="wr__name">プラスヴィーガニック自由が丘</b><span class="wr__t">『自撮りTV（けやき坂46時代の特典映像）』／宮田愛萌（東京都・会場から約6.5km）</span>{% include wr-close.html id="hinatazaka46-597b4460-" %}</li>
+<p class="tl-seichi"><a href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}#seichi">ほかの3軒も参戦ガイドで見る</a></p>
 
-  <li class="wr">{% include wr-open.html id="hinatazaka46-35fceb88-" %}<span class="wr__k"></span><b class="wr__name">ザクリ珈琲</b><span class="wr__t">『日向の休日（3rdシングル特典映像）』／宮田愛萌（東京都・会場から約7.5km）</span>{% include wr-close.html id="hinatazaka46-35fceb88-" %}</li>
-
-  <li class="wr">{% include wr-open.html id="hinatazaka46-f9ce9946-20250715" %}<span class="wr__k">2025.7</span><b class="wr__name">珈琲専門館 伯爵 巣鴨店</b><span class="wr__t">「【マブダチ】なのほーの巣鴨デート🍵」／上村ひなの・平尾帆夏（豊島区 巣鴨・会場から約8.1km）</span>{% include wr-close.html id="hinatazaka46-f9ce9946-20250715" %}</li>
-
-  <li class="wr">{% include wr-open.html id="hinatazaka46-db1f58b6-20241223" %}<span class="wr__k">2024.12</span><b class="wr__name">ブタカラ ことぶき食堂</b><span class="wr__t">「【荻窪】リアル一人定食【唐揚げ】」／清水理央（杉並区 桃井・会場から約9.1km）</span>{% include wr-close.html id="hinatazaka46-db1f58b6-20241223" %}</li>
-
-</ul>
-
-<div class="btn-row"><a class="btn" href="/guide/yoyogi-national-gymnasium/">国立代々木競技場第一体育館のライブ参戦ガイド</a><a class="btn" href="/shops/?near=35.667058,139.699778&amp;nl=%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4%E7%AC%AC%E4%B8%80%E4%BD%93%E8%82%B2%E9%A4%A8">地図で会場の近くのお店</a></div>
+<h3 class="fl-h3">🛏 国立代々木競技場第一体育館の近くに泊まる</h3>
 
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 国立代々木競技場第一体育館周辺に泊まる<small class="stay-in__pr">PR</small></p>
@@ -121,13 +191,17 @@ summary:
   </div>
 </div>
 
-<h2 id="v3">クロコくんホール（12月22日・12月23日・12月24日）の近くの聖地</h2>
+{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}
 
-<p>2026年10月時点で、会場から10km以内に日向坂46のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地はこちらです。</p>
+<h2 id="v-nippon-gaishi-hall">🏟 クロコくんホール（2026年12月22日（火）・23日（水）・24日（木））</h2>
 
-<div class="ensei__shops">{% include mini.html id="machichuka-411dd787-20230605" m=1350 from="会場から" %}{% include mini.html id="susuru-58d577df-20251017" m=1790 from="会場から" %}{% include mini.html id="haiji-9995edaa-20260225" m=1800 from="会場から" %}</div>
+<div class="fl-venue">
+  <p class="fl-venue__h"><b>会場のポイント</b></p>
+  <ul><li>日本ガイシホールは2026年4月1日から「クロコくんホール」に愛称が変わった。場所や建物は同じ</li><li>最寄り駅はJR笠寺駅（徒歩約3分）。名古屋駅からJR東海道本線の普通で4駅・約11分</li><li>スタンドは2〜4階席でA〜Pブロック。1階アリーナ席は仮設で、配置は公演ごとに違う</li></ul>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}">日向坂46 クロコくんホール公演 参戦ガイド</a><a class="btn" href="/guide/nippon-gaishi-hall/">クロコくんホール ライブ参戦ガイド</a></div>
+</div>
 
-<div class="btn-row"><a class="btn" href="/guide/nippon-gaishi-hall/">クロコくんホールのライブ参戦ガイド</a><a class="btn" href="/shops/?near=35.09582,136.923324&amp;nl=%E3%82%AF%E3%83%AD%E3%82%B3%E3%81%8F%E3%82%93%E3%83%9B%E3%83%BC%E3%83%AB">地図で会場の近くのお店</a></div>
+<h3 class="fl-h3">🛏 クロコくんホールの近くに泊まる</h3>
 
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> クロコくんホール周辺に泊まる<small class="stay-in__pr">PR</small></p>
@@ -137,24 +211,16 @@ summary:
   </div>
 </div>
 
-<h2>遠征の準備</h2>
+{% include venue-hotels.html key="nippon-gaishi-hall" limit=3 top=true %}{% include hotels-link.html key="nippon-gaishi-hall" %}
 
-<ul>
-  <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
-  <li><a href="/guide/live-ensei-transport/">ライブ遠征の交通手段ガイド</a>：新幹線・飛行機・高速バスの使い分け</li>
-  <li><a href="/ensei/">ライブ遠征×聖地巡礼</a>：全国28会場の近くの聖地と宿</li>
-</ul>
+<h2 id="setlist">🎵 セットリスト</h2>
 
-{% include buy-box.html title="遠征の持ち物を探す" note="うちわ・ペンライト・双眼鏡が使えるかは、公演ごとの主催者の案内で確かめてから選んでください。商品の詳しい内容と値段は、リンク先で確かめてください。" kw="モバイルバッテリー 軽量,コンサート用双眼鏡,うちわケース" %}
+<p>神戸公演（11月21日〜23日）のセットリストは、大手報道のライブレポートには載っていません（2026年12月5日時点）。載ったときだけ、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
-<div class="pf-cta">
-  <p>日向坂46のお店を、地図でぜんぶ見る</p>
-  <span>この記事の6軒を含む日向坂46の聖地を地図で探せます。行きたいお店は保存して、遠征の計画に。</span>
-  <a class="btn" href="/shops/?g=hinatazaka46&amp;view=map">地図で日向坂46のお店を見る</a>
-</div>
+<h2 id="prep">🔰 はじめての人へ・予習</h2>
 
-<p><a href="{{ site.data.group_ix.hinatazaka46.u }}">日向坂46のお店一覧（グループのページ）</a>と、日向坂46の聖地をぜんぶ載せたまとめ記事もどうぞ。</p>
+{% include live-list.html group="hinatazaka46" title="日向坂46のこれからの公演（参戦ガイド）" %}
 
-<p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。日付はYouTubeの回は動画の公開年月、番組は放送年月です。会場からの距離は直線距離で、歩く距離とは違います。営業日・営業時間は各お店の公式情報で確かめてください。</p>
+<p class="note">このページは2026年12月5日に、日向坂46公式サイトの発表で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
 
 </div>
