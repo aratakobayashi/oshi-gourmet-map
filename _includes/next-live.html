@@ -1,26 +1,26 @@
 {%- comment -%}
-  グループの「次のライブ」と会場の近くのホテルへの入口（紹介ページ・グループページから宿の予約につなぐ。2026-12-05。
-  GA4 で楽天のクリックの8割がホテルのページから、紹介ページは表示が多いのに宿への入口がなかったため）
-  次の公演（article_type: live で終わっていないもの）があれば: 参戦ガイド・会場の近くのホテル・はじめてのライブ。
-  なければライブ・ツアーまとめ（guide_category: lives）があるときだけ、その入口。
-  使い方: {% include next-live.html group="timelesz" %}（hotels=false でホテルの箱を出さない）
+  グループの「次のライブ」と会場の近くのホテルへの入口（紹介ページ・まとめ記事・店のページから宿の予約につなぐ。2026-12-05。
+  GA4 で楽天のクリックの8割がホテルのページから、人の多いページに宿への入口がなかったため）
+  データは _data/group_lives.json（build_site_data.py。l＝[終わる日, URL, 会場, 初日, 最終日] の終わる日の順・fl＝はじめてのライブ・lv＝ライブまとめ）
+  次の公演があれば: 参戦ガイド・会場の近くのホテル・はじめてのライブ。なければライブ・ツアーまとめがあるときだけその入口。
+  使い方: {% include next-live.html group="timelesz" %}（skip="<会場キー>" でその会場のときはホテルの箱を出さない＝同じページにもうあるとき）
 {%- endcomment -%}
+{%- assign _nl_d = site.data.group_lives[include.group] -%}
+{%- if _nl_d %}
 {%- assign _nl_today = site.time | date: "%Y-%m-%d" -%}
-{%- assign _nl_ps = site.posts | where: "article_type", "live" | where: "group", include.group | sort: "live_end" -%}
-{%- assign _nl_nx = nil -%}{%- for p in _nl_ps %}{% if p.live_end >= _nl_today %}{% assign _nl_nx = p %}{% break %}{% endif %}{% endfor -%}
-{%- assign _nl_lv = site.guides | where: "group", include.group | where: "guide_category", "lives" | first -%}
-{%- assign _nl_fl = site.guides | where: "group", include.group | where: "guide_category", "firstlive" | first -%}
+{%- assign _nl_nx = nil -%}{%- for _x in _nl_d.l %}{% if _x[0] >= _nl_today %}{% assign _nl_nx = _x %}{% break %}{% endif %}{% endfor -%}
 {%- assign _nl_g = site.data.group_ix[include.group].l | default: site.data.groups[include.group] -%}
-{%- if _nl_nx %}{% assign _nl_v = site.data.venues[_nl_nx.venue_key] %}
+{%- if _nl_nx %}{% assign _nl_vk = _nl_nx[2] %}{% assign _nl_v = site.data.venues[_nl_vk] %}
 <section class="nlive">
   <p class="nlive__h">🎤 {{ _nl_g }}の次のライブ</p>
-  <a class="nlive__go" href="{{ _nl_nx.url | relative_url }}"><span><small>{{ _nl_nx.live_dates.first | date: "%Y年%-m月%-d日" }}{% if _nl_nx.live_dates.size > 1 %}〜{{ _nl_nx.live_dates.last | date: "%-m月%-d日" }}{% endif %}</small><b>{{ _nl_g }} {{ _nl_v.name }}公演 参戦ガイド</b><em>行き方・座席・持ち込み・近くの宿</em></span><i aria-hidden="true">›</i></a>
-  {%- unless include.hotels == false %}{% include hotels-link.html key=_nl_nx.venue_key %}{% endunless %}
-  {%- if _nl_fl and page.url != _nl_fl.url %}<a class="nlive__sub" href="{{ _nl_fl.url | relative_url }}">はじめて{{ _nl_g }}のライブに行くなら（ペンライトの色・定番曲・入場）›</a>{% endif %}
+  <a class="nlive__go" href="{{ _nl_nx[1] | relative_url }}"><span><small>{{ _nl_nx[3] | date: "%Y年%-m月%-d日" }}{% if _nl_nx[4] != _nl_nx[3] %}〜{{ _nl_nx[4] | date: "%-m月%-d日" }}{% endif %}</small><b>{{ _nl_g }} {{ _nl_v.name }}公演 参戦ガイド</b><em>行き方・座席・持ち込み・近くの宿</em></span><i aria-hidden="true">›</i></a>
+  {%- if include.skip != _nl_vk %}{% include hotels-link.html key=_nl_vk %}{% endif %}
+  {%- if _nl_d.fl and page.url != _nl_d.fl[0] %}<a class="nlive__sub" href="{{ _nl_d.fl[0] | relative_url }}">はじめて{{ _nl_g }}のライブに行くなら（ペンライトの色・定番曲・入場）›</a>{% endif %}
 </section>
-{%- elsif _nl_lv and page.url != _nl_lv.url %}
+{%- elsif _nl_d.lv and page.url != _nl_d.lv[0] %}
 <section class="nlive">
   <p class="nlive__h">🎤 {{ _nl_g }}のライブ</p>
-  <a class="nlive__go" href="{{ _nl_lv.url | relative_url }}"><span><small>ライブ・ツアーまとめ</small><b>{{ _nl_lv.title | split: '｜' | first }}</b><em>これまでの会場・セトリ・次の公演・会場の近くのホテル</em></span><i aria-hidden="true">›</i></a>
+  <a class="nlive__go" href="{{ _nl_d.lv[0] | relative_url }}"><span><small>ライブ・ツアーまとめ</small><b>{{ _nl_d.lv[1] }}</b><em>これまでの会場・セトリ・次の公演・会場の近くのホテル</em></span><i aria-hidden="true">›</i></a>
 </section>
+{%- endif %}
 {%- endif %}

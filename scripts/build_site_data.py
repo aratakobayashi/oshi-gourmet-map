@@ -97,6 +97,33 @@ def front_matter(path):
     return yaml.safe_load(t.split('---', 2)[1]) or {}
 
 
+def build_group_lives():
+    """グループごとの公演の参戦ガイド（終わっていないもの。live_end の順）と、はじめてのライブ・ライブまとめのURL。
+    _includes/next-live.html が使う（店のページ1万ページで site.posts を回さないため。終わったかどうかは Liquid が今日の日付で見る）"""
+    import datetime
+    today = datetime.date.today().isoformat()
+    out = {}
+    for f in sorted(os.listdir(os.path.join(ROOT, '_posts'))):
+        if not f.endswith('.md'):
+            continue
+        fm = front_matter(os.path.join(ROOT, '_posts', f))
+        if fm.get('article_type') != 'live' or not fm.get('group') or str(fm.get('live_end', '')) < today:
+            continue
+        ds = [str(x) for x in (fm.get('live_dates') or [])]
+        out.setdefault(fm['group'], {}).setdefault('l', []).append(
+            [str(fm['live_end']), f'/articles/{f[:4]}/{f[5:7]}/{f[8:10]}/{f[11:-3]}/', fm.get('venue_key', ''), ds[0] if ds else '', ds[-1] if ds else ''])
+    for f in sorted(os.listdir(os.path.join(ROOT, '_guides'))):
+        if not f.endswith('.html'):
+            continue
+        fm = front_matter(os.path.join(ROOT, '_guides', f))
+        k = {'firstlive': 'fl', 'lives': 'lv'}.get(fm.get('guide_category'))
+        if k and fm.get('group'):
+            out.setdefault(fm['group'], {})[k] = [fm.get('permalink') or f'/guide/{jekyll_slug(f[:-5])}/', str(fm.get('title', '')).split('｜')[0]]
+    for v in out.values():
+        v.get('l', []).sort()
+    return out
+
+
 def build_article_rel(shops, venues, venue_nearby, by_id):
     """記事（_posts）とガイド（_guides）ごとに、関連する記事・ガイドを並べる。
     キーは 'p:<記事のslug>' / 'g:<ガイドのslug>'。値は {'posts': [...], 'guides': [...]}（各要素は表示用のカード）"""
@@ -395,6 +422,7 @@ def main():
     dump('group_detail.json', detail)
     dump('venue_nearby.json', venue_nearby)
     dump('article_rel.json', article_rel)
+    dump('group_lives.json', build_group_lives())
 
     # --- 店舗ページの「関連」用の対応表（ページごとに全記事・全一覧を検索しないで済むように。1万ページでの生成時間対策） ---
     list_ix = {}

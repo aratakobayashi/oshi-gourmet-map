@@ -1220,3 +1220,4 @@ a.badge { min-height: 32px; }
 .nlive__go i { font-style: normal; font-size: 26px; color: var(--accent); font-weight: 700; }
 .nlive .hotels-cta { margin-bottom: 10px; }
 .nlive__sub { display: block; font-size: 14px; font-weight: 700; color: var(--accent); }
+.venue-chip { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--ink-2); }
