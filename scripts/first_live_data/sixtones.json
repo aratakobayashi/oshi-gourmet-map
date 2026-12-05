@@ -1,0 +1,149 @@
+{
+ "slug": "sixtones-first-live",
+ "group": "sixtones",
+ "name": "SixTONES",
+ "kana": "ストーンズ",
+ "aka": "ストーンズ",
+ "color": "#7c3aed",
+ "checked_at": "2026-12-05",
+ "title": "SixTONES（ストーンズ）ライブ初参戦ガイド｜メンバーカラー・定番曲・予習のライブ映像・ドームツアー2027「1’MM AHEAD」",
+ "description": "SixTONES（ストーンズ）のライブにはじめて行く人のために、SixTONES公式サイト・大手報道・公式YouTubeで確かめたことをまとめました。2027年のドームツアー「1’MM AHEAD（アマヘッド）」（みずほPayPayドーム福岡・大和ハウス プレミストドーム・バンテリンドーム ナゴヤ・東京ドーム・京セラドーム大阪）の開演時刻、6人のメンバーとメンバーカラー、アルバム『I’MMA』、前回のツアーの様子とセトリ、定番曲、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
+ "shows": [
+  {"label": "みずほPayPayドーム福岡", "title": "SixTONES DOME TOUR「1’MM AHEAD」", "venue_key": "mizuho-paypay-dome", "dates": ["2027-02-20", "2027-02-21"], "open": "", "start": "18:00", "src": "https://www.sixtones.jp/live/", "src_label": "SixTONES公式サイト", "time_note": "2月21日は開演17:00"},
+  {"label": "大和ハウス プレミストドーム（札幌ドーム）", "title": "SixTONES DOME TOUR「1’MM AHEAD」", "venue_key": "sapporo-dome", "dates": ["2027-03-06", "2027-03-07"], "open": "", "start": "18:00", "src": "https://www.sixtones.jp/live/", "src_label": "SixTONES公式サイト", "time_note": "3月7日は開演15:00"},
+  {"label": "バンテリンドーム ナゴヤ", "title": "SixTONES DOME TOUR「1’MM AHEAD」", "venue_key": "vantelin-dome-nagoya", "dates": ["2027-03-27", "2027-03-28"], "open": "", "start": "18:00", "src": "https://www.sixtones.jp/live/", "src_label": "SixTONES公式サイト", "time_note": "3月28日は開演15:00"},
+  {"label": "東京ドーム", "title": "SixTONES DOME TOUR「1’MM AHEAD」", "venue_key": "tokyo-dome", "dates": ["2027-04-18", "2027-04-19", "2027-04-20"], "open": "", "start": "18:00", "src": "https://www.sixtones.jp/live/", "src_label": "SixTONES公式サイト"},
+  {"label": "京セラドーム大阪", "title": "SixTONES DOME TOUR「1’MM AHEAD」", "venue_key": "kyocera-dome-osaka", "dates": ["2027-05-14", "2027-05-15", "2027-05-16"], "open": "", "start": "18:00", "src": "https://www.sixtones.jp/live/", "src_label": "SixTONES公式サイト", "time_note": "5月16日は開演17:00"}
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'sixtones-dome-tour-2027-1mm-ahead' %}{{ p.url }}{% endif %}{% endfor %}\">SixTONES ドームツアー2027「1’MM AHEAD」まとめ（日程・時刻・会場の宿）</a>",
+ "intro": "SixTONES（ストーンズ）のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、アルバムと定番曲、予習のライブ映像、帰りの宿までを、<strong>SixTONES公式サイト・大手報道・公式YouTubeで確かめたこと</strong>だけでまとめました。",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>STARTO ENTERTAINMENT・ファミリークラブの公式の案内</strong>で確かめてください（2026年12月5日時点で、SixTONES公式サイトには載っていませんでした）。",
+ "three": [
+  ["開演の時刻を確かめる", "多くの日は18:00開演、各会場の最終日は15:00か17:00（SixTONES公式サイト）。東京ドームは月曜・火曜も18:00開演。開場の時刻は公式の案内で"],
+  ["推しのメンバーカラーを決める", "ジェシー＝赤・京本大我＝ピンク・松村北斗＝黒・髙地優吾＝黄・森本慎太郎＝緑・田中樹＝青（THE FIRST TIMES）"],
+  ["アルバム『I’MMA』と定番曲で予習", "2027年1月27日にアルバム『I’MMA（イマ）』が出ます。リード曲は「Closer」。前回のツアーで続けて歌われた曲は、このページの「定番曲」に"]
+ ],
+ "flow": [
+  ["前日まで", "チケットと決まりを確かめる", "チケットの受け取り方・本人確認・持ち込みの決まりは公式の案内で"],
+  ["{start}", "開演", "開場の時刻は公式の案内で確かめる"],
+  ["終演後", "帰る・泊まる", "終演の時刻は未発表。夜の公演が多いので、遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"]
+ ],
+ "check": [
+  ["ticket", "チケット（受け取り方は公式の案内で）"],
+  ["id", "身分証明書（本人確認があるかは公式の案内で）"],
+  ["light", "ペンライト（推しのメンバーカラー）"],
+  ["bag", "荷物は少なめに"]
+ ],
+ "rules": {
+  "ng_items": ["会場のルールで持ち込めないもの（各ドームの会場ガイドに）"],
+  "ng_acts": ["公演ごとの決まり（撮影・応援グッズなど）は、公式の案内で確かめる"],
+  "ok": ["前回のツアーのペンライトはヘッドホンの形で、「頭につけない」と注意書きがあったと報じられている（2024年の「VVS」）"],
+  "note": "このツアーの持ち込み・撮影・声出しの決まりは、2026年12月5日時点でSixTONES公式サイトと大手報道では見つかりませんでした。出典：<a href=\"https://mdpr.jp/news/detail/4150917\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>（VVSのペンライト）。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "SixTONESのメンバーカラーは、<strong>ジェシーが赤・京本大我がピンク・松村北斗が黒・髙地優吾が黄・森本慎太郎が緑・田中樹が青</strong>です（<a href=\"https://www.thefirsttimes.jp/column/0000370354/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。「1’MM AHEAD」のペンライトについての発表は、2026年12月5日時点では見つかりませんでした。",
+  "colors": [
+   ["赤（ジェシー）", "#ef4444"],
+   ["ピンク（京本大我）", "#ec4899"],
+   ["黒（松村北斗）", "#52525b"],
+   ["黄（髙地優吾）", "#facc15"],
+   ["緑（森本慎太郎）", "#22c55e"],
+   ["青（田中樹）", "#3b82f6"]
+  ],
+  "note": "色の見本はイメージです。出典：<a href=\"https://www.thefirsttimes.jp/column/0000370354/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>。"
+ },
+ "members": {
+  "list": ["ジェシー", "京本大我", "松村北斗", "髙地優吾", "森本慎太郎", "田中樹"],
+  "colors": {"ジェシー": "#ef4444", "京本大我": "#ec4899", "松村北斗": "#1f2937", "髙地優吾": "#eab308", "森本慎太郎": "#22c55e", "田中樹": "#3b82f6"},
+  "birth": {"ジェシー": "1996年6月11日", "京本大我": "1994年12月3日", "松村北斗": "1995年6月18日", "髙地優吾": "1994年3月8日", "森本慎太郎": "1997年7月15日", "田中樹": "1995年6月15日"},
+  "note": "6人組です。2015年5月1日に結成、2020年1月22日にCDデビュー（<a href=\"https://www.thefirsttimes.jp/column/0000370354/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。生年月日は<a href=\"https://www.sixtones.jp/profile/jesse\" target=\"_blank\" rel=\"noopener\">SixTONES公式サイトのプロフィール</a>と THE FIRST TIMES より。"
+ },
+ "call": {
+  "text": "SixTONESの公式YouTubeには、<strong>コールの練習動画は見当たりませんでした</strong>（2026年12月5日時点）。声出しの決まりは公式の案内で確かめてください。公式YouTubeには、前回のツアーのライブ映像があります。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で、曲の流れや客席の雰囲気を見ておくのが確実です。",
+  "channel": "SixTONES",
+  "videos": [
+   ["KrgcyR1ySmE", "HANDS UP", "MILESixTONES 2026.3.26 横浜アリーナ より"],
+   ["i1vFBbG_4mQ", "DRAMA", "VVS 2024.4.22 東京ドーム より"],
+   ["KTYgAaipdwk", "VVS digeST", "ドームツアー「VVS」のライブ映像"],
+   ["PFdME-MqqTg", "YOUNG OLD digeST", "5大ドームツアー「YOUNG OLD」のライブ映像"],
+   ["NWj18SzBAPI", "Closer", "アルバム『I’MMA』のリード曲"],
+   ["lmYusdmVg28", "Dance Forever", "スタジアムのアンコールで歌われた曲"]
+  ]
+ },
+ "setlist": {
+  "intro": "このツアーはまだ始まっていません。そこで、直前のスタジアムツアー「MILESixTONES」のファイナル（2026年11月 日産スタジアム）と、前回のドームツアー「VVS」（2024年4月 東京ドーム）のセットリスト（モデルプレス）を比べました。<strong>両方で歌われたのは13曲</strong>。このツアーで歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "スタジアムツアーのファイナルと前回のドームツアーの両方で歌われた曲（大手報道のセットリストから）",
+  "top": ["こっから", "Good Luck!", "この星のHIKARI", "S.I.X", "ABARERO", "アンセム", "希望の唄", "Call me", "Need you", "Bang Bang Bangin'", "DON-DON-DON", "WHIP THAT", "BE CRAZY"],
+  "sets": [
+   {
+    "title": "スタジアムツアー「MILESixTONES」ファイナル（2026年11月22日 日産スタジアム）",
+    "parts": [
+     ["本編", "overture／アンセム／ABARERO -Dark Electro Rock Remix-／PUNK STAR／こっから／彗星の空／一秒／マイオンリー／キカナイ／Special Order／Play the game／希望の唄／Fiesta／ALL STAR STATUS／Flower Cloud／朱夏／Merry-Go-Round／LIKE THAT／Need You／Call me／ABRACADABRA／メドレー（Bang Bang Bangin’／Waves Crash／Dance All Night／DON-DON-DON／HANDS UP／SHOCK ME／WHIP THAT）／Bring The Bass／Beyond the line"],
+     ["アンコール", "S.I.X／BE CRAZY／この星のHIKARI／Dance Forever"],
+     ["ダブルアンコール", "Good Luck!"]
+    ],
+    "src": ["モデルプレス", "https://mdpr.jp/music/detail/4881549", ""]
+   },
+   {
+    "title": "ドームツアー「VVS」（2024年4月22日 東京ドーム）",
+    "parts": [
+     ["本編", "アンセム／Rollin'／Outrageous／ABARERO -Dark Electro Rock Remix-／Hysteria -Rock Rearrange-／君がいない／Alright／House of Cards／希望の唄（京本・森本）／“Laugh” In the LIFE／フィギュア／PARTY PEOPLE／S.I.X／DRAMA／JAPONICA STYLE／Call me（アコースティック）／マスカラ（日替わり・アコースティック）／スーパーボーイ（松村・田中）／Need you／TOP SECRET／WHY NOT／Blue Days（ジェシー・髙地）／DON-DON-DON／RAM-PAM-PAM／Bang Bang Bangin'／Something from Nothing／Telephone 1ST ver.／BE CRAZY -Rock Rearrange-／Seize The Day／こっから"],
+     ["アンコール", "Good Luck!／この星のHIKARI／WHIP THAT／音色（初披露）"]
+    ],
+    "src": ["モデルプレス", "https://mdpr.jp/music/detail/4259025", ""]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、公式サイトと大手報道で伝えられた、これまでのツアーの様子です。",
+ "past": [
+  ["スタジアムツアー「MILESixTONES」（2026年）", "高さ約11メートル（最大約17メートルまでせり上がる）の巨大タワー6機がアリーナの外周を動き、つながってサブステージに。開演30分前からDJがSixTONESの曲だけでプレイ、生バンドの演奏、アンコールの「Dance Forever」で花火750発。日産スタジアムは1日7万2000人", "モデルプレス", "https://mdpr.jp/music/detail/4881549"],
+  ["アリーナツアー「MILESixTONES」（2026年）", "全国11都市50公演。“6”の形の巨大なムービングステージ「Mother 6」とトロッコ「Baby 6」。3月29日の横浜アリーナはデビュー後の全シングルを網羅", "SixTONES公式サイト", "https://www.sixtones.jp/news/477"],
+  ["ドームツアー「VVS」（2024年）", "4か所10公演・約51万5000人。360度のステージ、6方向にのびる「ロックレーン」、グループ初の生バンド、デコトラも。MCは50分近く", "モデルプレス", "https://mdpr.jp/music/detail/4259025"],
+  ["5大ドームツアー「YOUNG OLD」（2025年）", "グループ初の5大ドームツアー。東京ドームの本編は約2時間半", "Billboard JAPAN", "https://www.billboard-japan.com/d_news/detail/149096/2"]
+ ],
+ "album": {
+  "title": "I’MMA",
+  "text": "2027年1月27日発売のアルバム『I’MMA（イマ）』は、全形態に共通の12曲（シングル4曲と新曲8曲）に、形態ごとのボーナストラックが付きます（<a href=\"https://www.sixtones.jp/news/480\" target=\"_blank\" rel=\"noopener\">SixTONES公式サイト</a>）。リード曲「Closer」は宇多田ヒカルが初めて楽曲提供・プロデュースした曲で、2026年11月28日に配信されました（<a href=\"https://www.thefirsttimes.jp/news/0000928165/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "tracks": ["Closer（リード曲）", "一秒", "Rebellion", "Dance Forever", "マイオンリー"],
+  "live_songs": [],
+  "note": "2026年12月5日時点で発表されている曲だけです（曲目の全部は未発表）。ツアーとアルバムの関係は、公式・大手報道では確かめられませんでした。"
+ },
+ "goods": [
+  ["ツアーのグッズ・ペンライト", "2026年12月5日時点では、公式サイトと大手報道で見つかりませんでした。公式の案内で確かめてください"]
+ ],
+ "official_links": [
+  ["公演情報（SixTONES公式サイト）", "https://www.sixtones.jp/live/", "日程・開演時刻"],
+  ["ファミリークラブ", "https://www.familyclub.jp/", "チケット・問い合わせ"],
+  ["公式YouTube", "https://www.youtube.com/@SixTONES_official", "ライブ映像・MV"]
+ ],
+ "stay_text": "多くの日は18:00開演で、東京ドームは月曜・火曜も夜の公演です。終演の時刻は発表されていません。遠くから行く人や続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "matome_url": "/articles/2026/05/12/sixtones-gourmet-matome/",
+ "sources": [
+  ["SixTONES公式サイト（1’MM AHEAD 日程と開演時刻）", "https://www.sixtones.jp/live/"],
+  ["SixTONES公式サイト（ドームツアー決定のお知らせ）", "https://www.sixtones.jp/news/484"],
+  ["SixTONES公式サイト（アルバム『I’MMA』）", "https://www.sixtones.jp/news/480"],
+  ["SixTONES公式サイト（MILESixTONES 映像作品）", "https://www.sixtones.jp/news/477"],
+  ["THE FIRST TIMES（メンバーカラーとプロフィール）", "https://www.thefirsttimes.jp/column/0000370354/"],
+  ["THE FIRST TIMES（「Closer」）", "https://www.thefirsttimes.jp/news/0000928165/"],
+  ["モデルプレス（MILESixTONES 日産スタジアム セットリスト）", "https://mdpr.jp/music/detail/4881549"],
+  ["モデルプレス（VVS 東京ドーム セットリスト）", "https://mdpr.jp/music/detail/4259025"],
+  ["モデルプレス（VVSのペンライト）", "https://mdpr.jp/news/detail/4150917"],
+  ["Billboard JAPAN（YOUNG OLD 東京ドーム）", "https://www.billboard-japan.com/d_news/detail/149096/2"]
+ ],
+ "summary": [
+  "ドームツアー「1’MM AHEAD（アマヘッド）」は2027年2月〜5月の5会場12公演。みずほPayPayドーム福岡（2月20日・21日）・大和ハウス プレミストドーム（3月6日・7日）・バンテリンドーム ナゴヤ（3月27日・28日）・東京ドーム（4月18日〜20日）・京セラドーム大阪（5月14日〜16日）。多くの日は18:00開演（SixTONES公式サイト）",
+  "メンバーカラーは ジェシー＝赤・京本大我＝ピンク・松村北斗＝黒・髙地優吾＝黄・森本慎太郎＝緑・田中樹＝青（THE FIRST TIMES）",
+  "2027年1月27日にアルバム『I’MMA』。リード曲は宇多田ヒカルがプロデュースした「Closer」",
+  "スタジアムツアーのファイナルと前回のドームツアーの両方で歌われた曲は13曲。公式YouTubeにライブ映像",
+  "入場・チケット・会場での決まりは、STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめる"
+ ],
+ "faq": [
+  ["SixTONESのドームツアー「1’MM AHEAD」の開演は何時ですか？", "多くの日は18:00開演です。最終日は福岡が17:00、札幌が15:00、名古屋が15:00、大阪が17:00、東京は3日とも18:00です（SixTONES公式サイト）。開場の時刻は公式の案内で確かめてください。"],
+  ["「1’MM AHEAD」の読み方は？", "「アマヘッド」です（SixTONES公式サイト）。"],
+  ["SixTONESのメンバーカラーは？", "ジェシーが赤、京本大我がピンク、松村北斗が黒、髙地優吾が黄、森本慎太郎が緑、田中樹が青です（THE FIRST TIMESの記事より）。"],
+  ["予習するならどの曲？", "2027年1月27日発売のアルバム『I’MMA』のリード曲「Closer」と、シングルの「一秒」「Rebellion」「Dance Forever」「マイオンリー」。前回のツアーで続けて歌われた曲は、このページの「定番曲」にまとめています。"],
+  ["チケットや入場の決まりは？", "2026年12月5日時点で、SixTONES公式サイトと大手報道には、このツアーのチケット・入場・持ち込みの決まりは載っていませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"]
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "slug": "naniwa-first-live",
+ "group": "naniwa",
+ "name": "なにわ男子",
+ "kana": "なにわだんし",
+ "aka": "なにわ",
+ "color": "#f97316",
+ "checked_at": "2026-12-05",
+ "title": "なにわ男子 ライブ初参戦ガイド｜メンバーカラー・定番曲・予習のライブ映像・年越しドーム公演「ND⁵+」",
+ "description": "なにわ男子のライブにはじめて行く人のために、会場の公式サイト・大手報道・公式YouTubeで確かめたことをまとめました。『なにわ男子 DOME LIVE 2026-2027「ND⁵+」』（京セラドーム大阪の年越し公演・東京ドーム）の開演時刻と18歳未満の決まり、7人のメンバーとメンバーカラー、アルバム『ND⁵』、これまでのツアーの様子とセトリ、定番曲、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
+ "shows": [
+  {
+   "label": "京セラドーム大阪",
+   "title": "なにわ男子 DOME LIVE 2026-2027「ND⁵+」",
+   "venue_key": "kyocera-dome-osaka",
+   "dates": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "open": "",
+   "start": "22:00",
+   "src": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2026&monthId=12&cat=concert",
+   "src_label": "京セラドーム大阪のスケジュール",
+   "time_note": "12月31日は深夜0時を超える年越し公演。1月1日は開演18:00"
+  },
+  {
+   "label": "東京ドーム",
+   "title": "なにわ男子 DOME LIVE 2026-2027「ND⁵+」",
+   "venue_key": "tokyo-dome",
+   "dates": [
+    "2027-01-15",
+    "2027-01-16"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://mdpr.jp/music/detail/4866963",
+   "src_label": "モデルプレスの報道",
+   "time_note": "1月16日は開演17:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'naniwa-dome-live-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}\">なにわ男子 ドーム公演2026-2027「ND⁵+」まとめ（日程・時刻・会場の宿）</a>",
+ "intro": "なにわ男子のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、アルバムと定番曲、予習のライブ映像、帰りの宿までを、<strong>会場の公式サイト・大手報道・公式YouTubeで確かめたこと</strong>だけでまとめました。",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>STARTO ENTERTAINMENT・ファミリークラブの公式の案内</strong>で確かめてください（このサイトでは公式サイトの中身を読んでいないため、会場の公式サイトと大手報道で確かめられたことだけを載せています）。",
+ "three": [
+  [
+   "12月31日は22:00開演の年越し公演",
+   "深夜0時を超える公演で、18歳未満は申し込みの前に保護者の承諾を得て、当日は保護者の承諾書を持参し、会場への行き帰りは保護者の同伴が必要（京セラドーム大阪の案内）"
+  ],
+  [
+   "推しのメンバーカラーを決める",
+   "西畑大吾＝赤・大西流星＝オレンジ・道枝駿佑＝ピンク・高橋恭平＝紫・長尾謙杜＝黄・藤原丈一郎＝青・大橋和也＝緑（デイリースポーツ）"
+  ],
+  [
+   "アルバム『ND⁵』と定番曲で予習",
+   "この公演はアリーナツアー『ND⁵』の追加公演（モデルプレス）。2026年6月発売のアルバム『ND⁵』と、これまでのツアーで続けて歌われた曲で予習を"
+  ]
+ ],
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "チケットの受け取り方・本人確認・持ち込みの決まりは公式の案内で。12月31日に18歳未満が行くときは保護者の承諾書も"
+  ],
+  [
+   "{start}",
+   "開演",
+   "開場の時刻は公式の案内で確かめる"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。12月31日は深夜0時を超える公演なので、帰りの電車と<a href=\"#stay\">会場の近くの宿</a>を早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "身分証明書（本人確認があるかは公式の案内で）"
+  ],
+  [
+   "paper",
+   "18歳未満で12月31日に行くなら保護者の承諾書"
+  ],
+  [
+   "light",
+   "ペンライト（推しのメンバーカラー）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（冬なので上着の置き場も考えて）"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（各ドームの会場ガイドに）"
+  ],
+  "ng_acts": [
+   "12月31日の公演に18歳未満がひとりで行くこと（保護者の同伴が必要）",
+   "公演ごとの決まり（撮影・応援グッズなど）は、公式の案内で確かめる"
+  ],
+  "ok": [
+   "これまでのツアーでは「ズッキュン！」のコール＆レスポンスがあったと報じられている（2026年のツアー『ND⁵』）"
+  ],
+  "note": "12月31日の決まりは<a href=\"https://www.kyoceradome-osaka.jp/schedule/?yearId=2026&monthId=12&cat=concert\" target=\"_blank\" rel=\"noopener\">京セラドーム大阪のスケジュール</a>の案内（大阪府青少年健全育成条例 第41条にもとづくもの）。この公演の持ち込み・撮影・声出しの決まりは、2026年12月5日時点で大手報道では見つかりませんでした。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "なにわ男子のメンバーカラーは、<strong>西畑大吾が赤・大西流星がオレンジ・道枝駿佑がピンク・高橋恭平が紫・長尾謙杜が黄・藤原丈一郎が青・大橋和也が緑</strong>です（<a href=\"https://www.daily.co.jp/gossip/2025/07/29/0019284082.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>）。この公演のペンライトについての報道は、2026年12月5日時点では見つかりませんでした。",
+  "colors": [
+   [
+    "赤（西畑大吾）",
+    "#ef4444"
+   ],
+   [
+    "オレンジ（大西流星）",
+    "#f97316"
+   ],
+   [
+    "ピンク（道枝駿佑）",
+    "#ec4899"
+   ],
+   [
+    "紫（高橋恭平）",
+    "#8b5cf6"
+   ],
+   [
+    "黄（長尾謙杜）",
+    "#facc15"
+   ],
+   [
+    "青（藤原丈一郎）",
+    "#3b82f6"
+   ],
+   [
+    "緑（大橋和也）",
+    "#22c55e"
+   ]
+  ],
+  "note": "色の見本はイメージです。出典：<a href=\"https://www.daily.co.jp/gossip/2025/07/29/0019284082.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>・<a href=\"https://mdpr.jp/news/detail/2693441\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>。"
+ },
+ "members": {
+  "list": [
+   "西畑大吾",
+   "大西流星",
+   "道枝駿佑",
+   "高橋恭平",
+   "長尾謙杜",
+   "藤原丈一郎",
+   "大橋和也"
+  ],
+  "colors": {
+   "西畑大吾": "#ef4444",
+   "大西流星": "#f97316",
+   "道枝駿佑": "#ec4899",
+   "高橋恭平": "#8b5cf6",
+   "長尾謙杜": "#eab308",
+   "藤原丈一郎": "#3b82f6",
+   "大橋和也": "#22c55e"
+  },
+  "birth": {
+   "西畑大吾": "1997年1月9日",
+   "大西流星": "2001年8月7日",
+   "道枝駿佑": "2002年7月25日",
+   "高橋恭平": "2000年2月28日",
+   "長尾謙杜": "2002年8月15日",
+   "藤原丈一郎": "1996年2月8日",
+   "大橋和也": "1997年8月9日"
+  },
+  "note": "7人組で、リーダーは大橋和也。2021年11月12日にCDデビュー。ファンの呼び名は「なにふぁむ」（<a href=\"https://mdpr.jp/music/detail/4867174\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。メンバーカラーと生年月日は<a href=\"https://www.daily.co.jp/gossip/2025/07/29/0019284082.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>・<a href=\"https://mdpr.jp/news/detail/2693441\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>より。"
+ },
+ "call": {
+  "text": "なにわ男子の公式YouTubeには、<strong>コールの練習動画は見当たりませんでした</strong>（2026年12月5日時点）。声出しの決まりは公式の案内で確かめてください。公式YouTubeには、これまでのツアーのライブ映像があります。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で、曲の流れや客席の雰囲気を見ておくのが確実です。",
+  "channel": "なにわ男子",
+  "videos": [
+   [
+    "57QAJQPjYBg",
+    "僕がカワイくて君がカワイくて",
+    "LIVE TOUR 2026「ND⁵」より"
+   ],
+   [
+    "MePfySTuk_E",
+    "Moonlit",
+    "LIVE TOUR 2026「ND⁵」より"
+   ],
+   [
+    "WnAywfr7qSg",
+    "初心LOVE（うぶらぶ）",
+    "1st DOME LIVE 'VoyAGE' より"
+   ],
+   [
+    "LDZf2oLH-GU",
+    "スキスギ",
+    "1st DOME LIVE 'VoyAGE' より"
+   ],
+   [
+    "2Vty_NMVew8",
+    "Poppin' Hoppin' Lovin'",
+    "1st DOME LIVE 'VoyAGE' より"
+   ],
+   [
+    "p7wsD0jLi2c",
+    "Because I just love you",
+    "LIVE TOUR 2025 'BON BON VOYAGE' より"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "この公演の全曲のセットリストは、大手報道にはまだ載っていません。そこで、アリーナツアー『ND⁵』の最終公演（2026年10月）、初のドーム公演「VoyAGE」（2026年2月）、ツアー「BON BON VOYAGE」（2025年7月）のセットリスト（モデルプレス）を比べました。<strong>3つすべてで歌われたのは11曲</strong>（メドレーの中を含む）。この公演で歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "これまでの3つのライブすべてで歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "アシンメトリー",
+   "Black Nightmare",
+   "初心LOVE（うぶらぶ）",
+   "勇気100%",
+   "Because I just love you",
+   "Doki it",
+   "I Wish",
+   "Circus Night",
+   "ハッピーサプライズ",
+   "サチアレ",
+   "ダイヤモンドスマイル"
+  ],
+  "sets": [
+   {
+    "title": "LIVE TOUR 2026『ND⁵』最終公演（2026年10月28日 LaLa arena TOKYO-BAY）",
+    "parts": [
+     [
+      "本編",
+      "Celebrate／ND Time／Viva Viva Carnival!!／初心LOVE（うぶらぶ）／Black Nightmare／ARCHIVESメドレー（Circus Night・LAI-LA-LA・2 Faced・Live in the moment・F.L.E.X.・Shall we...？）／Better run／ビーマイベイベー／Gimme The Day／ズッキュン・ザ・ムービー／ドン！ドン！やったるで！／HARD WORK／Little Magic／僕がカワイくて君がカワイくて／勇気100%／Doki it／Because I just love you／Message／いつも＋夜空ノムコウ／Wonder／Hide and Seek／アシンメトリー／ダイヤモンドスマイルメドレー（ダイヤモンドスマイル -Anniversary ver-・Dreamin' Dreamin'・I Wish・Make Up Day・ハッピーサプライズ・Timeless Love・サチアレ）／Never Romantic"
+     ],
+     [
+      "アンコール",
+      "僕がカワイくて君がカワイくて／スキスギ／なないろ day by day／初心Letter"
+     ],
+     [
+      "ダブルアンコール",
+      "Seven seas"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4867174",
+     ""
+    ]
+   },
+   {
+    "title": "1st DOME LIVE 'VoyAGE'（2026年2月4日 京セラドーム大阪）",
+    "parts": [
+     [
+      "本編",
+      "ダイヤモンドスマイル -Anniversary ver-／Over The Horizon!／Poppin'Hoppin'Lovin'／NANIWA'n WAY／I Wish／ありふれた恋じゃ、もう満たされない／Make Up Day／Seven Stars 2025／アシンメトリー／Black Nightmare／Melody／Special Kiss／ちゅきちゅきハネムーン／勇気100%／関西アイランド／なにわの男子やねん！／Because I just love you／Never Romantic／Happy Happy Lucky You!!（ジュニア）／The Greatest Voyage／Happy Happy Birthday!!／月火水木君曜日／YUUWAKU DANCE／Doki it／#MerryChristmas／ハッピーサプライズ／君に恋をした／The Answer／Circus Night／Live in the moment／初心LOVE（うぶらぶ）／メドレー（サチアレ・Soda Pop Love・ちゅきちゅきハリケーン・妄想っちゅーDiscooooooo!!・2 Faced・Blue Story・Alpha・僕空～足跡のない未来～）／Time View～果てなく続く道～"
+     ],
+     [
+      "アンコール",
+      "ギラギラサマー／ボンボンボヤージュ／コイスルヒカリ／なにわ Lucky Boy!!"
+     ],
+     [
+      "ダブルアンコール",
+      "スキスギ"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4725182",
+     ""
+    ]
+   },
+   {
+    "title": "LIVE TOUR 2025 'BON BON VOYAGE'（2025年7月28日 横浜アリーナ）",
+    "parts": [
+     [
+      "本編",
+      "The Answer／Circus Night／F.L.E.X.／Seven Stars 2025／勇気100%／Over The Horizon!／コイスルヒカリ／The Greatest Voyage／Don't Worry!!／君と風と／moshimo／YUUWAKU DANCE／Doki it／Because I just love you／ギラギラサマー／ボンボンボヤージュ／なにわ Lucky Boy!!／アオハル -With U With Me-／I Wish／TOYSTYLE（大西・長尾）／アダルティー（西畑・藤原・大橋）／Devil or Angel（道枝・高橋）／溺れて愛／アシンメトリー＋Black Nightmare／Thrill Drive／Seven seasメドレー（Seven seas・NEW CLASSIC・Poppin' Hoppin' Lovin'・ハッピーサプライズ・Special Kiss・ダイヤモンドスマイル・シンシア・Seven seas）／H.E.L.L.O"
+     ],
+     [
+      "アンコール",
+      "初心LOVE／サチアレ／ありがとう心から"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4616215",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた、これまでのライブの様子です。",
+ "past": [
+  [
+   "アリーナツアー『ND⁵』（2026年）",
+   "9都市45公演・約46.8万人。オープニングで約3,000個のバルーン、全衣装は長尾謙杜のプロデュース。「ズッキュン・ザ・ムービー」で地上約10メートルまで上がるクレーン、「ズッキュン！」のコール＆レスポンス、「Hide and Seek」の瞬間移動のイリュージョン。最終公演のMCで、この年越しドーム公演が発表された",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4867174"
+  ],
+  [
+   "初のドーム公演「VoyAGE」（2026年）",
+   "東京ドームと京セラドーム大阪の全8公演で約38万人。約20メートルのゴンドラから登場し、巨大なちびぬいのバルーンは最高約35メートルまで。関西ジュニア約50人も出演し、「関西アイランド」ではメンバーカラーの法被",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4725182"
+  ],
+  [
+   "ツアー「BON BON VOYAGE」（2025年）",
+   "全9都市43公演・約45万3,000人の予定。布・ハンガー・サークル・7人乗りの自転車の4種類のフライング",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4616215"
+  ],
+  [
+   "はじめての単独の年越し公演（2026年）",
+   "12月31日の京セラドーム大阪は、グループで初めての単独の年越しカウントダウンライブ。同じ夜の『COUNTDOWN CONCERT 2026-2027 STARTO to WORLD』には、京セラドームから生中継で参加すると発表されている",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000929813/"
+  ]
+ ],
+ "album": {
+  "title": "ND⁵",
+  "text": "2026年6月17日発売の5枚目のアルバム『ND⁵（エヌディーファイブ）』は、5つの「ND」をテーマにした全5形態の作品で、本編は15曲（<a href=\"https://www.thefirsttimes.jp/news/0000796628/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。リード曲は「Celebrate」。この年越しドーム公演は、アルバムを携えたアリーナツアー『ND⁵』の追加公演です（<a href=\"https://mdpr.jp/music/detail/4866963\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "tracks": [
+   "Celebrate（リード曲）",
+   "アシンメトリー",
+   "Black Nightmare",
+   "Never Romantic",
+   "HARD WORK",
+   "ビーマイベイベー",
+   "Gimme The Day",
+   "なないろ day by day",
+   "僕がカワイくて君がカワイくて"
+  ],
+  "live_songs": [
+   "Celebrate（リード曲）",
+   "アシンメトリー",
+   "Black Nightmare",
+   "Never Romantic",
+   "HARD WORK",
+   "ビーマイベイベー",
+   "Gimme The Day",
+   "なないろ day by day",
+   "僕がカワイくて君がカワイくて"
+  ],
+  "note": "報道で名前が出ている収録曲だけで、曲順ではありません（<a href=\"https://www.thefirsttimes.jp/news/0000796628/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://mdpr.jp/music/detail/4765790\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。「ツアーで披露」は、アリーナツアー『ND⁵』の最終公演のセットリスト（モデルプレス）で歌われた曲です。"
+ },
+ "goods": [
+  [
+   "この公演のグッズ・ペンライト",
+   "2026年12月5日時点では、大手報道は見つかりませんでした。公式の案内で確かめてください"
+  ]
+ ],
+ "official_links": [
+  [
+   "京セラドーム大阪のスケジュール",
+   "https://www.kyoceradome-osaka.jp/schedule/?yearId=2026&monthId=12&cat=concert",
+   "12月31日・1月1日の開演と18歳未満の決まり"
+  ],
+  [
+   "ファミリークラブ",
+   "https://www.familyclub.jp/",
+   "チケット・問い合わせ"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@naniwadanshi",
+   "ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "12月31日は22:00開演で深夜0時を超える年越し公演、1月1日は18:00開演です。大晦日から元日にかけては電車の運行がいつもと違うことがあるので、遠くから行く人や両日行く人は、会場の近くに宿をとっておくと安心です。",
+ "matome_url": "/articles/2026/05/21/naniwa-gourmet-matome/",
+ "sources": [
+  [
+   "京セラドーム大阪（2026年12月のスケジュール）",
+   "https://www.kyoceradome-osaka.jp/schedule/?yearId=2026&monthId=12&cat=concert"
+  ],
+  [
+   "京セラドーム大阪（2027年1月のスケジュール）",
+   "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=1&cat=concert"
+  ],
+  [
+   "モデルプレス（ドーム公演の日程と開演時刻）",
+   "https://mdpr.jp/music/detail/4866963"
+  ],
+  [
+   "モデルプレス（ND⁵ 最終公演 セットリスト）",
+   "https://mdpr.jp/music/detail/4867174"
+  ],
+  [
+   "モデルプレス（VoyAGE 京セラドーム大阪 セットリスト）",
+   "https://mdpr.jp/music/detail/4725182"
+  ],
+  [
+   "モデルプレス（BON BON VOYAGE 横浜アリーナ セットリスト）",
+   "https://mdpr.jp/music/detail/4616215"
+  ],
+  [
+   "デイリースポーツ（メンバーのプロフィール）",
+   "https://www.daily.co.jp/gossip/2025/07/29/0019284082.shtml"
+  ],
+  [
+   "THE FIRST TIMES（アルバム『ND⁵』）",
+   "https://www.thefirsttimes.jp/news/0000796628/"
+  ],
+  [
+   "THE FIRST TIMES（カウントダウンコンサート）",
+   "https://www.thefirsttimes.jp/news/0000929813/"
+  ]
+ ],
+ "summary": [
+  "『なにわ男子 DOME LIVE 2026-2027「ND⁵+」』は4公演。京セラドーム大阪（12月31日22:00開演・2027年1月1日18:00開演）と東京ドーム（1月15日18:00開演・16日17:00開演）",
+  "12月31日は深夜0時を超える年越し公演。18歳未満は保護者の承諾書を持参し、会場への行き帰りは保護者の同伴が必要（京セラドーム大阪の案内）",
+  "メンバーカラーは 西畑大吾＝赤・大西流星＝オレンジ・道枝駿佑＝ピンク・高橋恭平＝紫・長尾謙杜＝黄・藤原丈一郎＝青・大橋和也＝緑（デイリースポーツ）",
+  "アリーナツアー『ND⁵』の追加公演。これまでの3つのライブすべてで歌われた曲は11曲。公式YouTubeにライブ映像",
+  "入場・チケット・会場での決まりは、STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめる"
+ ],
+ "faq": [
+  [
+   "なにわ男子の年越しドーム公演の開演は何時ですか？",
+   "京セラドーム大阪は12月31日が22:00、2027年1月1日が18:00開演です（京セラドーム大阪のスケジュール）。東京ドームは1月15日が18:00、16日が17:00開演です（モデルプレスの報道）。開場の時刻は公式の案内で確かめてください。"
+  ],
+  [
+   "12月31日の公演に18歳未満でも行けますか？",
+   "深夜0時を超える公演のため、18歳未満は申し込みの前に保護者の承諾を得て、来場のときに保護者の承諾書を持参し、会場への行き帰りは保護者の同伴が必要と案内されています（京セラドーム大阪のスケジュール。大阪府青少年健全育成条例 第41条にもとづくもの）。"
+  ],
+  [
+   "なにわ男子のメンバーカラーは？",
+   "西畑大吾が赤、大西流星がオレンジ、道枝駿佑がピンク、高橋恭平が紫、長尾謙杜が黄、藤原丈一郎が青、大橋和也が緑です（デイリースポーツの記事より）。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年6月17日発売の『ND⁵』です。この公演はアルバムを携えたアリーナツアー『ND⁵』の追加公演です。これまでのライブで続けて歌われた曲は、このページの「定番曲」にまとめています。"
+  ],
+  [
+   "チケットや入場の決まりは？",
+   "このサイトでは会場の公式サイトと大手報道で確かめられたことだけを載せていて、この公演のチケット・入場・持ち込みの決まりの報道は見つかりませんでした（2026年12月5日時点）。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+  ]
+ ]
+}

@@ -21,5 +21,82 @@
   "2027-01-07": "開場16:00／開演18:00",
   "2027-01-08": "開場16:00／開演18:00"
  },
- "public_note": "日程と時刻はHYBE JAPANの公演ページより。"
+ "public_note": "日程と時刻はHYBE JAPANの公演ページより。",
+ "tickets": [
+  {
+   "name": "MOA MEMBERSHIP (JP) 会員先行",
+   "start": "2026-09-15T13:00",
+   "end": "2026-09-23T23:59",
+   "who": "ファンクラブ MOA MEMBERSHIP (JP) の会員（1会員1公演4枚まで。同行者は会員でなくてよい）",
+   "what": "抽選",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  },
+  {
+   "name": "MOA MEMBERSHIP (JP) 2次先行",
+   "start": "2026-10-05T13:00",
+   "end": "2026-10-08T23:59",
+   "who": "MOA MEMBERSHIP (JP) の会員",
+   "what": "抽選（Welcomeシートは対象外）",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  },
+  {
+   "name": "ローチケ LEncoreカード会員・プレリクエスト",
+   "start": "2026-10-14T13:00",
+   "end": "2026-10-19T23:59",
+   "who": "ローチケの受付",
+   "what": "抽選",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  },
+  {
+   "name": "長期会員 プレミアムシート アップグレード最速抽選",
+   "start": "2026-10-16T13:00",
+   "end": "2026-10-19T23:59",
+   "who": "入会4年目（更新3回以上）または2023年12月21日までに入会した会員",
+   "what": "抽選",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  },
+  {
+   "name": "プレイガイド先行",
+   "start": "2026-10-22T13:00",
+   "end": "2026-10-25T23:59",
+   "who": "ローチケ・イープラス（チケットぴあは10月23日11:00から）",
+   "what": "抽選",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  },
+  {
+   "name": "プレミアムシート アップグレード抽選",
+   "start": "2026-10-27T13:00",
+   "end": "2026-10-29T23:59",
+   "who": "MOA MEMBERSHIP (JP) の会員",
+   "what": "抽選",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  },
+  {
+   "name": "特別先着",
+   "start": "2026-11-07T13:00",
+   "end": "2026-11-16T23:59",
+   "who": "公演ページの案内のとおり",
+   "what": "先着",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan",
+   "note": "予定枚数に達し次第終了"
+  },
+  {
+   "name": "一般発売",
+   "start": "2026-11-21T13:00",
+   "end": "",
+   "who": "ローチケ・イープラス・チケットぴあ・LINEチケットなど（1公演4枚まで）",
+   "what": "先着",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan",
+   "note": "予定枚数に達し次第終了"
+  },
+  {
+   "name": "東京公演 プレミアムシート アップグレード追加抽選",
+   "start": "2026-11-28T13:00",
+   "end": "2026-11-30T23:59",
+   "who": "MOA MEMBERSHIP (JP) の会員",
+   "what": "抽選（結果は12月8日18:00から）",
+   "url": "https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan"
+  }
+ ],
+ "tickets_note": "3歳以上はチケットが必要で、3歳未満は入れません。チケットはすべてローソン・ミニストップで発券する紙のチケットです。プレミアムシートはファンクラブ会員だけのアップグレード（アリーナ席の保証・専用の商品・優先入場レーン）。Welcomeシートは「初めて参加される方」向けのスタンド後方の席（数量限定）。ステージサイド体感席（東京・大阪・愛知）は演出が見えにくいことがある席です。"
 }
