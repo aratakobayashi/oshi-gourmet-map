@@ -1,0 +1,30 @@
+{
+ "slug": "heysayjump-vantelin-dome-nagoya-2026-12",
+ "group": "heysayjump",
+ "tour": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+ "official_url": "https://www.nagoya-dome.co.jp/enjoy/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "バンテリンドーム ナゴヤのイベントカレンダー（日程・開演時刻）",
+   "url": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "label": "モデルプレス（ドームツアー「Juliet」・12月12日から4都市）",
+   "url": "https://mdpr.jp/news/detail/4877050"
+  }
+ ],
+ "venue_key": "vantelin-dome-nagoya",
+ "venue_official": "バンテリンドーム ナゴヤ",
+ "pref": "愛知県",
+ "dates": [
+  "2026-12-19",
+  "2026-12-20"
+ ],
+ "times": {
+  "2026-12-19": "開演17:00",
+  "2026-12-20": "開演15:00"
+ },
+ "public_note": "日程と開演の時刻は会場の公式サイトのイベント情報より。開場の時刻とチケットの受付は、会場の案内にも大手報道にも見つかりませんでした（2026年12月5日時点）。公式の案内で確かめてください。",
+ "note": "starto.jp は ClaudeBot を拒否のため未読。会場の公式サイトで日程・開演を確認（2026-12-05）"
+}
