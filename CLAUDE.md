@@ -374,6 +374,7 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - 「イコラブ バンテリンドーム」のような「グループ名＋会場名」の検索向けに、グループ×会場（同じ会場の連続日）＝1記事。題名「<グループ>（<呼び名>） <会場>公演 参戦ガイド（<日付>）｜行き方・座席・持ち込み・泊まる・近くの聖地」
 - 作り方: 公演の公式データ（ツアー単位。scripts/tour_data と同じ形の配列）→ `python scripts/live_data_split.py <json>`（会場名を _data/venues.json に当てはめて scripts/live_data/<slug>.json に分ける。会場ガイド（scripts/venue_data）がない会場は一覧に出すだけ）→ `python scripts/live_article.py --all`（何度実行しても同じ。公開日は最初のまま）
 - 中身: 日程（時刻は公式にあるときだけ）・行き方/座席/持ち込み/当日の準備（会場データと会場ガイドの図）・上部と「泊まる」の章に宿のボタン・近くのグループの店（3km→10km→同じ都道府県）とほかの推しの店。チケットの受付（種類・期間・対象・申し込み先の公式のお知らせ）は書いてよい（上の「チケット」の決まり）。値段・体験談は書かない。セトリは公演前は書かず、公演後に大手報道のものだけ（上の「ライブ・宿の計画」）。調べたときのメモ（note）は記事に出さない（public_note だけ出す）
+- お店がまだないグループ（2026-12-05 TXT・XG・BIGBANG・M!LK）: _data/groups.json に表示名、_data/live_only_groups.json に色だけを入れる（_group_pages は作らない＝0軒のグループページを出さない）。live_article.py・tour_hub.py・live_thumbs.py は group_ix に無ければここから引き、聖地の章は「会場の近くの推しの聖地」（ほかのグループの店）になる。お店を足したら add_group.py でページを作り、live_only_groups.json から外す
 - 載せない: 終わった公演・未発表・海外・フェスや合同公演・メンバーのソロ/生誕祭・ユニットだけの公演・ラジオの番組イベント
 - 一覧: `_includes/live-list.html`（会場ガイドの上部「この会場でこれからある公演」・グループページ・/ensei/）。終わった公演は自動で消える（live_end）。記事には公演後「この公演は終わりました」が出る
 - 公式サイトの robots.txt で ClaudeBot を断っているところは読まない: starto.jp・jr-official.starto.jp・j-storm・mentrecording.jp・jehp.jp・坂道3グループの公式・hkt48.jp・niziu.com・sonymusic.co.jp・livehaku.jp など。そのときは大手報道（オリコン・モデルプレス・THE FIRST TIMES・デイリースポーツ等）で確かめ、記事のリンクは「発表を伝える記事」になる（live_article.py の NEWS）
