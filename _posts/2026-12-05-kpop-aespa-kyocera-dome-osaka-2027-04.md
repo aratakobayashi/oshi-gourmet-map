@@ -153,7 +153,7 @@ thumbnail: /assets/img/posts/kpop-aespa-kyocera-dome-osaka-2027-04/thumb.webp
 
 <h2 id="seichi">会場の近くのaespaの聖地</h2>
 
-<p>2026年12時点で、にaespaのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、会場の近くにaespaのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

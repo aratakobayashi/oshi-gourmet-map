@@ -149,7 +149,7 @@ thumbnail: /assets/img/posts/kingprince-shizuoka-ecopa-arena-2027-03/thumb.webp
 
 <h2 id="seichi">会場の近くのKing & Princeの聖地</h2>
 
-<p>2026年12時点で、にKing & Princeのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、会場の近くにKing & Princeのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

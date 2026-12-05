@@ -171,6 +171,8 @@ def build(slug, ctx):
     spec = J(f'scripts/live_data/{slug}.json')
     S, cards, gix, venues, vnear = ctx['S'], ctx['cards'], ctx['gix'], ctx['venues'], ctx['vnear']
     g = spec['group']
+    for _k, _c in json.load(open(os.path.join(ROOT, '_data/live_only_groups.json'), encoding='utf-8')).items():   # お店がまだないグループ（ライブのページだけ）
+        gix.setdefault(_k, {'l': json.load(open(os.path.join(ROOT, '_data/groups.json'), encoding='utf-8'))[_k], 'c': _c, 'n': 0, 'u': ''})
     gl, color = gix[g]['l'], gix[g]['c']
     key = spec['venue_key']
     v = venues[key]
@@ -269,7 +271,7 @@ def build(slug, ctx):
                     'a': f'会場から{r:.0f}km以内に{len(rows)}軒あります。' + '、'.join(f'{s["name"]}（約{d:.1f}km）' for d, s in rows[:3]) + 'などです。距離は直線距離です。'})
     elif pref_rows:
         faq.append({'q': f'{vname}の近くに{gl}の聖地はありますか？',
-                    'a': f'{ckl[:-3]}時点で会場から{FAR_KM:.0f}km以内にはありませんが、{vpref}には' + '、'.join(s['name'] for _, s in pref_rows[:3]) + 'などがあります。'})
+                    'a': f'{re.sub(r"\d+日$", "", ckl)}時点で会場から{FAR_KM:.0f}km以内にはありませんが、{vpref}には' + '、'.join(s['name'] for _, s in pref_rows[:3]) + 'などがあります。'})
     if spec.get('tickets'):
         tk = [t for t in spec['tickets'] if t.get('start')]
         faq.append({'q': f'{gl}の{vname}公演のチケットの受付は？',
@@ -318,7 +320,7 @@ def build(slug, ctx):
     b.append(f'<p><strong>{gl}</strong>『{T.esc(tour)}』の<strong>{T.esc(vname)}</strong>公演は、<strong>{dl}</strong>です'
              f'（<a href="{T.esc(spec["official_url"])}" target="_blank" rel="noopener">{olink}</a>・{ckl}時点）。'
              f'この記事では、{T.esc(vname)}への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、'
-             f'{gl}のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>')
+             + (f'{gl}のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>' if gix[g].get('u') else '会場の近くにある推しの聖地をまとめました。</p>'))
     # 公演までの日数（app.js が data-d から書き換える。JSが動かなくても日程が読める）と、章へのボタン
     b.append(f'<p class="live-cd" data-d="{dates[0]}" data-e="{dates[-1]}"><b>公演日</b>{dl}</p>')
     jumps = ([('after', 'セトリ' if spec.get('setlist') else '公演のあと')] if ended else []) + [('date', '日程')] + ([('tickets', 'チケット')] if spec.get('tickets') else []) + [('access', '行き方')] + ([('seats', '座席')] if tiers else []) \
@@ -379,16 +381,21 @@ def build(slug, ctx):
     if has_guide:
         b.append(f'<div class="btn-row"><a class="btn" href="/guide/{key}/">{T.esc(vname)}のライブ参戦ガイドをくわしく</a></div>')
 
-    b.append(f'<h2 id="seichi">会場の近くの{gl}の聖地</h2>')
-    if rows:
+    has_shops = bool(gix[g].get('u'))   # お店がまだないグループ（_data/live_only_groups.json）はライブのページだけ
+    ym = re.sub(r'\d+日$', '', ckl)
+    b.append(f'<h2 id="seichi">会場の近くの{gl}の聖地</h2>' if has_shops else '<h2 id="seichi">会場の近くの推しの聖地</h2>')
+    if not has_shops:
+        b.append(f'<p>{ym}時点で、このサイトには{gl}のメンバーが行ったお店はまだ載っていません。会場の近くにある、ほかの推しの聖地です。開演前のご飯や、翌日の寄り道に。</p>')
+        lst = []
+    elif rows:
         b.append(f'<p>会場から{r:.0f}km以内にある、{gl}のメンバーが行ったお店を近い順に{len(rows)}軒。開演前や翌日に寄れる距離か、直線距離で確かめられます。</p>')
         lst = rows
     elif pref_rows:
-        b.append(f'<p>{ckl[:-3]}時点で、会場から{FAR_KM:.0f}km以内に{gl}のメンバーが行ったお店は登録されていません。'
+        b.append(f'<p>{ym}時点で、会場から{FAR_KM:.0f}km以内に{gl}のメンバーが行ったお店は登録されていません。'
                  f'遠征のついでに寄れる、{T.esc(vpref)}の{gl}の聖地を会場から近い順に載せます。</p>')
         lst = pref_rows
     else:
-        b.append(f'<p>{ckl[:-3]}時点で、{T.esc(vpref)}に{gl}のメンバーが行ったお店は登録されていません。</p>')
+        b.append(f'<p>{ym}時点で、{(T.esc(vpref) + "に") if vpref else "会場の近くに"}{gl}のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>')
         lst = []
     if lst:
         b.append('<ul class="wrs">')
@@ -397,10 +404,11 @@ def build(slug, ctx):
                      f'<span class="wr__t">{T.esc(T.row_text(s, d, g))}</span>{{% include wr-close.html id="{s["id"]}" %}}</li>')
         b.append('</ul>')
     if others:
-        b.append(f'<p>会場の近くにある、ほかの推しの聖地も。</p>')
+        if has_shops:
+            b.append(f'<p>会場の近くにある、ほかの推しの聖地も。</p>')
         b.append('<div class="ensei__shops">' + ''.join(f'{{% include mini.html id="{x["id"]}" m={x["m"]} from="会場から" %}}' for x in others) + '</div>')
     b.append(f'<div class="btn-row"><a class="btn" href="/shops/?near={lat},{lng}&amp;nl={urllib.parse.quote(vname)}">地図で会場の近くのお店</a>'
-             f'<a class="btn" href="/shops/?g={g}&amp;view=map">地図で{gl}のお店を見る</a></div>')
+             + (f'<a class="btn" href="/shops/?g={g}&amp;view=map">地図で{gl}のお店を見る</a>' if has_shops else '') + '</div>')
 
     b.append('<h2 id="stay">泊まる</h2>')
     b.append(f'<p>終演後は最寄り駅が混み合います。{"夜の公演のあと" if any("17" in t or "18" in t for t in times.values()) else "公演のあと"}に遠くまで移動しなくていいように、'
@@ -419,7 +427,8 @@ def build(slug, ctx):
         more.append(f'<li><a href="/guide/{first_live}/">{aka_or}のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>')
     if hub:
         more.append(f'<li><a href="{{% for p in site.posts %}}{{% if p.slug == \'{hub["slug"]}\' %}}{{{{ p.url }}}}{{% endif %}}{{% endfor %}}">{aka_or} {hub["title_core"]}まとめ</a>（全会場の日程・時刻・セトリ）</li>')
-    more.append(f'<li><a href="{{{{ site.data.group_ix.{g}.u }}}}">{gl}のお店一覧</a>（グループのページ）</li>')
+    if has_shops:
+        more.append(f'<li><a href="{{{{ site.data.group_ix.{g}.u }}}}">{gl}のお店一覧</a>（グループのページ）</li>')
     b.append('<ul>\n' + '\n'.join('  ' + x for x in more) + '\n</ul>')
     b.append(f'<p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。'
              f'会場の情報は{T.esc(vname)}の公式サイトにもとづきます。</p>')

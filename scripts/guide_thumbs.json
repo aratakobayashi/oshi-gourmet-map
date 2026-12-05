@@ -930,5 +930,57 @@
   "logo_text": "SYNK",
   "logo_sub": "TOUR",
   "out": "assets/img/posts/kpop-aespa-synk-complaexity-in-japan-2027/thumb"
+ },
+ "kpop-txt-steal-the-wind-in-japan-2026": {
+  "color": "#38bdf8",
+  "group": "kpop_txt",
+  "bg": [
+   "#061a2b",
+   "#0b2f4f",
+   "#020b14"
+  ],
+  "lights": [
+   "#38bdf8",
+   "#ffffff",
+   "#7dd3fc",
+   "#c4b5fd"
+  ],
+  "label": "ツアーまとめ",
+  "title": "TXT",
+  "sub": "STEAL THE WIND\nIN JAPAN",
+  "chips": [
+   "福岡 12.19〜",
+   "4大ドーム",
+   "近くの宿"
+  ],
+  "logo_text": "TXT",
+  "logo_sub": "DOME",
+  "out": "assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb"
+ },
+ "xg-the-core-final-dome-2027": {
+  "color": "#64748b",
+  "group": "xg",
+  "bg": [
+   "#0b0b0f",
+   "#1f2937",
+   "#030305"
+  ],
+  "lights": [
+   "#e5e7eb",
+   "#94a3b8",
+   "#ffffff",
+   "#a78bfa"
+  ],
+  "label": "ツアーまとめ",
+  "title": "XG",
+  "sub": "THE CORE FINAL\nDOME",
+  "chips": [
+   "東京 2.10・11",
+   "大阪 2.27・28",
+   "近くの宿"
+  ],
+  "logo_text": "XG",
+  "logo_sub": "DOME",
+  "out": "assets/img/posts/xg-the-core-final-dome-2027/thumb"
  }
 }

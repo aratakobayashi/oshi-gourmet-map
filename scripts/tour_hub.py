@@ -45,6 +45,8 @@ def build(name):
     g, slug = d['group'], d['slug']
     gix, venues, vnear = J('_data/group_ix.json'), J('_data/venues.json'), J('_data/venue_nearby.json')
     S, cards = J('data/shops.json'), J('_data/shop_cards.json')
+    for _k, _c in json.load(open(os.path.join(ROOT, '_data/live_only_groups.json'), encoding='utf-8')).items():   # お店がまだないグループ（ライブのページだけ）
+        gix.setdefault(_k, {'l': json.load(open(os.path.join(ROOT, '_data/groups.json'), encoding='utf-8'))[_k], 'c': _c, 'n': 0, 'u': ''})
     gl, color = gix[g]['l'], gix[g]['c']
     aka = L.AKA.get(g)
     gl_t = f'{gl}（{aka}）' if aka else gl
@@ -90,13 +92,13 @@ def build(name):
     # 題名は前の30字ほどに「グループ・ドーム公演/ツアー名・年・まとめ」（日程・セトリで探す人向け）
     title = f'{gl_t} {d.get("title_core") or d["series_long"]}まとめ｜' + '・'.join(vn_names) + 'の日程・時刻・セトリ・近くのホテル'
     desc = (f'{d["series_long"]}（' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
-            f'）の日程と会場、会場ごとの近い宿と近くの{gl}の聖地、公演のあとのセットリストをまとめました。日程は{ckl}時点の公式発表です。')
+            f'）の日程と会場、会場ごとの近い宿{"と近くの" + gl + "の聖地" if gix[g].get("u") else ""}、公演のあとのセットリストをまとめました。日程は{ckl}時点の公式発表です。')
     summary = [f'{d["series_long"]}は' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
                f'の{len(lives)}会場・{n_shows}公演（{ckl}時点の公式発表）']
     tl = [f'{int(dt[5:7])}月{int(dt[8:10])}日は' + tstr(lv, dt).replace('／', '・') for lv in lives for dt in lv['dates'] if tstr(lv, dt)]
     if tl:
         summary.append('発表されている時刻: ' + '、'.join(tl))
-    summary.append('会場ごとに、会場から近い宿（楽天トラベル）と宿の検索、近くの' + gl + 'の聖地、参戦ガイドをまとめています')
+    summary.append('会場ごとに、会場から近い宿（楽天トラベル）と宿の検索、' + (f'近くの{gl}の聖地、' if gix[g].get('u') else '') + '参戦ガイドをまとめています')
     summary.append('セットリストは公演のあと、大手報道のライブレポートに載ったものだけを出典つきで載せます')
 
     faq = [{'q': f'{d["series_long"]}の日程と会場は？',

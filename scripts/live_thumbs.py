@@ -103,6 +103,8 @@ def main():
     args = sys.argv[1:]
     slugs = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, 'scripts/live_data')) if f.endswith('.json')) if args == ['--all'] else args
     gix = json.load(open(os.path.join(ROOT, '_data/group_ix.json'), encoding='utf-8'))
+    for _k, _c in json.load(open(os.path.join(ROOT, '_data/live_only_groups.json'), encoding='utf-8')).items():   # お店がまだないグループ（ライブのページだけ）
+        gix.setdefault(_k, {'l': json.load(open(os.path.join(ROOT, '_data/groups.json'), encoding='utf-8'))[_k], 'c': _c, 'n': 0, 'u': ''})
     hotels = json.load(open(os.path.join(ROOT, '_data/venue_hotels.json'), encoding='utf-8'))
     tmp = os.environ.get('LIVE_TMP', '/tmp/live_thumbs')
     jobs = []

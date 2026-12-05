@@ -2,7 +2,7 @@
 layout: post
 title: ENHYPEN（エンハイフン） 京セラドーム大阪公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-05'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: 『ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN』の京セラドーム大阪公演（2027年2月19日（金）・20日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。
@@ -179,7 +179,7 @@ thumbnail: /assets/img/posts/kpop-enhypen-kyocera-dome-osaka-2027-02/thumb.webp
 
 <h2 id="seichi">会場の近くのENHYPENの聖地</h2>
 
-<p>2026年12時点で、大阪府にENHYPENのメンバーが行ったお店は登録されていません。</p>
+<p>2026年12月時点で、大阪府にENHYPENのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
 
 <p>会場の近くにある、ほかの推しの聖地も。</p>
 

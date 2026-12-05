@@ -1,0 +1,29 @@
+{
+ "slug": "kpop-bigbang-mizuho-paypay-dome-2026-12",
+ "group": "kpop_bigbang",
+ "tour": "BIGBANG 2026-2027 WORLD TOUR ＜XX : COSMOS＞ IN JAPAN",
+ "official_url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/",
+ "checked_at": "2026-12-05",
+ "sources": [
+  {
+   "label": "みずほPayPayドーム福岡 イベント情報（日程・時刻）",
+   "url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2026/"
+  },
+  {
+   "label": "THE FIRST TIMES（ワールドツアー日本公演）",
+   "url": "https://www.thefirsttimes.jp/?p=928926"
+  }
+ ],
+ "venue_key": "mizuho-paypay-dome",
+ "venue_official": "みずほPayPayドーム福岡",
+ "pref": "",
+ "dates": [
+  "2026-12-26",
+  "2026-12-27"
+ ],
+ "times": {
+  "2026-12-26": "開場15:00／開演17:00",
+  "2026-12-27": "開場15:00／開演17:00"
+ },
+ "public_note": "日程と時刻はみずほPayPayドーム福岡の公式サイトより。東京ドームでも公演があると報じられていますが、日程はこのサイトでは確かめられていません。チケットの受付は公式の案内で確かめてください。"
+}
