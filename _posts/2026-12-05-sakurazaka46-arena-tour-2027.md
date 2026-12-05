@@ -114,6 +114,7 @@ events:
   door: ''
   venue_key: saitama-super-arena
   url: https://mdpr.jp/music/detail/4876813
+thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
 ---
 <div class="pf fl" style="--pc:#e11d48">
 
@@ -132,16 +133,16 @@ events:
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>3.10</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.11</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>大阪城ホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>大阪城ホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.3</b><small>土</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.4</b><small>日</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.10</b><small>土</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.11</b><small>日</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.21</b><small>水</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.22</b><small>木</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.10</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.11</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>大阪城ホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>大阪城ホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.3</b><small>土</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.4</b><small>日</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.10</b><small>土</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 マリンメッセ福岡A館公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.11</b><small>日</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 マリンメッセ福岡A館公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.21</b><small>水</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 GMOアリーナさいたま公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.22</b><small>木</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 GMOアリーナさいたま公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">日程はモデルプレスの報道より。開場・開演の時刻とチケットの受付は、2026年12月5日時点で大手報道では見つかりませんでした。櫻坂46の公式の案内で確かめてください。</p>
@@ -153,7 +154,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>日本ガイシホールは2026年4月1日から「クロコくんホール」に愛称が変わった。場所や建物は同じ</li><li>最寄り駅はJR笠寺駅（徒歩約3分）。名古屋駅からJR東海道本線の普通で4駅・約11分</li><li>スタンドは2〜4階席でA〜Pブロック。1階アリーナ席は仮設で、配置は公演ごとに違う</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 クロコくんホール公演 参戦ガイド</a><a class="btn" href="/guide/nippon-gaishi-hall/">クロコくんホール ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 クロコくんホール公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/nippon-gaishi-hall/">クロコくんホール ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くの櫻坂46の聖地（10km以内に2軒）</h3>
@@ -177,7 +178,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は JR大阪環状線の大阪城公園駅と、地下鉄長堀鶴見緑地線の大阪ビジネスパーク駅。どちらも徒歩5分</li><li>座席は1階のアリーナ席（可動式・配置は公演ごと）と2階のスタンド席。最大で16,000人が入る</li><li>コインロッカーは館内に160台で、100円硬貨のみ。館内に両替機はないので100円玉を用意しておく</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 大阪城ホール公演 参戦ガイド</a><a class="btn" href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 大阪城ホール公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くの櫻坂46の聖地（10km以内に2軒）</h3>
@@ -201,7 +202,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄りはJR東北本線の利府駅。宮城交通バス（菅谷台経由・青葉台経由）で約10分、「菅谷台4丁目」で降りる。歩くと約3km・約45分</li><li>コンサートによっては、仙台駅東口や利府駅からシャトルバスが出る（料金・時間は主催者へ）。JRの切符は「利府駅」まで買っておく</li><li>コンサートの日の駐車場は有料で、主催者が販売する。送迎は第1駐車場で、待てるのは終演の約30分前から終演後約1時間まで</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 セキスイハイムスーパーアリーナ公演 参戦ガイド</a><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 セキスイハイムスーパーアリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 セキスイハイムスーパーアリーナの近くに泊まる</h3>
@@ -221,7 +222,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>2019年10月に「マリンメッセ福岡」から「マリンメッセ福岡A館」に名前が変わった。2021年4月にB館ができたので、チケットの館名を確かめる</li><li>博多駅・天神からは西鉄バスで「マリンメッセ前」へ（博多駅から約15分、天神から約12分）。地下鉄なら呉服町駅から徒歩15分</li><li>コンサートの日は西鉄の臨時バスが出ることがある。乗り降りは会場の博多湾側の臨時バス乗降所</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 マリンメッセ福岡A館公演 参戦ガイド</a><a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡A館 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 マリンメッセ福岡A館公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡A館 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くの櫻坂46の聖地（10km以内に3軒）</h3>
@@ -245,7 +246,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>2026年4月から愛称が「GMOアリーナさいたま」に。正式名称は今も「さいたまスーパーアリーナ」</li><li>改修工事のため2026年1月13日から2027年3月末まで休館。リニューアルオープンは2027年4月の予定</li><li>最寄り駅はJRのさいたま新都心駅（徒歩3分）と、JR埼京線の北与野駅（徒歩7分）</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 GMOアリーナさいたま公演 参戦ガイド</a><a class="btn" href="/guide/saitama-super-arena/">GMOアリーナさいたま ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 GMOアリーナさいたま公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/saitama-super-arena/">GMOアリーナさいたま ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 GMOアリーナさいたまの近くに泊まる</h3>

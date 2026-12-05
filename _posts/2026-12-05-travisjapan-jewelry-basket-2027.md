@@ -227,6 +227,7 @@ events:
   door: ''
   venue_key: shizuoka-ecopa-arena
   url: https://barks.jp/news/1105186/
+thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
 ---
 <div class="pf fl" style="--pc:#0d9488">
 
@@ -245,23 +246,23 @@ events:
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>1.4</b><small>月</small></span><span class="tl-v"><b>横浜アリーナ</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.5</b><small>火</small></span><span class="tl-v"><b>横浜アリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.6</b><small>水</small></span><span class="tl-v"><b>横浜アリーナ</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.7</b><small>木</small></span><span class="tl-v"><b>横浜アリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.16</b><small>土</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.17</b><small>日</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>開演 14:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.13</b><small>土</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.14</b><small>日</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>開演 14:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.20</b><small>土</small></span><span class="tl-v"><b>Aichi Sky Expo</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'aichi-sky-expo' and p.live_end == '2027-02-21' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.21</b><small>日</small></span><span class="tl-v"><b>Aichi Sky Expo</b><small>開演 14:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'aichi-sky-expo' and p.live_end == '2027-02-21' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.26</b><small>金</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.27</b><small>土</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.28</b><small>日</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>5.1</b><small>土</small></span><span class="tl-v"><b>大阪城ホール</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>5.2</b><small>日</small></span><span class="tl-v"><b>大阪城ホール</b><small>1回目 開演 12:30、2回目 開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>5.22</b><small>土</small></span><span class="tl-v"><b>エコパアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'shizuoka-ecopa-arena' and p.live_end == '2027-05-23' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>5.23</b><small>日</small></span><span class="tl-v"><b>エコパアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'shizuoka-ecopa-arena' and p.live_end == '2027-05-23' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.4</b><small>月</small></span><span class="tl-v"><b>横浜アリーナ</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 横浜アリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.5</b><small>火</small></span><span class="tl-v"><b>横浜アリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 横浜アリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.6</b><small>水</small></span><span class="tl-v"><b>横浜アリーナ</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 横浜アリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.7</b><small>木</small></span><span class="tl-v"><b>横浜アリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 横浜アリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.16</b><small>土</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.17</b><small>日</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>開演 14:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.13</b><small>土</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ マリンメッセ福岡A館公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.14</b><small>日</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>開演 14:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ マリンメッセ福岡A館公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.20</b><small>土</small></span><span class="tl-v"><b>Aichi Sky Expo</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'aichi-sky-expo' and p.live_end == '2027-02-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ Aichi Sky Expo公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.21</b><small>日</small></span><span class="tl-v"><b>Aichi Sky Expo</b><small>開演 14:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'aichi-sky-expo' and p.live_end == '2027-02-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ Aichi Sky Expo公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.26</b><small>金</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ LaLa arena TOKYO-BAY公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.27</b><small>土</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ LaLa arena TOKYO-BAY公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.28</b><small>日</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ LaLa arena TOKYO-BAY公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>5.1</b><small>土</small></span><span class="tl-v"><b>大阪城ホール</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>5.2</b><small>日</small></span><span class="tl-v"><b>大阪城ホール</b><small>1回目 開演 12:30、2回目 開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>5.22</b><small>土</small></span><span class="tl-v"><b>エコパアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'shizuoka-ecopa-arena' and p.live_end == '2027-05-23' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ エコパアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>5.23</b><small>日</small></span><span class="tl-v"><b>エコパアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'shizuoka-ecopa-arena' and p.live_end == '2027-05-23' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ エコパアリーナ公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">日程と開演の時刻はBARKSの報道（セキスイハイムスーパーアリーナは会場の公式サイト）より。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
@@ -273,7 +274,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄りは新横浜駅。地下鉄ブルーライン・相鉄・東急は出口7・8から徒歩4分、JRは北口・東口から徒歩5分</li><li>「アリーナ席」は1〜2階の階段状の席。1階のステージと同じフロアの席は「センター席」</li><li>客席での飲食はできない。ただし水筒やふた付きのペットボトルでの水分補給はできる</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan 横浜アリーナ公演 参戦ガイド</a><a class="btn" href="/guide/yokohama-arena/">横浜アリーナ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'yokohama-arena' and p.live_end == '2027-01-07' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） 横浜アリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/yokohama-arena/">横浜アリーナ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのTravis Japanの聖地（10km以内に3軒）</h3>
@@ -297,7 +298,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄りはJR東北本線の利府駅。宮城交通バス（菅谷台経由・青葉台経由）で約10分、「菅谷台4丁目」で降りる。歩くと約3km・約45分</li><li>コンサートによっては、仙台駅東口や利府駅からシャトルバスが出る（料金・時間は主催者へ）。JRの切符は「利府駅」まで買っておく</li><li>コンサートの日の駐車場は有料で、主催者が販売する。送迎は第1駐車場で、待てるのは終演の約30分前から終演後約1時間まで</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan セキスイハイムスーパーアリーナ公演 参戦ガイド</a><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-01-17' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） セキスイハイムスーパーアリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 セキスイハイムスーパーアリーナの近くに泊まる</h3>
@@ -317,7 +318,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>2019年10月に「マリンメッセ福岡」から「マリンメッセ福岡A館」に名前が変わった。2021年4月にB館ができたので、チケットの館名を確かめる</li><li>博多駅・天神からは西鉄バスで「マリンメッセ前」へ（博多駅から約15分、天神から約12分）。地下鉄なら呉服町駅から徒歩15分</li><li>コンサートの日は西鉄の臨時バスが出ることがある。乗り降りは会場の博多湾側の臨時バス乗降所</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan マリンメッセ福岡A館公演 参戦ガイド</a><a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡A館 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） マリンメッセ福岡A館公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡A館 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのTravis Japanの聖地（10km以内に1軒）</h3>
@@ -341,7 +342,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は名鉄の中部国際空港駅。空港の中を通って徒歩5分。名鉄名古屋駅からミュースカイで最速28分</li><li>コンサートは展示ホールで開かれる。ホールA〜Fは平らな床で、客席の並びは公演ごとに主催者が決める</li><li>コインロッカーは100円硬貨の現金のみ。手荷物預かり所と貴重品ボックスはない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'aichi-sky-expo' and p.live_end == '2027-02-21' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan Aichi Sky Expo公演 参戦ガイド</a><a class="btn" href="/guide/aichi-sky-expo/">Aichi Sky Expo ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'aichi-sky-expo' and p.live_end == '2027-02-21' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） Aichi Sky Expo公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/aichi-sky-expo/">Aichi Sky Expo ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 Aichi Sky Expoの近くに泊まる</h3>
@@ -361,7 +362,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は JR京葉線・武蔵野線の南船橋駅（南口から徒歩6分）。京成本線の船橋競馬場駅からは徒歩16分</li><li>会場に駐車場・駐輪場・タクシー乗り場はない。電車かバスで行く</li><li>2Fの飲食売店とコインロッカーは現金が使えない。電子マネー・クレジットカード・QRコード決済を用意しておく</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan LaLa arena TOKYO-BAY公演 参戦ガイド</a><a class="btn" href="/guide/lala-arena-tokyo-bay/">LaLa arena TOKYO-BAY ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） LaLa arena TOKYO-BAY公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/lala-arena-tokyo-bay/">LaLa arena TOKYO-BAY ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのTravis Japanの聖地（10km以内に3軒）</h3>
@@ -385,7 +386,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は JR大阪環状線の大阪城公園駅と、地下鉄長堀鶴見緑地線の大阪ビジネスパーク駅。どちらも徒歩5分</li><li>座席は1階のアリーナ席（可動式・配置は公演ごと）と2階のスタンド席。最大で16,000人が入る</li><li>コインロッカーは館内に160台で、100円硬貨のみ。館内に両替機はないので100円玉を用意しておく</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan 大阪城ホール公演 参戦ガイド</a><a class="btn" href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） 大阪城ホール公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 大阪城ホールの近くに泊まる</h3>
@@ -405,7 +406,7 @@ events:
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅はJR東海道本線の愛野駅。南口から徒歩約15分で、愛野駅にエコパ行きのバスはない</li><li>新幹線なら、こだまの停まる掛川駅でJR東海道本線に乗り換えて1駅</li><li>アリーナ内（観客席エリア）にロッカーはない。授乳室もない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'shizuoka-ecopa-arena' and p.live_end == '2027-05-23' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan エコパアリーナ公演 参戦ガイド</a><a class="btn" href="/guide/shizuoka-ecopa-arena/">エコパアリーナ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'shizuoka-ecopa-arena' and p.live_end == '2027-05-23' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） エコパアリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/shizuoka-ecopa-arena/">エコパアリーナ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 エコパアリーナの近くに泊まる</h3>

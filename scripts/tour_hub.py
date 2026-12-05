@@ -149,7 +149,7 @@ def build(name):
             tt = tstr(lv, dt).replace('開場', '開場 ').replace('開演', '開演 ') or '時刻は未発表'
             rows.append(f'  <li{" class=\"is-past\"" if dt < TODAY else ""}><span class="tl-d"><b>{md_}</b><small>{w}</small></span>'
                         f'<span class="tl-v"><b>{esc(vname)}</b><small>{esc(tt)}</small></span>'
-                        f'<a class="tl-go" href="{live_url(lv)}">参戦ガイド</a></li>')
+                        f'<a class="tl-go" href="{live_url(lv)}" aria-label="{esc(aka or gl)} {esc(vname)}公演の参戦ガイド">参戦ガイド</a></li>')
     b.append('<ol class="tl-sched">\n' + '\n'.join(rows) + '\n</ol>')
     if d.get('nagoya_note'):
         b.append(f'<p class="note">{esc(d["nagoya_note"])}</p>')
@@ -174,7 +174,7 @@ def build(name):
         b.append(f'<h2 id="v-{key}">🏟 {esc(vname)}（{F.jdate(lv["dates"])}）</h2>')
         if pts:
             b.append('<div class="fl-venue">\n  <p class="fl-venue__h"><b>会場のポイント</b></p>\n  <ul>' + ''.join(f'<li>{esc(x)}</li>' for x in pts) + '</ul>\n'
-                     f'  <div class="btn-row"><a class="btn" href="{live_url(lv)}">{esc(gl)} {esc(vname)}公演 参戦ガイド</a><a class="btn" href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a></div>\n</div>')
+                     f'  <div class="btn-row"><a class="btn" href="{live_url(lv)}">{esc(gl + (f'（{aka}）' if aka else ''))} {esc(vname)}公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a></div>\n</div>')
         if n:
             b.append(f'<h3 class="fl-h3">🍽 会場の近くの{esc(gl)}の聖地（{r}km以内に{n}軒）</h3>')
             b.append('<ul class="wrs">' + ''.join(

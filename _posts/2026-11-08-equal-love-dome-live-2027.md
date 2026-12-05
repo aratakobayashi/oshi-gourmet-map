@@ -2,7 +2,7 @@
 layout: post
 title: =LOVE（イコラブ） ドーム公演2027「全ては＝LOVE」まとめ｜東京ドーム・バンテリンドーム ナゴヤの日程・時刻・セトリ・近くのホテル
 date: '2026-11-08'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-05'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: =LOVE ドーム公演「全ては＝LOVE」（東京ドーム 2027年1月19日（火）・20日（水）、バンテリンドーム ナゴヤ 2027年2月24日（水）・25日（木））の日程と会場、会場ごとの近い宿と近くの=LOVEの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -106,10 +106,10 @@ thumbnail: /assets/img/posts/equal-love-dome-live-2027/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>1.19</b><small>火</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-20' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>1.20</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-20' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.24</b><small>水</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-02-25' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.25</b><small>木</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-02-25' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.19</b><small>火</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="イコラブ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>1.20</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="イコラブ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.24</b><small>水</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-02-25' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="イコラブ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.25</b><small>木</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-02-25' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="イコラブ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">日程は<a href="https://equal-love.jp/schedule/detail/11617" target="_blank" rel="noopener">東京ドーム公演の公式発表</a>・<a href="https://equal-love.jp/schedule/detail/12276" target="_blank" rel="noopener">バンテリンドーム ナゴヤ公演の公式発表</a>、時刻は<a href="https://equal-love.jp/news/detail/12299" target="_blank" rel="noopener">公式のお知らせ</a>・<a href="https://equal-love.jp/news/detail/12473" target="_blank" rel="noopener">公式のお知らせ</a>より（2026年12月3日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
@@ -134,7 +134,7 @@ thumbnail: /assets/img/posts/equal-love-dome-live-2027/thumb.webp
 <h3 class="fl-h3">バンテリンドーム ナゴヤ（2027年2月24日（水）・25日（木））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-soon" data-s="2026-12-05T17:30" data-e="2026-12-13T23:59"><span class="tk__st">これから</span><b class="tk__n">FC先行</b><span class="tk__p">12月5日（土）17:30〜12月13日（日）23:59</span><span class="tk__w">「＝LOVE Official Fan Club」会員</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-05T17:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">FC先行</b><span class="tk__p">12月5日（土）17:30〜12月13日（日）23:59</span><span class="tk__w">「＝LOVE Official Fan Club」会員</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般先行</b><span class="tk__p">FC先行のあとに予定（日程は未発表・2026年11月25日時点）</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（1）</summary>
@@ -149,7 +149,7 @@ thumbnail: /assets/img/posts/equal-love-dome-live-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は JR・都営三田線の水道橋駅、東京メトロの後楽園駅、都営大江戸線の春日駅の4つ</li><li>場内は完全キャッシュレス。現金は使えないので、カードや電子マネーを用意しておく</li><li>コインロッカーは交通系ICカード払いのみで数に限りあり。大きな荷物は駅やホテルに預けるのがおすすめ</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-20' %}{{ p.url }}{% endif %}{% endfor %}">=LOVE 東京ドーム公演 参戦ガイド</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-20' %}{{ p.url }}{% endif %}{% endfor %}">=LOVE（イコラブ） 東京ドーム公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くの=LOVEの聖地（3km以内に5軒）</h3>
@@ -175,7 +175,7 @@ thumbnail: /assets/img/posts/equal-love-dome-live-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は地下鉄名城線・ゆとりーとラインのナゴヤドーム前矢田駅（1番出入口から徒歩約5分）。JR中央線・名鉄瀬戸線の大曽根駅からは徒歩約15分</li><li>クレジットカード・電子マネー・コード決済が使える。場内でチャージはできないので、前もってチャージしておく</li><li>コインロッカーは2階コンコースに5か所。100円硬貨のみで数に限りあり、ほかの荷物預かりはない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-02-25' %}{{ p.url }}{% endif %}{% endfor %}">=LOVE バンテリンドーム ナゴヤ公演 参戦ガイド</a><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'equal_love' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-02-25' %}{{ p.url }}{% endif %}{% endfor %}">=LOVE（イコラブ） バンテリンドーム ナゴヤ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 バンテリンドーム ナゴヤの近くに泊まる</h3>

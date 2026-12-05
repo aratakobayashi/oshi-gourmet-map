@@ -2,7 +2,7 @@
 layout: post
 title: ももいろクローバーZ（ももクロ） アリーナツアー2027「VOGUE AND ROMANCE」まとめ｜ぴあアリーナMM・ワールド記念ホール・有明アリーナの日程・時刻・セトリ・近くのホテル
 date: '2026-11-23'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-05'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”（ぴあアリーナMM 2027年3月20日（土）・21日（日）、ワールド記念ホール 2027年4月24日（土）・25日（日）、有明アリーナ 2027年5月8日（土）・9日（日））の日程と会場、会場ごとの近い宿と近くのももいろクローバーZの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -113,12 +113,12 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 15:30／開演 16:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.24</b><small>土</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2027-04-25' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.25</b><small>日</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 15:30／開演 16:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2027-04-25' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>5.8</b><small>土</small></span><span class="tl-v"><b>有明アリーナ</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'ariake-arena' and p.live_end == '2027-05-09' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>5.9</b><small>日</small></span><span class="tl-v"><b>有明アリーナ</b><small>開場 15:30／開演 16:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'ariake-arena' and p.live_end == '2027-05-09' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ももクロ ぴあアリーナMM公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 15:30／開演 16:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ももクロ ぴあアリーナMM公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.24</b><small>土</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2027-04-25' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ももクロ ワールド記念ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.25</b><small>日</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 15:30／開演 16:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2027-04-25' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ももクロ ワールド記念ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>5.8</b><small>土</small></span><span class="tl-v"><b>有明アリーナ</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'ariake-arena' and p.live_end == '2027-05-09' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ももクロ 有明アリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>5.9</b><small>日</small></span><span class="tl-v"><b>有明アリーナ</b><small>開場 15:30／開演 16:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'ariake-arena' and p.live_end == '2027-05-09' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ももクロ 有明アリーナ公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">時刻はももクロ公式の特設サイトより。終演予定は1日目（Chronostasis）が20:00、2日目（Singularity）が19:00です。</p>
@@ -173,7 +173,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は みなとみらい線のみなとみらい駅（1番出口から徒歩7分）と新高島駅（2番出口から徒歩8分）、JR桜木町駅（東口・北改札から徒歩7分）。横浜駅東口からは徒歩18分</li><li>客席は1Fのアリーナと、2F・3F・4Fのスタンド。3F・4Fの最前列は立ち見厳禁</li><li>コインロッカーは1Fに666個。小銭を用意して使い、両替機はGate P側のロッカー室にある</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">ももいろクローバーZ ぴあアリーナMM公演 参戦ガイド</a><a class="btn" href="/guide/pia-arena-mm/">ぴあアリーナMM ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}">ももいろクローバーZ（ももクロ） ぴあアリーナMM公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/pia-arena-mm/">ぴあアリーナMM ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのももいろクローバーZの聖地（3km以内に4軒）</h3>
@@ -199,7 +199,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅はポートライナーの市民広場駅。改札を出て左の西出口から徒歩約3分</li><li>三宮（JR・阪神・阪急・地下鉄）でポートライナーに乗り換え、5つ目の市民広場駅まで約10分</li><li>ホールにはコインロッカーも来場者用の駐車場もない。荷物は預けてから、公共交通機関で</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2027-04-25' %}{{ p.url }}{% endif %}{% endfor %}">ももいろクローバーZ ワールド記念ホール公演 参戦ガイド</a><a class="btn" href="/guide/kobe-world-kinen-hall/">ワールド記念ホール ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2027-04-25' %}{{ p.url }}{% endif %}{% endfor %}">ももいろクローバーZ（ももクロ） ワールド記念ホール公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/kobe-world-kinen-hall/">ワールド記念ホール ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 ワールド記念ホールの近くに泊まる</h3>
@@ -219,7 +219,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅はゆりかもめの新豊洲駅・有明テニスの森駅（各徒歩約8分）。りんかい線の国際展示場駅・東雲駅は各徒歩約17分</li><li>公演日は行き（来場ルート）と帰り（帰路ルート）で道が違う。住宅エリアは通らないようお願いされている</li><li>イベント来場者向けの駐車場はない。公共交通機関で行く</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'ariake-arena' and p.live_end == '2027-05-09' %}{{ p.url }}{% endif %}{% endfor %}">ももいろクローバーZ 有明アリーナ公演 参戦ガイド</a><a class="btn" href="/guide/ariake-arena/">有明アリーナ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'ariake-arena' and p.live_end == '2027-05-09' %}{{ p.url }}{% endif %}{% endfor %}">ももいろクローバーZ（ももクロ） 有明アリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/ariake-arena/">有明アリーナ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くのももいろクローバーZの聖地（10km以内に13軒）</h3>

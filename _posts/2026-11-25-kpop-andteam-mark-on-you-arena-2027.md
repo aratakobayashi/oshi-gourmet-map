@@ -2,7 +2,7 @@
 layout: post
 title: '&TEAM（エンティーム） ツアー''Mark on You'' アリーナ公演2027（神戸・名古屋・横浜・香川・福岡・宮城）まとめ｜GLION ARENA KOBE・IGアリーナ・ぴあアリーナMM・あなぶきアリーナ香川・マリンメッセ福岡 B館・セキスイハイムスーパーアリーナの日程・時刻・セトリ・近くのホテル'
 date: '2026-11-25'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-05'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: 2026-2027 &TEAM CONCERT TOUR 'Mark on You'（GLION ARENA KOBE 2027年2月3日（水）・4日（木）、IGアリーナ 2027年2月6日（土）・7日（日）、ぴあアリーナMM 2027年2月13日（土）・14日（日）、あなぶきアリーナ香川 2027年2月27日（土）・28日（日）、マリンメッセ福岡 B館 2027年3月20日（土）・21日（日）・22日（月）、セキスイハイムスーパーアリーナ 2027年3月26日（金）・27日（土））の日程と会場、会場ごとの近い宿と近くの&TEAMの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -170,19 +170,19 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>2.3</b><small>水</small></span><span class="tl-v"><b>GLION ARENA KOBE</b><small>開場 17:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.4</b><small>木</small></span><span class="tl-v"><b>GLION ARENA KOBE</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.6</b><small>土</small></span><span class="tl-v"><b>IGアリーナ</b><small>開場 17:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.7</b><small>日</small></span><span class="tl-v"><b>IGアリーナ</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.13</b><small>土</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 16:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.14</b><small>日</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.27</b><small>土</small></span><span class="tl-v"><b>あなぶきアリーナ香川</b><small>開場 16:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.28</b><small>日</small></span><span class="tl-v"><b>あなぶきアリーナ香川</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>マリンメッセ福岡 B館</b><small>開場 16:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>マリンメッセ福岡 B館</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.22</b><small>月</small></span><span class="tl-v"><b>マリンメッセ福岡 B館</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.26</b><small>金</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>開場 17:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-03-27' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.27</b><small>土</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-03-27' %}{{ p.url }}{% endif %}{% endfor %}">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.3</b><small>水</small></span><span class="tl-v"><b>GLION ARENA KOBE</b><small>開場 17:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム GLION ARENA KOBE公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.4</b><small>木</small></span><span class="tl-v"><b>GLION ARENA KOBE</b><small>開場 16:30／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム GLION ARENA KOBE公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.6</b><small>土</small></span><span class="tl-v"><b>IGアリーナ</b><small>開場 17:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム IGアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.7</b><small>日</small></span><span class="tl-v"><b>IGアリーナ</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム IGアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.13</b><small>土</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 16:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム ぴあアリーナMM公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.14</b><small>日</small></span><span class="tl-v"><b>ぴあアリーナMM</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム ぴあアリーナMM公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.27</b><small>土</small></span><span class="tl-v"><b>あなぶきアリーナ香川</b><small>開場 16:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム あなぶきアリーナ香川公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.28</b><small>日</small></span><span class="tl-v"><b>あなぶきアリーナ香川</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム あなぶきアリーナ香川公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>マリンメッセ福岡 B館</b><small>開場 16:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム マリンメッセ福岡 B館公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>マリンメッセ福岡 B館</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム マリンメッセ福岡 B館公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.22</b><small>月</small></span><span class="tl-v"><b>マリンメッセ福岡 B館</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム マリンメッセ福岡 B館公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.26</b><small>金</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>開場 17:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-03-27' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.27</b><small>土</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>開場 15:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-03-27' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンティーム セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">時刻はHYBE JAPANの公演ページより。</p>
@@ -282,7 +282,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄りはポートライナーのポートターミナル駅（徒歩約13分）・貿易センター駅（徒歩15分）。JR・阪急・阪神の三宮駅からは徒歩約17〜20分</li><li>三宮駅前（神戸阪急前）から直行のシャトルバス（約5分）と、ポートループ（約8分）がある。帰りのシャトルバスは三ノ宮駅行きだけ</li><li>館内は現金が使えずキャッシュレスのみ。コインロッカーはアリーナ1Fに小100・中8・大8</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM GLION ARENA KOBE公演 参戦ガイド</a><a class="btn" href="/guide/glion-arena-kobe/">GLION ARENA KOBE ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'glion-arena-kobe' and p.live_end == '2027-02-04' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM（エンティーム） GLION ARENA KOBE公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/glion-arena-kobe/">GLION ARENA KOBE ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 GLION ARENA KOBEの近くに泊まる</h3>
@@ -302,7 +302,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄りは地下鉄名城線の名城公園駅（出てすぐ）。名城線の名古屋城駅から徒歩10分、鶴舞線の浄心駅から徒歩約18分。名古屋駅から名城公園駅まで約15分</li><li>入口は2FのGATE A〜C（SUNTORY GATE A・d CARD GATE B・Niterra GATE C）など。客席は2Fが201〜229、4Fが401〜426のブロック</li><li>飲食物の持ち込みは原則禁止（ペットボトル・水筒は可、アルコールは不可）。ビン・缶・キャスター付きの荷物は持ち込めない</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM IGアリーナ公演 参戦ガイド</a><a class="btn" href="/guide/ig-arena/">IGアリーナ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'ig-arena' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM（エンティーム） IGアリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/ig-arena/">IGアリーナ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 IGアリーナの近くに泊まる</h3>
@@ -322,7 +322,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄り駅は みなとみらい線のみなとみらい駅（1番出口から徒歩7分）と新高島駅（2番出口から徒歩8分）、JR桜木町駅（東口・北改札から徒歩7分）。横浜駅東口からは徒歩18分</li><li>客席は1Fのアリーナと、2F・3F・4Fのスタンド。3F・4Fの最前列は立ち見厳禁</li><li>コインロッカーは1Fに666個。小銭を用意して使い、両替機はGate P側のロッカー室にある</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM ぴあアリーナMM公演 参戦ガイド</a><a class="btn" href="/guide/pia-arena-mm/">ぴあアリーナMM ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-02-14' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM（エンティーム） ぴあアリーナMM公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/pia-arena-mm/">ぴあアリーナMM ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 ぴあアリーナMMの近くに泊まる</h3>
@@ -342,7 +342,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>JR高松駅・ことでん高松築港駅・バスターミナルから徒歩約4分。高速バスターミナルから約6分、フェリー乗り場から約2分</li><li>大きなイベントの日は来場者が使える駐車場がない。施設のまわりでの送迎（タクシーも）はお断りで、タクシーはJR高松駅のロータリーで</li><li>固定席はGATE A〜Fの6つのゾーンに分かれる（5,024席）。座席割はイベントごとに変わる</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM あなぶきアリーナ香川公演 参戦ガイド</a><a class="btn" href="/guide/anabuki-arena-kagawa/">あなぶきアリーナ香川 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'anabuki-arena-kagawa' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM（エンティーム） あなぶきアリーナ香川公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/anabuki-arena-kagawa/">あなぶきアリーナ香川 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 あなぶきアリーナ香川の近くに泊まる</h3>
@@ -362,7 +362,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>2019年10月に「マリンメッセ福岡」から「マリンメッセ福岡A館」に名前が変わった。2021年4月にB館ができたので、チケットの館名を確かめる</li><li>博多駅・天神からは西鉄バスで「マリンメッセ前」へ（博多駅から約15分、天神から約12分）。地下鉄なら呉服町駅から徒歩15分</li><li>コンサートの日は西鉄の臨時バスが出ることがある。乗り降りは会場の博多湾側の臨時バス乗降所</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM マリンメッセ福岡 B館公演 参戦ガイド</a><a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡 B館 ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-03-22' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM（エンティーム） マリンメッセ福岡 B館公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/marine-messe-fukuoka/">マリンメッセ福岡 B館 ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🍽 会場の近くの&amp;TEAMの聖地（10km以内に1軒）</h3>
@@ -386,7 +386,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <div class="fl-venue">
   <p class="fl-venue__h"><b>会場のポイント</b></p>
   <ul><li>最寄りはJR東北本線の利府駅。宮城交通バス（菅谷台経由・青葉台経由）で約10分、「菅谷台4丁目」で降りる。歩くと約3km・約45分</li><li>コンサートによっては、仙台駅東口や利府駅からシャトルバスが出る（料金・時間は主催者へ）。JRの切符は「利府駅」まで買っておく</li><li>コンサートの日の駐車場は有料で、主催者が販売する。送迎は第1駐車場で、待てるのは終演の約30分前から終演後約1時間まで</li></ul>
-  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-03-27' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM セキスイハイムスーパーアリーナ公演 参戦ガイド</a><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a></div>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_andteam' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-03-27' %}{{ p.url }}{% endif %}{% endfor %}">&amp;TEAM（エンティーム） セキスイハイムスーパーアリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a></div>
 </div>
 
 <h3 class="fl-h3">🛏 セキスイハイムスーパーアリーナの近くに泊まる</h3>
