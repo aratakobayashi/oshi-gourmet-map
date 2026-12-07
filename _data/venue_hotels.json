@@ -9599,5 +9599,296 @@
   "r": 3.0,
   "at": "2026-12-07",
   "n": 30
+ },
+ "pacifico-yokohama": {
+  "hotels": [
+   {
+    "n": "ヨコハマ　グランド　インターコンチネンタル　ホテル　ｂｙ　ＩＨＧ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5731",
+    "m": 100,
+    "st": "桜木町",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/5731.jpg"
+   },
+   {
+    "n": "横浜ベイホテル東急",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D2003",
+    "m": 260,
+    "st": "桜木町",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/2003.jpg"
+   },
+   {
+    "n": "横浜みなとみらい　万葉倶楽部",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D50200",
+    "m": 320,
+    "st": "みなとみらい",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/50200.jpg"
+   },
+   {
+    "n": "インターコンチネンタル横浜Ｐｉｅｒ　８　ｂｙ　ＩＨＧ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177505",
+    "m": 530,
+    "st": "馬車道",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/177505.jpg"
+   },
+   {
+    "n": "ザ・カハラ・ホテル＆リゾート　横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187395",
+    "m": 550,
+    "st": "みなとみらい",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/187395.jpg"
+   },
+   {
+    "n": "ヒルトン・ガーデン・イン横浜みなとみらい",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D198625",
+    "m": 650,
+    "st": "みなとみらい",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/198625.jpg"
+   }
+  ],
+  "all": [
+   {
+    "n": "ヨコハマ　グランド　インターコンチネンタル　ホテル　ｂｙ　ＩＨＧ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5731",
+    "m": 100,
+    "st": "桜木町",
+    "ac": "みなとみらい駅から徒歩約5分、桜木町駅から徒歩約10分。みなとみらいのシンボルホテル♪",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/5731.jpg"
+   },
+   {
+    "n": "横浜ベイホテル東急",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D2003",
+    "m": 260,
+    "st": "桜木町",
+    "ac": "みなとみらい線みなとみらい駅徒歩約１分／ＪＲ・市営地下鉄線桜木町駅徒歩１０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/2003.jpg"
+   },
+   {
+    "n": "横浜みなとみらい　万葉倶楽部",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D50200",
+    "m": 320,
+    "st": "みなとみらい",
+    "ac": "みなとみらい線　みなとみらい駅より徒歩５分／ＪＲ・横浜市営地下鉄　桜木町駅より徒歩１５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/50200.jpg"
+   },
+   {
+    "n": "インターコンチネンタル横浜Ｐｉｅｒ　８　ｂｙ　ＩＨＧ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177505",
+    "m": 530,
+    "st": "馬車道",
+    "ac": "横浜高速鉄道みなとみらい線「馬車道」駅４番出口より徒歩約１０分／「みなとみらい」駅より徒歩約１２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/177505.jpg"
+   },
+   {
+    "n": "ザ・カハラ・ホテル＆リゾート　横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187395",
+    "m": 550,
+    "st": "みなとみらい",
+    "ac": "みなとみらい線　新高島駅、みなとみらい駅より徒歩約8分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/187395.jpg"
+   },
+   {
+    "n": "ヒルトン・ガーデン・イン横浜みなとみらい",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D198625",
+    "m": 650,
+    "st": "みなとみらい",
+    "ac": "みなとみらい線「みなとみらい駅」「新高島駅」より徒歩7分、JR「横浜駅」東口より徒歩15分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/198625.jpg"
+   },
+   {
+    "n": "ナビオス横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14800",
+    "m": 700,
+    "st": "桜木町",
+    "ac": "JR京浜東北線、根岸線、市営地下鉄線『桜木町駅』より徒歩7分／地下鉄みなとみらい線『馬車道駅』より徒歩3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/14800.jpg"
+   },
+   {
+    "n": "飛鳥ＩＩ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136103",
+    "m": 700,
+    "st": "日本大通り",
+    "ac": "港までの交通アクセスはお送りする日程表でご確認ください。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/136103.jpg"
+   },
+   {
+    "n": "三井ガーデンホテル横浜みなとみらいプレミア",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184792",
+    "m": 790,
+    "st": "みなとみらい",
+    "ac": "みなとみらい線「みなとみらい」駅 5番出口より徒歩約5分、JR根岸線「桜木町」駅より徒歩約10分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/184792.jpg"
+   },
+   {
+    "n": "アパホテル＆リゾート〈横浜ベイタワー〉",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171996",
+    "m": 790,
+    "st": "馬車道",
+    "ac": "みなとみらい線「馬車道駅」4番口（万国橋口）徒歩約3分、JR・市営地下鉄線「桜木町駅」徒歩約9分、「関内駅」徒歩約10分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/171996.jpg"
+   },
+   {
+    "n": "ニューオータニイン横浜プレミアム",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D104678",
+    "m": 940,
+    "st": "桜木町",
+    "ac": "JR桜木町駅より徒歩１分、市営地下鉄 桜木町駅 北1口より徒歩３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/104678.jpg"
+   },
+   {
+    "n": "ウェスティンホテル横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183942",
+    "m": 950,
+    "st": "みなとみらい",
+    "ac": "みなとみらい線「みなとみらい駅」から徒歩6分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/183942.jpg"
+   },
+   {
+    "n": "ヒルトン横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187474",
+    "m": 950,
+    "st": "横浜",
+    "ac": "新高島駅 4番出口から徒歩約5分、横浜駅 東口より徒歩約11分。羽田空港からは車で約23分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/187474.jpg"
+   },
+   {
+    "n": "京急ＥＸホテルみなとみらい横浜（横浜シンフォステージ内）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189139",
+    "m": 970,
+    "st": "みなとみらい",
+    "ac": "①みなとみらい線 新高島駅 4番出口 徒歩1分 シンフォステージウエストタワー2階入口 ②各線横浜駅 徒歩8分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/189139.jpg"
+   },
+   {
+    "n": "横浜桜木町ワシントンホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5242",
+    "m": 990,
+    "st": "桜木町",
+    "ac": "ＪＲ線・市営地下鉄　桜木町駅前！みなとみらい線馬車道駅から徒歩３分。パシフィコ横浜、横浜赤レンガ倉庫へも徒歩圏",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/5242.jpg"
+   },
+   {
+    "n": "ＴＨＥ　ＭＡＲＩＴＩＭＥ　ＨＯＴＥＬ　ＹＯＫＯＨＡＭＡ　ＢＡＹ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D202409",
+    "m": 990,
+    "st": "馬車道",
+    "ac": "みなとみらい線馬車道駅より徒歩5分。東京駅から電車で約40分、羽田空港から車で約30分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/202409.jpg"
+   },
+   {
+    "n": "相鉄フレッサイン　横浜桜木町",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141111",
+    "m": 1020,
+    "st": "馬車道",
+    "ac": "【みなとみらい線】馬車道駅3番出口（階段のみ）・5番出口（エレベーターあり）　【JR】桜木町駅新南口改札",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/141111.jpg"
+   },
+   {
+    "n": "東横ＩＮＮ横浜桜木町",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108344",
+    "m": 1030,
+    "st": "桜木町",
+    "ac": "JR根岸線　桜木町駅より徒歩5分、みなとみらい線　馬車道駅3番出口目の前",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/108344.jpg"
+   },
+   {
+    "n": "横浜東急ＲＥＩホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178443",
+    "m": 1050,
+    "st": "新高島",
+    "ac": "新高島駅1番・2番出口より徒歩にて約２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/178443.jpg"
+   },
+   {
+    "n": "ホテルリソル横浜桜木町",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167875",
+    "m": 1050,
+    "st": "桜木町",
+    "ac": "ＪＲ「桜木町駅」新南口（市役所口）より徒歩約３分 みなとみらい線 「馬車道駅」1C出口より徒歩約1分　横浜新市庁舎目の前",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/167875.jpg"
+   },
+   {
+    "n": "東邦花咲ホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D199276",
+    "m": 1110,
+    "st": "桜木町",
+    "ac": "（JR／地下鉄）桜木町駅より 徒歩約9分、（地下鉄） 高島町駅より徒歩約7分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/199276.jpg"
+   },
+   {
+    "n": "ホテルルートインＧｒａｎｄ横浜馬車道",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68268",
+    "m": 1110,
+    "st": "関内",
+    "ac": "みなとみらい線馬車道駅より徒歩2分、JR京浜東北線関内駅/桜木町駅より徒歩9分、市営地下鉄ブルーライン関内駅より徒歩5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/68268.jpg"
+   },
+   {
+    "n": "ＪＲ東日本ホテルメッツ　プレミア　横浜桜木町",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179286",
+    "m": 1120,
+    "st": "桜木町",
+    "ac": "ＪＲ桜木町駅新南口徒歩1分(7:00-22:30・ICカード専用改札)/西口徒歩2分、地下鉄ブルーライン桜木町駅徒歩1分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/179286.jpg"
+   },
+   {
+    "n": "横浜平和プラザホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11195",
+    "m": 1130,
+    "st": "桜木町",
+    "ac": "JR桜木町駅／関内駅各徒歩５分。みなとみらい線馬車道駅より徒歩１分。中華街、赤レンガ倉庫他人気スポットへ抜群のアクセス",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/11195.jpg"
+   },
+   {
+    "n": "マルタニホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D16513",
+    "m": 1130,
+    "st": "桜木町",
+    "ac": "ＪＲ桜木町駅より徒歩５分／市営地下鉄関内駅及びみなとみらい21線馬車道駅より徒歩２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/16513.jpg"
+   },
+   {
+    "n": "絹の湯　ホテルテラス横浜桜木町（ＢＢＨホテルグループ）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106151",
+    "m": 1180,
+    "st": "桜木町",
+    "ac": "JR根岸線・横浜線・京浜東北線／市営地下鉄、桜木町駅より徒歩5分。首都高速道路横羽線みなとみらいランプより約5分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/106151.jpg"
+   },
+   {
+    "n": "（全室禁煙）レンブラントスタイル横浜桜木町",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D193485",
+    "m": 1190,
+    "st": "桜木町",
+    "ac": "JR桜木町駅新南口（交通ICカード専用口）より徒歩約3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/193485.jpg"
+   },
+   {
+    "n": "ブリーズベイホテル・リゾート＆スパ（ＢＢＨホテルグループ）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D392",
+    "m": 1230,
+    "st": "桜木町",
+    "ac": "JR桜木町駅より徒歩2分。南改札西口の「野毛ちかみち」に降り南2番B出口から直進30ｍ右側。みなとみらい線馬車道駅7分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/392.jpg"
+   },
+   {
+    "n": "リゾートカプセル桜木町（ＢＢＨホテルグループ）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D53080",
+    "m": 1230,
+    "st": "桜木町",
+    "ac": "ＪＲ桜木町駅より徒歩3分。南改札・西口出て右手の野毛近道の南2番Ｂ出口を出て３０ｍ先右。ブリーズベイホテル地下１階",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/53080.jpg"
+   },
+   {
+    "n": "キーサイド桜木町３０１／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D194438",
+    "m": 1270,
+    "st": "桜木町",
+    "ac": "桜木町駅から徒歩で約３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/194438.jpg"
+   }
+  ],
+  "r": 3.0,
+  "at": "2026-12-07",
+  "n": 30
  }
 }

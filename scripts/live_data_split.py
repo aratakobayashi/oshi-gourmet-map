@@ -17,6 +17,7 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 ALIAS = {
+    'pacifico-yokohama': ["パシフィコ横浜", "パシフィコ", "国立大ホール", "パシフィコ横浜国立大ホール", "国立横浜国際会議場"],
     'zepp-osaka-bayside': ["Zepp Osaka Bayside", "Zepp OsakaBayside", "Zepp大阪ベイサイド", "ゼップ大阪ベイサイド", "Zeppベイサイド"],
     'zepp-haneda': ["Zepp Haneda", "Zepp Haneda TOKYO", "zepp haneda", "Zepp羽田", "ゼップ羽田", "ゼップハネダ", "Zepp Haneda (TOKYO)"],
     'zepp-divercity': ["Zepp DiverCity(TOKYO)", "Zepp DiverCity (TOKYO)", "Zepp DiverCity Tokyo", "Zepp DiverCity", "Zepp Divercity", "Zeppダイバーシティ", "Zeppダイバーシティ東京", "ゼップダイバーシティ", "ゼップダイバーシティ東京", "ダイバーシティ東京 Zepp"],
