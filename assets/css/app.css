@@ -1221,3 +1221,12 @@ a.badge { min-height: 32px; }
 .nlive .hotels-cta { margin-bottom: 10px; }
 .nlive__sub { display: block; font-size: 14px; font-weight: 700; color: var(--accent); }
 .venue-chip { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--ink-2); }
+
+/* 公演の日に空いている宿を探す（_includes/stay-dates.html） */
+.sdates { margin: var(--s-4) 0; padding: 12px 14px; border: 1.5px solid var(--accent, #c2410c); border-radius: var(--r-lg); background: var(--surface); }
+.sdates__h { display: flex; align-items: baseline; gap: 6px; margin: 0 0 4px; font-weight: 700; font-size: 15px; }
+.sdates__h .stay-in__pr { margin-left: auto; }
+.sdates__t { margin: 0 0 10px; font-size: 13px; color: var(--ink-2); }
+.sdates__btns { display: flex; flex-direction: column; gap: 8px; }
+.sdates .sdates__btn { display: block; width: 100%; padding-top: 8px; padding-bottom: 8px; text-align: center; white-space: normal; text-decoration: none; font-size: 14px; line-height: 1.4; }
+.sdates__btn small { display: block; font-size: 12px; font-weight: 400; opacity: .8; }

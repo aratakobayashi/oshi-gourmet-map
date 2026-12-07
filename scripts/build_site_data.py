@@ -124,6 +124,56 @@ def build_group_lives():
     return out
 
 
+def build_venue_dates():
+    """会場ごとの、これからある公演の日（このサイトに参戦ガイドがある公演）と、その日に空室がある近くの宿を楽天トラベルで探すURL。
+    _includes/stay-dates.html が使う。宿は _data/venue_hotels.json の近い順（最大30軒。少ない会場は大きな駅の近くの宿も）。
+    URL は楽天トラベルの空室検索（宿番号の一覧＋チェックイン・チェックアウト。1部屋1人。人数は楽天トラベルで変えられる）"""
+    import datetime
+    today = datetime.date.today()
+    vh = json.load(open(os.path.join(ROOT, '_data', 'venue_hotels.json'), encoding='utf-8'))
+    wd = '月火水木金土日'
+    days = defaultdict(dict)
+    for f in sorted(os.listdir(os.path.join(ROOT, '_posts'))):
+        if not f.endswith('.md'):
+            continue
+        fm = front_matter(os.path.join(ROOT, '_posts', f))
+        k = fm.get('venue_key')
+        if fm.get('article_type') != 'live' or not k or not fm.get('group') or k not in vh:
+            continue
+        for d in fm.get('live_dates') or []:
+            d = str(d)
+            if d >= today.isoformat():
+                days[k].setdefault(d, [])
+                if fm['group'] not in days[k][d]:
+                    days[k][d].append(fm['group'])
+    out = {}
+    for k, dd in sorted(days.items()):
+        v = vh[k]
+        rows = list(v.get('all') or v.get('hotels') or [])
+        if len(rows) < 10:
+            for hb in v.get('hubs') or []:
+                rows += hb.get('hotels') or []
+        nos = []
+        for h in rows:
+            m = re.search(r'f_no%3D(\d+)', h.get('u', ''))
+            if m and m.group(1) not in nos:
+                nos.append(m.group(1))
+        nos = nos[:30]
+        if not nos:
+            continue
+        lst = []
+        for d in sorted(dd):
+            a = datetime.date.fromisoformat(d)
+            b = a + datetime.timedelta(days=1)
+            q = [('f_nen1', a.year), ('f_tuki1', a.month), ('f_hi1', a.day), ('f_nen2', b.year), ('f_tuki2', b.month), ('f_hi2', b.day),
+                 ('f_heya_su', 1), ('f_otona_su', 1), ('f_s1', 0), ('f_s2', 0), ('f_y1', 0), ('f_y2', 0), ('f_y3', 0), ('f_y4', 0),
+                 ('f_no', ','.join(nos)), ('f_image', 1), ('f_hyoji', 30), ('f_dai', 'japan'), ('f_sort', 'hotel'), ('f_teikei', '')]
+            lst.append({'d': d, 'l': f'{a.month}月{a.day}日（{wd[a.weekday()]}）', 'g': dd[d],
+                        'u': 'https://search.travel.rakuten.co.jp/ds/vacant/searchVacant?' + urllib.parse.urlencode(q)})
+        out[k] = {'n': len(nos), 'd': lst}
+    return out
+
+
 def build_article_rel(shops, venues, venue_nearby, by_id):
     """記事（_posts）とガイド（_guides）ごとに、関連する記事・ガイドを並べる。
     キーは 'p:<記事のslug>' / 'g:<ガイドのslug>'。値は {'posts': [...], 'guides': [...]}（各要素は表示用のカード）"""
@@ -423,6 +473,7 @@ def main():
     dump('venue_nearby.json', venue_nearby)
     dump('article_rel.json', article_rel)
     dump('group_lives.json', build_group_lives())
+    dump('venue_dates.json', build_venue_dates())
 
     # --- 店舗ページの「関連」用の対応表（ページごとに全記事・全一覧を検索しないで済むように。1万ページでの生成時間対策） ---
     list_ix = {}

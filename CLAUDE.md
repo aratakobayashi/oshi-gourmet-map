@@ -364,6 +364,7 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - 店のページ（2026-12-05）: 会場から2.5km以内の店は、事実の表のすぐ下に「○○から直線で約○m」と会場のホテルのページへの入口（右の欄の同じ入口は外した）。本文の後に主グループの次のライブの箱（閉店の店は出さない）。next-live.html は _data/group_lives.json（build_site_data.py が作る。店のページ1万で site.posts を回さないため）を読むので、参戦ガイド・はじめてのライブ・ライブまとめを足したら build_site_data.py を実行する
 - 参戦ガイドへのリンクの文字には呼び名と会場名を入れる（「=LOVE（イコラブ） バンテリンドーム ナゴヤ公演 参戦ガイド」）。2026-12-05 時点で「イコラブ バンテリンドーム」の検索にツアーまとめが出て、参戦ガイドが出ていなかったため
 - GA4 のカスタム定義 link_place は2026-12-05に登録済み（それ以降のクリックだけ場所が分かる）
+- 公演の日の空室検索（2026-12-07）: `_includes/stay-dates.html`（会場の近くの宿＝_data/venue_hotels.json の近い順30軒の宿番号と、公演の日のチェックイン・翌日チェックアウトで楽天トラベルの空室検索 search.travel.rakuten.co.jp/ds/vacant/searchVacant を開く。1部屋1人）。日付は build_site_data.py が参戦ガイド（article_type: live）の live_dates から _data/venue_dates.json に作る。venue-hotels.html の上（グループのページでは、そのグループの公演の日だけ）とホテルのページ（いちばん近い宿5軒のあと）に出る。link_place は stay_dates。楽天トラベルの /ds/vacant/ は robots.txt で禁止なので読みに行かない（リンクだけ）。週1回の集計に楽天へのクリックを1回ずつ（ga4-rakuten-clicks.json：日時・ページ・リンクの文字）出すので、楽天の予約の時刻と突き合わせられる
 
 ## ライブ・宿の計画（2026-11-06 決定。一つずつ進める）
 - 目的: ライブに行くファンが「グループ名＋会場」「会場＋ホテル」などで探したときに来てもらい、宿の予約（楽天トラベル・じゃらん）につなぐ。見る数字は Search Console（参戦ガイド・会場ガイドの表示・クリック・順位）・GA4 の affiliate_click（link_place で どの箱か: hotel_list / stay_top / stay / shop_row / shop_page）・楽天とバリューコマースの報酬

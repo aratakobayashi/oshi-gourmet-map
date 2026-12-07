@@ -8,6 +8,7 @@
 {%- assign _vh = site.data.venue_hotels[include.key] -%}
 {%- if _vh and _vh.hotels.size > 0 %}
 {%- assign _vl = include.limit | default: 99 %}
+{%- unless include.nodates %}{% assign _vh_k = include.key %}{% assign _vh_g = page.group | default: '' %}{% include stay-dates.html key=_vh_k group=_vh_g %}{% endunless %}
 <div class="vhotels{% if include.top %} vhotels--top{% endif %}">
   <p class="vhotels__h">会場から近い宿{% if include.top %}<span>近い順に{% if _vh.hotels.size < _vl %}{{ _vh.hotels.size }}{% else %}{{ _vl }}{% endif %}軒</span>{% endif %}<small class="stay-in__pr">PR</small></p>
   <ul>
