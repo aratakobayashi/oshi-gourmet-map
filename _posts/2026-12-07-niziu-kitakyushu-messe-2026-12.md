@@ -138,11 +138,9 @@ thumbnail: /assets/img/posts/niziu-kitakyushu-messe-2026-12/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/kitakyushu-messe/">北九州メッセのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのNiziUの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、福岡県にNiziUのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、福岡県にNiziUのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="jinsei_saiko-58ef0a97-20220409" m=490 from="会場から" %}{% include mini.html id="jinsei_saiko-a17a3520-20210814" m=780 from="会場から" %}{% include mini.html id="agroup-27376a3b-20240907" m=1090 from="会場から" %}</div>
 

@@ -144,11 +144,9 @@ thumbnail: /assets/img/posts/travisjapan-makomanai-ice-arena-2027-04/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/makomanai-ice-arena/">真駒内セキスイハイムアイスアリーナのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのTravis Japanの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、北海道にTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、北海道にTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="harapeko_twins-c8172163-20190204" m=2780 from="会場から" %}{% include mini.html id="jinsei_saiko-be5906f9-20230128" m=4330 from="会場から" %}{% include mini.html id="nogizaka46-13ecf141-" m=4380 from="会場から" %}{% include mini.html id="jinsei_saiko-1cf7591d-20220212" m=4880 from="会場から" %}</div>
 

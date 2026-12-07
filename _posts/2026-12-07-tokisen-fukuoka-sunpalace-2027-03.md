@@ -135,11 +135,9 @@ thumbnail: /assets/img/posts/tokisen-fukuoka-sunpalace-2027-03/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/fukuoka-sunpalace/">福岡サンパレス ホテル＆ホールのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの超ときめき♡宣伝部の聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、福岡県に超ときめき♡宣伝部のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、福岡県に超ときめき♡宣伝部のメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="equal_love-bcaeeee2-202408" m=470 from="会場から" %}{% include mini.html id="jinsei_saiko-abed552d-20240504" m=520 from="会場から" %}{% include mini.html id="jinsei_saiko-2abff8a4-20220910" m=640 from="会場から" %}{% include mini.html id="machichuka-3d276133-20250714" m=850 from="会場から" %}</div>
 

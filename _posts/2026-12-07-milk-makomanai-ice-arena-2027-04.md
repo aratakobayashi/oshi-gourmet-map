@@ -145,7 +145,7 @@ thumbnail: /assets/img/posts/milk-makomanai-ice-arena-2027-04/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/makomanai-ice-arena/">真駒内セキスイハイムアイスアリーナのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの推しの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
 <p>2026年12月時点で、このサイトにはM!LKのメンバーが行ったお店はまだ載っていません。会場の近くにある、ほかの推しの聖地です。開演前のご飯や、翌日の寄り道に。</p>
 

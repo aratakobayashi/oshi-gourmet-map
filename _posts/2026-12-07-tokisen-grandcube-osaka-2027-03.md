@@ -143,11 +143,9 @@ thumbnail: /assets/img/posts/tokisen-grandcube-osaka-2027-03/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/grandcube-osaka/">グランキューブ大阪のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの超ときめき♡宣伝部の聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、大阪府に超ときめき♡宣伝部のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、大阪府に超ときめき♡宣伝部のメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="west-8132aced-" m=180 from="会場から" %}{% include mini.html id="nogizaka46-c2f19e48-202308" m=400 from="会場から" %}{% include mini.html id="shinoken-619359e6-20220623" m=470 from="会場から" %}{% include mini.html id="otonatabi-bf01d26e-20251108" m=500 from="会場から" %}</div>
 

@@ -2,7 +2,7 @@
 layout: post
 title: LE SSERAFIM（ルセラ） 京セラドーム大阪公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: LE SSERAFIM『2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA』の京セラドーム大阪公演（2026年12月19日（土）・20日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -173,11 +173,9 @@ thumbnail: /assets/img/posts/kpop-lesserafim-kyocera-dome-osaka-2026-12/thumb.we
 
 <div class="btn-row"><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのLE SSERAFIMの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、大阪府にLE SSERAFIMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、大阪府にLE SSERAFIMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="arashi-862e4ca1-20191102" m=310 from="会場から" %}{% include mini.html id="kamenashi-90e70f7e-20260725" m=400 from="会場から" %}{% include mini.html id="katappashi_kissa-82fc81c1-20250219" m=410 from="会場から" %}{% include mini.html id="machichuka-bb4586da-20221115" m=440 from="会場から" %}</div>
 

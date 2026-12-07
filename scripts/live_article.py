@@ -383,7 +383,8 @@ def build(slug, ctx):
 
     has_shops = bool(gix[g].get('u'))   # お店がまだないグループ（_data/live_only_groups.json）はライブのページだけ
     ym = re.sub(r'\d+日$', '', ckl)
-    b.append(f'<h2 id="seichi">会場の近くの{gl}の聖地</h2>' if has_shops else '<h2 id="seichi">会場の近くの推しの聖地</h2>')
+    own = has_shops and bool(rows or pref_rows)   # グループの店が会場の県にもないときは「推しの聖地」
+    b.append(f'<h2 id="seichi">会場の近くの{gl}の聖地</h2>' if own else '<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>')
     if not has_shops:
         b.append(f'<p>{ym}時点で、このサイトには{gl}のメンバーが行ったお店はまだ載っていません。会場の近くにある、ほかの推しの聖地です。開演前のご飯や、翌日の寄り道に。</p>')
         lst = []
@@ -395,7 +396,7 @@ def build(slug, ctx):
                  f'遠征のついでに寄れる、{T.esc(vpref)}の{gl}の聖地を会場から近い順に載せます。</p>')
         lst = pref_rows
     else:
-        b.append(f'<p>{ym}時点で、{(T.esc(vpref) + "に") if vpref else "会場の近くに"}{gl}のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>')
+        b.append(f'<p>{ym}時点で、{(T.esc(vpref) + "に") if vpref else "会場の近くに"}{gl}のメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>')
         lst = []
     if lst:
         b.append('<ul class="wrs">')
@@ -404,7 +405,7 @@ def build(slug, ctx):
                      f'<span class="wr__t">{T.esc(T.row_text(s, d, g))}</span>{{% include wr-close.html id="{s["id"]}" %}}</li>')
         b.append('</ul>')
     if others:
-        if has_shops:
+        if lst:
             b.append(f'<p>会場の近くにある、ほかの推しの聖地も。</p>')
         b.append('<div class="ensei__shops">' + ''.join(f'{{% include mini.html id="{x["id"]}" m={x["m"]} from="会場から" %}}' for x in others) + '</div>')
     b.append(f'<div class="btn-row"><a class="btn" href="/shops/?near={lat},{lng}&amp;nl={urllib.parse.quote(vname)}">地図で会場の近くのお店</a>'

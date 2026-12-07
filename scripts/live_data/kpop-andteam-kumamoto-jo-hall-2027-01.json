@@ -17,5 +17,60 @@
   "2027-01-05",
   "2027-01-06"
  ],
- "note": "アリーナ6会場は既存の live_data にあり。ここはホール公演と福岡サンパレス。時刻は未取得（hybejapan-concert.com の公演ページで確認できる）"
+ "note": "アリーナ6会場は既存の live_data にあり。ここはホール公演と福岡サンパレス。時刻は未取得（hybejapan-concert.com の公演ページで確認できる）",
+ "tickets": [
+  {
+   "name": "LUNÉ MEMBERSHIP 会員先行（抽選・ホール公演）",
+   "start": "2026-09-07T13:00",
+   "end": "2026-09-13T23:59",
+   "who": "LUNÉ Membership の会員（9月13日23:59までに入会すれば申し込める。LUNÉ Membership (GL) だけの人は対象外。同行者は会員でなくてよい）",
+   "what": "1会員1公演4枚まで。当落と入金は9月18日11:00〜9月21日23:00",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you"
+  },
+  {
+   "name": "LUNÉ MEMBERSHIP 会員2次先行（抽選・ホール公演）",
+   "start": "2026-09-18T13:00",
+   "end": "2026-09-23T23:59",
+   "who": "LUNÉ Membership の会員（9月23日23:59までに入会すれば申し込める。LUNÉ Membership (GL) だけの人は対象外。同行者は会員でなくてよい）",
+   "what": "1会員1公演4枚まで。当落は9月30日11:00から。支払いはクレジットカード・キャリア決済だけ",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you"
+  },
+  {
+   "name": "プレミアムシート アップグレード抽選",
+   "start": "2026-09-25T13:00",
+   "end": "2026-09-28T23:59",
+   "who": "LUNÉ Membership 会員先行（1次）で指定席に当選・入金した人（同行者も全員が会員であること）",
+   "what": "当選・入金した同じ公演・同じ枚数だけ。当落と入金は10月3日11:00〜10月4日23:00",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
+   "note": "2次先行の当選者は対象外"
+  },
+  {
+   "name": "ローチケ LEncoreカード会員抽選先行・プレリクエスト抽選先行",
+   "start": "2026-09-30T13:00",
+   "end": "2026-10-04T23:59",
+   "who": "",
+   "what": "",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
+   "note": "詳しくはローチケのサイト（l-tike.com/andteam/）"
+  },
+  {
+   "name": "一般発売（先着）",
+   "start": "2026-10-10T13:00",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
+   "note": "予定枚数に達し次第終了。ローチケで販売"
+  },
+  {
+   "name": "プレミアムシート アップグレード2次抽選",
+   "start": "2026-10-10T14:00",
+   "end": "2026-10-12T23:59",
+   "who": "LUNÉ Membership 会員先行（1次）か2次先行で指定席に当選・入金した人（同行者も全員が会員であること）",
+   "what": "当選・入金した同じ公演・同じ枚数だけ。当落は10月17日11:00から",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
+   "note": "公式のお知らせの題は「一部公演を対象とした」2次抽選。どの公演が対象かは公演ページの本文に書かれていない"
+  }
+ ],
+ "tickets_note": "チケットはすべて紙のチケットで、日本国内のローソン・ミニストップで発券します。3歳以上はチケットが必要で、3歳未満は入れません。会員先行のチケットは、入場時にランダムで会員の本人確認があります（会員証と写真付きの身分証明書を持っていく。同行者も確認されることがあります）。プレミアムシートは申込者・同行者全員の本人確認があり、一般販売はありません。LUNÉ Membership (GL) 会員先行の詳細は Weverse のコミュニティで案内されています。"
 }

@@ -2,7 +2,7 @@
 layout: post
 title: 日向坂46 ワールド記念ホール公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『日向坂46 ARENA TOUR「ひなくり2026」』のワールド記念ホール公演（2026年11月21日（土）・22日（日）・23日（月））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -146,11 +146,9 @@ thumbnail: /assets/img/posts/hinatazaka46-kobe-world-kinen-hall-2026-11/thumb.we
 
 <div class="btn-row"><a class="btn" href="/guide/kobe-world-kinen-hall/">ワールド記念ホールのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの日向坂46の聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、兵庫県に日向坂46のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、兵庫県に日向坂46のメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="news_okaeri-3e7b28a3-20260724" m=3320 from="会場から" %}{% include mini.html id="otonatabi-b08dece7-20250607" m=3340 from="会場から" %}{% include mini.html id="otonatabi-7db17d8e-20250607" m=3340 from="会場から" %}{% include mini.html id="otonatabi-cbab5b4c-20250125" m=3340 from="会場から" %}</div>
 

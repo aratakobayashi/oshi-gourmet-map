@@ -2,7 +2,7 @@
 layout: post
 title: BE:FIRST（ビーファースト） 京セラドーム大阪公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: 『BE:FIRST 5th Anniversary DOME TOUR 2027』の京セラドーム大阪公演（2027年1月16日（土）・17日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。
@@ -178,11 +178,9 @@ thumbnail: /assets/img/posts/befirst-kyocera-dome-osaka-2027-01/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのBE:FIRSTの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、大阪府にBE:FIRSTのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、大阪府にBE:FIRSTのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="arashi-862e4ca1-20191102" m=310 from="会場から" %}{% include mini.html id="kamenashi-90e70f7e-20260725" m=400 from="会場から" %}{% include mini.html id="katappashi_kissa-82fc81c1-20250219" m=410 from="会場から" %}{% include mini.html id="machichuka-bb4586da-20221115" m=440 from="会場から" %}</div>
 

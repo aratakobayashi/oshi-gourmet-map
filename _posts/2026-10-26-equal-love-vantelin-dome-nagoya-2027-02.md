@@ -2,7 +2,7 @@
 layout: post
 title: =LOVE（イコラブ） バンテリンドーム ナゴヤ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: =LOVE『＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」』のバンテリンドーム ナゴヤ公演（2027年2月24日（水）・25日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。
@@ -119,7 +119,7 @@ thumbnail: /assets/img/posts/equal-love-vantelin-dome-nagoya-2027-02/thumb.webp
 <p>バンテリンドーム ナゴヤ公演のチケットの受付です（2026年12月3日時点の公式発表）。</p>
 
 <ol class="tk-list">
-  <li class="tk is-soon" data-s="2026-12-05T17:30" data-e="2026-12-13T23:59"><span class="tk__st">これから</span><b class="tk__n">FC先行</b><span class="tk__p">12月5日（土）17:30〜12月13日（日）23:59</span><span class="tk__w">「＝LOVE Official Fan Club」会員</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-05T17:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">FC先行</b><span class="tk__p">12月5日（土）17:30〜12月13日（日）23:59</span><span class="tk__w">「＝LOVE Official Fan Club」会員</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般先行</b><span class="tk__p">FC先行のあとに予定（日程は未発表・2026年11月25日時点）</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（1）</summary>
@@ -172,11 +172,9 @@ thumbnail: /assets/img/posts/equal-love-vantelin-dome-nagoya-2027-02/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの=LOVEの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、愛知県に=LOVEのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、愛知県に=LOVEのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="machichuka-96f72d51-20261116" m=210 from="会場から" %}{% include mini.html id="shinoken-d77141f7-20210516" m=890 from="会場から" %}{% include mini.html id="susuru-1cf7a207-20260118" m=1040 from="会場から" %}{% include mini.html id="jinsei_saiko-c652c755-20230506" m=1520 from="会場から" %}</div>
 
