@@ -149,7 +149,7 @@ thumbnail: /assets/img/posts/milk-yoyogi-national-gymnasium-2027-05/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/yoyogi-national-gymnasium/">国立代々木競技場第一体育館のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの推しの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
 <p>2026年12月時点で、このサイトにはM!LKのメンバーが行ったお店はまだ載っていません。会場の近くにある、ほかの推しの聖地です。開演前のご飯や、翌日の寄り道に。</p>
 

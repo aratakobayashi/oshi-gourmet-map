@@ -143,11 +143,9 @@ thumbnail: /assets/img/posts/kpop-andteam-niigata-kenmin-kaikan-2027-01/thumb.we
 
 <div class="btn-row"><a class="btn" href="/guide/niigata-kenmin-kaikan/">新潟県民会館 大ホールのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの&TEAMの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、新潟県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、新潟県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="shiyago-e4a51825-20241218" m=1260 from="会場から" %}{% include mini.html id="west-b1531dfc-20240729" m=1770 from="会場から" %}{% include mini.html id="shiyago-619e68bf-20241218" m=1780 from="会場から" %}{% include mini.html id="yuyake_sakaba-24294de7-" m=1800 from="会場から" %}</div>
 

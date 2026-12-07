@@ -94,7 +94,8 @@ body{{margin:0}}
 
 OLD_NAMES = {'nippon-gaishi-hall': '日本ガイシホール', 'saitama-super-arena': 'さいたまスーパーアリーナ',
              'musashino-forest-sport-plaza': '武蔵野の森総合スポーツプラザ', 'sapporo-dome': '札幌ドーム',
-             'kobe-world-kinen-hall': '神戸ワールド記念ホール'}
+             'kobe-world-kinen-hall': '神戸ワールド記念ホール', 'okayama-zip-arena': 'ジップアリーナ岡山',
+             'kitakyushu-messe': '西日本総合展示場新館', 'orix-theater': '大阪厚生年金会館', 'rohm-theatre-kyoto': '京都会館'}
 
 
 # 検索でよく使われる呼び名（Search Console の検索語から。旧名は OLD_NAMES）
@@ -103,7 +104,12 @@ ALIASES = {'nippon-budokan': '武道館', 'yoyogi-national-gymnasium': '代々�
            'k-arena-yokohama': 'Kアリーナ', 'lala-arena-tokyo-bay': 'ららアリーナ', 'mizuho-paypay-dome': 'PayPayドーム',
            'kyocera-dome-osaka': '京セラドーム', 'glion-arena-kobe': 'ジーライオンアリーナ神戸', 'shizuoka-ecopa-arena': 'エコパ',
            'xebio-arena-sendai': 'ゼビオアリーナ', 'ig-arena': '愛知国際アリーナ', 'anabuki-arena-kagawa': '香川県立アリーナ',
-           'toyota-arena-tokyo': 'トヨタアリーナ東京', 'vantelin-dome-nagoya': 'ナゴヤドーム', 'aichi-sky-expo': '愛知県国際展示場'}
+           'toyota-arena-tokyo': 'トヨタアリーナ東京', 'vantelin-dome-nagoya': 'ナゴヤドーム', 'aichi-sky-expo': '愛知県国際展示場',
+           'zozo-marine': 'ZOZOマリン', 'yanmar-nagai': '長居スタジアム', 'grandcube-osaka': '大阪国際会議場',
+           'kanamoto-hall': '札幌市民ホール', 'okinawa-arena': '沖縄アリーナ', 'makomanai-ice-arena': '真駒内アイスアリーナ',
+           'es-con-field': 'エスコンフィールド', 'omiya-sonic-city': 'ソニックシティ', 'tokyo-international-forum': '国際フォーラム',
+           'pacifico-yokohama': 'パシフィコ横浜', 'tachikawa-stage-garden': 'ステージガーデン', 'kt-zepp-yokohama': 'Zepp横浜',
+           'zepp-namba': 'Zeppなんば', 'zepp-haneda': 'Zepp羽田', 'zepp-divercity': 'Zeppダイバーシティ', 'zepp-shinjuku': 'Zepp新宿'}
 
 
 def station_notes(key):
@@ -215,7 +221,9 @@ def build(key, venues, hotels, vnear):
     b.append('  </ul>\n</div>')
     b.append(f'{{% include stay-dates.html key="{key}" %}}')
     if also:
-        b.append(f'<p class="note">{esc(vname)}は「{esc(also)}」とも呼ばれます。</p>')
+        _t = (f'「{esc(alias)}」とも呼ばれます。' if alias else '') + (f'以前の名前は「{esc(old)}」です。' if old else '')
+        _t = _t if alias else _t.replace('以前の名前は', 'の以前の名前は', 1)
+        b.append(f'<p class="note">{esc(vname)}{"は" if alias else ""}{_t}</p>')
     if len(sections) > 1 or hubs:
         b.append('<nav class="live-jump" aria-label="最寄り駅で選ぶ">' + ''.join(
             f'<a class="chip chip--area" href="#st{i + 1}">{esc(sname(s)) if s else "そのほか"}<span class="cnt">{len(hs)}</span></a>'

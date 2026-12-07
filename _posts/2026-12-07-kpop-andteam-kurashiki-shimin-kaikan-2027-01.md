@@ -140,11 +140,9 @@ thumbnail: /assets/img/posts/kpop-andteam-kurashiki-shimin-kaikan-2027-01/thumb.
 
 <div class="btn-row"><a class="btn" href="/guide/kurashiki-shimin-kaikan/">倉敷市民会館のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの&TEAMの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、岡山県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、岡山県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="arashi-9274057d-20200222" m=250 from="会場から" %}{% include mini.html id="sakaba_horoki-eaf5b5eb-20221231" m=300 from="会場から" %}{% include mini.html id="sakaba_horoki-01ceafba-20221231" m=880 from="会場から" %}{% include mini.html id="jinsei_saiko-02cd5b34-20240601" m=1030 from="会場から" %}</div>
 

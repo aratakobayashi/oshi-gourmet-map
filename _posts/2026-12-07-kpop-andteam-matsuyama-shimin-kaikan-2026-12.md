@@ -143,11 +143,9 @@ thumbnail: /assets/img/posts/kpop-andteam-matsuyama-shimin-kaikan-2026-12/thumb.
 
 <div class="btn-row"><a class="btn" href="/guide/matsuyama-shimin-kaikan/">松山市民会館のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの&TEAMの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、愛媛県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、愛媛県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="sakaba_horoki-0654db0a-20141231" m=980 from="会場から" %}{% include mini.html id="yuyake_sakaba-8b9b0197-" m=980 from="会場から" %}{% include mini.html id="yuyake_sakaba-f0ce0de7-" m=1110 from="会場から" %}</div>
 

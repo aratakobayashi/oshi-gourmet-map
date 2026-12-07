@@ -2,7 +2,7 @@
 layout: post
 title: Hey! Say! JUMP みずほPayPayドーム福岡公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『Hey! Say! JUMP DOME TOUR 2026-2027 Juliet』のみずほPayPayドーム福岡公演（2026年12月12日（土）・13日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -140,11 +140,9 @@ thumbnail: /assets/img/posts/heysayjump-mizuho-paypay-dome-2026-12/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのHey! Say! JUMPの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、福岡県にHey! Say! JUMPのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、福岡県にHey! Say! JUMPのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="snowman-952e0596-20250810" m=810 from="会場から" %}{% include mini.html id="shuichi-ce6cd715-20250614" m=950 from="会場から" %}{% include mini.html id="hkt48-042a47f1-20230703" m=960 from="会場から" %}{% include mini.html id="sakaba_horoki-2ec0cdb6-20110321" m=1190 from="会場から" %}</div>
 

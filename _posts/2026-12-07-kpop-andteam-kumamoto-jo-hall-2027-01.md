@@ -144,11 +144,9 @@ thumbnail: /assets/img/posts/kpop-andteam-kumamoto-jo-hall-2027-01/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/kumamoto-jo-hall/">熊本城ホールのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの&TEAMの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、熊本県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、熊本県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="sakaba_horoki-24f1d715-20131231" m=160 from="会場から" %}{% include mini.html id="machichuka-187eff26-20251222" m=220 from="会場から" %}{% include mini.html id="shiyago-ac26c5f0-20250108" m=220 from="会場から" %}{% include mini.html id="sakaba_horoki-2473393c-20230814" m=330 from="会場から" %}</div>
 

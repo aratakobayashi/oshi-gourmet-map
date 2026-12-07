@@ -2,7 +2,7 @@
 layout: post
 title: Travis Japan（トラジャ） セキスイハイムスーパーアリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-11-27'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-11-27'
 checked_label: 公演の日程と会場のルール
 description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のセキスイハイムスーパーアリーナ公演（2027年1月16日（土）・17日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年11月27日時点の公式発表です。
@@ -150,11 +150,9 @@ thumbnail: /assets/img/posts/travisjapan-sekisui-heim-super-arena-2027-01/thumb.
 
 <div class="btn-row"><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのTravis Japanの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年11月時点で、宮城県にTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年11月時点で、宮城県にTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="burari-8fc2e0bf-20260314" m=5990 from="会場から" %}{% include mini.html id="burari-c2ba1e46-20260314" m=6130 from="会場から" %}{% include mini.html id="harapeko_twins-801845d2-20260830" m=6400 from="会場から" %}{% include mini.html id="susuru-7daed999-20260923" m=6690 from="会場から" %}</div>
 

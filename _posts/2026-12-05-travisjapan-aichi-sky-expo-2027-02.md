@@ -2,7 +2,7 @@
 layout: post
 title: Travis Japan（トラジャ） Aichi Sky Expo公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のAichi Sky Expo公演（2027年2月20日（土）・21日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -146,11 +146,9 @@ thumbnail: /assets/img/posts/travisjapan-aichi-sky-expo-2027-02/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/aichi-sky-expo/">Aichi Sky Expoのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのTravis Japanの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、会場の近くにTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、会場の近くにTravis Japanのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="7956f3a0" m=8670 from="会場から" %}</div>
 

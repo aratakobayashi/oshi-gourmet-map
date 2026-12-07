@@ -2,7 +2,7 @@
 layout: post
 title: '&TEAM（エンティーム） GLION ARENA KOBE公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地'
 date: '2026-11-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: '&TEAM『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のGLION ARENA KOBE公演（2027年2月3日（水）・4日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。'
@@ -169,11 +169,9 @@ thumbnail: /assets/img/posts/kpop-andteam-glion-arena-kobe-2027-02/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/glion-arena-kobe/">GLION ARENA KOBEのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの&TEAMの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、兵庫県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、兵庫県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="news_okaeri-3e7b28a3-20260724" m=970 from="会場から" %}{% include mini.html id="otonatabi-b08dece7-20250607" m=980 from="会場から" %}{% include mini.html id="otonatabi-7db17d8e-20250607" m=980 from="会場から" %}{% include mini.html id="otonatabi-cbab5b4c-20250125" m=990 from="会場から" %}</div>
 

@@ -2,7 +2,7 @@
 layout: post
 title: モーニング娘。'26 横浜アリーナ公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-11-25'
 checked_label: 公演の日程と会場のルール
 description: 『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』の横浜アリーナ公演（2026年12月11日（金））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年11月25日時点の公式発表です。
@@ -130,11 +130,9 @@ thumbnail: /assets/img/posts/morningmusume-yokohama-arena-2026-12/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/yokohama-arena/">横浜アリーナのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くのモーニング娘。'26の聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年11月時点で、神奈川県にモーニング娘。'26のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年11月時点で、神奈川県にモーニング娘。'26のメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="yonino-rishiri-ramen" m=690 from="会場から" %}{% include mini.html id="susuru-4ecd59e4-20260918" m=890 from="会場から" %}{% include mini.html id="burari-2c294795-20231216" m=1070 from="会場から" %}{% include mini.html id="sakaba_horoki-417fc53f-20180312" m=1280 from="会場から" %}</div>
 

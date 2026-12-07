@@ -2,7 +2,7 @@
 layout: post
 title: 日向坂46 クロコくんホール公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『日向坂46 ARENA TOUR「ひなくり2026」』のクロコくんホール公演（2026年12月22日（火）・23日（水）・24日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -154,11 +154,9 @@ thumbnail: /assets/img/posts/hinatazaka46-nippon-gaishi-hall-2026-12/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/nippon-gaishi-hall/">クロコくんホールのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの日向坂46の聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、愛知県に日向坂46のメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、愛知県に日向坂46のメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="machichuka-411dd787-20230605" m=1350 from="会場から" %}{% include mini.html id="susuru-58d577df-20251017" m=1790 from="会場から" %}{% include mini.html id="haiji-9995edaa-20260225" m=1800 from="会場から" %}{% include mini.html id="machichuka-5a69b295-20230605" m=1900 from="会場から" %}</div>
 

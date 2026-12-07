@@ -2,7 +2,7 @@
 layout: post
 title: '&TEAM（エンティーム） セキスイハイムスーパーアリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地'
 date: '2026-11-26'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: '&TEAM『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のセキスイハイムスーパーアリーナ公演（2027年3月26日（金）・27日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。'
@@ -166,11 +166,9 @@ thumbnail: /assets/img/posts/kpop-andteam-sekisui-heim-super-arena-2027-03/thumb
 
 <div class="btn-row"><a class="btn" href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナのライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの&TEAMの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
-<p>2026年12月時点で、宮城県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかの推しの聖地です。</p>
-
-<p>会場の近くにある、ほかの推しの聖地も。</p>
+<p>2026年12月時点で、宮城県に&TEAMのメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
 <div class="ensei__shops">{% include mini.html id="burari-8fc2e0bf-20260314" m=5990 from="会場から" %}{% include mini.html id="burari-c2ba1e46-20260314" m=6130 from="会場から" %}{% include mini.html id="harapeko_twins-801845d2-20260830" m=6400 from="会場から" %}{% include mini.html id="susuru-7daed999-20260923" m=6690 from="会場から" %}</div>
 

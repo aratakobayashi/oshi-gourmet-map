@@ -2,7 +2,7 @@
 layout: post
 title: TOMORROW X TOGETHER（TXT） みずほPayPayドーム福岡公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-07'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN』のみずほPayPayドーム福岡公演（2026年12月19日（土）・20日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -161,7 +161,7 @@ thumbnail: /assets/img/posts/kpop-txt-mizuho-paypay-dome-2026-12/thumb.webp
 
 <div class="btn-row"><a class="btn" href="/guide/mizuho-paypay-dome/">みずほPayPayドーム福岡のライブ参戦ガイドをくわしく</a></div>
 
-<h2 id="seichi">会場の近くの推しの聖地</h2>
+<h2 id="seichi">会場の近くの推しの聖地（ほかのグループのお店）</h2>
 
 <p>2026年12月時点で、このサイトにはTOMORROW X TOGETHERのメンバーが行ったお店はまだ載っていません。会場の近くにある、ほかの推しの聖地です。開演前のご飯や、翌日の寄り道に。</p>
 
