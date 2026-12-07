@@ -17,6 +17,10 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 ALIAS = {
+    'zozo-marine': ["ZOZOマリン", "ゾゾマリン", "ゾゾマリンスタジアム", "千葉マリンスタジアム", "QVCマリンフィールド", "マリンスタジアム", "千葉マリン"],
+    'yanmar-nagai': ["ヤンマースタジアム長居", "ヤンマースタジアム", "長居スタジアム", "長居陸上競技場", "大阪長居スタジアム", "YANMAR STADIUM NAGAI", "ヤンマー長居"],
+    'makomanai-ice-arena': ["真駒内アイスアリーナ", "真駒内セキスイハイム アイスアリーナ", "真駒内屋内競技場", "北海道立真駒内公園屋内競技場", "セキスイハイムアイスアリーナ", "真駒内アリーナ"],
+    'es-con-field': ["エスコンフィールド", "エスコンフィールド北海道", "エスコン", "ES CON FIELD HOKKAIDO", "北海道ボールパークFビレッジ", "Fビレッジ", "HOKKAIDO BALLPARK F VILLAGE"],
     'zepp-shinjuku': ["Zepp Shinjuku", "Zepp Shinjuku (TOKYO)", "Zepp Shinjuku TOKYO", "zepp shinjuku", "Zepp新宿", "ゼップ新宿", "ゼップシンジュク", "Zepp 新宿"],
     'zepp-namba': ["Zepp Namba(OSAKA)", "Zepp Namba (OSAKA)", "Zepp Namba", "Zeppなんば", "Zeppなんば大阪", "ゼップなんば", "ゼップ難波", "Zepp難波"],
     'toyosu-pit': ["豊洲PIT", "豊洲ピット", "Toyosu PIT", "TOYOSU PIT", "とよすピット"],
