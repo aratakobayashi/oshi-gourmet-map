@@ -177,6 +177,13 @@
   "address": "静岡県袋井市愛野2300-1",
   "zip": "437-0031"
  },
+ "toki-messe": {
+  "name": "朱鷺メッセ",
+  "lat": 37.92621,
+  "lng": 139.06001,
+  "address": "新潟県新潟市中央区万代島6-1",
+  "zip": "950-0078"
+ },
  "tokyo-dome": {
   "name": "東京ドーム",
   "lat": 35.705639,
@@ -225,5 +232,26 @@
   "lng": 139.699778,
   "address": "東京都渋谷区神南2-1-1",
   "zip": "150-0041"
+ },
+ "zepp-divercity": {
+  "name": "Zepp DiverCity(TOKYO)",
+  "lat": 35.62481,
+  "lng": 139.77441,
+  "address": "東京都江東区青海1-1-10 ダイバーシティ東京プラザ",
+  "zip": "135-0064"
+ },
+ "zepp-haneda": {
+  "name": "Zepp Haneda(TOKYO)",
+  "lat": 35.54733,
+  "lng": 139.75663,
+  "address": "東京都大田区羽田空港1-1-4 HANEDA INNOVATION CITY ZONE H",
+  "zip": "144-0041"
+ },
+ "zepp-osaka-bayside": {
+  "name": "Zepp Osaka Bayside",
+  "lat": 34.66203,
+  "lng": 135.43486,
+  "address": "大阪府大阪市此花区桜島1-1-61",
+  "zip": "554-0031"
  }
 }
