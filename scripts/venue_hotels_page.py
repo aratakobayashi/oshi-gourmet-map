@@ -156,11 +156,11 @@ def build(key, venues, hotels, vnear):
     # 題名の頭は「会場名 近くのホテル・周辺の宿」（検索語の形。2026-12-04 Search Console から）
     rng = '1km以内' if far < 1000 else f'{dist(far).replace("約", "")}以内'
     if hubs:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒＋{hub_txt}周辺{nhub}軒｜会場への行き方つき'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】＋{hub_txt}周辺{nhub}軒｜会場への行き方つき'
     elif st_txt:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒｜会場から{rng}・最寄り駅ごと（{st_txt}）'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}・最寄り駅ごと（{st_txt}）'
     else:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒｜会場から{rng}（最寄り駅・アクセスつき）'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}（最寄り駅・アクセスつき）'
     desc = (f'{tname}{"（" + alias + "）" if alias else ""}の近くのホテル・周辺の宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
             f'（いちばん遠い宿で{dist(far)}・直線距離）を、最寄り駅ごとに、宿が案内しているアクセスと一緒にまとめました'
             + (f'。会場のまわりの宿が少ないので、{hub_txt}の近くの宿{nhub}軒と、そこから会場への行き方も載せています' if hubs else '')
@@ -171,6 +171,9 @@ def build(key, venues, hotels, vnear):
         summary.append(f'会場のまわりの宿は多くありません。{sname(x["name"])}の近くの宿も{len(x["hotels"])}軒載せています（{x["access"]}）')
     if top_st:
         summary.append('最寄り駅で多いのは ' + '、'.join(f'{sname(s)}（{len(groups[s])}軒）' for s in top_st[:3]))
+    n1k = sum(1 for h in allh if h['m'] <= 1000)
+    if n1k:
+        summary.insert(1, f'{vname}から直線1km以内の宿は{n1k}軒（{atl}時点・楽天トラベルに載っている宿）')
     summary.append('料金・空室は日によって変わるので、楽天トラベルの宿のページで確かめてください')
 
     faq = [{'q': f'{vname}からいちばん近い宿はどこですか？',
@@ -181,6 +184,13 @@ def build(key, venues, hotels, vnear):
     for x in hubs:
         faq.append({'q': f'{vname}の近くに宿が少ないときは、どこに泊まればいいですか？',
                     'a': f'{sname(x["name"])}の近くに泊まる方法があります。{sname(x["name"])}からは{x["access"]}です（{vname}の公式サイトの案内より）。この記事に{sname(x["name"])}から1km以内の宿を{len(x["hotels"])}軒載せています（{atl}時点・楽天トラベルの情報）。'})
+    if n1k:
+        faq.append({'q': f'{vname}から1km以内の宿は何軒ありますか？',
+                    'a': f'楽天トラベルに載っている宿では{n1k}軒です（会場からの直線距離・{atl}時点）。いちばん近いのは{near1["n"]}です。'})
+    for h in allh[:3]:
+        faq.append({'q': f'{h["n"]}から{vname}まではどのくらいですか？',
+                    'a': f'直線距離で{dist(h["m"])}です' + (f'（最寄り駅は{sname(h["st"])}）' if h.get('st') else '')
+                         + (f'。宿の案内では「{h["ac"]}」となっています' if h.get('ac') else '') + f'（{atl}時点・楽天トラベルの情報）。'})
     faq.append({'q': '宿の料金や空室はこの記事でわかりますか？',
                 'a': '料金・空室は日によって変わるので載せていません。宿の名前を押すと楽天トラベルの宿のページが開くので、そこで泊まる日の料金と空室を確かめてください。'})
     if has_guide:
