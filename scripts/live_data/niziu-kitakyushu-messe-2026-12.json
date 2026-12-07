@@ -1,0 +1,21 @@
+{
+ "slug": "niziu-kitakyushu-messe-2026-12",
+ "group": "niziu",
+ "tour": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”",
+ "official_url": "https://www.thefirsttimes.jp/news/0000894849/",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "THE FIRST TIMES（冬ツアー開催決定・日程）",
+   "url": "https://www.thefirsttimes.jp/news/0000894849/"
+  }
+ ],
+ "venue_key": "kitakyushu-messe",
+ "venue_official": "北九州メッセ",
+ "pref": "福岡県",
+ "dates": [
+  "2026-12-19",
+  "2026-12-20"
+ ],
+ "note": "niziu.com は ClaudeBot 禁止のため報道で確認。きたえーる・代々木は既存の live_data にあり"
+}

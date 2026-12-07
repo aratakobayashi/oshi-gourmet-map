@@ -1,0 +1,28 @@
+{
+ "slug": "milk-nippon-gaishi-hall-2027-07",
+ "group": "milk",
+ "tour": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+ "official_url": "https://sd-milk.com/pages/shakarikirevolutiondx",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "M!LK公式（ARENA TOUR 2027 特設ページ：日程・開場開演）",
+   "url": "https://sd-milk.com/pages/shakarikirevolutiondx"
+  },
+  {
+   "label": "THE FIRST TIMES（アリーナツアー2027の発表）",
+   "url": "https://www.thefirsttimes.jp/news/0000925410/"
+  }
+ ],
+ "venue_key": "nippon-gaishi-hall",
+ "venue_official": "クロコくんホール",
+ "pref": "愛知県",
+ "dates": [
+  "2027-07-14",
+  "2027-07-15"
+ ],
+ "times": {
+  "2027-07-14": "開場17:00／開演18:00",
+  "2027-07-15": "1回目 開場11:30／開演12:30、2回目 開場16:30／開演17:30"
+ }
+}

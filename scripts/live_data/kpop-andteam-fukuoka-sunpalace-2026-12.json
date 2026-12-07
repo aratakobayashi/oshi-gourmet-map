@@ -1,0 +1,28 @@
+{
+ "slug": "kpop-andteam-fukuoka-sunpalace-2026-12",
+ "group": "kpop_andteam",
+ "tour": "2026-2027 &TEAM CONCERT TOUR 'Mark on You'",
+ "official_url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "HYBE JAPAN（&TEAM CONCERT TOUR 'Mark on You' 公演ページ）",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you"
+  },
+  {
+   "label": "福岡サンパレス（ホールイベント情報 2026年12月）",
+   "url": "https://www.f-sunpalace.com/hall/#schedule"
+  }
+ ],
+ "venue_key": "fukuoka-sunpalace",
+ "venue_official": "福岡サンパレス",
+ "pref": "福岡県",
+ "dates": [
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "times": {
+  "2026-12-10": "開場17:00／開演18:00",
+  "2026-12-11": "開場17:00／開演18:00"
+ }
+}

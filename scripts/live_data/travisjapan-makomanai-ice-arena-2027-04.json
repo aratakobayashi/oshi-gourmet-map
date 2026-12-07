@@ -1,0 +1,25 @@
+{
+ "slug": "travisjapan-makomanai-ice-arena-2027-04",
+ "group": "travisjapan",
+ "tour": "Travis Japan Concert Tour 2027 Jewelry Basket",
+ "official_url": "https://barks.jp/news/1105186/",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "BARKS（ツアーの全日程と開演時刻）",
+   "url": "https://barks.jp/news/1105186/"
+  }
+ ],
+ "venue_key": "makomanai-ice-arena",
+ "venue_official": "真駒内セキスイハイムアイスアリーナ",
+ "pref": "北海道",
+ "dates": [
+  "2027-04-03",
+  "2027-04-04"
+ ],
+ "times": {
+  "2027-04-03": "1回目 開演13:00、2回目 開演18:00",
+  "2027-04-04": "開演13:30"
+ },
+ "note": "開場は未掲載。ほかの6会場は既存の live_data にあり"
+}
