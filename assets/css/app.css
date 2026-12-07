@@ -1230,3 +1230,10 @@ a.badge { min-height: 32px; }
 .sdates__btns { display: flex; flex-direction: column; gap: 8px; }
 .sdates .sdates__btn { display: block; width: 100%; padding-top: 8px; padding-bottom: 8px; text-align: center; white-space: normal; text-decoration: none; font-size: 14px; line-height: 1.4; }
 .sdates__btn small { display: block; font-size: 12px; font-weight: 400; opacity: .8; }
+
+/* ホテルのページ：近くの会場のホテル（_includes/hotels-near.html） */
+.hnear__list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.hnear__list a { display: block; padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); color: inherit; text-decoration: none; }
+.hnear__list b { display: block; font-size: 15px; }
+.hnear__list small { color: var(--ink-2); font-size: 12px; }
+@media (min-width: 720px) { .hnear__list { grid-template-columns: 1fr 1fr; } }

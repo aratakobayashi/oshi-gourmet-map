@@ -174,6 +174,26 @@ def build_venue_dates():
     return out
 
 
+def build_venue_neighbors():
+    """会場ごとに、近くのほかの会場（ホテルのページがあるもの・30km以内・近い順に4つ）。ホテルのページの「近くの会場のホテル」に使う"""
+    venues = json.load(open(os.path.join(ROOT, '_data', 'venues.json'), encoding='utf-8'))
+    has = {k for k in venues if os.path.exists(os.path.join(ROOT, '_guides', f'{k}-hotels.html'))}
+    out = {}
+    for k, v in venues.items():
+        near = []
+        for k2 in has:
+            if k2 == k:
+                continue
+            v2 = venues[k2]
+            d = km((v['lat'], v['lng']), (v2['lat'], v2['lng']))
+            if d <= 30:
+                near.append((round(d, 1), k2))
+        near.sort()
+        if near:
+            out[k] = [[k2, d] for d, k2 in near[:4]]
+    return out
+
+
 def build_article_rel(shops, venues, venue_nearby, by_id):
     """記事（_posts）とガイド（_guides）ごとに、関連する記事・ガイドを並べる。
     キーは 'p:<記事のslug>' / 'g:<ガイドのslug>'。値は {'posts': [...], 'guides': [...]}（各要素は表示用のカード）"""
@@ -474,6 +494,7 @@ def main():
     dump('article_rel.json', article_rel)
     dump('group_lives.json', build_group_lives())
     dump('venue_dates.json', build_venue_dates())
+    dump('venue_neighbors.json', build_venue_neighbors())
 
     # --- 店舗ページの「関連」用の対応表（ページごとに全記事・全一覧を検索しないで済むように。1万ページでの生成時間対策） ---
     list_ix = {}
