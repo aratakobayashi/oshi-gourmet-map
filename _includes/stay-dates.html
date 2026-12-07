@@ -1,0 +1,29 @@
+{%- comment -%}
+  公演の日に空室がある、会場の近くの宿を楽天トラベルで探すボタン（_data/venue_dates.json。build_site_data.py が作る）。
+  引数: key（会場キー）・group（あれば、そのグループの公演の日だけ。無ければ全部）
+  楽天だけの箱（楽天ウェブサービスの宿の一覧と並べるため、楽天以外のリンクは置かない）。料金・空室の数は載せない
+{%- endcomment -%}
+{%- assign _sd = site.data.venue_dates[include.key] -%}
+{%- if _sd %}
+{%- assign _sd_today = site.time | date: "%Y-%m-%d" -%}
+{%- assign _sd_g = include.group | default: '' -%}
+{%- assign _sd_has = false -%}
+{%- if _sd_g != '' %}{% for _x in _sd.d %}{% if _x.d >= _sd_today and _x.g contains _sd_g %}{% assign _sd_has = true %}{% break %}{% endif %}{% endfor %}{% endif -%}
+{%- capture _sd_btns -%}
+{%- assign _sd_i = 0 -%}
+{%- for _x in _sd.d -%}
+{%- if _x.d >= _sd_today and _sd_i < 6 -%}{%- if _sd_has == false or _x.g contains _sd_g -%}
+{%- assign _sd_i = _sd_i | plus: 1 -%}
+{%- capture _sd_lab -%}{{ _x.l }}泊の空室を見る{% unless _sd_has %}<small>{% for _gg in _x.g limit: 2 %}{% unless forloop.first %}・{% endunless %}{{ site.data.groups[_gg] | default: _gg }}{% endfor %}{% if _x.g.size > 2 %} ほか{% endif %}の公演</small>{% endunless %}{%- endcapture -%}
+{% include affiliate-link.html url=_x.u label=_sd_lab class="btn sdates__btn" service="rakuten" %}
+{%- endif -%}{%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- if _sd_i > 0 %}
+<div class="sdates">
+  <p class="sdates__h"><span aria-hidden="true">🗓</span> 公演の日に空いている宿を探す<small class="stay-in__pr">PR</small></p>
+  <p class="sdates__t">会場の近くの宿{{ _sd.n }}軒のうち、その日に空室がある宿だけを楽天トラベルで表示します（1部屋1人で検索。人数は楽天トラベルで変えられます）。</p>
+  <div class="sdates__btns">{{ _sd_btns }}</div>
+</div>
+{%- endif %}
+{%- endif -%}

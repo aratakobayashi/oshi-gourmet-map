@@ -203,6 +203,7 @@ def build(key, venues, hotels, vnear):
     b.append(f'<div class="vhotels vhotels--top5">\n  <h2 class="vhotels__h" id="near">{esc(vname)}からいちばん近い宿{len(top5)}軒<span>会場からの直線距離</span><small class="stay-in__pr">PR</small></h2>\n  <ul>')
     b += [row(h) for h in top5]
     b.append('  </ul>\n</div>')
+    b.append(f'{{% include stay-dates.html key="{key}" %}}')
     if also:
         b.append(f'<p class="note">{esc(vname)}は「{esc(also)}」とも呼ばれます。</p>')
     if len(sections) > 1 or hubs:
