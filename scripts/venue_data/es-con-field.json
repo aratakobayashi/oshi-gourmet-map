@@ -1,0 +1,43 @@
+{
+  "slug": "es-con-field",
+  "name": "エスコンフィールドHOKKAIDO",
+  "short": "エスコンフィールド",
+  "type": "dome",
+  "center": [42.99014, 141.54981],
+  "size_m": 150,
+  "stations": [
+    {"name": "JR 北広島駅", "exit": "西口にシャトルバス乗り場", "lat": 42.97881, "lng": 141.56324}
+  ],
+  "access_note": ["北広島駅から徒歩・シャトルバス・タクシー", "シャトルバスは西口の専用乗り場から約5分"],
+  "seats": {
+    "note": "コンサートの席の配置は主催者の案内で",
+    "tiers": [
+      {"label": "3F STAR LEVEL", "desc": "施設マップの3階"},
+      {"label": "2F MAIN LEVEL", "desc": "360度回遊型コンコースの階"},
+      {"label": "1F FIELD LEVEL", "desc": "掘り込み式フィールドの階"},
+      {"label": "フィールド", "desc": "天然芝。使い方は公演ごと"}
+    ]
+  },
+  "rules": {
+    "note": "球場の持ち込み禁止物（公式）",
+    "source": "エスコンフィールドHOKKAIDO「物品の持ち込みについて」",
+    "items": [
+      {"icon": "bottle_can", "label": "ビン・缶"},
+      {"icon": "bottle", "label": "ペットボトル"},
+      {"icon": "food", "label": "飲食物全般"},
+      {"icon": "danger", "label": "花火・爆竹を含む<br>危険物"},
+      {"icon": "luggage", "label": "通行・観戦の妨げに<br>なる大型荷物"}
+    ]
+  },
+  "prepare": {
+    "source": "HOKKAIDO BALLPARK F VILLAGE公式サイトの案内より",
+    "items": [
+      {"icon": "card", "title": "球場内は原則キャッシュレス", "lines": ["食べ物・グッズなど球場内の", "支払いに原則現金は使えない"]},
+      {"icon": "locker", "title": "ロッカーもキャッシュレス", "lines": ["球場の中と外にある", "特大型・大型・中型の3サイズ"]},
+      {"icon": "luggage", "title": "クロークは終了", "lines": ["2025年12月末で終わった", "球場内外のロッカーを使う"]},
+      {"icon": "bus", "title": "駅からはシャトルバスも", "lines": ["北広島駅西口から約5分", "時刻表は日によって違う"]}
+    ]
+  },
+  "thumb": {"chips": ["北広島駅とシャトルバス", "1F〜3Fのつくり", "持ち込みNG", "原則キャッシュレス"], "sky": "blue"},
+  "illust": {"forest": true}
+}

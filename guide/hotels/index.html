@@ -1,0 +1,28 @@
+---
+layout: default
+title: ライブ会場の近くのホテル一覧｜全国の会場の周辺の宿を地方ごとに（距離・最寄り駅つき）
+description: ドーム・アリーナ・ホール・Zeppなど全国のライブ会場ごとに、会場から近い宿を距離と最寄り駅つきでまとめたページの一覧です。公演の日に空いている宿を探すボタンもあります（楽天トラベルの情報）。
+permalink: /guide/hotels/
+---
+{%- assign _n = 0 -%}{%- for _r in site.data.venue_regions %}{% for _k in _r.venues %}{% if site.data.venue_hotels[_k].all %}{% assign _n = _n | plus: 1 %}{% endif %}{% endfor %}{% endfor -%}
+{%- assign _today = site.time | date: "%Y-%m-%d" -%}
+<div class="wrap">
+  <ol class="crumbs" aria-label="パンくずリスト"><li><a href="{{ '/' | relative_url }}">ホーム</a></li><li><a href="{{ '/guide/' | relative_url }}">推し活ガイド</a></li><li aria-current="page">会場の近くのホテル</li></ol>
+  <h1 class="page-title">ライブ会場の近くのホテル一覧（全国{{ _n }}会場）</h1>
+  <p class="page-lead">ライブの日に、会場から近い宿を探す人へ。会場ごとに、楽天トラベルに載っている宿を会場から近い順に、最寄り駅と宿が案内しているアクセスと一緒にまとめています。距離は会場からの直線距離です。料金・空室は日によって変わるので、楽天トラベルで確かめてください。</p>
+  {%- for _r in site.data.venue_regions %}
+  {%- assign _has = false %}{% for _k in _r.venues %}{% if site.data.venue_hotels[_k].all %}{% assign _has = true %}{% endif %}{% endfor %}
+  {%- if _has %}
+  <section class="section" id="{{ _r.key }}">
+    <h2>{{ _r.label }}</h2>
+    <ul class="hnear__list">
+    {%- for _k in _r.venues %}{% assign _hh = site.data.venue_hotels[_k] %}{% if _hh.all %}{% assign _v = site.data.venues[_k] %}
+      {%- assign _nd = nil %}{% for _d in site.data.venue_dates[_k].d %}{% if _d.d >= _today %}{% assign _nd = _d %}{% break %}{% endif %}{% endfor %}
+      <li><a href="{{ '/guide/' | append: _k | append: '/hotels/' | relative_url }}"><b>{{ _v.name }} 近くのホテル・周辺の宿{{ _hh.all.size }}軒</b><small>{% if _hh.all[0] %}いちばん近い宿まで約{% if _hh.all[0].m >= 1000 %}{{ _hh.all[0].m | divided_by: 100 | times: 0.1 | round: 1 }}km{% else %}{{ _hh.all[0].m }}m{% endif %}{% endif %}{% if _nd %}・次の公演 {{ _nd.l }}{% endif %}</small></a></li>
+    {%- endif %}{% endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- endfor %}
+  <p class="note">宿の情報は楽天トラベル（楽天ウェブサービス）のものです。<a href="https://developers.rakuten.com/" target="_blank">Supported by Rakuten Developers</a></p>
+</div>

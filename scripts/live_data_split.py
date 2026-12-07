@@ -17,6 +17,15 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 ALIAS = {
+    'zepp-shinjuku': ["Zepp Shinjuku", "Zepp Shinjuku (TOKYO)", "Zepp Shinjuku TOKYO", "zepp shinjuku", "Zepp新宿", "ゼップ新宿", "ゼップシンジュク", "Zepp 新宿"],
+    'zepp-namba': ["Zepp Namba(OSAKA)", "Zepp Namba (OSAKA)", "Zepp Namba", "Zeppなんば", "Zeppなんば大阪", "ゼップなんば", "ゼップ難波", "Zepp難波"],
+    'toyosu-pit': ["豊洲PIT", "豊洲ピット", "Toyosu PIT", "TOYOSU PIT", "とよすピット"],
+    'kt-zepp-yokohama': ["KT Zepp Yokohama", "KT ZEPP YOKOHAMA", "Zepp Yokohama", "KT Zepp横浜", "Zepp横浜", "KTゼップ横浜", "ゼップ横浜", "ケーティーゼップ横浜", "KTゼップヨコハマ"],
+    'okinawa-arena': ["沖縄アリーナ", "沖縄サントリーアリーナ", "OKINAWA ARENA", "OKINAWA SUNTORY ARENA", "サントリーアリーナ"],
+    'zepp-sapporo': ["Zepp Sapporo", "zepp sapporo", "Zepp札幌", "ゼップ札幌", "ゼップサッポロ", "zepp 札幌"],
+    'zepp-nagoya': ["Zepp Nagoya", "zepp nagoya", "Zepp名古屋", "ゼップ名古屋", "ゼップナゴヤ", "ZEPP NAGOYA"],
+    'zepp-fukuoka': ["Zepp Fukuoka", "Zepp福岡", "ゼップ福岡", "ゼップフクオカ", "Zeppフクオカ"],
+    'tokyo-international-forum': ["東京国際フォーラム", "国際フォーラム", "フォーラム", "東京国際フォーラムホールA", "国際フォーラムホールA", "国際フォーラムA", "フォーラムA", "Tokyo International Forum"],
     'pacifico-yokohama': ["パシフィコ横浜", "パシフィコ", "国立大ホール", "パシフィコ横浜国立大ホール", "国立横浜国際会議場"],
     'zepp-osaka-bayside': ["Zepp Osaka Bayside", "Zepp OsakaBayside", "Zepp大阪ベイサイド", "ゼップ大阪ベイサイド", "Zeppベイサイド"],
     'zepp-haneda': ["Zepp Haneda", "Zepp Haneda TOKYO", "zepp haneda", "Zepp羽田", "ゼップ羽田", "ゼップハネダ", "Zepp Haneda (TOKYO)"],

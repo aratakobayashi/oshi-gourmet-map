@@ -8,13 +8,14 @@ layout: default
 {%- if page.faq %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for item in page.faq %}{"@type":"Question","name":{{ item.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
 {%- endif %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"推し活ガイド","item":"{{ site.url }}/guide/"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
+{%- if page.guide_category == 'hotels' %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"会場の近くのホテル","item":"{{ site.url }}/guide/hotels/"},{"@type":"ListItem","position":3,"name":{{ venue.name | append: " 近くのホテル" | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
+{%- else %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"推し活ガイド","item":"{{ site.url }}/guide/"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>{% endif %}
 
 <div class="wrap art">
   <ol class="crumbs" aria-label="パンくずリスト">
     <li><a href="{{ '/' | relative_url }}">ホーム</a></li>
     <li><a href="{{ '/guide/' | relative_url }}">推し活ガイド</a></li>
-    {%- if page.guide_category == 'hotels' %}<li><a href="{{ '/guide/' | append: _vk | append: '/' | relative_url }}">{{ venue.name }}</a></li>
+    {%- if page.guide_category == 'hotels' %}<li><a href="{{ '/guide/hotels/' | relative_url }}">会場の近くのホテル</a></li><li><a href="{{ '/guide/' | append: _vk | append: '/' | relative_url }}">{{ venue.name }}</a></li>
     <li aria-current="page">近くのホテル</li>
     {%- else %}
     {%- if cat %}<li><a href="{{ '/guide/' | relative_url }}#{{ cat.key }}">{{ cat.label }}</a></li>{% endif %}
@@ -47,6 +48,7 @@ layout: default
       {%- endif %}
       {% include toc.html html=content %}
       <div class="prose">{{ content }}</div>
+      {%- if page.guide_category == 'hotels' %}{% include hotels-near.html key=_vk name=venue.name %}{% endif %}
     </article>
 
     <div class="artg__b">

@@ -1,0 +1,12 @@
+{%- comment -%} ホテルのページの下に、近くのほかの会場のホテルのページ（_data/venue_neighbors.json。build_site_data.py が作る） {%- endcomment -%}
+{%- assign _hn = site.data.venue_neighbors[include.key] -%}
+{%- if _hn and _hn.size > 0 %}
+<section class="section hnear" id="near-venues">
+  <h2>近くの会場のホテルも見る</h2>
+  <ul class="hnear__list">
+  {%- for _x in _hn %}{% assign _hv = site.data.venues[_x[0]] %}{% assign _hh = site.data.venue_hotels[_x[0]] %}
+    <li><a href="{{ '/guide/' | append: _x[0] | append: '/hotels/' | relative_url }}"><b>{{ _hv.name }} 近くのホテル</b><small>{{ include.name }}から約{{ _x[1] }}km{% if _hh.all %}・宿{{ _hh.all.size }}軒{% endif %}</small></a></li>
+  {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
