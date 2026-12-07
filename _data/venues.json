@@ -68,6 +68,13 @@
   "address": "兵庫県神戸市中央区港島中町6-12-2",
   "zip": "650-0046"
  },
+ "kt-zepp-yokohama": {
+  "name": "KT Zepp Yokohama",
+  "lat": 35.4597,
+  "lng": 139.62596,
+  "address": "神奈川県横浜市西区みなとみらい4-3-6",
+  "zip": "220-0012"
+ },
  "kyocera-dome-osaka": {
   "name": "京セラドーム大阪",
   "lat": 34.669445,
@@ -128,6 +135,13 @@
   "lng": 139.606382,
   "address": "神奈川県横浜市港北区小机町3300",
   "zip": "222-0036"
+ },
+ "okinawa-arena": {
+  "name": "沖縄サントリーアリーナ",
+  "lat": 26.332951,
+  "lng": 127.783233,
+  "address": "沖縄県沖縄市山内1丁目16-1",
+  "zip": "904-0034"
  },
  "osaka-jo-hall": {
   "name": "大阪城ホール",
@@ -205,6 +219,20 @@
   "address": "東京都江東区有明2-1-6",
   "zip": "135-0063"
  },
+ "tokyo-international-forum": {
+  "name": "東京国際フォーラム ホールA",
+  "lat": 35.67679,
+  "lng": 139.76354,
+  "address": "東京都千代田区丸の内3-5-1",
+  "zip": "100-0005"
+ },
+ "toyosu-pit": {
+  "name": "豊洲PIT",
+  "lat": 35.64968,
+  "lng": 139.78831,
+  "address": "東京都江東区豊洲6丁目1-23",
+  "zip": "135-0061"
+ },
  "toyota-arena-tokyo": {
   "name": "TOYOTA ARENA TOKYO",
   "lat": 35.626398,
@@ -247,6 +275,13 @@
   "address": "東京都江東区青海1-1-10 ダイバーシティ東京プラザ",
   "zip": "135-0064"
  },
+ "zepp-fukuoka": {
+  "name": "Zepp Fukuoka",
+  "lat": 33.59339,
+  "lng": 130.3632,
+  "address": "福岡県福岡市中央区地行浜2-2-1",
+  "zip": "810-8639"
+ },
  "zepp-haneda": {
   "name": "Zepp Haneda(TOKYO)",
   "lat": 35.54733,
@@ -254,11 +289,39 @@
   "address": "東京都大田区羽田空港1-1-4 HANEDA INNOVATION CITY ZONE H",
   "zip": "144-0041"
  },
+ "zepp-nagoya": {
+  "name": "Zepp Nagoya",
+  "lat": 35.16336,
+  "lng": 136.88471,
+  "address": "愛知県名古屋市中村区平池町4-60-7",
+  "zip": "453-0872"
+ },
+ "zepp-namba": {
+  "name": "Zepp Namba(OSAKA)",
+  "lat": 34.6574,
+  "lng": 135.50127,
+  "address": "大阪府大阪市浪速区敷津東2-1-39",
+  "zip": "556-0012"
+ },
  "zepp-osaka-bayside": {
   "name": "Zepp Osaka Bayside",
   "lat": 34.66203,
   "lng": 135.43486,
   "address": "大阪府大阪市此花区桜島1-1-61",
   "zip": "554-0031"
+ },
+ "zepp-sapporo": {
+  "name": "Zepp Sapporo",
+  "lat": 43.04935,
+  "lng": 141.35316,
+  "address": "北海道札幌市中央区南9条西4-4",
+  "zip": "064-0809"
+ },
+ "zepp-shinjuku": {
+  "name": "Zepp Shinjuku(TOKYO)",
+  "lat": 35.695967,
+  "lng": 139.700551,
+  "address": "東京都新宿区歌舞伎町一丁目29番1号 東急歌舞伎町タワーB1F - B4F",
+  "zip": "160-0021"
  }
 }
