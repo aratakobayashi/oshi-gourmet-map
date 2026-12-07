@@ -17,6 +17,17 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 ALIAS = {
+    'matsuyama-shimin-kaikan': ["松山市民会館 大ホール", "松山市民会館大ホール", "松山市民会館", "市民会館 松山", "まつやま市民会館"],
+    'kurashiki-shimin-kaikan': ["倉敷 市民会館", "倉敷市民会館 ホール"],
+    'morioka-takaya-arena': ["盛岡市総合アリーナ", "盛岡タカヤアリーナ（盛岡市総合アリーナ）", "タカヤアリーナ", "盛岡総合アリーナ"],
+    'kitakyushu-messe': ["西日本総合展示場新館", "北九州メッセ（旧西日本総合展示場新館）", "北九州国際展示場", "西日本総合展示場 新館", "北九州メッセ ABC展示場"],
+    'niigata-kenmin-kaikan': ["新潟県民会館", "県民会館 大ホール", "新潟県民会館大ホール", "新潟 県民会館"],
+    'tachikawa-stage-garden': ["TACHIKAWA STAGE GARDEN", "TSG", "立川ステージ", "ステージガーデン立川", "グリーンスプリングス ホール"],
+    'okayama-zip-arena': ["ジップアリーナ岡山", "ジップアリーナ", "シゲトーアリーナ", "シゲトーアリーナ 岡山", "岡山県総合グラウンド体育館", "総合グラウンド体育館", "桃太郎アリーナ"],
+    'kumamoto-jo-hall': ["熊本城ホール メインホール", "熊本城ホールメインホール", "Kumamoto-Jo Hall", "くまもとじょうホール"],
+    'rohm-theatre-kyoto': ["ロームシアター京都", "ロームシアター", "ロームシアター京都メインホール", "ROHM Theatre Kyoto", "京都会館"],
+    'kanamoto-hall': ["カナモトホール（札幌市民ホール）", "札幌市民ホール", "カナモト ホール", "kanamoto hall", "札幌カナモトホール"],
+    'grandcube-osaka': ["グランキューブ大阪 メインホール", "大阪国際会議場", "大阪府立国際会議場", "大阪国際会議場 メインホール", "グランキューブ", "Grand Cube Osaka", "GCO"],
     'yokohama-buntai': ["横浜BUNTAI", "横浜ブンタイ", "横浜文体", "BUNTAI", "横浜文化体育館"],
     'orix-theater': ["オリックス劇場", "ORIX THEATER", "オリックスシアター", "オリ劇", "旧大阪厚生年金会館", "大阪厚生年金会館", "大阪厚生年金会館大ホール"],
     'omiya-sonic-city': ["ソニックシティ", "大宮ソニックシティ", "ソニックシティホール", "ソニックシティ 大ホール", "大宮ソニック", "大宮ソニックシティホール"],

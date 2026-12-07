@@ -1,0 +1,28 @@
+{
+ "slug": "milk-makomanai-ice-arena-2027-04",
+ "group": "milk",
+ "tour": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+ "official_url": "https://sd-milk.com/pages/shakarikirevolutiondx",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "M!LK公式（ARENA TOUR 2027 特設ページ：日程・開場開演）",
+   "url": "https://sd-milk.com/pages/shakarikirevolutiondx"
+  },
+  {
+   "label": "THE FIRST TIMES（アリーナツアー2027の発表）",
+   "url": "https://www.thefirsttimes.jp/news/0000925410/"
+  }
+ ],
+ "venue_key": "makomanai-ice-arena",
+ "venue_official": "真駒内セキスイハイムアイスアリーナ",
+ "pref": "北海道",
+ "dates": [
+  "2027-04-10",
+  "2027-04-11"
+ ],
+ "times": {
+  "2027-04-10": "開場16:30／開演17:30",
+  "2027-04-11": "1回目 開場11:00／開演12:00、2回目 開場16:00／開演17:00"
+ }
+}

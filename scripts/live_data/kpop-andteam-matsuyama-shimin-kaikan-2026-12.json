@@ -1,0 +1,21 @@
+{
+ "slug": "kpop-andteam-matsuyama-shimin-kaikan-2026-12",
+ "group": "kpop_andteam",
+ "tour": "&TEAM CONCERT TOUR 'Mark on You'",
+ "official_url": "https://mdpr.jp/music/detail/4840334",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "モデルプレス（ツアー発表・全日程と会場）",
+   "url": "https://mdpr.jp/music/detail/4840334"
+  }
+ ],
+ "venue_key": "matsuyama-shimin-kaikan",
+ "venue_official": "松山市民会館 大ホール",
+ "pref": "愛媛県",
+ "dates": [
+  "2026-12-19",
+  "2026-12-20"
+ ],
+ "note": "アリーナ6会場は既存の live_data にあり。ここはホール公演と福岡サンパレス。時刻は未取得（hybejapan-concert.com の公演ページで確認できる）"
+}

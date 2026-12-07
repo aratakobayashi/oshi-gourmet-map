@@ -1,0 +1,20 @@
+{
+ "slug": "kpop-straykids-yanmar-nagai-2027-05",
+ "group": "kpop_straykids",
+ "tour": "Stray Kids World Tour <RUN IT JAPAN>",
+ "official_url": "https://www.straykidsjapan.com/runitjapan/",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "THE FIRST TIMES（ワールドツアー追加公演の発表 2026-11-10）",
+   "url": "https://www.thefirsttimes.jp/news/0000916342/"
+  }
+ ],
+ "venue_key": "yanmar-nagai",
+ "venue_official": "ヤンマースタジアム長居",
+ "pref": "大阪府",
+ "dates": [
+  "2027-05-04",
+  "2027-05-05"
+ ]
+}

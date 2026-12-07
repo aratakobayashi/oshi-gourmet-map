@@ -1,0 +1,21 @@
+{
+ "slug": "kpop-andteam-niigata-kenmin-kaikan-2027-01",
+ "group": "kpop_andteam",
+ "tour": "&TEAM CONCERT TOUR 'Mark on You'",
+ "official_url": "https://mdpr.jp/music/detail/4840334",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "モデルプレス（ツアー発表・全日程と会場）",
+   "url": "https://mdpr.jp/music/detail/4840334"
+  }
+ ],
+ "venue_key": "niigata-kenmin-kaikan",
+ "venue_official": "新潟県民会館 大ホール",
+ "pref": "新潟県",
+ "dates": [
+  "2027-01-15",
+  "2027-01-16"
+ ],
+ "note": "アリーナ6会場は既存の live_data にあり。ここはホール公演と福岡サンパレス。時刻は未取得（hybejapan-concert.com の公演ページで確認できる）"
+}

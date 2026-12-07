@@ -1,0 +1,28 @@
+{
+ "slug": "milk-morioka-takaya-arena-2027-06",
+ "group": "milk",
+ "tour": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+ "official_url": "https://sd-milk.com/pages/shakarikirevolutiondx",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "M!LK公式（ARENA TOUR 2027 特設ページ：日程・開場開演）",
+   "url": "https://sd-milk.com/pages/shakarikirevolutiondx"
+  },
+  {
+   "label": "THE FIRST TIMES（アリーナツアー2027の発表）",
+   "url": "https://www.thefirsttimes.jp/news/0000925410/"
+  }
+ ],
+ "venue_key": "morioka-takaya-arena",
+ "venue_official": "盛岡タカヤアリーナ",
+ "pref": "岩手県",
+ "dates": [
+  "2027-06-12",
+  "2027-06-13"
+ ],
+ "times": {
+  "2027-06-12": "開場16:30／開演17:30",
+  "2027-06-13": "1回目 開場11:30／開演12:30、2回目 開場16:30／開演17:30"
+ }
+}

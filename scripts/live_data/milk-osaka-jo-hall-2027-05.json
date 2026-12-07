@@ -1,0 +1,26 @@
+{
+ "slug": "milk-osaka-jo-hall-2027-05",
+ "group": "milk",
+ "tour": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+ "official_url": "https://sd-milk.com/pages/shakarikirevolutiondx",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "M!LK公式（ARENA TOUR 2027 特設ページ：日程・開場開演）",
+   "url": "https://sd-milk.com/pages/shakarikirevolutiondx"
+  },
+  {
+   "label": "THE FIRST TIMES（アリーナツアー2027の発表）",
+   "url": "https://www.thefirsttimes.jp/news/0000925410/"
+  }
+ ],
+ "venue_key": "osaka-jo-hall",
+ "venue_official": "大阪城ホール",
+ "pref": "大阪府",
+ "dates": [
+  "2027-05-19"
+ ],
+ "times": {
+  "2027-05-19": "開場17:00／開演18:00"
+ }
+}

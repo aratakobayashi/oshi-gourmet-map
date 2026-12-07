@@ -1,0 +1,21 @@
+{
+ "slug": "kpop-andteam-grandcube-osaka-2027-01",
+ "group": "kpop_andteam",
+ "tour": "&TEAM CONCERT TOUR 'Mark on You'",
+ "official_url": "https://mdpr.jp/music/detail/4840334",
+ "checked_at": "2026-12-07",
+ "sources": [
+  {
+   "label": "モデルプレス（ツアー発表・全日程と会場）",
+   "url": "https://mdpr.jp/music/detail/4840334"
+  }
+ ],
+ "venue_key": "grandcube-osaka",
+ "venue_official": "グランキューブ大阪",
+ "pref": "大阪府",
+ "dates": [
+  "2027-01-19",
+  "2027-01-20"
+ ],
+ "note": "アリーナ6会場は既存の live_data にあり。ここはホール公演と福岡サンパレス。時刻は未取得（hybejapan-concert.com の公演ページで確認できる）"
+}
