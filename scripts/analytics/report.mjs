@@ -112,6 +112,13 @@ try {
   save('ga4-affiliate-domain.json', affDomain)
   const affDomainPage = await run({ dateRanges: [cur], dimensions: [{ name: 'linkDomain' }, { name: 'pagePath' }], metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }], dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { value: 'affiliate_click' } } }, orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }], limit: 500 })
   save('ga4-affiliate-domain-page.json', affDomainPage)
+  // 楽天トラベルへのクリックを1回ずつ（日時・ページ・リンクの文字＝宿の名前）。楽天の管理画面の予約日時と突き合わせて、どの会場の宿かの見当をつける
+  try {
+    const rakutenClicks = await run({ dateRanges: [{ startDate: '35daysAgo', endDate: 'today' }], dimensions: [{ name: 'dateHourMinute' }, { name: 'pagePath' }, { name: 'linkText' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { andGroup: { expressions: [{ filter: { fieldName: 'eventName', stringFilter: { value: 'affiliate_click' } } }, { filter: { fieldName: 'linkDomain', stringFilter: { matchType: 'CONTAINS', value: 'rakuten' } } }] } }, orderBys: [{ dimension: { dimensionName: 'dateHourMinute' } }], limit: 5000 })
+    save('ga4-rakuten-clicks.json', rakutenClicks)
+  } catch (e) {
+    problems.push('楽天へのクリックの日時の一覧は取れませんでした')
+  }
   // ホテルのページ（/guide/<会場>/hotels/）に、どこから来たか
   const hotelLanding = await run({ dateRanges: [cur], dimensions: [{ name: 'landingPage' }, { name: 'sessionSourceMedium' }], metrics: [{ name: 'sessions' }], dimensionFilter: { filter: { fieldName: 'landingPage', stringFilter: { matchType: 'CONTAINS', value: '/hotels/' } } }, orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 200 })
   save('ga4-hotels-landing.json', hotelLanding)
