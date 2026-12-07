@@ -17,6 +17,11 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 ALIAS = {
+    'yokohama-buntai': ["横浜BUNTAI", "横浜ブンタイ", "横浜文体", "BUNTAI", "横浜文化体育館"],
+    'orix-theater': ["オリックス劇場", "ORIX THEATER", "オリックスシアター", "オリ劇", "旧大阪厚生年金会館", "大阪厚生年金会館", "大阪厚生年金会館大ホール"],
+    'omiya-sonic-city': ["ソニックシティ", "大宮ソニックシティ", "ソニックシティホール", "ソニックシティ 大ホール", "大宮ソニック", "大宮ソニックシティホール"],
+    'national-stadium': ["国立競技場", "MUFGスタジアム", "MUFG STADIUM", "MUFG国立", "国立", "新国立競技場", "JAPAN NATIONAL STADIUM", "ジャパンナショナルスタジアム"],
+    'fukuoka-sunpalace': ["福岡サンパレス", "サンパレス", "福岡サンパレスホール", "福岡サンパレス コンサートホール", "福岡サンパレス ホテル&ホール"],
     'zozo-marine': ["ZOZOマリン", "ゾゾマリン", "ゾゾマリンスタジアム", "千葉マリンスタジアム", "QVCマリンフィールド", "マリンスタジアム", "千葉マリン"],
     'yanmar-nagai': ["ヤンマースタジアム長居", "ヤンマースタジアム", "長居スタジアム", "長居陸上競技場", "大阪長居スタジアム", "YANMAR STADIUM NAGAI", "ヤンマー長居"],
     'makomanai-ice-arena': ["真駒内アイスアリーナ", "真駒内セキスイハイム アイスアリーナ", "真駒内屋内競技場", "北海道立真駒内公園屋内競技場", "セキスイハイムアイスアリーナ", "真駒内アリーナ"],
