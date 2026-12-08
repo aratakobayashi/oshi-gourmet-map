@@ -1,0 +1,510 @@
+{
+ "slug": "travisjapan-first-live",
+ "group": "travisjapan",
+ "name": "Travis Japan",
+ "kana": "トラビス・ジャパン",
+ "aka": "トラジャ",
+ "color": "#0ea5e9",
+ "checked_at": "2026-12-08",
+ "title": "Travis Japan（トラジャ）ライブ初参戦ガイド｜メンバーカラー・定番曲・予習のライブ映像・アリーナツアー2027「Jewelry Basket」",
+ "description": "Travis Japan（トラジャ）のライブにはじめて行く人のために、大手報道と公式YouTubeで確かめたことをまとめました。『Travis Japan Concert Tour 2027 Jewelry Basket』（横浜アリーナ 2027年1月4日〜エコパアリーナ 5月23日・8会場）の開演時刻、メンバーとメンバーカラー、大手報道のセットリストから定番曲、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
+ "shows": [
+  {
+   "label": "横浜アリーナ",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "yokohama-arena",
+   "dates": [
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "1月6日も開演18:00。1月5日・7日は2回公演（開演13:00・18:00）"
+  },
+  {
+   "label": "セキスイハイムスーパーアリーナ",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "sekisui-heim-super-arena",
+   "dates": [
+    "2027-01-16",
+    "2027-01-17"
+   ],
+   "open": "",
+   "start": "13:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "1月16日は2回公演（開演13:00・18:00）、17日は開演14:00"
+  },
+  {
+   "label": "マリンメッセ福岡A館",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "marine-messe-fukuoka",
+   "dates": [
+    "2027-02-13",
+    "2027-02-14"
+   ],
+   "open": "",
+   "start": "13:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "2月13日は2回公演（開演13:00・18:00）、14日は開演14:00"
+  },
+  {
+   "label": "Aichi Sky Expo",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "aichi-sky-expo",
+   "dates": [
+    "2027-02-20",
+    "2027-02-21"
+   ],
+   "open": "",
+   "start": "13:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "会場はAichi Sky Expo（愛知県国際展示場）Aホール。2月20日は2回公演（開演13:00・18:00）、21日は開演14:00"
+  },
+  {
+   "label": "LaLa arena TOKYO-BAY",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "lala-arena-tokyo-bay",
+   "dates": [
+    "2027-03-26",
+    "2027-03-27",
+    "2027-03-28"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "3月26日は開演18:00。27日・28日は2回公演（開演13:00・18:00）"
+  },
+  {
+   "label": "真駒内セキスイハイムアイスアリーナ",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "makomanai-ice-arena",
+   "dates": [
+    "2027-04-03",
+    "2027-04-04"
+   ],
+   "open": "",
+   "start": "13:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "4月3日は2回公演（開演13:00・18:00）、4日は開演13:30"
+  },
+  {
+   "label": "大阪城ホール",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "osaka-jo-hall",
+   "dates": [
+    "2027-05-01",
+    "2027-05-02"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "5月1日は開演18:00。2日は2回公演（開演12:30・17:30）"
+  },
+  {
+   "label": "エコパアリーナ",
+   "title": "Travis Japan Concert Tour 2027 Jewelry Basket",
+   "venue_key": "shizuoka-ecopa-arena",
+   "dates": [
+    "2027-05-22",
+    "2027-05-23"
+   ],
+   "open": "",
+   "start": "13:00",
+   "src": "https://barks.jp/news/1105186/",
+   "src_label": "BARKSの報道",
+   "time_note": "両日とも2回公演（開演13:00・18:00）"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'travisjapan-jewelry-basket-2027' %}{{ p.url }}{% endif %}{% endfor %}\">トラジャ コンサートツアー2027「Jewelry Basket」まとめ（日程・時刻・セトリ）</a>",
+ "intro": "Travis Japan（トラジャ）のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、定番曲と予習のライブ映像、帰りの宿までを、<strong>大手報道と公式YouTubeで確かめたこと</strong>だけでまとめました",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>STARTO ENTERTAINMENTの公式の案内</strong>で確かめてください（このサイトでは公式サイトの中身を読んでいないため、大手報道で確かめられたことだけを載せています）。",
+ "three": [
+  [
+   "開演の時刻を確かめる",
+   "横浜アリーナは1月4日・6日が開演18:00、5日・7日は2回公演（13:00・18:00）。2回公演の日が多いので、自分の回を確かめる（BARKSの報道）。開場の時刻は公式の案内で"
+  ],
+  [
+   "推しのメンバーカラーを決める",
+   "宮近海斗は赤・中村海人は緑・七五三掛龍也はピンク・川島如恵留は白・吉澤閑也は黄・松田元太は青・松倉海斗はオレンジ（THE FIRST TIMES・モデルプレス）"
+  ],
+  [
+   "ライブ映像で予習",
+   "公式YouTubeに、前回のツアー『’s travelers』と前々回の『VIIsual』のライブ映像。新しいアルバム『Jewelry Basket』のMVも"
+  ]
+ ],
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "チケットの受け取り方・本人確認・持ち込みの決まりは公式の案内で"
+  ],
+  [
+   "{start}",
+   "開演",
+   "開場の時刻は公式の案内で確かめる。2回公演の日は、自分の回の時刻を確かめる"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。横浜アリーナの4日間は平日（1月4日〜7日）。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "身分証明書（本人確認があるかは公式の案内で）"
+  ],
+  [
+   "light",
+   "ペンライト（推しのメンバーカラー）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（各会場の会場ガイドに）"
+  ],
+  "ng_acts": [
+   "公演ごとの決まり（撮影・応援グッズなど）は、公式の案内で確かめる"
+  ],
+  "ok": [
+   "前回のツアー『’s travelers』では、アンコールに日替わりの曲で客席が撮影できる時間があったと報じられています（<a href=\"https://mdpr.jp/music/detail/4707705\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。公演ごとに案内が違うので、当日のアナウンスに従ってください",
+   "前回のツアーの初日は、本編の最後に「目一杯声出して歌いましょう！」と呼びかけて始まる曲があったと報じられています（<a href=\"https://realsound.jp/2026/02/post-2270804.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ],
+  "note": "このツアーの持ち込み・撮影・声出しの決まりは、大手報道では見つかりませんでした（2026年12月8日時点）。出典：<a href=\"https://mdpr.jp/music/detail/4707705\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://realsound.jp/2026/02/post-2270804.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "Travis Japanのメンバーカラーは、<strong>宮近海斗が赤・中村海人が緑・七五三掛龍也がピンク・川島如恵留が白・吉澤閑也が黄・松田元太が青・松倉海斗がオレンジ</strong>です（<a href=\"https://www.thefirsttimes.jp/column/0000578755/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://mdpr.jp/news/detail/4698597\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。メンバーカラーは、メンバーで話し合ってじゃんけんで決めたと松田元太が話しています（<a href=\"https://mdpr.jp/news/detail/4698597\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。前回のツアー『’s travelers』では、客席のペンライトの光が物語の鍵になる演出があったと報じられています（<a href=\"https://mdpr.jp/music/detail/4707705\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://realsound.jp/2026/02/post-2270804.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。このツアーのペンライトについての報道は、2026年12月8日時点では見つかりませんでした。",
+  "colors": [
+   [
+    "赤（宮近海斗）",
+    "#ef4444"
+   ],
+   [
+    "緑（中村海人）",
+    "#22c55e"
+   ],
+   [
+    "ピンク（七五三掛龍也）",
+    "#ec4899"
+   ],
+   [
+    "白（川島如恵留）",
+    "#f1f5f9"
+   ],
+   [
+    "黄（吉澤閑也）",
+    "#facc15"
+   ],
+   [
+    "青（松田元太）",
+    "#3b82f6"
+   ],
+   [
+    "オレンジ（松倉海斗）",
+    "#f97316"
+   ]
+  ],
+  "note": "色の見本はイメージです。メンバーカラーの出典：<a href=\"https://www.thefirsttimes.jp/column/0000578755/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://mdpr.jp/news/detail/4698597\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>。"
+ },
+ "members": {
+  "list": [
+   "宮近海斗",
+   "中村海人",
+   "七五三掛龍也",
+   "川島如恵留",
+   "吉澤閑也",
+   "松田元太",
+   "松倉海斗"
+  ],
+  "colors": {
+   "宮近海斗": "#ef4444",
+   "中村海人": "#22c55e",
+   "七五三掛龍也": "#ec4899",
+   "川島如恵留": "#94a3b8",
+   "吉澤閑也": "#eab308",
+   "松田元太": "#3b82f6",
+   "松倉海斗": "#f97316"
+  },
+  "note": "7人組で、リーダーは宮近海斗です。ファンの呼び名は「トラジャ担」。生年月日とメンバーカラーは<a href=\"https://www.thefirsttimes.jp/column/0000578755/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。新しいアルバム『Jewelry Basket』は吉澤閑也がプロデュースしました（<a href=\"https://barks.jp/news/1105186/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。",
+  "birth": {
+   "宮近海斗": "1997年9月22日",
+   "中村海人": "1997年4月15日",
+   "七五三掛龍也": "1995年6月23日",
+   "川島如恵留": "1994年11月22日",
+   "吉澤閑也": "1995年8月10日",
+   "松田元太": "1999年4月19日",
+   "松倉海斗": "1997年11月14日"
+  }
+ },
+ "call": {
+  "text": "Travis Japanのライブでは、開演前の映像の呼びかけに客席が「賛成！」と答えるのが恒例の掛け声だと報じられています（<a href=\"https://mdpr.jp/music/detail/4707705\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。前回のツアー『’s travelers』の初日では、本編が終わると「トラジャ」コールでアンコールを待ち、最後もファンと一緒に「賛成！」と円陣を組んで終わりました（同）。ステージの外周や花道をまわりながらのコールアンドレスポンスもあったと伝えられています（<a href=\"https://realsound.jp/2026/02/post-2270804.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。<strong>このサイトでは、コール表や歌詞は載せていません。</strong>このツアーの声出しの決まりは、公式の案内で確かめてください。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で、曲の流れや客席の雰囲気を見ておくのが確実です。",
+  "channel": "Travis Japan",
+  "videos": [
+   [
+    "uPXWMbG33UE",
+    "踊らなきゃ損",
+    "Concert Tour 2026 ’s travelers より"
+   ],
+   [
+    "ZX-ysL5JJR8",
+    "Maybe",
+    "Concert Tour 2026 ’s travelers より"
+   ],
+   [
+    "rQ5_cSaC5_s",
+    "陰ニモ日向ニモ",
+    "’s travelers 北海道公演のパフォーマンス映像"
+   ],
+   [
+    "lz12EIbB8t4",
+    "T.G.I. Friday Night",
+    "Concert Tour 2025 VIIsual より"
+   ],
+   [
+    "Y-AgBq-3k0E",
+    "Say I do",
+    "VIIsual 愛知公演のアンコールで初披露"
+   ],
+   [
+    "PtZcuKJ_UzE",
+    "POP STAR",
+    "新しいアルバム『Jewelry Basket』のMV"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のライブレポートに載ったセットリストで、直近の2つのアリーナツアー（2025年6月『VIIsual』ファイナル・2026年1月『’s travelers』初日）を比べました。<strong>両方で歌われたのは12曲</strong>。『Jewelry Basket』で歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "直近の2つのアリーナツアーの両方で歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "Crazy Crazy",
+   "Unique Tigers",
+   "LEVEL UP",
+   "Tokyo Crazy Night",
+   "Say I do",
+   "DRIVIN' ME CRAZY",
+   "Okie Dokie!",
+   "Would You Like One?",
+   "Sweetest Tune",
+   "T.G.I. Friday Night",
+   "Underdogs",
+   "JUST DANCE!"
+  ],
+  "sets": [
+   {
+    "title": "Concert Tour 2026 ’s travelers 初日（2026年1月4日 横浜アリーナ）",
+    "parts": [
+     [
+      "本編",
+      "GRAVITATE／Disco Baby／Crazy Crazy／Unique Tigers／LEVEL UP／Welcome To Our Show Tonight／Till The Dawn／Swing My Way（Tap Dance Ver）／Tokyo Crazy Night／「幸せ」と「ありがとう」（吉澤＆松田）／ポジティブカイト（宮近＆中村＆松倉）／Precious／Say I do／DRIVIN' ME CRAZY／O-Shan-Tee／Okie Dokie（Acoustic Ver）／Forever Blue／Maybe／ねぇ、キスして（川島＆七五三掛）／My Bestie／Backup Plan／Be Your Shadow／Go Dummy／Diamonds／踊らなきゃ損／Teenage Dream"
+     ],
+     [
+      "アンコール",
+      "Disco Baby（日替わり曲）／Would You Like One?／Sweetest Tune／T.G.I. Friday Night／Underdogs／JUST DANCE!"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4707705",
+     ""
+    ]
+   },
+   {
+    "title": "Concert Tour 2025 VIIsual ファイナル（2025年6月8日 ららアリーナ 東京ベイ）",
+    "parts": [
+     [
+      "本編",
+      "99 PERCENT／Love Tag／Happy Groovy／Crazy Crazy／Sweetest Tune／Candy Kiss／Whiskey and Tonic／Fireflies／T.G.I Friday Night／Trick! Trick!（宮近＆松倉＆七五三掛）／Warm it Up（中村＆松田）／Underdogs／DRIVIN' ME CRAZY／Dance With Me 〜Lesson1〜／Would You Like One?／Burning Love／Lonely Stars（吉澤＆川島。全員Ver）／夢のHollywood／HBD／Rush／BO$$Y／Thrill／Moving Pieces／Tokyo Crazy Night／LEVEL UP／Okie Dokie!／Staying with you"
+     ],
+     [
+      "アンコール",
+      "Golden Girl（撮影可能曲）／JUST DANCE!／Say I do／Fly Higher"
+     ],
+     [
+      "Wアンコール",
+      "Unique Tigers"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4582901",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた直近の2つのアリーナツアーの様子です。2つとも、1月4日の横浜アリーナから始まりました。",
+ "past": [
+  [
+   "前回のツアー『’s travelers』（2026年）",
+   "3rdアルバム『’s travelers』を携えた全国8カ所30公演のアリーナツアー。アルバムのプロデュースとツアーの演出は松倉海斗。苺の形のタイムマシンに乗って7人が登場し、会場の中央には回転するステージ。アンコールでは日替わりの曲で撮影できる時間があり、スタンドトロッコで3階席の後ろまで回った",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4707705"
+  ],
+  [
+   "前々回のツアー『VIIsual』（2025年）",
+   "全国8カ所28公演で約31万人。中村海人がコンサート全体の演出を監修し、メンバーがプロデュースした曲はそれぞれが演出。活動を休んでいた川島如恵留が6月のファイナルから出演し、7人でツアーを終えた。アンコールには撮影可能な曲も",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4582901"
+  ],
+  [
+   "ライブ映像の作品",
+   "『’s travelers』は横浜アリーナ公演を収めたライブ映像の作品が2026年8月26日に出ていて、公式YouTubeにも一部の曲のライブ映像がある",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000868338/"
+  ],
+  [
+   "『Jewelry Basket』のツアー",
+   "4thアルバム『Jewelry Basket』（2026年11月18日配信・12月16日CD発売）と同じ名前のツアー。2027年1月4日の横浜アリーナから5月23日のエコパアリーナまで8会場を回る",
+   "BARKS",
+   "https://barks.jp/news/1105186/"
+  ]
+ ],
+ "album": {
+  "title": "Jewelry Basket",
+  "text": "2026年11月18日に配信、12月16日にCDが出る4thアルバム『Jewelry Basket』は、吉澤閑也がプロデュースし、Travis Japanが憧れてきた“王道アイドルエンターテインメント”を今の7人の形で表したアルバムです（<a href=\"https://barks.jp/news/1105186/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。ツアーの名前もこのアルバムと同じです。収録曲（全形態共通）は次の12曲です。",
+  "tracks": [
+   "POP STAR",
+   "EGO",
+   "Idolights",
+   "Homie",
+   "Synchronization",
+   "きゅんTiger",
+   "Good Vibes",
+   "陰ニモ日向ニモ",
+   "カタオモイの体温",
+   "LOVE ME DO",
+   "チェックメイト",
+   "365"
+  ],
+  "live_songs": [
+   "陰ニモ日向ニモ"
+  ],
+  "note": "「ツアーで披露」は、前回のツアー『’s travelers』の北海道公演でフルサイズで初めて披露された曲です（<a href=\"https://www.thefirsttimes.jp/news/0000771691/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。ほかの曲がこのツアーで歌われるかは、大手報道では確かめられていません。収録曲の出典：<a href=\"https://barks.jp/news/1105186/\" target=\"_blank\" rel=\"noopener\">BARKS</a>。"
+ },
+ "goods": [
+  [
+   "ツアーのグッズ",
+   "2026年12月8日時点では、大手報道は見つかりませんでした。公式の案内で確かめてください"
+  ]
+ ],
+ "official_links": [
+  [
+   "Travis Japan（STARTO ENTERTAINMENT）",
+   "https://starto.jp/s/p/artist/60",
+   "公演情報・チケット・注意事項"
+  ],
+  [
+   "4thアルバム『Jewelry Basket』特設サイト",
+   "https://sp.universal-music.co.jp/travisjapan/4th_album/",
+   "収録曲・発売情報"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@TravisJapan_official",
+   "ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "横浜アリーナは1月4日（月）〜7日（木）の平日4日間、ほかの会場は主に週末です（LaLa arena TOKYO-BAYの3月26日は金曜の18時開演）。2回公演の日が多く、夜の回は18時ごろの開演です（BARKS）。終演の時刻は報じられていません。遠くから行く人や続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "matome_url": "/articles/2026/10/18/travisjapan-gourmet-matome/",
+ "sources": [
+  [
+   "BARKS（ツアーの全日程と開演時刻・4thアルバム『Jewelry Basket』の収録曲）",
+   "https://barks.jp/news/1105186/"
+  ],
+  [
+   "THE FIRST TIMES（Travis Japanとは？：メンバー・生年月日・メンバーカラー）",
+   "https://www.thefirsttimes.jp/column/0000578755/"
+  ],
+  [
+   "モデルプレス（メンバーカラーの決め方・7人のメンバーカラー）",
+   "https://mdpr.jp/news/detail/4698597"
+  ],
+  [
+   "モデルプレス（’s travelers 初日のライブレポート・セットリスト）",
+   "https://mdpr.jp/music/detail/4707705"
+  ],
+  [
+   "Real Sound（’s travelers 初日のライブレポート）",
+   "https://realsound.jp/2026/02/post-2270804.html"
+  ],
+  [
+   "モデルプレス（VIIsual ファイナルのライブレポート・セットリスト）",
+   "https://mdpr.jp/music/detail/4582901"
+  ],
+  [
+   "THE FIRST TIMES（VIIsual の映像作品と「T.G.I. Friday Night」のライブ映像）",
+   "https://www.thefirsttimes.jp/news/0000658983/"
+  ],
+  [
+   "THE FIRST TIMES（「陰ニモ日向ニモ」北海道公演のパフォーマンス映像）",
+   "https://www.thefirsttimes.jp/news/0000771691/"
+  ],
+  [
+   "THE FIRST TIMES（’s travelers の映像作品と「踊らなきゃ損」のライブ映像）",
+   "https://www.thefirsttimes.jp/news/0000868338/"
+  ],
+  [
+   "THE FIRST TIMES（「Say I do」初披露の映像）",
+   "https://www.thefirsttimes.jp/news/0000567703/"
+  ]
+ ],
+ "summary": [
+  "アリーナツアー『Travis Japan Concert Tour 2027 Jewelry Basket』は、横浜アリーナ 2027年1月4日（月）〜7日（木）から、エコパアリーナ 5月23日（日）まで8会場（BARKSの報道）",
+  "2回公演（開演13:00・18:00など）の日が多い。開場の時刻は公式の案内で",
+  "メンバーカラーは 宮近海斗＝赤・中村海人＝緑・七五三掛龍也＝ピンク・川島如恵留＝白・吉澤閑也＝黄・松田元太＝青・松倉海斗＝オレンジ（THE FIRST TIMES・モデルプレス）",
+  "直近の2つのアリーナツアーの両方で歌われた曲は12曲。公式YouTubeにライブ映像",
+  "入場・チケット・会場での決まりは、STARTO ENTERTAINMENTの公式の案内で確かめる"
+ ],
+ "faq": [
+  [
+   "トラジャのツアー「Jewelry Basket」の開演は何時ですか？",
+   "横浜アリーナは2027年1月4日・6日が18:00、5日・7日が13:00と18:00の2回公演です。ほかの会場も、土曜は13:00と18:00の2回公演の日が多くなっています（BARKSの報道）。開場の時刻は公式の案内で確かめてください。"
+  ],
+  [
+   "トラジャのメンバーカラーは？",
+   "宮近海斗が赤、中村海人が緑、七五三掛龍也がピンク、川島如恵留が白、吉澤閑也が黄、松田元太が青、松倉海斗がオレンジです（THE FIRST TIMES・モデルプレスの記事より）。"
+  ],
+  [
+   "ライブでよく聞く「賛成！」とは？",
+   "開演前の映像の呼びかけに客席が「賛成！」と答える、恒例の掛け声だと報じられています（モデルプレス）。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "ツアーと同じ名前の4thアルバム『Jewelry Basket』（2026年11月18日配信・12月16日CD発売）です。吉澤閑也がプロデュースしました（BARKS）。"
+  ],
+  [
+   "前回のツアーはどんなライブでしたか？",
+   "2026年の『’s travelers』は全国8カ所30公演で、松倉海斗が演出。苺の形のタイムマシンで登場し、アンコールでは日替わりの曲で撮影できる時間がありました（モデルプレス）。"
+  ],
+  [
+   "チケットや入場の決まりは？",
+   "このサイトでは大手報道で確かめられたことだけを載せていて、チケットの受付・入場・持ち込みの決まりの報道は見つかりませんでした（2026年12月8日時点）。STARTO ENTERTAINMENTの公式の案内で確かめてください。"
+  ],
+  [
+   "予習するなら？",
+   "公式YouTubeのライブ映像と、このページの「定番曲」で。直近の2つのアリーナツアーの両方で歌われた曲は12曲あります。"
+  ]
+ ],
+ "tour_page_word": "ツアー",
+ "source_note": "大手報道（BARKS・モデルプレス・THE FIRST TIMES・Real Sound）と公式YouTube"
+}
