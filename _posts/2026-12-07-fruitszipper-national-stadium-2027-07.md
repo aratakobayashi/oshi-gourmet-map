@@ -2,10 +2,10 @@
 layout: post
 title: FRUITS ZIPPER（ふるっぱー） 国立競技場（MUFGスタジアム）公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-07'
-last_modified_at: '2026-12-07'
-checked_at: '2026-12-07'
+last_modified_at: '2026-12-08'
+checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
-description: 『FRUITS ZIPPER 5周年スタジアムツアー』の国立競技場（MUFGスタジアム）公演（2027年7月10日（土）・11日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にFRUITS ZIPPERのメンバーが行ったお店が2軒をまとめました。日程は2026年12月7日時点の公式発表です。
+description: 『FRUITS ZIPPER 5周年スタジアムツアー』の国立競技場（MUFGスタジアム）公演（2027年7月10日（土）・11日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にFRUITS ZIPPERのメンバーが行ったお店が2軒をまとめました。日程は2026年12月8日時点の公式発表です。
 group: fruitszipper
 genre: ライブ
 article_type: live
@@ -25,6 +25,8 @@ tags:
 - 遠征
 - 聖地巡礼
 sources:
+- label: FRUITS ZIPPER公式（チケット先行情報：スタジアムツアーの日程・会場。時間は未定）
+  url: https://fruitszipper.asobisystem.com/news/detail/43696
 - label: THE FIRST TIMES（5周年スタジアムツアー開催決定・日程）
   url: https://www.thefirsttimes.jp/news/0000919657/
 - label: モデルプレス（MUFGスタジアム公演含む5周年ツアー決定）
@@ -40,7 +42,7 @@ shop_ids:
 - fruitszipper-40aa770f-20231028
 faq:
 - q: FRUITS ZIPPERの国立競技場（MUFGスタジアム）公演はいつですか？
-  a: 2027年7月10日（土）・11日（日）です（FRUITS ZIPPER 5周年スタジアムツアー）。2026年12月7日時点の公式発表で、変わることがあります。最新はFRUITS ZIPPERの公式サイトで確かめてください。
+  a: 2027年7月10日（土）・11日（日）です（FRUITS ZIPPER 5周年スタジアムツアー）。2026年12月8日時点の公式発表で、変わることがあります。最新はFRUITS ZIPPERの公式サイトで確かめてください。
 - q: 国立競技場（MUFGスタジアム）の最寄り駅はどこですか？
   a: 都営大江戸線 国立競技場駅です（A2出口 徒歩1分（Aゲート））。JR 千駄ケ谷駅からは徒歩5分（A・Bゲート）。JR 信濃町駅からは徒歩5分（Gゲート）。
 - q: 国立競技場（MUFGスタジアム）の近くにFRUITS ZIPPERの聖地はありますか？
@@ -49,7 +51,7 @@ faq:
   a: この記事の「会場から近い宿」に、国立競技場（MUFGスタジアム）から近い順に宿を載せています（楽天トラベル）。「国立競技場（MUFGスタジアム）周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『FRUITS ZIPPER 5周年スタジアムツアー』の国立競技場（MUFGスタジアム）公演は2027年7月10日（土）・11日（日）（2026年12月7日時点の公式発表）
+- 『FRUITS ZIPPER 5周年スタジアムツアー』の国立競技場（MUFGスタジアム）公演は2027年7月10日（土）・11日（日）（2026年12月8日時点の公式発表）
 - 最寄り駅は都営大江戸線 国立競技場駅（A2出口 徒歩1分（Aゲート））。JR 千駄ケ谷駅からは徒歩5分（A・Bゲート）
 - 会場から10km以内にFRUITS ZIPPERのメンバーが行ったお店が2軒。会場からの近さ順に載せています
 events:
@@ -58,20 +60,20 @@ events:
   start: ''
   door: ''
   venue_key: national-stadium
-  url: https://www.thefirsttimes.jp/news/0000919657/
+  url: https://fruitszipper.asobisystem.com/news/detail/43696
 - name: FRUITS ZIPPER 5周年スタジアムツアー
   date: '2027-07-11'
   start: ''
   door: ''
   venue_key: national-stadium
-  url: https://www.thefirsttimes.jp/news/0000919657/
+  url: https://fruitszipper.asobisystem.com/news/detail/43696
 thumbnail: /assets/img/posts/fruitszipper-national-stadium-2027-07/thumb.webp
 ---
 <div class="pf" style="--pc:#f472b6">
 
 
 
-{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。FRUITS ZIPPERのこれからの公演は<a href="https://www.thefirsttimes.jp/news/0000919657/" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
+{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。FRUITS ZIPPERのこれからの公演は<a href="https://fruitszipper.asobisystem.com/news/detail/43696" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
 
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
@@ -79,7 +81,7 @@ thumbnail: /assets/img/posts/fruitszipper-national-stadium-2027-07/thumb.webp
 {% include live-list.html group="fruitszipper" title="FRUITS ZIPPERのこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>FRUITS ZIPPER</strong>『FRUITS ZIPPER 5周年スタジアムツアー』の<strong>国立競技場（MUFGスタジアム）</strong>公演は、<strong>2027年7月10日（土）・11日（日）</strong>です（<a href="https://www.thefirsttimes.jp/news/0000919657/" target="_blank" rel="noopener">発表を伝える記事</a>・2026年12月7日時点）。この記事では、国立競技場（MUFGスタジアム）への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、FRUITS ZIPPERのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>FRUITS ZIPPER</strong>『FRUITS ZIPPER 5周年スタジアムツアー』の<strong>国立競技場（MUFGスタジアム）</strong>公演は、<strong>2027年7月10日（土）・11日（日）</strong>です（<a href="https://fruitszipper.asobisystem.com/news/detail/43696" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月8日時点）。この記事では、国立競技場（MUFGスタジアム）への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、FRUITS ZIPPERのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-07-10" data-e="2027-07-11"><b>公演日</b>2027年7月10日（土）・11日（日）</p>
 
@@ -104,9 +106,9 @@ thumbnail: /assets/img/posts/fruitszipper-national-stadium-2027-07/thumb.webp
 
 <p>会場：<strong>国立競技場（MUFGスタジアム）</strong>（東京都）。公演名：FRUITS ZIPPER 5周年スタジアムツアー。</p>
 
-<p class="note">開場・開演の時刻は、2026年12月7日時点ではまだ発表されていません。</p>
+<p class="note">開場・開演の時刻は、2026年12月8日時点ではまだ発表されていません。</p>
 
-<p class="note">日程・時刻は2026年12月7日時点の<a href="https://www.thefirsttimes.jp/news/0000919657/" target="_blank" rel="noopener">発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
+<p class="note">日程・時刻は2026年12月8日時点の<a href="https://fruitszipper.asobisystem.com/news/detail/43696" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
 
 <h2 id="access">会場への行き方</h2>
 
