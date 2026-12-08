@@ -145,8 +145,8 @@ def build(gid):
     b.append(f'<p class="note">{p["note"]}</p>')
 
     m = d['members']
-    b.append(f'<h3 class="fl-h3">メンバー{len(m["list"])}人</h3>')
-    b.append('<ul class="fl-members">' + ''.join(
+    b.append(f'<h3 class="fl-h3">{m.get("heading") or ("メンバー" + str(len(m["list"])) + "人" if m["list"] else "メンバー")}</h3>')
+    if m['list']: b.append('<ul class="fl-members">' + ''.join(
         (f'<li class="is-c" style="--c:{m["colors"][x]}">' if x in m.get('colors', {}) else '<li>') + esc(x)
         + (f'<small>{esc(m["birth"][x])}</small>' if x in m.get('birth', {}) else '') + '</li>' for x in m['list']) + '</ul>')
     b.append(f'<p class="note">{m["note"]}</p>')
