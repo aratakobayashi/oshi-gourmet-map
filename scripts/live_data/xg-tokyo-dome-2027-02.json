@@ -12,6 +12,10 @@
   {
    "label": "京セラドーム大阪 スケジュール",
    "url": "https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=02&cat=concert"
+  },
+  {
+   "label": "XG公式サイト（ALPHAZ SEAT・開場と開演の時刻）",
+   "url": "https://xgalx.com/xg/news/detail.php?id=1137555"
   }
  ],
  "venue_key": "tokyo-dome",
@@ -22,8 +26,8 @@
   "2027-02-11"
  ],
  "times": {
-  "2027-02-10": "開演18:30",
-  "2027-02-11": "開演17:00"
+  "2027-02-10": "開場16:30／開演18:30",
+  "2027-02-11": "開場15:00／開演17:00"
  },
- "public_note": "日程と開演の時刻はTHE FIRST TIMESの報道と会場の公式サイトより。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。公式の案内で確かめてください。"
+ "public_note": "開場・開演の時刻はXG公式サイトのお知らせ（2026年12月8日確認）より。"
 }

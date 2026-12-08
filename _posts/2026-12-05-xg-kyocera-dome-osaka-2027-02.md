@@ -2,7 +2,7 @@
 layout: post
 title: XG 京セラドーム大阪公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: '『XG WORLD TOUR: THE CORE FINAL "1"＆"7"』の京セラドーム大阪公演（2027年2月27日（土）・28日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。'
@@ -28,6 +28,8 @@ sources:
   url: https://www.thefirsttimes.jp/?p=852438
 - label: 京セラドーム大阪 スケジュール
   url: https://www.kyoceradome-osaka.jp/schedule/?yearId=2027&monthId=02&cat=concert
+- label: XG公式サイト（ALPHAZ SEAT・開場と開演の時刻）
+  url: https://xgalx.com/xg/news/detail.php?id=1137555
 - label: 京セラドーム大阪公式サイト（アクセス）
   url: https://www.kyoceradome-osaka.jp/access/
 - label: 施設概要（ドームデータ）
@@ -37,7 +39,7 @@ sources:
 shop_ids: []
 faq:
 - q: XGの京セラドーム大阪公演はいつですか？
-  a: '2027年2月27日（土）・28日（日）です（XG WORLD TOUR: THE CORE FINAL "1"＆"7"）。2月27日は開演17:00。2月28日は開演17:00。2026年12月5日時点の公式発表で、変わることがあります。最新はXGの公式サイトで確かめてください。'
+  a: '2027年2月27日（土）・28日（日）です（XG WORLD TOUR: THE CORE FINAL "1"＆"7"）。2月27日は開場15:00／開演17:00。2月28日は開場15:00／開演17:00。2026年12月5日時点の公式発表で、変わることがあります。最新はXGの公式サイトで確かめてください。'
 - q: 京セラドーム大阪の最寄り駅はどこですか？
   a: 地下鉄 ドーム前千代崎駅です（1番出口・徒歩すぐ）。阪神 ドーム前駅からは1・2出口・徒歩すぐ。JR 大正駅からは徒歩約7分。
 - q: 京セラドーム大阪に持ち込めないものは？
@@ -54,13 +56,13 @@ events:
 - name: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"'
   date: '2027-02-27'
   start: '17:00'
-  door: ''
+  door: '15:00'
   venue_key: kyocera-dome-osaka
   url: https://www.thefirsttimes.jp/?p=852438
 - name: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"'
   date: '2027-02-28'
   start: '17:00'
-  door: ''
+  door: '15:00'
   venue_key: kyocera-dome-osaka
   url: https://www.thefirsttimes.jp/?p=852438
 thumbnail: /assets/img/posts/xg-kyocera-dome-osaka-2027-02/thumb.webp
@@ -94,18 +96,20 @@ thumbnail: /assets/img/posts/xg-kyocera-dome-osaka-2027-02/thumb.webp
 
 {% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
 
+<p class="first-live">はじめてXGのライブに行くなら：<a href="/guide/xg-first-live/">XGのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'xg-the-core-final-dome-2027' %}{{ p.url }}{% endif %}{% endfor %}">XG ドーム公演「THE CORE FINAL」まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
-  <li><b>2027年2月27日（土）</b><span>開演17:00</span></li>
-  <li><b>2027年2月28日（日）</b><span>開演17:00</span></li>
+  <li><b>2027年2月27日（土）</b><span>開場15:00／開演17:00</span></li>
+  <li><b>2027年2月28日（日）</b><span>開場15:00／開演17:00</span></li>
 </ul>
 
 <p>会場：<strong>京セラドーム大阪</strong>（）。公演名：XG WORLD TOUR: THE CORE FINAL &quot;1&quot;＆&quot;7&quot;。</p>
 
-<p class="note">日程と開演の時刻はTHE FIRST TIMESの報道と会場の公式サイトより。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。公式の案内で確かめてください。</p>
+<p class="note">開場・開演の時刻はXG公式サイトのお知らせ（2026年12月8日確認）より。</p>
 
 <p class="note">日程・時刻は2026年12月5日時点の<a href="https://www.thefirsttimes.jp/?p=852438" target="_blank" rel="noopener">発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
 
@@ -185,6 +189,7 @@ thumbnail: /assets/img/posts/xg-kyocera-dome-osaka-2027-02/thumb.webp
 
 <ul>
   <li><a href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/xg-first-live/">XGのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'xg-the-core-final-dome-2027' %}{{ p.url }}{% endif %}{% endfor %}">XG ドーム公演「THE CORE FINAL」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
 

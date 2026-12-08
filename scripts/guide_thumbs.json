@@ -1173,5 +1173,113 @@
   "logo_text": "M!LK",
   "logo_sub": "ARENA",
   "out": "assets/img/posts/milk-arena-tour-2026-2027/thumb"
+ },
+ "travisjapan-first-live": {
+  "color": "#0ea5e9",
+  "group": "travisjapan",
+  "bg": [
+   "#0b0b1a",
+   "#1e1b3a",
+   "#05050d"
+  ],
+  "lights": [
+   "#ef4444",
+   "#22c55e",
+   "#ec4899",
+   "#ffffff",
+   "#facc15",
+   "#3b82f6",
+   "#f97316"
+  ],
+  "label": "はじめてのライブ",
+  "title": "トラジャ",
+  "sub": "トラジャのライブに\nはじめて行く人へ",
+  "chips": [
+   "アリーナツアー2027",
+   "メンバーカラー",
+   "定番曲12曲",
+   "ライブ映像"
+  ],
+  "logo_text": "JEWELRY",
+  "logo_sub": "FIRST LIVE"
+ },
+ "sakurazaka46-first-live": {
+  "color": "#e11d48",
+  "group": "sakurazaka46",
+  "bg": [
+   "#2a0612",
+   "#4c0a1f",
+   "#12030a"
+  ],
+  "lights": [
+   "#ffffff",
+   "#f9a8d4",
+   "#ef4444",
+   "#facc15",
+   "#22c55e",
+   "#fda4af"
+  ],
+  "label": "はじめてのライブ",
+  "title": "櫻坂46",
+  "sub": "櫻坂46のライブに\nはじめて行く人へ",
+  "chips": [
+   "アリーナツアー2027",
+   "開場・開演の時刻",
+   "ペンライトは白",
+   "定番曲3曲"
+  ]
+ },
+ "kpop-aespa-first-live": {
+  "color": "#0f766e",
+  "group": "kpop_aespa",
+  "bg": [
+   "#03141a",
+   "#0b2f33",
+   "#020a0d"
+  ],
+  "lights": [
+   "#5eead4",
+   "#ffffff",
+   "#0f766e",
+   "#a5f3fc",
+   "#c4b5fd"
+  ],
+  "label": "はじめてのライブ",
+  "title": "aespa",
+  "sub": "エスパのライブに\nはじめて行く人へ",
+  "chips": [
+   "2度目のドーム",
+   "電子チケット",
+   "応援法",
+   "ペンライト"
+  ],
+  "logo_text": "aespa",
+  "logo_sub": "FIRST LIVE"
+ },
+ "xg-first-live": {
+  "color": "#334155",
+  "group": "xg",
+  "bg": [
+   "#0b0f1a",
+   "#1e293b",
+   "#020617"
+  ],
+  "lights": [
+   "#e2e8f0",
+   "#ffffff",
+   "#94a3b8",
+   "#c4b5fd"
+  ],
+  "label": "はじめてのライブ",
+  "title": "XG",
+  "sub": "XGのライブに\nはじめて行く人へ",
+  "chips": [
+   "ALPHAZアプリ",
+   "“1”と“7”",
+   "ライトスティック",
+   "定番曲13曲"
+  ],
+  "logo_text": "XG",
+  "logo_sub": "FIRST LIVE"
  }
 }

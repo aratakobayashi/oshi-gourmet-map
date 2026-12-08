@@ -1,11 +1,12 @@
 ---
 layout: post
-title: Travis Japan（トラジャ） コンサートツアー2027「Jewelry Basket」まとめ｜横浜アリーナ・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館・Aichi Sky Expo・LaLa arena TOKYO-BAY・大阪城ホール・エコパアリーナの日程・時刻・セトリ・近くのホテル
+title: Travis Japan（トラジャ） コンサートツアー2027「Jewelry Basket」まとめ｜横浜アリーナ・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館・Aichi Sky Expo・LaLa arena TOKYO-BAY・真駒内セキスイハイムアイスアリーナ・大阪城ホール・エコパアリーナの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
-description: Travis Japan Concert Tour 2027 Jewelry Basket（横浜アリーナ 2027年1月4日（月）・5日（火）・6日（水）・7日（木）、セキスイハイムスーパーアリーナ 2027年1月16日（土）・17日（日）、マリンメッセ福岡A館 2027年2月13日（土）・14日（日）、Aichi Sky Expo 2027年2月20日（土）・21日（日）、LaLa arena TOKYO-BAY 2027年3月26日（金）・27日（土）・28日（日）、大阪城ホール 2027年5月1日（土）・2日（日）、エコパアリーナ 2027年5月22日（土）・23日（日））の日程と会場、会場ごとの近い宿と近くのTravis Japanの聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
+src_kind: 公式発表と大手報道
+description: Travis Japan Concert Tour 2027 Jewelry Basket（横浜アリーナ 2027年1月4日（月）・5日（火）・6日（水）・7日（木）、セキスイハイムスーパーアリーナ 2027年1月16日（土）・17日（日）、マリンメッセ福岡A館 2027年2月13日（土）・14日（日）、Aichi Sky Expo 2027年2月20日（土）・21日（日）、LaLa arena TOKYO-BAY 2027年3月26日（金）・27日（土）・28日（日）、真駒内セキスイハイムアイスアリーナ 2027年4月3日（土）・4日（日）、大阪城ホール 2027年5月1日（土）・2日（日）、エコパアリーナ 2027年5月22日（土）・23日（日））の日程と会場、会場ごとの近い宿と近くのTravis Japanの聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の発表です。
 group: travisjapan
 genre: ライブ
 article_type: tourhub
@@ -23,6 +24,8 @@ live_dates:
 - '2027-03-26'
 - '2027-03-27'
 - '2027-03-28'
+- '2027-04-03'
+- '2027-04-04'
 - '2027-05-01'
 - '2027-05-02'
 - '2027-05-22'
@@ -37,6 +40,7 @@ tags:
 - マリンメッセ福岡A館
 - Aichi Sky Expo
 - LaLa arena TOKYO-BAY
+- 真駒内セキスイハイムアイスアリーナ
 - 大阪城ホール
 - エコパアリーナ
 - ライブ
@@ -51,17 +55,17 @@ sources:
   url: https://www.mspf.jp/grande21/
 faq:
 - q: Travis Japan Concert Tour 2027 Jewelry Basketの日程と会場は？
-  a: 横浜アリーナ（2027年1月4日（月）・5日（火）・6日（水）・7日（木））、セキスイハイムスーパーアリーナ（2027年1月16日（土）・17日（日））、マリンメッセ福岡A館（2027年2月13日（土）・14日（日））、Aichi Sky Expo（2027年2月20日（土）・21日（日））、LaLa arena TOKYO-BAY（2027年3月26日（金）・27日（土）・28日（日））、大阪城ホール（2027年5月1日（土）・2日（日））、エコパアリーナ（2027年5月22日（土）・23日（日））です。2026年12月5日時点の公式発表で、変わることがあります。
+  a: 横浜アリーナ（2027年1月4日（月）・5日（火）・6日（水）・7日（木））、セキスイハイムスーパーアリーナ（2027年1月16日（土）・17日（日））、マリンメッセ福岡A館（2027年2月13日（土）・14日（日））、Aichi Sky Expo（2027年2月20日（土）・21日（日））、LaLa arena TOKYO-BAY（2027年3月26日（金）・27日（土）・28日（日））、真駒内セキスイハイムアイスアリーナ（2027年4月3日（土）・4日（日））、大阪城ホール（2027年5月1日（土）・2日（日））、エコパアリーナ（2027年5月22日（土）・23日（日））です。2026年12月5日時点の発表で、変わることがあります。
 - q: 開場・開演の時刻は？
-  a: 1月4日は開演18:00、1月5日は1回目 開演13:00、2回目 開演18:00、1月6日は開演18:00、1月7日は1回目 開演13:00、2回目 開演18:00、1月16日は1回目 開演13:00、2回目 開演18:00、1月17日は開演14:00、2月13日は1回目 開演13:00、2回目 開演18:00、2月14日は開演14:00、2月20日は1回目 開演13:00、2回目 開演18:00、2月21日は開演14:00、3月26日は開演18:00、3月27日は1回目 開演13:00、2回目 開演18:00、3月28日は1回目 開演13:00、2回目 開演18:00、5月1日は開演18:00、5月2日は1回目 開演12:30、2回目 開演17:30、5月22日は1回目 開演13:00、2回目 開演18:00、5月23日は1回目 開演13:00、2回目 開演18:00です（日程と開演の時刻はBARKSの報道（セキスイハイムスーパーアリーナは会場の公式サイト）より）。発表されていない公演の時刻は、Travis Japanの公式サイトで確かめてください。
+  a: 1月4日は開演18:00、1月5日は1回目 開演13:00、2回目 開演18:00、1月6日は開演18:00、1月7日は1回目 開演13:00、2回目 開演18:00、1月16日は1回目 開演13:00、2回目 開演18:00、1月17日は開演14:00、2月13日は1回目 開演13:00、2回目 開演18:00、2月14日は開演14:00、2月20日は1回目 開演13:00、2回目 開演18:00、2月21日は開演14:00、3月26日は開演18:00、3月27日は1回目 開演13:00、2回目 開演18:00、3月28日は1回目 開演13:00、2回目 開演18:00、4月3日は1回目 開演13:00、2回目 開演18:00、4月4日は開演13:30、5月1日は開演18:00、5月2日は1回目 開演12:30、2回目 開演17:30、5月22日は1回目 開演13:00、2回目 開演18:00、5月23日は1回目 開演13:00、2回目 開演18:00です（日程と開演の時刻はBARKSの報道（セキスイハイムスーパーアリーナは会場の公式サイト）より）。発表されていない公演の時刻は、Travis Japanの公式サイトで確かめてください。
 - q: セットリストは？
   a: セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。
 - q: 会場の近くの宿は？
   a: このページの会場ごとの「会場から近い宿」に、楽天トラベルの宿を会場から近い順に載せています。会場ごとの「近くのホテル」のページでは、最寄り駅ごとにさらに多くの宿を見られます。
 pr: true
 summary:
-- Travis Japan Concert Tour 2027 Jewelry Basketは横浜アリーナ 2027年1月4日（月）・5日（火）・6日（水）・7日（木）、セキスイハイムスーパーアリーナ 2027年1月16日（土）・17日（日）、マリンメッセ福岡A館 2027年2月13日（土）・14日（日）、Aichi Sky Expo 2027年2月20日（土）・21日（日）、LaLa arena TOKYO-BAY 2027年3月26日（金）・27日（土）・28日（日）、大阪城ホール 2027年5月1日（土）・2日（日）、エコパアリーナ 2027年5月22日（土）・23日（日）の7会場・27公演（2026年12月5日時点の公式発表）
-- '発表されている時刻: 1月4日は開演18:00、1月5日は1回目 開演13:00、2回目 開演18:00、1月6日は開演18:00、1月7日は1回目 開演13:00、2回目 開演18:00、1月16日は1回目 開演13:00、2回目 開演18:00、1月17日は開演14:00、2月13日は1回目 開演13:00、2回目 開演18:00、2月14日は開演14:00、2月20日は1回目 開演13:00、2回目 開演18:00、2月21日は開演14:00、3月26日は開演18:00、3月27日は1回目 開演13:00、2回目 開演18:00、3月28日は1回目 開演13:00、2回目 開演18:00、5月1日は開演18:00、5月2日は1回目 開演12:30、2回目 開演17:30、5月22日は1回目 開演13:00、2回目 開演18:00、5月23日は1回目 開演13:00、2回目 開演18:00'
+- Travis Japan Concert Tour 2027 Jewelry Basketは横浜アリーナ 2027年1月4日（月）・5日（火）・6日（水）・7日（木）、セキスイハイムスーパーアリーナ 2027年1月16日（土）・17日（日）、マリンメッセ福岡A館 2027年2月13日（土）・14日（日）、Aichi Sky Expo 2027年2月20日（土）・21日（日）、LaLa arena TOKYO-BAY 2027年3月26日（金）・27日（土）・28日（日）、真駒内セキスイハイムアイスアリーナ 2027年4月3日（土）・4日（日）、大阪城ホール 2027年5月1日（土）・2日（日）、エコパアリーナ 2027年5月22日（土）・23日（日）の8会場・30公演（2026年12月5日時点の発表）
+- '発表されている時刻: 1月4日は開演18:00、1月5日は1回目 開演13:00、2回目 開演18:00、1月6日は開演18:00、1月7日は1回目 開演13:00、2回目 開演18:00、1月16日は1回目 開演13:00、2回目 開演18:00、1月17日は開演14:00、2月13日は1回目 開演13:00、2回目 開演18:00、2月14日は開演14:00、2月20日は1回目 開演13:00、2回目 開演18:00、2月21日は開演14:00、3月26日は開演18:00、3月27日は1回目 開演13:00、2回目 開演18:00、3月28日は1回目 開演13:00、2回目 開演18:00、4月3日は1回目 開演13:00、2回目 開演18:00、4月4日は開演13:30、5月1日は開演18:00、5月2日は1回目 開演12:30、2回目 開演17:30、5月22日は1回目 開演13:00、2回目 開演18:00、5月23日は1回目 開演13:00、2回目 開演18:00'
 - 会場ごとに、会場から近い宿（楽天トラベル）と宿の検索、近くのTravis Japanの聖地、参戦ガイドをまとめています
 - セットリストは公演のあと、大手報道のライブレポートに載ったものだけを出典つきで載せます
 events:
@@ -186,6 +190,24 @@ events:
   venue_key: lala-arena-tokyo-bay
   url: https://barks.jp/news/1105186/
 - name: Travis Japan Concert Tour 2027 Jewelry Basket
+  date: '2027-04-03'
+  start: '13:00'
+  door: ''
+  venue_key: makomanai-ice-arena
+  url: https://barks.jp/news/1105186/
+- name: Travis Japan Concert Tour 2027 Jewelry Basket
+  date: '2027-04-03'
+  start: '18:00'
+  door: ''
+  venue_key: makomanai-ice-arena
+  url: https://barks.jp/news/1105186/
+- name: Travis Japan Concert Tour 2027 Jewelry Basket
+  date: '2027-04-04'
+  start: '13:30'
+  door: ''
+  venue_key: makomanai-ice-arena
+  url: https://barks.jp/news/1105186/
+- name: Travis Japan Concert Tour 2027 Jewelry Basket
   date: '2027-05-01'
   start: '18:00'
   door: ''
@@ -234,14 +256,14 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
 <section class="fl-hero" aria-label="次の公演">
   <p class="fl-hero__k">NEXT · 横浜アリーナ</p>
   <p class="fl-hero__v">Jewelry Basket</p>
-  <p class="fl-hero__t">Travis Japan Concert Tour 2027 Jewelry Basket　7会場・27公演</p>
+  <p class="fl-hero__t">Travis Japan Concert Tour 2027 Jewelry Basket　8会場・30公演</p>
   <div class="fl-hero__days"><div><b>1.4</b><small>月</small></div><div><b>1.5</b><small>火</small></div><div><b>1.6</b><small>水</small></div><div><b>1.7</b><small>木</small></div></div>
   <p class="live-cd" data-d="2027-01-04" data-e="2027-01-07"><b>公演日</b>2027年1月4日（月）・5日（火）・6日（水）・7日（木）</p>
 </section>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#v-yokohama-arena">🏟 横浜アリーナ</a><a class="chip chip--area" href="#v-sekisui-heim-super-arena">🏟 セキスイハイムスーパーアリーナ</a><a class="chip chip--area" href="#v-marine-messe-fukuoka">🏟 マリンメッセ福岡A館</a><a class="chip chip--area" href="#v-aichi-sky-expo">🏟 Aichi Sky Expo</a><a class="chip chip--area" href="#v-lala-arena-tokyo-bay">🏟 LaLa arena TOKYO-BAY</a><a class="chip chip--area" href="#v-osaka-jo-hall">🏟 大阪城ホール</a><a class="chip chip--area" href="#v-shizuoka-ecopa-arena">🏟 エコパアリーナ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#v-yokohama-arena">🏟 横浜アリーナ</a><a class="chip chip--area" href="#v-sekisui-heim-super-arena">🏟 セキスイハイムスーパーアリーナ</a><a class="chip chip--area" href="#v-marine-messe-fukuoka">🏟 マリンメッセ福岡A館</a><a class="chip chip--area" href="#v-aichi-sky-expo">🏟 Aichi Sky Expo</a><a class="chip chip--area" href="#v-lala-arena-tokyo-bay">🏟 LaLa arena TOKYO-BAY</a><a class="chip chip--area" href="#v-makomanai-ice-arena">🏟 真駒内セキスイハイムアイスアリーナ</a><a class="chip chip--area" href="#v-osaka-jo-hall">🏟 大阪城ホール</a><a class="chip chip--area" href="#v-shizuoka-ecopa-arena">🏟 エコパアリーナ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
 
-<p>Travis Japan（トラジャ）の『Travis Japan Concert Tour 2027 Jewelry Basket』は、1月4日の横浜アリーナから5月23日のエコパアリーナまで、7会場を回るアリーナツアーです（BARKS）。日程と開演の時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます（2026年12月5日時点）。</p>
+<p>Travis Japan（トラジャ）の『Travis Japan Concert Tour 2027 Jewelry Basket』は、1月4日の横浜アリーナから5月23日のエコパアリーナまで、8会場を回るアリーナツアーです（BARKS）。日程と開演の時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます（2026年12月5日時点）。</p>
 
 <h2 id="schedule">📅 日程と会場</h2>
 
@@ -259,6 +281,8 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   <li><span class="tl-d"><b>3.26</b><small>金</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ LaLa arena TOKYO-BAY公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>3.27</b><small>土</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ LaLa arena TOKYO-BAY公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>3.28</b><small>日</small></span><span class="tl-v"><b>LaLa arena TOKYO-BAY</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'lala-arena-tokyo-bay' and p.live_end == '2027-03-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ LaLa arena TOKYO-BAY公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.3</b><small>土</small></span><span class="tl-v"><b>真駒内セキスイハイムアイスアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'makomanai-ice-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 真駒内セキスイハイムアイスアリーナ公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.4</b><small>日</small></span><span class="tl-v"><b>真駒内セキスイハイムアイスアリーナ</b><small>開演 13:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'makomanai-ice-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 真駒内セキスイハイムアイスアリーナ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>5.1</b><small>土</small></span><span class="tl-v"><b>大阪城ホール</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>5.2</b><small>日</small></span><span class="tl-v"><b>大阪城ホール</b><small>1回目 開演 12:30、2回目 開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-05-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>5.22</b><small>土</small></span><span class="tl-v"><b>エコパアリーナ</b><small>1回目 開演 13:00、2回目 開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'shizuoka-ecopa-arena' and p.live_end == '2027-05-23' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="トラジャ エコパアリーナ公演の参戦ガイド">参戦ガイド</a></li>
@@ -267,7 +291,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
 
 <p class="note">日程と開演の時刻はBARKSの報道（セキスイハイムスーパーアリーナは会場の公式サイト）より。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
 
-<p class="note">日程は<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">横浜アリーナ公演の公式発表</a>・<a href="https://www.mspf.jp/grande21/index.php?action=event_show_detail&amp;event_id=1053&amp;target=event" target="_blank" rel="noopener">セキスイハイムスーパーアリーナ公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">マリンメッセ福岡A館公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">Aichi Sky Expo公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">LaLa arena TOKYO-BAY公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">大阪城ホール公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">エコパアリーナ公演の公式発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程は<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">横浜アリーナ公演の公式発表</a>・<a href="https://www.mspf.jp/grande21/index.php?action=event_show_detail&amp;event_id=1053&amp;target=event" target="_blank" rel="noopener">セキスイハイムスーパーアリーナ公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">マリンメッセ福岡A館公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">Aichi Sky Expo公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">LaLa arena TOKYO-BAY公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">真駒内セキスイハイムアイスアリーナ公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">大阪城ホール公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">エコパアリーナ公演の公式発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="v-yokohama-arena">🏟 横浜アリーナ（2027年1月4日（月）・5日（火）・6日（水）・7日（木））</h2>
 
@@ -381,6 +405,26 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
 
 {% include venue-hotels.html key="lala-arena-tokyo-bay" limit=3 top=true %}{% include hotels-link.html key="lala-arena-tokyo-bay" %}
 
+<h2 id="v-makomanai-ice-arena">🏟 真駒内セキスイハイムアイスアリーナ（2027年4月3日（土）・4日（日））</h2>
+
+<div class="fl-venue">
+  <p class="fl-venue__h"><b>会場のポイント</b></p>
+  <ul><li>最寄りは地下鉄南北線の真駒内駅。駅からじょうてつバス（南95・96・97・98・環96）で「上町1丁目」まで約5分、降りて徒歩5分。駅から歩くと約25分</li><li>イベントの日は、じょうてつバスが真駒内駅からシャトルバスを出すことがある。行きは開演の概ね30分〜1時間前で終わり、帰りは「上町1丁目」から</li><li>コンサートの日は来場者用の駐車場がなく、車では来られない。近くの道路や施設への駐車はしない</li></ul>
+  <div class="btn-row"><a class="btn" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'travisjapan' and p.venue_key == 'makomanai-ice-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}">Travis Japan（トラジャ） 真駒内セキスイハイムアイスアリーナ公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/makomanai-ice-arena/">真駒内セキスイハイムアイスアリーナ ライブ参戦ガイド</a></div>
+</div>
+
+<h3 class="fl-h3">🛏 真駒内セキスイハイムアイスアリーナの近くに泊まる</h3>
+
+<div class="stay-in">
+  <p class="stay-in__h"><span aria-hidden="true">🛏</span> 真駒内セキスイハイムアイスアリーナ周辺に泊まる<small class="stay-in__pr">PR</small></p>
+  <div class="btn-row">
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%90%5E%8B%EE%93%E0%83Z%83L%83X%83C%83n%83C%83%80%83A%83C%83X%83A%83%8A%81%5B%83i" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E7%9C%9F%E9%A7%92%E5%86%85%E3%82%BB%E3%82%AD%E3%82%B9%E3%82%A4%E3%83%8F%E3%82%A4%E3%83%A0%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+  </div>
+</div>
+
+{% include venue-hotels.html key="makomanai-ice-arena" limit=3 top=true %}{% include hotels-link.html key="makomanai-ice-arena" %}
+
 <h2 id="v-osaka-jo-hall">🏟 大阪城ホール（2027年5月1日（土）・2日（日））</h2>
 
 <div class="fl-venue">
@@ -427,8 +471,18 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
 
+<p>直近の2つのアリーナツアーの両方で歌われた曲（大手報道のセットリストから）：</p>
+
+<ul class="setl-top"><li>Crazy Crazy</li><li>Unique Tigers</li><li>LEVEL UP</li><li>Tokyo Crazy Night</li><li>Say I do</li><li>DRIVIN&#x27; ME CRAZY</li><li>Okie Dokie!</li><li>Would You Like One?</li><li>Sweetest Tune</li><li>T.G.I. Friday Night</li><li>Underdogs</li><li>JUST DANCE!</li></ul>
+
+<div class="pf-cta">
+  <p>Travis Japanのライブにはじめて行く人へ</p>
+  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
+  <a class="btn" href="/guide/travisjapan-first-live/">トラジャのライブ初参戦ガイド（ペンライトの色・コール）</a>
+</div>
+
 {% include live-list.html group="travisjapan" title="Travis Japanのこれからの公演（参戦ガイド）" %}
 
-<p class="note">このページは2026年12月5日に、Travis Japan公式サイトの発表で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
+<p class="note">このページは2026年12月5日に、大手報道（BARKS・モデルプレス・THE FIRST TIMES・Real Sound）と公式YouTubeで確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
 
 </div>

@@ -2,7 +2,7 @@
 layout: post
 title: 櫻坂46 GMOアリーナさいたま公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『櫻坂46 アリーナツアー2027』のGMOアリーナさいたま公演（2027年4月21日（水）・22日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -28,6 +28,8 @@ sources:
   url: https://mdpr.jp/music/detail/4876813
 - label: THE FIRST TIMES（アリーナツアー2027）
   url: https://www.thefirsttimes.jp/news/0000919035/
+- label: GMOアリーナさいたまのイベント情報（開場・開演の時刻）
+  url: https://www.saitama-arena.co.jp/schedule/%e6%ab%bb%e5%9d%8246%e3%82%a2%e3%83%aa%e3%83%bc%e3%83%8a%e3%83%84%e3%82%a2%e3%83%bc2027%e3%80%8c%e3%82%bf%e3%82%a4%e3%83%88%e3%83%ab%e6%9c%aa%e5%ae%9a%e3%80%8d/
 - label: GMOアリーナさいたま公式サイト（電車でのご来場）
   url: https://www.saitama-arena.co.jp/access/train.html
 - label: アクセス（周辺地図・入口）
@@ -37,7 +39,7 @@ sources:
 shop_ids: []
 faq:
 - q: 櫻坂46のGMOアリーナさいたま公演はいつですか？
-  a: 2027年4月21日（水）・22日（木）です（櫻坂46 アリーナツアー2027）。2026年12月5日時点の公式発表で、変わることがあります。最新は櫻坂46の公式サイトで確かめてください。
+  a: 2027年4月21日（水）・22日（木）です（櫻坂46 アリーナツアー2027）。4月21日は開場16:30／開演19:00。4月22日は開場16:30／開演19:00。2026年12月5日時点の公式発表で、変わることがあります。最新は櫻坂46の公式サイトで確かめてください。
 - q: GMOアリーナさいたまの最寄り駅はどこですか？
   a: JR さいたま新都心駅です（徒歩3分）。JR埼京線 北与野駅からは徒歩7分。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
@@ -50,14 +52,14 @@ summary:
 events:
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-04-21'
-  start: ''
-  door: ''
+  start: '19:00'
+  door: '16:30'
   venue_key: saitama-super-arena
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-04-22'
-  start: ''
-  door: ''
+  start: '19:00'
+  door: '16:30'
   venue_key: saitama-super-arena
   url: https://mdpr.jp/music/detail/4876813
 thumbnail: /assets/img/posts/sakurazaka46-saitama-super-arena-2027-04/thumb.webp
@@ -91,18 +93,18 @@ thumbnail: /assets/img/posts/sakurazaka46-saitama-super-arena-2027-04/thumb.webp
 
 {% include venue-hotels.html key="saitama-super-arena" limit=3 top=true %}{% include hotels-link.html key="saitama-super-arena" %}
 
+<p class="first-live">はじめて櫻坂46のライブに行くなら：<a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'sakurazaka46-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 アリーナツアー2027まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
-  <li><b>2027年4月21日（水）</b></li>
-  <li><b>2027年4月22日（木）</b></li>
+  <li><b>2027年4月21日（水）</b><span>開場16:30／開演19:00</span></li>
+  <li><b>2027年4月22日（木）</b><span>開場16:30／開演19:00</span></li>
 </ul>
 
 <p>会場：<strong>GMOアリーナさいたま</strong>（）。公演名：櫻坂46 アリーナツアー2027。</p>
-
-<p class="note">開場・開演の時刻は、2026年12月5日時点ではまだ発表されていません。</p>
 
 <p class="note">日程はモデルプレスの報道より（スタジアムモード。6都市12公演。広島グリーンアリーナの公演もあります）。開場・開演の時刻とチケットの受付は、2026年12月5日時点で大手報道では見つかりませんでした。櫻坂46の公式の案内で確かめてください。</p>
 
@@ -180,6 +182,7 @@ thumbnail: /assets/img/posts/sakurazaka46-saitama-super-arena-2027-04/thumb.webp
 
 <ul>
   <li><a href="/guide/saitama-super-arena/">GMOアリーナさいたま ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'sakurazaka46-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 アリーナツアー2027まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.sakurazaka46.u }}">櫻坂46のお店一覧</a>（グループのページ）</li>
 </ul>
