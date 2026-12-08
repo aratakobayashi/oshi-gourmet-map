@@ -47,7 +47,7 @@ layout: default
       {%- capture _notes %}
       <p class="notice">掲載情報は{{ page.last_modified_at | default: page.date | date: "%Y年%-m月" }}時点のものです。閉店・移転していることがあるので、行く前にお店の最新情報を確かめてください。</p>
       {%- if page.checked_at and page.sources %}
-      <details class="notice notice--src"><summary>{{ page.checked_label | default: "この記事の情報" }}は{{ page.checked_at | date: "%Y年%-m月%-d日" }}に公式サイト（{{ page.sources.size }}件）で確かめた内容です。<span>確かめたページを見る</span></summary><ul>{% for src in page.sources %}<li><a href="{{ src.url }}" target="_blank" rel="noopener">{{ src.label }}</a></li>{% endfor %}</ul></details>
+      <details class="notice notice--src"><summary>{{ page.checked_label | default: "この記事の情報" }}は{{ page.checked_at | date: "%Y年%-m月%-d日" }}に{{ page.src_kind | default: "公式サイト" }}（{{ page.sources.size }}件）で確かめた内容です。<span>確かめたページを見る</span></summary><ul>{% for src in page.sources %}<li><a href="{{ src.url }}" target="_blank" rel="noopener">{{ src.label }}</a></li>{% endfor %}</ul></details>
       {%- endif %}
       {%- endcapture %}
       {%- unless page.techo %}{{ _notes }}{% endunless %}

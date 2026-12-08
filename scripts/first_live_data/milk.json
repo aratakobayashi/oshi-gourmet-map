@@ -1,0 +1,509 @@
+{
+ "slug": "milk-first-live",
+ "group": "milk",
+ "name": "M!LK",
+ "kana": "ミルク",
+ "aka": "",
+ "color": "#16a34a",
+ "checked_at": "2026-12-08",
+ "title": "M!LK（ミルク）ライブ初参戦ガイド｜メンバーカラー・定番曲・コール講座・アリーナツアー2026-2027",
+ "description": "M!LK（ミルク）のライブにはじめて行く人のために、大手報道・会場の公式サイト・公式YouTubeで確かめたことをまとめました。アリーナツアー『シャカリキレボリューション』（大阪城ホール 2026年12月25日・26日・横浜アリーナ 2027年1月15日〜17日）と『シャカリキレボリューションDX』（2027年4月〜）の日程と時刻、メンバーとメンバーカラー、大手報道のセットリストから定番曲、コール講座とライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
+ "shows": [
+  {
+   "label": "大阪城ホール",
+   "title": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+   "venue_key": "osaka-jo-hall",
+   "dates": [
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://www.osaka-johall.com/event/",
+   "src_label": "大阪城ホールのイベント情報",
+   "time_note": "12月26日は2回公演（1回目 開場11:30・開演12:30、2回目 開場16:30・開演17:30）"
+  },
+  {
+   "label": "横浜アリーナ",
+   "title": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」",
+   "venue_key": "yokohama-arena",
+   "dates": [
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17"
+   ],
+   "open": "17:00",
+   "start": "18:00",
+   "src": "https://sd-milk.com/pages/shakarikirevolution",
+   "src_label": "公式発表（2026年12月7日確認）",
+   "time_note": "時刻は1月15日のもの。16日・17日の時刻は公式の案内で"
+  },
+  {
+   "label": "真駒内セキスイハイムアイスアリーナ",
+   "title": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+   "venue_key": "makomanai-ice-arena",
+   "dates": [
+    "2027-04-10",
+    "2027-04-11"
+   ],
+   "open": "16:30",
+   "start": "17:30",
+   "src": "https://sd-milk.com/pages/shakarikirevolutiondx",
+   "src_label": "公式発表（2026年12月7日確認）",
+   "time_note": "4月11日は2回公演（開演12:00・17:00）"
+  },
+  {
+   "label": "国立代々木競技場 第一体育館",
+   "title": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+   "venue_key": "yoyogi-national-gymnasium",
+   "dates": [
+    "2027-05-08",
+    "2027-05-09",
+    "2027-05-10"
+   ],
+   "open": "16:30",
+   "start": "17:30",
+   "src": "https://sd-milk.com/pages/shakarikirevolutiondx",
+   "src_label": "公式発表（2026年12月7日確認）",
+   "time_note": "5月10日は開場16:00・開演17:00"
+  },
+  {
+   "label": "大阪城ホール",
+   "title": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+   "venue_key": "osaka-jo-hall",
+   "dates": [
+    "2027-05-19"
+   ],
+   "open": "17:00",
+   "start": "18:00",
+   "src": "https://sd-milk.com/pages/shakarikirevolutiondx",
+   "src_label": "公式発表（2026年12月7日確認）"
+  },
+  {
+   "label": "盛岡タカヤアリーナ",
+   "title": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+   "venue_key": "morioka-takaya-arena",
+   "dates": [
+    "2027-06-12",
+    "2027-06-13"
+   ],
+   "open": "16:30",
+   "start": "17:30",
+   "src": "https://sd-milk.com/pages/shakarikirevolutiondx",
+   "src_label": "公式発表（2026年12月7日確認）",
+   "time_note": "6月13日は2回公演（開演12:30・17:30）"
+  },
+  {
+   "label": "マリンメッセ福岡A館",
+   "title": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+   "venue_key": "marine-messe-fukuoka",
+   "dates": [
+    "2027-06-26",
+    "2027-06-27"
+   ],
+   "open": "16:30",
+   "start": "17:30",
+   "src": "https://sd-milk.com/pages/shakarikirevolutiondx",
+   "src_label": "公式発表（2026年12月7日確認）",
+   "time_note": "6月27日は2回公演（開演12:30・17:30）"
+  },
+  {
+   "label": "クロコくんホール",
+   "title": "M!LK ARENA TOUR 2027「シャカリキレボリューションDX」",
+   "venue_key": "nippon-gaishi-hall",
+   "dates": [
+    "2027-07-14",
+    "2027-07-15"
+   ],
+   "open": "17:00",
+   "start": "18:00",
+   "src": "https://sd-milk.com/pages/shakarikirevolutiondx",
+   "src_label": "公式発表（2026年12月7日確認）",
+   "time_note": "7月15日は2回公演（開演12:30・17:30）"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'milk-arena-tour-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}\">M!LK アリーナツアー「シャカリキレボリューション」・「DX」まとめ（日程・時刻・近くの宿）</a>",
+ "intro": "M!LK（ミルク）のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、定番曲とコール講座・ライブ映像、帰りの宿までを、<strong>大手報道・会場の公式サイト・公式YouTubeで確かめたこと</strong>だけでまとめました。アリーナツアーは、いま開催中の『シャカリキレボリューション』（2027年1月まで）と、2027年4月からの『シャカリキレボリューションDX』の<strong>2つのツアー</strong>です。",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>M!LK公式サイトの案内</strong>で確かめてください（このサイトでは公式サイトの中身を読めていないため、大手報道と会場の公式サイトで確かめられたことだけを載せています）。",
+ "three": [
+  [
+   "時刻を確かめる",
+   "大阪城ホールは12月25日が開場16:00・開演17:00、26日は2回公演で開演12:30・17:30（大阪城ホールのイベント情報）。横浜アリーナは1月15日が開演18:00（公式発表）。ほかの日の時刻は公式の案内で"
+  ],
+  [
+   "推しのメンバーカラーを決める",
+   "佐野勇斗はピーチヒップピンク岡崎・塩﨑太智はサファイアブルー・曽野舜太はハッピーレッド・山中柔太朗はクリスタルホワイト・吉田仁人はきらめきイエロー（THE FIRST TIMES）"
+  ],
+  [
+   "コール講座とライブ映像で予習",
+   "公式YouTubeに「好きすぎて滅！」のコール講座（塩﨑太智が監修）と、これまでのツアーのライブ映像があります"
+  ]
+ ],
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "チケットの受け取り方・本人確認・持ち込みの決まりは公式の案内で"
+  ],
+  [
+   "{open}",
+   "開場",
+   "大阪城ホールの12月26日は2回公演。自分の回の時刻を確かめる"
+  ],
+  [
+   "{start}",
+   "開演",
+   "コールの予習は公式YouTubeのコール講座で"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "身分証明書（本人確認があるかは公式の案内で）"
+  ],
+  [
+   "light",
+   "ペンライト（推しのメンバーカラー）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（各会場の会場ガイドに）"
+  ],
+  "ng_acts": [
+   "公演ごとの決まり（撮影・応援グッズなど）は、公式の案内で確かめる"
+  ],
+  "ok": [
+   "これまでのライブでは、客席とのコール＆レスポンスで盛り上がる場面が多いと報じられています（<a href=\"https://www.thefirsttimes.jp/report/0000764103/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）",
+   "2026年2月の「SMILE POP!」ファイナルでは、アンコールで撮影OKのアナウンスがあったと報じられました。公演ごとに案内が違うので、当日のアナウンスに従ってください"
+  ],
+  "note": "このツアーの持ち込み・撮影・声出しの決まりは、大手報道では見つかりませんでした（2026年12月8日時点）。出典：<a href=\"https://www.thefirsttimes.jp/report/0000764103/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://realsound.jp/2026/03/post-2320794.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "M!LKのメンバーカラーは、<strong>佐野勇斗がピーチヒップピンク岡崎・塩﨑太智がサファイアブルー・曽野舜太がハッピーレッド・山中柔太朗がクリスタルホワイト・吉田仁人がきらめきイエロー</strong>です（<a href=\"https://www.thefirsttimes.jp/column/0000710800/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。2026年2月の「SMILE POP!」ファイナルでは、映像に合わせて会場中のペンライトを同じ色にそろえる曲や、ペンライトを使ってメンバーと一緒に踊る時間があったと報じられています（<a href=\"https://www.thefirsttimes.jp/report/0000764103/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。このツアーのペンライトについての報道は、2026年12月8日時点では見つかりませんでした。",
+  "colors": [
+   [
+    "ピーチヒップピンク岡崎（佐野勇斗）",
+    "#f9a8b8"
+   ],
+   [
+    "サファイアブルー（塩﨑太智）",
+    "#2563eb"
+   ],
+   [
+    "ハッピーレッド（曽野舜太）",
+    "#ef4444"
+   ],
+   [
+    "クリスタルホワイト（山中柔太朗）",
+    "#f1f5f9"
+   ],
+   [
+    "きらめきイエロー（吉田仁人）",
+    "#facc15"
+   ]
+  ],
+  "note": "色の見本はイメージです。メンバーカラーの出典：<a href=\"https://www.thefirsttimes.jp/column/0000710800/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>。"
+ },
+ "members": {
+  "list": [
+   "佐野勇斗",
+   "塩﨑太智",
+   "曽野舜太",
+   "山中柔太朗",
+   "吉田仁人"
+  ],
+  "colors": {
+   "佐野勇斗": "#f472b6",
+   "塩﨑太智": "#2563eb",
+   "曽野舜太": "#ef4444",
+   "山中柔太朗": "#94a3b8",
+   "吉田仁人": "#eab308"
+  },
+  "note": "5人組で、リーダーは吉田仁人です。ファンの呼び名は「み！るきーず」、ファンクラブは「PREMIUM MILK」。生年月日とメンバーカラーは<a href=\"https://www.thefirsttimes.jp/column/0000710800/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。塩﨑太智はライブの演出も担当していると報じられています（同）。",
+  "birth": {
+   "佐野勇斗": "1998年3月23日",
+   "塩﨑太智": "2000年9月11日",
+   "曽野舜太": "2002年5月3日",
+   "山中柔太朗": "2001年12月23日",
+   "吉田仁人": "1999年12月15日"
+  }
+ },
+ "call": {
+  "text": "M!LKの公式YouTubeには、<strong>「好きすぎて滅！」のコール講座</strong>があります。コールは塩﨑太智が監修したと報じられています（<a href=\"https://www.thefirsttimes.jp/column/0000710800/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。これまでのライブでも、「エビバディグッジョブ！」で佐野勇斗が考えたコールを客席と合わせたり、「テルネロファイター」で客席から声が上がったりと、コール＆レスポンスで盛り上がる様子が伝えられています（<a href=\"https://www.thefirsttimes.jp/report/0000764103/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://www.thefirsttimes.jp/report/0000656274/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。このツアーの声出しの決まりは、公式の案内で確かめてください。",
+  "memo": "はじめてなら、公式YouTubeのコール講座とライブ映像で、曲の流れや客席の雰囲気を見ておくのが確実です。",
+  "channel": "M!LK",
+  "videos": [
+   [
+    "kGZ2nRDG8-w",
+    "好きすぎて滅！",
+    "コール講座（公式YouTube）"
+   ],
+   [
+    "m3ueb5-oGZk",
+    "イイじゃん",
+    "CONCERT TOUR 2025 “M!X” より"
+   ],
+   [
+    "lE9JbPeSRzk",
+    "Buffalo Shuffle",
+    "CONCERT TOUR 2025 “M!X” より"
+   ],
+   [
+    "RxxZ-1LagZs",
+    "テルネロファイター",
+    "ARENA TOUR 2024「I CAN DRINK!」より"
+   ],
+   [
+    "QK3F8bn2a58",
+    "テレパシー",
+    "CONCERT TOUR 2023「CHECKMATE」より"
+   ],
+   [
+    "cmIkXDf1dvQ",
+    "ハピダン",
+    "Official Live Clip"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道に載った直近の3つのステージのセットリスト（2026年9月の「ROCK IN JAPAN FESTIVAL 2026」・2026年2月のアリーナツアー「SMILE POP!」ファイナル・2024年6月の全国ツアー「HERO」ファイナル）を比べました。<strong>2つ以上で歌われたのは9曲</strong>。『シャカリキレボリューション』で歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "直近の3つのステージのうち2つ以上で歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "ブルーシャワー",
+   "labyrinth",
+   "好きすぎて滅！",
+   "イイじゃん",
+   "Kiss Plan",
+   "ハピダン",
+   "爆裂愛してる",
+   "テレパシー",
+   "テルネロファイター"
+  ],
+  "sets": [
+   {
+    "title": "ROCK IN JAPAN FESTIVAL 2026（2026年9月20日 GRASS STAGE）",
+    "parts": [
+     [
+      "セットリスト",
+      "好きすぎて滅！／You!Joy!Parade!／Kiss Plan／イイじゃん／テルネロファイター／しおざきわんだーらんど／時空超えてユニバース／アイドルパワー／爆裂愛してる"
+     ]
+    ],
+    "src": [
+     "Billboard JAPAN",
+     "https://www.billboard-japan.com/d_news/detail/165728/2",
+     "フェスの出演"
+    ]
+   },
+   {
+    "title": "ARENA TOUR 2025-2026「SMILE POP!」ファイナル（2026年2月11日 国立代々木競技場 第一体育館）",
+    "parts": [
+     [
+      "本編",
+      "Love Drive／ブルーシャワー／HIKARI／SAY YEAH／Aiシャンデリア／チラチLOVE／シアワシェイク／We’re Here!!／labyrinth／energy／男子スイーツ部発足します／エビバディグッジョブ！／好きすぎて滅！／おもちゃのつるぎ／晴れのち曇り時々虹／イイじゃん／wan／Kiss Plan／Bad Liar／アオノオト／ハピダン／Goin’ Down／爆裂愛してる"
+     ],
+     [
+      "アンコール",
+      "テレパシー／イイじゃん／好きすぎて滅！"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000764103/",
+     "「爆裂愛してる」はこの日だけのサプライズ"
+    ]
+   },
+   {
+    "title": "CONCERT TOUR 2024「HERO」ファイナル（2024年6月9日 ぴあアリーナMM）",
+    "parts": [
+     [
+      "本編",
+      "Over The Storm／ボクノアカシ／ハロー！／ハナキン！／テレパシー／奇跡が空に恋を響かせた／Weekend／パッパラ・シュビドゥ・ヴァァァァァァァ／labyrinth／ジブンエール／妄想ドン・キホーテ／ブルーシャワー／交差点、信号、君と僕／最愛（塩崎・山中・曽野）／何処へ（佐野・吉田）／Amore〜僕は君に愛を叫ぶ〜／May／Kiss Plan／ピースサイン"
+     ],
+     [
+      "アンコール",
+      "桜咲く頃には／テルネロファイター／ハピダン"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4298758",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた前回のアリーナツアーと、いまのツアーの発表です。",
+ "past": [
+  [
+   "前回のアリーナツアー「SMILE POP!」（2025〜2026年）",
+   "神戸・愛知・東京の3会場。ファイナルの代々木第一体育館は2日間で3公演、見切れ席も含めて売り切れ。高校生のブラスバンドとの共演や、ステージの滑り台・トロッコ、最後はババ抜きで負けたメンバーが水をかぶる恒例のバラエティ企画があった",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000764103/"
+  ],
+  [
+   "全国ツアー「M!X」（2025年）",
+   "横浜アリーナ2日間を含めて5万5千人。ツアーの演出は塩﨑太智が担当し、アンコールの「イイじゃん」は撮影OKのアナウンスがあった。最後はイントロクイズで負けたメンバーがパイを受ける罰ゲーム",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000656274/"
+  ],
+  [
+   "『シャカリキレボリューション』の発表",
+   "「SMILE POP!」ファイナル（2026年2月11日）で発表。グループ史上最大の約16万人を動員する予定で、2026年9月から2027年1月まで6都市13公演",
+   "Real Sound",
+   "https://realsound.jp/2026/02/post-2304141.html"
+  ],
+  [
+   "『シャカリキレボリューションDX』の発表",
+   "結成12周年の日（2026年11月24日）の生配信で発表。「シャカリキレボリューション」からさらにパワーアップした内容で、2027年4月の北海道から7都市を回る",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4882784"
+  ]
+ ],
+ "album": {
+  "title": "LOVE ENG!NE",
+  "text": "2026年9月16日発売の1stミニアルバム『LOVE ENG!NE』は、「好きすぎて滅！」「爆裂愛してる」に続く“愛”をテーマにした3部作の完結編です。M!LKはこのアルバムをひっさげて『シャカリキレボリューション』を開催しています（<a href=\"https://barks.jp/news/1087324/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。収録曲は次の5曲です（メンバーのソロ盤には、ほかにボーナストラックが入っています）。",
+  "tracks": [
+   "時空超えてユニバース",
+   "You!Joy!Parade!",
+   "Don’t let me down!",
+   "アイドルパワー",
+   "僕のすべては君のもの"
+  ],
+  "live_songs": [],
+  "note": "ツアーでどの曲が歌われているかは、大手報道では確かめられていません。「時空超えてユニバース」「You!Joy!Parade!」「アイドルパワー」は2026年9月20日のROCK IN JAPAN FESTIVAL（<a href=\"https://www.billboard-japan.com/d_news/detail/165728/2\" target=\"_blank\" rel=\"noopener\">Billboard JAPAN</a>）、「僕のすべては君のもの」は11月24日の生配信（<a href=\"https://www.thefirsttimes.jp/news/0000925410/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）で歌われました。収録曲の出典：<a href=\"https://barks.jp/news/1087324/\" target=\"_blank\" rel=\"noopener\">BARKS</a>。"
+ },
+ "goods": [
+  [
+   "ツアーのグッズ",
+   "2026年12月8日時点では、大手報道は見つかりませんでした。公式の案内で確かめてください"
+  ]
+ ],
+ "fc_note": "ファンクラブは「PREMIUM MILK」です（<a href=\"https://www.thefirsttimes.jp/column/0000710800/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。『シャカリキレボリューション』のチケットでは、会員限定の先行受付があったと報じられています（<a href=\"https://realsound.jp/2026/02/post-2304141.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。",
+ "official_links": [
+  [
+   "ARENA TOUR 2026-2027「シャカリキレボリューション」特設サイト",
+   "https://sd-milk.com/pages/shakarikirevolution",
+   "日程・チケット・注意事項"
+  ],
+  [
+   "ARENA TOUR 2027「シャカリキレボリューションDX」特設サイト",
+   "https://sd-milk.com/pages/shakarikirevolutiondx",
+   "日程・開場開演・チケット"
+  ],
+  [
+   "M!LK公式サイト",
+   "https://sd-milk.com/",
+   "お知らせ・ファンクラブ"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@mlk413",
+   "コール講座・ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "大阪城ホールはクリスマス（12月25日は金曜の17時開演、26日は土曜の2回公演）、横浜アリーナは1月15日（金）〜17日（日）です。「DX」は4月の札幌から7月の名古屋まで、週末の2回公演や平日の夜の公演もあります。終演の時刻は報じられていません。遠くから行く人や続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "THE FIRST TIMES（M!LKとは？：メンバー・生年月日・メンバーカラー・コール講座）",
+   "https://www.thefirsttimes.jp/column/0000710800/"
+  ],
+  [
+   "THE FIRST TIMES（「SMILE POP!」ファイナルのライブレポート・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000764103/"
+  ],
+  [
+   "Real Sound（「SMILE POP!」ファイナルのライブレポート）",
+   "https://realsound.jp/2026/03/post-2320794.html"
+  ],
+  [
+   "THE FIRST TIMES（「M!X」ファイナルのライブレポート）",
+   "https://www.thefirsttimes.jp/report/0000656274/"
+  ],
+  [
+   "モデルプレス（「HERO」ファイナルのセットリスト）",
+   "https://mdpr.jp/music/detail/4298758"
+  ],
+  [
+   "Billboard JAPAN（ROCK IN JAPAN FESTIVAL 2026のセットリスト）",
+   "https://www.billboard-japan.com/d_news/detail/165728/2"
+  ],
+  [
+   "Real Sound（『シャカリキレボリューション』の発表）",
+   "https://realsound.jp/2026/02/post-2304141.html"
+  ],
+  [
+   "モデルプレス（『シャカリキレボリューション』の日程）",
+   "https://mdpr.jp/music/detail/4729092"
+  ],
+  [
+   "THE FIRST TIMES（『シャカリキレボリューションDX』の日程）",
+   "https://www.thefirsttimes.jp/news/0000925410/"
+  ],
+  [
+   "モデルプレス（『シャカリキレボリューション DX』の発表）",
+   "https://mdpr.jp/music/detail/4882784"
+  ],
+  [
+   "BARKS（1stミニアルバム『LOVE ENG!NE』）",
+   "https://barks.jp/news/1087324/"
+  ],
+  [
+   "大阪城ホール イベント情報（12月25日・26日の時刻）",
+   "https://www.osaka-johall.com/event/"
+  ]
+ ],
+ "summary": [
+  "アリーナツアーは2つ。『シャカリキレボリューション』は大阪城ホール 2026年12月25日（金）開演17:00・26日（土）開演12:30／17:30、横浜アリーナ 2027年1月15日（金）開演18:00〜17日（日）が最終",
+  "『シャカリキレボリューションDX』は2027年4月10日の真駒内セキスイハイムアイスアリーナから7月の広島グリーンアリーナまで7都市（公式発表・THE FIRST TIMES）",
+  "メンバーカラーは 佐野勇斗＝ピーチヒップピンク岡崎・塩﨑太智＝サファイアブルー・曽野舜太＝ハッピーレッド・山中柔太朗＝クリスタルホワイト・吉田仁人＝きらめきイエロー（THE FIRST TIMES）",
+  "公式YouTubeに「好きすぎて滅！」のコール講座とライブ映像。直近の3つのステージのうち2つ以上で歌われた曲は9曲",
+  "入場・チケット・会場での決まりは、M!LK公式サイトの案内で確かめる"
+ ],
+ "faq": [
+  [
+   "M!LKのアリーナツアーは2つあるのですか？",
+   "はい。2026年9月から2027年1月までの『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』（6都市13公演）と、2027年4月からの『M!LK ARENA TOUR 2027「シャカリキレボリューションDX」』（7都市）です。「DX」は結成12周年の日の生配信で発表され、「シャカリキレボリューション」からさらにパワーアップした内容と報じられています（Real Sound・モデルプレス）。"
+  ],
+  [
+   "大阪城ホール公演の開演は何時ですか？",
+   "2026年12月25日（金）は開場16:00・開演17:00、26日（土）は2回公演で、1回目が開場11:30・開演12:30、2回目が開場16:30・開演17:30です（大阪城ホールのイベント情報）。"
+  ],
+  [
+   "M!LKのメンバーカラーは？",
+   "佐野勇斗がピーチヒップピンク岡崎、塩﨑太智がサファイアブルー、曽野舜太がハッピーレッド、山中柔太朗がクリスタルホワイト、吉田仁人がきらめきイエローです（THE FIRST TIMESの記事より）。"
+  ],
+  [
+   "コールの予習はどうすればいい？",
+   "公式YouTubeに「好きすぎて滅！」のコール講座があります（塩﨑太智が監修）。このサイトではコール表や歌詞は載せていません。声出しの決まりは公式の案内で確かめてください。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年9月16日発売の1stミニアルバム『LOVE ENG!NE』です。M!LKはこのアルバムをひっさげて『シャカリキレボリューション』を開催しています（BARKS）。"
+  ],
+  [
+   "チケットや入場の決まりは？",
+   "このサイトでは大手報道と会場の公式サイトで確かめられたことだけを載せていて、入場・持ち込みの決まりの報道は見つかりませんでした（2026年12月8日時点）。M!LK公式サイトの案内で確かめてください。"
+  ],
+  [
+   "ファンの呼び名は？",
+   "「み！るきーず」です。ファンクラブは「PREMIUM MILK」です（THE FIRST TIMES）。"
+  ]
+ ],
+ "tour_page_word": "アリーナツアー",
+ "source_note": "大手報道・会場の公式サイト・公式YouTube"
+}

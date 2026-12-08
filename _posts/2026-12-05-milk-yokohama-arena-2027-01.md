@@ -2,10 +2,10 @@
 layout: post
 title: M!LK 横浜アリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
-description: 『M!LK アリーナツアー『シャカリキレボリューション』』の横浜アリーナ公演（2027年1月15日（金）・16日（土）・17日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
+description: 『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』の横浜アリーナ公演（2027年1月15日（金）・16日（土）・17日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
 group: milk
 genre: ライブ
 article_type: live
@@ -17,7 +17,7 @@ live_dates:
 live_end: '2027-01-17'
 tags:
 - M!LK
-- M!LK アリーナツアー『シャカリキレボリューション』
+- M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
 - 横浜アリーナ
 - ライブ
 - 参戦
@@ -38,50 +38,51 @@ sources:
 shop_ids: []
 faq:
 - q: M!LKの横浜アリーナ公演はいつですか？
-  a: 2027年1月15日（金）・16日（土）・17日（日）です（M!LK アリーナツアー『シャカリキレボリューション』）。1月15日は開場17:00／開演18:00。2026年12月5日時点の公式発表で、変わることがあります。最新はM!LKの公式サイトで確かめてください。
+  a: 2027年1月15日（金）・16日（土）・17日（日）です（M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」）。1月15日は開場17:00／開演18:00。2026年12月5日時点の公式発表で、変わることがあります。最新はM!LKの公式サイトで確かめてください。
 - q: 横浜アリーナの最寄り駅はどこですか？
   a: 地下鉄ほか 新横浜駅です（出口7・8 徒歩4分）。JR 新横浜駅からは北口・東口 徒歩5分。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、横浜アリーナから近い順に宿を載せています（楽天トラベル）。「横浜アリーナ周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『M!LK アリーナツアー『シャカリキレボリューション』』の横浜アリーナ公演は2027年1月15日（金）・16日（土）・17日（日）（2026年12月5日時点の公式発表）
+- 『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』の横浜アリーナ公演は2027年1月15日（金）・16日（土）・17日（日）（2026年12月5日時点の公式発表）
 - 最寄り駅は地下鉄ほか 新横浜駅（出口7・8 徒歩4分）。JR 新横浜駅からは北口・東口 徒歩5分
 - 会場の近くのほかの推しの聖地
 events:
-- name: M!LK アリーナツアー『シャカリキレボリューション』
+- name: M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
   date: '2027-01-15'
   start: '18:00'
   door: '17:00'
   venue_key: yokohama-arena
-  url: https://www.osaka-johall.com/event/
-- name: M!LK アリーナツアー『シャカリキレボリューション』
+  url: https://mdpr.jp/music/detail/4729092
+- name: M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
   date: '2027-01-16'
   start: ''
   door: ''
   venue_key: yokohama-arena
-  url: https://www.osaka-johall.com/event/
-- name: M!LK アリーナツアー『シャカリキレボリューション』
+  url: https://mdpr.jp/music/detail/4729092
+- name: M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
   date: '2027-01-17'
   start: ''
   door: ''
   venue_key: yokohama-arena
-  url: https://www.osaka-johall.com/event/
+  url: https://mdpr.jp/music/detail/4729092
 thumbnail: /assets/img/posts/milk-yokohama-arena-2027-01/thumb.webp
 ---
 <div class="pf" style="--pc:#16a34a">
 
 
 
-{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。M!LKのこれからの公演は<a href="https://www.osaka-johall.com/event/" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
+{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。M!LKのこれからの公演は<a href="https://mdpr.jp/music/detail/4729092" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
 
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'milk-arena-tour-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">M!LK アリーナツアー2026-2027「シャカリキレボリューション」＆2027「DX」まとめ</a></p>
 {% include live-list.html group="milk" title="M!LKのこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>M!LK</strong>『M!LK アリーナツアー『シャカリキレボリューション』』の<strong>横浜アリーナ</strong>公演は、<strong>2027年1月15日（金）・16日（土）・17日（日）</strong>です（<a href="https://www.osaka-johall.com/event/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月5日時点）。この記事では、横浜アリーナへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
+<p><strong>M!LK</strong>『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』の<strong>横浜アリーナ</strong>公演は、<strong>2027年1月15日（金）・16日（土）・17日（日）</strong>です（<a href="https://mdpr.jp/music/detail/4729092" target="_blank" rel="noopener">発表を伝える記事</a>・2026年12月5日時点）。この記事では、横浜アリーナへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
 
 <p class="live-cd" data-d="2027-01-15" data-e="2027-01-17"><b>公演日</b>2027年1月15日（金）・16日（土）・17日（日）</p>
 
@@ -97,6 +98,10 @@ thumbnail: /assets/img/posts/milk-yokohama-arena-2027-01/thumb.webp
 
 {% include venue-hotels.html key="yokohama-arena" limit=3 top=true %}{% include hotels-link.html key="yokohama-arena" %}
 
+<p class="first-live">はじめてM!LKのライブに行くなら：<a href="/guide/milk-first-live/">M!LKのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'milk-arena-tour-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">M!LK アリーナツアー2026-2027「シャカリキレボリューション」＆2027「DX」まとめ</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -105,11 +110,11 @@ thumbnail: /assets/img/posts/milk-yokohama-arena-2027-01/thumb.webp
   <li><b>2027年1月17日（日）</b></li>
 </ul>
 
-<p>会場：<strong>横浜アリーナ</strong>（）。公演名：M!LK アリーナツアー『シャカリキレボリューション』。</p>
+<p>会場：<strong>横浜アリーナ</strong>（）。公演名：M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」。</p>
 
 <p class="note">日程はモデルプレスの報道より（1月17日がツアーの最終公演。1月16日は2回公演）。1月16日・17日の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。公式の案内で確かめてください。</p>
 
-<p class="note">日程・時刻は2026年12月5日時点の<a href="https://www.osaka-johall.com/event/" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
+<p class="note">日程・時刻は2026年12月5日時点の<a href="https://mdpr.jp/music/detail/4729092" target="_blank" rel="noopener">発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
 
 <h2 id="access">会場への行き方</h2>
 
@@ -182,6 +187,8 @@ thumbnail: /assets/img/posts/milk-yokohama-arena-2027-01/thumb.webp
 
 <ul>
   <li><a href="/guide/yokohama-arena/">横浜アリーナ ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/milk-first-live/">M!LKのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'milk-arena-tour-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">M!LK アリーナツアー2026-2027「シャカリキレボリューション」＆2027「DX」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は横浜アリーナの公式サイトにもとづきます。</p>

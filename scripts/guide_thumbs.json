@@ -1061,5 +1061,117 @@
   ],
   "logo_text": "TXT",
   "logo_sub": "FIRST LIVE"
+ },
+ "tokisen-first-live": {
+  "label": "はじめてのライブ",
+  "title": "超とき宣",
+  "sub": "超とき宣のライブに\nはじめて行く人へ",
+  "chips": [
+   "横浜スタジアム",
+   "メンバーカラー",
+   "定番曲7曲",
+   "コールガイド"
+  ],
+  "color": "#f472b6",
+  "group": "tokisen",
+  "logo_text": "超とき宣",
+  "logo_sub": "FIRST LIVE",
+  "bg": [
+   "#2a0a1c",
+   "#4a1236",
+   "#14040e"
+  ],
+  "lights": [
+   "#3b82f6",
+   "#ef4444",
+   "#f472b6",
+   "#fde047",
+   "#22c55e",
+   "#f97316"
+  ]
+ },
+ "tokisen-live-2027": {
+  "label": "ライブまとめ",
+  "title": "超とき宣",
+  "sub": "ラストワンマン 横浜スタジアム\nときめけみらいへTOUR 2027",
+  "chips": [
+   "京王アリーナ 12.12・13",
+   "札幌・大阪・福岡 3月",
+   "横浜スタジアム 4.24・25",
+   "近くの宿"
+  ],
+  "color": "#f472b6",
+  "group": "tokisen",
+  "logo_text": "超とき宣",
+  "logo_sub": "LAST ONE-MAN",
+  "bg": [
+   "#2a0a1c",
+   "#4a1236",
+   "#14040e"
+  ],
+  "lights": [
+   "#3b82f6",
+   "#ef4444",
+   "#f472b6",
+   "#fde047",
+   "#22c55e",
+   "#f97316"
+  ],
+  "out": "assets/img/posts/tokisen-live-2027/thumb"
+ },
+ "milk-first-live": {
+  "color": "#16a34a",
+  "group": "milk",
+  "bg": [
+   "#06200f",
+   "#0b3a1c",
+   "#030f07"
+  ],
+  "lights": [
+   "#f9a8b8",
+   "#2563eb",
+   "#ef4444",
+   "#f1f5f9",
+   "#facc15"
+  ],
+  "label": "はじめてのライブ",
+  "title": "M!LK",
+  "sub": "M!LKのライブに\nはじめて行く人へ",
+  "chips": [
+   "アリーナツアー",
+   "メンバーカラー",
+   "コール講座",
+   "定番曲9曲"
+  ],
+  "logo_text": "M!LK",
+  "logo_sub": "FIRST LIVE"
+ },
+ "milk-arena-tour-2026-2027": {
+  "color": "#16a34a",
+  "group": "milk",
+  "bg": [
+   "#06200f",
+   "#0b3a1c",
+   "#030f07"
+  ],
+  "lights": [
+   "#f9a8b8",
+   "#2563eb",
+   "#ef4444",
+   "#f1f5f9",
+   "#facc15"
+  ],
+  "label": "ツアーまとめ",
+  "title": "M!LK",
+  "sub": "ARENA TOUR 2026-2027\nシャカリキレボリューション＆DX",
+  "chips": [
+   "大阪 12.25・26",
+   "横浜 1.15〜17",
+   "DX 4.10〜",
+   "近くの宿"
+  ],
+  "logo_text": "M!LK",
+  "logo_sub": "ARENA",
+  "out": "assets/img/posts/milk-arena-tour-2026-2027/thumb"
  }
 }
