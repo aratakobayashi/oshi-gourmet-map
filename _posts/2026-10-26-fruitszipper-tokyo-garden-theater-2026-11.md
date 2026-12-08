@@ -2,7 +2,7 @@
 layout: post
 title: FRUITS ZIPPER（ふるっぱー） 東京ガーデンシアター公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-10-26'
 checked_label: 公演の日程と会場のルール
 description: 『FRUITS ZIPPER JAPAN TOUR 2026 - AUTUMN - Secret Code』の東京ガーデンシアター公演（2026年11月14日（土）・15日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にFRUITS ZIPPERのメンバーが行ったお店が2軒をまとめました。日程は2026年10月26日時点の公式発表です。
@@ -74,7 +74,7 @@ thumbnail: /assets/img/posts/fruitszipper-tokyo-garden-theater-2026-11/thumb.web
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
-<p><b>11月15日公演（オリコン）</b>：日替わり曲を含む全19曲を披露したと報じられています（全曲のセットリストは報道に載っていません）。（<a href="https://www.oricon.co.jp/news/2492371/full/" target="_blank" rel="noopener">公式のお知らせ</a>）</p>
+<p><b>11月15日公演（オリコン）</b>：日替わり曲を含む全19曲を披露したと報じられています（全曲のセットリストは報道に載っていません）。（<a href="https://www.oricon.co.jp/news/2492371/full/" target="_blank" rel="noopener">伝える記事</a>）</p>
 {% include live-list.html group="fruitszipper" title="FRUITS ZIPPERのこれからの公演" %}
 </section>{% endif %}
 
@@ -93,6 +93,8 @@ thumbnail: /assets/img/posts/fruitszipper-tokyo-garden-theater-2026-11/thumb.web
 </div>
 
 {% include venue-hotels.html key="tokyo-garden-theater" limit=3 top=true %}{% include hotels-link.html key="tokyo-garden-theater" %}
+
+<p class="first-live">はじめてFRUITS ZIPPERのライブに行くなら：<a href="/guide/fruitszipper-first-live/">ふるっぱーのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -187,6 +189,7 @@ thumbnail: /assets/img/posts/fruitszipper-tokyo-garden-theater-2026-11/thumb.web
 
 <ul>
   <li><a href="/guide/tokyo-garden-theater/">東京ガーデンシアター ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/fruitszipper-first-live/">ふるっぱーのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.fruitszipper.u }}">FRUITS ZIPPERのお店一覧</a>（グループのページ）</li>
 </ul>
 

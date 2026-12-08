@@ -311,7 +311,8 @@ def build(slug, ctx):
     else:
         aft.append('<p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>')
     for t_, x_, u_ in spec.get('after') or []:
-        aft.append(f'<p><b>{T.esc(t_)}</b>：{T.esc(x_)}（<a href="{T.esc(u_)}" target="_blank" rel="noopener">公式のお知らせ</a>）</p>')
+        _al = '伝える記事' if any(x in u_ for x in NEWS) else '公式のお知らせ'
+        aft.append(f'<p><b>{T.esc(t_)}</b>：{T.esc(x_)}（<a href="{T.esc(u_)}" target="_blank" rel="noopener">{_al}</a>）</p>')
     if hub:
         aft.append(f'<p class="first-live">ほかの会場の日程・セトリは：<a href="{{% for p in site.posts %}}{{% if p.slug == \'{hub["slug"]}\' %}}{{{{ p.url }}}}{{% endif %}}{{% endfor %}}">{aka_or} {hub["title_core"]}まとめ</a></p>')
     aft.append(f'{{% include live-list.html group="{g}" title="{T.esc(gl)}のこれからの公演" %}}')
