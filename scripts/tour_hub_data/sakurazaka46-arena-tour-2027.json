@@ -30,5 +30,7 @@
  "checked_at": "2026-12-05",
  "goods": [],
  "setlists": [],
- "setlist_pending": "セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。"
+ "setlist_pending": "セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "first_live": "sakurazaka46-first-live",
+ "source_note": "大手報道（モデルプレス・THE FIRST TIMES・Billboard JAPAN）と会場の公式サイト（クロコくんホール・大阪城ホール・GMOアリーナさいたま）"
 }

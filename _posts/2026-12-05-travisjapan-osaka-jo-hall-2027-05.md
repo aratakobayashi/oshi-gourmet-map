@@ -2,7 +2,7 @@
 layout: post
 title: Travis Japan（トラジャ） 大阪城ホール公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『Travis Japan Concert Tour 2027 Jewelry Basket』の大阪城ホール公演（2027年5月1日（土）・2日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -96,6 +96,8 @@ thumbnail: /assets/img/posts/travisjapan-osaka-jo-hall-2027-05/thumb.webp
 
 {% include venue-hotels.html key="osaka-jo-hall" limit=3 top=true %}{% include hotels-link.html key="osaka-jo-hall" %}
 
+<p class="first-live">はじめてTravis Japanのライブに行くなら：<a href="/guide/travisjapan-first-live/">トラジャのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'travisjapan-jewelry-basket-2027' %}{{ p.url }}{% endif %}{% endfor %}">トラジャ コンサートツアー2027「Jewelry Basket」まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
@@ -107,7 +109,7 @@ thumbnail: /assets/img/posts/travisjapan-osaka-jo-hall-2027-05/thumb.webp
 
 <p>会場：<strong>大阪城ホール</strong>（）。公演名：Travis Japan Concert Tour 2027 Jewelry Basket。</p>
 
-<p class="note">日程と開演の時刻はBARKSの報道より（全7会場）。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
+<p class="note">日程と開演の時刻はBARKSの報道より（全8会場）。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
 
 <p class="note">日程・時刻は2026年12月5日時点の<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
 
@@ -183,6 +185,7 @@ thumbnail: /assets/img/posts/travisjapan-osaka-jo-hall-2027-05/thumb.webp
 
 <ul>
   <li><a href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/travisjapan-first-live/">トラジャのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'travisjapan-jewelry-basket-2027' %}{{ p.url }}{% endif %}{% endfor %}">トラジャ コンサートツアー2027「Jewelry Basket」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.travisjapan.u }}">Travis Japanのお店一覧</a>（グループのページ）</li>
 </ul>

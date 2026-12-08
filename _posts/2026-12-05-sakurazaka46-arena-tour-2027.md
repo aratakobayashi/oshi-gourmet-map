@@ -2,10 +2,11 @@
 layout: post
 title: 櫻坂46 アリーナツアー2027まとめ｜クロコくんホール・大阪城ホール・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館・GMOアリーナさいたまの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
-description: 櫻坂46 アリーナツアー2027（クロコくんホール 2027年3月10日（水）・11日（木）、大阪城ホール 2027年3月20日（土）・21日（日）、セキスイハイムスーパーアリーナ 2027年4月3日（土）・4日（日）、マリンメッセ福岡A館 2027年4月10日（土）・11日（日）、GMOアリーナさいたま 2027年4月21日（水）・22日（木））の日程と会場、会場ごとの近い宿と近くの櫻坂46の聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
+src_kind: 公式発表と大手報道
+description: 櫻坂46 アリーナツアー2027（クロコくんホール 2027年3月10日（水）・11日（木）、大阪城ホール 2027年3月20日（土）・21日（日）、セキスイハイムスーパーアリーナ 2027年4月3日（土）・4日（日）、マリンメッセ福岡A館 2027年4月10日（土）・11日（日）、GMOアリーナさいたま 2027年4月21日（水）・22日（木））の日程と会場、会場ごとの近い宿と近くの櫻坂46の聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の発表です。
 group: sakurazaka46
 genre: ライブ
 article_type: tourhub
@@ -43,39 +44,42 @@ sources:
   url: https://www.billboard-japan.com/d_news/detail/167467
 faq:
 - q: 櫻坂46 アリーナツアー2027の日程と会場は？
-  a: クロコくんホール（2027年3月10日（水）・11日（木））、大阪城ホール（2027年3月20日（土）・21日（日））、セキスイハイムスーパーアリーナ（2027年4月3日（土）・4日（日））、マリンメッセ福岡A館（2027年4月10日（土）・11日（日））、GMOアリーナさいたま（2027年4月21日（水）・22日（木））です。2026年12月5日時点の公式発表で、変わることがあります。
+  a: クロコくんホール（2027年3月10日（水）・11日（木））、大阪城ホール（2027年3月20日（土）・21日（日））、セキスイハイムスーパーアリーナ（2027年4月3日（土）・4日（日））、マリンメッセ福岡A館（2027年4月10日（土）・11日（日））、GMOアリーナさいたま（2027年4月21日（水）・22日（木））です。2026年12月5日時点の発表で、変わることがあります。
+- q: 開場・開演の時刻は？
+  a: 3月10日は開場17:30・開演19:00、3月11日は開場17:30・開演19:00、3月20日は開場16:00・開演17:30、3月21日は開場14:00・開演15:30、4月21日は開場16:30・開演19:00、4月22日は開場16:30・開演19:00です（日程はモデルプレスの報道より）。発表されていない公演の時刻は、櫻坂46の公式サイトで確かめてください。
 - q: セットリストは？
   a: セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。
 - q: 会場の近くの宿は？
   a: このページの会場ごとの「会場から近い宿」に、楽天トラベルの宿を会場から近い順に載せています。会場ごとの「近くのホテル」のページでは、最寄り駅ごとにさらに多くの宿を見られます。
 pr: true
 summary:
-- 櫻坂46 アリーナツアー2027はクロコくんホール 2027年3月10日（水）・11日（木）、大阪城ホール 2027年3月20日（土）・21日（日）、セキスイハイムスーパーアリーナ 2027年4月3日（土）・4日（日）、マリンメッセ福岡A館 2027年4月10日（土）・11日（日）、GMOアリーナさいたま 2027年4月21日（水）・22日（木）の5会場・10公演（2026年12月5日時点の公式発表）
+- 櫻坂46 アリーナツアー2027はクロコくんホール 2027年3月10日（水）・11日（木）、大阪城ホール 2027年3月20日（土）・21日（日）、セキスイハイムスーパーアリーナ 2027年4月3日（土）・4日（日）、マリンメッセ福岡A館 2027年4月10日（土）・11日（日）、GMOアリーナさいたま 2027年4月21日（水）・22日（木）の5会場・10公演（2026年12月5日時点の発表）
+- '発表されている時刻: 3月10日は開場17:30・開演19:00、3月11日は開場17:30・開演19:00、3月20日は開場16:00・開演17:30、3月21日は開場14:00・開演15:30、4月21日は開場16:30・開演19:00、4月22日は開場16:30・開演19:00'
 - 会場ごとに、会場から近い宿（楽天トラベル）と宿の検索、近くの櫻坂46の聖地、参戦ガイドをまとめています
 - セットリストは公演のあと、大手報道のライブレポートに載ったものだけを出典つきで載せます
 events:
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-03-10'
-  start: ''
-  door: ''
+  start: '19:00'
+  door: '17:30'
   venue_key: nippon-gaishi-hall
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-03-11'
-  start: ''
-  door: ''
+  start: '19:00'
+  door: '17:30'
   venue_key: nippon-gaishi-hall
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-03-20'
-  start: ''
-  door: ''
+  start: '17:30'
+  door: '16:00'
   venue_key: osaka-jo-hall
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-03-21'
-  start: ''
-  door: ''
+  start: '15:30'
+  door: '14:00'
   venue_key: osaka-jo-hall
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
@@ -104,14 +108,14 @@ events:
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-04-21'
-  start: ''
-  door: ''
+  start: '19:00'
+  door: '16:30'
   venue_key: saitama-super-arena
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-04-22'
-  start: ''
-  door: ''
+  start: '19:00'
+  door: '16:30'
   venue_key: saitama-super-arena
   url: https://mdpr.jp/music/detail/4876813
 thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
@@ -133,16 +137,16 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>3.10</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.11</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>大阪城ホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>大阪城ホール</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.10</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 19:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.11</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 19:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2027-03-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.20</b><small>土</small></span><span class="tl-v"><b>大阪城ホール</b><small>開場 16:00／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>3.21</b><small>日</small></span><span class="tl-v"><b>大阪城ホール</b><small>開場 14:00／開演 15:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'osaka-jo-hall' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 大阪城ホール公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>4.3</b><small>土</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>4.4</b><small>日</small></span><span class="tl-v"><b>セキスイハイムスーパーアリーナ</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'sekisui-heim-super-arena' and p.live_end == '2027-04-04' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 セキスイハイムスーパーアリーナ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>4.10</b><small>土</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 マリンメッセ福岡A館公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>4.11</b><small>日</small></span><span class="tl-v"><b>マリンメッセ福岡A館</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'marine-messe-fukuoka' and p.live_end == '2027-04-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 マリンメッセ福岡A館公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.21</b><small>水</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 GMOアリーナさいたま公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>4.22</b><small>木</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 GMOアリーナさいたま公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.21</b><small>水</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>開場 16:30／開演 19:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 GMOアリーナさいたま公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>4.22</b><small>木</small></span><span class="tl-v"><b>GMOアリーナさいたま</b><small>開場 16:30／開演 19:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'sakurazaka46' and p.venue_key == 'saitama-super-arena' and p.live_end == '2027-04-22' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="櫻坂46 GMOアリーナさいたま公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">日程はモデルプレスの報道より。開場・開演の時刻とチケットの受付は、2026年12月5日時点で大手報道では見つかりませんでした。櫻坂46の公式の案内で確かめてください。</p>
@@ -267,8 +271,18 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
 
+<p>最近の3つの大きなライブすべてで歌われた曲（大手報道のセットリストから）：</p>
+
+<ul class="setl-top"><li>The growing up train</li><li>Addiction</li><li>キスが苦い</li></ul>
+
+<div class="pf-cta">
+  <p>櫻坂46のライブにはじめて行く人へ</p>
+  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
+  <a class="btn" href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド（ペンライトの色・コール）</a>
+</div>
+
 {% include live-list.html group="sakurazaka46" title="櫻坂46のこれからの公演（参戦ガイド）" %}
 
-<p class="note">このページは2026年12月5日に、櫻坂46公式サイトの発表で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
+<p class="note">このページは2026年12月5日に、大手報道（モデルプレス・THE FIRST TIMES・Billboard JAPAN）と会場の公式サイト（クロコくんホール・大阪城ホール・GMOアリーナさいたま）で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
 
 </div>

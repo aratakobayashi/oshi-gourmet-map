@@ -1,0 +1,494 @@
+{
+ "slug": "xg-first-live",
+ "group": "xg",
+ "name": "XG",
+ "kana": "エックスジー",
+ "aka": "",
+ "color": "#334155",
+ "checked_at": "2026-12-08",
+ "title": "XG（エックスジー）ライブ初参戦ガイド｜ALPHAZアプリのチケット・ライトスティック・定番曲・ドーム公演「THE CORE FINAL」",
+ "description": "XG（エックスジー）のライブにはじめて行く人のために、XG公式サイト・大手報道・公式YouTubeで確かめたことをまとめました。ドーム公演『XG WORLD TOUR: THE CORE FINAL “1”＆“7”』（東京ドーム 2027年2月10日・11日・京セラドーム大阪 2月27日・28日）の開場・開演、ALPHAZアプリのデジタルチケットと入場、席の種類、公演の注意事項、公式ライトスティック、大手報道のセットリストから定番曲、ライブ映像、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "東京ドーム",
+   "title": "XG WORLD TOUR: THE CORE FINAL “1”＆“7”",
+   "venue_key": "tokyo-dome",
+   "dates": [
+    "2027-02-10",
+    "2027-02-11"
+   ],
+   "open": "16:30",
+   "start": "18:30",
+   "src": "https://xgalx.com/xg/news/detail.php?id=1137555",
+   "src_label": "XG公式サイトのお知らせ",
+   "time_note": "2月10日（水）が“1”、11日（木・祝）が“7”。11日は開場15:00・開演17:00"
+  },
+  {
+   "label": "京セラドーム大阪",
+   "title": "XG WORLD TOUR: THE CORE FINAL “1”＆“7”",
+   "venue_key": "kyocera-dome-osaka",
+   "dates": [
+    "2027-02-27",
+    "2027-02-28"
+   ],
+   "open": "15:00",
+   "start": "17:00",
+   "src": "https://xgalx.com/xg/news/detail.php?id=1137555",
+   "src_label": "XG公式サイトのお知らせ",
+   "time_note": "2月27日（土）が“1”、28日（日）が“7”"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'xg-the-core-final-dome-2027' %}{{ p.url }}{% endif %}{% endfor %}\">XG ドーム公演「THE CORE FINAL」まとめ（日程・時刻・会場の宿）</a>",
+ "intro": "XG（エックスジー）のライブに、はじめて行く人のためのページです。チケットの受け取りから入場、席の種類、公演の注意事項、ライトスティック、定番曲とライブ映像、帰りの宿までを、<strong>XG公式サイトのお知らせと大手報道・公式YouTubeで確かめたこと</strong>だけでまとめました。次の大きな公演は、2度目のワールドツアー『THE CORE』のファイナルとなる<strong>東京ドーム・京セラドーム大阪の2会場4公演</strong>です",
+ "entry_lead": "このドーム公演のチケットは、XGの公式ファンクラブアプリ<strong>「ALPHAZ」で受け取るデジタルチケット</strong>です。入場口でアプリのQRコードを見せて入ります。<strong>同行者もアプリのダウンロード・利用登録・チケットの受け取りが必要</strong>です（アプリの利用は無料）。くわしくは<a href=\"https://xgalx.com/xg/news/detail.php?id=1137166\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>で確かめてください。",
+ "three": [
+  [
+   "ALPHAZアプリでチケットを受け取る",
+   "アプリをダウンロードしてXGALX IDでログインし、TICKET機能の利用登録をしてから、チケットを受け取る。同行者にはアプリからチケットを分配する。QRコードのスクリーンショットでは入れない"
+  ],
+  [
+   "時刻を確かめる",
+   "東京ドームは2月10日（水）が開場16:30・開演18:30、11日（木・祝）は開場15:00・開演17:00。京セラドーム大阪は2日間とも開場15:00・開演17:00（公式のお知らせ）"
+  ],
+  [
+   "“1”と“7”は別のステージ",
+   "2夜で完結する特別なSHOWで、1日目が“1”（ワン）、2日目が“7”（セブン）。それぞれ違うコンセプトで、いま回っているツアーとは違うセットリストと発表されている"
+  ]
+ ],
+ "three_more": {
+  "q": "2DAYSチケットとは？",
+  "a": "東京か大阪のどちらか同じ会場の2日間に入れる通しのチケットで、限定の特典グッズ（非売品のトレーディングカード）が付きます。2日間とも一般指定席で、座席の位置は日ごとに変わります。2日間で来場する人（同行者も）を変えることはできません（XG公式サイトのお知らせより）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "アプリとチケットの準備",
+   "ALPHAZアプリにログインし、TICKET機能の利用登録・チケットの受け取り・同行者への分配まで済ませる"
+  ],
+  [
+   "{open}",
+   "開場",
+   "入場口でアプリのQRコードを1人ずつ表示。オフラインだと最新のQRコードが出ないことがあるので、通信できる状態で。開演直前は入場口が混むので早めに"
+  ],
+  [
+   "{start}",
+   "開演",
+   "自分の席で、立つか座って見る。席を離れたり前に駆け寄ったり、身を乗り出したりするのは禁止（公式の注意事項）"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。東京の2月10日は水曜18:30開演なので、遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "スマートフォン（ALPHAZアプリのデジタルチケット）"
+  ],
+  [
+   "app",
+   "同行者もALPHAZアプリでチケットを受け取り済み"
+  ],
+  [
+   "light",
+   "公式ライトスティック（持っている人）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "ドーム公演の席の種類です（<a href=\"https://xgalx.com/xg/news/detail.php?id=1134940\" target=\"_blank\" rel=\"noopener\">XG公式サイトのお知らせ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "一般指定席",
+   "ふつうの指定席。オフィシャル先行（先着）では1申し込み6枚まで"
+  ],
+  [
+   "2DAYSチケット",
+   "同じ会場の2日間に入れる通しのチケット。限定の特典グッズ付き。席は一般指定席"
+  ],
+  [
+   "ALPHAZ SEAT",
+   "ALPHAZの有料会員（同行者も）だけのアップグレード（抽選）。限定グッズ・リハーサルの観覧・専用ラインからの入場などが付く"
+  ],
+  [
+   "VIP SEAT",
+   "2DAYSチケット・一般指定席からのアップグレード。受付の内容は「追って案内」（2026年12月8日時点）"
+  ]
+ ],
+ "seats_note": "3歳未満は入れず、3歳以上はチケットが必要です。一部のスタンド席は、スピーカータワーや演出の機材でステージやメンバーが見えにくい・見えないことがあります。車椅子で見たい人は、チケットを買ったあと各公演の問い合わせ先に連絡します。",
+ "rules": {
+  "ng_items": [
+   "アルコール類（酒気帯びでの入場も禁止）",
+   "出演者へのプレゼント・祝い花（受け付けていない）",
+   "会場のルールで持ち込めないもの（各会場の会場ガイドに）"
+  ],
+  "ng_acts": [
+   "席を離れる・前に駆け寄る・身を乗り出す",
+   "QRコードのスクリーンショットや画面の画像で入場する",
+   "営利目的の転売",
+   "プレゼントや花をメンバー・スタッフに直接わたす"
+  ],
+  "ok": [
+   "自分の席で、立っても座っても見てよい（公式の注意事項）",
+   "ファンレターは会場の専用BOXに入れられる",
+   "これまでのツアーでは、ライブ中にスマートフォンで撮影できる公演がありました（<a href=\"https://realsound.jp/2026/05/post-2395469.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>・<a href=\"https://xgalx.com/xg/news/detail.php?id=1137291\" target=\"_blank\" rel=\"noopener\">Newark公演のお知らせ</a>）。ドーム公演の撮影の決まりは、公式の案内と当日のアナウンスに従ってください"
+  ],
+  "note": "出典：<a href=\"https://xgalx.com/xg/news/detail.php?id=1137166\" target=\"_blank\" rel=\"noopener\">XG公式サイトのお知らせ（チケット発券・入場、来場の際の注意事項）</a>。会場の喫煙所は終演後に閉まります。応援グッズや撮影についてのドーム公演の案内は、2026年12月8日時点ではまだ出ていません。"
+ },
+ "penlight": {
+  "heading": "ペンライト（公式ライトスティック）",
+  "text": "XGの公式ライトスティックは<strong>「XG OFFICIAL LIGHT STICK Ver.1」</strong>です。公式ショップでは、これに付けるメンバーごとのカスタムパーツ（XG×Fugglerのコラボ。全7種）も売られています（<a href=\"https://mdpr.jp/news/detail/4856800\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://shop.xgalx.com/\" target=\"_blank\" rel=\"noopener\">XGALX OFFICIAL SHOP</a>）。2025年5月の東京ドーム公演では、ライトスティックと同じデザインの宇宙船の形のフロートにメンバーが乗って会場を回ったと報じられています（<a href=\"https://www.thefirsttimes.jp/report/0000617000/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。<strong>ドーム公演でライトスティックの無線の演出や座席の登録があるかは、2026年12月8日時点では案内がありません。</strong>",
+  "colors": [],
+  "modes": [
+   "公式ライトスティックは「XG OFFICIAL LIGHT STICK Ver.1」",
+   "メンバーごとのカスタムパーツ（全7種）が公式ショップに",
+   "メンバーカラーの一覧は、公式サイトのプロフィールには載っていない"
+  ],
+  "note": "出典：<a href=\"https://mdpr.jp/news/detail/4856800\" target=\"_blank\" rel=\"noopener\">モデルプレス（XG×Fuggler）</a>・<a href=\"https://www.thefirsttimes.jp/report/0000617000/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES（2025年の東京ドーム公演）</a>。ライトスティック本体の商品ページは、2026年12月8日時点の公式ショップでは見つかりませんでした。使い方は公式の案内で確かめてください。"
+ },
+ "members": {
+  "list": [
+   "JURIN（ジュリン）",
+   "CHISA（チサ）",
+   "HINATA（ヒナタ）",
+   "HARVEY（ハービー）",
+   "JURIA（ジュリア）",
+   "MAYA（マヤ）",
+   "COCONA（ココナ）"
+  ],
+  "colors": {},
+  "birth": {
+   "JURIN（ジュリン）": "2002年6月19日",
+   "CHISA（チサ）": "2002年1月17日",
+   "HINATA（ヒナタ）": "2002年6月11日",
+   "HARVEY（ハービー）": "2002年12月18日",
+   "JURIA（ジュリア）": "2004年11月28日",
+   "MAYA（マヤ）": "2005年8月10日",
+   "COCONA（ココナ）": "2005年12月6日"
+  },
+  "note": "7人組で、リーダーはJURINです（<a href=\"https://www.thefirsttimes.jp/column/0000362936/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。並びと生年月日は<a href=\"https://xgalx.com/xg/profile/\" target=\"_blank\" rel=\"noopener\">XG公式サイトのプロフィール</a>より。XGは「Xtraordinary Genes」の略です（同）。ファンの呼び名は「ALPHAZ（アルファズ）」で、公式ファンクラブの名前も「ALPHAZ」です。2022年3月に「Tippy Toes」でデビューしました。"
+ },
+ "call": {
+  "text": "XGの曲は英語の歌詞が中心で、<strong>公式サイトでは、コール（掛け声）の案内やコール表は見つかりませんでした</strong>（2026年12月8日時点）。報道では、2025年の東京ドーム公演は5万人の大きなコールでメンバーを迎えたこと（<a href=\"https://www.thefirsttimes.jp/report/0000617000/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）、アンコールでは遠吠えとともにALPHAZがボードでメンバーに思いを届けるのが恒例になっていること（<a href=\"https://realsound.jp/2026/05/post-2395469.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）が伝えられています。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で、曲の流れやダンスブレイクの見どころを見ておくのが近道です。コールや歌詞は公式の案内で確かめてください。",
+  "channel": "XG",
+  "videos": [
+   [
+    "0A-XylDBKEU",
+    "IS THIS LOVE",
+    "2025年の東京ドーム公演より"
+   ],
+   [
+    "93nXITK9CaY",
+    "NEW DANCE",
+    "2025年の東京ドーム公演より"
+   ],
+   [
+    "tHm2LvNcCfo",
+    "NO GOOD",
+    "THE CORE 代々木第一体育館公演より"
+   ],
+   [
+    "vJ1Yrh7_SSw",
+    "Tippy Toes",
+    "THE CORE 代々木第一体育館公演より"
+   ],
+   [
+    "L7spCJxloLY",
+    "SHOOTING STAR",
+    "Official Music Video"
+   ],
+   [
+    "_B0QvdeXjdE",
+    "DEPENDS",
+    "Performance Video（2026年11月の新曲）"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "ドーム公演は、公式に「いま開催中の本公演とは異なるセットリスト」と発表されています（<a href=\"https://xgalx.com/xg/news/detail.php?id=1136150\" target=\"_blank\" rel=\"noopener\">XG公式サイト</a>）。そこで、大手報道に載った直近の3つのステージ（2026年9月の「ROCK IN JAPAN FESTIVAL 2026」・2026年7月の「FUJI ROCK FESTIVAL ’26」・2025年5月の東京ドーム公演）のセットリストを比べました。<strong>2つ以上で歌われたのは13曲</strong>です。ドーム公演で歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "直近の3つのステージのうち2つ以上で歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "WOKE UP",
+   "SOMETHING AIN'T RIGHT",
+   "GALA",
+   "HYPNOTIZE",
+   "ROCK THE BOAT",
+   "NO GOOD",
+   "THE VISION",
+   "IS THIS LOVE",
+   "SHOOTING STAR",
+   "LEFT RIGHT",
+   "IYKYK",
+   "GRL GVNG",
+   "UNDEFEATED"
+  ],
+  "two": "「WOKE UP」「SOMETHING AIN'T RIGHT」は3つのステージすべてで歌われました。",
+  "sets": [
+   {
+    "title": "ROCK IN JAPAN FESTIVAL 2026（2026年9月12日 LOTUS STAGE）",
+    "parts": [
+     [
+      "セットリスト",
+      "THE VISION (accapella)／WOKE UP／ROCK THE BOAT／NO GOOD／GALA／SOMETHING AIN'T RIGHT／HYPNOTIZE"
+     ]
+    ],
+    "src": [
+     "Billboard JAPAN",
+     "https://www.billboard-japan.com/d_news/detail/165546/2",
+     "機材トラブルでステージの時間が短くなった回"
+    ]
+   },
+   {
+    "title": "FUJI ROCK FESTIVAL ’26（2026年7月25日 WHITE STAGE）",
+    "parts": [
+     [
+      "セットリスト",
+      "AWAKENING〜THE VISION／WOKE UP／GRL GVNG〜UNDEFEATED／ROCK THE BOAT／NO GOOD／PS118／GALA／SOMETHING AIN'T RIGHT／HYPNOTIZE／TAKE MY BREATH／IYKYK／4 SEASONS／IS THIS LOVE／LEFT RIGHT／O.R.B （Obviously Reads Bro）／SHOOTING STAR〜SOARING"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000853764/",
+     "フェスの出演"
+    ]
+   },
+   {
+    "title": "XG 1st WORLD TOUR “The first HOWL” ファイナル（2025年5月14日 東京ドーム）",
+    "parts": [
+     [
+      "本編",
+      "HESONOO & X-GENE／SHINOBI／HOWLING／GRL GVNG／UNDEFEATED／TGIF／IYKYK／Tippy Toes／SOMETHING AIN’T RIGHT／IN THE RAIN／XG MOVE #1／SHOW YOU CAN／[XG TAPE #1] Chill Bill／[XG VOX #1] Peaches／SHOOTING STAR／WOKE UP／PUPPET SHOW／IS THIS LOVE"
+     ],
+     [
+      "アンコール",
+      "NEW DANCE／MILLION PLACES／WINTER WITHOUT YOU／MASCARA／LEFT RIGHT"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000617000/",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、公式と大手報道で伝えられた前回の東京ドーム公演と、いまのツアー『THE CORE』のことです。",
+ "past": [
+  [
+   "前回の東京ドーム公演（2025年5月14日）",
+   "初のワールドツアー「The first HOWL」（世界35都市47公演）のファイナル。約5万人を集め、23曲・約2時間30分。「MASCARA」ではライトスティックと同じデザインの宇宙船型のフロートで会場を回った",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000617000/"
+  ],
+  [
+   "『THE CORE』の開幕（2026年2月 Kアリーナ横浜）",
+   "1stフルアルバム『THE CORE – 核』をひっさげた2度目のワールドツアー。横浜は3日間で約6万人、全23曲で、オープニングは「GALA」。アルバムの曲がライブで初めて披露された",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000762745/"
+  ],
+  [
+   "日本公演8都市16公演（2026年2月〜4月）",
+   "コンセプトは「宇宙の旅」。代々木第一体育館の公演では、本編の最後が「IS THIS LOVE」。JURIN・HARVEY・MAYA・COCONAの「PS118」、CHISA・HINATA・JURIAの「4 SEASONS」とユニットの曲もあった",
+   "Real Sound",
+   "https://realsound.jp/2026/05/post-2395469.html"
+  ],
+  [
+   "ツアー本編の最終公演（2026年11月14日 Newark）",
+   "アメリカのNewark公演で本編を締めくくり、YouTubeで生配信。11月5日のロサンゼルス公演では新曲「DEPENDS」を初披露",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000918069/"
+  ],
+  [
+   "ファイナルは2夜完結の特別なSHOW",
+   "東京ドーム・京セラドーム大阪の各2日。1日目が“1”、2日目が“7”で、それぞれ違うコンセプト。いまの本公演とは違うセットリストと、ドームならではの演出",
+   "XG公式サイト",
+   "https://xgalx.com/xg/news/detail.php?id=1136150"
+  ]
+ ],
+ "album": {
+  "title": "THE CORE – 核",
+  "text": "2026年1月23日発売の1stフルアルバム『THE CORE – 核』は、ワールドツアー『THE CORE』のもとになったアルバムです（<a href=\"https://barks.jp/news/1044180/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。横浜の開幕公演では、アルバムの曲がライブで初めて披露されました（<a href=\"https://www.thefirsttimes.jp/report/0000762745/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。2026年11月6日には新曲「DEPENDS」も出ています（<a href=\"https://www.thefirsttimes.jp/news/0000920287/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "tracks": [
+   "XIGNAL (The Intro)",
+   "GALA",
+   "ROCK THE BOAT",
+   "TAKE MY BREATH",
+   "NO GOOD",
+   "HYPNOTIZE",
+   "UP NOW",
+   "O.R.B (Obviously Reads Bro)",
+   "4 SEASONS",
+   "PS118"
+  ],
+  "live_songs": [
+   "GALA",
+   "ROCK THE BOAT",
+   "TAKE MY BREATH",
+   "NO GOOD",
+   "HYPNOTIZE",
+   "UP NOW",
+   "O.R.B (Obviously Reads Bro)",
+   "4 SEASONS",
+   "PS118"
+  ],
+  "note": "曲目は<a href=\"https://barks.jp/news/1044180/\" target=\"_blank\" rel=\"noopener\">BARKS</a>の記事のトラックリストより。「ツアーで披露」の印は、『THE CORE』の横浜公演のライブレポート（<a href=\"https://www.thefirsttimes.jp/report/0000762745/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）に出てくる曲です。「XIGNAL」もオープニングで使われたと報じられています（<a href=\"https://realsound.jp/2026/05/post-2395469.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。ドーム公演はセットリストが変わると発表されています。"
+ },
+ "goods": [
+  [
+   "ドーム公演のグッズ",
+   "会場での販売は、2026年12月8日時点ではまだ案内がありません。公式のお知らせで確かめてください"
+  ],
+  [
+   "チケットの特典グッズ",
+   "2DAYSチケットには限定のトレーディングカード（非売品）、ALPHAZ SEATには限定グッズが付き、どちらも公演の日に会場でわたされる（来なかった人への郵送はなし）（<a href=\"https://xgalx.com/xg/news/detail.php?id=1137166\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ],
+  [
+   "公式ショップ",
+   "ライトスティックのカスタムパーツなどは<a href=\"https://shop.xgalx.com/\" target=\"_blank\" rel=\"noopener\">XGALX OFFICIAL SHOP</a>で"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「ALPHAZ」です。ドーム公演のチケットは、ALPHAZの有料会員の最速先行（2026年8月7日〜）から始まり、全会員（無料会員も）の先行、オフィシャル先行（抽選・先着）、2DAYSチケットの最終先行（11月9日〜16日）、ALPHAZ SEATへのアップグレード（12月3日〜7日）と受付がありました（<a href=\"https://xgalx.com/xg/news/\" target=\"_blank\" rel=\"noopener\">XG公式サイトのお知らせ</a>）。",
+ "official_links": [
+  [
+   "XG WORLD TOUR: THE CORE 特設サイト",
+   "https://xgalx.com/xg/tour/thecore/",
+   "日程・チケット"
+  ],
+  [
+   "ドーム公演のチケット・入場のお知らせ",
+   "https://xgalx.com/xg/news/detail.php?id=1137166",
+   "ALPHAZアプリのチケット・注意事項"
+  ],
+  [
+   "XG公式サイト",
+   "https://xgalx.com/xg/",
+   "お知らせ・プロフィール"
+  ],
+  [
+   "公式ファンクラブ ALPHAZ",
+   "https://xg.pasch.fan/",
+   "先行受付・アプリ"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@xg_official",
+   "ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "東京ドームは2月10日が水曜の18:30開演、11日は祝日（木曜）の17:00開演。京セラドーム大阪は2月27日（土）・28日（日）の17:00開演です。終演の時刻は発表されていません。“1”と“7”で内容が違うので2日続けて行く人や、遠くから行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "XG公式サイト（ドーム公演の開催決定）",
+   "https://xgalx.com/xg/news/detail.php?id=1134940"
+  ],
+  [
+   "XG公式サイト（2DAYSチケット・チケット発券と入場・注意事項）",
+   "https://xgalx.com/xg/news/detail.php?id=1137166"
+  ],
+  [
+   "XG公式サイト（オフィシャル先行・セットリストについて）",
+   "https://xgalx.com/xg/news/detail.php?id=1136150"
+  ],
+  [
+   "XG公式サイト（ALPHAZ SEAT・開場開演）",
+   "https://xgalx.com/xg/news/detail.php?id=1137555"
+  ],
+  [
+   "XG公式サイト（プロフィール）",
+   "https://xgalx.com/xg/profile/"
+  ],
+  [
+   "XG WORLD TOUR: THE CORE 特設サイト",
+   "https://xgalx.com/xg/tour/thecore/"
+  ],
+  [
+   "XG公式サイト（Newark公演のお知らせ）",
+   "https://xgalx.com/xg/news/detail.php?id=1137291"
+  ],
+  [
+   "京セラドーム大阪 スケジュール",
+   "https://kyoceradome-osaka.jp/schedule/?cat=concert&monthId=02&yearId=2027"
+  ],
+  [
+   "モデルプレス（ドーム公演の日程と時刻）",
+   "https://mdpr.jp/music/detail/4819093"
+  ],
+  [
+   "モデルプレス（XG×Fuggler・ライトスティックのカスタムパーツ）",
+   "https://mdpr.jp/news/detail/4856800"
+  ],
+  [
+   "THE FIRST TIMES（XGとは？：メンバー・生年月日）",
+   "https://www.thefirsttimes.jp/column/0000362936/"
+  ],
+  [
+   "THE FIRST TIMES（2025年の東京ドーム公演のライブレポート・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000617000/"
+  ],
+  [
+   "THE FIRST TIMES（THE CORE 横浜公演のライブレポート）",
+   "https://www.thefirsttimes.jp/report/0000762745/"
+  ],
+  [
+   "THE FIRST TIMES（FUJI ROCK FESTIVAL ’26のセットリスト）",
+   "https://www.thefirsttimes.jp/report/0000853764/"
+  ],
+  [
+   "THE FIRST TIMES（Newark公演の生配信）",
+   "https://www.thefirsttimes.jp/news/0000918069/"
+  ],
+  [
+   "THE FIRST TIMES（DEPENDS）",
+   "https://www.thefirsttimes.jp/news/0000920287/"
+  ],
+  [
+   "Real Sound（THE CORE 東京公演）",
+   "https://realsound.jp/2026/05/post-2395469.html"
+  ],
+  [
+   "Billboard JAPAN（ROCK IN JAPAN FESTIVAL 2026のセットリスト）",
+   "https://www.billboard-japan.com/d_news/detail/165546/2"
+  ],
+  [
+   "BARKS（THE CORE 開幕・アルバムの曲目）",
+   "https://barks.jp/news/1044180/"
+  ]
+ ],
+ "summary": [
+  "ドーム公演は2会場4公演。東京ドーム 2027年2月10日（水）開場16:30・開演18:30／11日（木・祝）開場15:00・開演17:00、京セラドーム大阪 2月27日（土）・28日（日）開場15:00・開演17:00（XG公式サイト）",
+  "1日目が“1”、2日目が“7”の2夜完結の特別なSHOW。いまのツアーとは違うセットリストと発表されている",
+  "チケットはALPHAZアプリのデジタルチケット。同行者もアプリで受け取りが必要で、QRコードのスクリーンショットでは入れない",
+  "自分の席で立つか座って見る。席を離れる・前に駆け寄る・身を乗り出すのは禁止。アルコールの持ち込み・プレゼントも不可",
+  "公式ライトスティックは「XG OFFICIAL LIGHT STICK Ver.1」。直近の3つのステージのうち2つ以上で歌われた曲は13曲"
+ ],
+ "faq": [
+  [
+   "XGのドーム公演の開場・開演は何時ですか？",
+   "東京ドームは2027年2月10日（水）が開場16:30・開演18:30、11日（木・祝）が開場15:00・開演17:00。京セラドーム大阪は2月27日（土）・28日（日）とも開場15:00・開演17:00です（XG公式サイトのお知らせ。時刻は変わることがあります）。"
+  ],
+  [
+   "“1”と“7”は何が違うのですか？",
+   "2夜で完結する特別なSHOWで、各会場の1日目が“1”（ワン）、2日目が“7”（セブン）です。それぞれ違うコンセプトで行われると発表されています（XG公式サイト）。"
+  ],
+  [
+   "チケットはどうやって受け取りますか？",
+   "XGの公式ファンクラブアプリ「ALPHAZ」で受け取るデジタルチケットです。アプリにXGALX IDでログインし、TICKET機能の利用登録をしてから受け取ります。同行者もアプリが必要で、入場は1人ずつQRコードを表示します（XG公式サイトのお知らせ）。"
+  ],
+  [
+   "XGのメンバーカラーは？",
+   "XG公式サイトのプロフィールに、メンバーカラーの一覧はありません。ペンライトは公式ライトスティック「XG OFFICIAL LIGHT STICK Ver.1」があります。"
+  ],
+  [
+   "コールの予習はどうすればいい？",
+   "公式サイトでは、コールの案内やコール表は見つかりませんでした。このサイトではコール表や歌詞は載せていません。公式YouTubeのライブ映像で、曲の流れを見ておくのがおすすめです。"
+  ],
+  [
+   "ファンの呼び名は？",
+   "「ALPHAZ（アルファズ）」です。公式ファンクラブの名前も「ALPHAZ」です（THE FIRST TIMES・XG公式サイト）。"
+  ]
+ ]
+}

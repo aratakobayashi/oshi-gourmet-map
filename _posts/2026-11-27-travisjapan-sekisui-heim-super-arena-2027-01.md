@@ -2,7 +2,7 @@
 layout: post
 title: Travis Japan（トラジャ） セキスイハイムスーパーアリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-11-27'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-11-27'
 checked_label: 公演の日程と会場のルール
 description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のセキスイハイムスーパーアリーナ公演（2027年1月16日（土）・17日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年11月27日時点の公式発表です。
@@ -98,6 +98,8 @@ thumbnail: /assets/img/posts/travisjapan-sekisui-heim-super-arena-2027-01/thumb.
 
 {% include venue-hotels.html key="sekisui-heim-super-arena" limit=3 top=true %}{% include hotels-link.html key="sekisui-heim-super-arena" %}
 
+<p class="first-live">はじめてTravis Japanのライブに行くなら：<a href="/guide/travisjapan-first-live/">トラジャのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'travisjapan-jewelry-basket-2027' %}{{ p.url }}{% endif %}{% endfor %}">トラジャ コンサートツアー2027「Jewelry Basket」まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
@@ -182,6 +184,7 @@ thumbnail: /assets/img/posts/travisjapan-sekisui-heim-super-arena-2027-01/thumb.
 
 <ul>
   <li><a href="/guide/sekisui-heim-super-arena/">セキスイハイムスーパーアリーナ ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/travisjapan-first-live/">トラジャのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'travisjapan-jewelry-basket-2027' %}{{ p.url }}{% endif %}{% endfor %}">トラジャ コンサートツアー2027「Jewelry Basket」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.travisjapan.u }}">Travis Japanのお店一覧</a>（グループのページ）</li>
 </ul>

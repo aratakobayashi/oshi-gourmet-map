@@ -2,7 +2,7 @@
 layout: post
 title: 櫻坂46 大阪城ホール公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『櫻坂46 アリーナツアー2027』の大阪城ホール公演（2027年3月20日（土）・21日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に櫻坂46のメンバーが行ったお店が2軒をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -28,6 +28,8 @@ sources:
   url: https://mdpr.jp/music/detail/4876813
 - label: THE FIRST TIMES（アリーナツアー2027）
   url: https://www.thefirsttimes.jp/news/0000919035/
+- label: 大阪城ホールのイベント情報（開場・開演の時刻）
+  url: https://www.osaka-johall.com/event/?ym=202703
 - label: 大阪城ホール公式サイト（交通アクセス）
   url: https://www.osaka-johall.com/access/
 - label: 道順案内（大阪城公園駅〜大阪城ホール）
@@ -39,7 +41,7 @@ shop_ids:
 - sakurazaka46-0b12e7c6-20240403
 faq:
 - q: 櫻坂46の大阪城ホール公演はいつですか？
-  a: 2027年3月20日（土）・21日（日）です（櫻坂46 アリーナツアー2027）。2026年12月5日時点の公式発表で、変わることがあります。最新は櫻坂46の公式サイトで確かめてください。
+  a: 2027年3月20日（土）・21日（日）です（櫻坂46 アリーナツアー2027）。3月20日は開場16:00／開演17:30。3月21日は開場14:00／開演15:30。2026年12月5日時点の公式発表で、変わることがあります。最新は櫻坂46の公式サイトで確かめてください。
 - q: 大阪城ホールの最寄り駅はどこですか？
   a: JR 大阪城公園駅です（徒歩5分）。地下鉄 大阪ビジネスパーク駅からは4番出口・徒歩5分。JR・地下鉄 森ノ宮駅からは徒歩15分。
 - q: 大阪城ホールの近くに櫻坂46の聖地はありますか？
@@ -54,14 +56,14 @@ summary:
 events:
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-03-20'
-  start: ''
-  door: ''
+  start: '17:30'
+  door: '16:00'
   venue_key: osaka-jo-hall
   url: https://mdpr.jp/music/detail/4876813
 - name: 櫻坂46 アリーナツアー2027
   date: '2027-03-21'
-  start: ''
-  door: ''
+  start: '15:30'
+  door: '14:00'
   venue_key: osaka-jo-hall
   url: https://mdpr.jp/music/detail/4876813
 thumbnail: /assets/img/posts/sakurazaka46-osaka-jo-hall-2027-03/thumb.webp
@@ -95,18 +97,18 @@ thumbnail: /assets/img/posts/sakurazaka46-osaka-jo-hall-2027-03/thumb.webp
 
 {% include venue-hotels.html key="osaka-jo-hall" limit=3 top=true %}{% include hotels-link.html key="osaka-jo-hall" %}
 
+<p class="first-live">はじめて櫻坂46のライブに行くなら：<a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'sakurazaka46-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 アリーナツアー2027まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
-  <li><b>2027年3月20日（土）</b></li>
-  <li><b>2027年3月21日（日）</b></li>
+  <li><b>2027年3月20日（土）</b><span>開場16:00／開演17:30</span></li>
+  <li><b>2027年3月21日（日）</b><span>開場14:00／開演15:30</span></li>
 </ul>
 
 <p>会場：<strong>大阪城ホール</strong>（）。公演名：櫻坂46 アリーナツアー2027。</p>
-
-<p class="note">開場・開演の時刻は、2026年12月5日時点ではまだ発表されていません。</p>
 
 <p class="note">日程はモデルプレスの報道より（6都市12公演。広島グリーンアリーナの公演もあります）。開場・開演の時刻とチケットの受付は、2026年12月5日時点で大手報道では見つかりませんでした。櫻坂46の公式の案内で確かめてください。</p>
 
@@ -172,7 +174,7 @@ thumbnail: /assets/img/posts/sakurazaka46-osaka-jo-hall-2027-03/thumb.webp
 
 <h2 id="stay">泊まる</h2>
 
-<p>終演後は最寄り駅が混み合います。公演のあとに遠くまで移動しなくていいように、会場の近くや乗り換えの少ない駅の近くの宿を早めに探しておくと安心です。</p>
+<p>終演後は最寄り駅が混み合います。夜の公演のあとに遠くまで移動しなくていいように、会場の近くや乗り換えの少ない駅の近くの宿を早めに探しておくと安心です。</p>
 
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 大阪城ホール周辺に泊まる<small class="stay-in__pr">PR</small></p>
@@ -194,6 +196,7 @@ thumbnail: /assets/img/posts/sakurazaka46-osaka-jo-hall-2027-03/thumb.webp
 
 <ul>
   <li><a href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'sakurazaka46-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 アリーナツアー2027まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.sakurazaka46.u }}">櫻坂46のお店一覧</a>（グループのページ）</li>
 </ul>

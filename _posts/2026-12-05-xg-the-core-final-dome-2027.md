@@ -2,7 +2,7 @@
 layout: post
 title: XG ドーム公演「THE CORE FINAL」まとめ｜東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"（東京ドーム 2027年2月10日（水）・11日（木）、京セラドーム大阪 2027年2月27日（土）・28日（日））の日程と会場、会場ごとの近い宿、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。'
@@ -34,7 +34,7 @@ faq:
 - q: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"の日程と会場は？'
   a: 東京ドーム（2027年2月10日（水）・11日（木））、京セラドーム大阪（2027年2月27日（土）・28日（日））です。2026年12月5日時点の公式発表で、変わることがあります。
 - q: 開場・開演の時刻は？
-  a: 2月10日は開演18:30、2月11日は開演17:00、2月27日は開演17:00、2月28日は開演17:00です（日程と開演の時刻はTHE FIRST TIMESの報道と京セラドーム大阪の公式サイトより）。発表されていない公演の時刻は、XGの公式サイトで確かめてください。
+  a: 2月10日は開場16:30・開演18:30、2月11日は開場15:00・開演17:00、2月27日は開場15:00・開演17:00、2月28日は開場15:00・開演17:00です（開場・開演の時刻はXG公式サイトのお知らせ（2026年12月8日確認）より）。発表されていない公演の時刻は、XGの公式サイトで確かめてください。
 - q: セットリストは？
   a: セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。
 - q: 会場の近くの宿は？
@@ -42,32 +42,32 @@ faq:
 pr: true
 summary:
 - 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"は東京ドーム 2027年2月10日（水）・11日（木）、京セラドーム大阪 2027年2月27日（土）・28日（日）の2会場・4公演（2026年12月5日時点の公式発表）'
-- '発表されている時刻: 2月10日は開演18:30、2月11日は開演17:00、2月27日は開演17:00、2月28日は開演17:00'
+- '発表されている時刻: 2月10日は開場16:30・開演18:30、2月11日は開場15:00・開演17:00、2月27日は開場15:00・開演17:00、2月28日は開場15:00・開演17:00'
 - 会場ごとに、会場から近い宿（楽天トラベル）と宿の検索、参戦ガイドをまとめています
 - セットリストは公演のあと、大手報道のライブレポートに載ったものだけを出典つきで載せます
 events:
 - name: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"'
   date: '2027-02-10'
   start: '18:30'
-  door: ''
+  door: '16:30'
   venue_key: tokyo-dome
   url: https://www.thefirsttimes.jp/?p=852438
 - name: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"'
   date: '2027-02-11'
   start: '17:00'
-  door: ''
+  door: '15:00'
   venue_key: tokyo-dome
   url: https://www.thefirsttimes.jp/?p=852438
 - name: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"'
   date: '2027-02-27'
   start: '17:00'
-  door: ''
+  door: '15:00'
   venue_key: kyocera-dome-osaka
   url: https://www.thefirsttimes.jp/?p=852438
 - name: 'XG WORLD TOUR: THE CORE FINAL "1"＆"7"'
   date: '2027-02-28'
   start: '17:00'
-  door: ''
+  door: '15:00'
   venue_key: kyocera-dome-osaka
   url: https://www.thefirsttimes.jp/?p=852438
 thumbnail: /assets/img/posts/xg-the-core-final-dome-2027/thumb.webp
@@ -89,13 +89,13 @@ thumbnail: /assets/img/posts/xg-the-core-final-dome-2027/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>2.10</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.11</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.27</b><small>土</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>2.28</b><small>日</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.10</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.11</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-02-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.27</b><small>土</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
+  <li><span class="tl-d"><b>2.28</b><small>日</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'xg' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-28' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="XG 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
-<p class="note">日程と開演の時刻はTHE FIRST TIMESの報道と京セラドーム大阪の公式サイトより。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。公式の案内で確かめてください。</p>
+<p class="note">開場・開演の時刻はXG公式サイトのお知らせ（2026年12月8日確認）より。チケットの受付は公式サイトのお知らせで確かめてください。</p>
 
 <p class="note">日程は<a href="https://www.thefirsttimes.jp/?p=852438" target="_blank" rel="noopener">東京ドーム公演の公式発表</a>・<a href="https://www.thefirsttimes.jp/?p=852438" target="_blank" rel="noopener">京セラドーム大阪公演の公式発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
 
@@ -144,6 +144,16 @@ thumbnail: /assets/img/posts/xg-the-core-final-dome-2027/thumb.webp
 <p>セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+<p>直近の3つのステージのうち2つ以上で歌われた曲（大手報道のセットリストから）：</p>
+
+<ul class="setl-top"><li>WOKE UP</li><li>SOMETHING AIN&#x27;T RIGHT</li><li>GALA</li><li>HYPNOTIZE</li><li>ROCK THE BOAT</li><li>NO GOOD</li><li>THE VISION</li><li>IS THIS LOVE</li><li>SHOOTING STAR</li><li>LEFT RIGHT</li><li>IYKYK</li><li>GRL GVNG</li><li>UNDEFEATED</li></ul>
+
+<div class="pf-cta">
+  <p>XGのライブにはじめて行く人へ</p>
+  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
+  <a class="btn" href="/guide/xg-first-live/">XGのライブ初参戦ガイド（ペンライトの色・コール）</a>
+</div>
 
 {% include live-list.html group="xg" title="XGのこれからの公演（参戦ガイド）" %}
 

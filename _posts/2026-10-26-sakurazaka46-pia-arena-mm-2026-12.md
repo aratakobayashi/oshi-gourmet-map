@@ -2,7 +2,7 @@
 layout: post
 title: 櫻坂46 ぴあアリーナMM公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-11-25'
 checked_label: 公演の日程と会場のルール
 description: 『櫻坂46 16th Single BACKS LIVE!!』のぴあアリーナMM公演（2026年12月15日（火）・16日（水））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に櫻坂46のメンバーが行ったお店が1軒をまとめました。日程は2026年11月25日時点の公式発表です。
@@ -90,6 +90,8 @@ thumbnail: /assets/img/posts/sakurazaka46-pia-arena-mm-2026-12/thumb.webp
 </div>
 
 {% include venue-hotels.html key="pia-arena-mm" limit=3 top=true %}{% include hotels-link.html key="pia-arena-mm" %}
+
+<p class="first-live">はじめて櫻坂46のライブに行くなら：<a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -185,6 +187,7 @@ thumbnail: /assets/img/posts/sakurazaka46-pia-arena-mm-2026-12/thumb.webp
 
 <ul>
   <li><a href="/guide/pia-arena-mm/">ぴあアリーナMM ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.sakurazaka46.u }}">櫻坂46のお店一覧</a>（グループのページ）</li>
 </ul>
 

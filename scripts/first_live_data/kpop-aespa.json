@@ -1,0 +1,454 @@
+{
+ "slug": "kpop-aespa-first-live",
+ "group": "kpop_aespa",
+ "name": "aespa",
+ "kana": "エスパ",
+ "aka": "エスパ",
+ "color": "#0f766e",
+ "checked_at": "2026-12-08",
+ "title": "aespa（エスパ）ライブ初参戦ガイド｜応援法・ペンライト・電子チケット・プレミアムシート・定番曲・ドームツアー「SYNK : COMPLæXITY」",
+ "description": "aespa（エスパ）の日本のライブにはじめて行く人のために、公式の案内で確かめたことをまとめました。2度目のドームツアー『2027 aespa LIVE TOUR – SYNK : COMPLæXITY in JAPAN』（東京ドーム 2027年3月6日・7日・京セラドーム大阪 4月3日・4日）の開場・開演、スマホの電子チケットと入場、席の種類、決まり、公式ペンライト、公式の応援法（Cheering Guide）、前回のドームツアーのセットリスト、グッズ、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "東京ドーム",
+   "title": "2027 aespa LIVE TOUR – SYNK : COMPLæXITY in JAPAN",
+   "venue_key": "tokyo-dome",
+   "dates": [
+    "2027-03-06",
+    "2027-03-07"
+   ],
+   "open": "16:30",
+   "start": "18:30",
+   "src": "https://aespa-official.jp/news/dometour2027-fc/",
+   "src_label": "aespa日本公式サイトのお知らせ",
+   "time_note": "3月7日は開場14:00・開演16:00"
+  },
+  {
+   "label": "京セラドーム大阪",
+   "title": "2027 aespa LIVE TOUR – SYNK : COMPLæXITY in JAPAN",
+   "venue_key": "kyocera-dome-osaka",
+   "dates": [
+    "2027-04-03",
+    "2027-04-04"
+   ],
+   "open": "16:30",
+   "start": "18:30",
+   "src": "https://aespa-official.jp/news/dometour2027-fc/",
+   "src_label": "aespa日本公式サイトのお知らせ",
+   "time_note": "4月4日は開場14:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-aespa-synk-complaexity-in-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}\">aespa SYNK : COMPLæXITY in JAPAN ドームツアーまとめ（日程・時刻・会場の宿）</a>",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-aespa-synk-complaexity-in-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">aespa ドームツアーまとめ「チケットの受付」</a>",
+ "intro": "aespa（エスパ）の日本のライブに、はじめて行く人のためのページです。チケットの申し込みから入場、席の種類、決まり、ペンライト、応援法、予習の曲、グッズ、帰りの宿まで、<strong>公式の案内で確かめたこと</strong>だけをまとめました。",
+ "entry_lead": "このツアーのファンクラブ先行のチケットは、<strong>スマートフォンに出す電子チケット（ticket board）</strong>だけです。電子チケット1枚につきスマートフォン1台が必要で、同行者にもスマートフォンが要ります。申し込んだ本人・チケットの分配を受けた本人しか入れず、譲渡はできません。",
+ "three": [
+  [
+   "スマホの電子チケットを準備",
+   "ファンクラブ先行のチケットは ticket board のケータイ電子チケット。1枚につきスマートフォン1台。同行者も ticket board に会員登録（無料）して分配を受ける"
+  ],
+  [
+   "来られるのは本人だけ",
+   "申し込んだ本人・分配を受けた本人が行く。譲渡はできない（家族や友人へも）。ticket board のIDやパスワードを人に教えるのも禁止"
+  ],
+  [
+   "撮影・録音はしない",
+   "録音・録画ができる機材（携帯電話を含む）は使えない。アーティスト以外（自撮りなど）を撮っても、見つかると退場になることがある"
+  ]
+ ],
+ "three_more": {
+  "q": "スマートフォンを持っていないと行けませんか？",
+  "a": "このツアーのファンクラブ先行は、ケータイ電子チケットだけの受付です。スマートフォン（タブレットを含む）を持っていない人は申し込めません。入場には電子チケット1枚につき1台のスマートフォンが必要で、同行者もそれぞれ1台必要です（aespa日本公式サイトのお知らせより）。プレイガイドなどほかの受付は、それぞれの受付ページの案内で確かめてください。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットとスマホの準備",
+   "ticket board で電子チケットを表示できるか、同行者への分配がすんでいるかを確かめる。スマホは充電しておく。ペンライトは電池を新しく（会場で電池は売っていない）"
+  ],
+  [
+   "{open}",
+   "開場",
+   "電子チケットで入場。入場の方法や持ち物の細かい決まりは、公演が近づいたら公式のお知らせで確かめる"
+  ],
+  [
+   "{start}",
+   "開演",
+   "撮影・録音・録画は禁止（携帯電話を含む）。スマホはかばんへ"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。土曜は18:30開演の夜の公演なので、遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "スマートフォン（電子チケット。充電しておく）"
+  ],
+  [
+   "app",
+   "ticket board に登録ずみ・同行者への分配ずみ"
+  ],
+  [
+   "light",
+   "公式ペンライト（aespa OFFICIAL FANLIGHT）と新しい電池"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "このツアーの席の種類です（<a href=\"https://aespa-official.jp/news/dometour2027-premiumseat/\" target=\"_blank\" rel=\"noopener\">aespa日本公式サイトのお知らせ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "全席指定",
+   "ふつうの指定席。1人1公演につき1申し込み4枚まで"
+  ],
+  [
+   "プレミアムシート",
+   "ファンクラブ先行（最速・2次）で全席指定に当選・入金した人だけが申し込めるアップグレードの抽選。アリーナ席の保証・開場前のサウンドチェックイベント（aespaの日本公演で初）・会場グッズ売り場の優先入場レーンつき。SMTOWN OFFICIAL JAPAN先行のチケットは対象外"
+  ]
+ ],
+ "seats_note": "3歳以上はチケットが必要で、3歳未満は入れません。プレミアムシートに当選しても、車椅子のスペースを希望した人は車椅子のスペースに案内されることがあります。サウンドチェックイベントの時間や入り方は後日発表です。",
+ "rules": {
+  "ng_items": [
+   "録音・録画ができる機材（携帯電話を含む）の使用",
+   "公式でないペンライト（前回のドームツアー・ファンミーティングの案内）"
+  ],
+  "ng_acts": [
+   "撮影・録音（自撮りなどアーティスト以外を撮っても退場になることがある）",
+   "チケットの譲渡（家族・友人へも）",
+   "営利目的の転売",
+   "ticket board のIDやパスワードを人に教える・人のアカウントでチケットを出す",
+   "まわりの迷惑になる行為（係員の指示に従えないと退場になることがある）"
+  ],
+  "ok": [
+   "ファンクラブ先行の同行者は会員でなくてもよい",
+   "プレミアムシートに当選すると、会員でない同行者も一緒にプレミアムシートで見られる"
+  ],
+  "note": "出典：<a href=\"https://aespa-official.jp/news/dometour2027-fc/\" target=\"_blank\" rel=\"noopener\">aespa日本公式サイト（ファンクラブ最速先行のお知らせ）</a>・<a href=\"https://aespa-official.jp/news/dometour2027-premiumseat/\" target=\"_blank\" rel=\"noopener\">プレミアムシートのお知らせ</a>。持ち込めるもの・応援グッズの細かい決まりは、2026年12月8日時点ではまだ発表されていません。"
+ },
+ "penlight": {
+  "heading": "ペンライト（aespa OFFICIAL FANLIGHT）",
+  "text": "公式のペンライトは「aespa OFFICIAL FANLIGHT」と「aespa OFFICIAL FANLIGHT ver.2」です。前回のドームツアー（2026年4月）では、この2つが無線で一斉に光る演出に使われ、事前に「SMTOWN 公式アプリ」でペンライトに座席を登録する決まりでした。2022年のショーケースで売られたスティックペンライトは無線に対応せず、ライトを消して使うよう案内されています。<strong>このツアーで無線の演出や座席の登録があるかは、2026年12月8日時点ではまだ案内がありません。</strong>",
+  "colors": [],
+  "modes": [
+   "使えるのは aespa の公式ペンライトだけ（公式でないものは持ち込まない）",
+   "前回のドームツアーは無線の演出あり（FANLIGHT・FANLIGHT ver.2）",
+   "前回は「SMTOWN 公式アプリ」で座席を登録",
+   "電池は別売り。会場で電池は売っていない。替えるときは全部の電池を新しく"
+  ],
+  "note": "出典：<a href=\"https://aespa-official.jp/news/synkaexisline-dometour-penlight/\" target=\"_blank\" rel=\"noopener\">前回のドームツアーのペンライトのお知らせ</a>・<a href=\"https://aespa-official.jp/news/fanmeeting2026-myclassmaete-penlight/\" target=\"_blank\" rel=\"noopener\">ファンミーティング2026のペンライトのお知らせ</a>（aespa日本公式サイト）。このツアーの案内が出たら、公式のお知らせで確かめてください。"
+ },
+ "members": {
+  "list": [
+   "KARINA（カリナ）",
+   "WINTER（ウィンター）",
+   "GISELLE（ジゼル）",
+   "NINGNING（ニンニン）"
+  ],
+  "colors": {},
+  "birth": {
+   "KARINA（カリナ）": "2000年4月11日",
+   "WINTER（ウィンター）": "2001年1月1日",
+   "GISELLE（ジゼル）": "2000年10月30日",
+   "NINGNING（ニンニン）": "2002年10月23日"
+  },
+  "note": "4人組。並びと生年月日は<a href=\"https://aespa-official.jp/#profile\" target=\"_blank\" rel=\"noopener\">日本公式サイトのプロフィール</a>より。公式サイトにメンバーカラーの案内はありません。ファンの呼び名は「MY（マイ）」（モデルプレス）、日本のファンクラブは「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」です。"
+ },
+ "call": {
+  "text": "K-POPのライブでは、曲に合わせてメンバーの名前などを声に出す<strong>応援法（ファンチャント）</strong>があります。aespaは公式YouTube「aespa」に、曲ごとの<strong>Cheering Guide（응원법）</strong>の動画を出しています（「KISS N TELL」「LEMONADE」「Supernova」「Whiplash」「Armageddon」「Next Level」「Drama」「Girls」「Spicy」「Savage」「Hot Mess」など）。日本公式サイトには応援法のページはありません。前回のドームツアーでは「Armageddon」で大きなコールが上がり、「Supernova」で一番大きなコールがドームに響いたと報じられています（<a href=\"https://www.thefirsttimes.jp/report/0000802551/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "memo": "はじめてなら、まず公式YouTubeのCheering Guideで、新しい曲と前回のドームツアーで盛り上がった曲の応援法を見ておくのが近道です。掛け声の言葉は公式の動画で確かめてください。",
+  "channel": "aespa",
+  "videos": [
+   [
+    "wbJtNN2Lcf8",
+    "KISS N TELL",
+    "公式の応援法（Cheering Guide）"
+   ],
+   [
+    "4Te-Gq1gPqA",
+    "LEMONADE",
+    "公式の応援法（Cheering Guide）"
+   ],
+   [
+    "t91MGUDoxYg",
+    "Supernova",
+    "公式の応援法（Cheering Guide）"
+   ],
+   [
+    "j5mggJGm7PY",
+    "Whiplash",
+    "公式の応援法（Cheering Guide）"
+   ],
+   [
+    "b1OeeTxeRD8",
+    "Armageddon",
+    "公式の応援法（Cheering Guide）"
+   ],
+   [
+    "B9Is5RIpeuI",
+    "Next Level",
+    "公式の応援法（응원법）"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "このツアー（SYNK : COMPLæXITY）の日本公演のセットリストは、まだ出ていません。そこで、前回の日本ドームツアー「SYNK : aeXIS LINE in JAPAN [SPECIAL EDITION DOME TOUR]」の東京ドーム公演（2026年4月）のセットリスト（モデルプレス）から、4人で歌った曲を並べました。同じツアー名の韓国・ソウル公演（2026年8月）の報道に出てくる曲も下に載せています。",
+  "top_label": "前回の日本ドームツアーで4人で歌った曲（大手報道のセットリストから）",
+  "top": [
+   "Armageddon",
+   "ATTITUDE",
+   "Kill It",
+   "Drift",
+   "Dirty Work",
+   "In Halo",
+   "Count On Me",
+   "Hot Air Balloon",
+   "Bubble",
+   "ZOOM ZOOM",
+   "Rich Man",
+   "Next Level",
+   "Supernova",
+   "Whiplash",
+   "Girls + Drama (Mash up Ver.)",
+   "Sun and Moon",
+   "Live My Life",
+   "To The Girls"
+  ],
+  "two": "このうち「Armageddon」「Count On Me」「Next Level」「Supernova」「Whiplash」は、2026年8月のソウル公演（SYNK : COMPLæXITY）の報道にも出てきます。ユニット曲「Serenade」（KARINA・WINTER）と「Lollipop」（GISELLE・NINGNING）も、日本のドームツアーで初めて歌われ、ソウル公演でも披露されました。",
+  "sets": [
+   {
+    "title": "SYNK : aeXIS LINE in JAPAN [SPECIAL EDITION DOME TOUR]（2026年4月 東京ドーム）",
+    "parts": [
+     [
+      "本編",
+      "Armageddon／ATTITUDE／Kill It／Drift／Dirty Work／GOOD STUFF（KARINA Solo）／Ketchup And Lemonade（NINGNING Solo）／BLUE（WINTER Solo）／Tornado（GISELLE Solo）／Serenade（KARINA & WINTER）／Lollipop（GISELLE & NINGNING）／In Halo／Count On Me／Hot Air Balloon／Bubble／ZOOM ZOOM／Rich Man／Next Level／Supernova／Whiplash／Girls + Drama（Mash up Ver.）"
+     ],
+     [
+      "アンコール",
+      "Sun and Moon／Live My Life／To The Girls"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/k-enta/detail/4771905",
+     ""
+    ]
+   },
+   {
+    "title": "SYNK : COMPLæXITY ソウル公演（2026年8月 高尺スカイドーム）",
+    "parts": [
+     [
+      "報道に出てくる曲",
+      "LEMONADE（オープニング）・Switchblade・Whiplash・Black Mamba・WDA (Whole Different Animal)・Count On Me・Thirsty・Can't Help Myself・Angel #48・Camouflage・KISS N TELL・16 Bit（KARINA）・Saddle Up（WINTER）・BYEB4HELLO（GISELLE）・I Love You But I Gotta Let You Go（NINGNING）・Serenade・Lollipop・Armageddon・Drama・Next Level・Supernova ほか（全曲は報道されていません）"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/k-enta/detail/4827141",
+     "一部"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた前回の日本ドームツアーと、このツアーのソウル公演の様子です。",
+ "past": [
+  [
+   "初の日本ドームツアー（2026年4月）",
+   "京セラドーム大阪と東京ドームの4公演で17万人。アリーナツアーではバンド風のアレンジだった曲が、バンドの生演奏に変わった",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000802551/"
+  ],
+  [
+   "ドームならではの演出",
+   "東京ドームの天井に星座のような4人の似顔絵。トロッコで「Hot Air Balloon」「Bubble」を歌いながらアリーナ席を回り、アンコールは大きなフロートでスタンド席の近くを回った",
+   "モデルプレス",
+   "https://mdpr.jp/k-enta/detail/4771905"
+  ],
+  [
+   "「SYNK : COMPLæXITY」の始まり（2026年8月 ソウル）",
+   "初の高尺スカイドーム公演で、2日間で3万5千人。2ndアルバム『LEMONADE』の世界観で、5つのセクションに分かれた構成。オープニングは「LEMONADE」",
+   "モデルプレス",
+   "https://mdpr.jp/k-enta/detail/4827141"
+  ],
+  [
+   "4度目のワールドツアー",
+   "ソウル公演から、北米・南米・ヨーロッパなど25地域を回る。日本の東京ドーム・京セラドーム大阪は2度目のドームツアー",
+   "Billboard JAPAN",
+   "https://www.billboard-japan.com/d_news/detail/164380/2"
+  ]
+ ],
+ "album": {
+  "title": "LEMONADE",
+  "text": "このツアーの中心になっているのが、2026年5月29日に出た2ndフルアルバム『LEMONADE』です（<a href=\"https://aespa-official.jp/discography/lemonade/\" target=\"_blank\" rel=\"noopener\">日本公式サイト</a>）。ソウル公演はこのアルバムの「LEMONADE」で始まりました。日本の曲では、2026年7月24日に出た日本1stミニアルバム『KISS N TELL』（「KISS N TELL」「ATTITUDE」「In Halo」など）も予習しておくと安心です（<a href=\"https://aespa-official.jp/discography/kissntell/\" target=\"_blank\" rel=\"noopener\">日本公式サイト</a>）。",
+  "tracks": [
+   "WDA (Whole Different Animal) (Feat. G-DRAGON)",
+   "LEMONADE",
+   "SHAKIN'",
+   "Can't Help Myself",
+   "Camouflage",
+   "Bite",
+   "Switchblade (Feat. Ty Dolla $ign)",
+   "Roll",
+   "My Plan",
+   "'Til We Die"
+  ],
+  "live_songs": [
+   "WDA (Whole Different Animal) (Feat. G-DRAGON)",
+   "LEMONADE",
+   "Can't Help Myself",
+   "Camouflage",
+   "Switchblade (Feat. Ty Dolla $ign)"
+  ],
+  "note": "曲順は<a href=\"https://aespa-official.jp/discography/lemonade/\" target=\"_blank\" rel=\"noopener\">日本公式サイトのディスコグラフィ</a>より。「ツアーで披露」は、SYNK : COMPLæXITY のソウル公演のライブレポート（<a href=\"https://mdpr.jp/k-enta/detail/4827141\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）に曲名が出てくる曲です。"
+ },
+ "goods": [
+  [
+   "このツアーのグッズ",
+   "2026年12月8日時点では、グッズの販売はまだ発表されていません。発表されたら<a href=\"https://aespa-official.jp/goods/\" target=\"_blank\" rel=\"noopener\">日本公式サイトのGOODS</a>に出ます"
+  ],
+  [
+   "前回のドームツアーでは",
+   "会場の「一般販売」と、アプリ「aespa STORE」で先に買って会場で受け取る「会場受取」（各公演の開演まで）がありました。チケットがなくても会場のグッズ販売を使えました。あとからSMTOWN OFFICIAL ONLINE STOREの受注販売も（<a href=\"https://aespa-official.jp/news/synkaexisline-dometour-md/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ],
+  [
+   "ファンクラブ限定ツアーパッケージ",
+   "このツアーでは、チケット・ホテル・グッズの事前購入などがセットのツアーパッケージ（CONCONTOWNのアプリ）もありました。受付は2026年11月29日で終わっています（<a href=\"https://aespa-official.jp/news/dometour2027-fc/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」です（<a href=\"https://my-j.smtown-fc.jp/\" target=\"_blank\" rel=\"noopener\">入会・継続</a>）。チケットの申し込みには、Weverse Account に登録したメールアドレスと、ファンクラブに登録した生年月日（8桁）が必要です。",
+ "official_links": [
+  [
+   "日本公式サイト",
+   "https://aespa-official.jp/",
+   "お知らせ・プロフィール・ディスコグラフィ"
+  ],
+  [
+   "ドームツアーのお知らせ",
+   "https://aespa-official.jp/news/dometour2027-fc/",
+   "日程・時刻・チケットの注意"
+  ],
+  [
+   "公式ファンクラブ「MY-J」",
+   "https://my-j.smtown-fc.jp/",
+   "入会・チケットの先行"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@aespa",
+   "Cheering Guide（応援法）・MV"
+  ],
+  [
+   "SMTOWN OFFICIAL ONLINE STORE",
+   "https://shop-smtown.jp/",
+   "グッズ"
+  ]
+ ],
+ "stay_text": "東京の3月6日・大阪の4月3日は土曜の18:30開演の夜の公演、日曜は16:00開演です。終演の時刻は発表されていません。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "aespa日本公式サイト（ドームツアー ファンクラブ最速先行）",
+   "https://aespa-official.jp/news/dometour2027-fc/"
+  ],
+  [
+   "aespa日本公式サイト（ファンクラブ2次先行）",
+   "https://aespa-official.jp/news/dometour2027-fc02/"
+  ],
+  [
+   "aespa日本公式サイト（SMTOWN OFFICIAL JAPAN先行）",
+   "https://aespa-official.jp/news/dometour2027-smtown/"
+  ],
+  [
+   "aespa日本公式サイト（プレミアムシート・受付期間の延長）",
+   "https://aespa-official.jp/news/dometour2027-premiumseat/"
+  ],
+  [
+   "aespa日本公式サイト（前回のドームツアーのペンライト）",
+   "https://aespa-official.jp/news/synkaexisline-dometour-penlight/"
+  ],
+  [
+   "aespa日本公式サイト（ファンミーティング2026のペンライト）",
+   "https://aespa-official.jp/news/fanmeeting2026-myclassmaete-penlight/"
+  ],
+  [
+   "aespa日本公式サイト（前回のドームツアーのグッズ）",
+   "https://aespa-official.jp/news/synkaexisline-dometour-md/"
+  ],
+  [
+   "aespa日本公式サイト（プロフィール）",
+   "https://aespa-official.jp/#profile"
+  ],
+  [
+   "aespa日本公式サイト（LEMONADE）",
+   "https://aespa-official.jp/discography/lemonade/"
+  ],
+  [
+   "aespa日本公式サイト（KISS N TELL）",
+   "https://aespa-official.jp/discography/kissntell/"
+  ],
+  [
+   "aespa公式YouTube",
+   "https://www.youtube.com/@aespa"
+  ],
+  [
+   "モデルプレス（初のドームツアー セットリスト）",
+   "https://mdpr.jp/k-enta/detail/4771905"
+  ],
+  [
+   "THE FIRST TIMES（初のドームツアー ライブレポート）",
+   "https://www.thefirsttimes.jp/report/0000802551/"
+  ],
+  [
+   "モデルプレス（SYNK : COMPLæXITY ソウル公演）",
+   "https://mdpr.jp/k-enta/detail/4827141"
+  ],
+  [
+   "Billboard JAPAN（Serenade・Lollipop と ワールドツアー）",
+   "https://www.billboard-japan.com/d_news/detail/164380/2"
+  ]
+ ],
+ "summary": [
+  "2度目のドームツアーは2会場4公演。東京ドーム 2027年3月6日（土）・7日（日）、京セラドーム大阪 4月3日（土）・4日（日）。土曜は開場16:30・開演18:30、日曜は開場14:00・開演16:00（aespa日本公式サイト）",
+  "ファンクラブ先行のチケットは ticket board のケータイ電子チケットだけ。1枚につきスマートフォン1台、来られるのは申し込んだ本人と分配を受けた本人だけで、譲渡はできない",
+  "プレミアムシートはファンクラブ先行の当選者だけのアップグレード抽選。アリーナ席の保証・サウンドチェックイベント・グッズ売り場の優先入場レーンつき",
+  "ペンライトは公式の aespa OFFICIAL FANLIGHT。前回のドームツアーは無線の演出と、SMTOWN 公式アプリでの座席登録があった",
+  "公式YouTubeに曲ごとの応援法（Cheering Guide）の動画がある"
+ ],
+ "faq": [
+  [
+   "aespaのドームツアーの開場・開演は何時ですか？",
+   "東京ドームの3月6日（土）と京セラドーム大阪の4月3日（土）は開場16:30・開演18:30、東京ドームの3月7日（日）と京セラドーム大阪の4月4日（日）は開場14:00・開演16:00です（aespa日本公式サイトより。変わることがあります）。"
+  ],
+  [
+   "チケットはどう申し込みますか？",
+   "ファンクラブ「MY-J」の最速先行（2026年11月16日〜29日）のあと、ファンクラブ2次先行とSMTOWN OFFICIAL JAPAN先行の受付期間は、延長されて12月13日（日）23:59までです。どれも抽選です。新しい受付は公式のお知らせで確かめてください。転売・譲渡はできません。"
+  ],
+  [
+   "入場に何が必要ですか？",
+   "ファンクラブ先行のチケットは ticket board のケータイ電子チケットなので、スマートフォンが必要です（1枚につき1台、同行者も1台）。申し込んだ本人・分配を受けた本人しか入れません。本人確認の方法などは、公演が近づいたら公式のお知らせで確かめてください。"
+  ],
+  [
+   "プレミアムシートとは？",
+   "ファンクラブ先行で全席指定に当選・入金した人が申し込めるアップグレードの抽選です。アリーナ席の保証、開場前のサウンドチェックイベント、会場グッズ売り場の優先入場レーンがつきます。SMTOWN OFFICIAL JAPAN先行のチケットは対象外です。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "公式の「aespa OFFICIAL FANLIGHT」か「aespa OFFICIAL FANLIGHT ver.2」です。公式でないペンライトは持ち込まないよう案内されています。電池は会場で売っていないので、新しい電池を持っていきましょう。"
+  ],
+  [
+   "応援法（ファンチャント）はどこで覚えられますか？",
+   "aespaの公式YouTubeに、「KISS N TELL」「LEMONADE」「Supernova」「Whiplash」「Armageddon」「Next Level」などのCheering Guide（応援法）の動画があります。"
+  ],
+  [
+   "子どもも入れますか？",
+   "3歳以上はチケットが必要で、3歳未満は入れません。"
+  ],
+  [
+   "aespaのメンバーカラーは？",
+   "日本公式サイトにメンバーカラーの案内はありません。ペンライトは公式のFANLIGHTを使います。"
+  ]
+ ]
+}

@@ -2,7 +2,7 @@
 layout: post
 title: 櫻坂46 マリンメッセ福岡A館公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『櫻坂46 アリーナツアー2027』のマリンメッセ福岡A館公演（2027年4月10日（土）・11日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に櫻坂46のメンバーが行ったお店が3軒をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -95,6 +95,8 @@ thumbnail: /assets/img/posts/sakurazaka46-marine-messe-fukuoka-2027-04/thumb.web
 </div>
 
 {% include venue-hotels.html key="marine-messe-fukuoka" limit=3 top=true %}{% include hotels-link.html key="marine-messe-fukuoka" %}
+
+<p class="first-live">はじめて櫻坂46のライブに行くなら：<a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'sakurazaka46-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 アリーナツアー2027まとめ</a></p>
 
@@ -195,6 +197,7 @@ thumbnail: /assets/img/posts/sakurazaka46-marine-messe-fukuoka-2027-04/thumb.web
 
 <ul>
   <li><a href="/guide/marine-messe-fukuoka/">マリンメッセ福岡A館 ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'sakurazaka46-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">櫻坂46 アリーナツアー2027まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.sakurazaka46.u }}">櫻坂46のお店一覧</a>（グループのページ）</li>
 </ul>
