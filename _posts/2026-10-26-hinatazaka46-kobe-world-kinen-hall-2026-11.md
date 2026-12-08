@@ -2,7 +2,7 @@
 layout: post
 title: 日向坂46 ワールド記念ホール公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『日向坂46 ARENA TOUR「ひなくり2026」』のワールド記念ホール公演（2026年11月21日（土）・22日（日）・23日（月））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -76,6 +76,7 @@ thumbnail: /assets/img/posts/hinatazaka46-kobe-world-kinen-hall-2026-11/thumb.we
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p><b>11月21日公演（モデルプレス・THE FIRST TIMES）</b>：公演中に、19枚目のシングル『アーカイブ』を2027年1月20日に出すことが発表されたと報じられています（曲目・セットリストは報道に載っていません）。（<a href="https://mdpr.jp/music/detail/4881002" target="_blank" rel="noopener">伝える記事</a>）</p>
 <p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'hinatazaka46-hinakuri-2026' %}{{ p.url }}{% endif %}{% endfor %}">日向坂46 アリーナツアー「ひなくり2026」まとめ</a></p>
 {% include live-list.html group="hinatazaka46" title="日向坂46のこれからの公演" %}
 </section>{% endif %}

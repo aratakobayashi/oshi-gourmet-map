@@ -2,7 +2,7 @@
 layout: post
 title: ENHYPEN（エンハイフン） 東京ドーム公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: 『ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN』の東京ドーム公演（2026年12月1日（火）・2日（水））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にENHYPENのメンバーが行ったお店が8軒をまとめました。日程は2026年12月3日時点の公式発表です。
@@ -91,7 +91,7 @@ thumbnail: /assets/img/posts/kpop-enhypen-tokyo-dome-2026-12/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
-<p><b>12月2日公演（デイリースポーツ）</b>：全25曲。1曲目は「Knife」で、「Checkmate」「Bite Me」なども披露したと報じられています（全曲のセットリストは報道に載っていません）。（<a href="https://www.daily.co.jp/gossip/2026/12/02/0021096831.shtml" target="_blank" rel="noopener">公式のお知らせ</a>）</p>
+<p><b>12月2日公演（デイリースポーツ）</b>：全25曲。1曲目は「Knife」で、「Checkmate」「Bite Me」なども披露したと報じられています（全曲のセットリストは報道に載っていません）。（<a href="https://www.daily.co.jp/gossip/2026/12/02/0021096831.shtml" target="_blank" rel="noopener">伝える記事</a>）</p>
 <p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kpop-enhypen-blood-saga-in-japan-2026' %}{{ p.url }}{% endif %}{% endfor %}">エンハイフン BLOOD SAGA IN JAPAN ドームツアー2026-2027まとめ</a></p>
 {% include live-list.html group="kpop_enhypen" title="ENHYPENのこれからの公演" %}
 </section>{% endif %}
