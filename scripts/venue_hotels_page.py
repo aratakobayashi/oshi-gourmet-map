@@ -109,7 +109,7 @@ ALIASES = {'nippon-budokan': '武道館', 'yoyogi-national-gymnasium': '代々�
            'kanamoto-hall': '札幌市民ホール', 'okinawa-arena': '沖縄アリーナ', 'makomanai-ice-arena': '真駒内アイスアリーナ',
            'es-con-field': 'エスコンフィールド', 'omiya-sonic-city': 'ソニックシティ', 'tokyo-international-forum': '国際フォーラム',
            'pacifico-yokohama': 'パシフィコ横浜', 'tachikawa-stage-garden': 'ステージガーデン', 'kt-zepp-yokohama': 'Zepp横浜',
-           'zepp-namba': 'Zeppなんば', 'zepp-haneda': 'Zepp羽田', 'zepp-divercity': 'Zeppダイバーシティ', 'zepp-shinjuku': 'Zepp新宿'}
+           'zepp-namba': 'Zeppなんば', 'zepp-haneda': 'Zepp羽田', 'zepp-divercity': 'Zeppダイバーシティ', 'zepp-shinjuku': 'Zepp新宿', 'yokohama-stadium': 'ハマスタ'}
 
 
 def station_notes(key):
