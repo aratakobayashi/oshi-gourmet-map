@@ -67,6 +67,7 @@ def build(name):
         return L.evs(lv['tour'], dt, tstr(lv, dt), lv['venue_key'], lv['official_url'], lv.get('venue_name', ''))
     n_shows = sum(len(evs(lv, dt)) for lv in lives for dt in lv['dates'])   # 1日2回公演は2つと数える
     ck = d['checked_at']
+    ofc = '発表' if d.get('source_note') else '公式発表'   # 公式サイトを読めないグループは報道の発表
     ckl = f'{ck[:4]}年{int(ck[5:7])}月{int(ck[8:10])}日'
     vn_names = [VN(lv) for lv in lives]
     # 章の id。同じ会場の公演が2つ（別のツアーなど）あるときは、2つめから日付を付けて id が重ならないようにする
@@ -98,9 +99,9 @@ def build(name):
     _vt = d.get('title_venues') or '・'.join(vn_names)   # 会場が多いときはデータで短く（例「札幌・大阪・福岡・横浜」）
     title = f'{gl_t} {d.get("title_core") or d["series_long"]}まとめ｜' + _vt + 'の日程・時刻・セトリ・近くのホテル'
     desc = (f'{d["series_long"]}（' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
-            f'）の日程と会場、会場ごとの近い宿{"と近くの" + gl + "の聖地" if gix[g].get("u") else ""}、公演のあとのセットリストをまとめました。日程は{ckl}時点の公式発表です。')
+            f'）の日程と会場、会場ごとの近い宿{"と近くの" + gl + "の聖地" if gix[g].get("u") else ""}、公演のあとのセットリストをまとめました。日程は{ckl}時点の{ofc}です。')
     summary = [f'{d["series_long"]}は' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
-               f'の{len(lives)}会場・{n_shows}公演（{ckl}時点の公式発表）']
+               f'の{len(lives)}会場・{n_shows}公演（{ckl}時点の{ofc}）']
     tl = [f'{int(dt[5:7])}月{int(dt[8:10])}日は' + tstr(lv, dt).replace('／', '・') for lv in lives for dt in lv['dates'] if tstr(lv, dt)]
     if tl:
         summary.append('発表されている時刻: ' + '、'.join(tl))
@@ -108,7 +109,7 @@ def build(name):
     summary.append('セットリストは公演のあと、大手報道のライブレポートに載ったものだけを出典つきで載せます')
 
     faq = [{'q': f'{d["series_long"]}の日程と会場は？',
-            'a': '、'.join(f'{VN(lv)}（{L.dlabel(lv["dates"])}）' for lv in lives) + f'です。{ckl}時点の公式発表で、変わることがあります。'}]
+            'a': '、'.join(f'{VN(lv)}（{L.dlabel(lv["dates"])}）' for lv in lives) + f'です。{ckl}時点の{ofc}で、変わることがあります。'}]
     if tl:
         faq.append({'q': '開場・開演の時刻は？', 'a': '、'.join(tl) + 'です' + (f'（{d["nagoya_note"].split("。")[0]}）。' if d.get('nagoya_note') else '（公式発表）。') + f'発表されていない公演の時刻は、{gl}の公式サイトで確かめてください。'})
     faq.append({'q': 'セットリストは？', 'a': d['setlist_pending'] if not d.get('setlists') else '公演のあと、大手報道のライブレポートに載ったセットリストをこのページの「セットリスト」に出典つきで載せています（ネタバレ注意）。'})
@@ -122,7 +123,7 @@ def build(name):
     old = sorted(glob.glob(os.path.join(ROOT, '_posts', f'*-{slug}.md')))
     date = os.path.basename(old[0])[:10] if old else TODAY
     fm = {'layout': 'post', 'title': title, 'date': date, 'last_modified_at': TODAY, 'checked_at': ck,
-          'checked_label': '公演の日程', 'description': desc, 'group': g, 'genre': 'ライブ', 'article_type': 'tourhub',
+          'checked_label': '公演の日程', **({'src_kind': '公式発表と大手報道'} if d.get('source_note') else {}), 'description': desc, 'group': g, 'genre': 'ライブ', 'article_type': 'tourhub',
           'live_dates': all_dates, 'live_end': all_dates[-1],
           'tags': [gl] + ([aka] if aka else []) + [d['series_long'], *vn_names, 'ライブ', d.get('tag_kind', 'ドーム公演'), '日程', 'セトリ', '遠征'],
           'sources': sources, 'faq': faq, 'pr': True, 'summary': summary,
@@ -142,7 +143,7 @@ def build(name):
 </section>''')
     b.append('<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a>'
              + ('<a class="chip chip--area" href="#tickets">🎫 チケット</a>' if any(lv.get('tickets') for lv in lives) else '')
-             + ''.join(f'<a class="chip chip--area" href="#{lv["_aid"]}">🏟 {esc(VN(lv))}{F.md(lv["dates"][0])[0] if lv["_aid"] != "v-" + lv["venue_key"] else ""}</a>' for lv in lives)
+             + ''.join(f'<a class="chip chip--area" href="#{lv["_aid"]}">🏟 {esc(VN(lv))}{"（" + F.md(lv["dates"][0])[0] + "）" if lv["_aid"] != "v-" + lv["venue_key"] else ""}</a>' for lv in lives)
              + ('<a class="chip chip--area" href="#goods">🛍 グッズ</a>' if d.get('goods') else '') + '<a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>')
     b.append(f'<p>{d["lead"].rstrip("。")}（{ckl}時点）。</p>')
 
@@ -164,7 +165,7 @@ def build(name):
 
     if any(lv.get('tickets') for lv in lives):
         b.append('<h2 id="tickets">🎫 チケットの受付</h2>')
-        b.append(f'<p>会場ごとのチケットの受付です（{ckl}時点の公式発表）。受付中のものは期限に気をつけてください。</p>')
+        b.append(f'<p>会場ごとのチケットの受付です（{ckl}時点の{ofc}）。受付中のものは期限に気をつけてください。</p>')
         for lv in lives:
             if lv.get('tickets'):
                 b.append(f'<h3 class="fl-h3">{esc(VN(lv))}（{F.jdate(lv["dates"])}）</h3>')

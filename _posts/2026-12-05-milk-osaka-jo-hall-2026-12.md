@@ -2,10 +2,10 @@
 layout: post
 title: M!LK 大阪城ホール公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-08'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
-description: 『M!LK アリーナツアー『シャカリキレボリューション』』の大阪城ホール公演（2026年12月25日（金）・26日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
+description: 『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』の大阪城ホール公演（2026年12月25日（金）・26日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
 group: milk
 genre: ライブ
 article_type: live
@@ -16,7 +16,7 @@ live_dates:
 live_end: '2026-12-26'
 tags:
 - M!LK
-- M!LK アリーナツアー『シャカリキレボリューション』
+- M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
 - 大阪城ホール
 - ライブ
 - 参戦
@@ -37,30 +37,30 @@ sources:
 shop_ids: []
 faq:
 - q: M!LKの大阪城ホール公演はいつですか？
-  a: 2026年12月25日（金）・26日（土）です（M!LK アリーナツアー『シャカリキレボリューション』）。12月25日は開場16:00／開演17:00。12月26日は1回目 開場11:30／開演12:30、2回目 開場16:30／開演17:30。2026年12月5日時点の公式発表で、変わることがあります。最新はM!LKの公式サイトで確かめてください。
+  a: 2026年12月25日（金）・26日（土）です（M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」）。12月25日は開場16:00／開演17:00。12月26日は1回目 開場11:30／開演12:30、2回目 開場16:30／開演17:30。2026年12月5日時点の公式発表で、変わることがあります。最新はM!LKの公式サイトで確かめてください。
 - q: 大阪城ホールの最寄り駅はどこですか？
   a: JR 大阪城公園駅です（徒歩5分）。地下鉄 大阪ビジネスパーク駅からは4番出口・徒歩5分。JR・地下鉄 森ノ宮駅からは徒歩15分。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、大阪城ホールから近い順に宿を載せています（楽天トラベル）。「大阪城ホール周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『M!LK アリーナツアー『シャカリキレボリューション』』の大阪城ホール公演は2026年12月25日（金）・26日（土）（2026年12月5日時点の公式発表）
+- 『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』の大阪城ホール公演は2026年12月25日（金）・26日（土）（2026年12月5日時点の公式発表）
 - 最寄り駅はJR 大阪城公園駅（徒歩5分）。地下鉄 大阪ビジネスパーク駅からは4番出口・徒歩5分
 - 会場の近くのほかの推しの聖地
 events:
-- name: M!LK アリーナツアー『シャカリキレボリューション』
+- name: M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
   date: '2026-12-25'
   start: '17:00'
   door: '16:00'
   venue_key: osaka-jo-hall
   url: https://www.osaka-johall.com/event/
-- name: M!LK アリーナツアー『シャカリキレボリューション』
+- name: M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
   date: '2026-12-26'
   start: '12:30'
   door: '11:30'
   venue_key: osaka-jo-hall
   url: https://www.osaka-johall.com/event/
-- name: M!LK アリーナツアー『シャカリキレボリューション』
+- name: M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」
   date: '2026-12-26'
   start: '17:30'
   door: '16:30'
@@ -77,10 +77,11 @@ thumbnail: /assets/img/posts/milk-osaka-jo-hall-2026-12/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'milk-arena-tour-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">M!LK アリーナツアー2026-2027「シャカリキレボリューション」＆2027「DX」まとめ</a></p>
 {% include live-list.html group="milk" title="M!LKのこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>M!LK</strong>『M!LK アリーナツアー『シャカリキレボリューション』』の<strong>大阪城ホール</strong>公演は、<strong>2026年12月25日（金）・26日（土）</strong>です（<a href="https://www.osaka-johall.com/event/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月5日時点）。この記事では、大阪城ホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
+<p><strong>M!LK</strong>『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』の<strong>大阪城ホール</strong>公演は、<strong>2026年12月25日（金）・26日（土）</strong>です（<a href="https://www.osaka-johall.com/event/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月5日時点）。この記事では、大阪城ホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
 
 <p class="live-cd" data-d="2026-12-25" data-e="2026-12-26"><b>公演日</b>2026年12月25日（金）・26日（土）</p>
 
@@ -96,6 +97,10 @@ thumbnail: /assets/img/posts/milk-osaka-jo-hall-2026-12/thumb.webp
 
 {% include venue-hotels.html key="osaka-jo-hall" limit=3 top=true %}{% include hotels-link.html key="osaka-jo-hall" %}
 
+<p class="first-live">はじめてM!LKのライブに行くなら：<a href="/guide/milk-first-live/">M!LKのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'milk-arena-tour-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">M!LK アリーナツアー2026-2027「シャカリキレボリューション」＆2027「DX」まとめ</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -103,7 +108,7 @@ thumbnail: /assets/img/posts/milk-osaka-jo-hall-2026-12/thumb.webp
   <li><b>2026年12月26日（土）</b><span>1回目 開場11:30／開演12:30、2回目 開場16:30／開演17:30</span></li>
 </ul>
 
-<p>会場：<strong>大阪城ホール</strong>（）。公演名：M!LK アリーナツアー『シャカリキレボリューション』。</p>
+<p>会場：<strong>大阪城ホール</strong>（）。公演名：M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」。</p>
 
 <p class="note">日程と時刻は大阪城ホールの公式サイトより。チケットの受付は公式の案内で確かめてください。</p>
 
@@ -181,6 +186,8 @@ thumbnail: /assets/img/posts/milk-osaka-jo-hall-2026-12/thumb.webp
 
 <ul>
   <li><a href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/milk-first-live/">M!LKのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'milk-arena-tour-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">M!LK アリーナツアー2026-2027「シャカリキレボリューション」＆2027「DX」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は大阪城ホールの公式サイトにもとづきます。</p>

@@ -1,0 +1,56 @@
+{
+ "slug": "milk-arena-tour-2026-2027",
+ "group": "milk",
+ "series": "シャカリキレボリューション",
+ "series_long": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」とARENA TOUR 2027「シャカリキレボリューションDX」",
+ "title_core": "アリーナツアー2026-2027「シャカリキレボリューション」＆2027「DX」",
+ "lives": [
+  "milk-osaka-jo-hall-2026-12",
+  "milk-yokohama-arena-2027-01",
+  "milk-makomanai-ice-arena-2027-04",
+  "milk-yoyogi-national-gymnasium-2027-05",
+  "milk-osaka-jo-hall-2027-05",
+  "milk-morioka-takaya-arena-2027-06",
+  "milk-marine-messe-fukuoka-2027-06",
+  "milk-nippon-gaishi-hall-2027-07"
+ ],
+ "checked_at": "2026-12-08",
+ "first_live": "milk-first-live",
+ "lead": "M!LK（ミルク）のアリーナツアーは、<strong>2つのツアー</strong>に分かれています。1つめは『M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」』で、2026年9月の福岡から始まった6都市13公演のツアー（Real Sound）。このページでは、これからの大阪城ホール（2026年12月25日・26日）と、最終公演の横浜アリーナ（2027年1月15日〜17日）を載せています。2つめは、結成12周年の日（2026年11月24日）の生配信で発表された『M!LK ARENA TOUR 2027「シャカリキレボリューションDX」』。2027年4月の北海道から、東京・大阪・岩手・福岡・愛知・広島の7都市を回ります（THE FIRST TIMES）。モデルプレスは「シャカリキレボリューション」から「さらにパワーアップした内容」と伝えています。日程と時刻、会場ごとの近い宿をこのページにまとめます",
+ "nagoya_note": "時刻は大阪城ホールのイベント情報と公式発表（2026年12月7日確認）より。横浜アリーナの1月16日・17日の時刻は確かめられていません。「DX」の広島グリーンアリーナ（2027年7月24日・25日）は、会場ガイドがないためこのページには載せていません。チケットの受付と最新の日程は、M!LK公式サイトで確かめてください。",
+ "setlists": [],
+ "setlist_pending": "『シャカリキレボリューション』は2026年9月から開催中ですが、2026年12月8日時点で、セットリストを載せた大手報道のライブレポートは見つかりませんでした。報道に載ったら、出典つき・ネタバレ注意の閉じた形で載せます。「DX」は2027年4月10日の真駒内セキスイハイムアイスアリーナからです。",
+ "sources": [
+  [
+   "Real Sound（『シャカリキレボリューション』の発表・6都市13公演）",
+   "https://realsound.jp/2026/02/post-2304141.html"
+  ],
+  [
+   "THE FIRST TIMES（『SMILE POP!』ファイナルのライブレポートと『シャカリキレボリューション』の日程）",
+   "https://www.thefirsttimes.jp/report/0000764103/"
+  ],
+  [
+   "モデルプレス（『シャカリキレボリューション』の日程）",
+   "https://mdpr.jp/music/detail/4729092"
+  ],
+  [
+   "THE FIRST TIMES（『シャカリキレボリューションDX』の発表と日程）",
+   "https://www.thefirsttimes.jp/news/0000925410/"
+  ],
+  [
+   "モデルプレス（『シャカリキレボリューション DX』の発表）",
+   "https://mdpr.jp/music/detail/4882784"
+  ],
+  [
+   "大阪城ホール イベント情報（12月25日・26日の時刻）",
+   "https://www.osaka-johall.com/event/"
+  ],
+  [
+   "M!LK公式（「シャカリキレボリューションDX」の時刻。公式発表・2026年12月7日確認）",
+   "https://sd-milk.com/pages/shakarikirevolutiondx"
+  ]
+ ],
+ "tag_kind": "アリーナツアー",
+ "source_note": "大手報道・大阪城ホールのイベント情報と、M!LK公式サイトの発表（2026年12月7日確認）",
+ "title_venues": "大阪城ホール・横浜アリーナ・代々木・札幌・盛岡・福岡・名古屋"
+}

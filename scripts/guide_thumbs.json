@@ -1118,5 +1118,60 @@
    "#f97316"
   ],
   "out": "assets/img/posts/tokisen-live-2027/thumb"
+ },
+ "milk-first-live": {
+  "color": "#16a34a",
+  "group": "milk",
+  "bg": [
+   "#06200f",
+   "#0b3a1c",
+   "#030f07"
+  ],
+  "lights": [
+   "#f9a8b8",
+   "#2563eb",
+   "#ef4444",
+   "#f1f5f9",
+   "#facc15"
+  ],
+  "label": "はじめてのライブ",
+  "title": "M!LK",
+  "sub": "M!LKのライブに\nはじめて行く人へ",
+  "chips": [
+   "アリーナツアー",
+   "メンバーカラー",
+   "コール講座",
+   "定番曲9曲"
+  ],
+  "logo_text": "M!LK",
+  "logo_sub": "FIRST LIVE"
+ },
+ "milk-arena-tour-2026-2027": {
+  "color": "#16a34a",
+  "group": "milk",
+  "bg": [
+   "#06200f",
+   "#0b3a1c",
+   "#030f07"
+  ],
+  "lights": [
+   "#f9a8b8",
+   "#2563eb",
+   "#ef4444",
+   "#f1f5f9",
+   "#facc15"
+  ],
+  "label": "ツアーまとめ",
+  "title": "M!LK",
+  "sub": "ARENA TOUR 2026-2027\nシャカリキレボリューション＆DX",
+  "chips": [
+   "大阪 12.25・26",
+   "横浜 1.15〜17",
+   "DX 4.10〜",
+   "近くの宿"
+  ],
+  "logo_text": "M!LK",
+  "logo_sub": "ARENA",
+  "out": "assets/img/posts/milk-arena-tour-2026-2027/thumb"
  }
 }
