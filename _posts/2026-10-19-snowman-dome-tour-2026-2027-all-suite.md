@@ -2,7 +2,7 @@
 layout: post
 title: Snow Man 5大ドームツアー2026-2027「ALL SUITE」まとめ｜大和ハウス プレミストドーム・バンテリンドーム ナゴヤ・みずほPayPayドーム福岡・東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-08'
 checked_at: '2026-11-26'
 checked_label: 公演の日程
 description: Snow Man DOME TOUR 2026-2027 ALL SUITE（大和ハウス プレミストドーム 2026年10月30日（金）・31日（土）・11月1日（日）、バンテリンドーム ナゴヤ 2026年11月26日（木）・27日（金）・28日（土）・29日（日）、みずほPayPayドーム福岡 2026年12月4日（金）・5日（土）・6日（日）、東京ドーム 2026年12月23日（水）・24日（木）・25日（金）・26日（土）、京セラドーム大阪 2027年1月4日（月）・5日（火）・6日（水）・7日（木））の日程と会場、会場ごとの近い宿と近くのSnow Manの聖地、公演のあとのセットリストをまとめました。日程は2026年11月26日時点の公式発表です。
@@ -182,11 +182,11 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
 <div class="pf fl" style="--pc:#3b82f6">
 
 <section class="fl-hero" aria-label="次の公演">
-  <p class="fl-hero__k">NEXT · みずほPayPayドーム福岡</p>
+  <p class="fl-hero__k">NEXT · 東京ドーム</p>
   <p class="fl-hero__v">ALL SUITE</p>
   <p class="fl-hero__t">Snow Man DOME TOUR 2026-2027 ALL SUITE　5会場・18公演</p>
-  <div class="fl-hero__days"><div><b>12.4</b><small>金</small></div><div><b>12.5</b><small>土</small></div><div><b>12.6</b><small>日</small></div></div>
-  <p class="live-cd" data-d="2026-12-04" data-e="2026-12-06"><b>公演日</b>2026年12月4日（金）・5日（土）・6日（日）</p>
+  <div class="fl-hero__days"><div><b>12.23</b><small>水</small></div><div><b>12.24</b><small>木</small></div><div><b>12.25</b><small>金</small></div><div><b>12.26</b><small>土</small></div></div>
+  <p class="live-cd" data-d="2026-12-23" data-e="2026-12-26"><b>公演日</b>2026年12月23日（水）・24日（木）・25日（金）・26日（土）</p>
 </section>
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#v-sapporo-dome">🏟 大和ハウス プレミストドーム</a><a class="chip chip--area" href="#v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ</a><a class="chip chip--area" href="#v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡</a><a class="chip chip--area" href="#v-tokyo-dome">🏟 東京ドーム</a><a class="chip chip--area" href="#v-kyocera-dome-osaka">🏟 京セラドーム大阪</a><a class="chip chip--area" href="#goods">🛍 グッズ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
@@ -204,8 +204,8 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
   <li class="is-past"><span class="tl-d"><b>11.28</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-11-29' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
   <li class="is-past"><span class="tl-d"><b>11.29</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-11-29' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
   <li class="is-past"><span class="tl-d"><b>12.4</b><small>金</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-06' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.5</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-06' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.6</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-06' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.5</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-06' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.6</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-06' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.23</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-26' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.24</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-26' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.25</b><small>金</small></span><span class="tl-v"><b>東京ドーム</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-26' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Snow Man 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
@@ -362,6 +362,6 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
 
 {% include live-list.html group="snowman" title="Snow Manのこれからの公演（参戦ガイド）" %}
 
-<p class="note">このページは2026年11月26日に、Snow Man公式サイトの発表で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
+<p class="note">このページは2026年11月26日に、大手報道（モデルプレス・オリコン・THE FIRST TIMES・Real Sound）と公式YouTubeで確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>
 
 </div>

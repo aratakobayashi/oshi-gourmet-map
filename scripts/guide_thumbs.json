@@ -1061,5 +1061,62 @@
   ],
   "logo_text": "TXT",
   "logo_sub": "FIRST LIVE"
+ },
+ "tokisen-first-live": {
+  "label": "はじめてのライブ",
+  "title": "超とき宣",
+  "sub": "超とき宣のライブに\nはじめて行く人へ",
+  "chips": [
+   "横浜スタジアム",
+   "メンバーカラー",
+   "定番曲7曲",
+   "コールガイド"
+  ],
+  "color": "#f472b6",
+  "group": "tokisen",
+  "logo_text": "超とき宣",
+  "logo_sub": "FIRST LIVE",
+  "bg": [
+   "#2a0a1c",
+   "#4a1236",
+   "#14040e"
+  ],
+  "lights": [
+   "#3b82f6",
+   "#ef4444",
+   "#f472b6",
+   "#fde047",
+   "#22c55e",
+   "#f97316"
+  ]
+ },
+ "tokisen-live-2027": {
+  "label": "ライブまとめ",
+  "title": "超とき宣",
+  "sub": "ラストワンマン 横浜スタジアム\nときめけみらいへTOUR 2027",
+  "chips": [
+   "京王アリーナ 12.12・13",
+   "札幌・大阪・福岡 3月",
+   "横浜スタジアム 4.24・25",
+   "近くの宿"
+  ],
+  "color": "#f472b6",
+  "group": "tokisen",
+  "logo_text": "超とき宣",
+  "logo_sub": "LAST ONE-MAN",
+  "bg": [
+   "#2a0a1c",
+   "#4a1236",
+   "#14040e"
+  ],
+  "lights": [
+   "#3b82f6",
+   "#ef4444",
+   "#f472b6",
+   "#fde047",
+   "#22c55e",
+   "#f97316"
+  ],
+  "out": "assets/img/posts/tokisen-live-2027/thumb"
  }
 }

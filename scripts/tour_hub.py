@@ -69,6 +69,11 @@ def build(name):
     ck = d['checked_at']
     ckl = f'{ck[:4]}年{int(ck[5:7])}月{int(ck[8:10])}日'
     vn_names = [VN(lv) for lv in lives]
+    # 章の id。同じ会場の公演が2つ（別のツアーなど）あるときは、2つめから日付を付けて id が重ならないようにする
+    _seen = set()
+    for lv in lives:
+        lv['_aid'] = f'v-{lv["venue_key"]}' + (f'-{lv["dates"][0]}' if lv['venue_key'] in _seen else '')
+        _seen.add(lv['venue_key'])
     upcoming = [lv for lv in lives if lv['dates'][-1] >= TODAY]
     nxt = (upcoming or lives[-1:])[0]
 
@@ -90,7 +95,8 @@ def build(name):
                 '\' and p.live_end == \'' + lv['dates'][-1] + '\' %}{{ p.url }}{% endif %}{% endfor %}')
 
     # 題名は前の30字ほどに「グループ・ドーム公演/ツアー名・年・まとめ」（日程・セトリで探す人向け）
-    title = f'{gl_t} {d.get("title_core") or d["series_long"]}まとめ｜' + '・'.join(vn_names) + 'の日程・時刻・セトリ・近くのホテル'
+    _vt = d.get('title_venues') or '・'.join(vn_names)   # 会場が多いときはデータで短く（例「札幌・大阪・福岡・横浜」）
+    title = f'{gl_t} {d.get("title_core") or d["series_long"]}まとめ｜' + _vt + 'の日程・時刻・セトリ・近くのホテル'
     desc = (f'{d["series_long"]}（' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
             f'）の日程と会場、会場ごとの近い宿{"と近くの" + gl + "の聖地" if gix[g].get("u") else ""}、公演のあとのセットリストをまとめました。日程は{ckl}時点の公式発表です。')
     summary = [f'{d["series_long"]}は' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
@@ -118,7 +124,7 @@ def build(name):
     fm = {'layout': 'post', 'title': title, 'date': date, 'last_modified_at': TODAY, 'checked_at': ck,
           'checked_label': '公演の日程', 'description': desc, 'group': g, 'genre': 'ライブ', 'article_type': 'tourhub',
           'live_dates': all_dates, 'live_end': all_dates[-1],
-          'tags': [gl] + ([aka] if aka else []) + [d['series_long'], *vn_names, 'ライブ', 'ドーム公演', '日程', 'セトリ', '遠征'],
+          'tags': [gl] + ([aka] if aka else []) + [d['series_long'], *vn_names, 'ライブ', d.get('tag_kind', 'ドーム公演'), '日程', 'セトリ', '遠征'],
           'sources': sources, 'faq': faq, 'pr': True, 'summary': summary,
           'events': [e for lv in lives for dt in lv['dates'] for e in evs(lv, dt)]}
     th = f'assets/img/posts/{slug}/thumb.webp'
@@ -136,7 +142,7 @@ def build(name):
 </section>''')
     b.append('<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a>'
              + ('<a class="chip chip--area" href="#tickets">🎫 チケット</a>' if any(lv.get('tickets') for lv in lives) else '')
-             + ''.join(f'<a class="chip chip--area" href="#v-{lv["venue_key"]}">🏟 {esc(VN(lv))}</a>' for lv in lives)
+             + ''.join(f'<a class="chip chip--area" href="#{lv["_aid"]}">🏟 {esc(VN(lv))}{F.md(lv["dates"][0])[0] if lv["_aid"] != "v-" + lv["venue_key"] else ""}</a>' for lv in lives)
              + ('<a class="chip chip--area" href="#goods">🛍 グッズ</a>' if d.get('goods') else '') + '<a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>')
     b.append(f'<p>{d["lead"].rstrip("。")}（{ckl}時点）。</p>')
 
@@ -171,7 +177,7 @@ def build(name):
         pts = F.guide_summary(key)[:3]
         vn = vnear.get(key) or {}
         hk, hj = vn.get('hk') or vname, vn.get('hj') or ''
-        b.append(f'<h2 id="v-{key}">🏟 {esc(vname)}（{F.jdate(lv["dates"])}）</h2>')
+        b.append(f'<h2 id="{lv["_aid"]}">🏟 {esc(vname)}（{F.jdate(lv["dates"])}）</h2>')
         if pts:
             b.append('<div class="fl-venue">\n  <p class="fl-venue__h"><b>会場のポイント</b></p>\n  <ul>' + ''.join(f'<li>{esc(x)}</li>' for x in pts) + '</ul>\n'
                      f'  <div class="btn-row"><a class="btn" href="{live_url(lv)}">{esc(gl + (f'（{aka}）' if aka else ''))} {esc(vname)}公演 参戦ガイド（座席・アクセス・近くのホテル）</a><a class="btn" href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a></div>\n</div>')
@@ -212,7 +218,8 @@ def build(name):
         b.append(f'<div class="pf-cta">\n  <p>{esc(gl)}のライブにはじめて行く人へ</p>\n  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>\n'
                  f'  <a class="btn" href="/guide/{fl}/">{esc(aka or gl)}のライブ初参戦ガイド（ペンライトの色・コール）</a>\n</div>')
     b.append(f'{{% include live-list.html group="{g}" title="{esc(gl)}のこれからの公演（参戦ガイド）" %}}')
-    b.append(f'<p class="note">このページは{ckl}に、{esc(gl)}公式サイトの発表で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>')
+    _src = d.get('source_note') or f'{esc(gl)}公式サイトの発表'   # 公式サイトを読めないグループは「大手報道と公式YouTube」など
+    b.append(f'<p class="note">このページは{ckl}に、{_src}で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>')
     b.append('</div>')
 
     for o in old:

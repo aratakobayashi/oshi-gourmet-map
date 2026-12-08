@@ -176,7 +176,7 @@ def build(gid):
         det.append(f'  <p class="note">出典：{ext(url, esc(lab))}{"（" + esc(n) + "）" if n else ""}</p>')
     b.append(f'<details class="setl">\n  <summary>{len(s["sets"])}公演のセットリストを見る（曲名だけ・ネタバレ注意）</summary>\n' + '\n'.join(det) + '\n</details>')
     if d.get('tour_page'):
-        b.append(f'<p>ドーム公演の日程・会場・宿をまとめた{d["tour_page"]}もあります。</p>')
+        b.append(f'<p>{d.get("tour_page_word", "ドーム公演")}の日程・会場・宿をまとめた{d["tour_page"]}もあります。</p>')   # tour_page_word: ドーム公演でないグループ用
 
     if d.get('past'):
         # 前回のライブはこんなライブ（大手報道で確かめた事実だけ。[題, 文, 出典名, URL]）
@@ -201,13 +201,22 @@ def build(gid):
     # 会場と泊まる場所（会場の細かい案内・近い宿の一覧は、参戦ガイド・会場のホテルのページにある。ここは入口だけにして同じ中身を繰り返さない）
     b.append('<h2 id="venue">🏟 会場と泊まる場所</h2>')
     b.append(f'<p id="stay">{d["stay_text"]}</p>')
+    # 同じ会場の公演が2つ（別のツアーなど）あるときは1つの箱にまとめる（id と近くの店が重ならないように）
+    vshows, multi = {}, set()
     for sh in shows:
+        if sh['venue_key'] in vshows:
+            multi.add(sh['venue_key'])
+            vshows[sh['venue_key']] = vshows[sh['venue_key']] | {'dates': vshows[sh['venue_key']]['dates'] + sh['dates']}
+        else:
+            vshows[sh['venue_key']] = sh
+    vshows = list(vshows.values())
+    for sh in vshows:
         key = sh['venue_key']
         vname = sh.get('venue_name') or venues[key]['name']
         vn = vnear.get(key) or {}
         hk, hj = vn.get('hk') or vname, vn.get('hj') or ''
         live = ('{% for p in site.posts %}{% if p.article_type == \'live\' and p.group == \'' + d['group'] + '\' and p.venue_key == \'' + key +
-                '\' %}<a class="btn" href="{{ p.url }}">' + esc(name) + ' ' + esc(vname) + '公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}')
+                '\' %}<a class="btn" href="{{ p.url }}">' + esc(name) + ' ' + esc(vname) + '公演' + ('{{ p.live_dates | first | date: "%Y年%-m月" }}' if key in multi else '') + ' 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}')
         b.append(f'<div class="fl-venue" id="stay-{key}">\n  <p class="fl-venue__h"><b>{esc(vname)}</b><span>{jdate(sh["dates"])}</span></p>\n'
                  f'  {{% include hotels-link.html key="{key}" %}}\n'
                  f'  <div class="btn-row">{live}<a class="btn" href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a></div>\n'
@@ -231,7 +240,7 @@ def build(gid):
     S_, cards_ = J('data/shops.json'), J('_data/shop_cards.json')
     own = [x for x in S_ if (not has_shops or d['group'] in (x.get('groups') or [x.get('group')])) and not x.get('closed') and x.get('lat') and x.get('lng')
            and x['id'] in cards_ and not x.get('location_unverified')]
-    for sh in shows:
+    for sh in vshows:
         v_ = venues[sh['venue_key']]
         ds_ = sorted(((TA.km((v_['lat'], v_['lng']), (x['lat'], x['lng'])), x) for x in own), key=lambda y: y[0])
         near = [y for y in ds_ if y[0] <= 3]
@@ -254,7 +263,8 @@ def build(gid):
     if d.get('official_links'):
         b.append('<h2 id="official">🔗 公式のリンク</h2>')
         b.append('<ul class="fl-links">' + ''.join(f'<li>{ext(u, "<b>" + esc(t) + "</b>")}<span>{esc(n)}</span></li>' for t, u, n in d['official_links']) + '</ul>')
-    b.append(f'<p class="note">このページは{ckl}に、{esc(name)}公式サイト・公式ショップ・公式YouTubeと、大手報道のライブレポートで確かめた内容です。公演ごとの注意事項は変わることがあるので、行く前に公式の最新の案内を確かめてください。</p>')
+    _src = d.get('source_note') or f'{esc(name)}公式サイト・公式ショップ・公式YouTubeと、大手報道のライブレポート'
+    b.append(f'<p class="note">このページは{ckl}に、{_src}で確かめた内容です。公演ごとの注意事項は変わることがあるので、行く前に公式の最新の案内を確かめてください。</p>')
     b.append('</div>')
     body = '\n\n'.join(b) + '\n'
 
