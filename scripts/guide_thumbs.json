@@ -1393,5 +1393,91 @@
   ],
   "logo_text": "King & Prince",
   "logo_sub": "FIRST LIVE"
+ },
+ "akb48-first-live": {
+  "color": "#f43f5e",
+  "group": "akb48",
+  "bg": [
+   "#1a0a10",
+   "#3b0d1c",
+   "#0a0306"
+  ],
+  "lights": [
+   "#f43f5e",
+   "#fda4af",
+   "#ffffff",
+   "#fb7185",
+   "#ffe4e6"
+  ],
+  "label": "はじめてのライブ",
+  "title": "AKB48",
+  "sub": "エーケービーのライブに\nはじめて行く人へ",
+  "chips": [
+   "代々木 2.20",
+   "席の種類",
+   "定番曲",
+   "予習の映像"
+  ],
+  "logo_text": "AKB48",
+  "logo_sub": "FIRST LIVE"
+ },
+ "fruitszipper-first-live": {
+  "color": "#f472b6",
+  "group": "fruitszipper",
+  "bg": [
+   "#1a0a14",
+   "#3a1030",
+   "#0a0308"
+  ],
+  "lights": [
+   "#ef4444",
+   "#f97316",
+   "#5eead4",
+   "#a855f7",
+   "#7dd3fc",
+   "#f9a8d4",
+   "#facc15"
+  ],
+  "label": "はじめてのライブ",
+  "title": "FRUITS ZIPPER",
+  "sub": "ふるっぱーのライブに\nはじめて行く人へ",
+  "chips": [
+   "国立競技場 7.10・11",
+   "メンバーカラー",
+   "ペンライト",
+   "定番曲"
+  ],
+  "logo_text": "FRUITS ZIPPER",
+  "logo_sub": "FIRST LIVE"
+ },
+ "ebichu-first-live": {
+  "color": "#ea580c",
+  "group": "ebichu",
+  "bg": [
+   "#1a0d05",
+   "#3a1a08",
+   "#0a0502"
+  ],
+  "lights": [
+   "#a855f7",
+   "#22c55e",
+   "#7dd3fc",
+   "#ef4444",
+   "#a3e635",
+   "#f8fafc",
+   "#f97316",
+   "#f472b6"
+  ],
+  "label": "はじめてのライブ",
+  "title": "私立恵比寿中学",
+  "sub": "エビ中のライブに\nはじめて行く人へ",
+  "chips": [
+   "大学芸会2027 2.6・7",
+   "席の種類",
+   "メンバーカラー",
+   "定番曲"
+  ],
+  "logo_text": "エビ中",
+  "logo_sub": "FIRST LIVE"
  }
 }
