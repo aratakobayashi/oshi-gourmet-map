@@ -2,9 +2,17 @@
  "slug": "niziu-kitakyushu-messe-2026-12",
  "group": "niziu",
  "tour": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”",
- "official_url": "https://www.thefirsttimes.jp/news/0000894849/",
- "checked_at": "2026-12-07",
+ "official_url": "https://www.bea-net.com/liveinformation/artist/2612niziu.html",
+ "checked_at": "2026-12-08",
  "sources": [
+  {
+   "label": "BEA（九州公演の主催）公演情報：日程・開場開演・注意事項",
+   "url": "https://www.bea-net.com/liveinformation/artist/2612niziu.html"
+  },
+  {
+   "label": "北九州メッセ イベント情報（開場・開演）",
+   "url": "https://hello-kitakyushu.or.jp/event/niziu-live-with-u-2026-new-evonution/"
+  },
   {
    "label": "THE FIRST TIMES（冬ツアー開催決定・日程）",
    "url": "https://www.thefirsttimes.jp/news/0000894849/"
@@ -17,5 +25,10 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "note": "niziu.com は ClaudeBot 禁止のため報道で確認。きたえーる・代々木は既存の live_data にあり"
+ "note": "niziu.com は ClaudeBot 禁止のため読まず、主催BEAの公演ページと北九州メッセのイベント情報で日程・時刻を確認（2026-12-08）。一般発売はチケットぴあで発売中（BEA）。値段は載せない",
+ "times": {
+  "2026-12-19": "開場16:00／開演17:00",
+  "2026-12-20": "開場15:00／開演16:00"
+ },
+ "public_note": "主催者の案内では、活動休止中のRIOはこのツアーに出演しません（8人での公演）。公演の日に本人確認をすることがあるので、顔写真つきの身分証明書を持っていきましょう。プレゼント・手紙・花は預かってもらえません。会場は北九州メッセのABC展示場です（主催 BEA・北九州メッセのイベント情報）。"
 }

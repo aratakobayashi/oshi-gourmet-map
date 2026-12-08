@@ -2,10 +2,10 @@
 layout: post
 title: 私立恵比寿中学（エビ中） 東京ガーデンシアター公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-07'
-checked_at: '2026-11-25'
+last_modified_at: '2026-12-08'
+checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
-description: 私立恵比寿中学『大学芸会2027 This is GR8』の東京ガーデンシアター公演（2027年2月6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に私立恵比寿中学のメンバーが行ったお店が2軒をまとめました。日程は2026年11月25日時点の公式発表です。
+description: 私立恵比寿中学『大学芸会2027 This is GR8』の東京ガーデンシアター公演（2027年2月6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に私立恵比寿中学のメンバーが行ったお店が2軒をまとめました。日程は2026年12月8日時点の公式発表です。
 group: ebichu
 genre: ライブ
 article_type: live
@@ -44,16 +44,18 @@ shop_ids:
 - ebichu-4ae7a0a2-20200628
 faq:
 - q: 私立恵比寿中学の東京ガーデンシアター公演はいつですか？
-  a: 2027年2月6日（土）・7日（日）です（大学芸会2027 This is GR8）。2月6日は開場17:00／開演18:00。2月7日は開場15:00／開演16:00。2026年11月25日時点の公式発表で、変わることがあります。最新は私立恵比寿中学の公式サイトで確かめてください。
+  a: 2027年2月6日（土）・7日（日）です（大学芸会2027 This is GR8）。2月6日は開場17:00／開演18:00。2月7日は開場15:00／開演16:00。2026年12月8日時点の公式発表で、変わることがあります。最新は私立恵比寿中学の公式サイトで確かめてください。
 - q: 東京ガーデンシアターの最寄り駅はどこですか？
   a: ゆりかもめ 有明駅です（2B出口・徒歩4分）。ゆりかもめ 有明テニスの森駅からは2A出口・徒歩5分。りんかい線 国際展示場駅からはA出口・徒歩7分。
 - q: 東京ガーデンシアターの近くに私立恵比寿中学の聖地はありますか？
   a: 会場から10km以内に2軒あります。韓国料理 允矢家（約8.9km）、焼肉 黒田 渋谷円山町店（約9.0km）などです。距離は直線距離です。
+- q: 私立恵比寿中学の東京ガーデンシアター公演のチケットの受付は？
+  a: ファンクラブ「秘密結社★ブラックタイガー」先行（8月9日〜8月16日）、オフィシャル先行（8月21日〜9月6日）、チケットファミリーマート先行（9月8日〜9月23日）、チケットぴあ独占先行（9月26日〜10月12日）、プレイガイド先行（10月17日〜11月3日）、プレイガイド3次先行（イープラス）（11月26日〜12月9日）、プレイガイド3次先行（チケットぴあ）（11月27日〜12月6日）、プレイガイド3次先行（ローソンチケット）（11月27日〜12月9日）があります（2026年12月8日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、東京ガーデンシアターから近い順に宿を載せています（楽天トラベル）。「東京ガーデンシアター周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 私立恵比寿中学『大学芸会2027 This is GR8』の東京ガーデンシアター公演は2027年2月6日（土）・7日（日）（2026年11月25日時点の公式発表）
+- 私立恵比寿中学『大学芸会2027 This is GR8』の東京ガーデンシアター公演は2027年2月6日（土）・7日（日）（2026年12月8日時点の公式発表）
 - 最寄り駅はゆりかもめ 有明駅（2B出口・徒歩4分）。ゆりかもめ 有明テニスの森駅からは2A出口・徒歩5分
 - 会場から10km以内に私立恵比寿中学のメンバーが行ったお店が2軒。会場からの近さ順に載せています
 events:
@@ -62,20 +64,20 @@ events:
   start: '18:00'
   door: '17:00'
   venue_key: tokyo-garden-theater
-  url: https://www.shiritsuebichu.jp/
+  url: https://www.shiritsuebichu.jp/this-is-gr8/
 - name: 大学芸会2027 This is GR8
   date: '2027-02-07'
   start: '16:00'
   door: '15:00'
   venue_key: tokyo-garden-theater
-  url: https://www.shiritsuebichu.jp/
+  url: https://www.shiritsuebichu.jp/this-is-gr8/
 thumbnail: /assets/img/posts/ebichu-tokyo-garden-theater-2027-02/thumb.webp
 ---
 <div class="pf" style="--pc:#ea580c">
 
 
 
-{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。私立恵比寿中学のこれからの公演は<a href="https://www.shiritsuebichu.jp/" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
+{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。私立恵比寿中学のこれからの公演は<a href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
 
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
@@ -83,11 +85,11 @@ thumbnail: /assets/img/posts/ebichu-tokyo-garden-theater-2027-02/thumb.webp
 {% include live-list.html group="ebichu" title="私立恵比寿中学のこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>私立恵比寿中学</strong>『大学芸会2027 This is GR8』の<strong>東京ガーデンシアター</strong>公演は、<strong>2027年2月6日（土）・7日（日）</strong>です（<a href="https://www.shiritsuebichu.jp/" target="_blank" rel="noopener">公式の公演情報</a>・2026年11月25日時点）。この記事では、東京ガーデンシアターへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、私立恵比寿中学のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>私立恵比寿中学</strong>『大学芸会2027 This is GR8』の<strong>東京ガーデンシアター</strong>公演は、<strong>2027年2月6日（土）・7日（日）</strong>です（<a href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月8日時点）。この記事では、東京ガーデンシアターへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、私立恵比寿中学のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-02-06" data-e="2027-02-07"><b>公演日</b>2027年2月6日（土）・7日（日）</p>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#tickets">チケット</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 東京ガーデンシアター周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
@@ -110,7 +112,27 @@ thumbnail: /assets/img/posts/ebichu-tokyo-garden-theater-2027-02/thumb.webp
 
 <p class="note">私立恵比寿中学の公式サイトで、中山莉子は当面の間活動を休止し、この公演には出演しないと発表されています（2026年11月25日時点）。</p>
 
-<p class="note">日程・時刻は2026年11月25日時点の<a href="https://www.shiritsuebichu.jp/" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
+<p class="note">日程・時刻は2026年12月8日時点の<a href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
+
+<h2 id="tickets">チケットの受付</h2>
+
+<p>東京ガーデンシアター公演のチケットの受付です（2026年12月8日時点の公式発表）。</p>
+
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-11-26T12:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">プレイガイド3次先行（イープラス）</b><span class="tk__p">11月26日（木）12:00〜12月9日（水）23:59</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-11-27T12:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">プレイガイド3次先行（ローソンチケット）</b><span class="tk__p">11月27日（金）12:00〜12月9日（水）23:59</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+<details class="tk-done"><summary>終わった受付（6）</summary>
+<ol class="tk-list">
+  <li class="tk is-done" data-s="2026-08-09T20:00" data-e="2026-08-16T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ「秘密結社★ブラックタイガー」先行</b><span class="tk__p">8月9日（日）20:00〜8月16日（日）23:59</span><span class="tk__w">ファンクラブ会員</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-08-21T12:00" data-e="2026-09-06T23:59"><span class="tk__st">終了</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">8月21日（金）12:00〜9月6日（日）23:59</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-09-08T12:00" data-e="2026-09-23T23:59"><span class="tk__st">終了</span><b class="tk__n">チケットファミリーマート先行</b><span class="tk__p">9月8日（火）12:00〜9月23日（水）23:59</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-09-26T12:00" data-e="2026-10-12T23:59"><span class="tk__st">終了</span><b class="tk__n">チケットぴあ独占先行</b><span class="tk__p">9月26日（土）12:00〜10月12日（月）23:59</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-10-17T12:00" data-e="2026-11-03T23:59"><span class="tk__st">終了</span><b class="tk__n">プレイガイド先行</b><span class="tk__p">10月17日（土）12:00〜11月3日（火）23:59</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-27T12:00" data-e="2026-12-06T23:59"><span class="tk__st">終了</span><b class="tk__n">プレイガイド3次先行（チケットぴあ）</b><span class="tk__p">11月27日（金）12:00〜12月6日（日）23:59</span><a class="tk__go" href="https://www.shiritsuebichu.jp/this-is-gr8/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+</details>
+<p class="note">券種はVIP席（アリーナとバルコニー1の中央の席を優先・グッズつき）・指定席・U-22指定席（公演の日に22歳までの人。入場のときに年齢がわかる身分証を見せる）・着席観覧席・ファミリー席（小学生以下の子どもを含む4人までのグループ）。チケットはすべて電子チケットで、1人1公演4枚まで。3歳未満は大人1人につき1人までひざの上なら無料です。プレイガイド2次先行（11月23日まで）もありました。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="access">会場への行き方</h2>
 

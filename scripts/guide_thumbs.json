@@ -1281,5 +1281,117 @@
   ],
   "logo_text": "XG",
   "logo_sub": "FIRST LIVE"
+ },
+ "niziu-first-live": {
+  "color": "#a855f7",
+  "group": "niziu",
+  "bg": [
+   "#1a0b2e",
+   "#2e1452",
+   "#0d0518"
+  ],
+  "lights": [
+   "#f97316",
+   "#8b5cf6",
+   "#facc15",
+   "#ffffff",
+   "#86efac",
+   "#ef4444",
+   "#ec4899",
+   "#2563eb"
+  ],
+  "label": "はじめてのライブ",
+  "title": "NiziU",
+  "sub": "NiziUのライブに\nはじめて行く人へ",
+  "chips": [
+   "冬ツアー2026-2027",
+   "メンバーカラー",
+   "定番曲11曲",
+   "ライブ映像"
+  ],
+  "logo_text": "NiziU",
+  "logo_sub": "FIRST LIVE"
+ },
+ "niziu-live-with-u-2026-2027": {
+  "color": "#a855f7",
+  "group": "niziu",
+  "bg": [
+   "#1a0b2e",
+   "#2e1452",
+   "#0d0518"
+  ],
+  "lights": [
+   "#f97316",
+   "#8b5cf6",
+   "#facc15",
+   "#ffffff",
+   "#86efac",
+   "#ef4444",
+   "#ec4899",
+   "#2563eb"
+  ],
+  "label": "ツアーまとめ",
+  "title": "NiziU",
+  "sub": "Live with U 2026-2027\nWho? U! NiziU Fes.",
+  "chips": [
+   "北九州 12.19・20",
+   "代々木 1.20〜24",
+   "近くの宿"
+  ],
+  "logo_text": "NiziU",
+  "logo_sub": "WINTER",
+  "out": "assets/img/posts/niziu-live-with-u-2026-2027/thumb"
+ },
+ "kpop-straykids-first-live": {
+  "color": "#1e293b",
+  "group": "kpop_straykids",
+  "bg": [
+   "#0b0f1a",
+   "#1e293b",
+   "#020617"
+  ],
+  "lights": [
+   "#e2e8f0",
+   "#ffffff",
+   "#94a3b8",
+   "#fde68a"
+  ],
+  "label": "はじめてのライブ",
+  "title": "Stray Kids",
+  "sub": "スキズのライブに\nはじめて行く人へ",
+  "chips": [
+   "スタジアム公演2027",
+   "電子チケット",
+   "雨の日の注意",
+   "予習の曲27曲"
+  ],
+  "logo_text": "SKZ",
+  "logo_sub": "FIRST LIVE"
+ },
+ "kingprince-first-live": {
+  "color": "#f472b6",
+  "group": "kingprince",
+  "bg": [
+   "#2a0a1c",
+   "#4a1236",
+   "#14040e"
+  ],
+  "lights": [
+   "#52525b",
+   "#facc15",
+   "#f472b6",
+   "#ffffff"
+  ],
+  "label": "はじめてのライブ",
+  "title": "キンプリ",
+  "sub": "キンプリのライブに\nはじめて行く人へ",
+  "chips": [
+   "アリーナツアー2027",
+   "メンバーカラー",
+   "定番曲20曲",
+   "ライブ映像"
+  ],
+  "logo_text": "King & Prince",
+  "logo_sub": "FIRST LIVE"
  }
 }

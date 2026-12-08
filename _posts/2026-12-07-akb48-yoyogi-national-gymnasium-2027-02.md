@@ -3,9 +3,9 @@ layout: post
 title: AKB48 国立代々木競技場第一体育館公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-07'
 last_modified_at: '2026-12-08'
-checked_at: '2026-12-07'
+checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
-description: 『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by 30th ANNIVERSARY ローソンチケット』の国立代々木競技場第一体育館公演（2027年2月20日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にAKB48のメンバーが行ったお店が8軒をまとめました。日程は2026年12月7日時点の公式発表です。
+description: 『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY』の国立代々木競技場第一体育館公演（2027年2月20日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にAKB48のメンバーが行ったお店が8軒をまとめました。日程は2026年12月8日時点の公式発表です。
 group: akb48
 genre: ライブ
 article_type: live
@@ -15,7 +15,7 @@ live_dates:
 live_end: '2027-02-20'
 tags:
 - AKB48
-- AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by 30th ANNIVERSARY ローソンチケット
+- AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY
 - 国立代々木競技場第一体育館
 - ライブ
 - 参戦
@@ -23,6 +23,12 @@ tags:
 - 遠征
 - 聖地巡礼
 sources:
+- label: AKB48公式（開催＆FC受付開始：公演概要・開場・開演・席種・注意事項）
+  url: https://www.akb48.co.jp/news/detailpage/497974910
+- label: AKB48公式（FC会員先行2次受付）
+  url: https://www.akb48.co.jp/news/detailpage/499318685
+- label: AKB48公式（ローチケ先行受付開始・タイトル変更）
+  url: https://www.akb48.co.jp/news/detailpage/501149161
 - label: デイリースポーツ（代々木公演のタイトル・昼夜2公演）
   url: https://www.daily.co.jp/gossip/2026/11/21/0021058181.shtml
 - label: 国立代々木競技場公式サイト（アクセス）
@@ -42,34 +48,40 @@ shop_ids:
 - akb48-7bfa4574-20230608
 faq:
 - q: AKB48の国立代々木競技場第一体育館公演はいつですか？
-  a: 2027年2月20日（土）です（AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by 30th ANNIVERSARY ローソンチケット）。2026年12月7日時点の公式発表で、変わることがあります。最新はAKB48の公式サイトで確かめてください。
+  a: 2027年2月20日（土）です（AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY）。2月20日は1回目 開場11:00／開演12:00、2回目 開場17:00／開演18:00。2026年12月8日時点の公式発表で、変わることがあります。最新はAKB48の公式サイトで確かめてください。
 - q: 国立代々木競技場第一体育館の最寄り駅はどこですか？
   a: JR 原宿駅です（徒歩5分）。東京メトロ 明治神宮前駅からは徒歩5分。東京メトロ 代々木公園駅からは徒歩10分。
 - q: 国立代々木競技場第一体育館の近くにAKB48の聖地はありますか？
   a: 会場から10km以内に8軒あります。旭川らーめん 男旭山（約1.0km）、味噌らーめん 十味や 新宿（約2.4km）、回転わんこそば くるくるわんこ（約3.1km）などです。距離は直線距離です。
 - q: AKB48の国立代々木競技場第一体育館公演のチケットの受付は？
-  a: FC会員先行 1次受付（抽選）（11月21日〜11月29日）、FC会員先行 2次受付（抽選）（11月30日〜12月7日）、ローソンチケット先行受付（12月8日〜12月17日）、プレリクエスト先行受付（12月18日〜1月7日）があります（2026年12月7日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
+  a: FC会員先行 1次受付（抽選）（11月21日〜11月29日）、FC会員先行 2次受付（抽選）（11月30日〜12月7日）、ローソンチケット先行受付（12月8日〜12月17日）、プレリクエスト先行受付（12月18日〜1月7日）があります（2026年12月8日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、国立代々木競技場第一体育館から近い順に宿を載せています（楽天トラベル）。「国立代々木競技場第一体育館周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by 30th ANNIVERSARY ローソンチケット』の国立代々木競技場第一体育館公演は2027年2月20日（土）（2026年12月7日時点の公式発表）
+- 『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY』の国立代々木競技場第一体育館公演は2027年2月20日（土）（2026年12月8日時点の公式発表）
 - 最寄り駅はJR 原宿駅（徒歩5分）。東京メトロ 明治神宮前駅からは徒歩5分
 - 会場から10km以内にAKB48のメンバーが行ったお店が8軒。会場からの近さ順に載せています
 events:
-- name: AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by 30th ANNIVERSARY ローソンチケット
+- name: AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY
   date: '2027-02-20'
-  start: ''
-  door: ''
+  start: '12:00'
+  door: '11:00'
   venue_key: yoyogi-national-gymnasium
-  url: https://www.daily.co.jp/gossip/2026/11/21/0021058181.shtml
+  url: https://www.akb48.co.jp/news/detailpage/497974910
+- name: AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY
+  date: '2027-02-20'
+  start: '18:00'
+  door: '17:00'
+  venue_key: yoyogi-national-gymnasium
+  url: https://www.akb48.co.jp/news/detailpage/497974910
 thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
 ---
 <div class="pf" style="--pc:#f43f5e">
 
 
 
-{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。AKB48のこれからの公演は<a href="https://www.daily.co.jp/gossip/2026/11/21/0021058181.shtml" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
+{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。AKB48のこれからの公演は<a href="https://www.akb48.co.jp/news/detailpage/497974910" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
 
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
@@ -77,7 +89,7 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
 {% include live-list.html group="akb48" title="AKB48のこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>AKB48</strong>『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by 30th ANNIVERSARY ローソンチケット』の<strong>国立代々木競技場第一体育館</strong>公演は、<strong>2027年2月20日（土）</strong>です（<a href="https://www.daily.co.jp/gossip/2026/11/21/0021058181.shtml" target="_blank" rel="noopener">発表を伝える記事</a>・2026年12月7日時点）。この記事では、国立代々木競技場第一体育館への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、AKB48のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>AKB48</strong>『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY』の<strong>国立代々木競技場第一体育館</strong>公演は、<strong>2027年2月20日（土）</strong>です（<a href="https://www.akb48.co.jp/news/detailpage/497974910" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月8日時点）。この記事では、国立代々木競技場第一体育館への行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、AKB48のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-02-20" data-e="2027-02-20"><b>公演日</b>2027年2月20日（土）</p>
 
@@ -96,22 +108,22 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
-  <li><b>2027年2月20日（土）</b></li>
+  <li><b>2027年2月20日（土）</b><span>1回目 開場11:00／開演12:00、2回目 開場17:00／開演18:00</span></li>
 </ul>
 
-<p>会場：<strong>国立代々木競技場第一体育館</strong>（東京都）。公演名：AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by 30th ANNIVERSARY ローソンチケット。</p>
+<p>会場：<strong>国立代々木競技場第一体育館</strong>（東京都）。公演名：AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY。</p>
 
-<p class="note">開場・開演の時刻は、2026年12月7日時点ではまだ発表されていません。</p>
+<p class="note">昼の部は「新曲記念コンサート」、夜の部は「一致団結コンサート」です。新井彩永は2027年2月から留学のため出演しないと公式に発表されています（2026年12月8日時点）。開場・開演の時刻は変わることがあります。</p>
 
-<p class="note">日程・時刻は2026年12月7日時点の<a href="https://www.daily.co.jp/gossip/2026/11/21/0021058181.shtml" target="_blank" rel="noopener">発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程・時刻は2026年12月8日時点の<a href="https://www.akb48.co.jp/news/detailpage/497974910" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="tickets">チケットの受付</h2>
 
-<p>国立代々木競技場第一体育館公演のチケットの受付です（2026年12月7日時点の公式発表）。</p>
+<p>国立代々木競技場第一体育館公演のチケットの受付です（2026年12月8日時点の公式発表）。</p>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-08T10:00" data-e="2026-12-17T23:59"><span class="tk__st">受付中</span><b class="tk__n">ローソンチケット先行受付</b><span class="tk__p">12月8日（火）10:00〜12月17日（木）23:59</span><span class="tk__w">L Encore会員・HMVプレミアム会員、またはローソンチケットのアカウントがある人・当選結果発表は12月24日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/499318685" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-soon" data-s="2026-12-18T10:00" data-e="2027-01-07T23:59"><span class="tk__st">これから</span><b class="tk__n">プレリクエスト先行受付</b><span class="tk__p">12月18日（金）10:00〜1月7日（木）23:59</span><span class="tk__w">ローソンチケットのアカウントがある人・当選結果発表は2027年1月14日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/499318685" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-08T10:00" data-e="2026-12-17T23:59"><span class="tk__st">受付中</span><b class="tk__n">ローソンチケット先行受付</b><span class="tk__p">12月8日（火）10:00〜12月17日（木）23:59</span><span class="tk__w">L Encore会員・HMVプレミアム会員、またはローソンチケットのアカウントがある人・2月20日のコンサート: アリーナ席・Photographer席・1階スタンド席・女性エリア席・2階着席指定席・2階スタンド席・2階スタンド席（U-19）・車椅子席。当選結果発表は12月24日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/501149161" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-soon" data-s="2026-12-18T10:00" data-e="2027-01-07T23:59"><span class="tk__st">これから</span><b class="tk__n">プレリクエスト先行受付</b><span class="tk__p">12月18日（金）10:00〜1月7日（木）23:59</span><span class="tk__w">ローソンチケットのアカウントがある人・当選結果発表は2027年1月14日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/501149161" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 <details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
@@ -193,7 +205,7 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
 
 <h2 id="stay">泊まる</h2>
 
-<p>終演後は最寄り駅が混み合います。公演のあとに遠くまで移動しなくていいように、会場の近くや乗り換えの少ない駅の近くの宿を早めに探しておくと安心です。</p>
+<p>終演後は最寄り駅が混み合います。夜の公演のあとに遠くまで移動しなくていいように、会場の近くや乗り換えの少ない駅の近くの宿を早めに探しておくと安心です。</p>
 
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 国立代々木競技場第一体育館周辺に泊まる<small class="stay-in__pr">PR</small></p>

@@ -1,0 +1,355 @@
+{
+ "slug": "kingprince-first-live",
+ "group": "kingprince",
+ "name": "King & Prince",
+ "kana": "キング・アンド・プリンス",
+ "aka": "キンプリ",
+ "color": "#f472b6",
+ "checked_at": "2026-12-08",
+ "title": "King & Prince（キンプリ）ライブ初参戦ガイド｜メンバーカラー・定番曲・予習のライブ映像・アリーナツアー2027",
+ "description": "King & Prince（キンプリ）のライブにはじめて行く人のために、大手報道・会場の公式サイト・公式YouTubeで確かめたことをまとめました。『King & Prince LIVE TOUR 2027』のエコパアリーナ公演（2027年3月13日・14日）の開演時刻、メンバーとメンバーカラー、前回のドームツアーのセットリストから定番曲、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
+ "shows": [
+  {
+   "label": "エコパアリーナ",
+   "title": "King & Prince LIVE TOUR 2027",
+   "venue_key": "shizuoka-ecopa-arena",
+   "dates": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://www.ecopa.jp/event_list/detail/29638",
+   "src_label": "エコパアリーナの公式サイト",
+   "time_note": "3月14日は2回公演（開演13:00・18:00）"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kingprince-shizuoka-ecopa-arena-2027-03' %}{{ p.url }}{% endif %}{% endfor %}\">King & Prince エコパアリーナ公演 参戦ガイド（座席・アクセス・宿）</a>",
+ "tour_page_word": "アリーナ公演",
+ "intro": "King & Prince（キンプリ）のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、定番曲と予習のライブ映像、帰りの宿までを、<strong>大手報道・会場の公式サイト・公式YouTubeで確かめたこと</strong>だけでまとめました。『King & Prince LIVE TOUR 2027』は、約2年ぶりのアリーナツアーです（モデルプレス）。",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>STARTO ENTERTAINMENTの公式の案内</strong>で確かめてください（このサイトでは公式サイトの中身を読んでいないため、大手報道と会場の公式サイトで確かめられたことだけを載せています）。",
+ "three": [
+  [
+   "開演の時刻を確かめる",
+   "エコパアリーナは3月13日（土）が開演18:00、14日（日）は2回公演で開演13:00・18:00（エコパアリーナの公式サイト）。開場の時刻は公式の案内で"
+  ],
+  [
+   "推しのメンバーカラーを決める",
+   "永瀬廉は漆黒、髙橋海人はひまわりイエロー（モデルプレス）"
+  ],
+  [
+   "ライブ映像で予習",
+   "公式YouTubeに、前回のドームツアー『STARRING』東京ドーム公演のライブ映像"
+  ]
+ ],
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "チケットの受け取り方・本人確認・持ち込みの決まりは公式の案内で"
+  ],
+  [
+   "{start}",
+   "開演",
+   "開場の時刻は公式の案内で確かめる。3月14日は2回公演なので、自分の回（13:00か18:00）を確かめる"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。エコパアリーナにはコンサートのお客さん専用の駐車場がなく、会場は公共交通機関をすすめている（エコパの公式サイト）。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "身分証明書（本人確認があるかは公式の案内で）"
+  ],
+  [
+   "light",
+   "ペンライト（推しのメンバーカラー）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（エコパアリーナの会場ガイドに）"
+  ],
+  "ng_acts": [
+   "公演ごとの決まり（撮影・応援グッズなど）は、公式の案内で確かめる",
+   "エコパの駐車場での車中泊・早朝や深夜の路上での待機（エコパの公式サイト）"
+  ],
+  "ok": [
+   "前回のドームツアー『STARRING』では、「希望の丘」で客席と掛け合うコール＆レスポンスがあり、「シンデレラガール」では永瀬廉の「みんな歌って！」で会場中が歌ったと報じられています（<a href=\"https://mdpr.jp/music/detail/4732980\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  "note": "このツアーの持ち込み・撮影・声出しの決まりは、大手報道では見つかりませんでした（2026年12月8日時点）。出典：<a href=\"https://mdpr.jp/music/detail/4732980\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://www.ecopa.jp/event_list/detail/29638\" target=\"_blank\" rel=\"noopener\">エコパアリーナの公式サイト</a>。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "King & Princeのメンバーカラーは、<strong>永瀬廉が漆黒・髙橋海人がひまわりイエロー</strong>です（<a href=\"https://mdpr.jp/news/detail/1768065\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。2026年の授賞式でも、2人はメンバーカラーを思わせる黒とイエローの装いだったと報じられています（<a href=\"https://mdpr.jp/music/detail/4797929\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。前回のドームツアーでは、トロッコで回る曲で客席のペンライトの光が揺れる様子が伝えられています（<a href=\"https://mdpr.jp/music/detail/4732980\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。このツアーのペンライトについての報道は、2026年12月8日時点では見つかりませんでした。",
+  "colors": [
+   [
+    "漆黒（永瀬廉）",
+    "#52525b"
+   ],
+   [
+    "ひまわりイエロー（髙橋海人）",
+    "#facc15"
+   ]
+  ],
+  "note": "色の見本はイメージです（黒は暗い背景で見えるよう灰色がかった色にしています）。メンバーカラーの出典：<a href=\"https://mdpr.jp/news/detail/1768065\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://mdpr.jp/music/detail/4797929\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>。"
+ },
+ "members": {
+  "list": [
+   "永瀬廉",
+   "髙橋海人"
+  ],
+  "colors": {
+   "永瀬廉": "#52525b",
+   "髙橋海人": "#eab308"
+  },
+  "note": "2人組です。生年月日とメンバーカラーは<a href=\"https://mdpr.jp/news/detail/1768065\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>より。ファンの呼び名は「Tiara（ティアラ）」（<a href=\"https://mdpr.jp/music/detail/4732980\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。前回のドームツアーは、2人で一からコンセプトを考え、衣装もそれぞれが担当したと話しています（<a href=\"https://mdpr.jp/music/detail/4732853\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "birth": {
+   "永瀬廉": "1999年1月23日",
+   "髙橋海人": "1999年4月3日"
+  }
+ },
+ "call": {
+  "text": "前回のドームツアー『STARRING』では、「希望の丘」で永瀬廉の呼びかけから客席と<strong>コール＆レスポンス</strong>の掛け合いがあり、髙橋海人は「Tiaraのみんなも『それをやりに来たんか！』っていうぐらい揃ってます」と話しています（<a href=\"https://mdpr.jp/music/detail/4732853\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。「Theater」では、髙橋海人の振り付けを客席もまねして一緒に肩を上げていたそうです（同）。「Don't Grow Up」では客席がいっせいにジャンプする場面もありました（<a href=\"https://mdpr.jp/music/detail/4732980\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。<strong>このサイトでは、コール表や歌詞は載せていません。</strong>公式YouTubeに<strong>コールの練習動画は見当たりませんでした</strong>（2026年12月8日時点）。このツアーの声出しの決まりは、公式の案内で確かめてください。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で、曲の流れや客席の雰囲気を見ておくのが確実です。",
+  "channel": "King & Prince",
+  "videos": [
+   [
+    "ZICsvkMUjXM",
+    "Stereo Love",
+    "DOME TOUR 2026 STARRING より（1曲目）"
+   ],
+   [
+    "mJL_eqykj9c",
+    "I Know",
+    "DOME TOUR 2026 STARRING より"
+   ],
+   [
+    "Sm8EljkhsCY",
+    "Darling・this time",
+    "永瀬廉・髙橋海人のソロ曲（STARRING より）"
+   ],
+   [
+    "6k1B4SGnKWs",
+    "Documentary of DOME TOUR 2026 STARRING",
+    "ツアー密着ドキュメンタリーのダイジェスト"
+   ],
+   [
+    "-KsV5FuIazM",
+    "DOME TOUR 2026 STARRING",
+    "ツアーのティザー"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のライブレポートに載った、前回のドームツアー『King & Prince DOME TOUR 2026 STARRING』東京ドーム公演（2026年2月18日）のセットリストから、アルバム『STARRING』の曲（下の「予習するなら」に）のほかの20曲を並べました。デビュー曲の「シンデレラガール」や「koi-wazurai」など、これまでの曲です。アリーナツアーで同じ曲が歌われるかは分かりませんが、予習の手がかりになります。ツアーは2027年2月に出る8枚目のアルバムを引っさげて回ります（モデルプレス）。",
+  "top_label": "前回のドームツアーで歌われた、アルバム『STARRING』のほかの曲（大手報道のセットリストから）",
+  "top": [
+   "Beating Hearts",
+   "Moon Lover",
+   "koi-wazurai",
+   "＆LOVE",
+   "Don't Grow Up",
+   "marble",
+   "LIFE is FUSHIGI",
+   "Harajuku",
+   "Waltz for Lily",
+   "Amazing Romance",
+   "Bounce",
+   "TraceTrace",
+   "Super Duper Crazy",
+   "Oh My Girl",
+   "ゴールデンアワー",
+   "シンデレラガール",
+   "moooove!!",
+   "Magic Touch",
+   "なにもの",
+   "WOW"
+  ],
+  "sets": [
+   {
+    "title": "King & Prince DOME TOUR 2026 STARRING（2026年2月18日 東京ドーム）",
+    "parts": [
+     [
+      "本編",
+      "Stereo Love／Theater／I Know／Beating Hearts／Moon Lover／koi-wazurai／＆LOVE／Don't Grow Up／What We Got ～奇跡はきみと～／Sunset／Darling（永瀬廉 ソロ）／marble／LIFE is FUSHIGI／Harajuku／Waltz for Lily／希望の丘／Amazing Romance／this time（髙橋海人 ソロ）／だんだん／Bounce／TraceTrace／HEART／Super Duper Crazy／Oh My Girl／ゴールデンアワー／シンデレラガール／moooove!!／Magic Touch／MEET CUTE"
+     ],
+     [
+      "アンコール",
+      "なにもの／4月1日／WOW"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4732980",
+     "2月18日公演のセットリスト"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた前回のドームツアーの様子です。",
+ "past": [
+  [
+   "前回のドームツアー『STARRING』（2026年）",
+   "映画がテーマのアルバム『STARRING』を引っさげ、福岡・大阪・東京・名古屋の4大ドームを回った（4都市8公演・36万人の予定）。高さ約15メートルの動くタワーに乗って登場し、「HEART」ではドームの天井から16,000個のハートの風船が降った",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4732980"
+  ],
+  [
+   "新しい曲もライブで",
+   "東京ドーム公演では、映画『鬼の花嫁』の主題歌「Waltz for Lily」をライブで初めて披露した",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4732980"
+  ],
+  [
+   "ライブ映像の作品",
+   "東京ドーム公演を収めたBlu-ray・DVD（全32曲）が2026年6月24日に出ていて、公式YouTubeにも一部の曲のライブ映像がある",
+   "BARKS",
+   "https://barks.jp/news/1069726/"
+  ],
+  [
+   "2027年のアリーナツアー",
+   "2026年10月29日のInstagramライブで、2027年2月の8枚目のアルバムと、3月からのアリーナツアー『King & Prince LIVE TOUR 2027』（約2年ぶりのアリーナツアー）を発表した",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4867787"
+  ]
+ ],
+ "album": {
+  "title": "STARRING",
+  "text": "2025年12月24日に出た7枚目のアルバム『STARRING』は、映画をテーマにしたアルバムです（<a href=\"https://barks.jp/news/1029486/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。前回のドームツアーは、このアルバムを引っさげて回りました。収録曲は次の12曲です。2027年2月に出る8枚目のアルバムの詳しい中身は、2026年12月8日時点の報道では分かっていません（<a href=\"https://mdpr.jp/music/detail/4867787\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "tracks": [
+   "Theater",
+   "Sunset",
+   "Stereo Love",
+   "this time",
+   "だんだん",
+   "Darling",
+   "4月1日",
+   "希望の丘",
+   "HEART",
+   "I Know",
+   "What We Got ～奇跡はきみと～",
+   "MEET CUTE"
+  ],
+  "live_songs": [
+   "Theater",
+   "Sunset",
+   "Stereo Love",
+   "this time",
+   "だんだん",
+   "Darling",
+   "4月1日",
+   "希望の丘",
+   "HEART",
+   "I Know",
+   "What We Got ～奇跡はきみと～",
+   "MEET CUTE"
+  ],
+  "note": "「ツアーで披露」は、前回のドームツアー『STARRING』東京ドーム公演（2026年2月18日）のセットリスト（<a href=\"https://mdpr.jp/music/detail/4732980\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）に入っていた曲です。収録曲の出典：<a href=\"https://barks.jp/news/1029486/\" target=\"_blank\" rel=\"noopener\">BARKS</a>。"
+ },
+ "goods": [
+  [
+   "ツアーのグッズ",
+   "2026年12月8日時点では、大手報道は見つかりませんでした。公式の案内で確かめてください"
+  ]
+ ],
+ "official_links": [
+  [
+   "King & Prince（ユニバーサル ミュージック）",
+   "https://www.universal-music.co.jp/king-and-prince/",
+   "リリース情報"
+  ],
+  [
+   "エコパアリーナ イベント情報",
+   "https://www.ecopa.jp/event_list/detail/29638",
+   "日程・開演時刻・来場のお願い"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@kp_official_523",
+   "ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "エコパアリーナは3月13日（土）の18時開演と、14日（日）の2回公演（13時・18時開演）です。終演の時刻は報じられていません。エコパアリーナにはコンサートのお客さん専用の駐車場がなく、終演後は駐車場から出るのに1時間以上かかることもあると会場が案内しています（エコパの公式サイト）。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "matome_url": "/articles/2026/05/25/kingprince-gourmet-matome/",
+ "sources": [
+  [
+   "エコパアリーナ イベント情報（日程・開演時刻・来場のお願い）",
+   "https://www.ecopa.jp/event_list/detail/29638"
+  ],
+  [
+   "モデルプレス（8thアルバムとアリーナツアーの発表）",
+   "https://mdpr.jp/music/detail/4867787"
+  ],
+  [
+   "モデルプレス（STARRING 東京ドーム公演のライブレポート・セットリスト）",
+   "https://mdpr.jp/music/detail/4732980"
+  ],
+  [
+   "モデルプレス（STARRING 東京ドーム公演の囲み取材）",
+   "https://mdpr.jp/music/detail/4732853"
+  ],
+  [
+   "モデルプレス（メンバーのプロフィール・メンバーカラー）",
+   "https://mdpr.jp/news/detail/1768065"
+  ],
+  [
+   "モデルプレス（メンバーカラーを思わせる衣装）",
+   "https://mdpr.jp/music/detail/4797929"
+  ],
+  [
+   "BARKS（ドームツアーのライブ映像作品とソロ曲のライブ映像）",
+   "https://barks.jp/news/1069726/"
+  ],
+  [
+   "BARKS（7thアルバム『STARRING』の収録曲）",
+   "https://barks.jp/news/1029486/"
+  ]
+ ],
+ "summary": [
+  "エコパアリーナ公演は2027年3月13日（土）開演18:00、14日（日）は2回公演で開演13:00・18:00（エコパアリーナの公式サイト）。開場の時刻は公式の案内で",
+  "『King & Prince LIVE TOUR 2027』は約2年ぶりのアリーナツアー。2027年2月に出る8枚目のアルバムを引っさげて回る（モデルプレス）",
+  "メンバーカラーは 永瀬廉＝漆黒・髙橋海人＝ひまわりイエロー（モデルプレス）",
+  "前回のドームツアー『STARRING』東京ドーム公演は全32曲。公式YouTubeにライブ映像",
+  "入場・チケット・会場での決まりは、STARTO ENTERTAINMENTの公式の案内で確かめる"
+ ],
+ "faq": [
+  [
+   "King & Princeのエコパアリーナ公演の開演は何時ですか？",
+   "2027年3月13日（土）が18:00、14日（日）は2回公演で13:00と18:00です（エコパアリーナの公式サイトより）。開場の時刻は公式の案内で確かめてください。"
+  ],
+  [
+   "King & Princeのメンバーカラーは？",
+   "永瀬廉が漆黒、髙橋海人がひまわりイエローです（モデルプレスの記事より）。"
+  ],
+  [
+   "予習するならどの曲？",
+   "前回のドームツアーは、7枚目のアルバム『STARRING』の12曲をすべて歌いました。デビュー曲の「シンデレラガール」や「koi-wazurai」なども歌われています。今回のツアーは2027年2月に出る8枚目のアルバムを引っさげて回ります（モデルプレス）。"
+  ],
+  [
+   "コールはありますか？",
+   "前回のドームツアーでは「希望の丘」で客席との掛け合い（コール＆レスポンス）があったと報じられています。公式YouTubeにコールの練習動画は見当たりませんでした（2026年12月8日時点）。このツアーの声出しの決まりは公式の案内で確かめてください。"
+  ],
+  [
+   "ほかの会場の日程は？",
+   "2026年12月8日時点では、ほかの会場の日程は大手報道・会場の公式サイトで確かめられていません。STARTO ENTERTAINMENTの公式の案内で確かめてください。"
+  ],
+  [
+   "チケットや入場の決まりは？",
+   "このサイトでは大手報道と会場の公式サイトで確かめられたことだけを載せていて、チケットの受付・入場・持ち込みの決まりは確かめられませんでした（2026年12月8日時点）。STARTO ENTERTAINMENTの公式の案内で確かめてください。"
+  ]
+ ],
+ "source_note": "大手報道（モデルプレス・BARKS）・エコパアリーナの公式サイトと公式YouTube",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は："
+}

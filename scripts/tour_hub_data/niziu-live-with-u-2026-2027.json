@@ -1,0 +1,66 @@
+{
+ "slug": "niziu-live-with-u-2026-2027",
+ "group": "niziu",
+ "series": "Who? U! NiziU Fes.",
+ "series_long": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”",
+ "title_core": "冬ツアー2026-2027「Who? U! NiziU Fes.」",
+ "lives": [
+  "niziu-hokkai-kitaeru-2026-11",
+  "niziu-kitakyushu-messe-2026-12",
+  "niziu-yoyogi-national-gymnasium-2027-01"
+ ],
+ "checked_at": "2026-12-08",
+ "first_live": "niziu-first-live",
+ "lead": "NiziU（ニジュー）の『NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”』は、2024〜2025年の「AWAKE」に続く<strong>2度目の冬のツアー</strong>です。2026年11月22日の兵庫・ジーライオンアリーナ神戸から、2027年1月24日の東京・国立代々木競技場 第一体育館まで、5都市11公演を回ります（THE FIRST TIMES）。このページでは、北海きたえーる・北九州メッセ・国立代々木競技場 第一体育館の3会場を載せています。開幕の神戸公演では、12月2日配信の新曲「Jolly Jolly」が初めて披露されました（THE FIRST TIMES）。北九州公演の主催者（BEA）の案内によると、活動休止中のRIOはこのツアーに出演しません。日程と時刻、会場ごとの近い宿をこのページにまとめます",
+ "nagoya_note": "時刻は北九州メッセ・国立代々木競技場のイベント情報と、九州公演の主催者 BEA の公演情報より（2026年12月8日確認）。北海きたえーる（11月28日）の時刻は確かめられていません。ツアーのほかの公演、ジーライオンアリーナ神戸（11月22日・23日）とポートメッセなごや 第1展示館（12月4日・5日）は、このページを作る前に終わったため載せていません。チケットの受付と最新の情報は、NiziU公式サイトで確かめてください。",
+ "sources": [
+  [
+   "THE FIRST TIMES（ツアーの発表・5都市11公演の日程）",
+   "https://www.thefirsttimes.jp/news/0000894849/"
+  ],
+  [
+   "THE FIRST TIMES（開幕の神戸公演のライブレポート）",
+   "https://www.thefirsttimes.jp/report/0000924595/"
+  ],
+  [
+   "BEA（九州公演の主催）公演情報：日程・開場開演・注意事項",
+   "https://www.bea-net.com/liveinformation/artist/2612niziu.html"
+  ],
+  [
+   "北九州メッセ イベント情報（開場・開演）",
+   "https://hello-kitakyushu.or.jp/event/niziu-live-with-u-2026-new-evonution/"
+  ],
+  [
+   "国立代々木競技場 イベント情報（2027年1月：開場・開始時間）",
+   "https://www.jpnsport.go.jp/yoyogi/event/1st_202701.html"
+  ],
+  [
+   "モデルプレス（RIOの活動休止・当面は8人での活動）",
+   "https://mdpr.jp/news/detail/4820704"
+  ]
+ ],
+ "goods": [],
+ "setlists": [
+  {
+   "title": "開幕公演（2026年11月22日 ジーライオンアリーナ神戸）のライブレポートに出てくる曲",
+   "parts": [
+    [
+     "レポートに出てくる曲",
+     "Lullaby（1曲目）／Already Special／Jolly Jolly（新曲・初披露）"
+    ],
+    [
+     "そのほか",
+     "冬の歌のカバー（90年代のゲレンデの歌・クリスマスの名曲・80年代の洋楽のクリスマスソング）。曲名はレポートに書かれていません。全曲のセットリストは載っていません"
+    ]
+   ],
+   "src": [
+    "THE FIRST TIMES",
+    "https://www.thefirsttimes.jp/report/0000924595/"
+   ]
+  }
+ ],
+ "setlist_pending": "全曲のセットリストを載せた大手報道のライブレポートは、2026年12月8日時点で見つかりませんでした。報道に載ったら、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "tag_kind": "冬ツアー",
+ "title_venues": "札幌・北九州・代々木",
+ "source_note": "大手報道（THE FIRST TIMES・モデルプレス）・九州公演の主催者 BEA の公演情報・各会場のイベント情報と公式YouTube"
+}

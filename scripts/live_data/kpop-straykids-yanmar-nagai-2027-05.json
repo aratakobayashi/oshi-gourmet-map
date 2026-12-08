@@ -3,11 +3,15 @@
  "group": "kpop_straykids",
  "tour": "Stray Kids World Tour <RUN IT JAPAN>",
  "official_url": "https://www.straykidsjapan.com/runitjapan/",
- "checked_at": "2026-12-07",
+ "checked_at": "2026-12-08",
  "sources": [
   {
    "label": "THE FIRST TIMES（ワールドツアー追加公演の発表 2026-11-10）",
    "url": "https://www.thefirsttimes.jp/news/0000916342/"
+  },
+  {
+   "label": "Stray Kids『RUN IT JAPAN』公式特設サイト（開場・開演の時刻）",
+   "url": "https://www.straykidsjapan.com/runitjapan/"
   }
  ],
  "venue_key": "yanmar-nagai",
@@ -17,6 +21,10 @@
   "2027-05-04",
   "2027-05-05"
  ],
+ "times": {
+  "2027-05-04": "開場15:00／開演17:00",
+  "2027-05-05": "開場14:30／開演16:30"
+ },
  "tickets": [
   {
    "name": "W会員最速先行受付（抽選）",
