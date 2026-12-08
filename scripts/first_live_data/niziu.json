@@ -1,0 +1,434 @@
+{
+ "slug": "niziu-first-live",
+ "group": "niziu",
+ "name": "NiziU",
+ "kana": "ニジュー",
+ "aka": "ニジュー",
+ "color": "#a855f7",
+ "checked_at": "2026-12-08",
+ "title": "NiziU（ニジュー）ライブ初参戦ガイド｜メンバーカラー・定番曲・予習のライブ映像・冬ツアー2026-2027",
+ "description": "NiziU（ニジュー）のライブにはじめて行く人のために、大手報道・主催者と会場の公演情報・公式YouTubeで確かめたことをまとめました。冬ツアー『NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”』（北九州メッセ 2026年12月19日・20日、国立代々木競技場 第一体育館 2027年1月20日〜24日）の開場・開演の時刻、メンバーカラー、大手報道のセットリストから定番曲、予習のライブ映像、会場の近くの宿まで。活動休止中のRIOはこのツアーに出演しません。",
+ "shows": [
+  {
+   "label": "北九州メッセ",
+   "title": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”",
+   "venue_key": "kitakyushu-messe",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://www.bea-net.com/liveinformation/artist/2612niziu.html",
+   "src_label": "主催者（BEA）の公演情報",
+   "time_note": "12月20日は開場15:00・開演16:00。会場は北九州メッセのABC展示場"
+  },
+  {
+   "label": "国立代々木競技場 第一体育館",
+   "title": "NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”",
+   "venue_key": "yoyogi-national-gymnasium",
+   "dates": [
+    "2027-01-20",
+    "2027-01-21",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "open": "17:30",
+   "start": "18:30",
+   "src": "https://www.jpnsport.go.jp/yoyogi/event/1st_202701.html",
+   "src_label": "国立代々木競技場のイベント情報",
+   "time_note": "1月21日も開場17:30・開演18:30。1月23日は開場16:00・開演17:00、24日は開場15:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'niziu-live-with-u-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}\">NiziU 冬ツアー2026-2027「Who? U! NiziU Fes.」まとめ（日程・時刻・セトリ）</a>",
+ "tour_page_word": "ツアー",
+ "intro": "NiziU（ニジュー）のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、定番曲と予習のライブ映像、帰りの宿までを、<strong>大手報道・主催者と会場の公演情報・公式YouTubeで確かめたこと</strong>だけでまとめました。",
+ "entry_lead": "九州公演の主催者（BEA）の案内では、ファンクラブ（W会員・WithU・WithU MOBILE）の先行で買ったチケットは<strong>ぴあの電子チケット（スマートフォンのみ）</strong>で、ほかの先行と一般発売は電子チケットか紙のチケットを選べます。公演の日に本人確認をすることがあるので、顔写真つきの身分証明書を持っていきましょう。4歳未満は入場できません（<a href=\"https://www.bea-net.com/liveinformation/artist/2612niziu.html\" target=\"_blank\" rel=\"noopener\">BEAの公演情報</a>）。東京公演の入場のしかたは、NiziU公式サイトの案内で確かめてください（このサイトでは公式サイトの中身を読んでいません）。",
+ "three": [
+  [
+   "開場・開演の時刻を確かめる",
+   "北九州メッセは12月19日が開場16:00・開演17:00、20日が開場15:00・開演16:00。代々木第一体育館は1月20日・21日が開場17:30・開演18:30、23日が開場16:00・開演17:00、24日が開場15:00・開演16:00（主催者・会場の公演情報）"
+  ],
+  [
+   "8人での公演と、推しのメンバーカラー",
+   "活動休止中のRIOはこのツアーに出演しません（主催者の案内）。メンバーカラーは MAKOがオレンジ・MAYAが紫・RIKUが黄色・AYAKAが白・MAYUKAが薄緑・RIMAが赤・MIIHIがピンク・NINAが青"
+  ],
+  [
+   "ライブ映像で予習",
+   "公式YouTubeに、2026年のアリーナツアー「NEW EvoNUtion」のライブ映像（I AM・Happy dayなど）と、新曲「Jolly Jolly」のパフォーマンス映像"
+  ]
+ ],
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "ファンクラブ先行のチケットはスマホの電子チケット（九州公演の主催者の案内）。電子チケットを表示できないときの窓口は開場の1時間前から"
+  ],
+  [
+   "{open}",
+   "開場",
+   "本人確認があることも。身分証明書を手元に"
+  ],
+  [
+   "{start}",
+   "開演",
+   "終演の時刻は発表されていません"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "混雑を避けるため、順番に退場する（規制退場）ことがあります（主催者の案内）。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（ファンクラブ先行はスマホの電子チケット）"
+  ],
+  [
+   "id",
+   "身分証明書（顔写真つきがおすすめ・主催者の案内）"
+  ],
+  [
+   "light",
+   "ペンライト（推しのメンバーカラー）"
+  ],
+  [
+   "phone",
+   "スマホの充電（電子チケットを表示するため）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（北九州メッセ・国立代々木競技場の会場ガイドに）",
+   "プレゼント・手紙・花（当日は預かってもらえません）"
+  ],
+  "ng_acts": [
+   "チケットの転売・譲渡（見つかると入場できません）",
+   "買った席以外を使うこと・ほかのお客さんの迷惑になること"
+  ],
+  "ok": [
+   "2026年6月のドーム公演は、声を出して応援できるはじめてのドーム公演だったと報じられました（<a href=\"https://www.thefirsttimes.jp/report/0000828834/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  "note": "九州公演の主催者 BEA の「お客様へのお願い及び注意事項」より（<a href=\"https://www.bea-net.com/liveinformation/artist/2612niziu.html\" target=\"_blank\" rel=\"noopener\">BEAの公演情報</a>、2026年12月8日確認）。撮影と声出しのこのツアーの決まりは、大手報道でも主催者の案内でも見つかりませんでした。NiziU公式サイトの案内で確かめてください。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "NiziUのメンバーカラーは、<strong>MAKOはオレンジ・RIOは水色・MAYAは紫・RIKUは黄色・AYAKAは白・MAYUKAは薄緑・RIMAは赤・MIIHIはピンク・NINAは青</strong>です（<a href=\"https://mdpr.jp/news/detail/2468785\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://www.thefirsttimes.jp/column/0000204175/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。公式のペンライトは、公式YouTubeに「<a href=\"https://www.youtube.com/watch?v=U-qUoo777UU\" target=\"_blank\" rel=\"noopener\">NiziU OFFICIAL LIGHT STICK VER.2</a>」の動画があります。前回の冬ツアー「AWAKE」のファイナルでは、「Make you happy」でペンライトを使って会場がひとつになったと報じられています（<a href=\"https://www.thefirsttimes.jp/report/0000573602/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "colors": [
+   [
+    "オレンジ（MAKO）",
+    "#f97316"
+   ],
+   [
+    "水色（RIO・活動休止中）",
+    "#38bdf8"
+   ],
+   [
+    "紫（MAYA）",
+    "#8b5cf6"
+   ],
+   [
+    "黄色（RIKU）",
+    "#facc15"
+   ],
+   [
+    "白（AYAKA）",
+    "#e5e7eb"
+   ],
+   [
+    "薄緑（MAYUKA）",
+    "#86efac"
+   ],
+   [
+    "赤（RIMA）",
+    "#ef4444"
+   ],
+   [
+    "ピンク（MIIHI）",
+    "#ec4899"
+   ],
+   [
+    "青（NINA）",
+    "#2563eb"
+   ]
+  ],
+  "note": "色の見本はイメージです。メンバーカラーは2021年3月の発表（<a href=\"https://mdpr.jp/news/detail/2468785\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。"
+ },
+ "members": {
+  "list": [
+   "MAKO",
+   "RIO",
+   "MAYA",
+   "RIKU",
+   "AYAKA",
+   "MAYUKA",
+   "RIMA",
+   "MIIHI",
+   "NINA"
+  ],
+  "colors": {
+   "MAKO": "#f97316",
+   "RIO": "#38bdf8",
+   "MAYA": "#8b5cf6",
+   "RIKU": "#facc15",
+   "AYAKA": "#e5e7eb",
+   "MAYUKA": "#86efac",
+   "RIMA": "#ef4444",
+   "MIIHI": "#ec4899",
+   "NINA": "#2563eb"
+  },
+  "note": "9人組で、リーダーはMAKO、ファンの呼び名は「WithU（ウィジュー）」です。生年月日とメンバーカラーは<a href=\"https://www.thefirsttimes.jp/column/0000204175/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。RIOは2026年7月から活動を休止していて、NiziUは当面8人で活動しています（<a href=\"https://mdpr.jp/news/detail/4820704\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。このツアーにもRIOは出演しません（<a href=\"https://www.bea-net.com/liveinformation/artist/2612niziu.html\" target=\"_blank\" rel=\"noopener\">主催者 BEA の案内</a>）。",
+  "birth": {
+   "MAKO": "2001年4月4日",
+   "RIO": "2002年2月4日",
+   "MAYA": "2002年4月8日",
+   "RIKU": "2002年10月26日",
+   "AYAKA": "2003年6月20日",
+   "MAYUKA": "2003年11月13日",
+   "RIMA": "2004年3月26日",
+   "MIIHI": "2004年8月12日",
+   "NINA": "2005年2月27日"
+  }
+ },
+ "call": {
+  "text": "ライブのはじめには、メンバーが「We need U! 私たち、NiziUです」とあいさつするのが恒例です（<a href=\"https://realsound.jp/2026/06/post-2439605_2.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。2026年6月の東京ドーム公演では、「SWEET NONFICTION」でメンバーの名前を呼ぶコール、「CLAP CLAP」で客席の手拍子と掛け声、「Take a picture」で客席のカウント、「Make you happy」でイントロのコールがあったと伝えられています（同）。<strong>このサイトでは、コール表や歌詞は載せていません。</strong>公式のコールの案内は見つかりませんでした。このツアーの声出しの決まりは、公式の案内で確かめてください。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で、曲の流れや客席の雰囲気を見ておくのが確実です。",
+  "channel": "NiziU Official",
+  "videos": [
+   [
+    "w4Gkxv1LKMg",
+    "Jolly Jolly",
+    "新曲のパフォーマンス映像（YouTube Live ver.）"
+   ],
+   [
+    "-N_A8cDv_X0",
+    "I AM",
+    "Live with U 2026 “NEW EvoNUtion” より"
+   ],
+   [
+    "LHuNs2Rqojc",
+    "Happy day",
+    "Live with U 2026 “NEW EvoNUtion” より"
+   ],
+   [
+    "K86TOLcdQvE",
+    "VILLAIN",
+    "“NEW EvoNUtion” のユニット曲（MAKO・MAYUKA・RIMA）"
+   ],
+   [
+    "jSZDg1C4Q7s",
+    "Fairy Magic",
+    "“NEW EvoNUtion” のユニット曲（RIKU・AYAKA・MIIHI）"
+   ],
+   [
+    "toQqKvmwb2o",
+    "CLAP CLAP",
+    "Live with U 2022 “Light it Up” より"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のライブレポートに載ったセットリストで、2026年の2つの大きなライブ（3月のアリーナツアー「NEW EvoNUtion」ファイナル・6月のドーム公演「THE CINEMA」東京ドーム最終日）を比べました。<strong>両方で歌われたのは11曲</strong>。冬ツアーで歌われるかは分かりませんが、予習の手がかりになります。東京ドーム公演は全40曲（メドレーを含む）のうち、報道に出てくる曲だけで比べています。",
+  "top_label": "2026年のアリーナツアーとドーム公演の両方で歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "♡Emotion",
+   "Happy day",
+   "CLAP CLAP",
+   "That's Me",
+   "Dear…",
+   "Paradise",
+   "Too Bad",
+   "LOOK AT ME",
+   "LOVE LINE -Japanese ver.-",
+   "What if -Japanese ver.-",
+   "Light it Up"
+  ],
+  "two": "冬ツアーの開幕（2026年11月22日 ジーライオンアリーナ神戸）は、1曲目が「Lullaby」、続いて冬の歌として人気の「Already Special」。12月2日配信の新曲「Jolly Jolly」も初めて披露され、冬の歌のカバーもあったと伝えられています（THE FIRST TIMES）。",
+  "sets": [
+   {
+    "title": "Live with U 2026 “NEW EvoNUtion” ファイナルの北九州メッセ公演（2026年3月）",
+    "parts": [
+     [
+      "本編",
+      "I AM／All right／That's Me／CLAP CLAP／Chopstick／Baby I'm a star／Tip-Top／Come On Over／Dear…／YOAKE／Paradise／VILLAIN（MAKO・MAYUKA・RIMA）／Fairy Magic（RIKU・AYAKA・MIIHI）／Too Much（RIO・MAYA・NINA）／Too Bad／LOOK AT ME／Shining day／♡Emotion／FESTA／Happy day／LOVE LINE -Japanese ver.-／What if -Japanese ver.-"
+     ],
+     [
+      "アンコール",
+      "Life is Beautiful／Memories／Light it Up"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000787060/",
+     "全25曲。10曲目「YOAKE」はレポートの本文から"
+    ]
+   },
+   {
+    "title": "Live with U 2026 “NiziU：THE CINEMA” 最終日（2026年6月14日 東京ドーム）",
+    "parts": [
+     [
+      "本編（報道に出てくる曲）",
+      "Happy day／♡Emotion／HEARTRIS／Love & Like／SWEET NONFICTION／PRISM／That's Me／RISE UP／BELIEVE／Too Bad／Dear…（西野カナと）／LOVE BEAT (feat. NiziU)（西野カナと）／ソロ：Crystal（MAKO）・Dream with me（AYAKA）・No Rules（MAYUKA）・Marionette（MAYA）・Breathe In, Breathe Out（RIMA）・Spotlight（NINA）・Eeny Meeny Miny Moe（RIO）・NO FEAR（RIKU）・ずっと…（MIIHI）／What if -Japanese ver.-／9 colors／Paradise／メドレー：Step and a step・Poppin' Shakin'・CLAP CLAP・Take a picture／Make you happy"
+     ],
+     [
+      "アンコール",
+      "LOVE LINE -Japanese ver.-／LOOK AT ME／Light it Up／Need U"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000828834/",
+     "Real Sound の報道もあわせた一部の曲。全40曲（メドレーを含む）"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた2026年のライブと、前回の冬ツアー、今回の冬ツアーの開幕の様子です。",
+ "past": [
+  [
+   "冬ツアー「Who? U! NiziU Fes.」の開幕（2026年11月）",
+   "2度目の冬ツアーは兵庫・ジーライオンアリーナ神戸で開幕。白い衣装で登場し、冬の歌のカバーをいくつも入れた「冬ならでは」のステージ。新曲「Jolly Jolly」も初めて披露された",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000924595/"
+  ],
+  [
+   "ドーム公演「THE CINEMA」（2026年6月）",
+   "約3年半ぶりのドーム公演で、京セラドーム大阪・東京ドームの4公演で12万5千人。映画がテーマで、メンバー9人のソロ曲やオーケストラとの演奏も。東京ドーム最終日は全40曲（メドレーを含む）",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000828834/"
+  ],
+  [
+   "アリーナツアー「NEW EvoNUtion」（2026年2〜3月）",
+   "5都市12公演で約12万人。NiziUのバンドと一緒に、ツアーだけのアレンジで全25曲。アンコールではメンバーが2チームに分かれて客席を歩いた",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000787060/"
+  ],
+  [
+   "前回の冬ツアー「AWAKE」（2024〜2025年）",
+   "はじめての冬ツアーで、8都市18公演・約15.5万人。ファイナルでは「Make you happy」でペンライトを使って会場がひとつになり、全24曲を披露",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000573602/"
+  ]
+ ],
+ "goods": [
+  [
+   "ツアーグッズ",
+   "公式YouTubeに、このツアーのグッズの紹介動画（<a href=\"https://www.youtube.com/watch?v=2gbb4f7mo0o\" target=\"_blank\" rel=\"noopener\">Official Merch Teaser</a>・<a href=\"https://www.youtube.com/watch?v=z3FjFHvlqZg\" target=\"_blank\" rel=\"noopener\">Behind</a>）があります。動画の説明欄には、通信販売として JYP JAPAN ONLINE STORE と Sony Music Shop が書かれています。会場での販売は公式の案内で確かめてください"
+  ],
+  [
+   "公式ペンライト",
+   "公式YouTubeに「<a href=\"https://www.youtube.com/watch?v=U-qUoo777UU\" target=\"_blank\" rel=\"noopener\">NiziU OFFICIAL LIGHT STICK VER.2</a>」の動画があります。買い方は公式の案内で"
+  ]
+ ],
+ "official_links": [
+  [
+   "NiziU OFFICIAL SITE",
+   "https://niziu.com/",
+   "ツアーの特設サイト・チケット・注意事項"
+  ],
+  [
+   "九州公演の公演情報（主催 BEA）",
+   "https://www.bea-net.com/liveinformation/artist/2612niziu.html",
+   "北九州メッセの日程・時刻・注意事項"
+  ],
+  [
+   "公式YouTube（NiziU Official）",
+   "https://www.youtube.com/@NiziUOfficial",
+   "ライブ映像・グッズの紹介"
+  ]
+ ],
+ "stay_text": "北九州メッセは12月19日（土）の17時開演と20日（日）の16時開演、代々木第一体育館は1月20日（水）・21日（木）が平日の18時30分開演、23日（土）・24日（日）です。終演の時刻は発表されていません。遠くから行く人や続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "THE FIRST TIMES（冬ツアーの発表・5都市11公演）",
+   "https://www.thefirsttimes.jp/news/0000894849/"
+  ],
+  [
+   "THE FIRST TIMES（冬ツアー開幕・神戸公演のライブレポート）",
+   "https://www.thefirsttimes.jp/report/0000924595/"
+  ],
+  [
+   "BEA（九州公演の主催）公演情報：日程・時刻・注意事項",
+   "https://www.bea-net.com/liveinformation/artist/2612niziu.html"
+  ],
+  [
+   "北九州メッセ イベント情報",
+   "https://hello-kitakyushu.or.jp/event/niziu-live-with-u-2026-new-evonution/"
+  ],
+  [
+   "国立代々木競技場 イベント情報（2027年1月）",
+   "https://www.jpnsport.go.jp/yoyogi/event/1st_202701.html"
+  ],
+  [
+   "THE FIRST TIMES（NEW EvoNUtion ファイナル セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000787060/"
+  ],
+  [
+   "THE FIRST TIMES（THE CINEMA 東京ドーム最終日）",
+   "https://www.thefirsttimes.jp/report/0000828834/"
+  ],
+  [
+   "Real Sound（NEW EvoNUtion 代々木公演）",
+   "https://realsound.jp/2026/06/post-2439605.html"
+  ],
+  [
+   "Real Sound（THE CINEMA 東京ドーム公演）",
+   "https://realsound.jp/2026/06/post-2439605_2.html"
+  ],
+  [
+   "THE FIRST TIMES（AWAKE ファイナル）",
+   "https://www.thefirsttimes.jp/report/0000573602/"
+  ],
+  [
+   "THE FIRST TIMES（メンバーの生年月日・メンバーカラー）",
+   "https://www.thefirsttimes.jp/column/0000204175/"
+  ],
+  [
+   "モデルプレス（メンバーカラーの発表）",
+   "https://mdpr.jp/news/detail/2468785"
+  ],
+  [
+   "モデルプレス（RIOの活動休止）",
+   "https://mdpr.jp/news/detail/4820704"
+  ]
+ ],
+ "summary": [
+  "冬ツアーは 北九州メッセ 2026年12月19日（土）開場16:00・開演17:00、20日（日）開場15:00・開演16:00、国立代々木競技場 第一体育館 2027年1月20日（水）・21日（木）開場17:30・開演18:30、23日（土）開場16:00・開演17:00、24日（日）開場15:00・開演16:00（主催者・会場の公演情報）",
+  "活動休止中のRIOはこのツアーに出演しない（主催者の案内）",
+  "メンバーカラーは MAKO＝オレンジ・RIO＝水色・MAYA＝紫・RIKU＝黄色・AYAKA＝白・MAYUKA＝薄緑・RIMA＝赤・MIIHI＝ピンク・NINA＝青",
+  "2026年のアリーナツアーとドーム公演の両方で歌われた曲は11曲。冬ツアーの開幕では新曲「Jolly Jolly」を初披露",
+  "ファンクラブ先行のチケットはスマホの電子チケット、本人確認のため身分証明書を（九州公演の主催者の案内）"
+ ],
+ "faq": [
+  [
+   "NiziUの冬ツアーの開場・開演は何時ですか？",
+   "北九州メッセは2026年12月19日が開場16:00・開演17:00、20日が開場15:00・開演16:00です（主催者BEAと北九州メッセのイベント情報）。国立代々木競技場 第一体育館は2027年1月20日・21日が開場17:30・開演18:30、23日が開場16:00・開演17:00、24日が開場15:00・開演16:00です（国立代々木競技場のイベント情報）。"
+  ],
+  [
+   "RIOはツアーに出ますか？",
+   "九州公演の主催者（BEA）の案内では、活動休止中のRIOはこのツアーに出演しません。RIOは2026年7月から活動を休止していて、NiziUは当面8人で活動しています（モデルプレス）。"
+  ],
+  [
+   "NiziUのメンバーカラーは？",
+   "MAKOがオレンジ、RIOが水色、MAYAが紫、RIKUが黄色、AYAKAが白、MAYUKAが薄緑、RIMAが赤、MIIHIがピンク、NINAが青です（モデルプレス・THE FIRST TIMES）。"
+  ],
+  [
+   "チケットは紙ですか？電子ですか？",
+   "九州公演の主催者の案内では、ファンクラブ（W会員・WithU・WithU MOBILE）の先行はぴあの電子チケット（スマートフォンのみ）、ほかの先行と一般発売は電子チケットか紙のチケットを選べます。東京公演は公式の案内で確かめてください。値段はこのページでは扱いません。"
+  ],
+  [
+   "冬ツアーではどんな曲を歌いますか？",
+   "全曲のセットリストは、2026年12月8日時点で大手報道に載っていません。開幕の神戸公演では「Lullaby」で始まり、「Already Special」や新曲「Jolly Jolly」、冬の歌のカバーがあったと伝えられています（THE FIRST TIMES）。"
+  ],
+  [
+   "予習するなら？",
+   "公式YouTubeのライブ映像と、このページの「定番曲」で。2026年のアリーナツアーとドーム公演の両方で歌われた曲は11曲あります。"
+  ]
+ ],
+ "source_note": "大手報道（THE FIRST TIMES・Real Sound・モデルプレス）・九州公演の主催者 BEA の公演情報・各会場のイベント情報と公式YouTube"
+}
