@@ -17785,5 +17785,296 @@
   "r": 3.0,
   "at": "2026-12-07",
   "n": 30
+ },
+ "yokohama-stadium": {
+  "hotels": [
+   {
+    "n": "東横ＩＮＮ横浜スタジアム前１",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109218",
+    "m": 80,
+    "st": "関内",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/109218.jpg"
+   },
+   {
+    "n": "東横ＩＮＮ横浜スタジアム前２",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108629",
+    "m": 90,
+    "st": "関内",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/108629.jpg"
+   },
+   {
+    "n": "ダイワロイネットホテル横浜公園",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D80777",
+    "m": 90,
+    "st": "関内",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/80777.jpg"
+   },
+   {
+    "n": "スーパーホテル横浜・関内",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68609",
+    "m": 190,
+    "st": "関内",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/68609.jpg"
+   },
+   {
+    "n": "ＲＯＯＭ　ＩＮＮ　Ｓｈａｎｇｈａｉ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182700",
+    "m": 250,
+    "st": "石川町",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/182700.jpg"
+   },
+   {
+    "n": "ホテルリブマックス横浜スタジアム前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182371",
+    "m": 290,
+    "st": "石川町",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/182371.jpg"
+   }
+  ],
+  "all": [
+   {
+    "n": "東横ＩＮＮ横浜スタジアム前１",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109218",
+    "m": 80,
+    "st": "関内",
+    "ac": "パシフィコ横浜まで車で12分の立地で出発を応援！朝食・小学生以下添い寝無料で安心空間を提供いたします",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/109218.jpg"
+   },
+   {
+    "n": "東横ＩＮＮ横浜スタジアム前２",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108629",
+    "m": 90,
+    "st": "関内",
+    "ac": "JR京浜東北関内駅南口、市営地下鉄関内駅一番出口，みなとみらい線日本大通駅３番出口より徒歩５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/108629.jpg"
+   },
+   {
+    "n": "ダイワロイネットホテル横浜公園",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D80777",
+    "m": 90,
+    "st": "関内",
+    "ac": "ＪＲ関内駅南口より徒歩約７分　/みなとみらい線日本大通駅3番出口より徒歩約６分/　市営地下鉄関内駅1番出口より徒歩約５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/80777.jpg"
+   },
+   {
+    "n": "スーパーホテル横浜・関内",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68609",
+    "m": 190,
+    "st": "関内",
+    "ac": "■横浜スタジアムに便利♪■ＪＲ関内駅南口～8分■地下鉄関内駅～8分■日本大通り駅～5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/68609.jpg"
+   },
+   {
+    "n": "ＲＯＯＭ　ＩＮＮ　Ｓｈａｎｇｈａｉ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182700",
+    "m": 250,
+    "st": "石川町",
+    "ac": "ＪＲ　石川町駅より徒歩約５分、元町・中華街駅より徒歩約８分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/182700.jpg"
+   },
+   {
+    "n": "ホテルリブマックス横浜スタジアム前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182371",
+    "m": 290,
+    "st": "石川町",
+    "ac": "JR京浜東北・根岸線「石川町」駅 徒歩 約5分「関内」駅 徒歩 約6分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/182371.jpg"
+   },
+   {
+    "n": "ＨＡＲＥ－ＴＡＢＩ　Ｔｒａｖｅｌｅｒ’ｓ　Ｉｎｎ　ＹＯＫＯＨＡＭＡ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188295",
+    "m": 290,
+    "st": "石川町",
+    "ac": "JR京浜東北根岸線 石川町駅 徒歩５分 みなとみらい線 元町・中華街駅より 徒歩７分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/188295.jpg"
+   },
+   {
+    "n": "横浜ＮＯＩＥ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180093",
+    "m": 320,
+    "st": "石川町",
+    "ac": "ＪＲ石川町駅より徒歩にて約５分　みなとみらい線　元町・中華街駅より徒歩約７分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/180093.jpg"
+   },
+   {
+    "n": "Ｒｅｔｒｏｓｐｅｃｔ　Ｓｔａｙ　Ｙｏｋｏｈａｍａ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197789",
+    "m": 340,
+    "st": "元町・中華街",
+    "ac": "みなとみらい線「元町・中華街駅」／「日本大通り駅」から徒歩約5分／JR根岸線「石川町駅」から徒歩約10分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/197789.jpg"
+   },
+   {
+    "n": "レンブラントスタイル横浜関内",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D861",
+    "m": 350,
+    "st": "関内",
+    "ac": "ＪＲ根岸線「関内駅」南口徒歩2分(横浜より2駅）",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/861.jpg"
+   },
+   {
+    "n": "東横ＩＮＮ横浜関内",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108359",
+    "m": 350,
+    "st": "関内",
+    "ac": "みなとみらい線「日本大通り駅」１番出口より徒歩３分、ＪＲ「関内駅」南口より徒歩５分の好立地。横浜駅まで電車で１５分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/108359.jpg"
+   },
+   {
+    "n": "ホテルＪＡＬシティ関内　横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D53714",
+    "m": 390,
+    "st": "関内",
+    "ac": "■みなとみらい線日本大通り駅【３番出口】から徒歩２分・ＪＲ関内駅【南口】から徒歩１０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/53714.jpg"
+   },
+   {
+    "n": "ＲｅｔｒｏＳｐｅｃｔ　Ｓｔａｙ　Ｋａｎｎａｉ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D199026",
+    "m": 410,
+    "st": "関内",
+    "ac": "【徒歩】関内駅5分／石川町駅7分／伊勢佐木長者町駅8分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/199026.jpg"
+   },
+   {
+    "n": "Ｒｅｔｒｏｓｐｅｃｔ　Ｓｔａｙ　Ｋａｎｎａｉ　７　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D200844",
+    "m": 410,
+    "st": "伊勢佐木長者町",
+    "ac": "伊勢佐木長者町駅から徒歩で3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/200844.jpg"
+   },
+   {
+    "n": "Ｒｅｔｒｏｓｐｅｃｔ　Ｓｔａｙ　Ｋａｎｎａｉ　７",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D202362",
+    "m": 410,
+    "st": "伊勢佐木長者町",
+    "ac": "【徒歩】伊勢佐木長者町駅3分／関内駅5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/202362.jpg"
+   },
+   {
+    "n": "Ｔａｂｉｓｔ　ＭＡＹＵＤＡＭＡ　ＣＡＢＩＮ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188098",
+    "m": 420,
+    "st": "関内",
+    "ac": "JR京浜東北・根岸線 →関内駅南口から徒歩3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/188098.jpg"
+   },
+   {
+    "n": "ｇｌｏｂａｌ　ｃａｂｉｎ横浜中華街（ドーミーインチェーン）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167844",
+    "m": 430,
+    "st": "",
+    "ac": "JR根岸線「石川町駅」中華街口(北口)より徒歩約６分。みなとみらい線「元町中華街駅」３番出口中華街方面より徒歩約５分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/167844.jpg"
+   },
+   {
+    "n": "シタディーンハーバーフロント横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187080",
+    "m": 440,
+    "st": "日本大通り",
+    "ac": "みなとみらい線　日本大通り駅　直結",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/187080.jpg"
+   },
+   {
+    "n": "Ｒａｙ　Ｈｏｕｓｅ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164464",
+    "m": 480,
+    "st": "石川町",
+    "ac": "東急東横みなとみらい線　元町・中華街駅より徒歩5分、ＪＲ石川町駅より徒歩5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/164464.jpg"
+   },
+   {
+    "n": "ホテルコメント横浜関内",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188179",
+    "m": 490,
+    "st": "関内",
+    "ac": "JR「関内駅」南口より徒歩5分。　横浜市営地下鉄「伊勢佐木長者町駅」より徒歩4分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/188179.jpg"
+   },
+   {
+    "n": "ハイアットリージェンシー横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178689",
+    "m": 490,
+    "st": "日本大通り",
+    "ac": "みなとみらい線「日本大通り駅」から徒歩約3分/「元町・中華街駅」より徒歩約5分 ・JR「関内駅」から徒歩約15分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/178689.jpg"
+   },
+   {
+    "n": "ｋｉｒａｒａｂａｓｅ－ｙｏｋｏｈａｍａ　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D200911",
+    "m": 510,
+    "st": "伊勢佐木長者町",
+    "ac": "伊勢佐木長者町駅から徒歩で3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/200911.jpg"
+   },
+   {
+    "n": "Ａ　ＹＯＫＯＨＡＭＡ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164963",
+    "m": 520,
+    "st": "石川町",
+    "ac": "ＪＲ根岸線　石川町駅より徒歩にて約４分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/164963.jpg"
+   },
+   {
+    "n": "アパホテル〈横浜関内〉",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D32077",
+    "m": 520,
+    "st": "関内",
+    "ac": "ＪＲ根岸線関内駅北口徒歩3分・横浜駅2駅■横浜市営地下鉄関内駅3番出口徒歩1分■みなとみらい線馬車道駅5番出口徒歩5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/32077.jpg"
+   },
+   {
+    "n": "コンフォートホテル横浜関内",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38530",
+    "m": 530,
+    "st": "関内",
+    "ac": "横浜市営地下鉄 関内駅より３番出口徒歩１分◆ＪＲ根岸線 関内駅北口徒歩３分◆みなとみらい線 馬車道駅５番出口より徒歩５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/38530.jpg"
+   },
+   {
+    "n": "シンプルホテル共栄",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179215",
+    "m": 540,
+    "st": "石川町",
+    "ac": "石川町駅より徒歩にて約５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/179215.jpg"
+   },
+   {
+    "n": "ローズホテル横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18148",
+    "m": 550,
+    "st": "石川町",
+    "ac": "地下鉄みなとみらい線「元町・中華街駅」2番出口より徒歩1分／ＪＲ京浜東北根岸線「石川町駅」北口より徒歩１０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/18148.jpg"
+   },
+   {
+    "n": "Ｈｏｓｔｅｌ　Ｚｅｎ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70982",
+    "m": 550,
+    "st": "石川町",
+    "ac": "石川町北口改札を出て右方向へ。道路を右へ進み正面信号左折。200ｍ直進、松影新館を右折。右手2件目",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/70982.jpg"
+   },
+   {
+    "n": "ＣＨＩＬＬＵＬＵ　ＣＯＦＦＥＥ　ＡＮＤ　ＨＯＳＴＥＬ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160975",
+    "m": 570,
+    "st": "元町・中華街",
+    "ac": "東急東横みなとみらい線　元町・中華街駅より徒歩5分、ＪＲ石川町駅より徒歩8分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/160975.jpg"
+   },
+   {
+    "n": "ひまわり館　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D186228",
+    "m": 570,
+    "st": "石川町",
+    "ac": "石川町駅から徒歩で約３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/186228.jpg"
+   }
+  ],
+  "r": 3.0,
+  "at": "2026-12-08",
+  "n": 30
  }
 }
