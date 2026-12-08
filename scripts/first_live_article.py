@@ -97,7 +97,7 @@ def build(gid):
     b.append('<nav class="live-jump" aria-label="この記事の章">' + ''.join(f'<a class="chip chip--area" href="#{i}">{t}</a>' for i, t in jumps) + '</nav>')
     b.append(f'<p>{d["intro"].rstrip("。")}（{ckl}時点）。</p>')
     if d.get('tour_page'):
-        b.append(f'<p class="first-live">全会場の日程・時刻・セトリは：{d["tour_page"]}</p>')
+        b.append(f'<p class="first-live">{d.get("tour_page_label") or "全会場の日程・時刻・セトリは："}{d["tour_page"]}</p>')
 
     b.append('<h2 id="entry">🎫 まず押さえる3つ</h2>')
     b.append(f'<p>{d["entry_lead"]}</p>')

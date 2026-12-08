@@ -1,0 +1,426 @@
+{
+ "slug": "kpop-straykids-first-live",
+ "group": "kpop_straykids",
+ "name": "Stray Kids",
+ "kana": "ストレイキッズ",
+ "aka": "スキズ",
+ "color": "#1e293b",
+ "checked_at": "2026-12-08",
+ "title": "Stray Kids（スキズ）ライブ初参戦ガイド｜電子チケット・本人確認・予習の曲・日産スタジアム／ヤンマースタジアム長居公演2027",
+ "description": "Stray Kids（スキズ）の日本のライブにはじめて行く人のために、公式特設サイトと大手報道で確かめたことをまとめました。『Stray Kids World Tour <RUN IT JAPAN>』（日産スタジアム 2027年4月24日・25日、ヤンマースタジアム長居 5月4日・5日）の開場・開演、ぴあ電子チケットと本人確認、持ち込みと会場での決まり、雨の日の注意、メンバー、予習の曲とライブ映像、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "日産スタジアム",
+   "title": "Stray Kids World Tour <RUN IT JAPAN>",
+   "venue_key": "nissan-stadium",
+   "dates": [
+    "2027-04-24",
+    "2027-04-25"
+   ],
+   "open": "15:30",
+   "start": "17:30",
+   "src": "https://www.straykidsjapan.com/runitjapan/",
+   "src_label": "公式特設サイト",
+   "time_note": "4月25日は開場15:00・開演17:00"
+  },
+  {
+   "label": "ヤンマースタジアム長居",
+   "title": "Stray Kids World Tour <RUN IT JAPAN>",
+   "venue_key": "yanmar-nagai",
+   "dates": [
+    "2027-05-04",
+    "2027-05-05"
+   ],
+   "open": "15:00",
+   "start": "17:00",
+   "src": "https://www.straykidsjapan.com/runitjapan/",
+   "src_label": "公式特設サイト",
+   "time_note": "5月5日は開場14:30・開演16:30"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-straykids-nissan-stadium-2027-04' %}{{ p.url }}{% endif %}{% endfor %}\">Stray Kids（スキズ） 日産スタジアム公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-straykids-yanmar-nagai-2027-05' %}{{ p.url }}{% endif %}{% endfor %}\">ヤンマースタジアム長居公演 参戦ガイド</a>",
+ "tour_page_word": "スタジアム公演",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-straykids-yanmar-nagai-2027-05' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">Stray Kids ヤンマースタジアム長居公演の「チケットの受付」</a>",
+ "intro": "Stray Kids（スキズ）の日本のライブに、はじめて行く人のためのページです。チケットの受け取りから入場、本人確認、持ち込みの決まり、雨の日の注意、メンバー、予習の曲とライブ映像、帰りの宿まで、<strong>公式特設サイトと大手報道で確かめたこと</strong>だけをまとめました。日産スタジアム・ヤンマースタジアム長居でのライブは、どちらもStray Kidsにとって初めてです（THE FIRST TIMES）。",
+ "entry_lead": "チケットは<strong>ぴあ電子チケット（スマートフォンだけ）</strong>で、発券は公演の3日前の予定です。2枚以上買った人は、来場前に同行者へチケットを分配しておきます（公式特設サイト）。",
+ "three": [
+  [
+   "チケットはスマホに入れておく",
+   "ぴあ電子チケット（スマートフォンだけ）。会場は電波が混むので、購入者も同行者も発券の日から当日までにダウンロードを済ませておく。2枚以上は来場前に分配"
+  ],
+  [
+   "身分証明書を持っていく",
+   "当日は本人確認をすることがある。顔写真付きの身分証明書をすすめると公式の案内。コピーや画像は使えない"
+  ],
+  [
+   "雨と荷物にそなえる",
+   "雨でも開催（荒天は中止）。会場の中で傘は使えないのでレインコートを。コインロッカー・クロークはないので、大きな荷物は持ち込まない"
+  ]
+ ],
+ "three_more": {
+  "q": "使える身分証明書は？",
+  "a": "顔写真付きならパスポート・運転免許証・身体障害者手帳・外国人登録証明書・マイナンバーカードのどれか1点。社員証・学生証・生徒手帳は写真がなければほかの書類とあわせて2点。顔写真なしの書類（住民票・マイナ保険証など）は2点です。コピーや画像は無効です（公式特設サイトのチケットの注意事項）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットと身分証明書の準備",
+   "ぴあ電子チケットをダウンロードし、同行者に分配する。身分証明書（顔写真付きがよい）も。スマホを持っていない同行者は、チケット不備対応窓口（開場の2時間前から）で手続きをする"
+  ],
+  [
+   "{open}",
+   "開場",
+   "手荷物の検査をすることがある。カン・ビン・危険物は持ち込めない。アリーナエリアは天然芝を守るため、水のほかの飲み物は持ち込めない。一度入ると再入場はできない"
+  ],
+  [
+   "{start}",
+   "開演",
+   "撮影・録画・録音は禁止。ヤンマースタジアム長居では、会場と近所の建物を守るため<strong>ジャンプが禁止</strong>（公式の案内）。公演時間は約3時間の予定"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "混雑をやわらげるため規制退場で、係員の指示があるまで自分の席で待つ。駅も混むので、遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "ぴあ電子チケット（スマホにダウンロード・同行者に分配ずみ）"
+  ],
+  [
+   "id",
+   "身分証明書（顔写真付きがよい・原本）"
+  ],
+  [
+   "battery",
+   "スマホの充電（チケットはスマホだけ）"
+  ],
+  [
+   "rain",
+   "レインコート・ポンチョ（会場で傘は使えない）"
+  ],
+  [
+   "water",
+   "飲み物と暑さ・寒さの対策（アリーナエリアは水だけ）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（コインロッカー・クロークはない）"
+  ]
+ ],
+ "seats_lead": "『RUN IT JAPAN』の日産スタジアム・ヤンマースタジアム長居公演は<strong>全席指定</strong>です（<a href=\"https://www.straykidsjapan.com/runitjapan/\" target=\"_blank\" rel=\"noopener\">公式特設サイト</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "全席指定",
+   "ファンクラブの先行受付は、1会員1回の申し込みで最大4公演・1公演4枚まで。席によってはステージや演出が見えにくいことがある"
+  ],
+  [
+   "アップグレードチケット",
+   "公式特設サイトに「後日受付開始」とあるだけで、中身と日程は未発表（2026年12月8日時点）。申し込みのときに登録する同行者は「STAY JAPAN」か「STAY JAPAN MOBILE」の会員であること"
+  ]
+ ],
+ "seats_note": "4歳未満は入れません。4歳からチケットが必要です。",
+ "rules": {
+  "ng_items": [
+   "カン・ビン・危険物",
+   "アリーナエリアへの水のほかの飲み物（天然芝を守るため）",
+   "大きな荷物（会場にコインロッカー・クロークはない）",
+   "会場の中での傘（レインコートやポンチョを）"
+  ],
+  "ng_acts": [
+   "撮影・録画・録音",
+   "ヤンマースタジアム長居でのジャンプ",
+   "チケットの転売・譲渡（目的・理由にかかわらず）",
+   "プレゼント・手紙・花を渡す（預かりなし）",
+   "会場のまわりでの泊まりこみ・早朝深夜の路上での待機・車での送り迎え"
+  ],
+  "ok": [
+   "行けなくなったときは、買ったプレイガイドのリセール（売却）サービスを使える（アップグレードチケットは対象外）",
+   "車椅子で行く人・介助が必要な人は鑑賞スペースに案内される（公演の1週間前までに公演の問い合わせ先へ連絡）",
+   "雨でも開催。荒天のときは中止（<a href=\"https://www.straykidsjapan.com/runitjapan/\" target=\"_blank\" rel=\"noopener\">公式特設サイト</a>）"
+  ],
+  "note": "出典：<a href=\"https://www.straykidsjapan.com/runitjapan/\" target=\"_blank\" rel=\"noopener\">公式特設サイト『RUN IT JAPAN』（チケットの注意事項・ご来場に関して）</a>。客席をふくむ会場の映像・写真が公開されることがあります。"
+ },
+ "penlight": {
+  "heading": "ペンライト（ライトスティック）",
+  "text": "報道では、開演前の定番の曲が流れると<strong>客席の無数のペンライトが大きく波打つ</strong>様子が伝えられています（<a href=\"https://barks.jp/news/1105735/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。ただ、Stray Kidsの公式のペンライト（ライトスティック）の名前や使い方、会場で色が変わる演出があるかは、公式特設サイトと大手報道では確かめられませんでした（2026年12月8日時点。特設サイトのグッズ欄は「COMING SOON」）。グッズの案内が出たら、公式特設サイトで確かめてください。",
+  "colors": [],
+  "note": "出典：<a href=\"https://barks.jp/news/1105735/\" target=\"_blank\" rel=\"noopener\">BARKS（東京ドーム公演のライブレポート）</a>・<a href=\"https://www.straykidsjapan.com/runitjapan/\" target=\"_blank\" rel=\"noopener\">公式特設サイト</a>。このページではメンバーカラーの一覧は載せていません（大手報道で確かめられなかったため）。"
+ },
+ "members": {
+  "list": [
+   "Bang Chan",
+   "Lee Know",
+   "Changbin",
+   "Hyunjin",
+   "HAN",
+   "Felix",
+   "Seungmin",
+   "I.N"
+  ],
+  "colors": {},
+  "note": "8人組です。読みはバンチャン（リーダー）、リノ、チャンビン、ヒョンジン、ハン、フィリックス、スンミン、アイエン。生年月日は<a href=\"https://mdpr.jp/k-enta/detail/1912105\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>より。バンチャン・チャンビン・ハンの3人は「3RACHA」としてグループの曲を作っています。ファンの呼び名は「STAY（ステイ）」。リノは2027年の第1四半期に兵役に就くと報じられています（<a href=\"https://www.thefirsttimes.jp/news/0000915146/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。公演に出るメンバーは公式の案内で確かめてください（公式特設サイトには「アーティストの状況に応じて休演する場合もある」とあります）。",
+  "birth": {
+   "Bang Chan": "1997年10月3日",
+   "Lee Know": "1998年10月25日",
+   "Changbin": "1999年8月11日",
+   "Hyunjin": "2000年3月20日",
+   "HAN": "2000年9月14日",
+   "Felix": "2000年9月15日",
+   "Seungmin": "2000年9月22日",
+   "I.N": "2001年2月8日"
+  }
+ },
+ "call": {
+  "text": "Stray Kidsのライブでは、曲に合わせて客席が声を出す場面が多く、報道では「S-Class」はチャンビンのラップに合わせた掛け声が名物、「Social Path (feat. LiSA)」は東京ドームでいちばん大きな掛け声が響いた曲と伝えられています（<a href=\"https://barks.jp/news/1105735/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。国立競技場公演では「RUN IT」で客席の大きなコールがありました（<a href=\"https://barks.jp/news/1087223/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。<strong>公式の応援法（コールの案内）は、公式特設サイトでは見当たりませんでした</strong>（2026年12月8日時点）。このサイトでは、コール表や歌詞は載せていません。曲の流れは、公式YouTubeのライブ映像で予習できます。",
+  "memo": "はじめてなら、下の公式のライブ映像とMVで、曲の流れと客席の雰囲気を見ておくのが近道です。",
+  "channel": "Stray Kids Japan Official YouTube",
+  "videos": [
+   [
+    "ka9_rkAzcCg",
+    "MIROH",
+    "World Tour <dominATE JAPAN> より"
+   ],
+   [
+    "sU6M3n4NVR4",
+    "GIANT",
+    "World Tour <dominATE JAPAN> より"
+   ],
+   [
+    "mqRcNx4L6QE",
+    "dominATE JAPAN Digest Movie",
+    "前回のワールドツアー日本公演のダイジェスト（Blu-ray）"
+   ],
+   [
+    "vNpbvIU1kWg",
+    "SUIATSU",
+    "JAPAN 4th Mini Album のリード曲のMV"
+   ],
+   [
+    "M0c04xfBtyc",
+    "Social Path (feat. LiSA)",
+    "日本オリジナル曲のMV"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のライブレポートに載ったセットリストで、2026年の日本公演の最初（8月 国立競技場）と最後（11月 東京ドーム）を比べました。<strong>両方で歌われたのは27曲</strong>。日産スタジアム・ヤンマースタジアム長居で同じ曲が歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "国立競技場と東京ドームの両方で歌われた曲（大手報道から）",
+  "top": [
+   "Hall of Fame",
+   "Hellevator",
+   "District 9",
+   "Side Effects",
+   "Double Knot",
+   "Back Door",
+   "MANIAC",
+   "God’s Menu",
+   "CREED",
+   "SLASH",
+   "DIVINE",
+   "Thunderous",
+   "just a little",
+   "I Do",
+   "BLIND SPOT",
+   "Do It",
+   "LALALALA",
+   "CEREMONY (Hip Hip Version)",
+   "Chk Chk Boom -Japanese ver.-",
+   "S-Class",
+   "RUN IT",
+   "Stray Kids",
+   "Phoenix",
+   "CASE 143 -Japanese ver.-",
+   "宿命",
+   "Social Path (feat. LiSA)",
+   "MIROH"
+  ],
+  "two": "東京ドーム公演では、新しいミニアルバムの「SUIATSU」「Lonely Night」と「Christmas Love (Party Version)」が世界で初めて披露されました（THE FIRST TIMES）。",
+  "sets": [
+   {
+    "title": "Stray Kids World Tour <RUN IT>（2026年11月8日 東京ドーム 最終日）",
+    "parts": [
+     [
+      "本編",
+      "Hall of Fame／Hellevator／District 9／Side Effects／Double Knot／Back Door／MANIAC／God’s Menu／CREED／SLASH／DIVINE／Thunderous／just a little／Lonely Night／I Do／BLIND SPOT／SUIATSU／Do It／LALALALA／CEREMONY (Hip Hip Version)／Chk Chk Boom -Japanese ver.-／S-Class／RUN IT"
+     ],
+     [
+      "アンコール",
+      "Stray Kids／Phoenix／CASE 143 -Japanese ver.-／宿命／Social Path (feat. LiSA)／MIROH"
+     ],
+     [
+      "ダブルアンコール",
+      "Christmas Love (Party Version)／FAM"
+     ]
+    ],
+    "src": [
+     "Real Sound",
+     "https://realsound.jp/2026/11/post-2583012.html",
+     "2026年11月14日のライブレポート。本文に出てくる順・全31曲"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた2026年の日本公演の様子です。",
+ "past": [
+  [
+   "国立競技場（2026年8月29日・30日）",
+   "海外の男性アーティストで初めての国立競技場の単独公演。約3時間で全28曲、2日間で14万人。花火や炎の演出と、アリーナを囲む花道で、ほぼすべてのMCを通訳なしの日本語で話した",
+   "BARKS",
+   "https://barks.jp/news/1087223/"
+  ],
+  [
+   "東京ドーム（2026年11月6日〜8日）",
+   "3日間で15万人。最終日は約3時間半・全31曲。今回はソロやユニットのステージがなく、最初から最後まで8人のステージ。アンコールはトロッコで外周をまわった",
+   "BARKS",
+   "https://barks.jp/news/1105735/"
+  ],
+  [
+   "最終日のサプライズ",
+   "ファンからのサプライズ映像と「宿命」の合唱に、メンバーが涙を見せた",
+   "デイリースポーツ",
+   "https://www.daily.co.jp/gossip/2026/11/09/0021014835.shtml"
+  ],
+  [
+   "2027年のスタジアム公演の発表",
+   "日本公演は2026年に国立競技場・名古屋・大阪・福岡・東京ドームの全10公演で52万人。追加公演として、2027年4月に日産スタジアム、5月にヤンマースタジアム長居（どちらも初めて）",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000916342/"
+  ]
+ ],
+ "album": {
+  "title": "SUIATSU",
+  "text": "2026年11月25日に出たJAPAN 4th Mini Album『SUIATSU』は、全曲が日本オリジナルの曲です（<a href=\"https://www.thefirsttimes.jp/news/0000928674/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。バンチャンは、深海魚が水面へ上がるときの水圧の苦しさからタイトルを思いついたと話しています（同）。収録曲は次の7曲です（<a href=\"https://www.straykidsjapan.com/suiatsu/\" target=\"_blank\" rel=\"noopener\">公式特設サイト</a>）。",
+  "tracks": [
+   "SUIATSU",
+   "TEMPLE",
+   "Lonely Night",
+   "LAST TAKE",
+   "Christmas Love (Party Version)",
+   "SUIATSU (Deep Version)",
+   "SUIATSU (Boost Version)"
+  ],
+  "live_songs": [
+   "SUIATSU",
+   "Lonely Night",
+   "Christmas Love (Party Version)"
+  ],
+  "note": "「ツアーで披露」は、2026年11月の東京ドーム公演で初めて披露された曲です（<a href=\"https://www.thefirsttimes.jp/news/0000916342/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。収録曲の出典：<a href=\"https://www.straykidsjapan.com/suiatsu/\" target=\"_blank\" rel=\"noopener\">『SUIATSU』公式特設サイト</a>。"
+ },
+ "goods": [
+  [
+   "ツアーのグッズ",
+   "公式特設サイトのグッズ欄は「COMING SOON」です（2026年12月8日時点）。販売の方法と日時は<a href=\"https://www.straykidsjapan.com/runitjapan/\" target=\"_blank\" rel=\"noopener\">公式特設サイト</a>で確かめてください"
+  ],
+  [
+   "ファンクラブ",
+   "公式ファンクラブは「STAY JAPAN」と、モバイルの「STAY JAPAN MOBILE」。先行受付は会員向けで、両方に入っている人（W会員）だけの最速先行受付もあった"
+  ]
+ ],
+ "fc_note": "会員先行の申し込みは、公演の日まで会員を続けている必要があり、入場のときに会員の確認をすることがあります（<a href=\"https://www.straykidsjapan.com/runitjapan/\" target=\"_blank\" rel=\"noopener\">公式特設サイト</a>）。",
+ "official_links": [
+  [
+   "日本公式サイト",
+   "https://www.straykidsjapan.com/",
+   "お知らせ・ディスコグラフィ"
+  ],
+  [
+   "『RUN IT JAPAN』公式特設サイト",
+   "https://www.straykidsjapan.com/runitjapan/",
+   "日程・時刻・チケット・注意事項"
+  ],
+  [
+   "公式YouTube（Stray Kids Japan Official）",
+   "https://www.youtube.com/@StrayKidsJapanOfficial",
+   "ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "日産スタジアムは4月24日（土）・25日（日）、ヤンマースタジアム長居はゴールデンウィークの5月4日（火・祝）・5日（水・祝）です。公演時間は約3時間の予定で、終演後は規制退場があります（公式特設サイト）。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "matome_url": "/articles/2026/10/18/kpop-straykids-gourmet-matome/",
+ "sources": [
+  [
+   "Stray Kids『RUN IT JAPAN』公式特設サイト（日程・時刻・チケット・注意事項）",
+   "https://www.straykidsjapan.com/runitjapan/"
+  ],
+  [
+   "Stray Kids『SUIATSU』公式特設サイト（収録曲）",
+   "https://www.straykidsjapan.com/suiatsu/"
+  ],
+  [
+   "THE FIRST TIMES（追加公演の発表・東京ドーム公演）",
+   "https://www.thefirsttimes.jp/news/0000916342/"
+  ],
+  [
+   "THE FIRST TIMES（国立競技場公演のライブレポート）",
+   "https://www.thefirsttimes.jp/report/0000873632/"
+  ],
+  [
+   "BARKS（国立競技場公演のライブレポート）",
+   "https://barks.jp/news/1087223/"
+  ],
+  [
+   "BARKS（東京ドーム公演のライブレポート）",
+   "https://barks.jp/news/1105735/"
+  ],
+  [
+   "Real Sound（東京ドーム公演のライブレポート・セットリスト）",
+   "https://realsound.jp/2026/11/post-2583012.html"
+  ],
+  [
+   "デイリースポーツ（東京ドーム公演の最終日）",
+   "https://www.daily.co.jp/gossip/2026/11/09/0021014835.shtml"
+  ],
+  [
+   "モデルプレス（メンバーのプロフィール）",
+   "https://mdpr.jp/k-enta/detail/1912105"
+  ],
+  [
+   "THE FIRST TIMES（リノの兵役）",
+   "https://www.thefirsttimes.jp/news/0000915146/"
+  ],
+  [
+   "THE FIRST TIMES（『SUIATSU』のリスニングパーティ）",
+   "https://www.thefirsttimes.jp/news/0000928674/"
+  ]
+ ],
+ "summary": [
+  "日産スタジアムは2027年4月24日（土）開場15:30・開演17:30、25日（日）開場15:00・開演17:00。ヤンマースタジアム長居は5月4日（火・祝）開場15:00・開演17:00、5日（水・祝）開場14:30・開演16:30（公式特設サイト）",
+  "チケットはぴあ電子チケット（スマホだけ）。発券は公演の3日前の予定で、2枚以上は来場前に同行者へ分配。当日は本人確認をすることがあり、顔写真付きの身分証明書をすすめる",
+  "雨でも開催で、会場の中で傘は使えない。コインロッカー・クロークはなく、アリーナエリアは水だけ。長居ではジャンプ禁止。公演は約3時間の予定",
+  "2026年の国立競技場と東京ドームの両方で歌われた曲は27曲。新しいミニアルバム『SUIATSU』の3曲が東京ドームで初めて披露された",
+  "公式YouTubeに前回のワールドツアー日本公演のライブ映像"
+ ],
+ "faq": [
+  [
+   "Stray Kidsの日産スタジアム・ヤンマースタジアム長居公演の開場・開演は何時ですか？",
+   "日産スタジアムは2027年4月24日が開場15:30・開演17:30、25日が開場15:00・開演17:00。ヤンマースタジアム長居は5月4日が開場15:00・開演17:00、5日が開場14:30・開演16:30です（公式特設サイトより）。"
+  ],
+  [
+   "入場に必要なものは？",
+   "スマートフォンに入れたぴあ電子チケットと、身分証明書（顔写真付きがよい）です。2枚以上買った人は、来場前に同行者へチケットを分配します。コピーや画像の身分証明書は使えません。"
+  ],
+  [
+   "雨の日はどうなりますか？",
+   "雨でも開催し、荒天のときは中止です。会場の中では傘を使えないので、レインコートやポンチョを用意します（公式特設サイトの注意事項）。"
+  ],
+  [
+   "ヤンマースタジアム長居でジャンプしてもいいですか？",
+   "できません。施設を守るためと、近くの建物が揺れて住民の迷惑になるため、会場の中でのジャンプは禁止と案内されています。"
+  ],
+  [
+   "応援法（コール）はありますか？",
+   "公式特設サイトには応援法の案内は見当たりませんでした（2026年12月8日時点）。報道では「S-Class」「Social Path (feat. LiSA)」などで客席の大きな掛け声が伝えられています。公式YouTubeのライブ映像で曲の流れを予習できます。"
+  ],
+  [
+   "予習するならどの曲？",
+   "2026年の国立競技場と東京ドームの両方で歌われた27曲と、新しいミニアルバム『SUIATSU』の曲です。東京ドームでは「SUIATSU」「Lonely Night」「Christmas Love (Party Version)」が初めて披露されました。"
+  ],
+  [
+   "チケットの受付は？",
+   "W会員最速先行とSTAY JAPAN会員先行（どちらも抽選）は終わっています。アップグレードチケットは「後日受付開始」とあるだけで未発表です（2026年12月8日時点）。参戦ガイドの「チケットの受付」にまとめています。"
+  ]
+ ],
+ "source_note": "Stray Kids『RUN IT JAPAN』公式特設サイト・『SUIATSU』公式特設サイト・公式YouTubeと、大手報道（THE FIRST TIMES・BARKS・Real Sound・デイリースポーツ・モデルプレス）",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は："
+}

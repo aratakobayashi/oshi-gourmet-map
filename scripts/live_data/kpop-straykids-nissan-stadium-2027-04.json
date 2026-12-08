@@ -1,0 +1,56 @@
+{
+ "slug": "kpop-straykids-nissan-stadium-2027-04",
+ "group": "kpop_straykids",
+ "tour": "Stray Kids World Tour <RUN IT JAPAN>",
+ "official_url": "https://www.straykidsjapan.com/runitjapan/",
+ "checked_at": "2026-12-08",
+ "sources": [
+  {
+   "label": "THE FIRST TIMES（ワールドツアー追加公演の発表 2026-11-10）",
+   "url": "https://www.thefirsttimes.jp/news/0000916342/"
+  },
+  {
+   "label": "Stray Kids『RUN IT JAPAN』公式特設サイト（開場・開演の時刻）",
+   "url": "https://www.straykidsjapan.com/runitjapan/"
+  }
+ ],
+ "venue_key": "nissan-stadium",
+ "venue_official": "日産スタジアム",
+ "pref": "神奈川県",
+ "dates": [
+  "2027-04-24",
+  "2027-04-25"
+ ],
+ "times": {
+  "2027-04-24": "開場15:30／開演17:30",
+  "2027-04-25": "開場15:00／開演17:00"
+ },
+ "tickets": [
+  {
+   "name": "W会員最速先行受付（抽選）",
+   "start": "2026-11-09T22:00",
+   "end": "2026-11-16T23:59",
+   "who": "「STAY JAPAN」と「STAY JAPAN MOBILE」の両方の会員（W会員。同じメールアドレスで入会していること。同行者は会員でなくてよい）",
+   "what": "全席指定。申し込みは1会員1回で、最大4公演・1公演4枚まで",
+   "url": "https://www.straykidsjapan.com/runitjapan/"
+  },
+  {
+   "name": "STAY JAPAN 会員先行受付（抽選）",
+   "start": "2026-11-26T19:00",
+   "end": "2026-12-06T23:59",
+   "who": "「STAY JAPAN」の会員（受付期間中に入会すればすぐ申し込める。同行者は会員でなくてよい）",
+   "what": "全席指定。申し込みは1会員1回で、最大4公演・1公演4枚まで",
+   "url": "https://www.straykidsjapan.com/runitjapan/"
+  },
+  {
+   "name": "アップグレードチケット",
+   "start": "",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://www.straykidsjapan.com/runitjapan/",
+   "note": "公式サイトに「後日受付開始」とあるだけで、日程は未発表（2026年12月7日時点）。申し込みのときに登録する同行者は「STAY JAPAN」か「STAY JAPAN MOBILE」の会員であること"
+  }
+ ],
+ "tickets_note": "入場はぴあ電子チケット（スマートフォンだけ）で、発券は公演の3日前の予定です。2枚以上買ったときは、来場前に同行者へチケットを分配します。4歳未満は入れず、4歳からチケットが必要です。当日は本人確認をすることがあるので、身分証明書（顔写真付きがよい）を持っていきます。受付は2027年の日産スタジアム公演（4月24・25日）と大阪・ヤンマースタジアム長居公演（5月4・5日）で共通です。"
+}
