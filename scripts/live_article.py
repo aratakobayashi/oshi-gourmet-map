@@ -41,7 +41,7 @@ AKA = {'equal_love': 'イコラブ', 'numberi': 'ナンバーアイ', 'befirst':
        'sixtones': 'ストーンズ', 'travisjapan': 'トラジャ', 'hihijets': 'ハイハイ',
        'kanjani': 'エイト', 'momoclo': 'ももクロ', 'ebichu': 'エビ中',
        'tokisen': '超とき宣', 'fruitszipper': 'ふるっぱー', 'bokuao': 'ぼくあお',
-       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー'}
+       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー', 'kpop_nctwish': 'エヌシーティーウィッシュ', 'kpop_ateez': 'エイティーズ', 'kpop_zb1': 'ゼベワン', 'kpop_boynextdoor': 'ボネクド', 'candytune': 'きゃんちゅー', 'cutiestreet': 'きゅーすと', 'ilife': 'アイライフ', 'kpop_taeyeon': 'テヨン'}
 
 
 def J(p):
