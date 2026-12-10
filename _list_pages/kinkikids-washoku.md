@@ -1,6 +1,6 @@
 ---
-title: "KinKi Kidsの和食聖地巡礼｜行った和食8選"
-description: "KinKi Kidsのメンバーが実際に訪れた和食スポットを8件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "KinKi Kidsの和食聖地巡礼｜行った和食8軒【2026年12月】"
+description: "【2026年12月時点】KinKi Kidsが実際に訪れた和食8軒をまとめました。多いのは東京都4軒・高知県1軒・奈良県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kinkikids
 genre: washoku
 group_label: "KinKi Kids"

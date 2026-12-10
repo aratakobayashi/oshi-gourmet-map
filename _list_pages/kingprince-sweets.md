@@ -1,6 +1,6 @@
 ---
-title: "King & Princeのスイーツ聖地巡礼｜行ったスイーツ8選"
-description: "King & Princeのメンバーが実際に訪れたスイーツスポットを8件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "King & Princeのスイーツ聖地巡礼｜行ったスイーツ8軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが実際に訪れたスイーツ8軒をまとめました。多いのは東京都5軒・神奈川県1軒・茨城県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kingprince
 genre: sweets
 group_label: "King & Prince"

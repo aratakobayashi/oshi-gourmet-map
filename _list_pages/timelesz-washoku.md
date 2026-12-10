@@ -1,6 +1,6 @@
 ---
-title: "timeleszの和食聖地巡礼｜行った和食14選"
-description: "timeleszのメンバーが実際に訪れた和食スポットを14件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "timeleszの和食聖地巡礼｜行った和食14軒【2026年12月】"
+description: "【2026年12月時点】timeleszが実際に訪れた和食14軒をまとめました。多いのは東京都8軒・静岡県3軒・北海道1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: timelesz
 genre: washoku
 group_label: "timelesz"

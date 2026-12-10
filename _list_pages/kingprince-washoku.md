@@ -1,6 +1,6 @@
 ---
-title: "King & Princeの和食聖地巡礼｜行った和食12選"
-description: "King & Princeのメンバーが実際に訪れた和食スポットを12件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "King & Princeの和食聖地巡礼｜行った和食12軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが実際に訪れた和食12軒をまとめました。多いのは東京都5軒・神奈川県1軒・大阪府1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kingprince
 genre: washoku
 group_label: "King & Prince"

@@ -1,6 +1,6 @@
 ---
-title: "timeleszの中華聖地巡礼｜行った中華10選"
-description: "timeleszのメンバーが実際に訪れた中華スポットを10件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "timeleszの中華聖地巡礼｜行った中華10軒【2026年12月】"
+description: "【2026年12月時点】timeleszが実際に訪れた中華10軒をまとめました。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: timelesz
 genre: chuka
 group_label: "timelesz"

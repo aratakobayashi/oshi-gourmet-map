@@ -1,6 +1,6 @@
 ---
-title: "BTSの焼肉聖地巡礼｜行った焼肉6選"
-description: "BTSのメンバーが実際に訪れた焼肉スポットを6件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "BTSの焼肉聖地巡礼｜行った焼肉6軒【2026年12月】"
+description: "【2026年12月時点】BTSが実際に訪れた焼肉6軒をまとめました。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kpop_bts
 genre: yakiniku
 group_label: "BTS"

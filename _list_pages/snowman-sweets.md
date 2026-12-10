@@ -1,6 +1,6 @@
 ---
-title: "Snow Manのスイーツ聖地巡礼｜行ったスイーツ6選"
-description: "Snow Manのメンバーが実際に訪れたスイーツスポットを6件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Snow Manのスイーツ聖地巡礼｜行ったスイーツ4軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが実際に訪れたスイーツ4軒をまとめました。多いのは東京都2軒・京都府1軒・神奈川県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: snowman
 genre: sweets
 group_label: "Snow Man"

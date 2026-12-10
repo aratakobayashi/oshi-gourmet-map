@@ -1,6 +1,6 @@
 ---
-title: "Snow Manのカフェ聖地巡礼｜行ったカフェ16選"
-description: "Snow Manのメンバーが実際に訪れたカフェスポットを16件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Snow Manのカフェ聖地巡礼｜行ったカフェ16軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが実際に訪れたカフェ16軒をまとめました。多いのは東京都6軒・愛知県3軒・埼玉県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: snowman
 genre: cafe
 group_label: "Snow Man"

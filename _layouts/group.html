@@ -19,7 +19,7 @@ layout: default
     <div class="ghero__row">
       <div>
         <h1 class="ghero__title">{{ page.group_label }}<small>が訪れたお店</small></h1>
-        <p class="page-lead">{{ page.group_label }}がYouTube・テレビ番組などで実際に訪れたお店をまとめています。</p>
+        <p class="page-lead">{{ page.group_label }}がYouTube・テレビ番組などで実際に訪れたお店をまとめています。{% assign _pf0 = site.data.page_facts[key].points | first %}{% if _pf0 %}{{ _pf0 }}{% endif %}</p>
       </div>
       <p class="stats"><b>{{ count }}</b><span>軒</span> <b>{{ gm.prefs }}</b><span>都道府県</span>{% if gm.members.size > 0 %} <b>{{ gm.members.size }}</b><span>人</span>{% endif %}</p>
     </div>
@@ -104,6 +104,8 @@ layout: default
           <a class="btn btn--ink btn--block" href="{{ shops_url }}&amp;view=map" data-maplink>{{ count }}軒を地図で見る</a>
         </div>
       </section>
+
+      <div style="--g:{{ gcolor }}">{% include page-facts.html key=key label=page.group_label %}</div>
 
       {%- assign lists = site.list_pages | where: "group", key | sort: "shop_count" | reverse %}
       {%- assign gposts = site.posts | where: "group", key %}

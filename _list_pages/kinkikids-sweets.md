@@ -1,6 +1,6 @@
 ---
-title: "KinKi Kidsのスイーツ聖地巡礼｜行ったスイーツ7選"
-description: "KinKi Kidsのメンバーが実際に訪れたスイーツスポットを7件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "KinKi Kidsのスイーツ聖地巡礼｜行ったスイーツ7軒【2026年12月】"
+description: "【2026年12月時点】KinKi Kidsが実際に訪れたスイーツ7軒をまとめました。多いのは高知県2軒・東京都2軒・静岡県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kinkikids
 genre: sweets
 group_label: "KinKi Kids"

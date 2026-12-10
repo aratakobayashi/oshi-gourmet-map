@@ -1,6 +1,6 @@
 ---
-title: "timeleszのカフェ聖地巡礼｜行ったカフェ9選"
-description: "timeleszのメンバーが実際に訪れたカフェスポットを9件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "timeleszのカフェ聖地巡礼｜行ったカフェ9軒【2026年12月】"
+description: "【2026年12月時点】timeleszが実際に訪れたカフェ9軒をまとめました。多いのは東京都8軒・長野県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: timelesz
 genre: cafe
 group_label: "timelesz"

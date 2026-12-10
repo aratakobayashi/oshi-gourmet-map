@@ -1,6 +1,6 @@
 ---
-title: "HiHi Jetsのカフェ聖地巡礼｜行ったカフェ5選"
-description: "HiHi Jetsのメンバーが実際に訪れたカフェスポットを5件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "HiHi Jetsのカフェ聖地巡礼｜行ったカフェ5軒【2026年12月】"
+description: "【2026年12月時点】HiHi Jetsが実際に訪れたカフェ5軒をまとめました。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: hihijets
 genre: cafe
 group_label: "HiHi Jets"

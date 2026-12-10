@@ -1,6 +1,6 @@
 ---
-title: "SixTONESのラーメン聖地巡礼｜行ったラーメン6選"
-description: "SixTONESのメンバーが実際に訪れたラーメンスポットを6件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "SixTONESのラーメン聖地巡礼｜行ったラーメン6軒【2026年12月】"
+description: "【2026年12月時点】SixTONESが実際に訪れたラーメン6軒をまとめました。多いのは東京都3軒・栃木県1軒・北海道1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: sixtones
 genre: ramen
 group_label: "SixTONES"

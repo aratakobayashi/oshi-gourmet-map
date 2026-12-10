@@ -1,6 +1,6 @@
 ---
-title: "timeleszのスイーツ聖地巡礼｜行ったスイーツ11選"
-description: "timeleszのメンバーが実際に訪れたスイーツスポットを11件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "timeleszのスイーツ聖地巡礼｜行ったスイーツ11軒【2026年12月】"
+description: "【2026年12月時点】timeleszが実際に訪れたスイーツ11軒をまとめました。多いのは東京都7軒・埼玉県2軒・栃木県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: timelesz
 genre: sweets
 group_label: "timelesz"

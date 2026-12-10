@@ -1,6 +1,6 @@
 ---
-title: "BLACKPINKの食事聖地巡礼｜行った食事6選"
-description: "BLACKPINKのメンバーが実際に訪れた食事スポットを6件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "BLACKPINKの食事聖地巡礼｜行った食事6軒【2026年12月】"
+description: "【2026年12月時点】BLACKPINKが実際に訪れた食事6軒をまとめました。多いのは韓国5軒・大阪府1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kpop_blackpink
 genre: shokuji
 group_label: "BLACKPINK"

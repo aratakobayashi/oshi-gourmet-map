@@ -1,6 +1,6 @@
 ---
-title: "King & Princeのラーメン聖地巡礼｜行ったラーメン6選"
-description: "King & Princeのメンバーが実際に訪れたラーメンスポットを6件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "King & Princeのラーメン聖地巡礼｜行ったラーメン4軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが実際に訪れたラーメン4軒をまとめました。多いのは東京都2軒・神奈川県1軒・大阪府1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kingprince
 genre: ramen
 group_label: "King & Prince"

@@ -1,6 +1,6 @@
 ---
-title: "Snow Manのラーメン聖地巡礼｜行ったラーメン7選"
-description: "Snow Manのメンバーが実際に訪れたラーメンスポットを7件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Snow Manのラーメン聖地巡礼｜行ったラーメン7軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが実際に訪れたラーメン7軒をまとめました。多いのは東京都2軒・鳥取県1軒・北海道1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: snowman
 genre: ramen
 group_label: "Snow Man"

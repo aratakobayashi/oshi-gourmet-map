@@ -1,6 +1,6 @@
 ---
-title: "Hey! Say! JUMPの和食聖地巡礼｜行った和食15選"
-description: "Hey! Say! JUMPのメンバーが実際に訪れた和食スポットを15件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Hey! Say! JUMPの和食聖地巡礼｜行った和食18軒【2026年12月】"
+description: "【2026年12月時点】Hey! Say! JUMPが実際に訪れた和食18軒をまとめました。多いのは東京都9軒・千葉県3軒・静岡県2軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: heysayjump
 genre: washoku
 group_label: "Hey! Say! JUMP"

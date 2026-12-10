@@ -1,6 +1,6 @@
 ---
-title: "Snow Manの食事聖地巡礼｜行った食事60選"
-description: "Snow Manのメンバーが実際に訪れた食事スポットを60件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Snow Manの食事聖地巡礼｜行った食事61軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが実際に訪れた食事61軒をまとめました。多いのは東京都31軒・千葉県6軒・神奈川県4軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: snowman
 genre: shokuji
 group_label: "Snow Man"

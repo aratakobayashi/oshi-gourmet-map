@@ -1,6 +1,6 @@
 ---
-title: "timeleszの食事聖地巡礼｜行った食事9選"
-description: "timeleszのメンバーが実際に訪れた食事スポットを9件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "timeleszの食事聖地巡礼｜行った食事9軒【2026年12月】"
+description: "【2026年12月時点】timeleszが実際に訪れた食事9軒をまとめました。多いのは東京都4軒・三重県2軒・静岡県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: timelesz
 genre: shokuji
 group_label: "timelesz"

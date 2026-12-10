@@ -243,6 +243,13 @@ heysayjump:        '#ef4444'  // レッド
 - 遠征と宿泊の動線（2026-10-19）: /ensei/（ensei.html。_data/venue_regions.json の地方ごとに28会場: 近くの聖地の数と3軒・会場ガイド・地図・じゃらん/楽天トラベル）。店舗ページは会場から2.5km以内の店に「🎤ライブ会場の近くのお店」（shop_cards の vv＝[会場キー, 名前, m]。会場ガイド＋会場周辺に泊まる）。会場ガイドの「泊まる」の章に {% include venue-stay.html %}（scripts/venue_stay_insert.py が入れる）。フッターと /guide/ から /ensei/ へ
 - 「近くの店」（会場ガイド・店舗ページ）には、住所が番地まであり座標がほかの店と重なっていない店だけを出す（区役所あたりの座標になっている店を除くため）。場所が怪しい店は shops.json で `location_unverified: true` を付けると除外される
 
+## グループ・一覧ページの数字とFAQ（2026-12-11〜。SEO・AI検索向け）
+- freelance-job.com（件数・平均単価・時点を題名と説明に入れ、一覧の下にデータの解説とFAQを置く作り）を参考にした
+- `python scripts/page_facts.py`（build_pages.sh で refresh_group_titles.py のあと）: 店のデータから _data/page_facts.json（"<group>" と "<group>|<genre>" → 時点・要点・FAQ）を作り、_group_pages・_list_pages の title・description を「…グルメ128軒【2026年12月】｜東京64軒ほか」「【2026年12月時点】…多いのは東京都…」に書き直す
+- `_includes/page-facts.html`: 「数字で見る○○の聖地」とよくある質問（FAQPage の構造化データ）。group.html はお店の一覧のあと・冒頭の文に要点の1つめ、list.html は一覧のあと。h1・パンくず・リンクの文字は題名の【…】より前だけ
+- 書くのは数えられる事実だけ（件数・都道府県と23区・ジャンル・出典の内訳（visit_kind が8割以上ある時だけ）・メンバー（テレビ番組は出演者）・いちばん新しい回（そのグループが主の店だけ））。言い回し: 人・グループ＝が行った、テレビ番組＝に出てきた、ドラマ＝に登場した（_data/group_class.json の t と source_type）
+- 次の候補: グループ×エリア（3軒以上）の一覧ページ・エリアの入口ページ・サイトマップの種類分けと lastmod
+
 ## 特集記事（/articles/）の新しい型（2026-10 全42本）
 - お手本 `_posts/2026-04-01-yonino-gourmet-matome-2025-2026.md`。本文はHTMLで `.pf` に包み、ひと目でわかるカード・数字で見る・年表図／ジャンルと場所の図（`python scripts/post_figures.py <slug> --color '<色>' --title '<…の年表>'`。assets/img/posts/<slug>/）・テーマ別の .pf-works（回・動画タイトル・注文したもの）＋inline-shop-grid・公式動画・エリアで巡る・地図への .pf-cta
 - 事実の土台は店舗データと公式（YouTube oEmbed・TMDB・番組公式）。data/shops.json の description の評判（行列・名店・ミシュランなど）は書き写さない
