@@ -1,0 +1,45 @@
+{
+ "slug": "chotokkyu-fc-arena-tour-2027",
+ "group": "chotokkyu",
+ "series": "FUN CLUB ARENA TOUR 2027",
+ "series_long": "BULLET TRAIN FUN CLUB ARENA TOUR 2027",
+ "title_core": "FCアリーナツアー2027（BULLET TRAIN FUN CLUB ARENA TOUR）",
+ "title_venues": "仙台・神戸・代々木ほか全9会場",
+ "tag_kind": "アリーナツアー",
+ "lives": [
+  "chotokkyu-xebio-arena-sendai-2027-06",
+  "chotokkyu-kobe-world-kinen-hall-2027-07",
+  "chotokkyu-yoyogi-national-gymnasium-2027-08"
+ ],
+ "checked_at": "2026-12-10",
+ "lead": "超特急の『BULLET TRAIN FUN CLUB ARENA TOUR 2027』は、ファンクラブ『夢の青春8きっぷ』の会員を対象にした全国ツアーで、2027年5月4日の東京体育館から8月29日の福岡国際センターまで、全9会場27公演です（超特急公式サイト）。各会場とも土曜（祝日）は1回、日曜（祝日）は2回の公演。このサイトに会場ガイドがあるのは、ゼビオアリーナ仙台（6月12日・13日）・ワールド記念ホール（公式の表記は神戸ワールド記念ホール。7月10日・11日）・国立代々木競技場第一体育館（8月7日・8日）の3会場で、このページではこの3会場の日程と時刻、チケットの受付、近い宿と近くの聖地をまとめます。ほかの6会場は、東京体育館（5月4日・5日）・ポートメッセなごや 第1展示館（5月15日・16日）・広島サンプラザホール（5月29日・30日）・YKK AP ARENA（富山市総合体育館。6月26日・27日）・アスティとくしま（7月17日・18日）・福岡国際センター（8月28日・29日）で、時刻はどの会場も同じです",
+ "nagoya_note": "日程と開場・開演の時刻は超特急公式サイトの公演ページとツアー開催決定のお知らせより。全9会場とも、1日目は開場17:00／開演18:00、2日目は1回目 開場12:30／開演13:30・2回目 開場16:30／開演17:30です。入場は全員顔認証で、同行者も含めて全員が顔写真付きの本人確認書類（原本）を持っていきます。",
+ "times_src": "https://bullettrain.jp/news/detail/110286",
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "first_live": "chotokkyu-first-live",
+ "sources": [
+  [
+   "超特急公式（LIVE&EVENT 公演一覧）",
+   "https://bullettrain.jp/live_information/list/?range=future&sort=asc"
+  ],
+  [
+   "超特急公式（ツアー開催決定・FC先行のお知らせ）",
+   "https://bullettrain.jp/news/detail/110286"
+  ],
+  [
+   "超特急公式（チケットの販売に伴うお願いと注意事項）",
+   "https://bullettrain.jp/news/detail/110285"
+  ],
+  [
+   "超特急公式（本人確認書類に関するご案内）",
+   "https://bullettrain.jp/news/detail/110282"
+  ],
+  [
+   "モデルプレス（東京ドーム公演のライブレポート・ツアー発表）",
+   "https://mdpr.jp/music/detail/4883603"
+  ]
+ ],
+ "total": "9会場・27公演"
+}

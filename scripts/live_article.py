@@ -41,7 +41,7 @@ AKA = {'equal_love': 'イコラブ', 'numberi': 'ナンバーアイ', 'befirst':
        'sixtones': 'ストーンズ', 'travisjapan': 'トラジャ', 'hihijets': 'ハイハイ',
        'kanjani': 'エイト', 'momoclo': 'ももクロ', 'ebichu': 'エビ中',
        'tokisen': '超とき宣', 'fruitszipper': 'ふるっぱー', 'bokuao': 'ぼくあお',
-       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー'}
+       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー', 'kpop_nctwish': 'エヌシーティーウィッシュ', 'kpop_ateez': 'エイティーズ', 'kpop_zb1': 'ゼベワン', 'kpop_boynextdoor': 'ボネクド', 'candytune': 'きゃんちゅー', 'cutiestreet': 'きゅーすと', 'ilife': 'アイライフ', 'kpop_taeyeon': 'テヨン'}
 
 
 def J(p):
@@ -195,6 +195,7 @@ def build(slug, ctx):
     # 公式ページが読めず報道で確かめた公演は、リンクの文言を「発表を伝える記事」に
     news = any(x in spec['official_url'] for x in NEWS)
     olink = '発表を伝える記事' if news else '公式の公演情報'
+    ofc = '発表' if news else '公式発表'
     hk, hj = vnear[key]['hk'], vnear[key]['hj']
     has_guide = os.path.exists(os.path.join(ROOT, '_guides', f'{key}.html'))
     first_live = g.replace('_', '-') + '-first-live'   # グループの「はじめてのライブ」（_guides。あればリンク）
@@ -249,8 +250,8 @@ def build(slug, ctx):
     shrine = (f'会場から{r:.0f}km以内に{gl}のメンバーが行ったお店が{len(rows)}軒' if rows else
               (f'{vpref}にある{gl}の聖地{len(pref_rows)}軒' if pref_rows else '会場の近くのほかの推しの聖地'))
     desc = (f'{tname}の{vname}公演（{dl}）に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、'
-            f'会場の近くに泊まる宿の探し方、{shrine}をまとめました。日程は{ckl}時点の公式発表です。')
-    summary = [f'{tname}の{vname}公演は{dl}（{ckl}時点の公式発表）']
+            f'会場の近くに泊まる宿の探し方、{shrine}をまとめました。日程は{ckl}時点の{ofc}です。')
+    summary = [f'{tname}の{vname}公演は{dl}（{ckl}時点の{ofc}）']
     if st0:
         summary.append(f'最寄り駅は{st0["name"]}（{st0["exit"]}）' + (f'。{st[1]["name"]}からは{st[1]["exit"]}' if len(st) > 1 else ''))
     if rules:
@@ -259,7 +260,7 @@ def build(slug, ctx):
 
     faq = [{'q': f'{gl}の{vname}公演はいつですか？',
             'a': f'{dl}です（{tour}）。' + ''.join(f'{int(d[5:7])}月{int(d[8:10])}日は{times[d]}。' for d in dates if times.get(d)) +
-                 f'{ckl}時点の公式発表で、変わることがあります。最新は{gl}の公式サイトで確かめてください。'}]
+                 f'{ckl}時点の{ofc}で、変わることがあります。最新は{gl}の公式サイトで確かめてください。'}]
     if st0:
         faq.append({'q': f'{vname}の最寄り駅はどこですか？',
                     'a': f'{st0["name"]}です（{st0["exit"]}）。' + ''.join(f'{x["name"]}からは{x["exit"]}。' for x in st[1:3])})
@@ -276,7 +277,7 @@ def build(slug, ctx):
         tk = [t for t in spec['tickets'] if t.get('start')]
         faq.append({'q': f'{gl}の{vname}公演のチケットの受付は？',
                     'a': '、'.join(f'{t["name"]}（{int(t["start"][5:7])}月{int(t["start"][8:10])}日〜' + (f'{int(t["end"][5:7])}月{int(t["end"][8:10])}日）' if t.get('end') else (f'。{t["note"]}）' if t.get('note') else '）')) for t in tk)
-                         + f'があります（{ckl}時点の公式発表）。' + ''.join(f'{t["name"]}は{t["note"]}。' for t in spec['tickets'] if not t.get('start') and t.get('note'))
+                         + f'があります（{ckl}時点の{ofc}）。' + ''.join(f'{t["name"]}は{t["note"]}。' for t in spec['tickets'] if not t.get('start') and t.get('note'))
                          + 'くわしい条件と値段は公式のお知らせで確かめてください。'})
     faq.append({'q': '会場の近くに泊まる宿はどう探せばいいですか？',
                 'a': (f'この記事の「会場から近い宿」に、{vname}から近い順に宿を載せています（楽天トラベル）。「{vname}周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。' if has_hotels else f'この記事の「{vname}周辺に泊まる」から、じゃらん・楽天トラベルで会場の近くの宿を検索できます。') + f'終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。'})
@@ -339,14 +340,14 @@ def build(slug, ctx):
         f'  <li><b>{dlabel([d])}</b>{"<span>" + T.esc(times[d]) + "</span>" if times.get(d) else ""}</li>\n' for d in dates) + '</ul>')
     b.append(f'<p>会場：<strong>{T.esc(vname)}</strong>（{T.esc(vpref)}）。公演名：{T.esc(tour)}。</p>')
     if not any(times.get(d) for d in dates):
-        b.append(f'<p class="note">開場・開演の時刻は、{ckl}時点ではまだ発表されていません。</p>')
+        b.append(f'<p class="note">開場・開演の時刻は、{ckl}時点で確かめた発表には載っていません。{gl}の公式の案内で確かめてください。</p>' if news else f'<p class="note">開場・開演の時刻は、{ckl}時点ではまだ発表されていません。</p>')
     if spec.get('public_note'):
         b.append(f'<p class="note">{T.esc(spec["public_note"])}</p>')
     b.append(f'<p class="note">日程・時刻は{ckl}時点の<a href="{T.esc(spec["official_url"])}" target="_blank" rel="noopener">{"発表" if news else "公式発表"}</a>です。変わることがあるので、行く前に公式サイトで確かめてください。' + ('チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。' if spec.get('tickets') else 'チケットの申し込みや値段はこの記事では扱いません。') + '</p>')
 
     if spec.get('tickets'):
         b.append('<h2 id="tickets">チケットの受付</h2>')
-        b.append(f'<p>{T.esc(vname)}公演のチケットの受付です（{ckl}時点の公式発表）。</p>')
+        b.append(f'<p>{T.esc(vname)}公演のチケットの受付です（{ckl}時点の{ofc}）。</p>')
         b.append(tickets_html(spec['tickets'], spec.get('tickets_note', '')))
     b.append('<h2 id="access">会場への行き方</h2>')
     if st:

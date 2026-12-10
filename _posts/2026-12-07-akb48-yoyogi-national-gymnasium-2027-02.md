@@ -2,7 +2,7 @@
 layout: post
 title: AKB48 国立代々木競技場第一体育館公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-07'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-10'
 checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
 description: 『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY』の国立代々木競技場第一体育館公演（2027年2月20日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にAKB48のメンバーが行ったお店が8軒をまとめました。日程は2026年12月8日時点の公式発表です。
@@ -104,6 +104,8 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
 </div>
 
 {% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}
+
+<p class="first-live">はじめてAKB48のライブに行くなら：<a href="/guide/akb48-first-live/">AKB48のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -227,6 +229,7 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
 
 <ul>
   <li><a href="/guide/yoyogi-national-gymnasium/">国立代々木競技場第一体育館 ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/akb48-first-live/">AKB48のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.akb48.u }}">AKB48のお店一覧</a>（グループのページ）</li>
 </ul>
 

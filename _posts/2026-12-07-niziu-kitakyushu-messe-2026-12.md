@@ -1,8 +1,8 @@
 ---
 layout: post
-title: NiziU 北九州メッセ公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
+title: NiziU（ニジュー） 北九州メッセ公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-07'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-10'
 checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
 description: 『NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”』の北九州メッセ公演（2026年12月19日（土）・20日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月8日時点の公式発表です。
@@ -16,6 +16,7 @@ live_dates:
 live_end: '2026-12-20'
 tags:
 - NiziU
+- ニジュー
 - NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”
 - 北九州メッセ
 - ライブ
@@ -73,7 +74,7 @@ thumbnail: /assets/img/posts/niziu-kitakyushu-messe-2026-12/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
-<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'niziu-live-with-u-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">NiziU 冬ツアー2026-2027「Who? U! NiziU Fes.」まとめ</a></p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'niziu-live-with-u-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">ニジュー 冬ツアー2026-2027「Who? U! NiziU Fes.」まとめ</a></p>
 {% include live-list.html group="niziu" title="NiziUのこれからの公演" %}
 </section>{% endif %}
 
@@ -93,9 +94,9 @@ thumbnail: /assets/img/posts/niziu-kitakyushu-messe-2026-12/thumb.webp
 
 {% include venue-hotels.html key="kitakyushu-messe" limit=3 top=true %}{% include hotels-link.html key="kitakyushu-messe" %}
 
-<p class="first-live">はじめてNiziUのライブに行くなら：<a href="/guide/niziu-first-live/">NiziUのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+<p class="first-live">はじめてNiziUのライブに行くなら：<a href="/guide/niziu-first-live/">ニジューのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
-<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'niziu-live-with-u-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">NiziU 冬ツアー2026-2027「Who? U! NiziU Fes.」まとめ</a></p>
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'niziu-live-with-u-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">ニジュー 冬ツアー2026-2027「Who? U! NiziU Fes.」まとめ</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -179,8 +180,8 @@ thumbnail: /assets/img/posts/niziu-kitakyushu-messe-2026-12/thumb.webp
 
 <ul>
   <li><a href="/guide/kitakyushu-messe/">北九州メッセ ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
-  <li><a href="/guide/niziu-first-live/">NiziUのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
-  <li><a href="{% for p in site.posts %}{% if p.slug == 'niziu-live-with-u-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">NiziU 冬ツアー2026-2027「Who? U! NiziU Fes.」まとめ</a>（全会場の日程・時刻・セトリ）</li>
+  <li><a href="/guide/niziu-first-live/">ニジューのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'niziu-live-with-u-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">ニジュー 冬ツアー2026-2027「Who? U! NiziU Fes.」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.niziu.u }}">NiziUのお店一覧</a>（グループのページ）</li>
 </ul>
 

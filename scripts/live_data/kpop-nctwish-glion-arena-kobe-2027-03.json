@@ -1,0 +1,79 @@
+{
+ "slug": "kpop-nctwish-glion-arena-kobe-2027-03",
+ "group": "kpop_nctwish",
+ "tour": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
+ "official_url": "https://nct-jp.net/news/detail.php?id=1137722",
+ "checked_at": "2026-12-10",
+ "sources": [
+  {
+   "label": "NCT公式サイト（NCT WISH アリーナツアー オフィシャル先行のお知らせ：日程・開場開演）",
+   "url": "https://nct-jp.net/news/detail.php?id=1137722"
+  },
+  {
+   "label": "NCT公式サイト（アリーナツアー開催決定・NCTzen WISH-JAPANチケット最速先行）",
+   "url": "https://nct-jp.net/news/detail.php?id=1137082"
+  },
+  {
+   "label": "NCT公式サイト（NCTzen WISH-JAPANチケット2次先行）",
+   "url": "https://nct-jp.net/news/detail.php?id=1137591"
+  },
+  {
+   "label": "NCT公式サイト（ドコモ限定チケット販売のお知らせ）",
+   "url": "https://nct-jp.net/news/detail.php?id=1137728"
+  },
+  {
+   "label": "BARKS（2026-10-12 日本全国アリーナツアーの日程）",
+   "url": "https://barks.jp/news/1093846"
+  }
+ ],
+ "venue_key": "glion-arena-kobe",
+ "venue_official": "GLION ARENA KOBE",
+ "pref": "兵庫県",
+ "dates": [
+  "2027-03-05",
+  "2027-03-06",
+  "2027-03-07"
+ ],
+ "note": "日程・時刻・チケットはNCT公式サイト（nct-jp.net。robots.txt は Crawl-delay 30 だけ）のお知らせで確認（2026-12-10）",
+ "times": {
+  "2027-03-05": "開場17:30／開演18:30",
+  "2027-03-06": "開場16:00／開演17:00",
+  "2027-03-07": "開場15:00／開演16:00"
+ },
+ "tickets": [
+  {
+   "name": "NCTzen WISH-JAPAN チケット最速先行",
+   "start": "2026-11-04T15:00",
+   "end": "2026-11-16T23:59",
+   "who": "ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）",
+   "what": "当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象",
+   "url": "https://nct-jp.net/news/detail.php?id=1137082"
+  },
+  {
+   "name": "NCTzen WISH-JAPAN チケット2次先行",
+   "start": "2026-12-02T15:00",
+   "end": "2026-12-09T23:59",
+   "who": "「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める。同行者は会員でなくてよい）",
+   "what": "当落発表・入金は12月18日12:00から（入金は12月21日23:59まで）",
+   "url": "https://nct-jp.net/news/detail.php?id=1137591"
+  },
+  {
+   "name": "オフィシャル先行",
+   "start": "2026-12-10T15:00",
+   "end": "2026-12-14T23:59",
+   "who": "公式のお知らせにある mu-mo の受付ページから申し込み",
+   "what": "抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし",
+   "url": "https://nct-jp.net/news/detail.php?id=1137722"
+  },
+  {
+   "name": "ドコモ限定チケット販売",
+   "start": "2026-12-10T15:00",
+   "end": "2026-12-14T23:59",
+   "who": "NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者",
+   "what": "抽選",
+   "url": "https://nct-jp.net/news/detail.php?id=1137728"
+  }
+ ],
+ "tickets_note": "3歳以上はチケットが必要で、3歳未満は入れません。1公演4枚まで。チケットはスマートフォンのアプリ「AnyPASS」で受け取り、同行者にはAnyPASSで分配します（同行者もAnyPASSの登録が必要）。ステージサイド席は、メインステージのパフォーマンスや映像が見えない可能性が高い席です。",
+ "public_note": "NCT WISHにとって初めての日本全国アリーナツアーです（公式発表）。公式の注意事項では、席を離れたり前に駆け寄ったり、身を乗り出したりするのは禁止です。メンバーへのプレゼント・祝い花・手紙は受け付けていません。"
+}

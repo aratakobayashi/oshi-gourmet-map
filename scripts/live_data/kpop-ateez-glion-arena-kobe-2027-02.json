@@ -1,0 +1,27 @@
+{
+ "slug": "kpop-ateez-glion-arena-kobe-2027-02",
+ "group": "kpop_ateez",
+ "tour": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN",
+ "official_url": "https://www.thefirsttimes.jp/news/0000929278/",
+ "checked_at": "2026-12-10",
+ "sources": [
+  {
+   "label": "THE FIRST TIMES（2026-12-01 日本公演の会場とチケット情報）",
+   "url": "https://www.thefirsttimes.jp/news/0000929278/"
+  },
+  {
+   "label": "THE FIRST TIMES（2026-10-10 ワールドツアー日本公演の発表：東京・神戸の日程）",
+   "url": "https://www.thefirsttimes.jp/news/0000897412/"
+  }
+ ],
+ "venue_key": "glion-arena-kobe",
+ "venue_official": "GLION ARENA KOBE",
+ "pref": "兵庫県",
+ "dates": [
+  "2027-02-13",
+  "2027-02-14"
+ ],
+ "note": "ateez-official.jp は 403 のため読まず。神戸＝2/13・14（THE FIRST TIMES 10/10）、神戸の会場＝GLION ARENA KOBE（THE FIRST TIMES 12/1）。totteikobe.jp のイベント一覧はJSで描くため取れず、時刻は未確認（2026-12-10）",
+ "times": {},
+ "public_note": "日本公演のチケットはファンクラブ先行とWOWOW先行だけの販売で、ファンクラブ年間・月額会員先行＜2次＞の受付は2026年12月4日12:00からと報じられています（THE FIRST TIMES）。受付の期間と条件はATEEZ公式サイトで確かめてください。"
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "kpop-nctwish-into-the-wish-japan-2027",
+ "group": "kpop_nctwish",
+ "series": "Face Our WISH",
+ "series_long": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
+ "title_core": "アリーナツアー2027「Face Our WISH」",
+ "lives": [
+  "kpop-nctwish-yoyogi-national-gymnasium-2027-02",
+  "kpop-nctwish-glion-arena-kobe-2027-03",
+  "kpop-nctwish-kitakyushu-messe-2027-03"
+ ],
+ "lead": "NCT WISH（エヌシーティーウィッシュ）の『NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN』は、グループ初の日本全国アリーナツアーです。2027年2月26日の国立代々木競技場第一体育館から、GLION ARENA KOBE・北九州メッセ・3月22日のポートメッセなごや 第1展示館まで、東京・兵庫・福岡・愛知の4都市10公演（NCT公式サイト）。このページでは、会場ガイドのある東京・神戸・北九州の8公演について、日程と開場・開演の時刻、チケットの受付、会場ごとの近い宿をまとめます",
+ "nagoya_note": "日程と時刻はNCT公式サイトのお知らせより。ポートメッセなごや 第1展示館（2027年3月21日・22日）は、会場ガイドがないためこのページには載せていません。日程と時刻は公式サイトで確かめてください。",
+ "times_src": "https://nct-jp.net/news/detail.php?id=1137722",
+ "sources": [
+  [
+   "NCT公式サイト（NCT WISH アリーナツアー オフィシャル先行のお知らせ：日程・開場開演）",
+   "https://nct-jp.net/news/detail.php?id=1137722"
+  ],
+  [
+   "NCT公式サイト（アリーナツアー開催決定・NCTzen WISH-JAPANチケット最速先行）",
+   "https://nct-jp.net/news/detail.php?id=1137082"
+  ],
+  [
+   "NCT公式サイト（NCTzen WISH-JAPANチケット2次先行）",
+   "https://nct-jp.net/news/detail.php?id=1137591"
+  ],
+  [
+   "NCT公式サイト（ドコモ限定チケット販売のお知らせ）",
+   "https://nct-jp.net/news/detail.php?id=1137728"
+  ],
+  [
+   "BARKS（2026-10-12 日本全国アリーナツアーの日程）",
+   "https://barks.jp/news/1093846"
+  ],
+  [
+   "国立代々木競技場 イベント情報（2027年2月）",
+   "https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html"
+  ]
+ ],
+ "checked_at": "2026-12-10",
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "ツアーは2027年2月26日からです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "tag_kind": "アリーナツアー",
+ "title_venues": "代々木・神戸・北九州"
+}

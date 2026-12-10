@@ -1479,5 +1479,110 @@
   ],
   "logo_text": "エビ中",
   "logo_sub": "FIRST LIVE"
+ },
+ "chotokkyu-first-live": {
+  "color": "#1d4ed8",
+  "group": "chotokkyu",
+  "bg": [
+   "#05102a",
+   "#0b1f4d",
+   "#030816"
+  ],
+  "lights": [
+   "#1d4ed8",
+   "#ffffff",
+   "#93c5fd",
+   "#facc15"
+  ],
+  "label": "はじめてのライブ",
+  "title": "超特急",
+  "sub": "超特急のライブに\nはじめて行く人へ",
+  "chips": [
+   "FCアリーナツアー2027",
+   "顔認証・本人確認",
+   "8号車のコール",
+   "東京ドームのセトリ"
+  ],
+  "logo_text": "超特急",
+  "logo_sub": "FIRST LIVE"
+ },
+ "chotokkyu-fc-arena-tour-2027": {
+  "color": "#1d4ed8",
+  "group": "chotokkyu",
+  "bg": [
+   "#05102a",
+   "#0b1f4d",
+   "#030816"
+  ],
+  "lights": [
+   "#1d4ed8",
+   "#ffffff",
+   "#93c5fd",
+   "#facc15"
+  ],
+  "label": "ツアーまとめ",
+  "title": "超特急",
+  "sub": "FUN CLUB\nARENA TOUR 2027",
+  "chips": [
+   "5.4〜8.29",
+   "全9会場27公演",
+   "FC会員向け",
+   "近くの宿"
+  ],
+  "logo_text": "超特急",
+  "logo_sub": "FC TOUR",
+  "out": "assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb"
+ },
+ "kpop-nctwish-into-the-wish-japan-2027": {
+  "color": "#22c55e",
+  "group": "kpop_nctwish",
+  "bg": [
+   "#04190d",
+   "#0b3a1f",
+   "#020a05"
+  ],
+  "lights": [
+   "#22c55e",
+   "#ffffff",
+   "#86efac",
+   "#a7f3d0"
+  ],
+  "label": "ツアーまとめ",
+  "title": "NCT WISH",
+  "sub": "Face Our WISH\nIN JAPAN",
+  "chips": [
+   "代々木 2.26〜",
+   "初の全国アリーナ",
+   "近くの宿"
+  ],
+  "logo_text": "NCT WISH",
+  "logo_sub": "ARENA",
+  "out": "assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb"
+ },
+ "kpop-ateez-zero-to-all-japan-2027": {
+  "color": "#f97316",
+  "group": "kpop_ateez",
+  "bg": [
+   "#1f0d02",
+   "#43200a",
+   "#0d0501"
+  ],
+  "lights": [
+   "#f97316",
+   "#ffffff",
+   "#fdba74",
+   "#fcd34d"
+  ],
+  "label": "ツアーまとめ",
+  "title": "ATEEZ",
+  "sub": "ZERO TO ALL\nIN JAPAN",
+  "chips": [
+   "代々木 2.2〜",
+   "東京・神戸 4公演",
+   "近くの宿"
+  ],
+  "logo_text": "ATEEZ",
+  "logo_sub": "WORLD TOUR",
+  "out": "assets/img/posts/kpop-ateez-zero-to-all-japan-2027/thumb"
  }
 }

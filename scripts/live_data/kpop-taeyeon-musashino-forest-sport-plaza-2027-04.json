@@ -1,0 +1,54 @@
+{
+ "slug": "kpop-taeyeon-musashino-forest-sport-plaza-2027-04",
+ "group": "kpop_taeyeon",
+ "tour": "TAEYEON CONCERT – F.L.Y. in Tokyo",
+ "official_url": "https://barks.jp/news/1105210/",
+ "checked_at": "2026-12-10",
+ "sources": [
+  {
+   "label": "BARKS（日本公演＜TAEYEON CONCERT – F.L.Y. in Tokyo＞開催決定：日程・開場・開演・チケット先行 2026-11-18）",
+   "url": "https://barks.jp/news/1105210/"
+  }
+ ],
+ "venue_key": "musashino-forest-sport-plaza",
+ "venue_official": "京王アリーナTOKYO",
+ "pref": "東京都",
+ "dates": [
+  "2027-04-17",
+  "2027-04-18"
+ ],
+ "times": {
+  "2027-04-17": "開場17:00／開演18:00",
+  "2027-04-18": "開場15:00／開演16:00"
+ },
+ "note": "TAEYEON日本公式サイト（taeyeon.girls-generation.jp）のニュースには未掲載（2026-12-10確認）。BARKSで確認",
+ "tickets": [
+  {
+   "name": "少女時代 日本オフィシャルSNSチケット先行（抽選）",
+   "start": "2026-11-18T14:00",
+   "end": "2026-12-06T23:59",
+   "who": "少女時代の日本公式Xアカウントをフォロー、または少女時代のLINE日本公式アカウントを友だち追加している人（同行者は会員でなくてよい）",
+   "what": "全席指定。1人1公演1申し込み2枚まで",
+   "url": "https://barks.jp/news/1105210/"
+  },
+  {
+   "name": "「SMTOWN OFFICIAL JAPAN」チケット先行（抽選）",
+   "start": "2026-11-18T14:00",
+   "end": "2026-12-06T23:59",
+   "who": "SMTOWN OFFICIAL JAPAN にログインできる人（同行者は会員でなくてよい）",
+   "what": "全席指定。1人1公演1申し込み2枚まで",
+   "url": "https://barks.jp/news/1105210/"
+  },
+  {
+   "name": "プレミアムシート（アップグレード）抽選受付",
+   "start": "",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://barks.jp/news/1105210/",
+   "note": "上の2つの先行で全席指定に当選・入金した人が対象。特典と日程は後日発表（2026年11月18日時点）"
+  }
+ ],
+ "tickets_note": "3歳未満は入れず、3歳からチケットが必要です。2枚で当選したときは、2枚とも同じようにアップグレードの抽選の対象になります。",
+ "public_note": "2027年1月15日のソウル公演から始まるアジアツアー「TAEYEON CONCERT – F.L.Y.」の日本公演です。開場・開演の時刻は変わることがあります。"
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "candytune-saitama-super-arena-2027-06",
+ "group": "candytune",
+ "tour": "CANDY TUNE 4th ANNIVERSARY LIVE 2027",
+ "official_url": "https://candytune.asobisystem.com/news/detail/98744",
+ "checked_at": "2026-12-10",
+ "sources": [
+  {
+   "label": "CANDY TUNE公式（開催決定・年会費コース会員限定先行：日程・開場・開演・注意事項）",
+   "url": "https://candytune.asobisystem.com/news/detail/98744"
+  },
+  {
+   "label": "Real Sound（デビュー4周年公演をGMOアリーナさいたまで開催 2026-12-10）",
+   "url": "https://realsound.jp/2026/12/post-2609298.html"
+  },
+  {
+   "label": "GMOアリーナさいたま イベントスケジュール（2027年6月）",
+   "url": "https://www.saitama-arena.co.jp/schedule/2027/06/"
+  }
+ ],
+ "venue_key": "saitama-super-arena",
+ "venue_official": "GMOアリーナさいたま",
+ "pref": "埼玉県",
+ "dates": [
+  "2027-06-26",
+  "2027-06-27"
+ ],
+ "times": {
+  "2027-06-26": "開場15:00／開演17:00",
+  "2027-06-27": "開場14:00／開演16:00"
+ },
+ "note": "Real Sound は『CANDY TUNE 4th ANNIVERSARY SPECIAL LIVE』と表記。題名は公式のお知らせと会場の予定表の表記にした",
+ "tickets": [
+  {
+   "name": "CANDY TUNE OFFICIAL FANCLUB 年会費コース会員先行（抽選）",
+   "start": "2026-12-09T20:00",
+   "end": "2026-12-21T23:59",
+   "who": "CANDY TUNE OFFICIAL FANCLUB の年会費コースの会員（同行者も年会費コースの会員であること）",
+   "what": "指定席。1人1回、1申し込み2枚まで。公演の日まで会員であること",
+   "url": "https://candytune.asobisystem.com/news/detail/98744"
+  },
+  {
+   "name": "年会費コース・月会費コース会員の先行",
+   "start": "",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://candytune.asobisystem.com/news/detail/98744",
+   "note": "年会費コースの先行のあとに行う予定と公式に案内（日程は未発表。2026年12月10日時点）"
+  },
+  {
+   "name": "座席のアップグレード",
+   "start": "",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://candytune.asobisystem.com/news/detail/98744",
+   "note": "ファンクラブ先行で指定席を買った人が対象。時期は後日案内（2026年12月10日時点）"
+  }
+ ],
+ "tickets_note": "電子チケットです。入場のときに本人確認があり、同行者も有効期限内の本人確認書類（運転免許証・パスポート・マイナンバーカード・顔写真付き学生証など。原本だけ）を持っていきます。6歳からチケットが必要です（5歳以下でも席が要るときは必要）。この公演では特典会はありません。",
+ "public_note": "公演中の一部では、座って見るように公式に案内されています。開場・開演の時刻は変わることがあります。"
+}
