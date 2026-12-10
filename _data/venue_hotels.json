@@ -18076,5 +18076,798 @@
   "r": 3.0,
   "at": "2026-12-08",
   "n": 30
+ },
+ "hiroshima-sunplaza-hall": {
+  "hotels": [
+   {
+    "n": "ホテル広島サンプラザ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18191",
+    "m": 20,
+    "st": "新井口",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/18191.jpg"
+   },
+   {
+    "n": "サムシングホールドルフィン",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D84581",
+    "m": 300,
+    "st": "井口（広島）",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/84581.jpg"
+   },
+   {
+    "n": "地球旅館　広島ゲストハウス",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165847",
+    "m": 1600,
+    "st": "草津（広島）",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/165847.jpg"
+   },
+   {
+    "n": "無料駐車場１台分付き、ゲスト１５名宿泊可能、４寝室ベッド８台、１バスルーム／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189934",
+    "m": 2250,
+    "st": "五日市",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/189934.jpg"
+   },
+   {
+    "n": "Ｖｉｌｌａ　ｇａｒｄｅｎ　Ｄａｉｄａｉ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181117",
+    "m": 2320,
+    "st": "広島",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/181117.jpg"
+   },
+   {
+    "n": "ＲＥＶＩＳＩＯＮ海老山邸　無人チェックインシステム導入／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189401",
+    "m": 2920,
+    "st": "佐伯区役所前",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/189401.jpg"
+   }
+  ],
+  "all": [
+   {
+    "n": "ホテル広島サンプラザ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18191",
+    "m": 20,
+    "st": "新井口",
+    "ac": "ＪＲ山陽本線「新井口駅」下車徒歩８分／山陽自動車道・五日市ＩＣより２０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/18191.jpg"
+   },
+   {
+    "n": "サムシングホールドルフィン",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D84581",
+    "m": 300,
+    "st": "井口（広島）",
+    "ac": "ＪＲ山陽本線『新井口駅』下車徒歩約５分／山陽自動車道『五日市ＩＣ』より約１５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/84581.jpg"
+   },
+   {
+    "n": "地球旅館　広島ゲストハウス",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165847",
+    "m": 1600,
+    "st": "草津（広島）",
+    "ac": "草津駅より徒歩にて約２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/165847.jpg"
+   },
+   {
+    "n": "無料駐車場１台分付き、ゲスト１５名宿泊可能、４寝室ベッド８台、１バスルーム／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189934",
+    "m": 2250,
+    "st": "五日市",
+    "ac": "広電五日市駅から徒歩で約３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/189934.jpg"
+   },
+   {
+    "n": "Ｖｉｌｌａ　ｇａｒｄｅｎ　Ｄａｉｄａｉ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181117",
+    "m": 2320,
+    "st": "広島",
+    "ac": "広島駅より路面電車にて約４０分 古江電停下車 徒歩約３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/181117.jpg"
+   },
+   {
+    "n": "ＲＥＶＩＳＩＯＮ海老山邸　無人チェックインシステム導入／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189401",
+    "m": 2920,
+    "st": "佐伯区役所前",
+    "ac": "佐伯区役所前駅から徒歩で約２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/189401.jpg"
+   },
+   {
+    "n": "おうちホテル五日市",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182285",
+    "m": 2980,
+    "st": "五日市",
+    "ac": "ＪＲ五日市駅より徒歩約８分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/182285.jpg"
+   }
+  ],
+  "r": 3.0,
+  "at": "2026-12-10",
+  "hubs": [
+   {
+    "name": "広島",
+    "access": "JR山陽本線でJR新井口駅まで約12分。新井口駅から会場まで徒歩5〜10分",
+    "hotels": [
+     {
+      "n": "ホテルグランヴィア広島サウスゲート",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D192812",
+      "m": 20,
+      "st": "広島",
+      "ac": "JR広島駅（南口）直上。エレベーターで駅ビル7階ロビーへお越しくださいませ。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/192812.jpg"
+     },
+     {
+      "n": "ホテルグランヴィア広島",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1366",
+      "m": 180,
+      "st": "広島",
+      "ac": "ＪＲ山陽新幹線広島駅（北口）直結。広島空港エアポートリムジンバス乗り場もすぐ近く。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/1366.jpg"
+     },
+     {
+      "n": "ホテル川島　広島駅直結（広島駅南口）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5929",
+      "m": 220,
+      "st": "広島",
+      "ac": "★広島駅南口地下広場「直結」専用エレベーターにてホテルにダイレクトイン！＜雨の日でも駅～傘不要＞宿ニュースを見てください",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/5929.jpg"
+     },
+     {
+      "n": "広島のお宿",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168602",
+      "m": 220,
+      "st": "広島",
+      "ac": "広島駅より徒歩にて約３分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/168602.jpg"
+     },
+     {
+      "n": "シェラトングランドホテル広島",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D111269",
+      "m": 230,
+      "st": "広島",
+      "ac": "広島駅新幹線口より徒歩1分　広島空港リムジンバス乗り場から徒歩1分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/111269.jpg"
+     },
+     {
+      "n": "ランドーレジデンス広島スイーツ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D173232",
+      "m": 240,
+      "st": "広島",
+      "ac": "広島駅南口徒歩5分！シティホーム左横が入り口の隠れ家的アパートメントホテル　最寄りのコンビニは信号渡ってすぐ",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/173232.jpg"
+     },
+     {
+      "n": "ヴィアインプライム広島新幹線口＜紅葉の湯＞（ＪＲ西日本グループ）",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178452",
+      "m": 260,
+      "st": "広島",
+      "ac": "ＪＲ広島駅北口(新幹線口)より西へ徒歩約３分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/178452.jpg"
+     },
+     {
+      "n": "ゲストハウス　ａｋｉｃａｆｅ　ｉｎｎ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D137816",
+      "m": 270,
+      "st": "広島",
+      "ac": "ＪＲ山陽本線『広島駅』徒歩３分  　   広島電鉄『猿猴橋町電停』徒歩10秒",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/137816.jpg"
+     },
+     {
+      "n": "グリーンリッチホテル広島新幹線口　人工温泉・二股湯の華",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D50772",
+      "m": 280,
+      "st": "広島",
+      "ac": "ＪＲ広島駅新幹線口（北口）より徒歩２分■広島空港よりリムジンバスで広島駅新幹線口下車より徒歩２分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/50772.jpg"
+     },
+     {
+      "n": "ホテルニュー三笠",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166025",
+      "m": 280,
+      "st": "広島",
+      "ac": "広島駅北口（新幹線口）から新幹線の高架に沿って東へ100m  駅直結のシェラトンホテルさんの３軒隣",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/166025.jpg"
+     },
+     {
+      "n": "アパホテル〈広島駅前新幹線口〉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191892",
+      "m": 290,
+      "st": "広島",
+      "ac": "山陽新幹線・JR各線「広島駅」新幹線口（北口）徒歩4分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/191892.jpg"
+     },
+     {
+      "n": "相鉄フレッサイン広島駅前",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182635",
+      "m": 300,
+      "st": "広島",
+      "ac": "ＪＲ「広島駅南口」から徒歩3分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/182635.jpg"
+     }
+    ]
+   }
+  ],
+  "n": 19
+ },
+ "ykk-ap-arena": {
+  "hotels": [
+   {
+    "n": "快適ウェルネスホテル　とやま自遊館",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4940",
+    "m": 120,
+    "st": "富山",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/4940.jpg"
+   },
+   {
+    "n": "いるかホステル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168348",
+    "m": 210,
+    "st": "富山",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/168348.jpg"
+   },
+   {
+    "n": "オークスカナルパークホテル富山",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14772",
+    "m": 330,
+    "st": "富山",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/14772.jpg"
+   },
+   {
+    "n": "ホテルヴィスキオ富山",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183181",
+    "m": 620,
+    "st": "富山",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/183181.jpg"
+   },
+   {
+    "n": "勝江旅館",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108754",
+    "m": 660,
+    "st": "富山",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/108754.jpg"
+   },
+   {
+    "n": "コンセプトホテル和休",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1504",
+    "m": 660,
+    "st": "富山",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/1504.jpg"
+   }
+  ],
+  "all": [
+   {
+    "n": "快適ウェルネスホテル　とやま自遊館",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4940",
+    "m": 120,
+    "st": "富山",
+    "ac": "富山駅北口より徒歩８分、富山空港から車で約３０分、富山Ｉ．Ｃから車で約２０分、国道８号線　中島Ｉ．Ｃから車で約７分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/4940.jpg"
+   },
+   {
+    "n": "いるかホステル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168348",
+    "m": 210,
+    "st": "富山",
+    "ac": "富山駅　北口より徒歩にて約5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/168348.jpg"
+   },
+   {
+    "n": "オークスカナルパークホテル富山",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14772",
+    "m": 330,
+    "st": "富山",
+    "ac": "富山駅北口側徒歩1分。富山ICから車で25分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/14772.jpg"
+   },
+   {
+    "n": "ホテルヴィスキオ富山",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183181",
+    "m": 620,
+    "st": "富山",
+    "ac": "JR富山駅南口　徒歩１分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/183181.jpg"
+   },
+   {
+    "n": "勝江旅館",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108754",
+    "m": 660,
+    "st": "富山",
+    "ac": "富山駅から徒歩で３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/108754.jpg"
+   },
+   {
+    "n": "コンセプトホテル和休",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1504",
+    "m": 660,
+    "st": "富山",
+    "ac": "富山駅南口〈正面口）より線路と平行に右横方向に徒歩3分、富山空港からバスで30分（400円）、富山ICより車で15分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/1504.jpg"
+   },
+   {
+    "n": "ＨＨ８／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203810",
+    "m": 670,
+    "st": "富山",
+    "ac": "インテック本社前駅より徒歩で4分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203810.jpg"
+   },
+   {
+    "n": "富山地鉄ホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10934",
+    "m": 680,
+    "st": "富山",
+    "ac": "・ＪＲ富山駅横 　・富山空港よりバス・タクシーで約25分　・富山ＩＣより約20分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/10934.jpg"
+   },
+   {
+    "n": "ホテルＪＡＬシティ富山",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183372",
+    "m": 700,
+    "st": "富山",
+    "ac": "JR富山駅より徒歩3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/183372.jpg"
+   },
+   {
+    "n": "コンフォートホテル富山駅前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D67092",
+    "m": 700,
+    "st": "富山",
+    "ac": "ＪＲ「富山駅南口」より徒歩３分◆北陸自動車道「富山IC」約２０分◆富山空港からバスで約３０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/67092.jpg"
+   },
+   {
+    "n": "永楽町Ｈｏｕｓｅ　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D190910",
+    "m": 720,
+    "st": "富山",
+    "ac": "奥田中学校前駅から徒歩で約３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/190910.jpg"
+   },
+   {
+    "n": "ホテルアルファーワン富山駅前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15287",
+    "m": 740,
+    "st": "富山",
+    "ac": "●ＪＲ富山駅正面口（南口）まん前の展望大浴場とサウナつきビジネスホテル●立山・黒部観光にもアクセスが大変便利●Ｐ多数",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/15287.jpg"
+   },
+   {
+    "n": "アパホテル〈富山駅前〉",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D411",
+    "m": 770,
+    "st": "富山",
+    "ac": "北陸新幹線あいの風とやま鉄道富山駅北口より徒歩8分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/411.jpg"
+   },
+   {
+    "n": "東横ＩＮＮ富山駅新幹線口２",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166150",
+    "m": 780,
+    "st": "富山",
+    "ac": "富山駅より徒歩2分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/166150.jpg"
+   },
+   {
+    "n": "ダブルツリーｂｙヒルトン富山",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184702",
+    "m": 780,
+    "st": "富山",
+    "ac": "JR富山駅（南口）から徒歩3分。富山高山すし空港より富山駅前行き直行バスで「富山駅前」まで約25分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/184702.jpg"
+   },
+   {
+    "n": "富山エクセルホテル東急",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D520",
+    "m": 800,
+    "st": "富山",
+    "ac": "★ＪＲ富山駅前（CICビル）徒歩3分◆富山空港よりバス20分・空港バス停留所徒歩1分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/520.jpg"
+   },
+   {
+    "n": "ＨＨ７／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203808",
+    "m": 800,
+    "st": "富山",
+    "ac": "奥田中学校前駅より徒歩で1分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203808.jpg"
+   },
+   {
+    "n": "コンフォートホテル富山南口（２０２７年４月１２日新規開業）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D203102",
+    "m": 800,
+    "st": "富山",
+    "ac": "富山駅より徒歩で約6分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/203102.jpg"
+   },
+   {
+    "n": "ダイワロイネットホテル富山駅前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172347",
+    "m": 810,
+    "st": "富山",
+    "ac": "JR富山駅・電鉄富山駅・富山駅バスターミナルから徒歩3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/172347.jpg"
+   },
+   {
+    "n": "ＨＯＷＥ　ＨＯＴＥＬ　ＴＯＹＡＭＡ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180403",
+    "m": 820,
+    "st": "富山",
+    "ac": "富山駅より徒歩にて約３分／富山ＩＣよりお車にて約１５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/180403.jpg"
+   },
+   {
+    "n": "アパホテル〈富山駅前南〉",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D111246",
+    "m": 850,
+    "st": "富山",
+    "ac": "■北陸新幹線 / あいの風とやま鉄道【富山駅】より徒歩3分■北陸道「富山IC」より車で約15分　旅の拠点となる立地",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/111246.jpg"
+   },
+   {
+    "n": "東横ＩＮＮ富山駅新幹線口１",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108377",
+    "m": 850,
+    "st": "富山",
+    "ac": "JR富山駅正面口徒歩6分　　　北陸自動車道　富山ICより５km（約30分）※駐車場先着順",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/108377.jpg"
+   },
+   {
+    "n": "ホテル祥園",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D16406",
+    "m": 870,
+    "st": "富山",
+    "ac": "ＪＲ富山駅から徒歩5分／富山ＩＣから25分／富山空港から車で35分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/16406.jpg"
+   },
+   {
+    "n": "日本ビジネスホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1916",
+    "m": 880,
+    "st": "富山",
+    "ac": "ＪＲ富山駅徒歩３分/富山中央郵便局裏/富山空港 よりバスで２０分４１０円",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/1916.jpg"
+   },
+   {
+    "n": "ホテルルートイン富山駅前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D2101",
+    "m": 890,
+    "st": "富山",
+    "ac": "ＪＲ富山駅南口（中央改札）より徒歩3分。富山地方鉄道富山駅より徒歩4分。富山I.C車で15分。富山西I.C車で25分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/2101.jpg"
+   },
+   {
+    "n": "ホテルリラックスイン富山",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18218",
+    "m": 930,
+    "st": "富山",
+    "ac": "◆全室バスとトイレがセパレート◆北陸新幹線富山駅正面南口広場〜歩3分／左前方の液晶広告が目印◆富山IC〜車で18分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/18218.jpg"
+   },
+   {
+    "n": "古民家ｓｔｙｌｅ富山駅東／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195133",
+    "m": 990,
+    "st": "富山",
+    "ac": "奥田中学校前駅から徒歩で3分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/195133.jpg"
+   },
+   {
+    "n": "ホテルプライムイン富山（旧ホテルプライム富山）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14953",
+    "m": 1000,
+    "st": "富山",
+    "ac": "ＪＲ富山駅より徒歩３分／富山ＩＣより車で１５分／富山空港より車で２０分 フリ－チェックアウトシステムでスム－ズなご出発。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/14953.jpg"
+   },
+   {
+    "n": "ホテルグランテラス富山桜橋通り（ＢＢＨホテルグループ）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1552",
+    "m": 1000,
+    "st": "富山",
+    "ac": "●富山駅南口から徒歩約6分（市内路面電車「電気ビル前」正面）●富山ICから車で20分●富山空港から車で20分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/1552.jpg"
+   },
+   {
+    "n": "パレブラン高志会館",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18899",
+    "m": 1030,
+    "st": "富山",
+    "ac": "ＪＲ富山駅より徒歩１０分／北陸自動車道より車で１５分／富山空港より車で２０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/18899.jpg"
+   }
+  ],
+  "r": 3.0,
+  "at": "2026-12-10",
+  "n": 30
+ },
+ "asty-tokushima": {
+  "hotels": [
+   {
+    "n": "センチュリープラザホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1530",
+    "m": 680,
+    "st": "徳島",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/1530.jpg"
+   },
+   {
+    "n": "とくしまゲストハウスｕｃｈｉｎｃｕ　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171500",
+    "m": 1330,
+    "st": "阿波富田",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/171500.jpg"
+   },
+   {
+    "n": "ビジネスホテル　コスモス徳島",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70883",
+    "m": 1430,
+    "st": "徳島",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/70883.jpg"
+   },
+   {
+    "n": "タウンホテル千代",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D71949",
+    "m": 1460,
+    "st": "阿波富田",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/71949.jpg"
+   },
+   {
+    "n": "ホテルたいよう農園　徳島県庁前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76869",
+    "m": 1470,
+    "st": "阿波富田",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/76869.jpg"
+   },
+   {
+    "n": "徳島グランヴィリオホテル　－ルートインホテルズ－",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18922",
+    "m": 1490,
+    "st": "徳島",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/18922.jpg"
+   }
+  ],
+  "all": [
+   {
+    "n": "センチュリープラザホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1530",
+    "m": 680,
+    "st": "徳島",
+    "ac": "★徳島駅よりお車で約１０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/1530.jpg"
+   },
+   {
+    "n": "とくしまゲストハウスｕｃｈｉｎｃｕ　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171500",
+    "m": 1330,
+    "st": "阿波富田",
+    "ac": "阿波富田駅から徒歩で約３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/171500.jpg"
+   },
+   {
+    "n": "ビジネスホテル　コスモス徳島",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70883",
+    "m": 1430,
+    "st": "徳島",
+    "ac": "ＪＲ徳島駅より車で５分。眉山の麓、秋田町へは徒歩５分。官公庁も徒歩圏内。■全客室Wi-Fi無料、ランドリー室完備",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/70883.jpg"
+   },
+   {
+    "n": "タウンホテル千代",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D71949",
+    "m": 1460,
+    "st": "阿波富田",
+    "ac": "ＪＲ　阿波富田駅より徒歩にて１分（時間帯によっては本数が少ないので要確認）",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/71949.jpg"
+   },
+   {
+    "n": "ホテルたいよう農園　徳島県庁前",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76869",
+    "m": 1470,
+    "st": "阿波富田",
+    "ac": "徳島県庁が目印です。お車でJR徳島駅より７分、徳島ICより１５分、徳島港より１５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/76869.jpg"
+   },
+   {
+    "n": "徳島グランヴィリオホテル　－ルートインホテルズ－",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18922",
+    "m": 1490,
+    "st": "徳島",
+    "ac": "徳島県庁・徳島県警の東隣/ＪＲ徳島駅～車で１０分／徳島阿波おどり空港～車で約２５分／国道55号線へのアクセスもスムーズ",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/18922.jpg"
+   },
+   {
+    "n": "ビジネス民宿　港",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D64309",
+    "m": 1510,
+    "st": "徳島",
+    "ac": "徳島駅より車で１０分　南海フェリー車３分 イオンモール徒歩５分　鳴門Ｉ、Ｃから約１３ｋ　目標物：イオンモール　末広大橋",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/64309.jpg"
+   },
+   {
+    "n": "ビジネスホテル　ふじしま",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D43812",
+    "m": 1540,
+    "st": "阿波富田",
+    "ac": "徳島ＩＣより、お車で１５分／ＪＲ　徳島駅よりお車で５分官公庁に近くて便利です。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/43812.jpg"
+   },
+   {
+    "n": "パークサイドホテル徳島",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183065",
+    "m": 1590,
+    "st": "徳島",
+    "ac": "ＪＲ　徳島駅よりお車にて約７分、徒歩にて約２０分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/183065.jpg"
+   },
+   {
+    "n": "Ｈｏｓｔｅｌ　Ｃｏｌｉｂｅｒｔｙ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178420",
+    "m": 1600,
+    "st": "徳島",
+    "ac": "ＪＲ徳島駅より徒歩にて約２０分、ＪＲ二軒屋駅(徳島駅から2駅)より徒歩9分　※前日までの連絡で可能な場合送迎",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/178420.jpg"
+   },
+   {
+    "n": "ＨＯＴＥＬ　Ｔｉｋｉ（ホテル　ティキ）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177062",
+    "m": 1600,
+    "st": "徳島",
+    "ac": "徳島駅より徒歩にて約１５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/177062.jpg"
+   },
+   {
+    "n": "Ｔａｂｉｓｔ　Ｈｏｔｅｌ　Ｔｉｋｉ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184482",
+    "m": 1600,
+    "st": "徳島",
+    "ac": "JR徳島駅よりバス乗車。大道三丁目停留所下車 徒歩約2分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/184482.jpg"
+   },
+   {
+    "n": "ビジネスホテル　サンパール",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D142657",
+    "m": 1620,
+    "st": "阿波富田",
+    "ac": "JR徳島駅：徒歩15分、JR阿波富田駅：徒歩5分。徳島自動車道・徳島ICより車で約20分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/142657.jpg"
+   },
+   {
+    "n": "ビジネスホテルアネックスみづほ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109099",
+    "m": 1640,
+    "st": "徳島",
+    "ac": "JR最寄駅(阿波富田）から徒歩3分、バス停も近くにあり徳島駅からのアクセスにも便利!!",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/109099.jpg"
+   },
+   {
+    "n": "ビジネス旅館七歩",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187177",
+    "m": 1660,
+    "st": "阿波富田",
+    "ac": "阿波富田駅　徒歩6分　徳島駅　徒歩15分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/187177.jpg"
+   },
+   {
+    "n": "Ｙａｄｏｙａ　Ｈｉｗａｓａ　秋田町",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D202146",
+    "m": 1690,
+    "st": "阿波富田",
+    "ac": "JR牟岐線　阿波富田駅より徒歩10分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/202146.jpg"
+   },
+   {
+    "n": "心のやすらぐ宿　旅館ニュー丸新",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29935",
+    "m": 1710,
+    "st": "徳島",
+    "ac": "ＪＲ徳島駅より徒歩１4分／国道１１号～徳島県庁右折すぐ",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/29935.jpg"
+   },
+   {
+    "n": "ホテルみづほ",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109104",
+    "m": 1710,
+    "st": "徳島",
+    "ac": "徳島駅徒歩で約15分、最寄JR阿波富田駅からは徒歩5分。バス停最寄秋田町2丁目、南循環バス仲ノ町下車徒歩3分。",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/109104.jpg"
+   },
+   {
+    "n": "ビジネスホテルＮＥＸＥＬ秋田町",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164950",
+    "m": 1730,
+    "st": "徳島",
+    "ac": "ＪＲ　徳島駅よりお車にて約８分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/164950.jpg"
+   },
+   {
+    "n": "トマルホテル　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201003",
+    "m": 1740,
+    "st": "阿波富田",
+    "ac": "阿波富田駅から徒歩で5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/201003.jpg"
+   },
+   {
+    "n": "懐かしい雰囲気が堪能出来る、繁華街近くなのにどこか落ち着く古民家風の宿♪　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D169593",
+    "m": 1750,
+    "st": "阿波富田",
+    "ac": "阿波富田駅から徒歩で約３分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/169593.jpg"
+   },
+   {
+    "n": "ビジネスホテル　パレス２１＜徳島＞",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29720",
+    "m": 1770,
+    "st": "徳島",
+    "ac": "ＪＲ徳島駅より徒歩15分／市バス中洲町バス停より徒歩3分／県庁・市役所より徒歩5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/29720.jpg"
+   },
+   {
+    "n": "プチホテル０１７",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176890",
+    "m": 1800,
+    "st": "徳島",
+    "ac": "JR徳島駅よりバス：大道2丁目下車 徒歩約0分　JR徳島駅：徒歩約17分　徳島港：車で約10分　徳島IC：車で約20分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/176890.jpg"
+   },
+   {
+    "n": "ＣＯＺＹ　ＣＯＭＦＯＲＴＳ　ＨＯＴＥＬ（コージーコンフォーツホテル）２０２６年８月８日新規オープン",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D202210",
+    "m": 1820,
+    "st": "徳島",
+    "ac": "徳島最大の歓楽街「秋田町」徒歩1分／徳島阿波おどり空港より車で約25分／JR徳島駅より車で約4分　◆コンビニ徒歩1分◆",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/202210.jpg"
+   },
+   {
+    "n": "ハイパーイン　メイアップ徳島",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D17801",
+    "m": 1840,
+    "st": "徳島",
+    "ac": "JR徳島駅より徒歩10～15分・車で5分以内／徳島ICより車で15分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/17801.jpg"
+   },
+   {
+    "n": "ＧｕｅｓｔＨｏｕｓｅ０１７（ｒｅｉｎａ）＜鷹匠町＞",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176891",
+    "m": 1870,
+    "st": "徳島",
+    "ac": "徳島駅から徒歩15分、タクシー7分、Busで10分、フェリーからタクシーで10分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/176891.jpg"
+   },
+   {
+    "n": "【ｇｕｅｓｔｈｏｕｓｅ０１７】飲食街中心♪阿波踊り演舞場徒歩２分♪１室１〜１２名全室個室タイプ　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D169061",
+    "m": 1870,
+    "st": "阿波富田",
+    "ac": "阿波富田駅から徒歩で約５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/169061.jpg"
+   },
+   {
+    "n": "ハイパーイン　ホテル越久（えちひさ）",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8830",
+    "m": 1890,
+    "st": "徳島",
+    "ac": "ＪＲ徳島駅より徒歩15分/徳島ICより車で20分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/8830.jpg"
+   },
+   {
+    "n": "２ＬＤＫ貸切　／　ＷｉＦｉ完備　／　駐車場付　／　徳島市内繁華街のベストロケーション一軒家！／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D173670",
+    "m": 1950,
+    "st": "阿波富田",
+    "ac": "阿波富田駅より徒歩にて約５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/173670.jpg"
+   },
+   {
+    "n": "ホテル千秋閣＜徳島県＞",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28052",
+    "m": 1990,
+    "st": "徳島",
+    "ac": "ＪＲ徳島駅出てすぐ左へ徒歩９分／徳島自動車道・徳島ＩＣ～お車で１５分／本州四国連絡道路・鳴門ＩＣ～２5分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/28052.jpg"
+   }
+  ],
+  "r": 3.0,
+  "at": "2026-12-10",
+  "n": 30
  }
 }
