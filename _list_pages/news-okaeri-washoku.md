@@ -1,6 +1,6 @@
 ---
-title: "news おかえりの和食聖地巡礼｜行った和食13選"
-description: "news おかえりのメンバーが実際に訪れた和食スポットを13件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "news おかえりの和食聖地巡礼｜出てきた和食1軒【2026年12月】"
+description: "【2026年12月時点】news おかえりに出てきた和食1軒をまとめました。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: news_okaeri
 genre: washoku
 group_label: "news おかえり"

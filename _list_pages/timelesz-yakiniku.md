@@ -1,6 +1,6 @@
 ---
-title: "timeleszの焼肉聖地巡礼｜行った焼肉5選"
-description: "timeleszのメンバーが実際に訪れた焼肉スポットを5件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "timeleszの焼肉聖地巡礼｜行った焼肉3軒【2026年12月】"
+description: "【2026年12月時点】timeleszが実際に訪れた焼肉3軒をまとめました。多いのは東京都2軒・大阪府1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: timelesz
 genre: yakiniku
 group_label: "timelesz"

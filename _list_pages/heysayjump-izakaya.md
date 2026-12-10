@@ -1,6 +1,6 @@
 ---
-title: "Hey! Say! JUMPの居酒屋聖地巡礼｜行った居酒屋8選"
-description: "Hey! Say! JUMPのメンバーが実際に訪れた居酒屋スポットを8件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Hey! Say! JUMPの居酒屋聖地巡礼｜行った居酒屋8軒【2026年12月】"
+description: "【2026年12月時点】Hey! Say! JUMPが実際に訪れた居酒屋8軒をまとめました。多いのは東京都3軒・神奈川県3軒・埼玉県2軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: heysayjump
 genre: izakaya
 group_label: "Hey! Say! JUMP"

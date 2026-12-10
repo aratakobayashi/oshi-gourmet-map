@@ -5,7 +5,7 @@ layout: default
 {%- assign genre = site.data.genres[page.genre] -%}
 {%- assign ids = site.data.group_detail[page.group].by_genre[page.genre] -%}
 {%- assign glabel = gx.l | default: page.group_label -%}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":{{ glabel | jsonify }},"item":"{{ site.url }}{{ gx.u }}"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":{{ glabel | jsonify }},"item":"{{ site.url }}{{ gx.u }}"},{"@type":"ListItem","position":3,"name":{{ page.title | split: "【" | first | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
 
 <div class="ghero" style="--g:{{ gx.c | default: page.group_color }}">
   <div class="wrap">
@@ -18,7 +18,7 @@ layout: default
       <div>
         <div style="display:flex;gap:16px;align-items:center">
           <span class="stamp stamp--tilt" style="--c:var(--g);flex:none" aria-hidden="true">{{ genre.mark }}</span>
-          <h1 class="ghero__title" style="font-size:clamp(24px,5vw,40px)">{{ page.title }}</h1>
+          <h1 class="ghero__title" style="font-size:clamp(24px,5vw,40px)">{{ page.title | split: "【" | first }}</h1>
         </div>
         {%- if page.description %}<p class="page-lead">{{ page.description }}</p>{% endif %}
       </div>
@@ -36,6 +36,9 @@ layout: default
     <div class="more-wrap listpage__btns"><a class="btn btn--ink btn--block" href="{{ '/shops/' | relative_url }}?g={{ page.group }}&amp;genre={{ page.genre }}&amp;view=map" data-maplink>{{ ids.size }}軒を地図で見る</a></div>
   </section>
 
+  {%- assign _fk = page.group | append: "|" | append: page.genre %}{% assign _fl = glabel | append: "の" | append: genre.label %}
+  <div style="--g:{{ gx.c | default: page.group_color }}">{% include page-facts.html key=_fk label=_fl %}</div>
+
   {%- assign siblings = site.list_pages | where: "group", page.group | sort: "shop_count" | reverse %}
   {%- if siblings.size > 1 %}
   <section class="section">
@@ -49,7 +52,7 @@ layout: default
   <section class="section">
     <h2 class="h2" style="margin-bottom:16px">関連する一覧</h2>
     <div class="linkcards">
-      {%- for slug in rel %}{% assign r = site.list_pages | where: "slug_id", slug | first %}{% if r %}<a class="linkcard" href="{{ r.url | relative_url }}">{{ r.title }}<span class="cnt">{{ r.shop_count }}軒</span></a>{% endif %}{% endfor %}
+      {%- for slug in rel %}{% assign r = site.list_pages | where: "slug_id", slug | first %}{% if r %}<a class="linkcard" href="{{ r.url | relative_url }}">{{ r.title | split: "【" | first }}<span class="cnt">{{ r.shop_count }}軒</span></a>{% endif %}{% endfor %}
     </div>
   </section>
   {%- endif %}

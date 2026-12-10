@@ -1,6 +1,6 @@
 ---
-title: "King & Princeのカフェ聖地巡礼｜行ったカフェ21選"
-description: "King & Princeのメンバーが実際に訪れたカフェスポットを21件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "King & Princeのカフェ聖地巡礼｜行ったカフェ21軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが実際に訪れたカフェ21軒をまとめました。多いのは東京都13軒・千葉県2軒・埼玉県2軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kingprince
 genre: cafe
 group_label: "King & Prince"

@@ -1,6 +1,6 @@
 ---
-title: "HiHi Jetsのグルメ聖地巡礼｜行ったお店（そのほか）5選"
-description: "HiHi Jetsのメンバーが実際に訪れたその他スポットを5件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "HiHi Jetsのグルメ聖地巡礼｜行ったお店（そのほか）4軒【2026年12月】"
+description: "【2026年12月時点】HiHi Jetsが実際に訪れたお店（そのほか）4軒をまとめました。多いのは東京都2軒・神奈川県1軒・大阪府1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: hihijets
 genre: others
 group_label: "HiHi Jets"

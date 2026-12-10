@@ -471,6 +471,12 @@ body.has-sticky { padding-bottom: calc(var(--nav-h) + var(--safe-b) + 66px); }
 .faq summary::after { content: "＋"; color: var(--ink-2); }
 .faq details[open] summary::after { content: "－"; }
 .faq details p { padding: 0 var(--s-4) var(--s-4); font-size: 14px; line-height: 1.8; }
+/* グループ・一覧ページの「数字で見る」（scripts/page_facts.py） */
+.pfacts .h2 small { font-size: 12px; font-weight: 400; color: var(--ink-2); margin-left: 8px; }
+.pfacts__list { list-style: none; margin: 12px 0 8px; padding: 0; display: grid; gap: 8px; }
+.pfacts__list li { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--g, var(--accent, #c2532f)); border-radius: var(--r-md); padding: 10px 14px; font-size: 14px; line-height: 1.75; }
+.pfacts__links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; }
+.pfacts__links a { font-size: 13px; font-weight: 700; }
 
 /* 記事内の店舗カード */
 .ecard { display: grid; grid-template-columns: 84px 1fr; gap: var(--s-3); padding: var(--s-2); border: 1.5px solid var(--ink); border-radius: var(--r-md); background: var(--surface); margin: 1.4em 0; color: var(--ink); align-items: center; }

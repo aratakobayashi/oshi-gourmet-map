@@ -1,6 +1,6 @@
 ---
-title: "Hey! Say! JUMPのグルメ聖地巡礼｜行ったお店（そのほか）5選"
-description: "Hey! Say! JUMPのメンバーが実際に訪れたその他スポットを5件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Hey! Say! JUMPのグルメ聖地巡礼｜行ったお店（そのほか）5軒【2026年12月】"
+description: "【2026年12月時点】Hey! Say! JUMPが実際に訪れたお店（そのほか）5軒をまとめました。多いのは埼玉県3軒・東京都2軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: heysayjump
 genre: others
 group_label: "Hey! Say! JUMP"

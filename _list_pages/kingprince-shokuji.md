@@ -1,6 +1,6 @@
 ---
-title: "King & Princeの食事聖地巡礼｜行った食事28選"
-description: "King & Princeのメンバーが実際に訪れた食事スポットを28件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "King & Princeの食事聖地巡礼｜行った食事30軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが実際に訪れた食事30軒をまとめました。多いのは東京都25軒・神奈川県2軒・大阪府2軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kingprince
 genre: shokuji
 group_label: "King & Prince"

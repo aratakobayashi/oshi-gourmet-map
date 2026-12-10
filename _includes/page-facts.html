@@ -1,0 +1,20 @@
+{%- comment -%}
+グループページ・一覧ページの「数字で見る」とよくある質問（scripts/page_facts.py が作る _data/page_facts.json）。
+使い方: {% include page-facts.html key="snowman" label="Snow Man" %} / 一覧は key="snowman|cafe"
+FAQPage の構造化データも出す。中身は店のデータで数えた事実だけ。
+{%- endcomment -%}
+{%- assign _pf = site.data.page_facts[include.key] -%}
+{%- if _pf -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for _q in _pf.faq %}{"@type":"Question","name":{{ _q.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ _q.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
+<section class="section pfacts" id="facts">
+  <h2 class="h2">数字で見る{{ include.label }}の聖地<small>{{ _pf.asof }}時点</small></h2>
+  <ul class="pfacts__list">{% for _p in _pf.points %}<li>{{ _p }}</li>{% endfor %}</ul>
+  <p class="meta">このサイトに載っているお店のデータで数えた数です。お店は出てきた動画・番組で確かめたものだけを載せています。</p>
+</section>
+<section class="section faq" id="faq">
+  <h2 class="h2" style="margin-bottom:12px">よくある質問</h2>
+  {%- for _q in _pf.faq %}
+  <details><summary>{{ _q.q }}</summary><p>{{ _q.a }}{% if _q.links.size > 0 %}<span class="pfacts__links">{% for _l in _q.links %}<a href="{{ _l[1] | relative_url }}">{{ _l[0] }} ›</a>{% endfor %}</span>{% endif %}</p></details>
+  {%- endfor %}
+</section>
+{%- endif -%}

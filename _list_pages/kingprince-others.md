@@ -1,6 +1,6 @@
 ---
-title: "King & Princeのグルメ聖地巡礼｜行ったお店（そのほか）64選"
-description: "King & Princeのメンバーが実際に訪れたその他スポットを64件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "King & Princeのグルメ聖地巡礼｜行ったお店（そのほか）64軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが実際に訪れたお店（そのほか）64軒をまとめました。多いのは東京都32軒・神奈川県7軒・静岡県4軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: kingprince
 genre: others
 group_label: "King & Prince"

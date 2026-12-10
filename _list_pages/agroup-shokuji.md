@@ -1,6 +1,6 @@
 ---
-title: "Aぇ!groupの食事聖地巡礼｜行った食事8選"
-description: "Aぇ!groupのメンバーが実際に訪れた食事スポットを8件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Aぇ!groupの食事聖地巡礼｜行った食事9軒【2026年12月】"
+description: "【2026年12月時点】Aぇ!groupが実際に訪れた食事9軒をまとめました。多いのは東京都5軒・京都府2軒・大阪府1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: agroup
 genre: shokuji
 group_label: "Aぇ!group"

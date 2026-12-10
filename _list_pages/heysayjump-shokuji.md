@@ -1,6 +1,6 @@
 ---
-title: "Hey! Say! JUMPの食事聖地巡礼｜行った食事34選"
-description: "Hey! Say! JUMPのメンバーが実際に訪れた食事スポットを34件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Hey! Say! JUMPの食事聖地巡礼｜行った食事34軒【2026年12月】"
+description: "【2026年12月時点】Hey! Say! JUMPが実際に訪れた食事34軒をまとめました。多いのは東京都24軒・埼玉県4軒・静岡県3軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: heysayjump
 genre: shokuji
 group_label: "Hey! Say! JUMP"

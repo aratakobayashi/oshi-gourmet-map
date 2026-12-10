@@ -1,6 +1,6 @@
 ---
-title: "HiHi Jetsの和食聖地巡礼｜行った和食5選"
-description: "HiHi Jetsのメンバーが実際に訪れた和食スポットを5件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "HiHi Jetsの和食聖地巡礼｜行った和食5軒【2026年12月】"
+description: "【2026年12月時点】HiHi Jetsが実際に訪れた和食5軒をまとめました。多いのは東京都4軒・茨城県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: hihijets
 genre: washoku
 group_label: "HiHi Jets"

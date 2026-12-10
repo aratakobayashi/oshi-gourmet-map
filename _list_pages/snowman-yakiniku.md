@@ -1,6 +1,6 @@
 ---
-title: "Snow Manが行った焼肉6選"
-description: "Snow Manのメンバーが実際に訪れた焼肉スポットを6件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Snow Manの焼肉聖地巡礼｜行った焼肉3軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが実際に訪れた焼肉3軒をまとめました。多いのは東京都1軒・神奈川県1軒・埼玉県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: snowman
 genre: yakiniku
 group_label: "Snow Man"

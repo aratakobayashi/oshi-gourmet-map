@@ -1,6 +1,6 @@
 ---
-title: "Number_iの食事聖地巡礼｜行った食事6選"
-description: "Number_iのメンバーが実際に訪れた食事スポットを6件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Number_iの食事聖地巡礼｜行った食事3軒【2026年12月】"
+description: "【2026年12月時点】Number_iが実際に訪れた食事3軒をまとめました。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: numberi
 genre: shokuji
 group_label: "Number_i"

@@ -1,6 +1,6 @@
 ---
-title: "SixTONESのカフェ聖地巡礼｜行ったカフェ18選"
-description: "SixTONESのメンバーが実際に訪れたカフェスポットを18件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "SixTONESのカフェ聖地巡礼｜行ったカフェ18軒【2026年12月】"
+description: "【2026年12月時点】SixTONESが実際に訪れたカフェ18軒をまとめました。多いのは東京都10軒・神奈川県3軒・大阪府2軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: sixtones
 genre: cafe
 group_label: "SixTONES"

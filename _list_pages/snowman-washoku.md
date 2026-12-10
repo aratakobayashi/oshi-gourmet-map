@@ -1,6 +1,6 @@
 ---
-title: "Snow Manの和食聖地巡礼｜行った和食26選"
-description: "Snow Manのメンバーが実際に訪れた和食スポットを26件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Snow Manの和食聖地巡礼｜行った和食28軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが実際に訪れた和食28軒をまとめました。多いのは東京都17軒・埼玉県3軒・京都府2軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: snowman
 genre: washoku
 group_label: "Snow Man"

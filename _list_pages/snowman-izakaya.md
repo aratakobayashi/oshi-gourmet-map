@@ -1,6 +1,6 @@
 ---
-title: "Snow Manが行った居酒屋9選"
-description: "Snow Manのメンバーが実際に訪れた居酒屋スポットを9件まとめました。聖地巡礼・ロケ地めぐりの参考に。"
+title: "Snow Manの居酒屋聖地巡礼｜行った居酒屋4軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが実際に訪れた居酒屋4軒をまとめました。多いのは東京都3軒・高知県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: snowman
 genre: izakaya
 group_label: "Snow Man"
