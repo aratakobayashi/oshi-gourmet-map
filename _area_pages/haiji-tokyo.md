@@ -1,0 +1,156 @@
+---
+title: "はいじぃ迷作劇場の東京の聖地巡礼・ロケ地グルメ116軒【2026年12月】"
+description: "【2026年12月時点】はいじぃ迷作劇場が東京都で訪れたお店116軒の聖地巡礼・ロケ地まとめ。食事44軒・和食30軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: haiji
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/haiji/tokyo/
+shop_count: 116
+ids:
+  - "haiji-da06731b-20261008"
+  - "haiji-cd04c677-20261003"
+  - "haiji-9e15515d-20260930"
+  - "haiji-269ddeb4-20260929"
+  - "haiji-8eae66c2-20260924"
+  - "haiji-b802b8ea-20260922"
+  - "haiji-5da3c430-20260919"
+  - "haiji-2e4b2937-20260916"
+  - "haiji-002508eb-20260915"
+  - "haiji-08cc5e0d-20260910"
+  - "haiji-0cccbe9e-20260906"
+  - "haiji-fa52a777-20260903"
+  - "haiji-2c39bf91-20260902"
+  - "haiji-138ac21e-20260901"
+  - "haiji-1cacd8c2-20260829"
+  - "haiji-689fc0b2-20260825"
+  - "haiji-d213d811-20260820"
+  - "haiji-994091a6-20260815"
+  - "haiji-f922f11e-20260801"
+  - "haiji-369f640a-20260730"
+  - "haiji-16e56ab3-20260721"
+  - "haiji-e9434e74-20260712"
+  - "haiji-f47a6c7d-20260711"
+  - "haiji-fb102750-20260707"
+  - "haiji-8b55b5b4-20260628"
+  - "haiji-d12eb431-20260610"
+  - "haiji-2da90ef6-20260606"
+  - "haiji-68e13eaf-20260516"
+  - "haiji-99e9f15e-20260430"
+  - "haiji-741fc0e7-20260426"
+  - "haiji-aa5aa179-20260416"
+  - "haiji-1187cd5f-20260323"
+  - "haiji-70f473da-20260322"
+  - "haiji-03c1604c-20260321"
+  - "haiji-33704a97-20260318"
+  - "haiji-37581f2f-20260312"
+  - "haiji-690571e4-20260311"
+  - "haiji-63022ba2-20260308"
+  - "haiji-e7df770e-20260307"
+  - "haiji-2a938cbc-20260303"
+  - "haiji-cf660581-20260302"
+  - "haiji-cd513a20-20260228"
+  - "haiji-c6b4f9d6-20260226"
+  - "haiji-4b1e5321-20260223"
+  - "haiji-7ad9c3ba-20260216"
+  - "haiji-99e247f8-20260215"
+  - "haiji-f76d8260-20260202"
+  - "haiji-c1f187d9-20260115"
+  - "haiji-9c40dc5f-20260111"
+  - "haiji-572edd39-20260105"
+  - "haiji-6c6ca51b-20251225"
+  - "haiji-8da42915-20251222"
+  - "haiji-cca86dd4-20251218"
+  - "haiji-7b2480ac-20251216"
+  - "haiji-af181f57-20251209"
+  - "haiji-264c2347-20251208"
+  - "haiji-957d0a30-20251207"
+  - "haiji-3cf68c4a-20251130"
+  - "haiji-d4a579ca-20251126"
+  - "haiji-7b8b1249-20251123"
+  - "haiji-d31c1479-20251122"
+  - "haiji-5ff1fe4e-20251116"
+  - "haiji-c7118f81-20251113"
+  - "haiji-9549aa3d-20251109"
+  - "haiji-f0d7e9a1-20251108"
+  - "haiji-0c14a185-20251105"
+  - "haiji-ba3593ac-20251103"
+  - "haiji-de0b92c9-20251102"
+  - "haiji-3b12ba33-20251101"
+  - "haiji-728e5285-20251029"
+  - "haiji-f00c9d38-20251025"
+  - "haiji-85e2db5e-20251023"
+  - "haiji-ace39e30-20251020"
+  - "haiji-f315ae9f-20251013"
+  - "haiji-bebee5c6-20251011"
+  - "haiji-9275a088-20251008"
+  - "haiji-31c9a5cd-20251006"
+  - "haiji-a62ca03d-20250929"
+  - "haiji-2fd6c027-20250915"
+  - "haiji-26a113af-20250908"
+  - "haiji-4ce682f5-20250904"
+  - "haiji-3ed748a4-20250903"
+  - "haiji-9b9ecfe4-20250901"
+  - "haiji-6fc09111-20250827"
+  - "haiji-eee5c400-20250825"
+  - "haiji-f03758b7-20250817"
+  - "haiji-311d55ae-20250814"
+  - "haiji-6baf35ba-20250809"
+  - "haiji-cacd9aaa-20250730"
+  - "haiji-3c4adb87-20250727"
+  - "haiji-f14bdb07-20250719"
+  - "haiji-1bfece07-20250713"
+  - "haiji-cf22ac7c-20250707"
+  - "haiji-3162de16-20250703"
+  - "haiji-d0cb1c3a-20250630"
+  - "haiji-2ceece2d-20250629"
+  - "haiji-2424107b-20250625"
+  - "haiji-06ed5d6b-20250614"
+  - "haiji-a66f3d97-20250602"
+  - "haiji-9e51cbf8-20250528"
+  - "haiji-abfa95e8-20250526"
+  - "haiji-73fac087-20250525"
+  - "haiji-6c0a99d3-20250522"
+  - "haiji-5adf3e92-20250517"
+  - "haiji-dffedeb0-20250510"
+  - "haiji-035830c8-20250421"
+  - "haiji-c46fcff5-20250420"
+  - "haiji-79f4c1aa-20250419"
+  - "haiji-5973c292-20250413"
+  - "haiji-0f7e6dfc-20250410"
+  - "haiji-eec4a72e-20250409"
+  - "haiji-ab9fded7-20250403"
+  - "haiji-7e322343-20250330"
+  - "haiji-ff8cfa39-20250326"
+  - "haiji-d3e3882d-20250226"
+  - "haiji-6739d12f-20250222"
+siblings:
+  - ["神奈川", "/groups/haiji/kanagawa/", 133]
+  - ["千葉", "/groups/haiji/chiba/", 11]
+  - ["埼玉", "/groups/haiji/saitama/", 10]
+  - ["群馬", "/groups/haiji/gunma/", 6]
+  - ["茨城", "/groups/haiji/ibaraki/", 5]
+  - ["山梨", "/groups/haiji/yamanashi/", 4]
+  - ["愛知", "/groups/haiji/aichi/", 4]
+  - ["千代田区", "/groups/haiji/chiyoda/", 8]
+  - ["渋谷区", "/groups/haiji/shibuya/", 7]
+  - ["豊島区", "/groups/haiji/toshima/", 7]
+  - ["新宿区", "/groups/haiji/shinjuku/", 5]
+  - ["品川区", "/groups/haiji/shinagawa/", 4]
+  - ["台東区", "/groups/haiji/taito/", 4]
+  - ["世田谷区", "/groups/haiji/setagaya/", 3]
+  - ["港区", "/groups/haiji/minato/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+  - ["kingprince", "/groups/kingprince/tokyo/", 92]
+---

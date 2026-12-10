@@ -47,6 +47,14 @@ layout: default
   </section>
   {%- endif %}
 
+  {%- assign _ax = site.data.area_ix[page.group] %}
+  {%- if _ax %}
+  <section class="section">
+    <h2 class="h2" style="margin-bottom:12px">{{ glabel }}の聖地をエリアで探す</h2>
+    <div class="chips">{% for _a in _ax.p limit: 8 %}<a class="chip chip--area" href="{{ _a[1] | relative_url }}">{{ _a[0] }}<span class="cnt">{{ _a[2] }}</span></a>{% endfor %}{% for _a in _ax.w limit: 8 %}<a class="chip chip--area" href="{{ _a[1] | relative_url }}">{{ _a[0] }}<span class="cnt">{{ _a[2] }}</span></a>{% endfor %}</div>
+  </section>
+  {%- endif %}
+
   {%- assign rel = page.related_genres | concat: page.related_groups %}
   {%- if rel.size > 0 %}
   <section class="section">

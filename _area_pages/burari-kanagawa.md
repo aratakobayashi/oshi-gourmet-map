@@ -1,0 +1,185 @@
+---
+title: "ぶらり途中下車の旅の神奈川の聖地巡礼・ロケ地グルメ127軒【2026年12月】"
+description: "【2026年12月時点】ぶらり途中下車の旅に神奈川県で出てきたお店127軒の聖地巡礼・ロケ地まとめ。カフェ34軒・食事34軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: burari
+area_kind: pref
+area: "神奈川県"
+area_name: "神奈川"
+permalink: /groups/burari/kanagawa/
+shop_count: 127
+ids:
+  - "burari-3da8109e-20261024"
+  - "burari-686002a6-20260912"
+  - "burari-3db88c9e-20260808"
+  - "burari-e7ca6893-20260808"
+  - "burari-f34da99e-20260808"
+  - "burari-605ed968-20260718"
+  - "burari-8284eca5-20260718"
+  - "burari-a7f01bd0-20260718"
+  - "burari-8d0b0360-20260718"
+  - "burari-1abd6dd1-20260613"
+  - "burari-d3b02e6e-20260530"
+  - "burari-4ac31dde-20260411"
+  - "burari-c0adf00f-20260328"
+  - "burari-20aaffd4-20260328"
+  - "burari-e491ff3e-20260328"
+  - "burari-ab140753-20260307"
+  - "burari-7a734d0a-20260307"
+  - "burari-e14b33f3-20260307"
+  - "burari-40a54c74-20260214"
+  - "burari-9469758f-20260214"
+  - "burari-6fcedd57-20260124"
+  - "burari-eb6d0317-20251122"
+  - "burari-5f47ce06-20251122"
+  - "burari-919bcfaf-20251122"
+  - "burari-507ce676-20251025"
+  - "burari-75112233-20250920"
+  - "burari-e2ac7b99-20250816"
+  - "burari-faee16d6-20250802"
+  - "burari-a15ac6fc-20250802"
+  - "burari-de1fb28f-20250719"
+  - "burari-bbdbdaf6-20250628"
+  - "burari-00d2a027-20250621"
+  - "burari-4c60ab29-20250621"
+  - "burari-e72f166a-20250621"
+  - "burari-606463bd-20250607"
+  - "burari-65f564f4-20250322"
+  - "burari-c40b7542-20250315"
+  - "burari-5bc29e19-20250201"
+  - "burari-c1f75e00-20250201"
+  - "burari-15d6da60-20250201"
+  - "burari-ea4a90bc-20250118"
+  - "burari-37fcc72a-20241207"
+  - "burari-076a0e99-20241123"
+  - "burari-cce40e8d-20240921"
+  - "burari-bc805179-20240921"
+  - "burari-05850556-20240914"
+  - "burari-a55e956f-20240831"
+  - "burari-015b2a75-20240817"
+  - "burari-589ad19d-20240622"
+  - "burari-0a225570-20240622"
+  - "burari-23d613a4-20240622"
+  - "burari-90c8de6c-20240615"
+  - "burari-33443a34-20240615"
+  - "burari-5bfa3b16-20240615"
+  - "burari-b613fb64-20240601"
+  - "burari-30c3de5d-20240518"
+  - "burari-c25e5635-20240518"
+  - "burari-da870e63-20240420"
+  - "burari-ff73e064-20240420"
+  - "burari-3257d035-20240330"
+  - "burari-232371a7-20240316"
+  - "burari-e67ae940-20240217"
+  - "burari-3a8c9e30-20240127"
+  - "burari-802629b6-20240127"
+  - "burari-da166f2d-20240127"
+  - "burari-f2c7d2ff-20240127"
+  - "burari-8705fea7-20240106"
+  - "burari-ebd6406d-20240106"
+  - "burari-7dfccc4a-20231216"
+  - "burari-2c294795-20231216"
+  - "burari-21af385e-20231216"
+  - "burari-fe65694b-20230923"
+  - "burari-dc404fcc-20230923"
+  - "burari-a72bfdd1-20230729"
+  - "burari-52fc4c4b-20230729"
+  - "burari-b29ee1ea-20230617"
+  - "burari-e976b9f9-20230610"
+  - "burari-d49af799-20230610"
+  - "burari-524abdb0-20230610"
+  - "burari-de18350d-20230527"
+  - "burari-c86ae360-20230429"
+  - "burari-8fce643e-20230429"
+  - "burari-374d17ca-20230415"
+  - "burari-a49badbd-20230415"
+  - "burari-cc6d27d4-20230401"
+  - "burari-1391285b-20230401"
+  - "burari-9cf69b8c-20230325"
+  - "burari-da4d5abe-20230325"
+  - "burari-956be33c-20230325"
+  - "burari-9899b262-20230311"
+  - "burari-280d2d1e-20230218"
+  - "burari-0e1668c6-20221210"
+  - "burari-05d3aa88-20221210"
+  - "burari-3f494c59-20221022"
+  - "burari-e4b7e8eb-20221022"
+  - "burari-4a83dfe3-20220917"
+  - "burari-bdc8146f-20220917"
+  - "burari-52dcf070-20220820"
+  - "burari-d5c0564b-20220806"
+  - "burari-32e31981-20220618"
+  - "burari-3ccc0b98-20220618"
+  - "burari-08edb511-20220514"
+  - "burari-95e95a29-20220507"
+  - "burari-baa1d3ec-20220430"
+  - "burari-d931b37e-20220423"
+  - "burari-45da9365-20220423"
+  - "burari-7669477b-20220129"
+  - "burari-19b0cc56-20220115"
+  - "burari-88e420f4-20220108"
+  - "burari-77304069-20211120"
+  - "burari-c6a953f7-20201205"
+  - "burari-ef8f9b20-20201114"
+  - "burari-b26b850c-20200411"
+  - "burari-a879df05-20200328"
+  - "burari-745236b3-20200328"
+  - "burari-53befe70-20200229"
+  - "burari-b4bb1408-20200104"
+  - "burari-6d84e76c-20200104"
+  - "burari-1816375f-20191214"
+  - "burari-97cf31e2-20191102"
+  - "burari-5fc1f39a-20190914"
+  - "burari-e2090bcd-20190831"
+  - "burari-404939c9-20190824"
+  - "burari-3b86bb2b-20190629"
+  - "burari-8d2380b5-20190629"
+  - "burari-5ba99aa3-20190629"
+  - "burari-a49429fa-20190601"
+siblings:
+  - ["東京", "/groups/burari/tokyo/", 482]
+  - ["埼玉", "/groups/burari/saitama/", 52]
+  - ["千葉", "/groups/burari/chiba/", 46]
+  - ["京都", "/groups/burari/kyoto/", 11]
+  - ["茨城", "/groups/burari/ibaraki/", 9]
+  - ["静岡", "/groups/burari/shizuoka/", 8]
+  - ["栃木", "/groups/burari/tochigi/", 5]
+  - ["群馬", "/groups/burari/gunma/", 5]
+  - ["宮城", "/groups/burari/miyagi/", 3]
+  - ["山梨", "/groups/burari/yamanashi/", 3]
+  - ["渋谷区", "/groups/burari/shibuya/", 46]
+  - ["新宿区", "/groups/burari/shinjuku/", 44]
+  - ["中央区", "/groups/burari/chuo/", 39]
+  - ["台東区", "/groups/burari/taito/", 35]
+  - ["港区", "/groups/burari/minato/", 34]
+  - ["千代田区", "/groups/burari/chiyoda/", 30]
+  - ["世田谷区", "/groups/burari/setagaya/", 28]
+  - ["足立区", "/groups/burari/adachi/", 21]
+  - ["豊島区", "/groups/burari/toshima/", 18]
+  - ["杉並区", "/groups/burari/suginami/", 17]
+  - ["品川区", "/groups/burari/shinagawa/", 15]
+  - ["目黒区", "/groups/burari/meguro/", 15]
+  - ["江東区", "/groups/burari/koto/", 14]
+  - ["文京区", "/groups/burari/bunkyo/", 13]
+  - ["大田区", "/groups/burari/ota/", 9]
+  - ["板橋区", "/groups/burari/itabashi/", 8]
+  - ["中野区", "/groups/burari/nakano/", 7]
+  - ["練馬区", "/groups/burari/nerima/", 7]
+  - ["北区", "/groups/burari/kita/", 6]
+  - ["江戸川区", "/groups/burari/edogawa/", 5]
+  - ["荒川区", "/groups/burari/arakawa/", 5]
+  - ["墨田区", "/groups/burari/sumida/", 5]
+  - ["葛飾区", "/groups/burari/katsushika/", 4]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["haiji", "/groups/haiji/kanagawa/", 133]
+  - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]
+  - ["machichuka", "/groups/machichuka/kanagawa/", 74]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/kanagawa/", 40]
+  - ["susuru", "/groups/susuru/kanagawa/", 38]
+  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/kanagawa/", 20]
+  - ["max_suzuki", "/groups/max-suzuki/kanagawa/", 19]
+  - ["zousan", "/groups/zousan/kanagawa/", 18]
+  - ["arashi", "/groups/arashi/kanagawa/", 17]
+  - ["west", "/groups/west/kanagawa/", 17]
+  - ["nogizaka46", "/groups/nogizaka46/kanagawa/", 14]
+---

@@ -1,0 +1,30 @@
+---
+title: "BTSの東京の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
+description: "【2026年12月時点】BTSが東京都で訪れたお店5軒の聖地巡礼・ロケ地まとめ。食事3軒・ラーメン2軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: kpop_bts
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/kpop-bts/tokyo/
+shop_count: 5
+ids:
+  - "kpop_bts-so_ten-"
+  - "kpop_bts-b61c20ce-"
+  - "kpop_bts-red_rock-"
+  - "kpop_bts-fc7b6f31-"
+  - "kpop_bts-coco-"
+siblings: []
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+---

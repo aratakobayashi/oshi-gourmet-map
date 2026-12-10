@@ -24,6 +24,7 @@ echo "=== ③ 一覧・近くの店・検索用データ生成（_data/*.json �
 python scripts/build_site_data.py
 python scripts/refresh_group_titles.py
 python scripts/page_facts.py  # グループ・一覧ページの数字の要点・FAQ・タイトル（_data/page_facts.json。refresh_group_titles のあと）
+python scripts/area_pages.py  # グループ×エリアの一覧（_area_pages/・_data/area_ix.json。page_facts のあと）
 python scripts/enrich_rows.py >/dev/null  # まとめ記事のお店の行に、頼んだ物・座った席を書き足す（何度実行しても同じ）
 
 echo ""
@@ -38,7 +39,7 @@ fi
 
 echo ""
 echo "=== ④ git add ==="
-git add _shop_pages/ _list_pages/ _group_pages/ _data/ data/explore.json
+git add _shop_pages/ _list_pages/ _group_pages/ _area_pages/ _data/ data/explore.json
 
 # 変更がある場合のみコミット
 if git diff --cached --quiet; then

@@ -1,0 +1,145 @@
+---
+title: "町中華で飲ろうぜの神奈川の聖地巡礼・ロケ地グルメ74軒【2026年12月】"
+description: "【2026年12月時点】町中華で飲ろうぜに神奈川県で出てきたお店74軒の聖地巡礼・ロケ地まとめ。中華74軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: machichuka
+area_kind: pref
+area: "神奈川県"
+area_name: "神奈川"
+permalink: /groups/machichuka/kanagawa/
+shop_count: 74
+ids:
+  - "machichuka-ae94e562-20261109"
+  - "machichuka-2f48a393-20261109"
+  - "machichuka-98b29f7a-20261109"
+  - "machichuka-51997062-20261026"
+  - "machichuka-74583bdc-20261005"
+  - "machichuka-a607b535-20261005"
+  - "machichuka-8736e23f-20260907"
+  - "machichuka-1f39b486-20260907"
+  - "machichuka-c4856aa2-20260727"
+  - "machichuka-d3d1704c-20260720"
+  - "machichuka-2b469589-20260720"
+  - "machichuka-97163a52-20260720"
+  - "machichuka-78f8734e-20260713"
+  - "machichuka-0ba35b4f-20260713"
+  - "machichuka-71e873d6-20260713"
+  - "machichuka-86d19156-20260713"
+  - "machichuka-d67ef6e9-20260706"
+  - "machichuka-c393d1d4-20260706"
+  - "machichuka-ef7b9642-20260706"
+  - "machichuka-e2570268-20260706"
+  - "machichuka-1b1188a3-20260427"
+  - "machichuka-19591ee7-20260427"
+  - "machichuka-831b3123-20260427"
+  - "machichuka-2058a8d2-20250602"
+  - "machichuka-ccfadc20-20250602"
+  - "machichuka-d2e8bd2f-20250421"
+  - "machichuka-e629ca97-20250421"
+  - "machichuka-bee8e527-20250317"
+  - "machichuka-a2ac2794-20250317"
+  - "machichuka-3bf66252-20240708"
+  - "machichuka-c21e511c-20240708"
+  - "machichuka-c2e21bfa-20240311"
+  - "machichuka-d20cf811-20240311"
+  - "machichuka-57103f2b-20240205"
+  - "machichuka-11dc8b07-20240205"
+  - "machichuka-1ab70203-20230717"
+  - "machichuka-b13a0c44-20230703"
+  - "machichuka-42fb180d-20230703"
+  - "machichuka-d9639d5d-20230703"
+  - "machichuka-bd6f5007-20230703"
+  - "machichuka-8a03c321-20230508"
+  - "machichuka-f371e453-20230508"
+  - "machichuka-06837a7f-20221227"
+  - "machichuka-3a6d1250-20221227"
+  - "machichuka-29c8c686-20221227"
+  - "machichuka-9625cf65-20221227"
+  - "machichuka-b8c9966b-20221220"
+  - "machichuka-ba1c9de8-20221220"
+  - "machichuka-f2e90c1c-20221220"
+  - "machichuka-e5b6ad31-20221220"
+  - "machichuka-cb691d25-20220510"
+  - "machichuka-a97b6797-20220510"
+  - "machichuka-7fb91afd-20210816"
+  - "machichuka-ce10887f-20210726"
+  - "machichuka-fbe8b7aa-20210726"
+  - "machichuka-eaede3a4-20210308"
+  - "machichuka-7d0b527d-20210308"
+  - "machichuka-da81f2fb-20200928"
+  - "machichuka-657a844d-20200928"
+  - "machichuka-e510c24b-20200309"
+  - "machichuka-bc82a7f4-20200309"
+  - "machichuka-079abbbc-20200203"
+  - "machichuka-d5c9eab4-20200203"
+  - "machichuka-d73432d4-20200203"
+  - "machichuka-3c98056a-20200203"
+  - "machichuka-fff90e30-20200203"
+  - "machichuka-2beb2f4c-20200113"
+  - "machichuka-8a770550-20200113"
+  - "machichuka-39551e3a-20191202"
+  - "machichuka-1eabe7eb-20191202"
+  - "machichuka-29db0da4-20191104"
+  - "machichuka-fc0b6e80-20191104"
+  - "machichuka-ea69664d-20191014"
+  - "machichuka-1b183cc0-20191014"
+siblings:
+  - ["東京", "/groups/machichuka/tokyo/", 417]
+  - ["埼玉", "/groups/machichuka/saitama/", 43]
+  - ["千葉", "/groups/machichuka/chiba/", 32]
+  - ["大阪", "/groups/machichuka/osaka/", 16]
+  - ["静岡", "/groups/machichuka/shizuoka/", 15]
+  - ["愛知", "/groups/machichuka/aichi/", 13]
+  - ["青森", "/groups/machichuka/aomori/", 7]
+  - ["福岡", "/groups/machichuka/fukuoka/", 6]
+  - ["石川", "/groups/machichuka/ishikawa/", 6]
+  - ["茨城", "/groups/machichuka/ibaraki/", 6]
+  - ["新潟", "/groups/machichuka/niigata/", 5]
+  - ["宮城", "/groups/machichuka/miyagi/", 5]
+  - ["岩手", "/groups/machichuka/iwate/", 5]
+  - ["北海道", "/groups/machichuka/hokkaido/", 4]
+  - ["熊本", "/groups/machichuka/kumamoto/", 4]
+  - ["広島", "/groups/machichuka/hiroshima/", 4]
+  - ["山梨", "/groups/machichuka/yamanashi/", 4]
+  - ["栃木", "/groups/machichuka/tochigi/", 3]
+  - ["鳥取", "/groups/machichuka/tottori/", 3]
+  - ["鹿児島", "/groups/machichuka/kagoshima/", 3]
+  - ["兵庫", "/groups/machichuka/hyogo/", 3]
+  - ["長崎", "/groups/machichuka/nagasaki/", 3]
+  - ["山形", "/groups/machichuka/yamagata/", 3]
+  - ["大田区", "/groups/machichuka/ota/", 32]
+  - ["世田谷区", "/groups/machichuka/setagaya/", 30]
+  - ["台東区", "/groups/machichuka/taito/", 24]
+  - ["足立区", "/groups/machichuka/adachi/", 24]
+  - ["江戸川区", "/groups/machichuka/edogawa/", 24]
+  - ["葛飾区", "/groups/machichuka/katsushika/", 23]
+  - ["江東区", "/groups/machichuka/koto/", 22]
+  - ["板橋区", "/groups/machichuka/itabashi/", 20]
+  - ["新宿区", "/groups/machichuka/shinjuku/", 19]
+  - ["杉並区", "/groups/machichuka/suginami/", 19]
+  - ["品川区", "/groups/machichuka/shinagawa/", 17]
+  - ["墨田区", "/groups/machichuka/sumida/", 13]
+  - ["渋谷区", "/groups/machichuka/shibuya/", 13]
+  - ["練馬区", "/groups/machichuka/nerima/", 12]
+  - ["千代田区", "/groups/machichuka/chiyoda/", 12]
+  - ["中央区", "/groups/machichuka/chuo/", 11]
+  - ["荒川区", "/groups/machichuka/arakawa/", 11]
+  - ["北区", "/groups/machichuka/kita/", 11]
+  - ["豊島区", "/groups/machichuka/toshima/", 11]
+  - ["中野区", "/groups/machichuka/nakano/", 9]
+  - ["目黒区", "/groups/machichuka/meguro/", 9]
+  - ["港区", "/groups/machichuka/minato/", 8]
+  - ["文京区", "/groups/machichuka/bunkyo/", 5]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["haiji", "/groups/haiji/kanagawa/", 133]
+  - ["burari", "/groups/burari/kanagawa/", 127]
+  - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/kanagawa/", 40]
+  - ["susuru", "/groups/susuru/kanagawa/", 38]
+  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/kanagawa/", 20]
+  - ["max_suzuki", "/groups/max-suzuki/kanagawa/", 19]
+  - ["zousan", "/groups/zousan/kanagawa/", 18]
+  - ["arashi", "/groups/arashi/kanagawa/", 17]
+  - ["west", "/groups/west/kanagawa/", 17]
+  - ["nogizaka46", "/groups/nogizaka46/kanagawa/", 14]
+---

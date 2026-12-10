@@ -1,0 +1,216 @@
+---
+title: "SUSURU TV.の東京の聖地巡礼・ロケ地グルメ153軒【2026年12月】"
+description: "【2026年12月時点】SUSURU TV.が東京都で訪れたお店153軒の聖地巡礼・ロケ地まとめ。ラーメン144軒・中華7軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: susuru
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/susuru/tokyo/
+shop_count: 153
+ids:
+  - "susuru-16269e0d-20261012"
+  - "susuru-a899741e-20261008"
+  - "susuru-67bc687d-20260924"
+  - "susuru-60cd0fad-20260924"
+  - "susuru-f86d66b3-20260922"
+  - "susuru-8bcfcd06-20260921"
+  - "susuru-e9a6df7c-20260919"
+  - "susuru-2516b435-20260917"
+  - "susuru-d15ef570-20260915"
+  - "susuru-ae6cdb87-20260915"
+  - "susuru-b8ff264e-20260914"
+  - "susuru-aa22f454-20260912"
+  - "susuru-194d5efb-20260911"
+  - "susuru-e79bbd39-20260903"
+  - "susuru-9dba3141-20260902"
+  - "susuru-b6c0f06d-20260822"
+  - "susuru-914db90d-20260818"
+  - "susuru-d4d09f85-20260814"
+  - "susuru-4675cb7c-20260807"
+  - "susuru-b0641ed4-20260801"
+  - "susuru-acbc1d4d-20260730"
+  - "susuru-2c1fbae9-20260728"
+  - "susuru-64da4880-20260727"
+  - "susuru-97a828ee-20260726"
+  - "susuru-98afb2f1-20260724"
+  - "susuru-485c09b8-20260723"
+  - "susuru-7e89de13-20260722"
+  - "susuru-da12e729-20260720"
+  - "susuru-65f96c24-20260720"
+  - "susuru-94e14cd5-20260709"
+  - "susuru-f56ddf19-20260708"
+  - "susuru-7db96ab8-20260706"
+  - "susuru-2a7e0d7c-20260705"
+  - "susuru-53be527b-20260703"
+  - "susuru-4bc2e772-20260629"
+  - "susuru-8a944d6c-20260627"
+  - "susuru-6dc7ebc0-20260618"
+  - "susuru-29ffce94-20260617"
+  - "susuru-a35421ea-20260615"
+  - "susuru-8c11d00d-20260604"
+  - "susuru-19290702-20260602"
+  - "susuru-d8217213-20260601"
+  - "susuru-4b3853ab-20260525"
+  - "susuru-f1796da1-20260524"
+  - "susuru-bd5ce977-20260517"
+  - "susuru-6141ffd6-20260516"
+  - "susuru-d0584cea-20260516"
+  - "susuru-8aea7bb7-20260516"
+  - "susuru-4ccb8368-20260516"
+  - "susuru-a1927c09-20260516"
+  - "susuru-18d5f757-20260515"
+  - "susuru-806f63b7-20260512"
+  - "susuru-293994b4-20260507"
+  - "susuru-5e2740b9-20260503"
+  - "susuru-fd24e75b-20260428"
+  - "susuru-3306734c-20260427"
+  - "susuru-7a67d462-20260426"
+  - "susuru-cbcffab9-20260426"
+  - "susuru-4aff8d25-20260426"
+  - "susuru-a7083b47-20260422"
+  - "susuru-f9ae8f9c-20260421"
+  - "susuru-fef76d26-20260420"
+  - "susuru-7bce0ebb-20260414"
+  - "susuru-d052c9bb-20260413"
+  - "susuru-93d7a9a2-20260413"
+  - "susuru-8745468c-20260406"
+  - "susuru-fc39d963-20260402"
+  - "susuru-f6442b0b-20260329"
+  - "susuru-69936a92-20260321"
+  - "susuru-87e2b7fd-20260317"
+  - "susuru-e12f7def-20260315"
+  - "susuru-ecb51b48-20260314"
+  - "susuru-204ed64d-20260313"
+  - "susuru-2f895f0f-20260312"
+  - "susuru-caeeaece-20260311"
+  - "susuru-fc85336c-20260310"
+  - "susuru-c5dcd878-20260309"
+  - "susuru-ce8cdfb1-20260308"
+  - "susuru-b60b3d13-20260306"
+  - "susuru-07ed7122-20260305"
+  - "susuru-ee0bc2c4-20260304"
+  - "susuru-60f56300-20260303"
+  - "susuru-61771a1b-20260301"
+  - "susuru-2f26fe1a-20260227"
+  - "susuru-3b74a4de-20260226"
+  - "susuru-cf60037c-20260224"
+  - "susuru-e833b4ed-20260222"
+  - "susuru-d5466557-20260219"
+  - "susuru-4b466bac-20260218"
+  - "susuru-d27f2a50-20260216"
+  - "susuru-7bc75b86-20260214"
+  - "susuru-13a3c72e-20260210"
+  - "susuru-73dce357-20260206"
+  - "susuru-6dbc9866-20260127"
+  - "susuru-356176a3-20260126"
+  - "susuru-c8297d0f-20260124"
+  - "susuru-2b2a3575-20260116"
+  - "susuru-e0eb4c8b-20260114"
+  - "susuru-baf5f3cb-20260114"
+  - "susuru-90ae377f-20260114"
+  - "susuru-0c9cf5e8-20260113"
+  - "susuru-a6d2eedd-20260112"
+  - "susuru-11c8f9f2-20260112"
+  - "susuru-8bf7ca2c-20260109"
+  - "susuru-460d1e5c-20260107"
+  - "susuru-e3e5b1d8-20260105"
+  - "susuru-0272cd7f-20251228"
+  - "susuru-a8c6ea51-20251226"
+  - "susuru-92112d1d-20251223"
+  - "susuru-77e16f3e-20251222"
+  - "susuru-c937644b-20251221"
+  - "susuru-faa908cd-20251220"
+  - "susuru-8114b9de-20251219"
+  - "susuru-13a7ef3d-20251219"
+  - "susuru-26d98894-20251219"
+  - "susuru-acfc4e0d-20251214"
+  - "susuru-5bd948f0-20251213"
+  - "susuru-d51efe86-20251208"
+  - "susuru-8d1e9311-20251208"
+  - "susuru-5f076f46-20251208"
+  - "susuru-d06637c9-20251206"
+  - "susuru-87581c06-20251205"
+  - "susuru-d3310609-20251204"
+  - "susuru-240522cf-20251128"
+  - "susuru-f3f770d5-20251127"
+  - "susuru-921d25ab-20251116"
+  - "susuru-ae1e2c08-20251103"
+  - "susuru-d0397256-20251102"
+  - "susuru-8199b0a7-20251024"
+  - "susuru-e8f495de-20251023"
+  - "susuru-88b81b7a-20251021"
+  - "susuru-50b3f828-20251019"
+  - "susuru-1b5c62d1-20251018"
+  - "susuru-2bdac6a8-20251014"
+  - "susuru-ba41c8a6-20251010"
+  - "susuru-27e39733-20251010"
+  - "susuru-1b23a953-20251006"
+  - "susuru-5fd718cb-20251004"
+  - "susuru-e5885589-20251002"
+  - "susuru-75f8e93c-20251001"
+  - "susuru-243e0fb0-20250925"
+  - "susuru-a835a4b9-20250924"
+  - "susuru-a9b7e698-20250921"
+  - "susuru-a5ddac83-20250919"
+  - "susuru-cdeb51a1-20250915"
+  - "susuru-546b5939-20250913"
+  - "susuru-8b9eff2b-20250912"
+  - "susuru-ea47c308-20250912"
+  - "susuru-e2167b1a-20250912"
+  - "susuru-d29a96e6-20250911"
+  - "susuru-3be24123-20250910"
+  - "susuru-af9a35c2-20250908"
+  - "susuru-605616a3-20250906"
+siblings:
+  - ["千葉", "/groups/susuru/chiba/", 49]
+  - ["神奈川", "/groups/susuru/kanagawa/", 38]
+  - ["埼玉", "/groups/susuru/saitama/", 24]
+  - ["茨城", "/groups/susuru/ibaraki/", 16]
+  - ["愛知", "/groups/susuru/aichi/", 12]
+  - ["栃木", "/groups/susuru/tochigi/", 12]
+  - ["群馬", "/groups/susuru/gunma/", 9]
+  - ["山形", "/groups/susuru/yamagata/", 9]
+  - ["福島", "/groups/susuru/fukushima/", 9]
+  - ["大阪", "/groups/susuru/osaka/", 8]
+  - ["青森", "/groups/susuru/aomori/", 8]
+  - ["新潟", "/groups/susuru/niigata/", 6]
+  - ["宮城", "/groups/susuru/miyagi/", 5]
+  - ["福岡", "/groups/susuru/fukuoka/", 5]
+  - ["京都", "/groups/susuru/kyoto/", 5]
+  - ["北海道", "/groups/susuru/hokkaido/", 5]
+  - ["岩手", "/groups/susuru/iwate/", 4]
+  - ["静岡", "/groups/susuru/shizuoka/", 3]
+  - ["富山", "/groups/susuru/toyama/", 3]
+  - ["新宿区", "/groups/susuru/shinjuku/", 12]
+  - ["豊島区", "/groups/susuru/toshima/", 11]
+  - ["港区", "/groups/susuru/minato/", 10]
+  - ["千代田区", "/groups/susuru/chiyoda/", 9]
+  - ["渋谷区", "/groups/susuru/shibuya/", 9]
+  - ["板橋区", "/groups/susuru/itabashi/", 7]
+  - ["大田区", "/groups/susuru/ota/", 7]
+  - ["杉並区", "/groups/susuru/suginami/", 7]
+  - ["練馬区", "/groups/susuru/nerima/", 7]
+  - ["中野区", "/groups/susuru/nakano/", 6]
+  - ["中央区", "/groups/susuru/chuo/", 5]
+  - ["世田谷区", "/groups/susuru/setagaya/", 5]
+  - ["品川区", "/groups/susuru/shinagawa/", 5]
+  - ["江東区", "/groups/susuru/koto/", 5]
+  - ["目黒区", "/groups/susuru/meguro/", 5]
+  - ["台東区", "/groups/susuru/taito/", 4]
+  - ["葛飾区", "/groups/susuru/katsushika/", 4]
+  - ["江戸川区", "/groups/susuru/edogawa/", 4]
+  - ["足立区", "/groups/susuru/adachi/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+  - ["kingprince", "/groups/kingprince/tokyo/", 92]
+---

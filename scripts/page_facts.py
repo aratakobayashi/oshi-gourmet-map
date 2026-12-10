@@ -60,7 +60,9 @@ def is_drama(items):
 def source_of(s):
     t = s.get('program') or ''
     if not t and s.get('source_video_title'):
-        t = s['source_video_title'][:40]
+        t = re.sub(r'\s*[（(][^）)]*[）)]?\s*$', '', s['source_video_title']).strip()
+        if len(t) > 40:
+            t = t[:40] + '…'
     return t
 
 

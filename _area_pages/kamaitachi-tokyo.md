@@ -1,0 +1,49 @@
+---
+title: "かまいたちの東京の聖地巡礼・ロケ地グルメ20軒【2026年12月】"
+description: "【2026年12月時点】かまいたちが東京都で訪れたお店20軒の聖地巡礼・ロケ地まとめ。浅草駅・新大久保駅の近くなど、食事7軒・居酒屋5軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: kamaitachi
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/kamaitachi/tokyo/
+shop_count: 20
+ids:
+  - "kamaitachi-380c2d89-"
+  - "kamaitachi-a10db015-"
+  - "kamaitachi-6ce06b6f-"
+  - "kamaitachi-097127ba-"
+  - "kamaitachi-e20cd59a-"
+  - "42097406"
+  - "c3e33c89"
+  - "f7bda032"
+  - "93e70793"
+  - "d73ac844"
+  - "b90223d2"
+  - "89997d4c"
+  - "a4bd726e"
+  - "9343030b"
+  - "4eefdbb5"
+  - "9d85a687"
+  - "50d01f75"
+  - "9b56b88f"
+  - "eaf09308"
+  - "b0e083de"
+siblings:
+  - ["台東区", "/groups/kamaitachi/taito/", 6]
+  - ["新宿区", "/groups/kamaitachi/shinjuku/", 4]
+  - ["世田谷区", "/groups/kamaitachi/setagaya/", 3]
+  - ["杉並区", "/groups/kamaitachi/suginami/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+---

@@ -1,0 +1,156 @@
+---
+title: "おとな旅あるき旅の大阪の聖地巡礼・ロケ地グルメ116軒【2026年12月】"
+description: "【2026年12月時点】おとな旅あるき旅に大阪府で出てきたお店116軒の聖地巡礼・ロケ地まとめ。居酒屋40軒・和食30軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: otonatabi
+area_kind: pref
+area: "大阪府"
+area_name: "大阪"
+permalink: /groups/otonatabi/osaka/
+shop_count: 116
+ids:
+  - "otonatabi-aaa7879c-20261003"
+  - "otonatabi-3c26a1e9-20261003"
+  - "otonatabi-16a4e519-20261003"
+  - "otonatabi-9d8618f4-20261003"
+  - "otonatabi-a68c39d1-20261003"
+  - "otonatabi-470872a9-20261003"
+  - "otonatabi-474ace6c-20261003"
+  - "otonatabi-4af6a697-20260502"
+  - "otonatabi-36933741-20260502"
+  - "otonatabi-4c97df2a-20260502"
+  - "otonatabi-74dc0f3b-20260502"
+  - "otonatabi-d487b406-20260502"
+  - "otonatabi-c12573b1-20260418"
+  - "otonatabi-391922ee-20260418"
+  - "otonatabi-db451183-20260418"
+  - "otonatabi-5b8fd27a-20260228"
+  - "otonatabi-e93cba68-20260228"
+  - "otonatabi-b0584a2c-20260228"
+  - "otonatabi-2fcc526b-20260228"
+  - "otonatabi-3132b444-20260228"
+  - "otonatabi-1dd5f873-20260228"
+  - "otonatabi-109f7cd2-20260228"
+  - "otonatabi-d2cf1acd-20260228"
+  - "otonatabi-9833d5c2-20251213"
+  - "otonatabi-ccfe72a2-20251213"
+  - "otonatabi-26243da1-20251213"
+  - "otonatabi-d6aea7e7-20251129"
+  - "otonatabi-645ab2b2-20251129"
+  - "otonatabi-f396cf80-20251129"
+  - "otonatabi-bf01d26e-20251108"
+  - "otonatabi-ffd8895d-20251108"
+  - "otonatabi-8f068381-20251108"
+  - "otonatabi-06f49a67-20251108"
+  - "otonatabi-23afbdbf-20251018"
+  - "otonatabi-a67421bc-20251018"
+  - "otonatabi-cfc28a97-20251018"
+  - "otonatabi-54ff4fb6-20251018"
+  - "otonatabi-2b8c7d41-20251018"
+  - "otonatabi-8cfbc0c3-20251018"
+  - "otonatabi-13bb25ef-20251018"
+  - "otonatabi-0d33d14d-20250913"
+  - "otonatabi-79fd089d-20250913"
+  - "otonatabi-fb917dee-20250913"
+  - "otonatabi-22b6ec82-20250628"
+  - "otonatabi-12d9d9f0-20250628"
+  - "otonatabi-f9860387-20250628"
+  - "otonatabi-f58e4201-20250614"
+  - "otonatabi-2e4ebfa4-20250614"
+  - "otonatabi-91912a6b-20250614"
+  - "otonatabi-f77b1fab-20250531"
+  - "otonatabi-b7985d68-20250531"
+  - "otonatabi-dcc433f4-20250531"
+  - "otonatabi-2f89002d-20250531"
+  - "otonatabi-c6f89e55-20250531"
+  - "otonatabi-b8502528-20250531"
+  - "otonatabi-6a7ddaa0-20250419"
+  - "otonatabi-50278104-20250419"
+  - "otonatabi-7bd1e214-20250419"
+  - "otonatabi-16e7cc25-20250419"
+  - "otonatabi-aa6a60fb-20250419"
+  - "otonatabi-5c3e6c31-20250329"
+  - "otonatabi-a3de31c0-20250329"
+  - "otonatabi-0766ad18-20250329"
+  - "otonatabi-6b54b3b2-20250329"
+  - "otonatabi-56f87570-20250315"
+  - "otonatabi-2433b27f-20250315"
+  - "otonatabi-de295d26-20250315"
+  - "otonatabi-6726da9d-20250201"
+  - "otonatabi-2aa5e500-20250201"
+  - "otonatabi-f6a11eeb-20250201"
+  - "otonatabi-cf53dba8-20250201"
+  - "otonatabi-54cb3209-20241214"
+  - "otonatabi-7ac3c0c1-20241214"
+  - "otonatabi-24ea2908-20241214"
+  - "otonatabi-35954996-20241214"
+  - "otonatabi-507a4017-20241214"
+  - "otonatabi-dfceb8a4-20241214"
+  - "otonatabi-c0e6569d-20241214"
+  - "otonatabi-24e68f6b-20241123"
+  - "otonatabi-daab68f2-20241123"
+  - "otonatabi-1a65f552-20241123"
+  - "otonatabi-f2e48347-20241123"
+  - "otonatabi-b294605a-20241019"
+  - "otonatabi-a530775c-20241019"
+  - "otonatabi-bf563ee7-20241019"
+  - "otonatabi-1a79f0b6-20241019"
+  - "otonatabi-41f2237c-20240803"
+  - "otonatabi-d8debbf7-20240803"
+  - "otonatabi-27852380-20240803"
+  - "otonatabi-24661eff-20240803"
+  - "otonatabi-006a2c85-20240803"
+  - "otonatabi-77293864-20240803"
+  - "otonatabi-49ffbe2a-20240803"
+  - "otonatabi-cdffb5b1-20240608"
+  - "otonatabi-473841ba-20240608"
+  - "otonatabi-d43c2f25-20240504"
+  - "otonatabi-878639e9-20240504"
+  - "otonatabi-a786b37a-20240406"
+  - "otonatabi-d8e6d280-20240406"
+  - "otonatabi-dab61ea5-20240330"
+  - "otonatabi-41c0b2de-20240330"
+  - "otonatabi-a3ae4c8c-20240330"
+  - "otonatabi-95a55e9f-20240330"
+  - "otonatabi-e4f06f13-20240302"
+  - "otonatabi-f41263b5-20240302"
+  - "otonatabi-387dc04a-20240302"
+  - "otonatabi-b51d5a40-20240302"
+  - "otonatabi-30851176-20240217"
+  - "otonatabi-40c7241d-20240217"
+  - "otonatabi-42d10ba9-20240217"
+  - "otonatabi-e7065617-20231223"
+  - "otonatabi-a01f5c03-20231223"
+  - "otonatabi-868c1a67-20231223"
+  - "otonatabi-1f985be1-20231021"
+  - "otonatabi-16c641ca-20231021"
+  - "otonatabi-94d48b9c-20231021"
+siblings:
+  - ["兵庫", "/groups/otonatabi/hyogo/", 74]
+  - ["京都", "/groups/otonatabi/kyoto/", 62]
+  - ["奈良", "/groups/otonatabi/nara/", 44]
+  - ["滋賀", "/groups/otonatabi/shiga/", 39]
+  - ["和歌山", "/groups/otonatabi/wakayama/", 21]
+  - ["山口", "/groups/otonatabi/yamaguchi/", 15]
+  - ["島根", "/groups/otonatabi/shimane/", 10]
+  - ["広島", "/groups/otonatabi/hiroshima/", 10]
+  - ["岡山", "/groups/otonatabi/okayama/", 8]
+  - ["福岡", "/groups/otonatabi/fukuoka/", 7]
+  - ["長崎", "/groups/otonatabi/nagasaki/", 6]
+  - ["福井", "/groups/otonatabi/fukui/", 5]
+  - ["熊本", "/groups/otonatabi/kumamoto/", 4]
+  - ["鳥取", "/groups/otonatabi/tottori/", 4]
+  - ["石川", "/groups/otonatabi/ishikawa/", 4]
+others:
+  - ["jinsei_saiko", "/groups/jinsei-saiko/osaka/", 78]
+  - ["ohaasa", "/groups/ohaasa/osaka/", 70]
+  - ["shinoken", "/groups/shinoken/osaka/", 51]
+  - ["news_okaeri", "/groups/news-okaeri/osaka/", 18]
+  - ["zousan", "/groups/zousan/osaka/", 18]
+  - ["machichuka", "/groups/machichuka/osaka/", 16]
+  - ["agroup", "/groups/agroup/osaka/", 11]
+  - ["naniwa", "/groups/naniwa/osaka/", 10]
+  - ["nogizaka46", "/groups/nogizaka46/osaka/", 10]
+  - ["kingprince", "/groups/kingprince/osaka/", 10]
+  - ["susuru", "/groups/susuru/osaka/", 8]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/osaka/", 7]
+---

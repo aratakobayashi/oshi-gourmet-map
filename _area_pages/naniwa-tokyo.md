@@ -1,0 +1,131 @@
+---
+title: "なにわ男子の東京の聖地巡礼・ロケ地グルメ88軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が東京都で訪れたお店88軒の聖地巡礼・ロケ地まとめ。銀座駅・渋谷駅の近くなど、カフェ24軒・食事22軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: naniwa
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/naniwa/tokyo/
+shop_count: 88
+ids:
+  - "naniwa-goddog-20260313"
+  - "naniwa-getti-20260313"
+  - "naniwa-ygyg-20260313"
+  - "naniwa-neo_nice_burger-20260123"
+  - "naniwa-d401a13e-20260123"
+  - "naniwa-6e681b2c-20260123"
+  - "naniwa-87719514-20260123"
+  - "naniwa-the_matcha_tokyo_har-20251212"
+  - "naniwa-cheesetable-20251017"
+  - "naniwa-d355c504-20251017"
+  - "naniwa-bf5833e4-20251017"
+  - "naniwa-06078d89-20251017"
+  - "burari-c8abfc31-20250927"
+  - "naniwa-pizzeria_il_vicolo-20250711"
+  - "naniwa-rahmeneddie-20250711"
+  - "naniwa-967fc4f7-20250711"
+  - "naniwa-surabi-20250711"
+  - "naniwa-street_churros-20250711"
+  - "naniwa-22238bdc-20250516"
+  - "naniwa-76a10e70-20250516"
+  - "naniwa-nib-20250411"
+  - "naniwa-glace_letoile-20250411"
+  - "naniwa-park_store-20250411"
+  - "naniwa-the_cookie_594-20250411"
+  - "naniwa-intellctuary-20250321"
+  - "naniwa-9502d159-20250321"
+  - "naniwa-ajillo-20250321"
+  - "naniwa-coins-20250314"
+  - "naniwa-fb72a84f-20250314"
+  - "naniwa-678a5e60-20250314"
+  - "naniwa-coco-202412"
+  - "naniwa-739d194f-20240321"
+  - "naniwa-460adc19-20240209"
+  - "naniwa-14f81629-20240126"
+  - "naniwa-abc_farm-20240126"
+  - "naniwa-lattencos-20240105"
+  - "naniwa-oh_bhaiya-20240105"
+  - "naniwa-21-20231103"
+  - "naniwa-51fb8923-20231103"
+  - "naniwa-kakigori_cafe_bar_ye-20231103"
+  - "naniwa-83054c77-20231103"
+  - "naniwa-6dbb8956-20231027"
+  - "naniwa-76bc3877-20231020"
+  - "naniwa-annorum-20231020"
+  - "naniwa-tera_cafe_shien_zojo-20231020"
+  - "naniwa-5bd1f25b-20231020"
+  - "naniwa-monnaka_coffee-20230901"
+  - "naniwa-merci_life_organics-20230901"
+  - "naniwa-d9ed0eff-20230901"
+  - "naniwa-2f3299d3-20230818"
+  - "naniwa-7f749e04-20230818"
+  - "naniwa-3692a4dc-20230818"
+  - "naniwa-606d04cb-20230818"
+  - "naniwa-88584f67-20230721"
+  - "naniwa-cafe_capyba-20230623"
+  - "naniwa-785ed299-20230623"
+  - "naniwa-4a80cda9-20230602"
+  - "naniwa-a282a6b1-20230602"
+  - "naniwa-1d6e8883-20230602"
+  - "naniwa-376379fa-20230505"
+  - "naniwa-3953b460-20220210"
+  - "naniwa-2952f398-20220210"
+  - "naniwa-ecf1fc97-20220708"
+  - "naniwa-nautilus-20220708"
+  - "naniwa-269b1b4d-20220708"
+  - "naniwa-9e2c851d-20220701"
+  - "naniwa-a9a20a89-20220520"
+  - "naniwa-795165bd-20220520"
+  - "naniwa-kamera-20220422"
+  - "naniwa-883c81e1-202204"
+  - "naniwa-d13107cb-20220415"
+  - "naniwa-56665469-20211217"
+  - "naniwa-987ebf82-20211217"
+  - "naniwa-06702518-20211217"
+  - "naniwa-doowop-20211126"
+  - "naniwa-crispys_burger-20211126"
+  - "naniwa-akiba-20211126"
+  - "naniwa-4cfc66d4-20211119"
+  - "naniwa-9b0684c4-20211119"
+  - "naniwa-meat_it-20211029"
+  - "naniwa-22c5cab0-20211029"
+  - "naniwa-trufflebakery-20211001"
+  - "naniwa-le_bresso-202110"
+  - "naniwa-pst-20210820"
+  - "naniwa-753a6c5f-"
+  - "naniwa-cafe_ichifuji-"
+  - "naniwa-9d3720a8-"
+  - "naniwa-cafe_yue-"
+siblings:
+  - ["静岡", "/groups/naniwa/shizuoka/", 15]
+  - ["大阪", "/groups/naniwa/osaka/", 10]
+  - ["神奈川", "/groups/naniwa/kanagawa/", 8]
+  - ["埼玉", "/groups/naniwa/saitama/", 5]
+  - ["愛知", "/groups/naniwa/aichi/", 4]
+  - ["京都", "/groups/naniwa/kyoto/", 4]
+  - ["千葉", "/groups/naniwa/chiba/", 3]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
+  - ["港区", "/groups/naniwa/minato/", 10]
+  - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["千代田区", "/groups/naniwa/chiyoda/", 8]
+  - ["中央区", "/groups/naniwa/chuo/", 7]
+  - ["台東区", "/groups/naniwa/taito/", 6]
+  - ["目黒区", "/groups/naniwa/meguro/", 5]
+  - ["豊島区", "/groups/naniwa/toshima/", 5]
+  - ["品川区", "/groups/naniwa/shinagawa/", 4]
+  - ["世田谷区", "/groups/naniwa/setagaya/", 4]
+  - ["江東区", "/groups/naniwa/koto/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+---

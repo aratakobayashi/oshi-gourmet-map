@@ -1,0 +1,155 @@
+---
+title: "WEST.の東京の聖地巡礼・ロケ地グルメ111軒【2026年12月】"
+description: "【2026年12月時点】WEST.が東京都で訪れたお店111軒の聖地巡礼・ロケ地まとめ。恵比寿駅・浅草駅の近くなど、食事42軒・居酒屋20軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: west
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/west/tokyo/
+shop_count: 111
+ids:
+  - "west-0982d8ce-20260803"
+  - "west-8a20700c-20260803"
+  - "west-8f8a901e-20260723"
+  - "west-96851ce9-20260720"
+  - "west-23d5edb9-20260713"
+  - "west-960ca128-20260608"
+  - "west-facb2f6d-20260604"
+  - "west-829afe1c-20260420"
+  - "west-e1173825-20260316"
+  - "west-a9ae03bc-20260223"
+  - "west-b244f3a1-20260212"
+  - "west-122217bc-20260209"
+  - "west-59027faa-20251229"
+  - "west-c3ca1b5b-20251120"
+  - "west-7161e327-"
+  - "west-e280b3bf-"
+  - "west-gion-"
+  - "west-09239a1c-20250619"
+  - "west-3d98a248-20250619"
+  - "west-f4127b2d-20250529"
+  - "west-d7a35c2f-20250424"
+  - "west-21be856a-20250424"
+  - "west-eaa13701-20241212"
+  - "west-467a93fd-20241202"
+  - "west-0ae039e1-20241202"
+  - "west-6661f86b-"
+  - "west-91ed6f5c-"
+  - "west-okudo-"
+  - "west-1f9d5a10-20240805"
+  - "west-721bf3e8-"
+  - "west-674a50d0-20240620"
+  - "west-5236dc0d-"
+  - "west-aa9f583c-"
+  - "west-f81dea2f-20240506"
+  - "west-0d7a51cc-20240506"
+  - "west-43b7c24d-20240415"
+  - "west-169545f1-20240304"
+  - "west-096c1053-20240212"
+  - "west-1e7a42c3-20240212"
+  - "west-664f12cf-20240129"
+  - "west-60740016-20240129"
+  - "west-44a11e80-20240112"
+  - "west-9892893f-20240112"
+  - "west-60c74b9e-20240112"
+  - "west-559ffffc-20231130"
+  - "west-7f2095bd-20231109"
+  - "d5588ba9"
+  - "4f294195"
+  - "a1a23733"
+  - "70aa6bc9"
+  - "375adf9b"
+  - "4dcae48d"
+  - "9fa0397b"
+  - "ce7309df"
+  - "5e512833"
+  - "0b87e764"
+  - "west-46d8c86a-20230419"
+  - "d61017cc"
+  - "2d80eba3"
+  - "c7c89fdc"
+  - "30b87a7e"
+  - "ac9926e8"
+  - "ebd19856"
+  - "e32e482c"
+  - "1c98e77f"
+  - "ac7c7785"
+  - "94a328b8"
+  - "71358ce8"
+  - "west-afb128a1-"
+  - "west-b359f6d6-"
+  - "west-mr_friendly_cafe-"
+  - "west-14dbe122-"
+  - "west-4640d7fc-"
+  - "west-5b44cba1-"
+  - "west-db9f568c-"
+  - "west-123e37e6-"
+  - "west-93b15fdb-"
+  - "west-a_la-"
+  - "west-minatoya_3-"
+  - "west-arizona_kitchen-"
+  - "west-b1f5daca-"
+  - "west-0000c019-"
+  - "west-ribayon_attack-"
+  - "west-598ae15a-"
+  - "west-f3a263f7-"
+  - "west-76985b14-"
+  - "west-5e4a1199-"
+  - "west-dc46cf51-"
+  - "west-52fce0f8-"
+  - "west-ac2d4aef"
+  - "west-4ba99784"
+  - "west-ca775232"
+  - "west-4ff1c3e6"
+  - "west-a8058eb0"
+  - "west-ef2b075c"
+  - "west-ac7dff0e"
+  - "west-6df0312a"
+  - "west-3ba64ca9"
+  - "west-42aa36d6"
+  - "west-b0e67ba7"
+  - "west-4a6a6c44"
+  - "west-45e39ebd"
+  - "west-0587b445"
+  - "west-bdbf87be"
+  - "west-683534bd"
+  - "west-a20cb490"
+  - "west-e17c7cad"
+  - "west-e801d3b4"
+  - "west-cda14ab3"
+  - "west-e547e60d"
+  - "west-dd8b86e7"
+siblings:
+  - ["神奈川", "/groups/west/kanagawa/", 17]
+  - ["愛知", "/groups/west/aichi/", 8]
+  - ["千葉", "/groups/west/chiba/", 5]
+  - ["福島", "/groups/west/fukushima/", 5]
+  - ["大阪", "/groups/west/osaka/", 5]
+  - ["埼玉", "/groups/west/saitama/", 3]
+  - ["新宿区", "/groups/west/shinjuku/", 17]
+  - ["港区", "/groups/west/minato/", 16]
+  - ["渋谷区", "/groups/west/shibuya/", 13]
+  - ["中央区", "/groups/west/chuo/", 9]
+  - ["台東区", "/groups/west/taito/", 9]
+  - ["目黒区", "/groups/west/meguro/", 8]
+  - ["千代田区", "/groups/west/chiyoda/", 6]
+  - ["世田谷区", "/groups/west/setagaya/", 5]
+  - ["杉並区", "/groups/west/suginami/", 5]
+  - ["大田区", "/groups/west/ota/", 4]
+  - ["品川区", "/groups/west/shinagawa/", 4]
+  - ["墨田区", "/groups/west/sumida/", 3]
+  - ["足立区", "/groups/west/adachi/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["kingprince", "/groups/kingprince/tokyo/", 92]
+---

@@ -248,7 +248,8 @@ heysayjump:        '#ef4444'  // レッド
 - `python scripts/page_facts.py`（build_pages.sh で refresh_group_titles.py のあと）: 店のデータから _data/page_facts.json（"<group>" と "<group>|<genre>" → 時点・要点・FAQ）を作り、_group_pages・_list_pages の title・description を「…グルメ128軒【2026年12月】｜東京64軒ほか」「【2026年12月時点】…多いのは東京都…」に書き直す
 - `_includes/page-facts.html`: 「数字で見る○○の聖地」とよくある質問（FAQPage の構造化データ）。group.html はお店の一覧のあと・冒頭の文に要点の1つめ、list.html は一覧のあと。h1・パンくず・リンクの文字は題名の【…】より前だけ
 - 書くのは数えられる事実だけ（件数・都道府県と23区・ジャンル・出典の内訳（visit_kind が8割以上ある時だけ）・メンバー（テレビ番組は出演者）・いちばん新しい回（そのグループが主の店だけ））。言い回し: 人・グループ＝が行った、テレビ番組＝に出てきた、ドラマ＝に登場した（_data/group_class.json の t と source_type）
-- 次の候補: グループ×エリア（3軒以上）の一覧ページ・エリアの入口ページ・サイトマップの種類分けと lastmod
+- グループ×エリアの一覧（2026-12-11〜）: `python scripts/area_pages.py`（build_pages.sh で page_facts.py のあと）が `_area_pages/` に作る。URL は /groups/<グループ>/<エリアのローマ字>/（例 /groups/snowman/shibuya/）。エリア＝国内の都道府県と東京23区で、店が3軒以上の組み合わせだけ（都道府県がグループの店の9割以上なら作らない）。題名「Snow Manの渋谷区の聖地巡礼・ロケ地グルメ9軒【2026年12月】」。数字とFAQは page_facts.json のキー "<group>@<エリア>"（駅・市区町村・ジャンル・メンバー・いちばん新しい回）。一度作ったページは消さない（0軒になったらグループページへの転送）。入口は _data/area_ix.json（グループページの「よく行くエリア」・一覧ページの「エリアで探す」）。レイアウト _layouts/area.html（ほかのエリア・同じエリアのほかの推し）。/shops/ に区の絞り込み ?city=渋谷区 を足した
+- 次の候補: エリアの入口ページ（/area/shibuya/ のような、エリアの全部の推し）・店のページからグループ×区のページへのリンク・サイトマップの種類分けと lastmod
 
 ## 特集記事（/articles/）の新しい型（2026-10 全42本）
 - お手本 `_posts/2026-04-01-yonino-gourmet-matome-2025-2026.md`。本文はHTMLで `.pf` に包み、ひと目でわかるカード・数字で見る・年表図／ジャンルと場所の図（`python scripts/post_figures.py <slug> --color '<色>' --title '<…の年表>'`。assets/img/posts/<slug>/）・テーマ別の .pf-works（回・動画タイトル・注文したもの）＋inline-shop-grid・公式動画・エリアで巡る・地図への .pf-cta
