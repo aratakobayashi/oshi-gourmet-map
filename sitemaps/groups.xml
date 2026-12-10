@@ -1,0 +1,12 @@
+---
+layout: null
+sitemap: false
+permalink: /sitemaps/groups.xml
+---
+{%- comment -%} グループのページ（scripts/sitemap_lastmod.py の _data/lastmod.json が更新日） {%- endcomment -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for d in site.group_pages %}{% unless d.sitemap == false or d.layout == "redirect" %}{% assign _lm = site.data.lastmod[d.relative_path] %}
+<url><loc>{{ d.url | absolute_url | xml_escape }}</loc>{% if _lm %}<lastmod>{{ _lm }}</lastmod>{% endif %}</url>
+{%- endunless %}{% endfor %}
+</urlset>

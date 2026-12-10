@@ -106,6 +106,12 @@ exclude:
   - CLAUDE.md
   - scripts/
   - assets/img/guide/src
+  # ほかのサイトのページを保存したもの（調べたときの控え。公開しない）
+  - s_enini_aichi.html
+  - s_enini_shizuoka.html
+  - s_medax_nagoya.html
+  - s_medax_shizuoka.html
+  - s_njoy_nagoya.html
 
 # SNS / メタ情報
 github_username: aratakobayashi

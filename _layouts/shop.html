@@ -231,6 +231,10 @@ body_class: has-sticky
           {%- if gi %}<li><a href="{{ gi.u | relative_url }}">{{ glabel }}が行ったお店（{{ gi.n }}軒）→</a></li>{% endif %}
           {%- capture _lk %}{{ s.group }}|{{ s.genre }}{% endcapture %}{% assign lp = site.data.list_ix[_lk] %}
           {%- if lp %}<li><a href="{{ lp.u | relative_url }}">{{ glabel }}が行った{{ genre.label | default: s.genre }}（{{ lp.n }}軒）→</a></li>{% endif %}
+          {%- capture _ak %}{{ s.group }}@{{ s.city }}{% endcapture %}{% assign _al = site.data.area_lk[_ak] %}
+          {%- if _al and s.prefecture == '東京都' %}<li><a href="{{ _al[0] | relative_url }}">{{ glabel }}の{{ s.city }}の聖地（{{ _al[1] }}軒）→</a></li>{% endif %}
+          {%- capture _ak %}{{ s.group }}@{{ s.prefecture }}{% endcapture %}{% assign _al = site.data.area_lk[_ak] %}
+          {%- if _al %}<li><a href="{{ _al[0] | relative_url }}">{{ glabel }}の{{ s.prefecture }}の聖地（{{ _al[1] }}軒）→</a></li>{% endif %}
           {%- for p in related_posts %}<li><a href="{{ p[0] | relative_url }}">特集：{{ p[1] }} →</a></li>{% endfor %}
         </ul>
       </section>

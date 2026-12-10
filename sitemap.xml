@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%} サイトマップの目次（2026-12-11〜。種類ごとに sitemaps/*.xml。Search Console に登録しているのはこのURL） {%- endcomment -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap><loc>{{ '/sitemaps/pages.xml' | absolute_url }}</loc></sitemap>
+<sitemap><loc>{{ '/sitemaps/groups.xml' | absolute_url }}</loc></sitemap>
+<sitemap><loc>{{ '/sitemaps/areas.xml' | absolute_url }}</loc></sitemap>
+<sitemap><loc>{{ '/sitemaps/lists.xml' | absolute_url }}</loc></sitemap>
+<sitemap><loc>{{ '/sitemaps/articles.xml' | absolute_url }}</loc></sitemap>
+<sitemap><loc>{{ '/sitemaps/guides.xml' | absolute_url }}</loc></sitemap>
+<sitemap><loc>{{ '/sitemaps/shops.xml' | absolute_url }}</loc></sitemap>
+</sitemapindex>
