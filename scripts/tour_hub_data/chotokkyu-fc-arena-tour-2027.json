@@ -3,7 +3,7 @@
  "group": "chotokkyu",
  "series": "FUN CLUB ARENA TOUR 2027",
  "series_long": "BULLET TRAIN FUN CLUB ARENA TOUR 2027",
- "title_core": "ファンクラブツアー「BULLET TRAIN FUN CLUB ARENA TOUR 2027」",
+ "title_core": "FCアリーナツアー2027（BULLET TRAIN FUN CLUB ARENA TOUR）",
  "title_venues": "仙台・神戸・代々木ほか全9会場",
  "tag_kind": "アリーナツアー",
  "lives": [
@@ -40,5 +40,6 @@
    "モデルプレス（東京ドーム公演のライブレポート・ツアー発表）",
    "https://mdpr.jp/music/detail/4883603"
   ]
- ]
+ ],
+ "total": "9会場・27公演"
 }

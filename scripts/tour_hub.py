@@ -101,7 +101,7 @@ def build(name):
     desc = (f'{d["series_long"]}（' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
             f'）の日程と会場、会場ごとの近い宿{"と近くの" + gl + "の聖地" if gix[g].get("u") else ""}、公演のあとのセットリストをまとめました。日程は{ckl}時点の{ofc}です。')
     summary = [f'{d["series_long"]}は' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
-               f'の{len(lives)}会場・{n_shows}公演（{ckl}時点の{ofc}）']
+               (f'など、全体で{d["total"]}（{ckl}時点の{ofc}。このページは会場ガイドのある{len(lives)}会場・{n_shows}公演）' if d.get('total') else f'の{len(lives)}会場・{n_shows}公演（{ckl}時点の{ofc}）')]
     tl = [f'{int(dt[5:7])}月{int(dt[8:10])}日は' + tstr(lv, dt).replace('／', '・') for lv in lives for dt in lv['dates'] if tstr(lv, dt)]
     if tl:
         summary.append('発表されている時刻: ' + '、'.join(tl))
@@ -137,7 +137,7 @@ def build(name):
     b.append(f'''<section class="fl-hero" aria-label="次の公演">
   <p class="fl-hero__k">NEXT · {esc(VN(nxt))}</p>
   <p class="fl-hero__v">{esc(d["series"])}</p>
-  <p class="fl-hero__t">{esc(d["series_long"])}　{len(lives)}会場・{n_shows}公演</p>
+  <p class="fl-hero__t">{esc(d["series_long"])}　{esc(d.get("total") or f"{len(lives)}会場・{n_shows}公演")}</p>
   <div class="fl-hero__days">{days}</div>
   <p class="live-cd" data-d="{nxt["dates"][0]}" data-e="{nxt["dates"][-1]}"><b>公演日</b>{F.jdate(nxt["dates"])}</p>
 </section>''')
