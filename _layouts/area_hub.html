@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{%- comment -%} エリアの入口（全部の推し）。scripts/area_pages.py が _area_pages/area-<エリア>.md に作る。/area/<エリア>/ {%- endcomment -%}
+{%- assign h1 = page.title | split: "【" | first -%}
+{%- if page.hub_kind == "ward" %}{% assign mapq = "city=" | append: page.area %}{% else %}{% assign mapq = "pref=" | append: page.area %}{% endif -%}
+{%- assign _fk = "@" | append: page.area -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"エリアから探す","item":"{{ site.url }}/area/"},{% if page.parent_url %}{"@type":"ListItem","position":3,"name":"東京","item":"{{ site.url }}{{ page.parent_url }}"},{% endif %}{"@type":"ListItem","position":{% if page.parent_url %}4{% else %}3{% endif %},"name":{{ h1 | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
+
+<div class="ghero">
+  <div class="wrap">
+    <ol class="crumbs" aria-label="パンくずリスト">
+      <li><a href="{{ '/' | relative_url }}">ホーム</a></li>
+      <li><a href="{{ '/area/' | relative_url }}">エリアから探す</a></li>
+      {%- if page.parent_url %}<li><a href="{{ page.parent_url | relative_url }}">東京</a></li>{% endif %}
+      <li aria-current="page">{{ page.area_name }}</li>
+    </ol>
+    <div class="ghero__row">
+      <div>
+        <h1 class="ghero__title" style="font-size:clamp(24px,5vw,40px)">{{ h1 }}</h1>
+        {%- assign _pf0 = site.data.page_facts[_fk].points | first %}
+        <p class="page-lead">アイドル・芸人・YouTuber・テレビ番組に出てきた{{ page.area }}のお店をまとめています。{% if _pf0 %}{{ _pf0 }}{% endif %}</p>
+      </div>
+      <p class="stats"><b>{{ page.shop_count }}</b><span>軒</span> <b>{{ page.groups.size }}</b><span>組</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="section">
+    <h2 class="h2" style="margin-bottom:12px">推し・番組から選ぶ</h2>
+    <div class="chips">{% for _g in page.groups %}{% assign _gk = _g[0] %}{% assign _gx = site.data.group_ix[_gk] %}<a class="chip" style="--g:{{ _gx.c }}" href="{{ _g[1] | relative_url }}"><span class="dot"></span>{{ _gx.l }}<span class="cnt">{{ _g[2] }}</span></a>{% endfor %}</div>
+  </section>
+
+  {%- if page.subs.size > 0 %}
+  <section class="section">
+    <h2 class="h2" style="margin-bottom:12px">東京23区から選ぶ</h2>
+    <div class="chips">{% for _s in page.subs %}<a class="chip chip--area" href="{{ _s[1] | relative_url }}">{{ _s[0] }}<span class="cnt">{{ _s[2] }}</span></a>{% endfor %}</div>
+  </section>
+  {%- endif %}
+
+  <section class="section">
+    <div class="section__head"><h2 class="h2">新しく出てきたお店</h2></div>
+    <div class="rows rows--grid rows--4">{% for id in page.ids %}{% include row.html id=id eager=forloop.first %}{% endfor %}</div>
+    <div class="more-wrap listpage__btns">
+      <a class="btn btn--ink btn--block" href="{{ '/shops/' | relative_url }}?{{ mapq }}&amp;view=map">{{ page.area_name }}の{{ page.shop_count }}軒を地図で見る</a>
+      <a class="btn btn--block" href="{{ '/shops/' | relative_url }}?{{ mapq }}">一覧で絞り込む（推し・駅・ジャンル）</a>
+    </div>
+  </section>
+
+  {% include page-facts.html key=_fk label=page.area_name %}
+
+  <p class="more-wrap"><a class="link-more" href="{{ '/area/' | relative_url }}">ほかのエリアを見る →</a></p>
+</div>
+{% include js-data.html %}

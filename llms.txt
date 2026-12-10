@@ -19,6 +19,7 @@ permalink: /llms.txt
 ## おもな入口
 - [お店を探す（地図・絞り込み）]({{ '/shops/' | absolute_url }}): 推し・都道府県・駅・ジャンルで絞り込み。例 {{ '/shops/?g=snowman&city=渋谷区' | absolute_url }}
 - [推しから探す]({{ '/groups/' | absolute_url }}): グループ・番組ごとのページ（数字で見る・よくある質問つき）。グループ×都道府県・東京23区のページは /groups/<グループ>/<エリア>/（例 {{ '/groups/snowman/shibuya/' | absolute_url }}）
+- [エリアから探す]({{ '/area/' | absolute_url }}): 都道府県・東京23区ごとの、すべての推し・番組のお店（例 {{ '/area/shibuya/' | absolute_url }}）
 - [特集・まとめ記事]({{ '/articles/' | absolute_url }})
 - [推し活ガイド]({{ '/guide/' | absolute_url }}): 会場ガイド・はじめてのライブ・ライブとツアーのまとめ
 - [ライブ会場の近くのホテル]({{ '/guide/hotels/' | absolute_url }}): 全国の会場ごとの近い宿

@@ -253,7 +253,9 @@ heysayjump:        '#ef4444'  // レッド
 - サイトマップ（2026-12-11〜）: sitemap.xml は目次（Search Console に登録済みのURLのまま）で、種類ごとに sitemaps/{pages,groups,areas,lists,articles,guides,shops}.xml（Liquid で作る。jekyll-sitemap は同じ名前のファイルがあると書かない）。更新日は `python scripts/sitemap_lastmod.py`（build_pages.sh で実行）が、元ファイルの中身のハッシュ（scripts/lastmod_state.json）が変わったものだけ今日の日付にして _data/lastmod.json に書く。記事・ガイドは last_modified_at か date。sitemap: false と転送ページは載せない（/favorites/ も外した）
 - llms.txt（2026-12-11〜。AI検索向けのサイト案内。Liquid で店数・グループ・まとめ記事・会場ガイド・はじめてのライブを並べる。データの決まりも書く）
 - ルートにあったほかのサイトのページの控え（s_enini_*.html など5本）は _config.yml の exclude で公開をやめた
-- 次の候補: エリアの入口ページ（/area/shibuya/ のような、エリアの全部の推し）・店のページの構造化データ（出てきた動画 VideoObject）
+- エリアの入口（2026-12-11〜）: /area/<エリア>/（例 /area/shibuya/。都道府県と東京23区で店が5軒以上の70ページ）。area_pages.py の build_hubs が _area_pages/area-<エリア>.md（layout: area_hub）を作る。推し・番組のチップ（グループ×エリアのページがあればそこへ、なければ /shops/ の絞り込み）・東京は23区・新しい店24軒・地図・数字とFAQ（page_facts.json のキー "@<エリア>"）。一覧 /area/（area/index.html。フッター・llms.txt から）。_data/area_hubs.json（エリア → URL）でグループ×エリアのページと店のページの「関連」からつなぐ
+- 店のページの動画の構造化データ（2026-12-11〜）: VideoObject（題名・公開日・長さ・チャンネル名は `python scripts/fetch_video_meta.py` が YouTube Data API から取った _data/yt_meta.json。build_pages.sh で新しい動画だけ読む。キーがなければ飛ばす）。取れた動画だけ出す。説明は「「店名」（場所）が出てくる動画。」だけ
+- 次の候補: Search Console でエリアのページの表示・順位を見て、題名の言葉（「渋谷 ロケ地」「渋谷区 聖地巡礼」など）を合わせる
 
 ## 特集記事（/articles/）の新しい型（2026-10 全42本）
 - お手本 `_posts/2026-04-01-yonino-gourmet-matome-2025-2026.md`。本文はHTMLで `.pf` に包み、ひと目でわかるカード・数字で見る・年表図／ジャンルと場所の図（`python scripts/post_figures.py <slug> --color '<色>' --title '<…の年表>'`。assets/img/posts/<slug>/）・テーマ別の .pf-works（回・動画タイトル・注文したもの）＋inline-shop-grid・公式動画・エリアで巡る・地図への .pf-cta
