@@ -1,0 +1,42 @@
+---
+layout: null
+sitemap: false
+permalink: /llms.txt
+---
+{%- comment -%} AI検索向けのサイト案内（https://llmstxt.org/ の形。2026-12-11〜）。数はページを作ったときのデータ {%- endcomment -%}
+# {{ site.title }}
+
+> アイドル・芸人・YouTuber・テレビ番組・ドラマに出てきた飲食店を、地図と一覧で探せる日本の聖地巡礼ガイドです。{{ site.data.site_stats.shops }}軒・{{ site.data.site_stats.groups }}組（グループ・番組）を載せています。ライブ会場ごとのアクセス・座席・近くのホテルのガイドもあります。
+
+## このサイトのデータについて
+- 店は、出てきた動画（公式YouTube）・番組の公式情報・放送回などで確かめたものだけを載せています。差し入れ・取り寄せだけの店や、どの店か分からないものは載せていません。
+- 各店のページに、出てきた動画・番組の回・日付（動画の公開日・番組の放送日など）・訪れたメンバーを書いています。番組のスタジオに料理が出ただけの店は「行った」と書かず、分けています。
+- 値段・営業時間・口コミの点数は載せていません。行く前にお店の最新情報を確かめてください。
+- 会場ガイド・ライブの参戦ガイドは、会場・主催者の公式サイトか大手報道で確かめた事実だけを書いています。体験談・ファンの声は載せていません。
+- 宿の情報は楽天トラベルの公式API（Supported by Rakuten Developers）から。料金・空室は載せていません。
+- 一部のリンクはアフィリエイト広告です（{{ '/disclosure/' | absolute_url }}）。
+
+## おもな入口
+- [お店を探す（地図・絞り込み）]({{ '/shops/' | absolute_url }}): 推し・都道府県・駅・ジャンルで絞り込み。例 {{ '/shops/?g=snowman&city=渋谷区' | absolute_url }}
+- [推しから探す]({{ '/groups/' | absolute_url }}): グループ・番組ごとのページ（数字で見る・よくある質問つき）。グループ×都道府県・東京23区のページは /groups/<グループ>/<エリア>/（例 {{ '/groups/snowman/shibuya/' | absolute_url }}）
+- [特集・まとめ記事]({{ '/articles/' | absolute_url }})
+- [推し活ガイド]({{ '/guide/' | absolute_url }}): 会場ガイド・はじめてのライブ・ライブとツアーのまとめ
+- [ライブ会場の近くのホテル]({{ '/guide/hotels/' | absolute_url }}): 全国の会場ごとの近い宿
+- [遠征と宿泊]({{ '/ensei/' | absolute_url }})
+- [人気のお店ランキング]({{ '/ranking/' | absolute_url }})
+- [運営者情報]({{ '/about/' | absolute_url }})
+
+## 推し・番組ごとのお店（多い順）
+{% assign _gm = site.data.group_meta | sort: "count" | reverse %}{% for g in _gm %}{% if g.count > 0 %}- [{{ g.label }}]({{ g.url | absolute_url }}): {{ g.count }}軒
+{% endif %}{% endfor %}
+## グループのまとめ記事
+{% for p in site.posts %}{% if p.article_type == "matome" %}- [{{ p.title }}]({{ p.url | absolute_url }})
+{% endif %}{% endfor %}
+## ライブ会場ガイド
+{% assign _vg = site.guides | where: "guide_category", "venue" %}{% for p in _vg %}- [{{ p.title }}]({{ p.url | absolute_url }})
+{% endfor %}
+## はじめてのライブ（グループ別）
+{% assign _fl = site.guides | where: "guide_category", "firstlive" %}{% for p in _fl %}- [{{ p.title }}]({{ p.url | absolute_url }})
+{% endfor %}
+## サイトマップ
+- {{ '/sitemap.xml' | absolute_url }}

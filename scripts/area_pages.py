@@ -7,7 +7,7 @@ area_pages.py
 - URL は /groups/<グループのページ名>/<エリアのローマ字>/（例 /groups/snowman/shibuya/）
 - 一度作ったページは消さない（URLを変えないため）。3軒未満になっても1軒以上あれば残し、
   0軒になったらグループページへの転送ページにする
-- _data/area_ix.json（グループ → エリアページの一覧）をグループページ・一覧ページの入口に使う
+- _data/area_ix.json（グループ → エリアページの一覧）をグループページ・一覧ページの入口に、_data/area_lk.json（"<group>@<エリア>" → [URL, 軒数]）を店のページの「関連」に使う
 - 「数字で見る」とよくある質問は _data/page_facts.json のキー "<group>@<エリア>" に足す
   （page_facts.py のあとに実行。page_facts.json を読み直して足す）
 
@@ -267,6 +267,10 @@ def main():
             ix.setdefault(g, {'p': [], 'w': []})['w' if k == 'ward' else 'p'].append([a if k == 'ward' else short_pref(a), url_of(s2), c])
     with open(os.path.join(DATA, 'area_ix.json'), 'w', encoding='utf-8') as fp:
         json.dump(ix, fp, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    # 店のページから引く: "<group>@<都道府県か区>" → [URL, 軒数]
+    lk = {f'{g}@{a}': [url_of(s2), c] for g, xs in by_g.items() for s2, k, a, c in xs}
+    with open(os.path.join(DATA, 'area_lk.json'), 'w', encoding='utf-8') as fp:
+        json.dump(lk, fp, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     with open(facts_path, 'w', encoding='utf-8') as fp:
         json.dump(facts, fp, ensure_ascii=False, separators=(',', ':'))
     print(f'area_pages: {written}ページ（転送 {redirected}）')

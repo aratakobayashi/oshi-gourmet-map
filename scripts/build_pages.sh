@@ -27,6 +27,8 @@ python scripts/page_facts.py  # グループ・一覧ページの数字の要点
 python scripts/area_pages.py  # グループ×エリアの一覧（_area_pages/・_data/area_ix.json。page_facts のあと）
 python scripts/enrich_rows.py >/dev/null  # まとめ記事のお店の行に、頼んだ物・座った席を書き足す（何度実行しても同じ）
 
+python scripts/sitemap_lastmod.py  # サイトマップの更新日（_data/lastmod.json。中身が変わったページだけ今日の日付。ページを全部作ったあと）
+
 echo ""
 echo "=== ③' 特集記事の店舗IDの確認（shops.json にないIDがあれば表示。直すときは --fix） ==="
 python scripts/check_articles.py
@@ -39,7 +41,7 @@ fi
 
 echo ""
 echo "=== ④ git add ==="
-git add _shop_pages/ _list_pages/ _group_pages/ _area_pages/ _data/ data/explore.json
+git add _shop_pages/ _list_pages/ _group_pages/ _area_pages/ _data/ data/explore.json scripts/lastmod_state.json
 
 # 変更がある場合のみコミット
 if git diff --cached --quiet; then
