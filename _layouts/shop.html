@@ -59,6 +59,10 @@ body_class: has-sticky
 {%- endif -%}
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":{{ s.name | jsonify }}{% if s.description %},"description":{{ s.description | jsonify }}{% endif %}{% if s.address %},"address":{"@type":"PostalAddress","streetAddress":{{ s.address | jsonify }},"addressRegion":{{ s.prefecture | jsonify }},"addressCountry":"JP"}{% endif %}{% if s.lat and s.lng %},"geo":{"@type":"GeoCoordinates","latitude":{{ s.lat }},"longitude":{{ s.lng }}}{% endif %}{% if genre %},"servesCuisine":{{ genre.label | jsonify }}{% endif %},"url":"{{ page.url | absolute_url }}"}</script>
+{%- comment -%} 出てきた動画（YouTube の公開日・長さ・題名は scripts/fetch_video_meta.py が公式APIから取った _data/yt_meta.json。取れた動画だけ） {%- endcomment -%}
+{%- if s.youtube_id %}{% assign _ym = site.data.yt_meta[s.youtube_id] %}{% if _ym %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":{{ _ym[2] | jsonify }},"description":{{ "「" | append: s.name | append: "」（" | append: area | append: "）が出てくる動画。" | jsonify }},"thumbnailUrl":"https://i.ytimg.com/vi/{{ s.youtube_id }}/hqdefault.jpg","uploadDate":{{ _ym[0] | jsonify }}{% if _ym[1] %},"duration":{{ _ym[1] | jsonify }}{% endif %},"embedUrl":"https://www.youtube.com/embed/{{ s.youtube_id }}","url":"https://www.youtube.com/watch?v={{ s.youtube_id }}"{% if _ym[3] %},"author":{"@type":"Organization","name":{{ _ym[3] | jsonify }}}{% endif %},"about":{"@type":"Restaurant","name":{{ s.name | jsonify }},"url":"{{ page.url | absolute_url }}"}}</script>
+{%- endif %}{% endif %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"お店を探す","item":"{{ site.url }}/shops/"},{% if gi %}{"@type":"ListItem","position":3,"name":{{ glabel | jsonify }},"item":"{{ site.url }}{{ gi.u }}"},{% endif %}{"@type":"ListItem","position":{% if gi %}4{% else %}3{% endif %},"name":{{ s.name | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
 
 <div class="wrap">
@@ -235,6 +239,8 @@ body_class: has-sticky
           {%- if _al and s.prefecture == '東京都' %}<li><a href="{{ _al[0] | relative_url }}">{{ glabel }}の{{ s.city }}の聖地（{{ _al[1] }}軒）→</a></li>{% endif %}
           {%- capture _ak %}{{ s.group }}@{{ s.prefecture }}{% endcapture %}{% assign _al = site.data.area_lk[_ak] %}
           {%- if _al %}<li><a href="{{ _al[0] | relative_url }}">{{ glabel }}の{{ s.prefecture }}の聖地（{{ _al[1] }}軒）→</a></li>{% endif %}
+          {%- if s.prefecture == '東京都' %}{% assign _hub = site.data.area_hubs[s.city] %}{% else %}{% assign _hub = site.data.area_hubs[s.prefecture] %}{% endif %}
+          {%- if _hub %}<li><a href="{{ _hub | relative_url }}">{% if s.prefecture == '東京都' %}{{ s.city }}{% else %}{{ s.prefecture }}{% endif %}の聖地グルメ（すべての推し）→</a></li>{% endif %}
           {%- for p in related_posts %}<li><a href="{{ p[0] | relative_url }}">特集：{{ p[1] }} →</a></li>{% endfor %}
         </ul>
       </section>

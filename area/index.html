@@ -1,0 +1,22 @@
+---
+layout: default
+title: エリアから探す｜都道府県・東京23区の聖地巡礼・ロケ地グルメ
+description: アイドル・芸人・YouTuber・テレビ番組に出てきたお店を、都道府県と東京23区から探せます。エリアごとに、推し・番組の数と多い駅・ジャンルをまとめています。
+permalink: /area/
+---
+{%- assign _hubs = site.area_pages | where: "layout", "area_hub" -%}
+{%- assign _wards = _hubs | where: "hub_kind", "ward" | sort: "shop_count" | reverse -%}
+{%- assign _prefs = _hubs | where: "hub_kind", "pref" | sort: "shop_count" | reverse -%}
+<div class="wrap">
+  <ol class="crumbs" aria-label="パンくずリスト"><li><a href="{{ '/' | relative_url }}">ホーム</a></li><li aria-current="page">エリアから探す</li></ol>
+  <h1 class="page-title">エリアから探す</h1>
+  <p class="page-lead">アイドル・芸人・YouTuber・テレビ番組に出てきたお店を、都道府県と東京23区から探せます。</p>
+  <section class="section">
+    <h2 class="h2" style="margin-bottom:12px">東京23区</h2>
+    <div class="chips">{% for p in _wards %}<a class="chip chip--area" href="{{ p.url | relative_url }}">{{ p.area_name }}<span class="cnt">{{ p.shop_count }}</span></a>{% endfor %}</div>
+  </section>
+  <section class="section">
+    <h2 class="h2" style="margin-bottom:12px">都道府県</h2>
+    <div class="chips">{% for p in _prefs %}<a class="chip chip--area" href="{{ p.url | relative_url }}">{{ p.area_name }}<span class="cnt">{{ p.shop_count }}</span></a>{% endfor %}</div>
+  </section>
+</div>

@@ -125,6 +125,105 @@ def facts_area(label, key, area, kind, items, cards, ward_urls):
     return points, faq
 
 
+HUB_MIN = 5  # エリアの入口ページ（全部の推し）を作る最少の店数
+
+
+def build_hubs(shops, gix, labels, cards, lk, asof_t, facts):
+    """エリアの入口ページ（/area/<エリア>/）: そのエリアの全部の推しの店。_area_pages/area-<エリア>.md"""
+    uniq = {s['id']: s for s in shops if s.get('id') in cards}.values()
+    areas = []
+    for p in PREF:
+        areas.append(('pref', p, [s for s in uniq if s.get('prefecture') == p]))
+    for w in WARD:
+        areas.append(('ward', w, [s for s in uniq if s.get('prefecture') == '東京都' and s.get('city') == w]))
+    hub_url = {}
+    for kind, a, items in areas:
+        old = os.path.exists(os.path.join(OUT, f'area-{(WARD if kind == "ward" else PREF)[a]}.md'))
+        if len(items) >= HUB_MIN or (old and items):
+            hub_url[(kind, a)] = f'/area/{(WARD if kind == "ward" else PREF)[a]}/'
+    n_written = 0
+    for kind, a, items in areas:
+        if (kind, a) not in hub_url:
+            continue
+        items = sorted(items, key=recent_key, reverse=True)
+        n = len(items)
+        aname = a if kind == 'ward' else short_pref(a)
+        gc = Counter(g for s in items for g in (s.get('groups') or [s.get('group')]) if g in gix)
+        groups = []
+        for g, c in gc.most_common():
+            ent = lk.get(f'{g}@{a}')
+            u = ent[0] if ent else '/shops/?g=' + g + ('&city=' if kind == 'ward' else '&pref=') + urllib.parse.quote(a)
+            groups.append([g, u, c])
+        # 都道府県の入口: 東京は区の入口、ほかは市区町村の数
+        subs = []
+        if kind == 'pref' and a == '東京都':
+            subs = sorted([[w, hub_url[('ward', w)], sum(1 for s in items if s.get('city') == w)] for w in WARD if ('ward', w) in hub_url], key=lambda x: -x[2])
+        parent = hub_url.get(('pref', '東京都')) if kind == 'ward' else None
+        # 要点・FAQ
+        q = '/shops/?' + ('city=' if kind == 'ward' else 'pref=') + urllib.parse.quote(a)
+        pts, faq = [], []
+        t = f'{a}の聖地グルメは{n}軒。{len(gc)}組の推し・番組のお店があります。'
+        pts.append(t)
+        faq.append({'q': f'{aname}の聖地巡礼・ロケ地のお店は何軒ありますか？', 'a': f'このサイトに載っている{t}', 'links': [[f'{n}軒を地図で見る', q + '&view=map']]})
+        top = gc.most_common(5)
+        t = f'お店が多いのは{jp_list([f"{labels.get(g, g)}{c}軒" for g, c in top])}。'
+        pts.append(t)
+        faq.append({'q': f'{aname}でお店が多い推し・番組はどこですか？', 'a': t + '推しを選ぶと、その推しの' + a + 'のお店だけを見られます。',
+                    'links': [[labels.get(g, g) + 'の' + aname + 'のお店', u] for g, u, c in groups[:3]]})
+        if kind == 'pref' and a != '東京都':
+            cs = Counter(s.get('city') for s in items if s.get('city')).most_common(3)
+            if len(cs) > 1:
+                pts.append(f'市区町村では{jp_list([f"{x}{c}軒" for x, c in cs])}の順に多くあります。')
+        elif subs:
+            pts.append(f'東京23区では{jp_list([f"{w}{c}軒" for w, _, c in subs[:3]])}の順に多くあります。')
+        sts = [(x, c) for x, c in Counter(station_of(s)[0] for s in items if station_of(s)[0]).most_common(3) if c >= 2]
+        if sts:
+            t = f'最寄り駅では{jp_list([f"{x}{c}軒" for x, c in sts])}が多めです。'
+            pts.append(t)
+            faq.append({'q': f'{aname}の聖地は何駅の近くに多いですか？', 'a': t,
+                        'links': [[f'{x}の近くのお店', '/shops/?st=' + urllib.parse.quote(x) + '&view=map'] for x, _ in sts[:2]]})
+        gs = Counter(s.get('genre') for s in items if s.get('genre') and s.get('genre') != 'others').most_common(3)
+        if gs:
+            pts.append(f'ジャンルは{jp_list([f"{glabel(x)}{c}軒" for x, c in gs])}の順に多くあります。')
+        cand = [s for s in items if s.get('visited_date') and not s.get('studio_only') and not s.get('closed')]
+        if cand:
+            s = max(cand, key=lambda s: (s['visited_date'], 1 if s.get('youtube_id') else 0))
+            g = s.get('group')
+            src = source_of(s)
+            if src and (labels.get(g, g) in src or src in labels.get(g, g)):
+                src = ''
+            t = f'いちばん新しいのは{ym(s["visited_date"])}の{labels.get(g, g)}{"「" + src + "」" if src else ""}に出てきた「{s["name"]}」。'
+            pts.append(t)
+            u = cards.get(s['id'], {}).get('u')
+            faq.append({'q': f'{aname}でいちばん最近の聖地はどこですか？', 'a': t + '日付は動画の公開日・番組の放送日などです。', 'links': [[s['name'], u]] if u else []})
+        facts[f'@{a}'] = {'asof': asof_t, 'points': pts, 'faq': faq}
+        title = f'{aname}の聖地巡礼・ロケ地グルメ{n}軒【{asof_t}】｜{len(gc)}組の推し・番組'
+        d = (f'【{asof_t}時点】{a}にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店{n}軒の聖地巡礼まとめ。'
+             f'多いのは{jp_list([labels.get(g, g) for g, _ in top[:3]])}など。推し・駅・ジャンルで地図から探せます。')
+        slug = (WARD if kind == 'ward' else PREF)[a]
+        text = ('---\nlayout: area_hub\n'
+                f'title: {q_(title)}\n'
+                f'description: {q_(d[:180])}\n'
+                f'hub_kind: {kind}\n'
+                f'area: {q_(a)}\n'
+                f'area_name: {q_(aname)}\n'
+                f'permalink: /area/{slug}/\n'
+                f'shop_count: {n}\n'
+                + (f'parent_url: {parent}\n' if parent else '')
+                + fm_list('ids', [s['id'] for s in items[:24]])
+                + fm_list('groups', groups)
+                + fm_list('subs', subs)
+                + '---\n')
+        path = os.path.join(OUT, f'area-{slug}.md')
+        cur = open(path, encoding='utf-8').read() if os.path.exists(path) else None
+        if cur != text:
+            open(path, 'w', encoding='utf-8').write(text)
+        n_written += 1
+    with open(os.path.join(DATA, 'area_hubs.json'), 'w', encoding='utf-8') as fp:
+        json.dump({a: u for (k, a), u in hub_url.items()}, fp, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    return n_written
+
+
 def recent_key(s):
     return (s.get('visited_date') or '', 1 if s.get('youtube_id') else 0)
 
@@ -133,6 +232,10 @@ def fm_list(name, xs):
     if not xs:
         return f'{name}: []\n'
     return f'{name}:\n' + ''.join(f'  - {json.dumps(x, ensure_ascii=False)}\n' for x in xs)
+
+
+def q_(v):
+    return json.dumps(v, ensure_ascii=False)
 
 
 def q(v):
@@ -271,9 +374,10 @@ def main():
     lk = {f'{g}@{a}': [url_of(s2), c] for g, xs in by_g.items() for s2, k, a, c in xs}
     with open(os.path.join(DATA, 'area_lk.json'), 'w', encoding='utf-8') as fp:
         json.dump(lk, fp, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    hubs = build_hubs(shops, gix, labels, cards, lk, asof_t, facts)
     with open(facts_path, 'w', encoding='utf-8') as fp:
         json.dump(facts, fp, ensure_ascii=False, separators=(',', ':'))
-    print(f'area_pages: {written}ページ（転送 {redirected}）')
+    print(f'area_pages: {written}ページ（転送 {redirected}）／エリアの入口 {hubs}ページ')
 
 
 if __name__ == '__main__':

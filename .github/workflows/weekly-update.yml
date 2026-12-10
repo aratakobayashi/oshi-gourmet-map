@@ -57,6 +57,8 @@ jobs:
       - name: ページを作る
         if: steps.run.outputs.added != '0'
         run: bash scripts/build_pages.sh --no-commit
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
       - name: 特集記事の店舗IDを確かめる（エラーなら commit しない）
         if: steps.run.outputs.added != '0'

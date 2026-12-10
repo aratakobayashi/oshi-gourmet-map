@@ -27,6 +27,7 @@ python scripts/page_facts.py  # グループ・一覧ページの数字の要点
 python scripts/area_pages.py  # グループ×エリアの一覧（_area_pages/・_data/area_ix.json。page_facts のあと）
 python scripts/enrich_rows.py >/dev/null  # まとめ記事のお店の行に、頼んだ物・座った席を書き足す（何度実行しても同じ）
 
+python scripts/fetch_video_meta.py  # 店の動画の公開日・長さ（_data/yt_meta.json。新しい動画だけ。YOUTUBE_API_KEY がなければ飛ばす）
 python scripts/sitemap_lastmod.py  # サイトマップの更新日（_data/lastmod.json。中身が変わったページだけ今日の日付。ページを全部作ったあと）
 
 echo ""
