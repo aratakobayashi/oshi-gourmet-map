@@ -19,6 +19,9 @@ TODAY = datetime.date.today().isoformat()
 ALIAS = {
     'yokohama-stadium': ["ハマスタ", "横浜スタジアム", "Yokohama Stadium", "YOKOHAMA STADIUM"],
     'matsuyama-shimin-kaikan': ["松山市民会館 大ホール", "松山市民会館大ホール", "松山市民会館", "市民会館 松山", "まつやま市民会館"],
+    'hiroshima-sunplaza-hall': ["広島サンプラザ", "広島サンプラザ ホール"],
+    'ykk-ap-arena': ["YKK APアリーナ", "YKK AP アリーナ", "富山市総合体育館", "富山市まちなかアリーナ"],
+    'asty-tokushima': ["アスティ徳島", "アスティとくしま 多目的ホール"],
     'kurashiki-shimin-kaikan': ["倉敷 市民会館", "倉敷市民会館 ホール"],
     'morioka-takaya-arena': ["盛岡市総合アリーナ", "盛岡タカヤアリーナ（盛岡市総合アリーナ）", "タカヤアリーナ", "盛岡総合アリーナ"],
     'kitakyushu-messe': ["西日本総合展示場新館", "北九州メッセ（旧西日本総合展示場新館）", "北九州国際展示場", "西日本総合展示場 新館", "北九州メッセ ABC展示場"],
