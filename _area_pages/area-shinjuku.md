@@ -7,6 +7,8 @@ area: "新宿区"
 area_name: "新宿区"
 permalink: /area/shinjuku/
 shop_count: 431
+stay_kw: "新宿"
+stay_hj: "%90V%8Fh"
 parent_url: /area/tokyo/
 ids:
   - "sannen_shokutaro-d00b135f-20260926"

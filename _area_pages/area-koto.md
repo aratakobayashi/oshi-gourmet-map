@@ -7,6 +7,8 @@ area: "江東区"
 area_name: "江東区"
 permalink: /area/koto/
 shop_count: 176
+stay_kw: "江東"
+stay_hj: "%8D%5D%93%8C"
 parent_url: /area/tokyo/
 ids:
   - "shuichi-2fa95a88-20260919"

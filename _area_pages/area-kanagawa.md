@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /area/kanagawa/
 shop_count: 953
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "machichuka-ae94e562-20261109"
   - "machichuka-2f48a393-20261109"

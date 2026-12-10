@@ -7,6 +7,8 @@ area: "福井県"
 area_name: "福井"
 permalink: /area/fukui/
 shop_count: 18
+stay_kw: "福井"
+stay_hj: "%95%9F%88%E4"
 ids:
   - "nogizaka46-be889932-20260608"
   - "jinsei_saiko-9ab6c79a-20250524"

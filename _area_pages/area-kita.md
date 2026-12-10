@@ -7,6 +7,8 @@ area: "北区"
 area_name: "北区"
 permalink: /area/kita/
 shop_count: 91
+stay_kw: "北"
+stay_hj: "%96k"
 parent_url: /area/tokyo/
 ids:
   - "jinsei_saiko-40af83f9-20260829"

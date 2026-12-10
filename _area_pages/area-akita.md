@@ -7,6 +7,8 @@ area: "秋田県"
 area_name: "秋田"
 permalink: /area/akita/
 shop_count: 13
+stay_kw: "秋田"
+stay_hj: "%8FH%93c"
 ids:
   - "jinsei_saiko-2b2afb34-20260523"
   - "sekkaku_gourmet-b8fa9671-20260208"

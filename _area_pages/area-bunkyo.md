@@ -7,6 +7,8 @@ area: "文京区"
 area_name: "文京区"
 permalink: /area/bunkyo/
 shop_count: 101
+stay_kw: "文京"
+stay_hj: "%95%B6%8B%9E"
 parent_url: /area/tokyo/
 ids:
   - "sakaba_horoki-40c631f5-20261109"

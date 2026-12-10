@@ -7,6 +7,8 @@ area: "新潟県"
 area_name: "新潟"
 permalink: /area/niigata/
 shop_count: 36
+stay_kw: "新潟"
+stay_hj: "%90V%8A%83"
 ids:
   - "susuru-fb81bf01-20260417"
   - "susuru-02536679-20260415"

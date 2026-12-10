@@ -7,6 +7,8 @@ area: "長野県"
 area_name: "長野"
 permalink: /area/nagano/
 shop_count: 46
+stay_kw: "長野"
+stay_hj: "%92%B7%96%EC"
 ids:
   - "gyoza_tv-47921cf8-20261003"
   - "timelesz-6b864d4d-20260728"

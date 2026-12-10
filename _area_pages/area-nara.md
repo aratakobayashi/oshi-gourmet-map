@@ -7,6 +7,8 @@ area: "奈良県"
 area_name: "奈良"
 permalink: /area/nara/
 shop_count: 78
+stay_kw: "奈良"
+stay_hj: "%93%DE%97%C7"
 ids:
   - "shiyago-56a9acfa-20260923"
   - "shiyago-11873b65-20260923"

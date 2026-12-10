@@ -92,6 +92,8 @@ thumbnail: /assets/img/posts/kpop-andteam-pia-arena-mm-2027-02/thumb.webp
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#tickets">チケット</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
+{% include venue-hotels.html key="pia-arena-mm" limit=3 top=true %}{% include hotels-link.html key="pia-arena-mm" %}
+
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> ぴあアリーナMM周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
@@ -99,8 +101,6 @@ thumbnail: /assets/img/posts/kpop-andteam-pia-arena-mm-2027-02/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E3%81%B4%E3%81%82%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8AMM" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
-
-{% include venue-hotels.html key="pia-arena-mm" limit=3 top=true %}{% include hotels-link.html key="pia-arena-mm" %}
 
 <p class="first-live">はじめて&TEAMのライブに行くなら：<a href="/guide/kpop-andteam-first-live/">エンティームのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 

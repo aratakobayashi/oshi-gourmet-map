@@ -7,6 +7,8 @@ area: "徳島県"
 area_name: "徳島"
 permalink: /area/tokushima/
 shop_count: 14
+stay_kw: "徳島"
+stay_hj: "%93%BF%93%87"
 ids:
   - "chotokkyu-4b334226-20260925"
   - "jinsei_saiko-5a0b8f9a-20260919"

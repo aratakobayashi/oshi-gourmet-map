@@ -7,6 +7,8 @@ area: "高知県"
 area_name: "高知"
 permalink: /area/kochi/
 shop_count: 24
+stay_kw: "高知"
+stay_hj: "%8D%82%92m"
 ids:
   - "sekkaku_gourmet-456248b2-20261004"
   - "sekkaku_gourmet-e8d96522-20261004"

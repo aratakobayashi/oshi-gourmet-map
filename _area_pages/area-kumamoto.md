@@ -7,6 +7,8 @@ area: "熊本県"
 area_name: "熊本"
 permalink: /area/kumamoto/
 shop_count: 46
+stay_kw: "熊本"
+stay_hj: "%8CF%96%7B"
 ids:
   - "zousan-1eb765d5-20260822"
   - "zousan-79293c4a-20260801"

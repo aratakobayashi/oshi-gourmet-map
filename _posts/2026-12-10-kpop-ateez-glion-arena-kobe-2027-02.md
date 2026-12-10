@@ -82,6 +82,8 @@ thumbnail: /assets/img/posts/kpop-ateez-glion-arena-kobe-2027-02/thumb.webp
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
+{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}
+
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> GLION ARENA KOBE周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
@@ -89,8 +91,6 @@ thumbnail: /assets/img/posts/kpop-ateez-glion-arena-kobe-2027-02/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=GLION%20ARENA%20KOBE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
-
-{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}
 
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kpop-ateez-zero-to-all-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}">エイティーズ ワールドツアー「ZERO TO ALL」日本公演2027まとめ</a></p>
 

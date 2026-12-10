@@ -7,6 +7,8 @@ area: "宮崎県"
 area_name: "宮崎"
 permalink: /area/miyazaki/
 shop_count: 11
+stay_kw: "宮崎"
+stay_hj: "%8B%7B%8D%E8"
 ids:
   - "kamenashi-e61d8104-202502"
   - "kamenashi-7cbda6f7-202404"

@@ -7,6 +7,8 @@ area: "板橋区"
 area_name: "板橋区"
 permalink: /area/itabashi/
 shop_count: 86
+stay_kw: "板橋"
+stay_hj: "%94%C2%8B%B4"
 parent_url: /area/tokyo/
 ids:
   - "sakaba_horoki-2da8f977-20261123"

@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /area/chiba/
 shop_count: 376
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "sakaba_horoki-c097fa41-20261102"
   - "meshidora-37ebc592-20261018"

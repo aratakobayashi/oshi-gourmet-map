@@ -7,6 +7,8 @@ area: "品川区"
 area_name: "品川区"
 permalink: /area/shinagawa/
 shop_count: 188
+stay_kw: "品川"
+stay_hj: "%95i%90%EC"
 parent_url: /area/tokyo/
 ids:
   - "sakaba_horoki-56509168-20261019"

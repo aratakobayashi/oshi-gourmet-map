@@ -7,6 +7,8 @@ area: "愛媛県"
 area_name: "愛媛"
 permalink: /area/ehime/
 shop_count: 11
+stay_kw: "愛媛"
+stay_hj: "%88%A4%95Q"
 ids:
   - "sekkaku_gourmet-ac504239-20260621"
   - "sekkaku_gourmet-6d5e7827-20260621"

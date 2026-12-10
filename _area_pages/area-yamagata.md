@@ -7,6 +7,8 @@ area: "山形県"
 area_name: "山形"
 permalink: /area/yamagata/
 shop_count: 30
+stay_kw: "山形"
+stay_hj: "%8ER%8C%60"
 ids:
   - "harapeko_twins-3684396b-20261011"
   - "harapeko_twins-4ab3009b-20261008"

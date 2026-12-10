@@ -7,6 +7,8 @@ area: "香川県"
 area_name: "香川"
 permalink: /area/kagawa/
 shop_count: 18
+stay_kw: "香川"
+stay_hj: "%8D%81%90%EC"
 ids:
   - "jinsei_saiko-e33f67af-20261003"
   - "otonatabi-00399247-20261003"

@@ -81,6 +81,8 @@ thumbnail: /assets/img/posts/kpop-andteam-niigata-kenmin-kaikan-2027-01/thumb.we
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#tickets">チケット</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
+{% include venue-hotels.html key="niigata-kenmin-kaikan" limit=3 top=true %}{% include hotels-link.html key="niigata-kenmin-kaikan" %}
+
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 新潟県民会館 大ホール周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
@@ -88,8 +90,6 @@ thumbnail: /assets/img/posts/kpop-andteam-niigata-kenmin-kaikan-2027-01/thumb.we
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%B0%91%E4%BC%9A%E9%A4%A8%20%E5%A4%A7%E3%83%9B%E3%83%BC%E3%83%AB" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
-
-{% include venue-hotels.html key="niigata-kenmin-kaikan" limit=3 top=true %}{% include hotels-link.html key="niigata-kenmin-kaikan" %}
 
 <p class="first-live">はじめて&TEAMのライブに行くなら：<a href="/guide/kpop-andteam-first-live/">エンティームのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 

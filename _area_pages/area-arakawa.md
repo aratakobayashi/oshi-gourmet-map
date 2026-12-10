@@ -7,6 +7,8 @@ area: "荒川区"
 area_name: "荒川区"
 permalink: /area/arakawa/
 shop_count: 70
+stay_kw: "荒川"
+stay_hj: "%8Dr%90%EC"
 parent_url: /area/tokyo/
 ids:
   - "shuichi-7ac6b9e8-20260919"

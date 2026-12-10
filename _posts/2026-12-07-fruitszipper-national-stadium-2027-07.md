@@ -87,6 +87,8 @@ thumbnail: /assets/img/posts/fruitszipper-national-stadium-2027-07/thumb.webp
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
+{% include venue-hotels.html key="national-stadium" limit=3 top=true %}{% include hotels-link.html key="national-stadium" %}
+
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 国立競技場（MUFGスタジアム）周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
@@ -94,8 +96,6 @@ thumbnail: /assets/img/posts/fruitszipper-national-stadium-2027-07/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%9B%BD%E7%AB%8B%E7%AB%B6%E6%8A%80%E5%A0%B4%EF%BC%88MUFG%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%EF%BC%89" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
-
-{% include venue-hotels.html key="national-stadium" limit=3 top=true %}{% include hotels-link.html key="national-stadium" %}
 
 <p class="first-live">はじめてFRUITS ZIPPERのライブに行くなら：<a href="/guide/fruitszipper-first-live/">ふるっぱーのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 

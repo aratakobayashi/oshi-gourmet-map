@@ -7,6 +7,8 @@ area: "江戸川区"
 area_name: "江戸川区"
 permalink: /area/edogawa/
 shop_count: 91
+stay_kw: "江戸川"
+stay_hj: "%8D%5D%8C%CB%90%EC"
 parent_url: /area/tokyo/
 ids:
   - "sakaba_horoki-960c29de-20260525"

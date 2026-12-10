@@ -7,6 +7,8 @@ area: "足立区"
 area_name: "足立区"
 permalink: /area/adachi/
 shop_count: 123
+stay_kw: "足立"
+stay_hj: "%91%AB%97%A7"
 parent_url: /area/tokyo/
 ids:
   - "burari-1940e76e-20261010"

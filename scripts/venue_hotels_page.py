@@ -215,11 +215,12 @@ def build(key, venues, hotels, vnear):
     b = [f'<p>{esc(vname)}でライブがある日に、終演後の移動を少なくしたい人へ。楽天トラベルに載っている宿のうち、'
          f'会場から近い順に{n}軒を、最寄り駅ごとにまとめました。それぞれの宿が案内しているアクセス（駅から徒歩何分か）も載せています。'
          f'宿の名前を押すと、楽天トラベルの宿のページが開きます。</p>']
+    # 公演の日の空室検索（公演がある会場だけ出る）を、いちばん上に。ライブの日が決まっている人はここから探せる
+    b.append(f'{{% include stay-dates.html key="{key}" %}}')
     top5 = allh[:5]
     b.append(f'<div class="vhotels vhotels--top5">\n  <h2 class="vhotels__h" id="near">{esc(vname)}からいちばん近い宿{len(top5)}軒<span>会場からの直線距離</span><small class="stay-in__pr">PR</small></h2>\n  <ul>')
     b += [row(h) for h in top5]
     b.append('  </ul>\n</div>')
-    b.append(f'{{% include stay-dates.html key="{key}" %}}')
     if also:
         _t = (f'「{esc(alias)}」とも呼ばれます。' if alias else '') + (f'以前の名前は「{esc(old)}」です。' if old else '')
         _t = _t if alias else _t.replace('以前の名前は', 'の以前の名前は', 1)

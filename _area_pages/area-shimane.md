@@ -7,6 +7,8 @@ area: "島根県"
 area_name: "島根"
 permalink: /area/shimane/
 shop_count: 26
+stay_kw: "島根"
+stay_hj: "%93%87%8D%AA"
 ids:
   - "sakaba_horoki-4e1b218f-20261012"
   - "sakaba_horoki-56c24b98-20261005"

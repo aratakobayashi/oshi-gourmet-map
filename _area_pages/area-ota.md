@@ -7,6 +7,8 @@ area: "大田区"
 area_name: "大田区"
 permalink: /area/ota/
 shop_count: 164
+stay_kw: "大田"
+stay_hj: "%91%E5%93c"
 parent_url: /area/tokyo/
 ids:
   - "burari-99faad40-20261003"

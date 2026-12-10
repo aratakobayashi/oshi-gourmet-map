@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /area/fukuoka/
 shop_count: 182
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "otonatabi-a71c239e-20261003"
   - "otonatabi-d83a5462-20261003"
