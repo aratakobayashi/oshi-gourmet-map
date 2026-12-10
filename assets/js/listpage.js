@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var root = document.querySelector('[data-listpage]');
   if (!root || !window.shopUI) return;
   var ui = window.shopUI, I = ui.I;
-  var group = root.dataset.group, genre = root.dataset.genre || '';
+  var group = root.dataset.group, genre = root.dataset.genre || '', pref = root.dataset.pref || '', city = root.dataset.city || '';
   var rowsEl = root.querySelector('[data-rows]'), moreBtn = root.querySelector('[data-more]');
   var countEl = root.querySelector('[data-count]'), sortEl = root.querySelector('[data-sort]');
   var mapLink = root.querySelector('[data-maplink]');
@@ -17,6 +17,8 @@ document.addEventListener('DOMContentLoaded', function () {
     list = ui.sort(data.filter(function (r) {
       if (r[I.gr].indexOf(group) < 0) return false;
       if (genre && r[I.g] !== genre) return false;
+      if (pref && r[I.p] !== pref) return false;
+      if (city && (r[I.p] !== '東京都' || r[I.c] !== city)) return false;
       if (state.member && r[I.m].indexOf(state.member) < 0) return false;
       return true;
     }), state.sort);

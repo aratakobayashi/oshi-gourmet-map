@@ -1,0 +1,33 @@
+---
+title: "メシドラの東京の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
+description: "【2026年12月時点】メシドラに東京都で出てきたお店3軒の聖地巡礼・ロケ地まとめ。カフェ1軒・居酒屋1軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: meshidora
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/meshidora/tokyo/
+shop_count: 3
+ids:
+  - "meshidora-9e455ac0-20260920"
+  - "meshidora-39014d80-20260201"
+  - "meshidora-d04013ad-20241102"
+siblings:
+  - ["千葉", "/groups/meshidora/chiba/", 11]
+  - ["埼玉", "/groups/meshidora/saitama/", 8]
+  - ["神奈川", "/groups/meshidora/kanagawa/", 6]
+  - ["群馬", "/groups/meshidora/gunma/", 4]
+  - ["茨城", "/groups/meshidora/ibaraki/", 4]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+---

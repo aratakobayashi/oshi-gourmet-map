@@ -1,0 +1,173 @@
+---
+title: "はいじぃ迷作劇場の神奈川の聖地巡礼・ロケ地グルメ133軒【2026年12月】"
+description: "【2026年12月時点】はいじぃ迷作劇場が神奈川県で訪れたお店133軒の聖地巡礼・ロケ地まとめ。食事45軒・和食34軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: haiji
+area_kind: pref
+area: "神奈川県"
+area_name: "神奈川"
+permalink: /groups/haiji/kanagawa/
+shop_count: 133
+ids:
+  - "haiji-b6fe2e40-20261011"
+  - "haiji-3e3076bc-20261010"
+  - "haiji-24d3524c-20261007"
+  - "haiji-cb6190cf-20260926"
+  - "haiji-5a077594-20260923"
+  - "haiji-fe10a17e-20260920"
+  - "haiji-921e7321-20260912"
+  - "haiji-c67bb9cb-20260908"
+  - "haiji-70590250-20260827"
+  - "haiji-08cda1bb-20260826"
+  - "haiji-c4761b49-20260819"
+  - "haiji-4fb4fcc1-20260813"
+  - "haiji-77422c6f-20260802"
+  - "haiji-aee9db76-20260718"
+  - "haiji-ebe2c030-20260716"
+  - "haiji-0061da3e-20260714"
+  - "haiji-eea591e1-20260624"
+  - "haiji-65a00f7a-20260616"
+  - "haiji-a49807ff-20260609"
+  - "haiji-7e5a4b88-20260602"
+  - "haiji-fa6e0981-20260527"
+  - "haiji-fada6ad6-20260519"
+  - "haiji-268425dd-20260514"
+  - "haiji-2326cd98-20260511"
+  - "haiji-a62a3168-20260509"
+  - "haiji-c21b92e6-20260428"
+  - "haiji-1a06fb15-20260423"
+  - "haiji-83d4f55f-20260407"
+  - "haiji-a88b84eb-20260404"
+  - "haiji-1ba62645-20260329"
+  - "haiji-755f5462-20260326"
+  - "haiji-9fd79c55-20260325"
+  - "haiji-50820929-20260319"
+  - "haiji-21694dc7-20260316"
+  - "haiji-760532b4-20260315"
+  - "haiji-fc030a86-20260314"
+  - "haiji-aca3e4c8-20260301"
+  - "haiji-a6a53bab-20260214"
+  - "haiji-f6e29845-20260210"
+  - "haiji-52b6430b-20260207"
+  - "haiji-b094f4e9-20260205"
+  - "haiji-383954ab-20260201"
+  - "haiji-f41ba8aa-20260131"
+  - "haiji-8d90bc2e-20260129"
+  - "haiji-1219a45a-20260118"
+  - "haiji-2c709da8-20260112"
+  - "haiji-9053003a-20260110"
+  - "haiji-c8c91fbe-20260108"
+  - "haiji-229f0d63-20260104"
+  - "haiji-f5f1ae07-20251229"
+  - "haiji-7dca837b-20251228"
+  - "haiji-a55f948f-20251221"
+  - "haiji-7ec14b8d-20251220"
+  - "haiji-715ddb5d-20251217"
+  - "haiji-33d381f2-20251215"
+  - "haiji-1b7d2ad0-20251214"
+  - "haiji-8857be19-20251213"
+  - "haiji-ed375012-20251206"
+  - "haiji-5f726392-20251204"
+  - "haiji-7174603a-20251124"
+  - "haiji-3c61eb63-20251119"
+  - "haiji-92b6dbe1-20251115"
+  - "haiji-7a61bf6a-20251112"
+  - "haiji-8110a231-20251110"
+  - "haiji-5a7da94f-20251030"
+  - "haiji-d5cb057d-20251026"
+  - "haiji-25fd4476-20251016"
+  - "haiji-f11dd223-20251012"
+  - "haiji-cbbd945a-20251009"
+  - "haiji-7e456b94-20251002"
+  - "haiji-90bf566a-20250928"
+  - "haiji-e4f7d1e0-20250927"
+  - "haiji-7831065b-20250924"
+  - "haiji-f6dd4e77-20250918"
+  - "haiji-59a48087-20250911"
+  - "haiji-eb2d53fa-20250907"
+  - "haiji-183e39ef-20250906"
+  - "haiji-a4874d8c-20250831"
+  - "haiji-9c7582ca-20250830"
+  - "haiji-a0da7bd7-20250828"
+  - "haiji-9b0176ff-20250824"
+  - "haiji-0ff62357-20250821"
+  - "haiji-2f0ae389-20250818"
+  - "haiji-bf091477-20250811"
+  - "haiji-dbe7d2f3-20250807"
+  - "haiji-96f1a0bd-20250804"
+  - "haiji-01bfbcba-20250803"
+  - "haiji-bc867512-20250802"
+  - "haiji-ed2421ba-20250731"
+  - "haiji-87f57029-20250728"
+  - "haiji-e466edea-20250724"
+  - "haiji-372abe11-20250721"
+  - "haiji-227c7e57-20250720"
+  - "haiji-9cacb37c-20250715"
+  - "haiji-085c5910-20250711"
+  - "haiji-c6d4844c-20250705"
+  - "haiji-64ecbe3d-20250628"
+  - "haiji-2fd23f25-20250626"
+  - "haiji-9a494b71-20250623"
+  - "haiji-bf8e2414-20250615"
+  - "haiji-9c7cbf29-20250612"
+  - "haiji-36f725ce-20250611"
+  - "haiji-16fb262a-20250609"
+  - "haiji-8eb54f62-20250608"
+  - "haiji-bd71b3b5-20250529"
+  - "haiji-5440ab74-20250519"
+  - "haiji-77a531a8-20250515"
+  - "haiji-5f882a2f-20250514"
+  - "haiji-50413b49-20250511"
+  - "haiji-eccf7008-20250508"
+  - "haiji-836303e8-20250507"
+  - "haiji-d51b97d8-20250504"
+  - "haiji-4e0612e3-20250503"
+  - "haiji-21f89f91-20250428"
+  - "haiji-fcbf613a-20250427"
+  - "haiji-8c2e2393-20250417"
+  - "haiji-aabbe89c-20250414"
+  - "haiji-4e536a58-20250412"
+  - "haiji-2ace9083-20250329"
+  - "haiji-12f45c28-20250327"
+  - "haiji-2e950a9f-20250324"
+  - "haiji-41355164-20250323"
+  - "haiji-eba325b2-20250320"
+  - "haiji-919c3d40-20250319"
+  - "haiji-d2e07372-20250317"
+  - "haiji-1e08cca7-20250316"
+  - "haiji-51c5d976-20250315"
+  - "haiji-cc67925b-20250313"
+  - "haiji-f0a6843a-20250310"
+  - "haiji-546a6315-20250306"
+  - "haiji-8c0a24bb-20250302"
+  - "haiji-39476cf1-20250227"
+  - "haiji-74e3d28b-20250223"
+siblings:
+  - ["東京", "/groups/haiji/tokyo/", 116]
+  - ["千葉", "/groups/haiji/chiba/", 11]
+  - ["埼玉", "/groups/haiji/saitama/", 10]
+  - ["群馬", "/groups/haiji/gunma/", 6]
+  - ["茨城", "/groups/haiji/ibaraki/", 5]
+  - ["山梨", "/groups/haiji/yamanashi/", 4]
+  - ["愛知", "/groups/haiji/aichi/", 4]
+  - ["千代田区", "/groups/haiji/chiyoda/", 8]
+  - ["渋谷区", "/groups/haiji/shibuya/", 7]
+  - ["豊島区", "/groups/haiji/toshima/", 7]
+  - ["新宿区", "/groups/haiji/shinjuku/", 5]
+  - ["品川区", "/groups/haiji/shinagawa/", 4]
+  - ["台東区", "/groups/haiji/taito/", 4]
+  - ["世田谷区", "/groups/haiji/setagaya/", 3]
+  - ["港区", "/groups/haiji/minato/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["burari", "/groups/burari/kanagawa/", 127]
+  - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]
+  - ["machichuka", "/groups/machichuka/kanagawa/", 74]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/kanagawa/", 40]
+  - ["susuru", "/groups/susuru/kanagawa/", 38]
+  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/kanagawa/", 20]
+  - ["max_suzuki", "/groups/max-suzuki/kanagawa/", 19]
+  - ["zousan", "/groups/zousan/kanagawa/", 18]
+  - ["arashi", "/groups/arashi/kanagawa/", 17]
+  - ["west", "/groups/west/kanagawa/", 17]
+  - ["nogizaka46", "/groups/nogizaka46/kanagawa/", 14]
+---

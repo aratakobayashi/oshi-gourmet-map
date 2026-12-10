@@ -1,0 +1,157 @@
+---
+title: "人生最高レストランの港区の聖地巡礼・ロケ地グルメ84軒【2026年12月】"
+description: "【2026年12月時点】人生最高レストランに港区で出てきたお店84軒の聖地巡礼・ロケ地まとめ。食事38軒・和食19軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: jinsei_saiko
+area_kind: ward
+area: "港区"
+area_name: "港区"
+permalink: /groups/jinsei-saiko/minato/
+shop_count: 84
+parent_url: /groups/jinsei-saiko/tokyo/
+ids:
+  - "jinsei_saiko-265016a6-20260905"
+  - "jinsei_saiko-f9f26b7d-20260711"
+  - "jinsei_saiko-c8e2993a-20260530"
+  - "jinsei_saiko-5e5bbbc4-20260502"
+  - "jinsei_saiko-f8354a61-20260502"
+  - "jinsei_saiko-fe8bf2c4-20260307"
+  - "jinsei_saiko-b0d7d3b5-20260207"
+  - "jinsei_saiko-5e6a181e-20260124"
+  - "jinsei_saiko-ccbb54d3-20251122"
+  - "jinsei_saiko-2b0f0308-20251108"
+  - "jinsei_saiko-3b713155-20251101"
+  - "jinsei_saiko-dffe8ee4-20251011"
+  - "jinsei_saiko-117a0e66-20250913"
+  - "jinsei_saiko-44db5378-20250823"
+  - "jinsei_saiko-242c1d91-20250802"
+  - "jinsei_saiko-d2e33140-20250726"
+  - "jinsei_saiko-5c7cd456-20250712"
+  - "jinsei_saiko-88d5b2e0-20250712"
+  - "jinsei_saiko-2491f9c5-20250705"
+  - "jinsei_saiko-e3255622-20250301"
+  - "jinsei_saiko-134b3733-20250222"
+  - "jinsei_saiko-4b7bbbe2-20250208"
+  - "jinsei_saiko-b84fe029-20250208"
+  - "jinsei_saiko-c683e3d1-20250201"
+  - "jinsei_saiko-0b1c2dbc-20241116"
+  - "jinsei_saiko-ac087054-20241012"
+  - "jinsei_saiko-4f77a2e8-20240831"
+  - "jinsei_saiko-c3cb42b0-20240810"
+  - "jinsei_saiko-fc25e88c-20240622"
+  - "jinsei_saiko-40d3e3c7-20240615"
+  - "jinsei_saiko-d1650466-20240316"
+  - "jinsei_saiko-139a671c-20240309"
+  - "jinsei_saiko-771d3440-20240127"
+  - "jinsei_saiko-daf402c5-20231209"
+  - "jinsei_saiko-5c3d914d-20231125"
+  - "jinsei_saiko-746205f9-20230909"
+  - "jinsei_saiko-7e3e68ce-20230805"
+  - "jinsei_saiko-3461ab34-20230304"
+  - "jinsei_saiko-b213e68e-20230225"
+  - "jinsei_saiko-3442993b-20221224"
+  - "jinsei_saiko-2eab542a-20221224"
+  - "jinsei_saiko-bb9d9032-20221217"
+  - "jinsei_saiko-2b7f90da-20221203"
+  - "jinsei_saiko-029be1a4-20221203"
+  - "jinsei_saiko-d3e9b570-20221105"
+  - "jinsei_saiko-69c64b60-20221029"
+  - "jinsei_saiko-4e5c6f72-20221022"
+  - "jinsei_saiko-318ab71e-20220813"
+  - "jinsei_saiko-66d584c7-20220730"
+  - "jinsei_saiko-acb4ddab-20220730"
+  - "jinsei_saiko-bea0afc3-20220716"
+  - "jinsei_saiko-53685470-20220716"
+  - "jinsei_saiko-14042180-20220507"
+  - "jinsei_saiko-1563e994-20220312"
+  - "jinsei_saiko-6365d37e-20220205"
+  - "jinsei_saiko-89b14f74-20211225"
+  - "jinsei_saiko-76b99bbf-20210717"
+  - "jinsei_saiko-3937bcfa-20210626"
+  - "jinsei_saiko-28af0bd5-20210619"
+  - "jinsei_saiko-b9fd880d-20210522"
+  - "jinsei_saiko-7b6f3f74-20210417"
+  - "jinsei_saiko-bce1775b-20210410"
+  - "jinsei_saiko-6b3d4461-20210320"
+  - "jinsei_saiko-96d2527a-20210313"
+  - "jinsei_saiko-718d0009-20201107"
+  - "jinsei_saiko-063a3d7d-20201017"
+  - "jinsei_saiko-eef694aa-20200829"
+  - "jinsei_saiko-4c9bafd9-20200815"
+  - "jinsei_saiko-426728ac-20200801"
+  - "jinsei_saiko-c108c13a-20200801"
+  - "jinsei_saiko-355ced46-20200801"
+  - "jinsei_saiko-62ec830a-20200613"
+  - "jinsei_saiko-70e363af-20200516"
+  - "jinsei_saiko-e4676228-20200516"
+  - "jinsei_saiko-33ab9faa-20200307"
+  - "jinsei_saiko-e7b48b35-20200201"
+  - "jinsei_saiko-f56b383d-20200201"
+  - "jinsei_saiko-29dae959-20191221"
+  - "jinsei_saiko-7b08b264-20191130"
+  - "jinsei_saiko-9abbd89a-20191130"
+  - "jinsei_saiko-6321c949-20191123"
+  - "jinsei_saiko-416447f9-20191116"
+  - "jinsei_saiko-b0727179-20191116"
+  - "jinsei_saiko-869365b5-20191005"
+siblings:
+  - ["渋谷区", "/groups/jinsei-saiko/shibuya/", 74]
+  - ["世田谷区", "/groups/jinsei-saiko/setagaya/", 49]
+  - ["新宿区", "/groups/jinsei-saiko/shinjuku/", 32]
+  - ["目黒区", "/groups/jinsei-saiko/meguro/", 29]
+  - ["中央区", "/groups/jinsei-saiko/chuo/", 28]
+  - ["品川区", "/groups/jinsei-saiko/shinagawa/", 16]
+  - ["千代田区", "/groups/jinsei-saiko/chiyoda/", 15]
+  - ["中野区", "/groups/jinsei-saiko/nakano/", 10]
+  - ["台東区", "/groups/jinsei-saiko/taito/", 10]
+  - ["豊島区", "/groups/jinsei-saiko/toshima/", 8]
+  - ["杉並区", "/groups/jinsei-saiko/suginami/", 7]
+  - ["北区", "/groups/jinsei-saiko/kita/", 4]
+  - ["大田区", "/groups/jinsei-saiko/ota/", 4]
+  - ["文京区", "/groups/jinsei-saiko/bunkyo/", 4]
+  - ["練馬区", "/groups/jinsei-saiko/nerima/", 3]
+  - ["江東区", "/groups/jinsei-saiko/koto/", 3]
+  - ["東京", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["大阪", "/groups/jinsei-saiko/osaka/", 78]
+  - ["神奈川", "/groups/jinsei-saiko/kanagawa/", 40]
+  - ["福岡", "/groups/jinsei-saiko/fukuoka/", 29]
+  - ["京都", "/groups/jinsei-saiko/kyoto/", 25]
+  - ["北海道", "/groups/jinsei-saiko/hokkaido/", 24]
+  - ["愛知", "/groups/jinsei-saiko/aichi/", 13]
+  - ["千葉", "/groups/jinsei-saiko/chiba/", 12]
+  - ["埼玉", "/groups/jinsei-saiko/saitama/", 9]
+  - ["沖縄", "/groups/jinsei-saiko/okinawa/", 8]
+  - ["広島", "/groups/jinsei-saiko/hiroshima/", 8]
+  - ["兵庫", "/groups/jinsei-saiko/hyogo/", 7]
+  - ["長野", "/groups/jinsei-saiko/nagano/", 7]
+  - ["奈良", "/groups/jinsei-saiko/nara/", 7]
+  - ["石川", "/groups/jinsei-saiko/ishikawa/", 6]
+  - ["静岡", "/groups/jinsei-saiko/shizuoka/", 6]
+  - ["熊本", "/groups/jinsei-saiko/kumamoto/", 5]
+  - ["三重", "/groups/jinsei-saiko/mie/", 4]
+  - ["富山", "/groups/jinsei-saiko/toyama/", 4]
+  - ["山梨", "/groups/jinsei-saiko/yamanashi/", 4]
+  - ["香川", "/groups/jinsei-saiko/kagawa/", 3]
+  - ["山形", "/groups/jinsei-saiko/yamagata/", 3]
+  - ["福島", "/groups/jinsei-saiko/fukushima/", 3]
+  - ["青森", "/groups/jinsei-saiko/aomori/", 3]
+  - ["岐阜", "/groups/jinsei-saiko/gifu/", 3]
+  - ["鹿児島", "/groups/jinsei-saiko/kagoshima/", 3]
+  - ["新潟", "/groups/jinsei-saiko/niigata/", 3]
+  - ["茨城", "/groups/jinsei-saiko/ibaraki/", 3]
+  - ["岡山", "/groups/jinsei-saiko/okayama/", 3]
+  - ["長崎", "/groups/jinsei-saiko/nagasaki/", 3]
+  - ["滋賀", "/groups/jinsei-saiko/shiga/", 3]
+others:
+  - ["gochi", "/groups/gochi/minato/", 37]
+  - ["news", "/groups/news/minato/", 37]
+  - ["burari", "/groups/burari/minato/", 34]
+  - ["arashi", "/groups/arashi/minato/", 24]
+  - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/minato/", 23]
+  - ["rosenbus", "/groups/rosenbus/minato/", 21]
+  - ["yonino", "/groups/yonino/minato/", 19]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/minato/", 18]
+  - ["west", "/groups/west/minato/", 16]
+  - ["yuyake_sakaba", "/groups/yuyake-sakaba/minato/", 15]
+  - ["kingprince", "/groups/kingprince/minato/", 14]
+  - ["sixtones", "/groups/sixtones/minato/", 12]
+---

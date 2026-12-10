@@ -1,0 +1,140 @@
+---
+title: "孤独のグルメの東京の聖地巡礼・ロケ地グルメ88軒【2026年12月】"
+description: "【2026年12月時点】孤独のグルメに東京都で登場したお店88軒の聖地巡礼・ロケ地まとめ。吉祥寺駅・代々木上原駅の近くなど、食事45軒・中華14軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: kodoku_no_gurume
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/kodoku-no-gurume/tokyo/
+shop_count: 88
+ids:
+  - "snowman-ryuho-kagurazaka"
+  - "kodoku_no_gurume-fda4752d-"
+  - "kodoku_no_gurume-916014a2-"
+  - "kodoku_no_gurume-0cbd31fe-"
+  - "kodoku_no_gurume-aa6d4a25-"
+  - "kodoku_no_gurume-9af9d10b-"
+  - "kodoku_no_gurume-82cde556-"
+  - "kodoku_no_gurume-8a525c29-"
+  - "kodoku_no_gurume-e09c3ed5-"
+  - "kodoku_no_gurume-sokabokka-"
+  - "kodoku_no_gurume-1804d39a-"
+  - "kodoku_no_gurume-204cec7f-"
+  - "kodoku_no_gurume-bcc4bf93-"
+  - "kodoku_no_gurume-6d621f1f-"
+  - "kodoku_no_gurume-ffdd453f-"
+  - "kodoku_no_gurume-77f7e1a5-"
+  - "kodoku_no_gurume-778413dd-"
+  - "kodoku_no_gurume-9ad73284-"
+  - "kodoku_no_gurume-736a5d18-"
+  - "kodoku_no_gurume-3d339220-"
+  - "kodoku_no_gurume-bba64785-"
+  - "kodoku_no_gurume-4557cfac-"
+  - "kodoku_no_gurume-88831118-"
+  - "kodoku_no_gurume-8cd47230-"
+  - "kodoku_no_gurume-5e0f3652-"
+  - "kodoku_no_gurume-dc8b82e8-"
+  - "kodoku_no_gurume-e1afada2-"
+  - "kodoku_no_gurume-523cca86-"
+  - "kodoku_no_gurume-4b835120-"
+  - "kodoku_no_gurume-b4ec36d5-"
+  - "kodoku_no_gurume-e30500f5-"
+  - "kodoku_no_gurume-9353d2c4-"
+  - "kodoku_no_gurume-8c90e208-"
+  - "kodoku_no_gurume-thi_thi-"
+  - "kodoku_no_gurume-f9b4f23d-"
+  - "kodoku_no_gurume-eae57f73-"
+  - "kodoku_no_gurume-b72fcfb5-"
+  - "kodoku_no_gurume-504b7c74-"
+  - "kodoku_no_gurume-a0e5cd01-"
+  - "kodoku_no_gurume-8035f493-"
+  - "kodoku_no_gurume-3b5684a9-"
+  - "kodoku_no_gurume-2f3b8de2-"
+  - "kodoku_no_gurume-26de77d7-"
+  - "kodoku_no_gurume-e8b0cb92-"
+  - "kodoku_no_gurume-5e28c0e3-"
+  - "kodoku_no_gurume-f2fdd7f6-"
+  - "kodoku_no_gurume-dac2b4f0-"
+  - "kodoku_no_gurume-f7531f88-"
+  - "kodoku_no_gurume-9ec04f1e-"
+  - "kodoku_no_gurume-8fc55f6d-"
+  - "kodoku_no_gurume-80dd2276-"
+  - "kodoku_no_gurume-949508cf-"
+  - "kodoku_no_gurume-0890de3d-"
+  - "kodoku_no_gurume-ae19e1a8-"
+  - "kodoku_no_gurume-028297e5-"
+  - "kodoku_no_gurume-d48b48bf-"
+  - "kodoku_no_gurume-de3c1971-"
+  - "kodoku_no_gurume-0355d3c9-"
+  - "kodoku_no_gurume-18c1e256-"
+  - "kodoku_no_gurume-e476aabd-"
+  - "kodoku_no_gurume-94021473-"
+  - "kodoku_no_gurume-dfde9625-"
+  - "kodoku_no_gurume-275fdbc5-"
+  - "kodoku_no_gurume-193f57bf-"
+  - "kodoku_no_gurume-kurokawa-"
+  - "kodoku_no_gurume-f5a8fc06-"
+  - "kodoku_no_gurume-41d621a0-"
+  - "kodoku_no_gurume-84b06962-"
+  - "kodoku_no_gurume-a960c5c7-"
+  - "kodoku_no_gurume-991c519b-"
+  - "kodoku_no_gurume-38faf63c-"
+  - "kodoku_no_gurume-2eca520c-"
+  - "kodoku_no_gurume-4f784040-"
+  - "kodoku_no_gurume-c8d36684-"
+  - "kodoku_no_gurume-16bbe494-"
+  - "kodoku_no_gurume-b768e841-"
+  - "kodoku_no_gurume-7d53ea53-"
+  - "kodoku_no_gurume-efe4ef60-"
+  - "kodoku_no_gurume-1ff7385e-"
+  - "kodoku_no_gurume-f586f38d-"
+  - "kodoku_no_gurume-478de61c-"
+  - "kodoku_no_gurume-1e23c393-"
+  - "kodoku_no_gurume-19977d56-"
+  - "e6775129"
+  - "056e5f7c"
+  - "3de966d7"
+  - "dbf1c3d0"
+  - "6e5bac55"
+siblings:
+  - ["神奈川", "/groups/kodoku-no-gurume/kanagawa/", 20]
+  - ["千葉", "/groups/kodoku-no-gurume/chiba/", 9]
+  - ["埼玉", "/groups/kodoku-no-gurume/saitama/", 7]
+  - ["北海道", "/groups/kodoku-no-gurume/hokkaido/", 7]
+  - ["群馬", "/groups/kodoku-no-gurume/gunma/", 6]
+  - ["静岡", "/groups/kodoku-no-gurume/shizuoka/", 4]
+  - ["鳥取", "/groups/kodoku-no-gurume/tottori/", 4]
+  - ["福岡", "/groups/kodoku-no-gurume/fukuoka/", 4]
+  - ["愛知", "/groups/kodoku-no-gurume/aichi/", 3]
+  - ["沖縄", "/groups/kodoku-no-gurume/okinawa/", 3]
+  - ["島根", "/groups/kodoku-no-gurume/shimane/", 3]
+  - ["江東区", "/groups/kodoku-no-gurume/koto/", 6]
+  - ["中野区", "/groups/kodoku-no-gurume/nakano/", 6]
+  - ["台東区", "/groups/kodoku-no-gurume/taito/", 6]
+  - ["渋谷区", "/groups/kodoku-no-gurume/shibuya/", 6]
+  - ["豊島区", "/groups/kodoku-no-gurume/toshima/", 5]
+  - ["世田谷区", "/groups/kodoku-no-gurume/setagaya/", 5]
+  - ["目黒区", "/groups/kodoku-no-gurume/meguro/", 5]
+  - ["文京区", "/groups/kodoku-no-gurume/bunkyo/", 4]
+  - ["墨田区", "/groups/kodoku-no-gurume/sumida/", 4]
+  - ["荒川区", "/groups/kodoku-no-gurume/arakawa/", 4]
+  - ["品川区", "/groups/kodoku-no-gurume/shinagawa/", 4]
+  - ["新宿区", "/groups/kodoku-no-gurume/shinjuku/", 3]
+  - ["中央区", "/groups/kodoku-no-gurume/chuo/", 3]
+  - ["北区", "/groups/kodoku-no-gurume/kita/", 3]
+  - ["港区", "/groups/kodoku-no-gurume/minato/", 3]
+  - ["千代田区", "/groups/kodoku-no-gurume/chiyoda/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+---

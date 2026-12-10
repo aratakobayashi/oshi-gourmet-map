@@ -46,6 +46,9 @@ collections:
   group_pages:
     output: true
     permalink: /groups/:name/
+  # グループ×エリア（scripts/area_pages.py。URL は各ページの permalink: /groups/<グループ>/<エリア>/）
+  area_pages:
+    output: true
   # 推し活ガイド（旧 推し活ガイドブック oshikatsu-guide.com から移行。scripts/migrate_guidebook.py）
   guides:
     output: true
@@ -79,6 +82,11 @@ defaults:
       type: "group_pages"
     values:
       layout: "group"
+  - scope:
+      path: ""
+      type: "area_pages"
+    values:
+      layout: "area"
   - scope:
       path: ""
       type: "guides"

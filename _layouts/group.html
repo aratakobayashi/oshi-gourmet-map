@@ -86,10 +86,19 @@ layout: default
 
       <section class="section">
         <h2 class="h2" style="margin-bottom:16px">よく行くエリア</h2>
+        {%- assign _ax = site.data.area_ix[key] %}
+        {%- if _ax %}
+        <div class="chips">{% for _a in _ax.p %}<a class="chip chip--area" href="{{ _a[1] | relative_url }}">{{ _a[0] }}<span class="cnt">{{ _a[2] }}</span></a>{% endfor %}</div>
+        {%- if _ax.w.size > 0 %}<p class="meta" style="margin:12px 0 6px">東京23区</p><div class="chips">{% for _a in _ax.w %}<a class="chip chip--area" href="{{ _a[1] | relative_url }}">{{ _a[0] }}<span class="cnt">{{ _a[2] }}</span></a>{% endfor %}</div>{% endif %}
+        <div class="chips" style="margin-top:12px">
+          {%- for p in gd.stations limit: 4 %}<a class="chip chip--area" href="{{ shops_url }}&amp;st={{ p[0] | url_encode }}">{{ p[0] }}<span class="cnt">{{ p[1] }}</span></a>{% endfor %}
+        </div>
+        {%- else %}
         <div class="chips">
           {%- for p in gd.prefs limit: 3 %}<a class="chip chip--area" href="{{ shops_url }}&amp;pref={{ p[0] | url_encode }}">{{ p[0] }}<span class="cnt">{{ p[1] }}</span></a>{% endfor %}
           {%- for p in gd.stations limit: 4 %}<a class="chip chip--area" href="{{ shops_url }}&amp;st={{ p[0] | url_encode }}">{{ p[0] }}<span class="cnt">{{ p[1] }}</span></a>{% endfor %}
         </div>
+        {%- endif %}
       </section>
     </div>
 

@@ -1,0 +1,36 @@
+---
+title: "Travis Japanの港区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+description: "【2026年12月時点】Travis Japanが港区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。ラーメン1軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: travisjapan
+area_kind: ward
+area: "港区"
+area_name: "港区"
+permalink: /groups/travisjapan/minato/
+shop_count: 4
+parent_url: /groups/travisjapan/tokyo/
+ids:
+  - "travisjapan-af1ce5e1-20260603"
+  - "travisjapan-339a01bf-20231024"
+  - "travisjapan-mercer_brunch_roppon-"
+  - "travisjapan-mugen-"
+siblings:
+  - ["江東区", "/groups/travisjapan/koto/", 3]
+  - ["渋谷区", "/groups/travisjapan/shibuya/", 3]
+  - ["東京", "/groups/travisjapan/tokyo/", 14]
+  - ["山梨", "/groups/travisjapan/yamanashi/", 3]
+  - ["千葉", "/groups/travisjapan/chiba/", 3]
+  - ["神奈川", "/groups/travisjapan/kanagawa/", 3]
+others:
+  - ["jinsei_saiko", "/groups/jinsei-saiko/minato/", 84]
+  - ["gochi", "/groups/gochi/minato/", 37]
+  - ["news", "/groups/news/minato/", 37]
+  - ["burari", "/groups/burari/minato/", 34]
+  - ["arashi", "/groups/arashi/minato/", 24]
+  - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/minato/", 23]
+  - ["rosenbus", "/groups/rosenbus/minato/", 21]
+  - ["yonino", "/groups/yonino/minato/", 19]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/minato/", 18]
+  - ["west", "/groups/west/minato/", 16]
+  - ["yuyake_sakaba", "/groups/yuyake-sakaba/minato/", 15]
+  - ["kingprince", "/groups/kingprince/minato/", 14]
+---

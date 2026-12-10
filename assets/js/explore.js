@@ -11,7 +11,7 @@
   var I = window.shopUI.I;
   var BYID = {}, DATA = null, loading = null, shown = PAGE, current = [];
 
-  function emptyState() { return { groups: [], members: [], prefs: [], stations: [], genres: [], q: '', sort: 'new', view: 'list', near: null, nl: '' }; }
+  function emptyState() { return { groups: [], members: [], prefs: [], cities: [], stations: [], genres: [], q: '', sort: 'new', view: 'list', near: null, nl: '' }; }
   var state = emptyState(), draft = null;
 
   // ---------- URL ⇄ 状態 ----------
@@ -20,6 +20,7 @@
     state.groups = list('g').concat(list('group'));
     state.members = list('m');
     state.prefs = list('pref');
+    state.cities = list('city');
     state.stations = list('st');
     state.genres = list('genre');
     state.q = p.get('q') || '';
@@ -35,6 +36,7 @@
     if (state.groups.length) p.set('g', state.groups.join(','));
     if (state.members.length) p.set('m', state.members.join(','));
     if (state.prefs.length) p.set('pref', state.prefs.join(','));
+    if (state.cities.length) p.set('city', state.cities.join(','));
     if (state.stations.length) p.set('st', state.stations.join(','));
     if (state.genres.length) p.set('genre', state.genres.join(','));
     if (state.q) p.set('q', state.q);
@@ -45,7 +47,7 @@
     var s = p.toString();
     history.replaceState(history.state, '', location.pathname + (s ? '?' + s.replace(/%2C/g, ',') : ''));
   }
-  function hasFilter(s) { return s.groups.length || s.prefs.length || s.stations.length || s.genres.length || s.q; }
+  function hasFilter(s) { return s.groups.length || s.prefs.length || s.cities.length || s.stations.length || s.genres.length || s.q; }
   function dist(r) {  // near からの距離（km）。座標のない店は後ろへ
     if (!state.near || !r[I.la]) return 1e9;
     var dy = (r[I.la] - state.near[0]) * 111, dx = (r[I.ln] - state.near[1]) * 111 * Math.cos(state.near[0] * Math.PI / 180);
@@ -77,8 +79,8 @@
       });
       if (!ok) return false;
     }
-    if (s.prefs.length || s.stations.length) {
-      if (s.prefs.indexOf(r[I.p]) < 0 && s.stations.indexOf(r[I.st]) < 0) return false;
+    if (s.prefs.length || s.cities.length || s.stations.length) {
+      if (s.prefs.indexOf(r[I.p]) < 0 && s.cities.indexOf(r[I.c]) < 0 && s.stations.indexOf(r[I.st]) < 0) return false;
     }
     if (s.genres.length && s.genres.indexOf(r[I.g]) < 0) return false;
     if (s.q) {
@@ -135,6 +137,7 @@
     });
     state.members.forEach(function (m) { h.push('<button type="button" class="selchip" data-rm="members" data-v="' + esc(m) + '">' + esc(m.split(':')[1]) + ' ×</button>'); });
     state.prefs.forEach(function (p) { h.push('<button type="button" class="selchip" data-rm="prefs" data-v="' + esc(p) + '">' + esc(p) + ' ×</button>'); });
+    state.cities.forEach(function (p) { h.push('<button type="button" class="selchip" data-rm="cities" data-v="' + esc(p) + '">' + esc(p) + ' ×</button>'); });
     state.stations.forEach(function (p) { h.push('<button type="button" class="selchip" data-rm="stations" data-v="' + esc(p) + '">' + esc(p) + ' ×</button>'); });
     state.genres.forEach(function (g) { h.push('<button type="button" class="selchip" data-rm="genres" data-v="' + esc(g) + '">' + esc(genreLabel(g)) + ' ×</button>'); });
     if (state.near) h.push('<button type="button" class="selchip" data-rm-near>' + esc((state.nl || 'この場所') + 'の近く順') + ' ×</button>');
@@ -143,7 +146,7 @@
     box.hidden = !h.length;
     var n = function (k) { return state[k].length; };
     setBtn('btn-oshi', '推し', n('groups'));
-    setBtn('btn-area', 'エリア・駅', n('prefs') + n('stations'));
+    setBtn('btn-area', 'エリア・駅', n('prefs') + n('cities') + n('stations'));
     setBtn('btn-genre', 'ジャンル', n('genres'));
   }
   function setBtn(id, label, n) {

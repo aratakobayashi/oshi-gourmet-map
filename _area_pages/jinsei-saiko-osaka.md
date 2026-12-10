@@ -1,0 +1,150 @@
+---
+title: "人生最高レストランの大阪の聖地巡礼・ロケ地グルメ78軒【2026年12月】"
+description: "【2026年12月時点】人生最高レストランに大阪府で出てきたお店78軒の聖地巡礼・ロケ地まとめ。食事33軒・和食25軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: jinsei_saiko
+area_kind: pref
+area: "大阪府"
+area_name: "大阪"
+permalink: /groups/jinsei-saiko/osaka/
+shop_count: 78
+ids:
+  - "jinsei_saiko-f50d2ee3-20260926"
+  - "jinsei_saiko-37ae813b-20260919"
+  - "jinsei_saiko-fd9361ca-20260912"
+  - "jinsei_saiko-87edbc89-20260912"
+  - "jinsei_saiko-289230c8-20260822"
+  - "jinsei_saiko-b1b65539-20260530"
+  - "jinsei_saiko-c610be8a-20260509"
+  - "jinsei_saiko-fd00cb22-20260509"
+  - "jinsei_saiko-e186e6e3-20260509"
+  - "jinsei_saiko-fff33a6d-20260328"
+  - "jinsei_saiko-3b300d4a-20251227"
+  - "jinsei_saiko-6d6732cf-20251101"
+  - "jinsei_saiko-fcdec47f-20250621"
+  - "jinsei_saiko-987f1f2b-20250531"
+  - "jinsei_saiko-d39996e9-20250426"
+  - "jinsei_saiko-b24ccc40-20250419"
+  - "jinsei_saiko-46a67952-20250419"
+  - "jinsei_saiko-cf427402-20250419"
+  - "jinsei_saiko-83aa38d8-20250412"
+  - "jinsei_saiko-ba0932d9-20250315"
+  - "jinsei_saiko-af2be1d8-20250215"
+  - "jinsei_saiko-0df74b9b-20250215"
+  - "jinsei_saiko-9570a544-20250215"
+  - "jinsei_saiko-6c751f32-20241123"
+  - "jinsei_saiko-5d6c4885-20241019"
+  - "jinsei_saiko-54c9f87f-20241019"
+  - "jinsei_saiko-a7a7abec-20240928"
+  - "jinsei_saiko-a4464440-20240928"
+  - "jinsei_saiko-03473370-20240928"
+  - "jinsei_saiko-c0f4bfe4-20240720"
+  - "jinsei_saiko-2e22235f-20240706"
+  - "jinsei_saiko-8550431a-20240706"
+  - "jinsei_saiko-ab1afcbc-20240511"
+  - "jinsei_saiko-12574357-20240427"
+  - "jinsei_saiko-ca21101d-20240413"
+  - "jinsei_saiko-78ea82a2-20240413"
+  - "jinsei_saiko-48c3d6d1-20240203"
+  - "jinsei_saiko-9c4c8e06-20231223"
+  - "jinsei_saiko-e0ba4498-20231223"
+  - "jinsei_saiko-4ce6d60c-20230916"
+  - "jinsei_saiko-21dcfab3-20230916"
+  - "jinsei_saiko-65018f71-20230225"
+  - "jinsei_saiko-3234c15a-20230211"
+  - "jinsei_saiko-0dbef65f-20230211"
+  - "jinsei_saiko-7e58ed9c-20221112"
+  - "jinsei_saiko-07e0f7a0-20221105"
+  - "jinsei_saiko-c5dfdd23-20221008"
+  - "jinsei_saiko-c34a59c9-20220521"
+  - "jinsei_saiko-5364aa17-20220514"
+  - "jinsei_saiko-912b0960-20220430"
+  - "jinsei_saiko-af88baec-20220430"
+  - "jinsei_saiko-fa376e55-20220416"
+  - "jinsei_saiko-45ea8a1c-20220319"
+  - "jinsei_saiko-1362c558-20220129"
+  - "jinsei_saiko-dc3772b4-20220122"
+  - "jinsei_saiko-a1cc56a1-20220108"
+  - "jinsei_saiko-7c9d4fa3-20210828"
+  - "jinsei_saiko-e5b64886-20210424"
+  - "jinsei_saiko-06315aca-20210424"
+  - "jinsei_saiko-2753f5ec-20210410"
+  - "jinsei_saiko-a4cd4950-20210206"
+  - "jinsei_saiko-ae136d99-20201219"
+  - "jinsei_saiko-3f0ff68c-20201219"
+  - "jinsei_saiko-63e124ec-20201219"
+  - "jinsei_saiko-80123c9b-20201212"
+  - "jinsei_saiko-10424b2e-20201212"
+  - "jinsei_saiko-0a00cd15-20201212"
+  - "jinsei_saiko-fc445c9b-20200912"
+  - "jinsei_saiko-29700be6-20200808"
+  - "jinsei_saiko-54e65c85-20200808"
+  - "jinsei_saiko-918e169d-20200725"
+  - "jinsei_saiko-705b857c-20200718"
+  - "jinsei_saiko-42b4c519-20200718"
+  - "jinsei_saiko-fd3b91cc-20200711"
+  - "jinsei_saiko-eb5d1eed-20200620"
+  - "jinsei_saiko-53296420-20200314"
+  - "jinsei_saiko-2b945882-20200314"
+  - "jinsei_saiko-99bb9971-20200111"
+siblings:
+  - ["東京", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["神奈川", "/groups/jinsei-saiko/kanagawa/", 40]
+  - ["福岡", "/groups/jinsei-saiko/fukuoka/", 29]
+  - ["京都", "/groups/jinsei-saiko/kyoto/", 25]
+  - ["北海道", "/groups/jinsei-saiko/hokkaido/", 24]
+  - ["愛知", "/groups/jinsei-saiko/aichi/", 13]
+  - ["千葉", "/groups/jinsei-saiko/chiba/", 12]
+  - ["埼玉", "/groups/jinsei-saiko/saitama/", 9]
+  - ["沖縄", "/groups/jinsei-saiko/okinawa/", 8]
+  - ["広島", "/groups/jinsei-saiko/hiroshima/", 8]
+  - ["兵庫", "/groups/jinsei-saiko/hyogo/", 7]
+  - ["長野", "/groups/jinsei-saiko/nagano/", 7]
+  - ["奈良", "/groups/jinsei-saiko/nara/", 7]
+  - ["石川", "/groups/jinsei-saiko/ishikawa/", 6]
+  - ["静岡", "/groups/jinsei-saiko/shizuoka/", 6]
+  - ["熊本", "/groups/jinsei-saiko/kumamoto/", 5]
+  - ["三重", "/groups/jinsei-saiko/mie/", 4]
+  - ["富山", "/groups/jinsei-saiko/toyama/", 4]
+  - ["山梨", "/groups/jinsei-saiko/yamanashi/", 4]
+  - ["香川", "/groups/jinsei-saiko/kagawa/", 3]
+  - ["山形", "/groups/jinsei-saiko/yamagata/", 3]
+  - ["福島", "/groups/jinsei-saiko/fukushima/", 3]
+  - ["青森", "/groups/jinsei-saiko/aomori/", 3]
+  - ["岐阜", "/groups/jinsei-saiko/gifu/", 3]
+  - ["鹿児島", "/groups/jinsei-saiko/kagoshima/", 3]
+  - ["新潟", "/groups/jinsei-saiko/niigata/", 3]
+  - ["茨城", "/groups/jinsei-saiko/ibaraki/", 3]
+  - ["岡山", "/groups/jinsei-saiko/okayama/", 3]
+  - ["長崎", "/groups/jinsei-saiko/nagasaki/", 3]
+  - ["滋賀", "/groups/jinsei-saiko/shiga/", 3]
+  - ["港区", "/groups/jinsei-saiko/minato/", 84]
+  - ["渋谷区", "/groups/jinsei-saiko/shibuya/", 74]
+  - ["世田谷区", "/groups/jinsei-saiko/setagaya/", 49]
+  - ["新宿区", "/groups/jinsei-saiko/shinjuku/", 32]
+  - ["目黒区", "/groups/jinsei-saiko/meguro/", 29]
+  - ["中央区", "/groups/jinsei-saiko/chuo/", 28]
+  - ["品川区", "/groups/jinsei-saiko/shinagawa/", 16]
+  - ["千代田区", "/groups/jinsei-saiko/chiyoda/", 15]
+  - ["中野区", "/groups/jinsei-saiko/nakano/", 10]
+  - ["台東区", "/groups/jinsei-saiko/taito/", 10]
+  - ["豊島区", "/groups/jinsei-saiko/toshima/", 8]
+  - ["杉並区", "/groups/jinsei-saiko/suginami/", 7]
+  - ["北区", "/groups/jinsei-saiko/kita/", 4]
+  - ["大田区", "/groups/jinsei-saiko/ota/", 4]
+  - ["文京区", "/groups/jinsei-saiko/bunkyo/", 4]
+  - ["練馬区", "/groups/jinsei-saiko/nerima/", 3]
+  - ["江東区", "/groups/jinsei-saiko/koto/", 3]
+others:
+  - ["otonatabi", "/groups/otonatabi/osaka/", 116]
+  - ["ohaasa", "/groups/ohaasa/osaka/", 70]
+  - ["shinoken", "/groups/shinoken/osaka/", 51]
+  - ["news_okaeri", "/groups/news-okaeri/osaka/", 18]
+  - ["zousan", "/groups/zousan/osaka/", 18]
+  - ["machichuka", "/groups/machichuka/osaka/", 16]
+  - ["agroup", "/groups/agroup/osaka/", 11]
+  - ["naniwa", "/groups/naniwa/osaka/", 10]
+  - ["nogizaka46", "/groups/nogizaka46/osaka/", 10]
+  - ["kingprince", "/groups/kingprince/osaka/", 10]
+  - ["susuru", "/groups/susuru/osaka/", 8]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/osaka/", 7]
+---

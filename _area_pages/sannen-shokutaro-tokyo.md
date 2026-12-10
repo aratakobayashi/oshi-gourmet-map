@@ -1,0 +1,153 @@
+---
+title: "三年食太郎の東京の聖地巡礼・ロケ地グルメ113軒【2026年12月】"
+description: "【2026年12月時点】三年食太郎が東京都で訪れたお店113軒の聖地巡礼・ロケ地まとめ。食事35軒・ラーメン33軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: sannen_shokutaro
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/sannen-shokutaro/tokyo/
+shop_count: 113
+ids:
+  - "sannen_shokutaro-d00b135f-20260926"
+  - "sannen_shokutaro-995d2495-20260913"
+  - "sannen_shokutaro-ae2353b1-20260302"
+  - "sannen_shokutaro-548b75e0-20251228"
+  - "sannen_shokutaro-cbb652c5-20251102"
+  - "sannen_shokutaro-5c4c139c-20250915"
+  - "sannen_shokutaro-b92efaa1-20250903"
+  - "sannen_shokutaro-e5cf12b2-20250901"
+  - "sannen_shokutaro-a002cb13-20250725"
+  - "sannen_shokutaro-fb0ce1be-20250720"
+  - "sannen_shokutaro-b6c09713-20250718"
+  - "sannen_shokutaro-8647c0a0-20250710"
+  - "sannen_shokutaro-8c9de0ed-20250702"
+  - "sannen_shokutaro-7e45a788-20250630"
+  - "sannen_shokutaro-9ad1c78e-20250622"
+  - "sannen_shokutaro-3f173e5b-20250618"
+  - "sannen_shokutaro-0e7ce7fa-20250614"
+  - "sannen_shokutaro-9b440b1e-20250611"
+  - "sannen_shokutaro-20d21b6b-20240923"
+  - "sannen_shokutaro-985e4a38-20240906"
+  - "sannen_shokutaro-64e0ba49-20240628"
+  - "sannen_shokutaro-6f6ec514-20240605"
+  - "sannen_shokutaro-53197eba-20240522"
+  - "sannen_shokutaro-34533e87-20240510"
+  - "sannen_shokutaro-e080c5a7-20240429"
+  - "sannen_shokutaro-19674b5f-20240416"
+  - "sannen_shokutaro-a065600b-20240409"
+  - "sannen_shokutaro-640a87f5-20240324"
+  - "sannen_shokutaro-ae550899-20240206"
+  - "sannen_shokutaro-8fb52663-20240126"
+  - "sannen_shokutaro-a8a13e9f-20231224"
+  - "sannen_shokutaro-944dca52-20231124"
+  - "sannen_shokutaro-13002a56-20231023"
+  - "sannen_shokutaro-ce3fdffc-20230924"
+  - "sannen_shokutaro-a9cd22f8-20230910"
+  - "sannen_shokutaro-84c29b91-20230806"
+  - "sannen_shokutaro-e0d56009-20230628"
+  - "sannen_shokutaro-aea2ed06-20230608"
+  - "sannen_shokutaro-cb4620cf-20230518"
+  - "sannen_shokutaro-f8c41e81-20230428"
+  - "sannen_shokutaro-459867aa-20230220"
+  - "sannen_shokutaro-02f1df92-20230211"
+  - "sannen_shokutaro-b2f06b0b-20221026"
+  - "sannen_shokutaro-cf916f00-20221009"
+  - "sannen_shokutaro-51508382-20220827"
+  - "sannen_shokutaro-172c6bb8-20220518"
+  - "sannen_shokutaro-bf5f7e62-20220504"
+  - "sannen_shokutaro-df9a35f0-20220422"
+  - "sannen_shokutaro-9a9bd007-20220331"
+  - "sannen_shokutaro-79b5c07f-20220319"
+  - "sannen_shokutaro-91df3cea-20211125"
+  - "sannen_shokutaro-0363ebef-20210714"
+  - "sannen_shokutaro-8a5dcb20-20210615"
+  - "sannen_shokutaro-f4ddfcc9-20210604"
+  - "sannen_shokutaro-a1330a60-20210407"
+  - "sannen_shokutaro-3fde5e80-20201112"
+  - "sannen_shokutaro-00775e08-20200922"
+  - "sannen_shokutaro-5ec3063c-20200904"
+  - "sannen_shokutaro-cb3a3bc3-20200824"
+  - "sannen_shokutaro-c4cb3816-20200610"
+  - "sannen_shokutaro-f9212c7c-20200604"
+  - "sannen_shokutaro-18959e37-20200328"
+  - "sannen_shokutaro-68c8eadc-20200212"
+  - "sannen_shokutaro-9cd0992a-20200131"
+  - "sannen_shokutaro-da131632-20191023"
+  - "sannen_shokutaro-65c7fbc9-20191005"
+  - "sannen_shokutaro-b77e4e85-20190921"
+  - "sannen_shokutaro-cd7eed7e-20190911"
+  - "sannen_shokutaro-e9fbee41-20190825"
+  - "sannen_shokutaro-e4bdb8ce-20190803"
+  - "sannen_shokutaro-378050b4-20190717"
+  - "sannen_shokutaro-7fa96ccf-20190703"
+  - "sannen_shokutaro-a808d23c-20190610"
+  - "sannen_shokutaro-f82f04ee-20190531"
+  - "sannen_shokutaro-cd7d0e46-20190524"
+  - "sannen_shokutaro-261e4f3d-20190519"
+  - "sannen_shokutaro-8255fc45-20190519"
+  - "sannen_shokutaro-ccbc6aab-20190504"
+  - "sannen_shokutaro-e12884cc-20190501"
+  - "sannen_shokutaro-dfb5c6ea-20190424"
+  - "sannen_shokutaro-eb77d821-20190417"
+  - "sannen_shokutaro-0a58e4db-20190408"
+  - "sannen_shokutaro-c709da38-20190326"
+  - "sannen_shokutaro-b585a21e-20190313"
+  - "sannen_shokutaro-2cce233e-20190227"
+  - "sannen_shokutaro-2130d4a8-20190221"
+  - "sannen_shokutaro-ad98039b-20190216"
+  - "sannen_shokutaro-ad9d06ad-20190207"
+  - "sannen_shokutaro-23c77227-20190207"
+  - "sannen_shokutaro-f12fc6fc-20190203"
+  - "sannen_shokutaro-2ce25512-20190127"
+  - "sannen_shokutaro-02b747ce-20190125"
+  - "sannen_shokutaro-c760802f-20190122"
+  - "sannen_shokutaro-190143f7-20190106"
+  - "sannen_shokutaro-604db1c5-20190103"
+  - "sannen_shokutaro-41840264-20181222"
+  - "sannen_shokutaro-c8eb4f77-20181127"
+  - "sannen_shokutaro-4fa404f0-20181119"
+  - "sannen_shokutaro-9f41a7f9-20181113"
+  - "sannen_shokutaro-7b7d2889-20181103"
+  - "sannen_shokutaro-eec37cd3-20181027"
+  - "sannen_shokutaro-209005ee-20181025"
+  - "sannen_shokutaro-279aae3e-20181022"
+  - "sannen_shokutaro-481e4be6-20181003"
+  - "sannen_shokutaro-49dc49d3-20180926"
+  - "sannen_shokutaro-7c5f63c2-20180911"
+  - "sannen_shokutaro-3876045e-20180907"
+  - "sannen_shokutaro-ad4a61a1-20180831"
+  - "sannen_shokutaro-d374e7c5-20180829"
+  - "sannen_shokutaro-199371b0-20180827"
+  - "sannen_shokutaro-c137c4f6-20180823"
+  - "sannen_shokutaro-3aebe232-20180816"
+  - "sannen_shokutaro-56e6cc6b-20180809"
+siblings:
+  - ["千葉", "/groups/sannen-shokutaro/chiba/", 13]
+  - ["埼玉", "/groups/sannen-shokutaro/saitama/", 8]
+  - ["神奈川", "/groups/sannen-shokutaro/kanagawa/", 6]
+  - ["福島", "/groups/sannen-shokutaro/fukushima/", 4]
+  - ["茨城", "/groups/sannen-shokutaro/ibaraki/", 3]
+  - ["大阪", "/groups/sannen-shokutaro/osaka/", 3]
+  - ["新宿区", "/groups/sannen-shokutaro/shinjuku/", 21]
+  - ["千代田区", "/groups/sannen-shokutaro/chiyoda/", 15]
+  - ["豊島区", "/groups/sannen-shokutaro/toshima/", 11]
+  - ["港区", "/groups/sannen-shokutaro/minato/", 6]
+  - ["目黒区", "/groups/sannen-shokutaro/meguro/", 5]
+  - ["渋谷区", "/groups/sannen-shokutaro/shibuya/", 5]
+  - ["品川区", "/groups/sannen-shokutaro/shinagawa/", 4]
+  - ["文京区", "/groups/sannen-shokutaro/bunkyo/", 4]
+  - ["台東区", "/groups/sannen-shokutaro/taito/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["west", "/groups/west/tokyo/", 111]
+  - ["kingprince", "/groups/kingprince/tokyo/", 92]
+---

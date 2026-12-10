@@ -1,0 +1,134 @@
+---
+title: "King & Princeの東京の聖地巡礼・ロケ地グルメ92軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが東京都で訪れたお店92軒の聖地巡礼・ロケ地まとめ。目黒駅・新大久保駅の近くなど、食事25軒・カフェ13軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: kingprince
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/kingprince/tokyo/
+shop_count: 92
+ids:
+  - "kingprince-41c8262d-20230520"
+  - "gochi-5206663a-20230518"
+  - "kingprince-c9db69f6-20230511"
+  - "kingprince-825a8fe9-20230511"
+  - "kingprince-9caaae7c-20230429"
+  - "kingprince-4b886539-20230316"
+  - "kingprince-f466a387-20230316"
+  - "kingprince-9dbc1c53-20230309"
+  - "kingprince-47c41cd2-20230304"
+  - "kingprince-3a9cda24-20230304"
+  - "kingprince-41fc4dc8-20230304"
+  - "kingprince-d1f210bb-20230207"
+  - "kingprince-88-20221210"
+  - "kingprince-2f025d31-20221210"
+  - "kingprince-sarabeths-20221210"
+  - "kingprince-presquile_chocolater-20221210"
+  - "kingprince-0cbe6433-20221203"
+  - "kingprince-678c6452-20221203"
+  - "kingprince-6ee5087d-20221203"
+  - "kingprince-6b77790e-20221022"
+  - "kingprince-andhra_dining_ginza-20221022"
+  - "kingprince-6513cfda-20221022"
+  - "kingprince-291d6518-20221015"
+  - "kingprince-cabe-20221015"
+  - "kingprince-la_tripletta-20221015"
+  - "kingprince-racines_donut_ice_cr-20221015"
+  - "kingprince-717d1f2d-20220910"
+  - "kingprince-b3b48364-20220910"
+  - "kingprince-cava_cavallo-20220910"
+  - "kingprince-367cb2f4-20220903"
+  - "kingprince-icaro_miyamoto-20220903"
+  - "kingprince-fc0eeee2-20220903"
+  - "kingprince-f9639215-20220813"
+  - "kingprince-dc646f2a-20220813"
+  - "kingprince-8c0bf4f0-20220813"
+  - "kingprince-a7ca9129-20220813"
+  - "kingprince-5400b983-20220813"
+  - "gochi-eea94aa6-20200402"
+  - "kingprince-4e9e2544-"
+  - "kingprince-papas_cafe-"
+  - "kingprince-bacf4c89-"
+  - "kingprince-8669f236-"
+  - "kingprince-9c6ed0bc-"
+  - "kingprince-d9c32409-"
+  - "kingprince-4e7115c9-"
+  - "kingprince-4ea5801b-"
+  - "kingprince-ef97daf8-"
+  - "kingprince-d7ab04df-"
+  - "kingprince-eataly-"
+  - "kingprince-28f5d80f-"
+  - "kingprince-837c5b45-"
+  - "kingprince-a5f71e02-"
+  - "kingprince-20819b44-"
+  - "kingprince-4ad4ffcc-"
+  - "kingprince-ea842b43-"
+  - "kingprince-starbucks_reserve_r-"
+  - "kingprince-92e5e468-"
+  - "kingprince-f30d7811-"
+  - "kingprince-764ad1f6-"
+  - "kingprince-349a23bd-"
+  - "kingprince-ginza_abc-"
+  - "kingprince-el_chateo-"
+  - "kingprince-aa01a4f8-"
+  - "kingprince-cdf24a3b-"
+  - "kingprince-352bfb01-"
+  - "kingprince-70f61cc7-"
+  - "kingprince-785776a2-"
+  - "kingprince-76fb57d8-"
+  - "kingprince-92626c7f-"
+  - "kingprince-8b19d7db-"
+  - "kingprince-fd7d4301-"
+  - "kingprince-7a6fcc4c-"
+  - "kingprince-trattoria_issei-"
+  - "kingprince-9f60d755-"
+  - "kingprince-bricolage_bread_co-"
+  - "kingprince-77dc352b-"
+  - "kingprince-frames_cafe-"
+  - "kingprince-671d5e14-"
+  - "kingprince-trattoria_per_bacco-"
+  - "kingprince-snowy_village-"
+  - "kingprince-nomuno-"
+  - "kingprince-11c39259-"
+  - "kingprince-6216ca59-"
+  - "kingprince-143c3cae-"
+  - "kingprince-a5e65145-"
+  - "kingprince-cozy_place-"
+  - "kingprince-957158d8-"
+  - "kingprince-the_living-"
+  - "kingprince-95f9e823-"
+  - "kingprince-7d1291c7-"
+  - "kingprince-b6053fe5-"
+  - "kingprince-d94dcf02-"
+siblings:
+  - ["神奈川", "/groups/kingprince/kanagawa/", 14]
+  - ["大阪", "/groups/kingprince/osaka/", 10]
+  - ["山梨", "/groups/kingprince/yamanashi/", 6]
+  - ["静岡", "/groups/kingprince/shizuoka/", 6]
+  - ["千葉", "/groups/kingprince/chiba/", 6]
+  - ["滋賀", "/groups/kingprince/shiga/", 5]
+  - ["茨城", "/groups/kingprince/ibaraki/", 4]
+  - ["埼玉", "/groups/kingprince/saitama/", 4]
+  - ["港区", "/groups/kingprince/minato/", 14]
+  - ["渋谷区", "/groups/kingprince/shibuya/", 13]
+  - ["品川区", "/groups/kingprince/shinagawa/", 11]
+  - ["中央区", "/groups/kingprince/chuo/", 9]
+  - ["千代田区", "/groups/kingprince/chiyoda/", 9]
+  - ["目黒区", "/groups/kingprince/meguro/", 7]
+  - ["新宿区", "/groups/kingprince/shinjuku/", 5]
+  - ["大田区", "/groups/kingprince/ota/", 5]
+  - ["台東区", "/groups/kingprince/taito/", 4]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+---

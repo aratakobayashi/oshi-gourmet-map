@@ -1,0 +1,31 @@
+---
+title: "木村拓哉の東京の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
+description: "【2026年12月時点】木村拓哉が東京都で訪れたお店6軒の聖地巡礼・ロケ地まとめ。食事5軒・焼肉1軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: kimura
+area_kind: pref
+area: "東京都"
+area_name: "東京"
+permalink: /groups/kimura/tokyo/
+shop_count: 6
+ids:
+  - "kimura-ab0388de-20240422"
+  - "kimura-trufflebakery-20240417"
+  - "kimura-37fc6d77-20240417"
+  - "kimura-bondi_cafe-20240406"
+  - "kimura-573599de-20240401"
+  - "sixtones-4ab100a4-"
+siblings: []
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
+  - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
+  - ["arashi", "/groups/arashi/tokyo/", 169]
+  - ["susuru", "/groups/susuru/tokyo/", 153]
+  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["news", "/groups/news/tokyo/", 132]
+  - ["haiji", "/groups/haiji/tokyo/", 116]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
+  - ["west", "/groups/west/tokyo/", 111]
+---

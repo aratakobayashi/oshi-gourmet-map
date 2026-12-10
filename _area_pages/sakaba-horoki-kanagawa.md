@@ -1,0 +1,239 @@
+---
+title: "吉田類の酒場放浪記の神奈川の聖地巡礼・ロケ地グルメ154軒【2026年12月】"
+description: "【2026年12月時点】吉田類の酒場放浪記に神奈川県で出てきたお店154軒の聖地巡礼・ロケ地まとめ。居酒屋122軒・スイーツ6軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: sakaba_horoki
+area_kind: pref
+area: "神奈川県"
+area_name: "神奈川"
+permalink: /groups/sakaba-horoki/kanagawa/
+shop_count: 154
+ids:
+  - "sakaba_horoki-36d2499f-20260810"
+  - "sakaba_horoki-580251b7-20260803"
+  - "sakaba_horoki-c36c8591-20260727"
+  - "sakaba_horoki-e24a2fa7-20260511"
+  - "sakaba_horoki-f7aceecc-20260427"
+  - "sakaba_horoki-038b95c7-20260406"
+  - "sakaba_horoki-16a56455-20260323"
+  - "sakaba_horoki-8da5dc14-20260323"
+  - "sakaba_horoki-8cfca4b5-20260316"
+  - "sakaba_horoki-ba5cc4e5-20260309"
+  - "sakaba_horoki-0e66170a-20260223"
+  - "sakaba_horoki-bd2126a6-20260223"
+  - "sakaba_horoki-4dbd823b-20251208"
+  - "sakaba_horoki-1b219449-20251208"
+  - "sakaba_horoki-ca9989af-20251117"
+  - "sakaba_horoki-2d6adae7-20251110"
+  - "sakaba_horoki-fabfae03-20251020"
+  - "sakaba_horoki-066478e5-20251020"
+  - "sakaba_horoki-7897671a-20251013"
+  - "sakaba_horoki-10b4fd0f-20251013"
+  - "sakaba_horoki-21871a94-20250922"
+  - "sakaba_horoki-4e2d4f94-20250915"
+  - "sakaba_horoki-c8dfb150-20250908"
+  - "sakaba_horoki-f4c8ee8e-20250818"
+  - "sakaba_horoki-5313e0d1-20250818"
+  - "sakaba_horoki-62610a8d-20250804"
+  - "sakaba_horoki-e9534948-20250804"
+  - "sakaba_horoki-13d17fdd-20250714"
+  - "sakaba_horoki-f4ac864f-20250707"
+  - "sakaba_horoki-1b3a9350-20250602"
+  - "sakaba_horoki-1b0aab17-20250428"
+  - "sakaba_horoki-a9885057-20250421"
+  - "sakaba_horoki-4e2982d2-20250407"
+  - "sakaba_horoki-07ffad70-20250310"
+  - "sakaba_horoki-da790015-20250217"
+  - "sakaba_horoki-1fd0971d-20250210"
+  - "sakaba_horoki-160233c9-20241202"
+  - "sakaba_horoki-3d86a4eb-20241007"
+  - "sakaba_horoki-a8beaaa3-20240617"
+  - "sakaba_horoki-9082427d-20240129"
+  - "sakaba_horoki-2ab9d639-20231211"
+  - "sakaba_horoki-2f09ea76-20231120"
+  - "sakaba_horoki-328e0a4d-20231106"
+  - "sakaba_horoki-c6dc46b0-20231009"
+  - "sakaba_horoki-ef3051d7-20231002"
+  - "sakaba_horoki-cc0a2b58-20231002"
+  - "sakaba_horoki-6ff3f4f8-20230501"
+  - "sakaba_horoki-9702c094-20230501"
+  - "sakaba_horoki-7c078da7-20230424"
+  - "sakaba_horoki-fd6a3c6d-20230220"
+  - "sakaba_horoki-09365b6f-20230123"
+  - "sakaba_horoki-35e71b64-20230109"
+  - "sakaba_horoki-48d5b9d2-20230109"
+  - "sakaba_horoki-56acfec3-20221219"
+  - "sakaba_horoki-b63cdb55-20221121"
+  - "sakaba_horoki-e36c9f0d-20221121"
+  - "sakaba_horoki-28ba909b-20221107"
+  - "sakaba_horoki-092c5b84-20221031"
+  - "sakaba_horoki-ac13e365-20221024"
+  - "sakaba_horoki-83ae8d92-20221010"
+  - "sakaba_horoki-e5b0a055-20220919"
+  - "sakaba_horoki-eef533db-20220919"
+  - "sakaba_horoki-7113cf62-20211213"
+  - "sakaba_horoki-41f420c5-20211122"
+  - "sakaba_horoki-2a617dfb-20211115"
+  - "sakaba_horoki-551f6dce-20211115"
+  - "sakaba_horoki-7ccd1962-20210412"
+  - "sakaba_horoki-87d66f13-20210104"
+  - "sakaba_horoki-dde0ec21-20210104"
+  - "sakaba_horoki-0918e544-20201228"
+  - "sakaba_horoki-9d450454-20201228"
+  - "sakaba_horoki-11d7aa63-20200113"
+  - "sakaba_horoki-174cd09d-20200106"
+  - "sakaba_horoki-f79ad59e-20191118"
+  - "sakaba_horoki-a10b1df7-20190930"
+  - "sakaba_horoki-e2f94f78-20190923"
+  - "sakaba_horoki-79d8b9f6-20190805"
+  - "sakaba_horoki-757e0684-20190729"
+  - "sakaba_horoki-767ba509-20190624"
+  - "sakaba_horoki-584a4794-20190624"
+  - "sakaba_horoki-28db22bf-20190617"
+  - "sakaba_horoki-49feb69d-20190415"
+  - "sakaba_horoki-7972da46-20190415"
+  - "sakaba_horoki-810de00d-20190408"
+  - "sakaba_horoki-b24efc49-20190318"
+  - "sakaba_horoki-3dd9e869-20190311"
+  - "sakaba_horoki-d12a1eac-20190218"
+  - "sakaba_horoki-cce31add-20190204"
+  - "sakaba_horoki-d8d52b8a-20181119"
+  - "sakaba_horoki-6343c5ec-20181112"
+  - "sakaba_horoki-7d43c345-20181105"
+  - "sakaba_horoki-236f9c52-20181029"
+  - "sakaba_horoki-e4529500-20180917"
+  - "sakaba_horoki-8a42e014-20180910"
+  - "sakaba_horoki-22765a21-20180910"
+  - "sakaba_horoki-ed97ef64-20180514"
+  - "sakaba_horoki-05605a67-20180514"
+  - "sakaba_horoki-3bff6625-20180507"
+  - "sakaba_horoki-b6e3261b-20180507"
+  - "sakaba_horoki-0faf1b37-20180319"
+  - "sakaba_horoki-417fc53f-20180312"
+  - "sakaba_horoki-67682003-20180226"
+  - "sakaba_horoki-f5a43fe7-20180226"
+  - "sakaba_horoki-2e68d1ef-20180212"
+  - "sakaba_horoki-2c815ba4-20180108"
+  - "sakaba_horoki-2d9e46ec-20180101"
+  - "sakaba_horoki-8539b94c-20171225"
+  - "sakaba_horoki-52fd4b86-20171030"
+  - "sakaba_horoki-c3354cf1-20170123"
+  - "sakaba_horoki-f8481582-20170116"
+  - "sakaba_horoki-22f9cd53-20150817"
+  - "sakaba_horoki-d04a6563-20150817"
+  - "sakaba_horoki-3172da02-20150803"
+  - "sakaba_horoki-6c08da3c-20150330"
+  - "sakaba_horoki-251beeac-20150323"
+  - "sakaba_horoki-e9cb7c8a-20140929"
+  - "sakaba_horoki-9176bbaa-20140922"
+  - "sakaba_horoki-ada7bd8a-20120723"
+  - "sakaba_horoki-0044ba11-20120716"
+  - "sakaba_horoki-51b12fbe-20120606"
+  - "sakaba_horoki-47b46cb4-20110926"
+  - "sakaba_horoki-f2b31584-20110919"
+  - "sakaba_horoki-cbbb68d3-20110912"
+  - "sakaba_horoki-66eb20a5-20110905"
+  - "sakaba_horoki-3fc62036-20101220"
+  - "sakaba_horoki-5d906df1-20101213"
+  - "sakaba_horoki-396b5202-20101206"
+  - "sakaba_horoki-c4e349b1-20101129"
+  - "sakaba_horoki-4e90cae0-20100329"
+  - "sakaba_horoki-6b8c3359-20100329"
+  - "sakaba_horoki-c9f9f072-20100208"
+  - "sakaba_horoki-747057ef-20100104"
+  - "sakaba_horoki-73a7355f-20091221"
+  - "sakaba_horoki-17fef902-20091214"
+  - "sakaba_horoki-c0903d95-20090921"
+  - "sakaba_horoki-518c0d83-20090914"
+  - "sakaba_horoki-e21bc5bb-20080705"
+  - "sakaba_horoki-5c3e069f-20080419"
+  - "sakaba_horoki-2f7ef6df-20080419"
+  - "sakaba_horoki-0f3cc913-20080412"
+  - "sakaba_horoki-67aa6b7e-20080314"
+  - "sakaba_horoki-2149e78a-20071109"
+  - "sakaba_horoki-06df6a65-20071108"
+  - "sakaba_horoki-f253cb20-20071107"
+  - "sakaba_horoki-b6e5a0df-20071105"
+  - "sakaba_horoki-a059c404-20070706"
+  - "sakaba_horoki-47c323b0-20070705"
+  - "sakaba_horoki-7c30f58b-20070705"
+  - "sakaba_horoki-f88c20c8-20070704"
+  - "sakaba_horoki-f47d11f9-20070503"
+  - "sakaba_horoki-59bdd4b2-20070501"
+  - "sakaba_horoki-36e92807-20060703"
+  - "sakaba_horoki-6d037d6f-20060310"
+  - "sakaba_horoki-d2a8c045-20060310"
+siblings:
+  - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
+  - ["埼玉", "/groups/sakaba-horoki/saitama/", 62]
+  - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
+  - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
+  - ["京都", "/groups/sakaba-horoki/kyoto/", 14]
+  - ["高知", "/groups/sakaba-horoki/kochi/", 14]
+  - ["沖縄", "/groups/sakaba-horoki/okinawa/", 14]
+  - ["広島", "/groups/sakaba-horoki/hiroshima/", 10]
+  - ["青森", "/groups/sakaba-horoki/aomori/", 9]
+  - ["長野", "/groups/sakaba-horoki/nagano/", 9]
+  - ["三重", "/groups/sakaba-horoki/mie/", 8]
+  - ["愛知", "/groups/sakaba-horoki/aichi/", 8]
+  - ["大阪", "/groups/sakaba-horoki/osaka/", 7]
+  - ["宮城", "/groups/sakaba-horoki/miyagi/", 7]
+  - ["石川", "/groups/sakaba-horoki/ishikawa/", 6]
+  - ["島根", "/groups/sakaba-horoki/shimane/", 6]
+  - ["山口", "/groups/sakaba-horoki/yamaguchi/", 6]
+  - ["熊本", "/groups/sakaba-horoki/kumamoto/", 6]
+  - ["奈良", "/groups/sakaba-horoki/nara/", 6]
+  - ["和歌山", "/groups/sakaba-horoki/wakayama/", 6]
+  - ["宮崎", "/groups/sakaba-horoki/miyazaki/", 6]
+  - ["岩手", "/groups/sakaba-horoki/iwate/", 6]
+  - ["福島", "/groups/sakaba-horoki/fukushima/", 5]
+  - ["兵庫", "/groups/sakaba-horoki/hyogo/", 5]
+  - ["岡山", "/groups/sakaba-horoki/okayama/", 5]
+  - ["静岡", "/groups/sakaba-horoki/shizuoka/", 5]
+  - ["鹿児島", "/groups/sakaba-horoki/kagoshima/", 4]
+  - ["秋田", "/groups/sakaba-horoki/akita/", 4]
+  - ["福岡", "/groups/sakaba-horoki/fukuoka/", 4]
+  - ["新潟", "/groups/sakaba-horoki/niigata/", 4]
+  - ["茨城", "/groups/sakaba-horoki/ibaraki/", 3]
+  - ["鳥取", "/groups/sakaba-horoki/tottori/", 3]
+  - ["長崎", "/groups/sakaba-horoki/nagasaki/", 3]
+  - ["愛媛", "/groups/sakaba-horoki/ehime/", 3]
+  - ["香川", "/groups/sakaba-horoki/kagawa/", 3]
+  - ["山梨", "/groups/sakaba-horoki/yamanashi/", 3]
+  - ["群馬", "/groups/sakaba-horoki/gunma/", 3]
+  - ["世田谷区", "/groups/sakaba-horoki/setagaya/", 47]
+  - ["新宿区", "/groups/sakaba-horoki/shinjuku/", 44]
+  - ["台東区", "/groups/sakaba-horoki/taito/", 43]
+  - ["杉並区", "/groups/sakaba-horoki/suginami/", 41]
+  - ["葛飾区", "/groups/sakaba-horoki/katsushika/", 40]
+  - ["豊島区", "/groups/sakaba-horoki/toshima/", 36]
+  - ["大田区", "/groups/sakaba-horoki/ota/", 34]
+  - ["江東区", "/groups/sakaba-horoki/koto/", 30]
+  - ["足立区", "/groups/sakaba-horoki/adachi/", 28]
+  - ["練馬区", "/groups/sakaba-horoki/nerima/", 28]
+  - ["品川区", "/groups/sakaba-horoki/shinagawa/", 28]
+  - ["北区", "/groups/sakaba-horoki/kita/", 28]
+  - ["墨田区", "/groups/sakaba-horoki/sumida/", 25]
+  - ["江戸川区", "/groups/sakaba-horoki/edogawa/", 24]
+  - ["板橋区", "/groups/sakaba-horoki/itabashi/", 24]
+  - ["文京区", "/groups/sakaba-horoki/bunkyo/", 21]
+  - ["中央区", "/groups/sakaba-horoki/chuo/", 21]
+  - ["渋谷区", "/groups/sakaba-horoki/shibuya/", 20]
+  - ["千代田区", "/groups/sakaba-horoki/chiyoda/", 20]
+  - ["荒川区", "/groups/sakaba-horoki/arakawa/", 19]
+  - ["中野区", "/groups/sakaba-horoki/nakano/", 18]
+  - ["港区", "/groups/sakaba-horoki/minato/", 18]
+  - ["目黒区", "/groups/sakaba-horoki/meguro/", 17]
+others:
+  - ["haiji", "/groups/haiji/kanagawa/", 133]
+  - ["burari", "/groups/burari/kanagawa/", 127]
+  - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]
+  - ["machichuka", "/groups/machichuka/kanagawa/", 74]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/kanagawa/", 40]
+  - ["susuru", "/groups/susuru/kanagawa/", 38]
+  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/kanagawa/", 20]
+  - ["max_suzuki", "/groups/max-suzuki/kanagawa/", 19]
+  - ["zousan", "/groups/zousan/kanagawa/", 18]
+  - ["arashi", "/groups/arashi/kanagawa/", 17]
+  - ["west", "/groups/west/kanagawa/", 17]
+  - ["nogizaka46", "/groups/nogizaka46/kanagawa/", 14]
+---

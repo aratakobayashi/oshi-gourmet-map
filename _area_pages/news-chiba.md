@@ -1,0 +1,43 @@
+---
+title: "NEWSの千葉の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
+description: "【2026年12月時点】NEWSが千葉県で訪れたお店7軒の聖地巡礼・ロケ地まとめ。食事4軒・中華2軒ほか。出てきた動画・番組つきで地図から探せます。"
+group: news
+area_kind: pref
+area: "千葉県"
+area_name: "千葉"
+permalink: /groups/news/chiba/
+shop_count: 7
+ids:
+  - "gochi-77c522cd-20251106"
+  - "gochi-2edf3e79-20250828"
+  - "gochi-7bb17840-20231012"
+  - "gochi-e414d4a4-20230601"
+  - "gochi-044b8420-20230202"
+  - "gochi-dea560ed-20221006"
+  - "gochi-9d3792c3-20220728"
+siblings:
+  - ["東京", "/groups/news/tokyo/", 132]
+  - ["神奈川", "/groups/news/kanagawa/", 6]
+  - ["港区", "/groups/news/minato/", 37]
+  - ["千代田区", "/groups/news/chiyoda/", 25]
+  - ["中央区", "/groups/news/chuo/", 19]
+  - ["渋谷区", "/groups/news/shibuya/", 13]
+  - ["新宿区", "/groups/news/shinjuku/", 11]
+  - ["文京区", "/groups/news/bunkyo/", 9]
+  - ["豊島区", "/groups/news/toshima/", 7]
+  - ["目黒区", "/groups/news/meguro/", 3]
+  - ["品川区", "/groups/news/shinagawa/", 3]
+others:
+  - ["sakaba_horoki", "/groups/sakaba-horoki/chiba/", 58]
+  - ["susuru", "/groups/susuru/chiba/", 49]
+  - ["burari", "/groups/burari/chiba/", 46]
+  - ["machichuka", "/groups/machichuka/chiba/", 32]
+  - ["zousan", "/groups/zousan/chiba/", 15]
+  - ["rosenbus", "/groups/rosenbus/chiba/", 14]
+  - ["max_suzuki", "/groups/max-suzuki/chiba/", 14]
+  - ["sannen_shokutaro", "/groups/sannen-shokutaro/chiba/", 13]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/chiba/", 12]
+  - ["haiji", "/groups/haiji/chiba/", 11]
+  - ["meshidora", "/groups/meshidora/chiba/", 11]
+  - ["shiyago", "/groups/shiyago/chiba/", 10]
+---
