@@ -7,6 +7,8 @@ area: "佐賀県"
 area_name: "佐賀"
 permalink: /area/saga/
 shop_count: 8
+stay_kw: "佐賀"
+stay_hj: "%8D%B2%89%EA"
 ids:
   - "shiyago-61b48313-20251126"
   - "shiyago-878b3700-20251126"

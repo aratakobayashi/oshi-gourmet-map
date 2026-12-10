@@ -7,6 +7,8 @@ area: "長崎県"
 area_name: "長崎"
 permalink: /area/nagasaki/
 shop_count: 19
+stay_kw: "長崎"
+stay_hj: "%92%B7%8D%E8"
 ids:
   - "sekkaku_gourmet-7ec9f57f-20260510"
   - "sekkaku_gourmet-3654b3c8-20260510"

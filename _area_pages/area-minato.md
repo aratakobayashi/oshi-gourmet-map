@@ -7,6 +7,8 @@ area: "港区"
 area_name: "港区"
 permalink: /area/minato/
 shop_count: 485
+stay_kw: "港"
+stay_hj: "%8D%60"
 parent_url: /area/tokyo/
 ids:
   - "burari-d6f4698a-20261003"

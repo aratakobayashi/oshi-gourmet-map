@@ -7,6 +7,8 @@ area: "目黒区"
 area_name: "目黒区"
 permalink: /area/meguro/
 shop_count: 229
+stay_kw: "目黒"
+stay_hj: "%96%DA%8D%95"
 parent_url: /area/tokyo/
 ids:
   - "burari-3847dbff-20261107"

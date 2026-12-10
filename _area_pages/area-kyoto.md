@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /area/kyoto/
 shop_count: 203
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "susuru-d455f941-20260908"
   - "susuru-77d7e4c9-20260908"

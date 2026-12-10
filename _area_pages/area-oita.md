@@ -7,6 +7,8 @@ area: "大分県"
 area_name: "大分"
 permalink: /area/oita/
 shop_count: 5
+stay_kw: "大分"
+stay_hj: "%91%E5%95%AA"
 ids:
   - "chotokkyu-0fb0fb20-20260213"
   - "shojikisanpo-c0b23926-20170102"

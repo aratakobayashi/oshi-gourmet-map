@@ -7,6 +7,8 @@ area: "宮城県"
 area_name: "宮城"
 permalink: /area/miyagi/
 shop_count: 40
+stay_kw: "宮城"
+stay_hj: "%8B%7B%8F%E9"
 ids:
   - "susuru-bcfe41a1-20260927"
   - "susuru-a2fc7f2f-20260927"

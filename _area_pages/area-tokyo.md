@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /area/tokyo/
 shop_count: 5338
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "sakaba_horoki-dd72a5cb-20261130"
   - "sakaba_horoki-2da8f977-20261123"

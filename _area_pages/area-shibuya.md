@@ -7,6 +7,8 @@ area: "渋谷区"
 area_name: "渋谷区"
 permalink: /area/shibuya/
 shop_count: 510
+stay_kw: "渋谷"
+stay_hj: "%8Fa%92J"
 parent_url: /area/tokyo/
 ids:
   - "zousan-39056acb-20261009"

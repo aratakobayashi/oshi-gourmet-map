@@ -7,6 +7,8 @@ area: "沖縄県"
 area_name: "沖縄"
 permalink: /area/okinawa/
 shop_count: 57
+stay_kw: "沖縄"
+stay_hj: "%89%AB%93%EA"
 ids:
   - "bandzai-4c00c4b4-20260829"
   - "bandzai-cef81a79-20260829"

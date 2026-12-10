@@ -7,6 +7,8 @@ area: "富山県"
 area_name: "富山"
 permalink: /area/toyama/
 shop_count: 15
+stay_kw: "富山"
+stay_hj: "%95x%8ER"
 ids:
   - "jinsei_saiko-7f3e700b-20260606"
   - "jinsei_saiko-51eddf84-20260516"

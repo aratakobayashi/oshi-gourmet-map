@@ -7,6 +7,8 @@ area: "鹿児島県"
 area_name: "鹿児島"
 permalink: /area/kagoshima/
 shop_count: 21
+stay_kw: "鹿児島"
+stay_hj: "%8E%AD%8E%99%93%87"
 ids:
   - "sekkaku_gourmet-9a91eb39-20260510"
   - "susuru-21eee2a6-20260506"

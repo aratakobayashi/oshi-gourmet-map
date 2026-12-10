@@ -7,6 +7,8 @@ area: "岩手県"
 area_name: "岩手"
 permalink: /area/iwate/
 shop_count: 33
+stay_kw: "岩手"
+stay_hj: "%8A%E2%8E%E8"
 ids:
   - "harapeko_twins-2e20822b-20260902"
   - "harapeko_twins-72f0e813-20260812"

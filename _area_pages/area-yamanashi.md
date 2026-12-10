@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /area/yamanashi/
 shop_count: 52
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "kamenashi-4008e42e-20261010"
   - "sekkaku_gourmet-8377344b-20260906"

@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /area/osaka/
 shop_count: 948
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "katappashi_kissa-dee7319e-20261012"
   - "susuru-1c29b8cd-20261011"

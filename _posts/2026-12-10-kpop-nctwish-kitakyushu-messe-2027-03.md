@@ -90,6 +90,8 @@ thumbnail: /assets/img/posts/kpop-nctwish-kitakyushu-messe-2027-03/thumb.webp
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#tickets">チケット</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
+{% include venue-hotels.html key="kitakyushu-messe" limit=3 top=true %}{% include hotels-link.html key="kitakyushu-messe" %}
+
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 北九州メッセ周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
@@ -97,8 +99,6 @@ thumbnail: /assets/img/posts/kpop-nctwish-kitakyushu-messe-2027-03/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%8C%97%E4%B9%9D%E5%B7%9E%E3%83%A1%E3%83%83%E3%82%BB" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
-
-{% include venue-hotels.html key="kitakyushu-messe" limit=3 top=true %}{% include hotels-link.html key="kitakyushu-messe" %}
 
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kpop-nctwish-into-the-wish-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}">エヌシーティーウィッシュ アリーナツアー2027「Face Our WISH」まとめ</a></p>
 

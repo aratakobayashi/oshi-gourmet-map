@@ -23,6 +23,7 @@ layout: default
       </div>
       <p class="stats"><b>{{ page.shop_count }}</b><span>軒</span> <b>{{ page.groups.size }}</b><span>組</span></p>
     </div>
+    {%- if page.stay_kw %}<p class="pr-note pr-note--top">#アフィリエイト広告　本ページはプロモーションを含みます</p>{% endif %}
   </div>
 </div>
 
@@ -47,6 +48,19 @@ layout: default
       <a class="btn btn--block" href="{{ '/shops/' | relative_url }}?{{ mapq }}">一覧で絞り込む（推し・駅・ジャンル）</a>
     </div>
   </section>
+
+  {%- if page.stay_kw %}
+  <div class="stay-in">
+    <p class="stay-in__h"><span aria-hidden="true">🛏</span> {{ page.stay_kw }}に泊まって聖地を巡る<small class="stay-in__pr">PR</small></p>
+    <p class="stay-in__t">何軒か回るなら、{{ page.area_name }}の近くに泊まると移動が少なくて済みます。宿の予約サイトで{{ page.stay_kw }}の宿を探せます。</p>
+    <div class="btn-row">
+      {%- capture _j %}https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={{ page.stay_hj }}{% endcapture %}
+      {%- capture _r %}https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query={{ page.stay_kw | url_encode }}{% endcapture %}
+      {% include affiliate-link.html url=_j label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+      {% include affiliate-link.html url=_r label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    </div>
+  </div>
+  {%- endif %}
 
   {% include page-facts.html key=_fk label=page.area_name %}
 

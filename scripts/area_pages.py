@@ -201,6 +201,8 @@ def build_hubs(shops, gix, labels, cards, lk, asof_t, facts):
         d = (f'【{asof_t}時点】{a}にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店{n}軒の聖地巡礼まとめ。'
              f'多いのは{jp_list([labels.get(g, g) for g, _ in top[:3]])}など。推し・駅・ジャンルで地図から探せます。')
         slug = (WARD if kind == 'ward' else PREF)[a]
+        # 「この近くに泊まる」の検索語（区・都府県を外す。北海道はそのまま）。じゃらんは Shift_JIS
+        skw = a if a == '北海道' else re.sub(r'[区都府県]$', '', a)
         text = ('---\nlayout: area_hub\n'
                 f'title: {q_(title)}\n'
                 f'description: {q_(d[:180])}\n'
@@ -209,6 +211,8 @@ def build_hubs(shops, gix, labels, cards, lk, asof_t, facts):
                 f'area_name: {q_(aname)}\n'
                 f'permalink: /area/{slug}/\n'
                 f'shop_count: {n}\n'
+                f'stay_kw: {q_(skw)}\n'
+                f'stay_hj: {q_(urllib.parse.quote(skw, encoding="cp932", errors="ignore"))}\n'
                 + (f'parent_url: {parent}\n' if parent else '')
                 + fm_list('ids', [s['id'] for s in items[:24]])
                 + fm_list('groups', groups)

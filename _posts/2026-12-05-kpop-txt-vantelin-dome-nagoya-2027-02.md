@@ -2,7 +2,7 @@
 layout: post
 title: TOMORROW X TOGETHER（TXT） バンテリンドーム ナゴヤ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-10'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN』のバンテリンドーム ナゴヤ公演（2027年2月20日（土）・21日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -85,6 +85,8 @@ thumbnail: /assets/img/posts/kpop-txt-vantelin-dome-nagoya-2027-02/thumb.webp
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#tickets">チケット</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
+{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> バンテリンドーム ナゴヤ周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
@@ -92,8 +94,6 @@ thumbnail: /assets/img/posts/kpop-txt-vantelin-dome-nagoya-2027-02/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E3%83%90%E3%83%B3%E3%83%86%E3%83%AA%E3%83%B3%E3%83%89%E3%83%BC%E3%83%A0%20%E3%83%8A%E3%82%B4%E3%83%A4" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
-
-{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
 
 <p class="first-live">はじめてTOMORROW X TOGETHERのライブに行くなら：<a href="/guide/kpop-txt-first-live/">TXTのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 

@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /area/gunma/
 shop_count: 118
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "shinoken-cf00a50f-20261011"
   - "zousan-27d82f2b-20261006"

@@ -7,6 +7,8 @@ area: "千代田区"
 area_name: "千代田区"
 permalink: /area/chiyoda/
 shop_count: 320
+stay_kw: "千代田"
+stay_hj: "%90%E7%91%E3%93c"
 parent_url: /area/tokyo/
 ids:
   - "mazzel-ea0ef2c5-20261020"

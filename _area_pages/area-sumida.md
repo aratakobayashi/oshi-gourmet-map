@@ -7,6 +7,8 @@ area: "墨田区"
 area_name: "墨田区"
 permalink: /area/sumida/
 shop_count: 126
+stay_kw: "墨田"
+stay_hj: "%96n%93c"
 parent_url: /area/tokyo/
 ids:
   - "rosenbus-dd54356e-20260823"

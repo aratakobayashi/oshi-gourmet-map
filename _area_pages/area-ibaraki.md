@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /area/ibaraki/
 shop_count: 90
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "momoclo-5c2397cd-20261015"
   - "max_suzuki-8a997ed3-20261008"

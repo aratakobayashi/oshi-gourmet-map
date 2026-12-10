@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /area/hiroshima/
 shop_count: 60
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "sakurazaka46-1c293b31-20260914"
   - "susuru-d898f7fb-20260909"

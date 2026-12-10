@@ -7,6 +7,8 @@ area: "福島県"
 area_name: "福島"
 permalink: /area/fukushima/
 shop_count: 35
+stay_kw: "福島"
+stay_hj: "%95%9F%93%87"
 ids:
   - "susuru-a97d21eb-20260813"
   - "jinsei_saiko-0d11cbdd-20260801"

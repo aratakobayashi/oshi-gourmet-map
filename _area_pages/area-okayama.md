@@ -7,6 +7,8 @@ area: "岡山県"
 area_name: "岡山"
 permalink: /area/okayama/
 shop_count: 20
+stay_kw: "岡山"
+stay_hj: "%89%AA%8ER"
 ids:
   - "otonatabi-58017be7-20260905"
   - "otonatabi-ad32f1c6-20260905"

@@ -328,8 +328,9 @@ def build(slug, ctx):
     jumps = ([('after', 'セトリ' if spec.get('setlist') else '公演のあと')] if ended else []) + [('date', '日程')] + ([('tickets', 'チケット')] if spec.get('tickets') else []) + [('access', '行き方')] + ([('seats', '座席')] if tiers else []) \
         + ([('rules', '持ち込み')] if (rules or prep) else []) + [('stay', '泊まる'), ('seichi', '近くの聖地')]
     b.append('<nav class="live-jump" aria-label="この記事の章">' + ''.join(f'<a class="chip chip--area" href="#{i}">{t}</a>' for i, t in jumps) + '</nav>')
-    b.append(stay_box(vname, hk, hj, top=True))
+    # 公演の日の空室検索と近い宿3軒（楽天）を先に、宿の予約サイトでの検索をそのあとに
     b.append(f'{{% include venue-hotels.html key="{key}" limit=3 top=true %}}{{% include hotels-link.html key="{key}" %}}')
+    b.append(stay_box(vname, hk, hj, top=True))
 
     if has_first:
         b.append(f'<p class="first-live">はじめて{gl}のライブに行くなら：<a href="/guide/{first_live}/">{aka_or}のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>')

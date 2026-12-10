@@ -7,6 +7,8 @@ area: "岐阜県"
 area_name: "岐阜"
 permalink: /area/gifu/
 shop_count: 33
+stay_kw: "岐阜"
+stay_hj: "%8A%F2%95%8C"
 ids:
   - "switch-f007981b-20260729"
   - "switch-2ecd2496-20260729"

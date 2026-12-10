@@ -7,6 +7,8 @@ area: "鳥取県"
 area_name: "鳥取"
 permalink: /area/tottori/
 shop_count: 23
+stay_kw: "鳥取"
+stay_hj: "%92%B9%8E%E6"
 ids:
   - "otonatabi-19336f02-20260110"
   - "otonatabi-cf997704-20260110"
