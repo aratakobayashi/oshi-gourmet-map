@@ -2,7 +2,7 @@
 layout: post
 title: 超特急 東京ドーム公演2026 セトリ・参戦ガイド｜座席・アクセス・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-10'
 checked_at: '2026-11-25'
 checked_label: 公演の日程と会場のルール
 description: 『超特急 BULLET TRAIN 1st DOME LIVE Signal』の東京ドーム公演（2026年11月25日（水）・26日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に超特急のメンバーが行ったお店が7軒をまとめました。日程は2026年11月25日時点の公式発表です。
@@ -106,6 +106,8 @@ thumbnail: /assets/img/posts/chotokkyu-tokyo-dome-2026-11/thumb.webp
 </div>
 
 {% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+
+<p class="first-live">はじめて超特急のライブに行くなら：<a href="/guide/chotokkyu-first-live/">超特急のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -215,6 +217,7 @@ thumbnail: /assets/img/posts/chotokkyu-tokyo-dome-2026-11/thumb.webp
 
 <ul>
   <li><a href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/chotokkyu-first-live/">超特急のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.chotokkyu.u }}">超特急のお店一覧</a>（グループのページ）</li>
 </ul>
 

@@ -340,7 +340,7 @@ def build(slug, ctx):
         f'  <li><b>{dlabel([d])}</b>{"<span>" + T.esc(times[d]) + "</span>" if times.get(d) else ""}</li>\n' for d in dates) + '</ul>')
     b.append(f'<p>会場：<strong>{T.esc(vname)}</strong>（{T.esc(vpref)}）。公演名：{T.esc(tour)}。</p>')
     if not any(times.get(d) for d in dates):
-        b.append(f'<p class="note">開場・開演の時刻は、{ckl}時点ではまだ発表されていません。</p>')
+        b.append(f'<p class="note">開場・開演の時刻は、{ckl}時点で確かめた発表には載っていません。{gl}の公式の案内で確かめてください。</p>' if news else f'<p class="note">開場・開演の時刻は、{ckl}時点ではまだ発表されていません。</p>')
     if spec.get('public_note'):
         b.append(f'<p class="note">{T.esc(spec["public_note"])}</p>')
     b.append(f'<p class="note">日程・時刻は{ckl}時点の<a href="{T.esc(spec["official_url"])}" target="_blank" rel="noopener">{"発表" if news else "公式発表"}</a>です。変わることがあるので、行く前に公式サイトで確かめてください。' + ('チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。' if spec.get('tickets') else 'チケットの申し込みや値段はこの記事では扱いません。') + '</p>')

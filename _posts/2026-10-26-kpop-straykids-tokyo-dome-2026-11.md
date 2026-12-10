@@ -2,7 +2,7 @@
 layout: post
 title: Stray Kids（スキズ） 東京ドーム公演2026 セトリ・参戦ガイド｜座席・アクセス・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-10'
 checked_at: '2026-10-26'
 checked_label: 公演の日程と会場のルール
 description: 『Stray Kids World Tour <RUN IT>（日本・東京ドーム追加公演）』の東京ドーム公演（2026年11月6日（金）・7日（土）・8日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にStray Kidsのメンバーが行ったお店が8軒をまとめました。日程は2026年10月26日時点の公式発表です。
@@ -114,6 +114,8 @@ thumbnail: /assets/img/posts/kpop-straykids-tokyo-dome-2026-11/thumb.webp
 </div>
 
 {% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+
+<p class="first-live">はじめてStray Kidsのライブに行くなら：<a href="/guide/kpop-straykids-first-live/">スキズのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -228,6 +230,7 @@ thumbnail: /assets/img/posts/kpop-straykids-tokyo-dome-2026-11/thumb.webp
 
 <ul>
   <li><a href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/kpop-straykids-first-live/">スキズのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.kpop_straykids.u }}">Stray Kidsのお店一覧</a>（グループのページ）</li>
 </ul>
 

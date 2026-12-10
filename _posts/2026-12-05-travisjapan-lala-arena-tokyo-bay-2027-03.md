@@ -2,10 +2,10 @@
 layout: post
 title: Travis Japan（トラジャ） LaLa arena TOKYO-BAY公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-10'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
-description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のLaLa arena TOKYO-BAY公演（2027年3月26日（金）・27日（土）・28日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にTravis Japanのメンバーが行ったお店が3軒をまとめました。日程は2026年12月5日時点の公式発表です。
+description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のLaLa arena TOKYO-BAY公演（2027年3月26日（金）・27日（土）・28日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にTravis Japanのメンバーが行ったお店が3軒をまとめました。日程は2026年12月5日時点の発表です。
 group: travisjapan
 genre: ライブ
 article_type: live
@@ -40,7 +40,7 @@ shop_ids:
 - kingprince-729d85c4-
 faq:
 - q: Travis JapanのLaLa arena TOKYO-BAY公演はいつですか？
-  a: 2027年3月26日（金）・27日（土）・28日（日）です（Travis Japan Concert Tour 2027 Jewelry Basket）。3月26日は開演18:00。3月27日は1回目 開演13:00、2回目 開演18:00。3月28日は1回目 開演13:00、2回目 開演18:00。2026年12月5日時点の公式発表で、変わることがあります。最新はTravis Japanの公式サイトで確かめてください。
+  a: 2027年3月26日（金）・27日（土）・28日（日）です（Travis Japan Concert Tour 2027 Jewelry Basket）。3月26日は開演18:00。3月27日は1回目 開演13:00、2回目 開演18:00。3月28日は1回目 開演13:00、2回目 開演18:00。2026年12月5日時点の発表で、変わることがあります。最新はTravis Japanの公式サイトで確かめてください。
 - q: LaLa arena TOKYO-BAYの最寄り駅はどこですか？
   a: JR 南船橋駅です（南口・徒歩6分）。京成 船橋競馬場駅からは南口・徒歩16分。
 - q: LaLa arena TOKYO-BAYの近くにTravis Japanの聖地はありますか？
@@ -49,7 +49,7 @@ faq:
   a: この記事の「会場から近い宿」に、LaLa arena TOKYO-BAYから近い順に宿を載せています（楽天トラベル）。「LaLa arena TOKYO-BAY周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『Travis Japan Concert Tour 2027 Jewelry Basket』のLaLa arena TOKYO-BAY公演は2027年3月26日（金）・27日（土）・28日（日）（2026年12月5日時点の公式発表）
+- 『Travis Japan Concert Tour 2027 Jewelry Basket』のLaLa arena TOKYO-BAY公演は2027年3月26日（金）・27日（土）・28日（日）（2026年12月5日時点の発表）
 - 最寄り駅はJR 南船橋駅（南口・徒歩6分）。京成 船橋競馬場駅からは南口・徒歩16分
 - 会場から10km以内にTravis Japanのメンバーが行ったお店が3軒。会場からの近さ順に載せています
 events:

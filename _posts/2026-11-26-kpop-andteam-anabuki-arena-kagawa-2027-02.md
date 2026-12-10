@@ -2,7 +2,7 @@
 layout: post
 title: '&TEAM（エンティーム） あなぶきアリーナ香川公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地'
 date: '2026-11-26'
-last_modified_at: '2026-12-07'
+last_modified_at: '2026-12-10'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: '&TEAM『2026-2027 &TEAM CONCERT TOUR ''Mark on You''』のあなぶきアリーナ香川公演（2027年2月27日（土）・28日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。'
@@ -118,13 +118,13 @@ thumbnail: /assets/img/posts/kpop-andteam-anabuki-arena-kagawa-2027-02/thumb.web
 <p>あなぶきアリーナ香川公演のチケットの受付です（2026年12月3日時点の公式発表）。</p>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-15T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）</b><span class="tk__p">11月7日（土）13:00〜11月15日（日）23:59</span><span class="tk__w">ファンクラブ LUNÉ MEMBERSHIP（日本）の会員（同行者は会員でなくてよい）・指定席。当落と入金は11月24日11:00〜11月29日23:00（ローソン・ミニストップで支払い）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">チケットはローソン・ミニストップで発券する紙のチケットです。3歳以上はチケットが必要で、3歳未満は入れません。プレミアムシートの一般販売はありません。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>

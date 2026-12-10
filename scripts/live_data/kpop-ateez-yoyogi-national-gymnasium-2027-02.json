@@ -1,0 +1,34 @@
+{
+ "slug": "kpop-ateez-yoyogi-national-gymnasium-2027-02",
+ "group": "kpop_ateez",
+ "tour": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN",
+ "official_url": "https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html",
+ "checked_at": "2026-12-10",
+ "sources": [
+  {
+   "label": "国立代々木競技場 イベント情報（2027年2月・開場開始時間）",
+   "url": "https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html"
+  },
+  {
+   "label": "THE FIRST TIMES（2026-10-10 ワールドツアー日本公演の発表：東京・神戸の日程）",
+   "url": "https://www.thefirsttimes.jp/news/0000897412/"
+  },
+  {
+   "label": "THE FIRST TIMES（2026-12-01 日本公演の会場とチケット情報）",
+   "url": "https://www.thefirsttimes.jp/news/0000929278/"
+  }
+ ],
+ "venue_key": "yoyogi-national-gymnasium",
+ "venue_official": "国立代々木競技場第一体育館",
+ "pref": "東京都",
+ "dates": [
+  "2027-02-02",
+  "2027-02-03"
+ ],
+ "note": "ateez-official.jp は 403 のため読まず。日程・時刻は国立代々木競技場のイベント情報、会場はTHE FIRST TIMESで確認（2026-12-10）",
+ "times": {
+  "2027-02-02": "開場17:30／開演18:30",
+  "2027-02-03": "開場17:30／開演18:30"
+ },
+ "public_note": "日本公演のチケットはファンクラブ先行とWOWOW先行だけの販売で、ファンクラブ年間・月額会員先行＜2次＞の受付は2026年12月4日12:00からと報じられています（THE FIRST TIMES）。受付の期間と条件はATEEZ公式サイトで確かめてください。"
+}

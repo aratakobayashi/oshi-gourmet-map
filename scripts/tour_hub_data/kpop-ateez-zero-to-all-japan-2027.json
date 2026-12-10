@@ -1,0 +1,35 @@
+{
+ "slug": "kpop-ateez-zero-to-all-japan-2027",
+ "group": "kpop_ateez",
+ "series": "ZERO TO ALL",
+ "series_long": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN",
+ "title_core": "ワールドツアー「ZERO TO ALL」日本公演2027",
+ "lives": [
+  "kpop-ateez-yoyogi-national-gymnasium-2027-02",
+  "kpop-ateez-glion-arena-kobe-2027-02"
+ ],
+ "lead": "ATEEZ（エイティーズ）の約1年4か月ぶりのワールドツアー『2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN』は、東京・神戸の2都市4公演です。2027年2月2日・3日が国立代々木競技場第一体育館、2月13日・14日がGLION ARENA KOBE（THE FIRST TIMES）。ツアーの名前は、デビューアルバム『All to Zero』と対になっています。日程と時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます",
+ "nagoya_note": "東京公演の時刻は国立代々木競技場のイベント情報より。神戸公演の開場・開演の時刻は、2026年12月10日時点で確かめられた発表にはありません。チケットの受付と最新の情報は、ATEEZ公式サイトで確かめてください。",
+ "times_src": "https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html",
+ "sources": [
+  [
+   "THE FIRST TIMES（2026-10-10 ワールドツアー日本公演の発表：東京・神戸の日程）",
+   "https://www.thefirsttimes.jp/news/0000897412/"
+  ],
+  [
+   "THE FIRST TIMES（2026-12-01 日本公演の会場とチケット情報）",
+   "https://www.thefirsttimes.jp/news/0000929278/"
+  ],
+  [
+   "国立代々木競技場 イベント情報（2027年2月・開場開始時間）",
+   "https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html"
+  ]
+ ],
+ "checked_at": "2026-12-10",
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "日本公演は2027年2月2日からです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "tag_kind": "ワールドツアー",
+ "source_note": "大手報道（THE FIRST TIMES）と国立代々木競技場のイベント情報",
+ "title_venues": "代々木・神戸"
+}

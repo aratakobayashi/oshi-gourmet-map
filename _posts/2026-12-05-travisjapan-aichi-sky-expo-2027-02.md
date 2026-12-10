@@ -2,10 +2,10 @@
 layout: post
 title: Travis Japan（トラジャ） Aichi Sky Expo公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-10'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
-description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のAichi Sky Expo公演（2027年2月20日（土）・21日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
+description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のAichi Sky Expo公演（2027年2月20日（土）・21日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の発表です。
 group: travisjapan
 genre: ライブ
 article_type: live
@@ -36,14 +36,14 @@ sources:
 shop_ids: []
 faq:
 - q: Travis JapanのAichi Sky Expo公演はいつですか？
-  a: 2027年2月20日（土）・21日（日）です（Travis Japan Concert Tour 2027 Jewelry Basket）。2月20日は1回目 開演13:00、2回目 開演18:00。2月21日は開演14:00。2026年12月5日時点の公式発表で、変わることがあります。最新はTravis Japanの公式サイトで確かめてください。
+  a: 2027年2月20日（土）・21日（日）です（Travis Japan Concert Tour 2027 Jewelry Basket）。2月20日は1回目 開演13:00、2回目 開演18:00。2月21日は開演14:00。2026年12月5日時点の発表で、変わることがあります。最新はTravis Japanの公式サイトで確かめてください。
 - q: Aichi Sky Expoの最寄り駅はどこですか？
   a: 名鉄 中部国際空港駅です（徒歩約5分）。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、Aichi Sky Expoから近い順に宿を載せています（楽天トラベル）。「Aichi Sky Expo周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『Travis Japan Concert Tour 2027 Jewelry Basket』のAichi Sky Expo公演は2027年2月20日（土）・21日（日）（2026年12月5日時点の公式発表）
+- 『Travis Japan Concert Tour 2027 Jewelry Basket』のAichi Sky Expo公演は2027年2月20日（土）・21日（日）（2026年12月5日時点の発表）
 - 最寄り駅は名鉄 中部国際空港駅（徒歩約5分）
 - 会場の近くのほかの推しの聖地
 events:
