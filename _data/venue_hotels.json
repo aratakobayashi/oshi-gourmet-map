@@ -3833,7 +3833,7 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
+  "at": "2026-12-14",
   "hubs": [
    {
     "name": "名古屋",
@@ -3936,9 +3936,111 @@
       "img": "https://img.travel.rakuten.co.jp/HIMG/90/811.jpg"
      }
     ]
+   },
+   {
+    "name": "金山",
+    "access": "JR東海道本線（岡崎・豊橋方面）で笠寺駅まで2駅（熱田駅の次）。笠寺駅から会場まで徒歩約3分",
+    "hotels": [
+     {
+      "n": "ＡＮＡクラウンプラザホテルグランコート名古屋　ｂｙ　ＩＨＧ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1659",
+      "m": 110,
+      "st": "金山（愛知）",
+      "ac": "名古屋駅から電車で3分「金山総合駅」下車。南口より徒歩1分。中部国際空港からは名鉄快速特急ミュースカイで最速２３分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/1659.jpg"
+     },
+     {
+      "n": "名古屋金山ホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D446",
+      "m": 200,
+      "st": "金山（愛知）",
+      "ac": "JR、名鉄、地下鉄が交わる金山駅前より安心の徒歩２分。名古屋駅4分。中部国際空港25分。栄７分。どこへでも大変便利！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/446.jpg"
+     },
+     {
+      "n": "サイプレスガーデンホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D6109",
+      "m": 200,
+      "st": "金山（愛知）",
+      "ac": "金山駅（ＪＲ・名鉄・地下鉄）南口より直進徒歩1分！最高の立地でどこへ行くにも便利です！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/6109.jpg"
+     },
+     {
+      "n": "コンフォートホテル名古屋金山",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182852",
+      "m": 210,
+      "st": "金山（愛知）",
+      "ac": "名古屋駅から１駅３分◆JR、名鉄、地下鉄が交わる「金山」駅東口より徒歩約１分◆中部国際空港より金山駅まで名鉄線で約２５分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/182852.jpg"
+     },
+     {
+      "n": "ホテルリブマックス名古屋金山",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179019",
+      "m": 210,
+      "st": "金山（愛知）",
+      "ac": "金山駅より徒歩にて約5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/179019.jpg"
+     },
+     {
+      "n": "名鉄イン名古屋金山アネックス",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167548",
+      "m": 240,
+      "st": "金山（愛知）",
+      "ac": "金山総合駅（ＪＲ・名鉄）北口から徒歩約３分、地下鉄金山駅６番出口から徒歩約１分／名古屋高速　東別院出口から南へ約２km",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/167548.jpg"
+     },
+     {
+      "n": "名鉄イン名古屋金山",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29845",
+      "m": 250,
+      "st": "金山（愛知）",
+      "ac": "ＪＲ・名鉄・金山駅より徒歩4分・地下鉄金山駅より徒歩2分／名古屋駅・栄・大須・名古屋城・ナゴヤドームも乗り換えなし！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/29845.jpg"
+     },
+     {
+      "n": "ＨＯＳＴＥＬ　ＵＫＳ／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171617",
+      "m": 370,
+      "st": "金山（愛知）",
+      "ac": "金山駅から徒歩で約６分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/171617.jpg"
+     },
+     {
+      "n": "東横ＩＮＮ名古屋金山",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180988",
+      "m": 460,
+      "st": "金山（愛知）",
+      "ac": "ＪＲ・名鉄・地下鉄金山駅北口より徒歩約７分　無料送迎バス16:00~22:00にて運行",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/180988.jpg"
+     },
+     {
+      "n": "ホテル　いろは＜愛知県＞",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1509",
+      "m": 680,
+      "st": "金山（愛知）",
+      "ac": "ＪＲ・名鉄・地下鉄金山総合駅から徒歩で約１０分。",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/1509.jpg"
+     },
+     {
+      "n": "ｔｒｉｖｅ　ｋａｎａｙａｍａ　５０１◆東別院駅６分◆最大５名◇プロジェクター・キッチン完備◇／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201136",
+      "m": 750,
+      "st": "東別院",
+      "ac": "東別院駅から徒歩で4分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/201136.jpg"
+     },
+     {
+      "n": "ｔｒｉｖｅ　ｋａｎａｙａｍａ　５０２◆東別院駅６分◆最大５名◇プロジェクター・キッチン完備◇／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D201137",
+      "m": 750,
+      "st": "東別院",
+      "ac": "東別院駅から徒歩で4分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/201137.jpg"
+     }
+    ]
    }
   ],
-  "n": 20
+  "n": 32
  },
  "nissan-stadium": {
   "hotels": [
