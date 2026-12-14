@@ -86,7 +86,7 @@ siblings:
   - ["長崎", "/groups/jinsei-saiko/nagasaki/", 3]
   - ["滋賀", "/groups/jinsei-saiko/shiga/", 3]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]
   - ["gochi", "/groups/gochi/chuo/", 19]

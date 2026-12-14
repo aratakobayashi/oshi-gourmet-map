@@ -1,15 +1,17 @@
 ---
 layout: area_hub
-title: "神奈川の聖地巡礼・ロケ地グルメ953軒【2026年12月】｜52組の推し・番組"
-description: "【2026年12月時点】神奈川県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店953軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・はいじぃ迷作劇場・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
+title: "神奈川の聖地巡礼・ロケ地グルメ955軒【2026年12月】｜52組の推し・番組"
+description: "【2026年12月時点】神奈川県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店955軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・はいじぃ迷作劇場・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "神奈川県"
 area_name: "神奈川"
 permalink: /area/kanagawa/
-shop_count: 953
+shop_count: 955
 stay_kw: "神奈川"
 stay_hj: "%90_%93%DE%90%EC"
 ids:
+  - "sakaba_horoki-15e4dede-20261207"
+  - "sakaba_horoki-358bffbc-20261207"
   - "machichuka-ae94e562-20261109"
   - "machichuka-2f48a393-20261109"
   - "machichuka-98b29f7a-20261109"
@@ -32,10 +34,8 @@ ids:
   - "haiji-c67bb9cb-20260908"
   - "machichuka-8736e23f-20260907"
   - "machichuka-1f39b486-20260907"
-  - "zousan-0505b932-20260906"
-  - "rosenbus-bdc8d602-20260906"
 groups:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

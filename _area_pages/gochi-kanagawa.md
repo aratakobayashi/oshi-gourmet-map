@@ -27,7 +27,7 @@ siblings:
   - ["目黒区", "/groups/gochi/meguro/", 3]
   - ["品川区", "/groups/gochi/shinagawa/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

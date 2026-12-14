@@ -113,7 +113,7 @@ siblings:
   - ["文京区", "/groups/rosenbus/bunkyo/", 3]
   - ["葛飾区", "/groups/rosenbus/katsushika/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["machichuka", "/groups/machichuka/kanagawa/", 74]

@@ -72,7 +72,7 @@ ids:
   - "sakaba_horoki-e65d0b23-20060410"
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
   - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
   - ["京都", "/groups/sakaba-horoki/kyoto/", 14]

@@ -301406,5 +301406,168 @@
     "tmdb_id": 227203,
     "tmdb_type": "tv",
     "program": "吉田類の酒場放浪記"
+  },
+  {
+    "id": "machichuka-077d7928-20261207",
+    "name": "香美園",
+    "genre": "chuka",
+    "prefecture": "兵庫県",
+    "city": "神戸市中央区",
+    "address": "兵庫県神戸市中央区元町通3-16-2",
+    "lat": 34.687702,
+    "lng": 135.184494,
+    "source_video_title": "町中華で飲ろうぜ #437 兵庫 神戸市編（2026-12-07 BS-TBS）",
+    "visited_date": "2026-12-07",
+    "members": [
+      "玉袋筋太郎"
+    ],
+    "groups": [
+      "machichuka"
+    ],
+    "group": "machichuka",
+    "description": "玉袋筋太郎が『町中華で飲ろうぜ』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/machichuka/store/0437-01/",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg",
+    "tmdb_id": 273426,
+    "tmdb_type": "tv",
+    "program": "町中華で飲ろうぜ",
+    "tabelog_url": "https://tabelog.com/hyogo/A2801/A280102/28006490/",
+    "tabelog_verified": true
+  },
+  {
+    "id": "machichuka-8a6008e0-20261207",
+    "name": "大陸",
+    "genre": "chuka",
+    "prefecture": "兵庫県",
+    "city": "神戸市中央区",
+    "address": "兵庫県神戸市中央区国香通5-1-2",
+    "lat": 34.701748,
+    "lng": 135.202209,
+    "source_video_title": "町中華で飲ろうぜ #437 兵庫 神戸市編（2026-12-07 BS-TBS）",
+    "visited_date": "2026-12-07",
+    "members": [
+      "玉袋筋太郎"
+    ],
+    "groups": [
+      "machichuka"
+    ],
+    "group": "machichuka",
+    "description": "玉袋筋太郎が『町中華で飲ろうぜ』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/machichuka/store/0437-02/",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg",
+    "tmdb_id": 273426,
+    "tmdb_type": "tv",
+    "program": "町中華で飲ろうぜ",
+    "tabelog_url": "https://tabelog.com/hyogo/A2801/A280103/28011338/",
+    "tabelog_verified": true
+  },
+  {
+    "id": "machichuka-b0c5f773-20261207",
+    "name": "天陽",
+    "genre": "chuka",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "東京都世田谷区南烏山6-4-13",
+    "lat": 35.668991,
+    "lng": 139.599442,
+    "source_video_title": "町中華で飲ろうぜ #438 千歳烏山編（2026-12-07 BS-TBS）",
+    "visited_date": "2026-12-07",
+    "members": [
+      "樋口日奈",
+      "鈴木美羽"
+    ],
+    "groups": [
+      "machichuka"
+    ],
+    "group": "machichuka",
+    "description": "樋口日奈・鈴木美羽が『町中華で飲ろうぜ』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/machichuka/store/0438-01/",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg",
+    "tmdb_id": 273426,
+    "tmdb_type": "tv",
+    "program": "町中華で飲ろうぜ",
+    "tabelog_url": "https://tabelog.com/tokyo/A1318/A131809/13073743/",
+    "tabelog_verified": true
+  },
+  {
+    "id": "sakaba_horoki-15e4dede-20261207",
+    "name": "戸田ヤ",
+    "genre": "izakaya",
+    "prefecture": "神奈川県",
+    "city": "川崎市川崎区",
+    "address": "神奈川県川崎市川崎区浅田3-8-1",
+    "lat": 35.507477,
+    "lng": 139.70108,
+    "source_video_title": "吉田類の酒場放浪記 #1331 小田栄「戸田ヤ」（2026-12-07 BS-TBS）",
+    "visited_date": "2026-12-07",
+    "members": [
+      "吉田類"
+    ],
+    "groups": [
+      "sakaba_horoki"
+    ],
+    "group": "sakaba_horoki",
+    "description": "吉田類が『吉田類の酒場放浪記』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/sakaba/shop/1331.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg",
+    "tmdb_id": 227203,
+    "tmdb_type": "tv",
+    "program": "吉田類の酒場放浪記"
+  },
+  {
+    "id": "sakaba_horoki-358bffbc-20261207",
+    "name": "和菓子とおむすびの飯田屋",
+    "genre": "sweets",
+    "prefecture": "神奈川県",
+    "city": "川崎市川崎区",
+    "address": "神奈川県川崎市川崎区小田4-8-11",
+    "lat": 35.512318,
+    "lng": 139.701584,
+    "source_video_title": "吉田類の酒場放浪記 #1331 小田栄「戸田ヤ」（2026-12-07 BS-TBS）",
+    "visited_date": "2026-12-07",
+    "members": [
+      "吉田類"
+    ],
+    "groups": [
+      "sakaba_horoki"
+    ],
+    "group": "sakaba_horoki",
+    "description": "吉田類が『吉田類の酒場放浪記』で訪れたお店。",
+    "source_url": "https://bs.tbs.co.jp/sakaba/shop/1331.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg",
+    "tmdb_id": 227203,
+    "tmdb_type": "tv",
+    "program": "吉田類の酒場放浪記"
+  },
+  {
+    "id": "burari-d300fb1d-20261212",
+    "name": "JUSTA BURGER",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区日本橋本町3-2-8 「THE A.I.R BUILDING」地下1階",
+    "lat": 35.688591,
+    "lng": 139.774567,
+    "source_video_title": "ぶらり途中下車の旅 銀座線の旅 旅人：髙木菜那（2026-12-12 日本テレビ）",
+    "visited_date": "2026-12-12",
+    "members": [
+      "髙木菜那"
+    ],
+    "groups": [
+      "burari"
+    ],
+    "group": "burari",
+    "description": "髙木菜那が『ぶらり途中下車の旅』で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/burari/articles/227pqt2aynt0r60ff0g.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
+    "tmdb_id": 57952,
+    "tmdb_type": "tv",
+    "program": "ぶらり途中下車の旅"
   }
 ]

@@ -25,7 +25,7 @@ siblings:
   - ["京都", "/groups/kamenashi/kyoto/", 3]
   - ["宮崎", "/groups/kamenashi/miyazaki/", 3]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

@@ -1,16 +1,17 @@
 ---
 layout: area_hub
-title: "世田谷区の聖地巡礼・ロケ地グルメ318軒【2026年12月】｜42組の推し・番組"
-description: "【2026年12月時点】世田谷区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店318軒の聖地巡礼まとめ。多いのは人生最高レストラン・吉田類の酒場放浪記・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "世田谷区の聖地巡礼・ロケ地グルメ319軒【2026年12月】｜42組の推し・番組"
+description: "【2026年12月時点】世田谷区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店319軒の聖地巡礼まとめ。多いのは人生最高レストラン・吉田類の酒場放浪記・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "世田谷区"
 area_name: "世田谷区"
 permalink: /area/setagaya/
-shop_count: 318
+shop_count: 319
 stay_kw: "世田谷"
 stay_hj: "%90%A2%93c%92J"
 parent_url: /area/tokyo/
 ids:
+  - "machichuka-b0c5f773-20261207"
   - "shuichi-401255ee-20261010"
   - "haiji-cd04c677-20261003"
   - "susuru-b8ff264e-20260914"
@@ -34,11 +35,10 @@ ids:
   - "burari-6b5024db-20260530"
   - "jinsei_saiko-a640707d-20260509"
   - "west-829afe1c-20260420"
-  - "tokyo_cafe_ch-ba48dc28-20260418"
 groups:
   - ["jinsei_saiko", "/groups/jinsei-saiko/setagaya/", 49]
   - ["sakaba_horoki", "/groups/sakaba-horoki/setagaya/", 47]
-  - ["machichuka", "/groups/machichuka/setagaya/", 30]
+  - ["machichuka", "/groups/machichuka/setagaya/", 31]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/setagaya/", 28]
   - ["burari", "/groups/burari/setagaya/", 28]
   - ["rosenbus", "/groups/rosenbus/setagaya/", 19]

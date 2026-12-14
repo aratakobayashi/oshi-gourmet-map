@@ -47,7 +47,7 @@ ids:
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]
   - ["新宿区", "/groups/burari/shinjuku/", 44]
-  - ["中央区", "/groups/burari/chuo/", 39]
+  - ["中央区", "/groups/burari/chuo/", 40]
   - ["港区", "/groups/burari/minato/", 34]
   - ["千代田区", "/groups/burari/chiyoda/", 30]
   - ["世田谷区", "/groups/burari/setagaya/", 28]
@@ -67,7 +67,7 @@ siblings:
   - ["荒川区", "/groups/burari/arakawa/", 5]
   - ["墨田区", "/groups/burari/sumida/", 5]
   - ["葛飾区", "/groups/burari/katsushika/", 4]
-  - ["東京", "/groups/burari/tokyo/", 482]
+  - ["東京", "/groups/burari/tokyo/", 483]
   - ["神奈川", "/groups/burari/kanagawa/", 127]
   - ["埼玉", "/groups/burari/saitama/", 52]
   - ["千葉", "/groups/burari/chiba/", 46]

@@ -45,7 +45,7 @@ siblings:
   - ["杉並区", "/groups/shiyago/suginami/", 4]
   - ["大田区", "/groups/shiyago/ota/", 4]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

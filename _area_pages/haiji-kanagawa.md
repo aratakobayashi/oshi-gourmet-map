@@ -158,7 +158,7 @@ siblings:
   - ["世田谷区", "/groups/haiji/setagaya/", 3]
   - ["港区", "/groups/haiji/minato/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]
   - ["machichuka", "/groups/machichuka/kanagawa/", 74]

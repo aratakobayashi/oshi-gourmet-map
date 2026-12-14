@@ -68,9 +68,9 @@ others:
   - ["ohaasa", "/groups/ohaasa/hyogo/", 18]
   - ["shiyago", "/groups/shiyago/hyogo/", 17]
   - ["shinoken", "/groups/shinoken/hyogo/", 6]
+  - ["machichuka", "/groups/machichuka/hyogo/", 5]
   - ["sakaba_horoki", "/groups/sakaba-horoki/hyogo/", 5]
   - ["news_okaeri", "/groups/news-okaeri/hyogo/", 4]
   - ["agroup", "/groups/agroup/hyogo/", 3]
-  - ["machichuka", "/groups/machichuka/hyogo/", 3]
   - ["ossampo", "/groups/ossampo/hyogo/", 3]
 ---

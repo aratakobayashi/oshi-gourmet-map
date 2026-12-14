@@ -773,7 +773,7 @@ ids:
   - "sakaba_horoki-7f391abc-20050905"
   - "sakaba_horoki-49e51b15-20050905"
 siblings:
-  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["埼玉", "/groups/sakaba-horoki/saitama/", 62]
   - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
   - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
@@ -834,8 +834,8 @@ siblings:
   - ["港区", "/groups/sakaba-horoki/minato/", 18]
   - ["目黒区", "/groups/sakaba-horoki/meguro/", 17]
 others:
-  - ["burari", "/groups/burari/tokyo/", 482]
-  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["burari", "/groups/burari/tokyo/", 483]
+  - ["machichuka", "/groups/machichuka/tokyo/", 418]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]

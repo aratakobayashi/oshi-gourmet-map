@@ -1,15 +1,17 @@
 ---
 layout: area_hub
-title: "兵庫の聖地巡礼・ロケ地グルメ158軒【2026年12月】｜22組の推し・番組"
-description: "【2026年12月時点】兵庫県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店158軒の聖地巡礼まとめ。多いのはおとな旅あるき旅・おはよう朝日です・しやごちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
+title: "兵庫の聖地巡礼・ロケ地グルメ160軒【2026年12月】｜22組の推し・番組"
+description: "【2026年12月時点】兵庫県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店160軒の聖地巡礼まとめ。多いのはおとな旅あるき旅・おはよう朝日です・しやごちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "兵庫県"
 area_name: "兵庫"
 permalink: /area/hyogo/
-shop_count: 158
+shop_count: 160
 stay_kw: "兵庫"
 stay_hj: "%95%BA%8C%C9"
 ids:
+  - "machichuka-077d7928-20261207"
+  - "machichuka-8a6008e0-20261207"
   - "jinsei_saiko-567969bd-20261003"
   - "otonatabi-5754df98-20261003"
   - "otonatabi-d6d760b2-20261003"
@@ -32,19 +34,17 @@ ids:
   - "otonatabi-3a3aa744-20260425"
   - "otonatabi-a46fe23c-20260425"
   - "otonatabi-97cc4682-20260425"
-  - "otonatabi-2579c340-20260228"
-  - "otonatabi-a5205d7d-20260228"
 groups:
   - ["otonatabi", "/groups/otonatabi/hyogo/", 74]
   - ["ohaasa", "/groups/ohaasa/hyogo/", 18]
   - ["shiyago", "/groups/shiyago/hyogo/", 17]
   - ["jinsei_saiko", "/groups/jinsei-saiko/hyogo/", 7]
   - ["shinoken", "/groups/shinoken/hyogo/", 6]
+  - ["machichuka", "/groups/machichuka/hyogo/", 5]
   - ["sakaba_horoki", "/groups/sakaba-horoki/hyogo/", 5]
   - ["news_okaeri", "/groups/news-okaeri/hyogo/", 4]
   - ["ossampo", "/groups/ossampo/hyogo/", 3]
   - ["agroup", "/groups/agroup/hyogo/", 3]
-  - ["machichuka", "/groups/machichuka/hyogo/", 3]
   - ["zousan", "/shops/?g=zousan&pref=%E5%85%B5%E5%BA%AB%E7%9C%8C", 2]
   - ["susuru", "/shops/?g=susuru&pref=%E5%85%B5%E5%BA%AB%E7%9C%8C", 2]
   - ["kamenashi", "/shops/?g=kamenashi&pref=%E5%85%B5%E5%BA%AB%E7%9C%8C", 2]

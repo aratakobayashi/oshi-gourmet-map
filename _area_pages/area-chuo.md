@@ -1,16 +1,17 @@
 ---
 layout: area_hub
-title: "中央区の聖地巡礼・ロケ地グルメ336軒【2026年12月】｜56組の推し・番組"
-description: "【2026年12月時点】中央区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店336軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・人生最高レストラン・吉田類の酒場放浪記など。推し・駅・ジャンルで地図から探せます。"
+title: "中央区の聖地巡礼・ロケ地グルメ337軒【2026年12月】｜56組の推し・番組"
+description: "【2026年12月時点】中央区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店337軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・人生最高レストラン・吉田類の酒場放浪記など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "中央区"
 area_name: "中央区"
 permalink: /area/chuo/
-shop_count: 336
+shop_count: 337
 stay_kw: "中央"
 stay_hj: "%92%86%89%9B"
 parent_url: /area/tokyo/
 ids:
+  - "burari-d300fb1d-20261212"
   - "burari-86c3dfbc-20261121"
   - "burari-b15838c8-20261010"
   - "gochi-c64ad1e0-20261001"
@@ -34,9 +35,8 @@ ids:
   - "kamenashi-be0b36e8-20260530"
   - "jinsei_saiko-7505a859-20260523"
   - "jinsei_saiko-121f9f16-20260516"
-  - "susuru-5e2740b9-20260503"
 groups:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

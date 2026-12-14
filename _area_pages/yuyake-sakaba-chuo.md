@@ -51,7 +51,7 @@ siblings:
   - ["神奈川", "/groups/yuyake-sakaba/kanagawa/", 11]
   - ["埼玉", "/groups/yuyake-sakaba/saitama/", 4]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

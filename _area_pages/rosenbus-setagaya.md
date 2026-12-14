@@ -55,7 +55,7 @@ siblings:
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/setagaya/", 49]
   - ["sakaba_horoki", "/groups/sakaba-horoki/setagaya/", 47]
-  - ["machichuka", "/groups/machichuka/setagaya/", 30]
+  - ["machichuka", "/groups/machichuka/setagaya/", 31]
   - ["burari", "/groups/burari/setagaya/", 28]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/setagaya/", 28]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/setagaya/", 17]

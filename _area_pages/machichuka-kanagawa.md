@@ -83,7 +83,7 @@ ids:
   - "machichuka-ea69664d-20191014"
   - "machichuka-1b183cc0-20191014"
 siblings:
-  - ["東京", "/groups/machichuka/tokyo/", 417]
+  - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
   - ["千葉", "/groups/machichuka/chiba/", 32]
   - ["大阪", "/groups/machichuka/osaka/", 16]
@@ -95,6 +95,7 @@ siblings:
   - ["茨城", "/groups/machichuka/ibaraki/", 6]
   - ["新潟", "/groups/machichuka/niigata/", 5]
   - ["宮城", "/groups/machichuka/miyagi/", 5]
+  - ["兵庫", "/groups/machichuka/hyogo/", 5]
   - ["岩手", "/groups/machichuka/iwate/", 5]
   - ["北海道", "/groups/machichuka/hokkaido/", 4]
   - ["熊本", "/groups/machichuka/kumamoto/", 4]
@@ -103,11 +104,10 @@ siblings:
   - ["栃木", "/groups/machichuka/tochigi/", 3]
   - ["鳥取", "/groups/machichuka/tottori/", 3]
   - ["鹿児島", "/groups/machichuka/kagoshima/", 3]
-  - ["兵庫", "/groups/machichuka/hyogo/", 3]
   - ["長崎", "/groups/machichuka/nagasaki/", 3]
   - ["山形", "/groups/machichuka/yamagata/", 3]
   - ["大田区", "/groups/machichuka/ota/", 32]
-  - ["世田谷区", "/groups/machichuka/setagaya/", 30]
+  - ["世田谷区", "/groups/machichuka/setagaya/", 31]
   - ["台東区", "/groups/machichuka/taito/", 24]
   - ["足立区", "/groups/machichuka/adachi/", 24]
   - ["江戸川区", "/groups/machichuka/edogawa/", 24]
@@ -130,7 +130,7 @@ siblings:
   - ["港区", "/groups/machichuka/minato/", 8]
   - ["文京区", "/groups/machichuka/bunkyo/", 5]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]
