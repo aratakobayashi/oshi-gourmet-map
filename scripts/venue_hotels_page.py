@@ -139,16 +139,28 @@ def build(key, venues, hotels, vnear):
     n = len(allh)
     far = allh[-1]['m']
     # 最寄り駅ごと（いちばん近い宿の順）。1〜2軒の駅は「そのほかの駅」にまとめる
-    groups, order = {}, []
+    # 「三ノ宮」（JR）と「三宮」（阪急・阪神・地下鉄）のように「ノ」だけ違う駅名は同じ駅のまわりなので1つにまとめる
+    groups, order, alts = {}, [], {}
     for h in allh:
-        st = h.get('st') or ''
+        st0 = h.get('st') or ''
+        st = next((o for o in order if o.replace('ノ', '') == st0.replace('ノ', '')), st0)
         if st not in groups:
             groups[st] = []
             order.append(st)
+        if st0 != st:
+            alts.setdefault(st, [])
+            if st0 not in alts[st]:
+                alts[st].append(st0)
         groups[st].append(h)
+    for st in list(alts):  # 題名・要点では短いほう（「三宮」）で呼ぶ。検索で使われる名前のため
+        short = min([st] + alts[st], key=len)
+        if short != st:
+            groups[short] = groups.pop(st)
+            alts[short] = [x for x in [st] + alts.pop(st) if x != short]
+            order[order.index(st)] = short
     big = [s for s in order if s and len(groups[s]) >= 3]
     rest = [h for s in order if s not in big for h in groups[s]]
-    sections = [(s, f'{sname(s)}が最寄りの宿', groups[s]) for s in big]
+    sections = [(s, '・'.join(sname(x) for x in [s] + alts.get(s, [])) + 'が最寄りの宿', groups[s]) for s in big]
     if rest:
         sections.append(('', 'そのほかの駅が最寄りの宿' if big else '会場から近い宿', rest))
     top_st = sorted(big, key=lambda s: -len(groups[s]))
@@ -234,7 +246,7 @@ def build(key, venues, hotels, vnear):
     b.append(f'<h2 id="hotels">{esc(vname)}周辺のホテルを最寄り駅で選ぶ</h2>')
     notes = station_notes(key)
     for i, (s, label, hs) in enumerate(sections):
-        nt = [f'{nm}から会場へ：{ex}' for nm, ex in notes if s and sname(s) in nm.replace(' ', '')]
+        nt = [f'{nm}から会場へ：{ex}' for nm, ex in notes if s and sname(s).replace('ノ', '') in nm.replace(' ', '').replace('ノ', '')]  # 三ノ宮（JR）と三宮は同じ駅のまわり
         if nt:
             b.append(f'<p class="vhotels__st" id="st{i + 1}h">🚉 ' + '／'.join(esc(x) for x in nt) + f'（{esc(vname)}の公式の案内より）</p>')
         b.append(f'<div class="vhotels vhotels--full" id="st{i + 1}">\n  <h3 class="vhotels__h">{esc(label)}<span>{len(hs)}軒・会場から近い順</span><small class="stay-in__pr">PR</small></h3>\n  <ul>')
