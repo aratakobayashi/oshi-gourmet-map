@@ -136,7 +136,7 @@ ids:
   - "burari-5ba99aa3-20190629"
   - "burari-a49429fa-20190601"
 siblings:
-  - ["東京", "/groups/burari/tokyo/", 482]
+  - ["東京", "/groups/burari/tokyo/", 483]
   - ["埼玉", "/groups/burari/saitama/", 52]
   - ["千葉", "/groups/burari/chiba/", 46]
   - ["京都", "/groups/burari/kyoto/", 11]
@@ -148,7 +148,7 @@ siblings:
   - ["山梨", "/groups/burari/yamanashi/", 3]
   - ["渋谷区", "/groups/burari/shibuya/", 46]
   - ["新宿区", "/groups/burari/shinjuku/", 44]
-  - ["中央区", "/groups/burari/chuo/", 39]
+  - ["中央区", "/groups/burari/chuo/", 40]
   - ["台東区", "/groups/burari/taito/", 35]
   - ["港区", "/groups/burari/minato/", 34]
   - ["千代田区", "/groups/burari/chiyoda/", 30]
@@ -170,7 +170,7 @@ siblings:
   - ["墨田区", "/groups/burari/sumida/", 5]
   - ["葛飾区", "/groups/burari/katsushika/", 4]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]
   - ["machichuka", "/groups/machichuka/kanagawa/", 74]

@@ -37,7 +37,7 @@ siblings:
   - ["茨城", "/groups/kingprince/ibaraki/", 4]
   - ["埼玉", "/groups/kingprince/saitama/", 4]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

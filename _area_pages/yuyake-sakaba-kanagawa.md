@@ -45,7 +45,7 @@ siblings:
   - ["文京区", "/groups/yuyake-sakaba/bunkyo/", 8]
   - ["練馬区", "/groups/yuyake-sakaba/nerima/", 7]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

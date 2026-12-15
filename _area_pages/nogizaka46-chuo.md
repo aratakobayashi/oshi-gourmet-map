@@ -27,7 +27,7 @@ siblings:
   - ["京都", "/groups/nogizaka46/kyoto/", 4]
   - ["栃木", "/groups/nogizaka46/tochigi/", 3]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

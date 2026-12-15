@@ -35,7 +35,7 @@ siblings:
   - ["品川区", "/groups/tokyo-cafe-ch/shinagawa/", 4]
   - ["墨田区", "/groups/tokyo-cafe-ch/sumida/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

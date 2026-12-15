@@ -1,14 +1,15 @@
 ---
-title: "ぶらり途中下車の旅の中央区の聖地巡礼・ロケ地グルメ39軒【2026年12月】"
-description: "【2026年12月時点】ぶらり途中下車の旅に中央区で出てきたお店39軒の聖地巡礼・ロケ地まとめ。和食12軒・食事10軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "ぶらり途中下車の旅の中央区の聖地巡礼・ロケ地グルメ40軒【2026年12月】"
+description: "【2026年12月時点】ぶらり途中下車の旅に中央区で出てきたお店40軒の聖地巡礼・ロケ地まとめ。和食12軒・食事11軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: burari
 area_kind: ward
 area: "中央区"
 area_name: "中央区"
 permalink: /groups/burari/chuo/
-shop_count: 39
+shop_count: 40
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-d300fb1d-20261212"
   - "burari-86c3dfbc-20261121"
   - "burari-b15838c8-20261010"
   - "burari-5528f42a-20260822"
@@ -71,7 +72,7 @@ siblings:
   - ["荒川区", "/groups/burari/arakawa/", 5]
   - ["墨田区", "/groups/burari/sumida/", 5]
   - ["葛飾区", "/groups/burari/katsushika/", 4]
-  - ["東京", "/groups/burari/tokyo/", 482]
+  - ["東京", "/groups/burari/tokyo/", 483]
   - ["神奈川", "/groups/burari/kanagawa/", 127]
   - ["埼玉", "/groups/burari/saitama/", 52]
   - ["千葉", "/groups/burari/chiba/", 46]

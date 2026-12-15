@@ -15,7 +15,7 @@ ids:
   - "sakaba_horoki-4f52f49d-20121231"
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["埼玉", "/groups/sakaba-horoki/saitama/", 62]
   - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
   - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
@@ -80,8 +80,8 @@ others:
   - ["shiyago", "/groups/shiyago/hyogo/", 17]
   - ["jinsei_saiko", "/groups/jinsei-saiko/hyogo/", 7]
   - ["shinoken", "/groups/shinoken/hyogo/", 6]
+  - ["machichuka", "/groups/machichuka/hyogo/", 5]
   - ["news_okaeri", "/groups/news-okaeri/hyogo/", 4]
   - ["agroup", "/groups/agroup/hyogo/", 3]
-  - ["machichuka", "/groups/machichuka/hyogo/", 3]
   - ["ossampo", "/groups/ossampo/hyogo/", 3]
 ---

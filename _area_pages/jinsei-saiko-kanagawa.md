@@ -97,7 +97,7 @@ siblings:
   - ["練馬区", "/groups/jinsei-saiko/nerima/", 3]
   - ["江東区", "/groups/jinsei-saiko/koto/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

@@ -25,7 +25,7 @@ siblings:
   - ["中央区", "/groups/shuichi/chuo/", 3]
   - ["豊島区", "/groups/shuichi/toshima/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

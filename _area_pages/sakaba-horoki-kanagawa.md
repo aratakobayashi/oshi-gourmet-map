@@ -1,13 +1,15 @@
 ---
-title: "吉田類の酒場放浪記の神奈川（横浜・川崎）の聖地巡礼・ロケ地グルメ154軒【2026年12月】"
-description: "【2026年12月時点】吉田類の酒場放浪記に神奈川県で出てきたお店154軒の聖地巡礼・ロケ地まとめ。横浜・川崎など、居酒屋122軒・スイーツ6軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "吉田類の酒場放浪記の神奈川（横浜・川崎）の聖地巡礼・ロケ地グルメ156軒【2026年12月】"
+description: "【2026年12月時点】吉田類の酒場放浪記に神奈川県で出てきたお店156軒の聖地巡礼・ロケ地まとめ。横浜・川崎など、居酒屋123軒・スイーツ7軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: sakaba_horoki
 area_kind: pref
 area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/sakaba-horoki/kanagawa/
-shop_count: 154
+shop_count: 156
 ids:
+  - "sakaba_horoki-15e4dede-20261207"
+  - "sakaba_horoki-358bffbc-20261207"
   - "sakaba_horoki-36d2499f-20260810"
   - "sakaba_horoki-580251b7-20260803"
   - "sakaba_horoki-c36c8591-20260727"

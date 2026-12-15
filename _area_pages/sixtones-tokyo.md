@@ -86,8 +86,8 @@ siblings:
   - ["品川区", "/groups/sixtones/shinagawa/", 4]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["burari", "/groups/burari/tokyo/", 482]
-  - ["machichuka", "/groups/machichuka/tokyo/", 417]
+  - ["burari", "/groups/burari/tokyo/", 483]
+  - ["machichuka", "/groups/machichuka/tokyo/", 418]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]

@@ -54,7 +54,7 @@ siblings:
   - ["港区", "/groups/sakaba-horoki/minato/", 18]
   - ["目黒区", "/groups/sakaba-horoki/meguro/", 17]
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["埼玉", "/groups/sakaba-horoki/saitama/", 62]
   - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
   - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
@@ -92,7 +92,7 @@ siblings:
   - ["山梨", "/groups/sakaba-horoki/yamanashi/", 3]
   - ["群馬", "/groups/sakaba-horoki/gunma/", 3]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]
   - ["gochi", "/groups/gochi/chuo/", 19]

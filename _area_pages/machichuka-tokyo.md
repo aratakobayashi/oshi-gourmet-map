@@ -1,13 +1,14 @@
 ---
-title: "町中華で飲ろうぜの東京（大田区・世田谷区）の聖地巡礼・ロケ地グルメ417軒【2026年12月】"
-description: "【2026年12月時点】町中華で飲ろうぜに東京都で出てきたお店417軒の聖地巡礼・ロケ地まとめ。大田区・世田谷区など、中華417軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "町中華で飲ろうぜの東京（大田区・世田谷区）の聖地巡礼・ロケ地グルメ418軒【2026年12月】"
+description: "【2026年12月時点】町中華で飲ろうぜに東京都で出てきたお店418軒の聖地巡礼・ロケ地まとめ。大田区・世田谷区など、中華418軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: machichuka
 area_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /groups/machichuka/tokyo/
-shop_count: 417
+shop_count: 418
 ids:
+  - "machichuka-b0c5f773-20261207"
   - "machichuka-05e87e8a-20260622"
   - "machichuka-413b6f09-20260622"
   - "machichuka-ebc82ddf-20260601"
@@ -438,6 +439,7 @@ siblings:
   - ["茨城", "/groups/machichuka/ibaraki/", 6]
   - ["新潟", "/groups/machichuka/niigata/", 5]
   - ["宮城", "/groups/machichuka/miyagi/", 5]
+  - ["兵庫", "/groups/machichuka/hyogo/", 5]
   - ["岩手", "/groups/machichuka/iwate/", 5]
   - ["北海道", "/groups/machichuka/hokkaido/", 4]
   - ["熊本", "/groups/machichuka/kumamoto/", 4]
@@ -446,11 +448,10 @@ siblings:
   - ["栃木", "/groups/machichuka/tochigi/", 3]
   - ["鳥取", "/groups/machichuka/tottori/", 3]
   - ["鹿児島", "/groups/machichuka/kagoshima/", 3]
-  - ["兵庫", "/groups/machichuka/hyogo/", 3]
   - ["長崎", "/groups/machichuka/nagasaki/", 3]
   - ["山形", "/groups/machichuka/yamagata/", 3]
   - ["大田区", "/groups/machichuka/ota/", 32]
-  - ["世田谷区", "/groups/machichuka/setagaya/", 30]
+  - ["世田谷区", "/groups/machichuka/setagaya/", 31]
   - ["台東区", "/groups/machichuka/taito/", 24]
   - ["足立区", "/groups/machichuka/adachi/", 24]
   - ["江戸川区", "/groups/machichuka/edogawa/", 24]
@@ -474,7 +475,7 @@ siblings:
   - ["文京区", "/groups/machichuka/bunkyo/", 5]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["burari", "/groups/burari/tokyo/", 482]
+  - ["burari", "/groups/burari/tokyo/", 483]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]

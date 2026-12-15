@@ -33,7 +33,7 @@ siblings:
   - ["栃木", "/groups/snowman/tochigi/", 4]
   - ["京都", "/groups/snowman/kyoto/", 3]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

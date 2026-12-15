@@ -25,7 +25,7 @@ siblings:
   - ["神奈川", "/groups/jo1/kanagawa/", 9]
   - ["栃木", "/groups/jo1/tochigi/", 4]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

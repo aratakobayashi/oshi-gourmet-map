@@ -22,7 +22,7 @@ siblings:
   - ["世田谷区", "/groups/yonino/setagaya/", 3]
   - ["神奈川", "/groups/yonino/kanagawa/", 3]
 others:
-  - ["burari", "/groups/burari/chuo/", 39]
+  - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chuo/", 21]
   - ["rosenbus", "/groups/rosenbus/chuo/", 20]

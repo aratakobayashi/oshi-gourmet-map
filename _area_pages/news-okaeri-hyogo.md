@@ -20,8 +20,8 @@ others:
   - ["shiyago", "/groups/shiyago/hyogo/", 17]
   - ["jinsei_saiko", "/groups/jinsei-saiko/hyogo/", 7]
   - ["shinoken", "/groups/shinoken/hyogo/", 6]
+  - ["machichuka", "/groups/machichuka/hyogo/", 5]
   - ["sakaba_horoki", "/groups/sakaba-horoki/hyogo/", 5]
   - ["agroup", "/groups/agroup/hyogo/", 3]
-  - ["machichuka", "/groups/machichuka/hyogo/", 3]
   - ["ossampo", "/groups/ossampo/hyogo/", 3]
 ---

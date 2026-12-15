@@ -30,7 +30,7 @@ siblings:
   - ["台東区", "/groups/momoclo/taito/", 4]
   - ["新宿区", "/groups/momoclo/shinjuku/", 4]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 154]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
   - ["burari", "/groups/burari/kanagawa/", 127]
   - ["rosenbus", "/groups/rosenbus/kanagawa/", 80]

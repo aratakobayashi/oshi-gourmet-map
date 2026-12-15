@@ -1,18 +1,20 @@
 ---
-title: "町中華で飲ろうぜの兵庫（西宮）の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
-description: "【2026年12月時点】町中華で飲ろうぜに兵庫県で出てきたお店3軒の聖地巡礼・ロケ地まとめ。西宮など、中華3軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "町中華で飲ろうぜの兵庫（神戸・西宮）の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
+description: "【2026年12月時点】町中華で飲ろうぜに兵庫県で出てきたお店5軒の聖地巡礼・ロケ地まとめ。神戸・西宮など、中華5軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: machichuka
 area_kind: pref
 area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/machichuka/hyogo/
-shop_count: 3
+shop_count: 5
 ids:
+  - "machichuka-077d7928-20261207"
+  - "machichuka-8a6008e0-20261207"
   - "machichuka-4ba695e1-20250102"
   - "machichuka-d9f00b3b-20231016"
   - "machichuka-229656f3-20231016"
 siblings:
-  - ["東京", "/groups/machichuka/tokyo/", 417]
+  - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
   - ["千葉", "/groups/machichuka/chiba/", 32]
@@ -36,7 +38,7 @@ siblings:
   - ["長崎", "/groups/machichuka/nagasaki/", 3]
   - ["山形", "/groups/machichuka/yamagata/", 3]
   - ["大田区", "/groups/machichuka/ota/", 32]
-  - ["世田谷区", "/groups/machichuka/setagaya/", 30]
+  - ["世田谷区", "/groups/machichuka/setagaya/", 31]
   - ["台東区", "/groups/machichuka/taito/", 24]
   - ["足立区", "/groups/machichuka/adachi/", 24]
   - ["江戸川区", "/groups/machichuka/edogawa/", 24]
