@@ -1,6 +1,6 @@
 ---
-title: "Snow Manの愛知の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
-description: "【2026年12月時点】Snow Manが愛知県で訪れたお店7軒の聖地巡礼・ロケ地まとめ。食事3軒・カフェ3軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "Snow Manの愛知（名古屋・一宮）の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
+description: "【2026年12月時点】Snow Manが愛知県で訪れたお店7軒の聖地巡礼・ロケ地まとめ。名古屋・一宮など、食事3軒・カフェ3軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: snowman
 area_kind: pref
 area: "愛知県"
@@ -40,9 +40,9 @@ others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/aichi/", 13]
   - ["susuru", "/groups/susuru/aichi/", 12]
   - ["zousan", "/groups/zousan/aichi/", 12]
-  - ["west", "/groups/west/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
+  - ["west", "/groups/west/aichi/", 7]
   - ["nogizaka46", "/groups/nogizaka46/aichi/", 6]
 ---

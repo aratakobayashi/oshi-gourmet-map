@@ -1,6 +1,6 @@
 ---
-title: "King & Princeの埼玉の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
-description: "【2026年12月時点】King & Princeが埼玉県で訪れたお店4軒の聖地巡礼・ロケ地まとめ。カフェ2軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "King & Princeの埼玉（秩父）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+description: "【2026年12月時点】King & Princeが埼玉県で訪れたお店4軒の聖地巡礼・ロケ地まとめ。秩父など、カフェ2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kingprince
 area_kind: pref
 area: "埼玉県"

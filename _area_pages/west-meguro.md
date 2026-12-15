@@ -1,5 +1,5 @@
 ---
-title: "WEST.の目黒区の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
+title: "WEST.の目黒区（虎ノ門）の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
 description: "【2026年12月時点】WEST.が目黒区で訪れたお店8軒の聖地巡礼・ロケ地まとめ。居酒屋3軒・スイーツ2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: west
 area_kind: ward
@@ -32,7 +32,7 @@ siblings:
   - ["足立区", "/groups/west/adachi/", 3]
   - ["東京", "/groups/west/tokyo/", 111]
   - ["神奈川", "/groups/west/kanagawa/", 17]
-  - ["愛知", "/groups/west/aichi/", 8]
+  - ["愛知", "/groups/west/aichi/", 7]
   - ["千葉", "/groups/west/chiba/", 5]
   - ["福島", "/groups/west/fukushima/", 5]
   - ["大阪", "/groups/west/osaka/", 5]

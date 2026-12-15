@@ -1,5 +1,5 @@
 ---
-title: "WEST.の千代田区の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
+title: "WEST.の千代田区（神保町）の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
 description: "【2026年12月時点】WEST.が千代田区で訪れたお店6軒の聖地巡礼・ロケ地まとめ。神保町駅・水道橋駅の近くなど、食事3軒・中華1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: west
 area_kind: ward
@@ -30,7 +30,7 @@ siblings:
   - ["足立区", "/groups/west/adachi/", 3]
   - ["東京", "/groups/west/tokyo/", 111]
   - ["神奈川", "/groups/west/kanagawa/", 17]
-  - ["愛知", "/groups/west/aichi/", 8]
+  - ["愛知", "/groups/west/aichi/", 7]
   - ["千葉", "/groups/west/chiba/", 5]
   - ["福島", "/groups/west/fukushima/", 5]
   - ["大阪", "/groups/west/osaka/", 5]

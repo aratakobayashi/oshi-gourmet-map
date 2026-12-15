@@ -1,5 +1,5 @@
 ---
-title: "KinKi Kidsの港区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+title: "KinKi Kidsの港区（六本木）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
 description: "【2026年12月時点】KinKi Kidsが港区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。焼肉1軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kinkikids
 area_kind: ward

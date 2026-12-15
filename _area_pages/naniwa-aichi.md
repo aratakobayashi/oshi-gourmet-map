@@ -1,6 +1,6 @@
 ---
-title: "なにわ男子の愛知の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
-description: "【2026年12月時点】なにわ男子が愛知県で訪れたお店4軒の聖地巡礼・ロケ地まとめ。スイーツ2軒・食事1軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "なにわ男子の愛知（名古屋）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が愛知県で訪れたお店4軒の聖地巡礼・ロケ地まとめ。名古屋など、スイーツ2軒・食事1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: pref
 area: "愛知県"
@@ -20,9 +20,9 @@ siblings:
   - ["埼玉", "/groups/naniwa/saitama/", 5]
   - ["京都", "/groups/naniwa/kyoto/", 4]
   - ["千葉", "/groups/naniwa/chiba/", 3]
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]
@@ -39,9 +39,9 @@ others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/aichi/", 13]
   - ["susuru", "/groups/susuru/aichi/", 12]
   - ["zousan", "/groups/zousan/aichi/", 12]
-  - ["west", "/groups/west/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
   - ["snowman", "/groups/snowman/aichi/", 7]
+  - ["west", "/groups/west/aichi/", 7]
 ---

@@ -1,6 +1,6 @@
 ---
-title: "WEST.の福島の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
-description: "【2026年12月時点】WEST.が福島県で訪れたお店5軒の聖地巡礼・ロケ地まとめ。ラーメン4軒・居酒屋1軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "WEST.の福島（郡山）の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
+description: "【2026年12月時点】WEST.が福島県で訪れたお店5軒の聖地巡礼・ロケ地まとめ。郡山など、ラーメン4軒・居酒屋1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: west
 area_kind: pref
 area: "福島県"
@@ -16,7 +16,7 @@ ids:
 siblings:
   - ["東京", "/groups/west/tokyo/", 111]
   - ["神奈川", "/groups/west/kanagawa/", 17]
-  - ["愛知", "/groups/west/aichi/", 8]
+  - ["愛知", "/groups/west/aichi/", 7]
   - ["千葉", "/groups/west/chiba/", 5]
   - ["大阪", "/groups/west/osaka/", 5]
   - ["埼玉", "/groups/west/saitama/", 3]

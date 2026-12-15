@@ -1,5 +1,5 @@
 ---
-title: "なにわ男子の豊島区の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
+title: "なにわ男子の豊島区（池袋・要町）の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
 description: "【2026年12月時点】なにわ男子が豊島区で訪れたお店5軒の聖地巡礼・ロケ地まとめ。池袋駅・要町駅の近くなど、居酒屋1軒・ラーメン1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
@@ -15,9 +15,9 @@ ids:
   - "naniwa-4cfc66d4-20211119"
   - "naniwa-9b0684c4-20211119"
 siblings:
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

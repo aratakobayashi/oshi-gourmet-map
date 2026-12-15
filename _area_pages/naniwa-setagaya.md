@@ -1,5 +1,5 @@
 ---
-title: "なにわ男子の世田谷区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+title: "なにわ男子の世田谷区（下北沢）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
 description: "【2026年12月時点】なにわ男子が世田谷区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。スイーツ2軒・食事1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
@@ -14,9 +14,9 @@ ids:
   - "naniwa-21-20231103"
   - "naniwa-d9ed0eff-20230901"
 siblings:
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

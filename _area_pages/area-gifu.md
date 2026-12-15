@@ -1,12 +1,12 @@
 ---
 layout: area_hub
-title: "岐阜の聖地巡礼・ロケ地グルメ33軒【2026年12月】｜15組の推し・番組"
-description: "【2026年12月時点】岐阜県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店33軒の聖地巡礼まとめ。多いのはしやごちゃんねる・バナナマンのせっかくグルメ!!・スイッチ！など。推し・駅・ジャンルで地図から探せます。"
+title: "岐阜の聖地巡礼・ロケ地グルメ34軒【2026年12月】｜15組の推し・番組"
+description: "【2026年12月時点】岐阜県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店34軒の聖地巡礼まとめ。多いのはしやごちゃんねる・バナナマンのせっかくグルメ!!・スイッチ！など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "岐阜県"
 area_name: "岐阜"
 permalink: /area/gifu/
-shop_count: 33
+shop_count: 34
 stay_kw: "岐阜"
 stay_hj: "%8A%F2%95%8C"
 ids:
@@ -33,7 +33,7 @@ ids:
   - "shiyago-7c6bef00-20250723"
   - "shiyago-0d1afcd0-20250723"
   - "shiyago-445ae03e-20250723"
-  - "shinoken-3a1ebf01-20230420"
+  - "0927b71e"
 groups:
   - ["shiyago", "/groups/shiyago/gifu/", 8]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/gifu/", 4]
@@ -41,6 +41,7 @@ groups:
   - ["shinoken", "/groups/shinoken/gifu/", 3]
   - ["jinsei_saiko", "/groups/jinsei-saiko/gifu/", 3]
   - ["machichuka", "/shops/?g=machichuka&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 2]
+  - ["west", "/shops/?g=west&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 2]
   - ["nogizaka46", "/shops/?g=nogizaka46&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 2]
   - ["zousan", "/shops/?g=zousan&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 1]
   - ["gyoza_tv", "/shops/?g=gyoza_tv&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 1]
@@ -49,6 +50,5 @@ groups:
   - ["kinkikids", "/shops/?g=kinkikids&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 1]
   - ["sakaba_horoki", "/shops/?g=sakaba_horoki&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 1]
   - ["kodoku_no_gurume", "/shops/?g=kodoku_no_gurume&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 1]
-  - ["west", "/shops/?g=west&pref=%E5%B2%90%E9%98%9C%E7%9C%8C", 1]
 subs: []
 ---

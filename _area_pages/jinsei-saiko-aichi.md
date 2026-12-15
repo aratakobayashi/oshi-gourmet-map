@@ -1,6 +1,6 @@
 ---
-title: "人生最高レストランの愛知の聖地巡礼・ロケ地グルメ13軒【2026年12月】"
-description: "【2026年12月時点】人生最高レストランに愛知県で出てきたお店13軒の聖地巡礼・ロケ地まとめ。食事9軒・焼肉2軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "人生最高レストランの愛知（名古屋）の聖地巡礼・ロケ地グルメ13軒【2026年12月】"
+description: "【2026年12月時点】人生最高レストランに愛知県で出てきたお店13軒の聖地巡礼・ロケ地まとめ。名古屋など、食事9軒・焼肉2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: jinsei_saiko
 area_kind: pref
 area: "愛知県"
@@ -76,10 +76,10 @@ others:
   - ["machichuka", "/groups/machichuka/aichi/", 13]
   - ["susuru", "/groups/susuru/aichi/", 12]
   - ["zousan", "/groups/zousan/aichi/", 12]
-  - ["west", "/groups/west/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
   - ["snowman", "/groups/snowman/aichi/", 7]
+  - ["west", "/groups/west/aichi/", 7]
   - ["nogizaka46", "/groups/nogizaka46/aichi/", 6]
 ---

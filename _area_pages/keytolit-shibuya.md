@@ -1,5 +1,5 @@
 ---
-title: "KEY TO LITの渋谷区の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
+title: "KEY TO LITの渋谷区（原宿）の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
 description: "【2026年12月時点】KEY TO LITが渋谷区で訪れたお店3軒の聖地巡礼・ロケ地まとめ。和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: keytolit
 area_kind: ward

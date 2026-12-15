@@ -1,6 +1,6 @@
 ---
-title: "なにわ男子の千葉の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
-description: "【2026年12月時点】なにわ男子が千葉県で訪れたお店3軒の聖地巡礼・ロケ地まとめ。食事2軒・居酒屋1軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "なにわ男子の千葉（酒々井）の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が千葉県で訪れたお店3軒の聖地巡礼・ロケ地まとめ。酒々井など、食事2軒・居酒屋1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: pref
 area: "千葉県"
@@ -19,9 +19,9 @@ siblings:
   - ["埼玉", "/groups/naniwa/saitama/", 5]
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

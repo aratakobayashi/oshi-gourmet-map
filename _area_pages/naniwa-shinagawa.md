@@ -1,5 +1,5 @@
 ---
-title: "なにわ男子の品川区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+title: "なにわ男子の品川区（五反田）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
 description: "【2026年12月時点】なにわ男子が品川区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。五反田駅・大森駅の近くなど、食事2軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
@@ -14,9 +14,9 @@ ids:
   - "naniwa-606d04cb-20230818"
   - "naniwa-883c81e1-202204"
 siblings:
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

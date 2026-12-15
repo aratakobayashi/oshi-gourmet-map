@@ -1,5 +1,5 @@
 ---
-title: "Travis Japanの江東区の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
+title: "Travis Japanの江東区（清澄白河）の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
 description: "【2026年12月時点】Travis Japanが江東区で訪れたお店3軒の聖地巡礼・ロケ地まとめ。清澄白河駅の近くなど、スイーツ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: travisjapan
 area_kind: ward

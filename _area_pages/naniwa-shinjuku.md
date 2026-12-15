@@ -1,12 +1,12 @@
 ---
-title: "なにわ男子の新宿区の聖地巡礼・ロケ地グルメ10軒【2026年12月】"
-description: "【2026年12月時点】なにわ男子が新宿区で訪れたお店10軒の聖地巡礼・ロケ地まとめ。新宿駅・新大久保駅の近くなど、ラーメン3軒・カフェ2軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "なにわ男子の新宿区（新大久保）の聖地巡礼・ロケ地グルメ9軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が新宿区で訪れたお店9軒の聖地巡礼・ロケ地まとめ。新宿駅・新大久保駅の近くなど、ラーメン3軒・カフェ2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
 area: "新宿区"
 area_name: "新宿区"
 permalink: /groups/naniwa/shinjuku/
-shop_count: 10
+shop_count: 9
 parent_url: /groups/naniwa/tokyo/
 ids:
   - "naniwa-d401a13e-20260123"
@@ -18,7 +18,6 @@ ids:
   - "naniwa-460adc19-20240209"
   - "naniwa-lattencos-20240105"
   - "naniwa-269b1b4d-20220708"
-  - "naniwa-9e2c851d-20220701"
 siblings:
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]

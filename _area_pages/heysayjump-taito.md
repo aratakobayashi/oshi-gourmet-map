@@ -1,5 +1,5 @@
 ---
-title: "Hey! Say! JUMPの台東区の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
+title: "Hey! Say! JUMPの台東区（湯島）の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
 description: "【2026年12月時点】Hey! Say! JUMPが台東区で訪れたお店6軒の聖地巡礼・ロケ地まとめ。中華2軒・和食2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: heysayjump
 area_kind: ward

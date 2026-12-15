@@ -1,5 +1,5 @@
 ---
-title: "SixTONESの品川区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+title: "SixTONESの品川区（不動前）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
 description: "【2026年12月時点】SixTONESが品川区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。焼肉1軒・スイーツ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: sixtones
 area_kind: ward

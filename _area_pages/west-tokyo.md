@@ -1,6 +1,6 @@
 ---
-title: "WEST.の東京の聖地巡礼・ロケ地グルメ111軒【2026年12月】"
-description: "【2026年12月時点】WEST.が東京都で訪れたお店111軒の聖地巡礼・ロケ地まとめ。恵比寿駅・浅草駅の近くなど、食事42軒・居酒屋20軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "WEST.の東京（新宿区・港区）の聖地巡礼・ロケ地グルメ111軒【2026年12月】"
+description: "【2026年12月時点】WEST.が東京都で訪れたお店111軒の聖地巡礼・ロケ地まとめ。新宿区・港区など、食事42軒・居酒屋20軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: west
 area_kind: pref
 area: "東京都"
@@ -121,7 +121,7 @@ ids:
   - "west-dd8b86e7"
 siblings:
   - ["神奈川", "/groups/west/kanagawa/", 17]
-  - ["愛知", "/groups/west/aichi/", 8]
+  - ["愛知", "/groups/west/aichi/", 7]
   - ["千葉", "/groups/west/chiba/", 5]
   - ["福島", "/groups/west/fukushima/", 5]
   - ["大阪", "/groups/west/osaka/", 5]

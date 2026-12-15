@@ -1,5 +1,5 @@
 ---
-title: "King & Princeの港区の聖地巡礼・ロケ地グルメ14軒【2026年12月】"
+title: "King & Princeの港区（六本木）の聖地巡礼・ロケ地グルメ14軒【2026年12月】"
 description: "【2026年12月時点】King & Princeが港区で訪れたお店14軒の聖地巡礼・ロケ地まとめ。六本木駅・表参道駅の近くなど、食事7軒・カフェ2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kingprince
 area_kind: ward

@@ -1,5 +1,5 @@
 ---
-title: "King & Princeの中央区の聖地巡礼・ロケ地グルメ9軒【2026年12月】"
+title: "King & Princeの中央区（銀座）の聖地巡礼・ロケ地グルメ9軒【2026年12月】"
 description: "【2026年12月時点】King & Princeが中央区で訪れたお店9軒の聖地巡礼・ロケ地まとめ。銀座駅・銀座一丁目駅の近くなど、食事3軒・中華1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kingprince
 area_kind: ward
