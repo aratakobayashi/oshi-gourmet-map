@@ -1,5 +1,5 @@
 ---
-title: "King & Princeの大田区の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
+title: "King & Princeの大田区（大鳥居）の聖地巡礼・ロケ地グルメ5軒【2026年12月】"
 description: "【2026年12月時点】King & Princeが大田区で訪れたお店5軒の聖地巡礼・ロケ地まとめ。スイーツ1軒・食事1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kingprince
 area_kind: ward

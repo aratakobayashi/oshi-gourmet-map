@@ -1,12 +1,12 @@
 ---
 layout: area_hub
-title: "新宿区の聖地巡礼・ロケ地グルメ431軒【2026年12月】｜59組の推し・番組"
-description: "【2026年12月時点】新宿区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店431軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・吉田類の酒場放浪記・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
+title: "新宿区の聖地巡礼・ロケ地グルメ430軒【2026年12月】｜59組の推し・番組"
+description: "【2026年12月時点】新宿区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店430軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・吉田類の酒場放浪記・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "新宿区"
 area_name: "新宿区"
 permalink: /area/shinjuku/
-shop_count: 431
+shop_count: 430
 stay_kw: "新宿"
 stay_hj: "%90V%8Fh"
 parent_url: /area/tokyo/
@@ -50,7 +50,7 @@ groups:
   - ["gochi", "/groups/gochi/shinjuku/", 11]
   - ["news", "/groups/news/shinjuku/", 11]
   - ["rosenbus", "/groups/rosenbus/shinjuku/", 10]
-  - ["naniwa", "/groups/naniwa/shinjuku/", 10]
+  - ["naniwa", "/groups/naniwa/shinjuku/", 9]
   - ["shinoken", "/groups/shinoken/shinjuku/", 9]
   - ["harapeko_twins", "/groups/harapeko-twins/shinjuku/", 9]
   - ["shojikisanpo", "/groups/shojikisanpo/shinjuku/", 9]

@@ -1,6 +1,6 @@
 ---
-title: "はいじぃ迷作劇場の愛知の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
-description: "【2026年12月時点】はいじぃ迷作劇場が愛知県で訪れたお店4軒の聖地巡礼・ロケ地まとめ。食事2軒・和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "はいじぃ迷作劇場の愛知（名古屋）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+description: "【2026年12月時点】はいじぃ迷作劇場が愛知県で訪れたお店4軒の聖地巡礼・ロケ地まとめ。名古屋など、食事2軒・和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: haiji
 area_kind: pref
 area: "愛知県"
@@ -36,9 +36,9 @@ others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/aichi/", 13]
   - ["susuru", "/groups/susuru/aichi/", 12]
   - ["zousan", "/groups/zousan/aichi/", 12]
-  - ["west", "/groups/west/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
   - ["snowman", "/groups/snowman/aichi/", 7]
+  - ["west", "/groups/west/aichi/", 7]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Hey! Say! JUMPの港区の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
+title: "Hey! Say! JUMPの港区（赤坂）の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
 description: "【2026年12月時点】Hey! Say! JUMPが港区で訪れたお店7軒の聖地巡礼・ロケ地まとめ。赤坂駅・白金高輪駅の近くなど、食事4軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: heysayjump
 area_kind: ward

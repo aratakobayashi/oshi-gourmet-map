@@ -1,6 +1,6 @@
 ---
-title: "なにわ男子の神奈川の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
-description: "【2026年12月時点】なにわ男子が神奈川県で訪れたお店8軒の聖地巡礼・ロケ地まとめ。食事3軒・カフェ2軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "なにわ男子の神奈川（横浜・川崎）の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が神奈川県で訪れたお店8軒の聖地巡礼・ロケ地まとめ。横浜・川崎など、食事3軒・カフェ2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: pref
 area: "神奈川県"
@@ -24,9 +24,9 @@ siblings:
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
   - ["千葉", "/groups/naniwa/chiba/", 3]
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

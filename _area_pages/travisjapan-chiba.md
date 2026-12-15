@@ -1,6 +1,6 @@
 ---
-title: "Travis Japanの千葉の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
-description: "【2026年12月時点】Travis Japanが千葉県で訪れたお店3軒の聖地巡礼・ロケ地まとめ。ラーメン1軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "Travis Japanの千葉（船橋）の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
+description: "【2026年12月時点】Travis Japanが千葉県で訪れたお店3軒の聖地巡礼・ロケ地まとめ。船橋など、ラーメン1軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: travisjapan
 area_kind: pref
 area: "千葉県"

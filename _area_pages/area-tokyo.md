@@ -124,7 +124,7 @@ groups:
 subs:
   - ["渋谷区", "/area/shibuya/", 510]
   - ["港区", "/area/minato/", 485]
-  - ["新宿区", "/area/shinjuku/", 431]
+  - ["新宿区", "/area/shinjuku/", 430]
   - ["中央区", "/area/chuo/", 336]
   - ["千代田区", "/area/chiyoda/", 320]
   - ["世田谷区", "/area/setagaya/", 318]

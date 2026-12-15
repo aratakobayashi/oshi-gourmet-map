@@ -1,5 +1,5 @@
 ---
-title: "timeleszの港区の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
+title: "timeleszの港区（赤羽橋）の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
 description: "【2026年12月時点】timeleszが港区で訪れたお店7軒の聖地巡礼・ロケ地まとめ。和食3軒・食事1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: timelesz
 area_kind: ward

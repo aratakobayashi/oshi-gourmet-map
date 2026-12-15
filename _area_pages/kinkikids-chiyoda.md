@@ -1,5 +1,5 @@
 ---
-title: "KinKi Kidsの千代田区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+title: "KinKi Kidsの千代田区（淡路町）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
 description: "【2026年12月時点】KinKi Kidsが千代田区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。中華1軒・スイーツ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kinkikids
 area_kind: ward

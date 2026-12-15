@@ -1,5 +1,5 @@
 ---
-title: "なにわ男子の台東区の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
+title: "なにわ男子の台東区（日暮里）の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
 description: "【2026年12月時点】なにわ男子が台東区で訪れたお店6軒の聖地巡礼・ロケ地まとめ。カフェ3軒・食事1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
@@ -16,9 +16,9 @@ ids:
   - "naniwa-nautilus-20220708"
   - "naniwa-cafe_yue-"
 siblings:
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["目黒区", "/groups/naniwa/meguro/", 5]

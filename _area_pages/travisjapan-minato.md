@@ -1,5 +1,5 @@
 ---
-title: "Travis Japanの港区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+title: "Travis Japanの港区（赤坂見附）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
 description: "【2026年12月時点】Travis Japanが港区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。ラーメン1軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: travisjapan
 area_kind: ward

@@ -1,5 +1,5 @@
 ---
-title: "King & Princeの千代田区の聖地巡礼・ロケ地グルメ9軒【2026年12月】"
+title: "King & Princeの千代田区（永田町）の聖地巡礼・ロケ地グルメ9軒【2026年12月】"
 description: "【2026年12月時点】King & Princeが千代田区で訪れたお店9軒の聖地巡礼・ロケ地まとめ。食事3軒・和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kingprince
 area_kind: ward

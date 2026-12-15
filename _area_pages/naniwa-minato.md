@@ -1,5 +1,5 @@
 ---
-title: "なにわ男子の港区の聖地巡礼・ロケ地グルメ10軒【2026年12月】"
+title: "なにわ男子の港区（六本木）の聖地巡礼・ロケ地グルメ10軒【2026年12月】"
 description: "【2026年12月時点】なにわ男子が港区で訪れたお店10軒の聖地巡礼・ロケ地まとめ。六本木駅・外苑前駅の近くなど、スイーツ4軒・食事3軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
@@ -20,8 +20,8 @@ ids:
   - "naniwa-88584f67-20230721"
   - "naniwa-pst-20210820"
 siblings:
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

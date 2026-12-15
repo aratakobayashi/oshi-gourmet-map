@@ -1,6 +1,6 @@
 ---
-title: "SUSURU TV.の愛知の聖地巡礼・ロケ地グルメ12軒【2026年12月】"
-description: "【2026年12月時点】SUSURU TV.が愛知県で訪れたお店12軒の聖地巡礼・ロケ地まとめ。ラーメン11軒・和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "SUSURU TV.の愛知（名古屋）の聖地巡礼・ロケ地グルメ12軒【2026年12月】"
+description: "【2026年12月時点】SUSURU TV.が愛知県で訪れたお店12軒の聖地巡礼・ロケ地まとめ。名古屋など、ラーメン11軒・和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: susuru
 area_kind: pref
 area: "愛知県"
@@ -66,10 +66,10 @@ others:
   - ["machichuka", "/groups/machichuka/aichi/", 13]
   - ["jinsei_saiko", "/groups/jinsei-saiko/aichi/", 13]
   - ["zousan", "/groups/zousan/aichi/", 12]
-  - ["west", "/groups/west/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
   - ["snowman", "/groups/snowman/aichi/", 7]
+  - ["west", "/groups/west/aichi/", 7]
   - ["nogizaka46", "/groups/nogizaka46/aichi/", 6]
 ---

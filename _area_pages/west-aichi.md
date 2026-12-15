@@ -1,15 +1,14 @@
 ---
-title: "WEST.の愛知の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
-description: "【2026年12月時点】WEST.が愛知県で訪れたお店8軒の聖地巡礼・ロケ地まとめ。食事5軒・居酒屋2軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "WEST.の愛知（名古屋）の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
+description: "【2026年12月時点】WEST.が愛知県で訪れたお店7軒の聖地巡礼・ロケ地まとめ。名古屋など、食事4軒・居酒屋2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: west
 area_kind: pref
 area: "愛知県"
 area_name: "愛知"
 permalink: /groups/west/aichi/
-shop_count: 8
+shop_count: 7
 ids:
   - "west-9d4ae7ad-20241019"
-  - "0927b71e"
   - "7956f3a0"
   - "3c43f21a"
   - "083cc642"

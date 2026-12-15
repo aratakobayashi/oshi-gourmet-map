@@ -1,12 +1,12 @@
 ---
 layout: shop
 title: "四日市柿安 近鉄四日市店"
-description: "harapeko_twinsのYouTubeで紹介された和食「四日市柿安 近鉄四日市店」（三重県四日市）。推し活グルメ巡礼スポット。"
+description: "harapeko_twinsのYouTubeで紹介された和食「四日市柿安 近鉄四日市店」（三重県四日市市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-b8fe6e58-20241018"
 name: "四日市柿安 近鉄四日市店"
 genre: "washoku"
 prefecture: "三重県"
-city: "四日市"
+city: "四日市市"
 address: "三重県四日市市諏訪栄町7-34 近鉄百貨店四日市店10F"
 visited_date: "2024-10-18"
 youtube_id: "7ed2NhvIeRI"

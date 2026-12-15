@@ -1,5 +1,5 @@
 ---
-title: "Hey! Say! JUMPの豊島区の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
+title: "Hey! Say! JUMPの豊島区（向原）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
 description: "【2026年12月時点】Hey! Say! JUMPが豊島区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。食事3軒・和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: heysayjump
 area_kind: ward

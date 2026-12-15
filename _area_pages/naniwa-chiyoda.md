@@ -1,5 +1,5 @@
 ---
-title: "なにわ男子の千代田区の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
+title: "なにわ男子の千代田区（神田・秋葉原）の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
 description: "【2026年12月時点】なにわ男子が千代田区で訪れたお店8軒の聖地巡礼・ロケ地まとめ。神田駅・秋葉原駅の近くなど、食事3軒・焼肉2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
@@ -18,9 +18,9 @@ ids:
   - "naniwa-akiba-20211126"
   - "naniwa-22c5cab0-20211029"
 siblings:
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]
   - ["目黒区", "/groups/naniwa/meguro/", 5]

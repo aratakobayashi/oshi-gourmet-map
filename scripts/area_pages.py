@@ -57,6 +57,34 @@ def short_pref(p):
     return p if p == '北海道' else re.sub(r'[都府県]$', '', p)
 
 
+def short_city(c):
+    """検索で使われる市町村の呼び名（北佐久郡軽井沢町→軽井沢、横浜市中区→横浜、渋谷区→渋谷区）"""
+    c = re.sub(r'^.+?郡(?=.+[町村]$)', '', c or '')
+    c = re.sub(r'市[^市]+区$', '市', c)
+    if c.endswith('区'):
+        return c
+    return re.sub(r'[市町村]$', '', c)
+
+
+def short_station(s):
+    """'明治神宮前〈原宿〉駅' → '原宿'"""
+    n = re.sub(r'駅$', '', station_of(s)[0])
+    m = re.search(r'〈(.+?)〉', n)
+    return m.group(1) if m else n
+
+
+def title_places(items, kind, area):
+    """題名の（）に入れる場所: 都道府県＝多い市区町村、東京の区＝多い駅。2軒以上を2つまで（なければ1つめ）"""
+    if kind == 'ward':
+        cs = Counter(short_station(s) for s in items if station_of(s)[0])
+    else:
+        cs = Counter(short_city(s.get('city')) for s in items if s.get('city'))
+    pn = short_pref(area) if kind == 'pref' else re.sub(r'区$', '', area)
+    cs = [(a, c) for a, c in cs.most_common() if a and a != pn and a != area]
+    top = [a for a, c in cs if c >= 2][:2] or [a for a, _ in cs[:1]]
+    return top
+
+
 def in_area(s, kind, area):
     if kind == 'ward':
         return s.get('prefecture') == '東京都' and s.get('city') == area
@@ -325,7 +353,8 @@ def main():
             n = len(items)
             verb, ga = verb_of(g, items)
             aname = area if kind == 'ward' else short_pref(area)
-            title = f'{label}の{aname}の聖地巡礼・ロケ地グルメ{n}軒【{asof_t}】'
+            tp = title_places(items, kind, area)
+            title = f'{label}の{aname}{"（" + "・".join(tp) + "）" if tp else ""}の聖地巡礼・ロケ地グルメ{n}軒【{asof_t}】'
             ward_urls = {}
             if kind == 'pref' and area == '東京都':
                 ward_urls = {a: url_of(s) for s, k, a, _ in by_g.get(g, []) if k == 'ward'}
@@ -334,7 +363,9 @@ def main():
             gs = Counter(s.get('genre') for s in items if s.get('genre') and s.get('genre') != 'others').most_common(2)
             sts = Counter(station_of(s)[0] for s in items if station_of(s)[0]).most_common(2)
             d = f'【{asof_t}時点】{label}{ga}{area}で{"訪れた" if verb == "行った" else verb}お店{n}軒の聖地巡礼・ロケ地まとめ。'
-            if sts and sts[0][1] >= 2:
+            if kind == 'pref' and tp:
+                d += f'{jp_list(tp)}など、'
+            elif sts and sts[0][1] >= 2:
                 d += f'{jp_list([a for a, _ in sts])}の近くなど、'
             if gs:
                 d += f'{jp_list([f"{glabel(x)}{c}軒" for x, c in gs])}ほか。'

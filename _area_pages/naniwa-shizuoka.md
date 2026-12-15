@@ -1,6 +1,6 @@
 ---
-title: "なにわ男子の静岡の聖地巡礼・ロケ地グルメ15軒【2026年12月】"
-description: "【2026年12月時点】なにわ男子が静岡県で訪れたお店15軒の聖地巡礼・ロケ地まとめ。熱海駅・来宮駅の近くなど、カフェ6軒・和食3軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "なにわ男子の静岡（熱海）の聖地巡礼・ロケ地グルメ15軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が静岡県で訪れたお店15軒の聖地巡礼・ロケ地まとめ。熱海など、カフェ6軒・和食3軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: pref
 area: "静岡県"
@@ -31,9 +31,9 @@ siblings:
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
   - ["千葉", "/groups/naniwa/chiba/", 3]
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

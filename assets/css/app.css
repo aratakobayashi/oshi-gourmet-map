@@ -740,6 +740,7 @@ body.has-sticky { padding-bottom: calc(var(--nav-h) + var(--safe-b) + 66px); }
 /* QA: スマホで押しやすい大きさに（44px前後） */
 .logo { display: inline-flex; align-items: center; min-height: 44px; }
 .link-more { display: inline-flex; align-items: center; min-height: 44px; }
+.more-wrap .link-more { white-space: normal; }
 .fav-btn span { font-size: 11px; }
 .toc a, .artg__t a { display: inline-block; padding: 6px 0; }
 .toc ol { gap: 0; }

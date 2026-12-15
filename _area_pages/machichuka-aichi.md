@@ -1,6 +1,6 @@
 ---
-title: "町中華で飲ろうぜの愛知の聖地巡礼・ロケ地グルメ13軒【2026年12月】"
-description: "【2026年12月時点】町中華で飲ろうぜに愛知県で出てきたお店13軒の聖地巡礼・ロケ地まとめ。中華13軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "町中華で飲ろうぜの愛知（名古屋）の聖地巡礼・ロケ地グルメ13軒【2026年12月】"
+description: "【2026年12月時点】町中華で飲ろうぜに愛知県で出てきたお店13軒の聖地巡礼・ロケ地まとめ。名古屋など、中華13軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: machichuka
 area_kind: pref
 area: "愛知県"
@@ -75,10 +75,10 @@ others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/aichi/", 13]
   - ["susuru", "/groups/susuru/aichi/", 12]
   - ["zousan", "/groups/zousan/aichi/", 12]
-  - ["west", "/groups/west/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
   - ["snowman", "/groups/snowman/aichi/", 7]
+  - ["west", "/groups/west/aichi/", 7]
   - ["nogizaka46", "/groups/nogizaka46/aichi/", 6]
 ---

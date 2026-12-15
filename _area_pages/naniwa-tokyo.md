@@ -1,6 +1,6 @@
 ---
-title: "なにわ男子の東京の聖地巡礼・ロケ地グルメ88軒【2026年12月】"
-description: "【2026年12月時点】なにわ男子が東京都で訪れたお店88軒の聖地巡礼・ロケ地まとめ。銀座駅・渋谷駅の近くなど、カフェ24軒・食事22軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "なにわ男子の東京（港区・渋谷区）の聖地巡礼・ロケ地グルメ88軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が東京都で訪れたお店88軒の聖地巡礼・ロケ地まとめ。港区・渋谷区など、カフェ24軒・食事22軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: pref
 area: "東京都"
@@ -104,9 +104,9 @@ siblings:
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
   - ["千葉", "/groups/naniwa/chiba/", 3]
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["中央区", "/groups/naniwa/chuo/", 7]
   - ["台東区", "/groups/naniwa/taito/", 6]

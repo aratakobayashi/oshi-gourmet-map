@@ -1,6 +1,6 @@
 ---
-title: "WEST.の神奈川の聖地巡礼・ロケ地グルメ17軒【2026年12月】"
-description: "【2026年12月時点】WEST.が神奈川県で訪れたお店17軒の聖地巡礼・ロケ地まとめ。中華10軒・食事5軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "WEST.の神奈川（横浜・川崎）の聖地巡礼・ロケ地グルメ17軒【2026年12月】"
+description: "【2026年12月時点】WEST.が神奈川県で訪れたお店17軒の聖地巡礼・ロケ地まとめ。横浜・川崎など、中華10軒・食事5軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: west
 area_kind: pref
 area: "神奈川県"
@@ -27,7 +27,7 @@ ids:
   - "8483a892"
 siblings:
   - ["東京", "/groups/west/tokyo/", 111]
-  - ["愛知", "/groups/west/aichi/", 8]
+  - ["愛知", "/groups/west/aichi/", 7]
   - ["千葉", "/groups/west/chiba/", 5]
   - ["福島", "/groups/west/fukushima/", 5]
   - ["大阪", "/groups/west/osaka/", 5]

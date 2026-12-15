@@ -1,6 +1,6 @@
 ---
-title: "スイッチ！の愛知の聖地巡礼・ロケ地グルメ27軒【2026年12月】"
-description: "【2026年12月時点】スイッチ！に愛知県で出てきたお店27軒の聖地巡礼・ロケ地まとめ。和食13軒・スイーツ9軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "スイッチ！の愛知（名古屋・西尾）の聖地巡礼・ロケ地グルメ27軒【2026年12月】"
+description: "【2026年12月時点】スイッチ！に愛知県で出てきたお店27軒の聖地巡礼・ロケ地まとめ。名古屋・西尾など、和食13軒・スイーツ9軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: switch
 area_kind: pref
 area: "愛知県"
@@ -46,10 +46,10 @@ others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/aichi/", 13]
   - ["susuru", "/groups/susuru/aichi/", 12]
   - ["zousan", "/groups/zousan/aichi/", 12]
-  - ["west", "/groups/west/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
   - ["snowman", "/groups/snowman/aichi/", 7]
+  - ["west", "/groups/west/aichi/", 7]
   - ["nogizaka46", "/groups/nogizaka46/aichi/", 6]
 ---

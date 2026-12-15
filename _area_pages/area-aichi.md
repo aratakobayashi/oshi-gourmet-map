@@ -1,12 +1,12 @@
 ---
 layout: area_hub
-title: "愛知の聖地巡礼・ロケ地グルメ210軒【2026年12月】｜34組の推し・番組"
-description: "【2026年12月時点】愛知県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店210軒の聖地巡礼まとめ。多いのはスイッチ！・しやごちゃんねる・しのけん大食いなど。推し・駅・ジャンルで地図から探せます。"
+title: "愛知の聖地巡礼・ロケ地グルメ209軒【2026年12月】｜34組の推し・番組"
+description: "【2026年12月時点】愛知県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店209軒の聖地巡礼まとめ。多いのはスイッチ！・しやごちゃんねる・しのけん大食いなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "愛知県"
 area_name: "愛知"
 permalink: /area/aichi/
-shop_count: 210
+shop_count: 209
 stay_kw: "愛知"
 stay_hj: "%88%A4%92m"
 ids:
@@ -44,9 +44,9 @@ groups:
   - ["zousan", "/groups/zousan/aichi/", 12]
   - ["ske48", "/shops/?g=ske48&pref=%E6%84%9B%E7%9F%A5%E7%9C%8C", 11]
   - ["gyoza_tv", "/groups/gyoza-tv/aichi/", 8]
-  - ["west", "/groups/west/aichi/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/aichi/", 8]
   - ["sakaba_horoki", "/groups/sakaba-horoki/aichi/", 8]
+  - ["west", "/groups/west/aichi/", 7]
   - ["snowman", "/groups/snowman/aichi/", 7]
   - ["nogizaka46", "/groups/nogizaka46/aichi/", 6]
   - ["haiji", "/groups/haiji/aichi/", 4]

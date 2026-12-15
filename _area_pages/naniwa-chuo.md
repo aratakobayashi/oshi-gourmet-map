@@ -1,5 +1,5 @@
 ---
-title: "なにわ男子の中央区の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
+title: "なにわ男子の中央区（銀座）の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
 description: "【2026年12月時点】なにわ男子が中央区で訪れたお店7軒の聖地巡礼・ロケ地まとめ。銀座駅・茅場町駅の近くなど、食事3軒・スイーツ2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: ward
@@ -17,9 +17,9 @@ ids:
   - "naniwa-06702518-20211217"
   - "naniwa-9d3720a8-"
 siblings:
-  - ["新宿区", "/groups/naniwa/shinjuku/", 10]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
+  - ["新宿区", "/groups/naniwa/shinjuku/", 9]
   - ["千代田区", "/groups/naniwa/chiyoda/", 8]
   - ["台東区", "/groups/naniwa/taito/", 6]
   - ["目黒区", "/groups/naniwa/meguro/", 5]

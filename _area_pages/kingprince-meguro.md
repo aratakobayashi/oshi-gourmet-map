@@ -1,5 +1,5 @@
 ---
-title: "King & Princeの目黒区の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
+title: "King & Princeの目黒区（中目黒）の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
 description: "【2026年12月時点】King & Princeが目黒区で訪れたお店7軒の聖地巡礼・ロケ地まとめ。中目黒駅・恵比寿駅の近くなど、食事3軒・カフェ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: kingprince
 area_kind: ward
