@@ -802,13 +802,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/108713.jpg"
    },
    {
-    "n": "レステイ　所沢【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163415",
-    "m": 680,
-    "st": "西武球場前",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163415.jpg"
-   },
-   {
     "n": "山口戸建て／民泊",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189928",
     "m": 830,
@@ -835,6 +828,13 @@
     "m": 1820,
     "st": "西武球場前",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/196071.jpg"
+   },
+   {
+    "n": "住宅／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184929",
+    "m": 2090,
+    "st": "西武遊園地",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/184929.jpg"
    }
   ],
   "all": [
@@ -845,14 +845,6 @@
     "st": "西武球場前",
     "ac": "西武球場前駅から徒歩５分　圏央道・入間インターから車で約20分、関越道・所沢インターから車で約30分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/108713.jpg"
-   },
-   {
-    "n": "レステイ　所沢【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163415",
-    "m": 680,
-    "st": "西武球場前",
-    "ac": "西武山口線　西武球場前駅より徒歩にて約１０分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163415.jpg"
    },
    {
     "n": "山口戸建て／民泊",
@@ -887,14 +879,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/196071.jpg"
    },
    {
-    "n": "ホテルウォーターゲート所沢【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163272",
-    "m": 1860,
-    "st": "",
-    "ac": "所沢ＩＣ　４６３号を飯能方面へ狭山湖すぐそば",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163272.jpg"
-   },
-   {
     "n": "住宅／民泊",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184929",
     "m": 2090,
@@ -904,7 +888,7 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
+  "at": "2026-12-15",
   "hubs": [
    {
     "name": "池袋",
@@ -1009,7 +993,7 @@
     ]
    }
   ],
-  "n": 20
+  "n": 18
  },
  "hokkai-kitaeru": {
   "hotels": [
@@ -2113,13 +2097,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/194887.jpg"
    },
    {
-    "n": "ホテル　Ｓｈｉｐ’ｓ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163228",
-    "m": 820,
-    "st": "船橋競馬場",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163228.jpg"
-   },
-   {
     "n": "Ｔｕｒｔｌｅ　Ｂａｓｅ",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196661",
     "m": 850,
@@ -2146,6 +2123,13 @@
     "m": 1010,
     "st": "船橋競馬場",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/179161.jpg"
+   },
+   {
+    "n": "都心からのアクセス良好！飲食店・日用品店多数の便利な船橋駅前商店街を抜けた先にあります。　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D185353",
+    "m": 1050,
+    "st": "大神宮下",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/185353.jpg"
    }
   ],
   "all": [
@@ -2156,14 +2140,6 @@
     "st": "大神宮下",
     "ac": "大神宮下駅から徒歩で約７分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/194887.jpg"
-   },
-   {
-    "n": "ホテル　Ｓｈｉｐ’ｓ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163228",
-    "m": 820,
-    "st": "船橋競馬場",
-    "ac": "京成　船橋競馬場駅より徒歩にて約２分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163228.jpg"
    },
    {
     "n": "Ｔｕｒｔｌｅ　Ｂａｓｅ",
@@ -2236,14 +2212,6 @@
     "st": "船橋",
     "ac": "【電車】船橋駅南口 より徒歩12分、京成船橋駅 より8分　【お車】船橋I.C より約10分、花輪I.C より15分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/191468.jpg"
-   },
-   {
-    "n": "ＨＯＴＥＬ　ＬＥＩ（ホテル　レイ）【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163389",
-    "m": 1440,
-    "st": "船橋競馬場",
-    "ac": "京成本線　船橋競馬場駅から徒歩約６分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163389.jpg"
    },
    {
     "n": "クロス・ウェーブ船橋",
@@ -2388,10 +2356,26 @@
     "st": "船橋",
     "ac": "JR船橋駅北口より徒歩3分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/184600.jpg"
+   },
+   {
+    "n": "トーセイホテル＆セミナー幕張",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179005",
+    "m": 2850,
+    "st": "新習志野",
+    "ac": "ＪＲ　京葉線　新習志野駅より徒歩にて約２分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/179005.jpg"
+   },
+   {
+    "n": "（Ｆ０６３）リリー西船橋１０１号室　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195549",
+    "m": 2890,
+    "st": "海神",
+    "ac": "海神駅より徒歩で4分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/195549.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
+  "at": "2026-12-15",
   "n": 30
  },
  "makuhari-messe": {
@@ -2529,14 +2513,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/185662.jpg"
    },
    {
-    "n": "Ｗ－ＡＶＡＮＺＡ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163222",
-    "m": 2430,
-    "st": "幕張本郷",
-    "ac": "ＪＲ／京成千葉線　幕張本郷駅より徒歩にて約５分／京葉道路幕張インター",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163222.jpg"
-   },
-   {
     "n": "ファミーＩＮＮ幕張",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D3150",
     "m": 2460,
@@ -2570,8 +2546,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
-  "n": 16
+  "at": "2026-12-15",
+  "n": 15
  },
  "marine-messe-fukuoka": {
   "hotels": [
@@ -4045,25 +4021,11 @@
  "nissan-stadium": {
   "hotels": [
    {
-    "n": "ＨＯＴＥＬ　Ｆａｉｒｙ横浜【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163238",
-    "m": 550,
-    "st": "新横浜",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163238.jpg"
-   },
-   {
     "n": "Ｈｏｔｅｌ　ＺＡＬＡ",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187259",
     "m": 560,
     "st": "新横浜",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/187259.jpg"
-   },
-   {
-    "n": "ホテルＲＵＡＮ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163210",
-    "m": 640,
-    "st": "新横浜",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163210.jpg"
    },
    {
     "n": "ＴＨＥ　ＤＡＹ　ＨＯＴＥＬ　ＳｈｉｎＹｏｋｏｈａｍａ",
@@ -4085,17 +4047,23 @@
     "m": 720,
     "st": "新横浜",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/180432.jpg"
+   },
+   {
+    "n": "新横浜ＳＫホテル",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D151063",
+    "m": 730,
+    "st": "新横浜",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/151063.jpg"
+   },
+   {
+    "n": "ベストウェスタンホテルフィーノ新横浜",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178162",
+    "m": 730,
+    "st": "新横浜",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/178162.jpg"
    }
   ],
   "all": [
-   {
-    "n": "ＨＯＴＥＬ　Ｆａｉｒｙ横浜【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163238",
-    "m": 550,
-    "st": "新横浜",
-    "ac": "新横浜駅より徒歩約７分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163238.jpg"
-   },
    {
     "n": "Ｈｏｔｅｌ　ＺＡＬＡ",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187259",
@@ -4103,14 +4071,6 @@
     "st": "新横浜",
     "ac": "新横浜駅から徒歩約10分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/187259.jpg"
-   },
-   {
-    "n": "ホテルＲＵＡＮ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163210",
-    "m": 640,
-    "st": "新横浜",
-    "ac": "ＪＲ　新横浜駅／市営地下鉄　新横浜駅より徒歩にて約１０分、港北ＩＣよりお車にて約１０分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163210.jpg"
    },
    {
     "n": "ＴＨＥ　ＤＡＹ　ＨＯＴＥＬ　ＳｈｉｎＹｏｋｏｈａｍａ",
@@ -4258,8 +4218,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
-  "n": 21
+  "at": "2026-12-15",
+  "n": 19
  },
  "osaka-jo-hall": {
   "hotels": [
@@ -4858,13 +4818,6 @@
     "m": 2500,
     "st": "利府",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/192162.jpg"
-   },
-   {
-    "n": "ＨＯＴＥＬ　ＭＵＳＥＥ　利府店【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163213",
-    "m": 2560,
-    "st": "新利府",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163213.jpg"
    }
   ],
   "all": [
@@ -4883,18 +4836,10 @@
     "st": "利府",
     "ac": "JR東北本線 利府駅から徒歩で約13分、三陸自動車道 利府塩釜ICから車で約5分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/192162.jpg"
-   },
-   {
-    "n": "ＨＯＴＥＬ　ＭＵＳＥＥ　利府店【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163213",
-    "m": 2560,
-    "st": "新利府",
-    "ac": "東北本線　新利府駅よりお車で約５分、仙台北部道路利府ＩＣよりお車で約１０分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163213.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
+  "at": "2026-12-15",
   "hubs": [
    {
     "name": "仙台",
@@ -4985,7 +4930,7 @@
       "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14358",
       "m": 330,
       "st": "仙台",
-      "ac": "ＪＲ仙台駅西口より徒歩３分。仙台PARCO2、E Beans裏手。",
+      "ac": "ＪＲ仙台駅西口より徒歩３分。仙台PARCO2、EBeanS裏手。",
       "img": "https://img.travel.rakuten.co.jp/HIMG/90/14358.jpg"
      },
      {
@@ -4999,7 +4944,7 @@
     ]
    }
   ],
-  "n": 15
+  "n": 14
  },
  "saitama-super-arena": {
   "hotels": [
@@ -5102,14 +5047,6 @@
     "st": "大宮（埼玉）",
     "ac": "大宮駅より徒歩にて約３分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/172271.jpg"
-   },
-   {
-    "n": "Ｈｏｔｅｌ　Ｌｅｔ’ｓ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163417",
-    "m": 1090,
-    "st": "大宮（埼玉）",
-    "ac": "ＪＲ　大宮駅より徒歩にて約３分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163417.jpg"
    },
    {
     "n": "ＨＯＴＥＬ　ＭＯＮＤ大宮",
@@ -5289,8 +5226,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
-  "n": 30
+  "at": "2026-12-15",
+  "n": 29
  },
  "sapporo-dome": {
   "hotels": [
@@ -6986,14 +6923,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/188224.jpg"
    },
    {
-    "n": "ホテルＲＵＡＮ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163210",
-    "m": 1080,
-    "st": "新横浜",
-    "ac": "ＪＲ　新横浜駅／市営地下鉄　新横浜駅より徒歩にて約１０分、港北ＩＣよりお車にて約１０分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163210.jpg"
-   },
-   {
     "n": "ＴＲＡＶＥＬＥＲＺ　ＹＯＫＯＨＡＭＡ",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191629",
     "m": 1090,
@@ -7008,14 +6937,6 @@
     "st": "新横浜",
     "ac": "新横浜駅から徒歩約10分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/187259.jpg"
-   },
-   {
-    "n": "ＨＯＴＥＬ　Ｆａｉｒｙ横浜【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163238",
-    "m": 1240,
-    "st": "新横浜",
-    "ac": "新横浜駅より徒歩約７分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163238.jpg"
    },
    {
     "n": "Ｊ’ｓ　Ｈｏｕｓｅ／民泊",
@@ -7035,8 +6956,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
-  "n": 22
+  "at": "2026-12-15",
+  "n": 20
  },
  "yoyogi-national-gymnasium": {
   "hotels": [
@@ -7253,14 +7174,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/195104.jpg"
    },
    {
-    "n": "ヴィラジュリア道玄坂【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163209",
-    "m": 870,
-    "st": "渋谷",
-    "ac": "ＪＲ山手線　渋谷駅より徒歩約１０分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163209.jpg"
-   },
-   {
     "n": "ｉｌｌｉ　Ｈｏｔｅｌｓ　Ｌｕｍｅ　Ｓｈｉｂｕｙａ",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D199093",
     "m": 890,
@@ -7323,10 +7236,18 @@
     "st": "渋谷",
     "ac": "渋谷駅徒歩5分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/202368.jpg"
+   },
+   {
+    "n": "渋谷エクセルホテル東急",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4778",
+    "m": 930,
+    "st": "渋谷",
+    "ac": "JR渋谷駅直結、成田・羽田からのリムジンバス直行",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/4778.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
+  "at": "2026-12-15",
   "n": 30
  },
  "glion-arena-kobe": {
@@ -8115,13 +8036,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/192162.jpg"
    },
    {
-    "n": "ＨＯＴＥＬ　ＭＵＳＥＥ　利府店【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163213",
-    "m": 2760,
-    "st": "新利府",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163213.jpg"
-   },
-   {
     "n": "ＳＯＵ．－ＳＡＵＮＡ＆ＨＯＴＥＬ－",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D199241",
     "m": 2980,
@@ -8147,14 +8061,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/192162.jpg"
    },
    {
-    "n": "ＨＯＴＥＬ　ＭＵＳＥＥ　利府店【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163213",
-    "m": 2760,
-    "st": "新利府",
-    "ac": "東北本線　新利府駅よりお車で約５分、仙台北部道路利府ＩＣよりお車で約１０分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163213.jpg"
-   },
-   {
     "n": "ＳＯＵ．－ＳＡＵＮＡ＆ＨＯＴＥＬ－",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D199241",
     "m": 2980,
@@ -8164,7 +8070,7 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-04",
+  "at": "2026-12-15",
   "hubs": [
    {
     "name": "仙台",
@@ -8255,7 +8161,7 @@
       "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14358",
       "m": 330,
       "st": "仙台",
-      "ac": "ＪＲ仙台駅西口より徒歩３分。仙台PARCO2、E Beans裏手。",
+      "ac": "ＪＲ仙台駅西口より徒歩３分。仙台PARCO2、EBeanS裏手。",
       "img": "https://img.travel.rakuten.co.jp/HIMG/90/14358.jpg"
      },
      {
@@ -8269,7 +8175,7 @@
     ]
    }
   ],
-  "n": 16
+  "n": 15
  },
  "anabuki-arena-kagawa": {
   "hotels": [
@@ -11615,14 +11521,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/187965.jpg"
    },
    {
-    "n": "ホテルラピア【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163342",
-    "m": 260,
-    "st": "西武新宿",
-    "ac": "ＪＲ　新宿駅より徒歩約１０分／西武新宿駅より徒歩約５分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163342.jpg"
-   },
-   {
     "n": "岡田ビル４Ｆ／民泊",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189927",
     "m": 270,
@@ -11733,10 +11631,18 @@
     "st": "新宿",
     "ac": "新宿駅より徒歩にて約７分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/166952.jpg"
+   },
+   {
+    "n": "ＣＯＣＯ新宿　＾",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171686",
+    "m": 340,
+    "st": "大久保（東京）",
+    "ac": "大久保駅から徒歩で約５分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/171686.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-12-07",
+  "at": "2026-12-15",
   "n": 30
  },
  "zepp-namba": {
@@ -12747,14 +12653,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/185662.jpg"
    },
    {
-    "n": "Ｗ－ＡＶＡＮＺＡ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163222",
-    "m": 2700,
-    "st": "幕張本郷",
-    "ac": "ＪＲ／京成千葉線　幕張本郷駅より徒歩にて約５分／京葉道路幕張インター",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163222.jpg"
-   },
-   {
     "n": "ファミーＩＮＮ幕張",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D3150",
     "m": 2730,
@@ -12772,8 +12670,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-07",
-  "n": 14
+  "at": "2026-12-15",
+  "n": 13
  },
  "yanmar-nagai": {
   "hotels": [
@@ -14005,14 +13903,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/197741.jpg"
    },
    {
-    "n": "Ｈｏｔｅｌ　Ｌｅｔ’ｓ【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163417",
-    "m": 510,
-    "st": "大宮（埼玉）",
-    "ac": "ＪＲ　大宮駅より徒歩にて約３分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163417.jpg"
-   },
-   {
     "n": "イージーステイ大宮",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D173106",
     "m": 520,
@@ -14163,10 +14053,18 @@
     "st": "与野本町",
     "ac": "与野本町駅から徒歩で約２分",
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/190702.jpg"
+   },
+   {
+    "n": "与野本町駅前★ＭＥＭＥ　Ｉｎｎ　／民泊",
+    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D170031",
+    "m": 2830,
+    "st": "与野本町",
+    "ac": "与野本町駅から徒歩で約１分",
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/170031.jpg"
    }
   ],
   "r": 3.0,
-  "at": "2026-12-07",
+  "at": "2026-12-15",
   "n": 30
  },
  "fukuoka-sunpalace": {
@@ -14748,8 +14646,113 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-07",
-  "n": 30
+  "at": "2026-12-15",
+  "hubs": [
+   {
+    "name": "新宿",
+    "access": "都営大江戸線で国立競技場駅まで2駅（代々木駅の次）、またはJR中央・総武線（各駅停車）で千駄ケ谷駅まで2駅（代々木駅の次）。国立競技場駅のA2出口から徒歩1分（Aゲート）、千駄ケ谷駅から徒歩5分（A・Bゲート）",
+    "hotels": [
+     {
+      "n": "ＢＥＬＬＵＳＴＡＲ　ＴＯＫＹＯ，　Ａ　Ｐａｎ　Ｐａｃｉｆｉｃ　Ｈｏｔｅｌ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184500",
+      "m": 700,
+      "st": "新宿",
+      "ac": "JR新宿駅から徒歩7分,羽田空港、成田空港からリムジンバス運行(約85分、約125分）",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/184500.jpg"
+     },
+     {
+      "n": "ＨＯＴＥＬ　ＧＲＯＯＶＥ　ＳＨＩＮＪＵＫＵ，　Ａ　ＰＡＲＫＲＯＹＡＬ　Ｈｏｔｅｌ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184501",
+      "m": 700,
+      "st": "新宿",
+      "ac": "JR新宿駅から徒歩7分,羽田空港、成田空港からリムジンバス運行(約85分、約125分）",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/184501.jpg"
+     },
+     {
+      "n": "アパホテル〈新宿　歌舞伎町タワー〉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D149094",
+      "m": 710,
+      "st": "新宿",
+      "ac": "JR「新宿駅」東口から徒歩6分／東京メトロ「新宿駅」B13出口から徒歩5分／西武新宿線「新宿駅」から徒歩2分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/149094.jpg"
+     },
+     {
+      "n": "アパホテル〈新宿　歌舞伎町中央〉",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172880",
+      "m": 720,
+      "st": "西武新宿",
+      "ac": "JR「新宿駅」東口徒歩7分／東京メトロ丸ノ内線「新宿駅」B13出口徒歩6分／西武新宿線「西武新宿駅」正面口徒歩3分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/172880.jpg"
+     },
+     {
+      "n": "エコロ新宿第二ビル／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195117",
+      "m": 750,
+      "st": "西武新宿",
+      "ac": "西武新宿駅から徒歩で7分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/195117.jpg"
+     },
+     {
+      "n": "ビジネスホテル新宿タウンホテル",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109008",
+      "m": 750,
+      "st": "新宿",
+      "ac": "新宿駅（西口）から徒歩で15分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/109008.jpg"
+     },
+     {
+      "n": "ｙｋｓｉ　ＳＡＵＮＡ　＆　ＳＴＡＹ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183538",
+      "m": 760,
+      "st": "新宿",
+      "ac": "新宿西口駅「D5番口」(都営大江戸線)　徒歩約５分 　　　　新宿駅「西口」徒歩約６分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/183538.jpg"
+     },
+     {
+      "n": "ホテル　シェーナ",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D16373",
+      "m": 790,
+      "st": "新宿",
+      "ac": "JR新宿駅東口より徒歩8分／西武新宿駅より徒歩5分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/16373.jpg"
+     },
+     {
+      "n": "プリネッツ新宿ビル３Ｆ／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D190810",
+      "m": 790,
+      "st": "西武新宿",
+      "ac": "西武新宿駅から徒歩で約８分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/190810.jpg"
+     },
+     {
+      "n": "プリネッツ新宿ビル４Ｆ／民泊",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D186874",
+      "m": 810,
+      "st": "西武新宿",
+      "ac": "西武新宿駅から徒歩で約７分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/186874.jpg"
+     },
+     {
+      "n": "高濃度炭酸泉　演舞の湯　スーパーホテル新宿歌舞伎町",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147193",
+      "m": 830,
+      "st": "新宿",
+      "ac": "ＪＲ新宿駅東口より徒歩約８分、西武新宿駅より徒歩２分、新大久保駅より徒歩８分、新宿・渋谷・池袋へ乗換なし20分以内！",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/147193.jpg"
+     },
+     {
+      "n": "プレミアホテル－ＣＡＢＩＮ－新宿",
+      "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D858",
+      "m": 860,
+      "st": "新宿",
+      "ac": "新宿駅・新大久保駅徒歩８分　東新宿駅徒歩６分　西武新宿駅北口徒歩２分　東急歌舞伎町タワーより徒歩２分",
+      "img": "https://img.travel.rakuten.co.jp/HIMG/90/858.jpg"
+     }
+    ],
+    "src": "駅の並びは各路線の駅の順、駅からの徒歩は国立競技場の公式サイトの案内より"
+   }
+  ],
+  "n": 42
  },
  "grandcube-osaka": {
   "hotels": [
@@ -17142,14 +17145,6 @@
     "img": "https://img.travel.rakuten.co.jp/HIMG/90/196889.jpg"
    },
    {
-    "n": "隣のホテル【大人専用１８禁・ハピホテ提携】",
-    "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163309",
-    "m": 1980,
-    "st": "盛岡",
-    "ac": "盛岡駅より徒歩約３分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/163309.jpg"
-   },
-   {
     "n": "ワシントンＲ＆Ｂホテル盛岡駅前",
     "u": "https://hb.afl.rakuten.co.jp/hgc/55ce4838.51cda7a6.55ce4839.35153394/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18167",
     "m": 1980,
@@ -17303,8 +17298,8 @@
    }
   ],
   "r": 3.0,
-  "at": "2026-12-07",
-  "n": 30
+  "at": "2026-12-15",
+  "n": 29
  },
  "matsuyama-shimin-kaikan": {
   "hotels": [
