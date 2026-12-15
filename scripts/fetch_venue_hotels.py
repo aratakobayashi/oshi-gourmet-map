@@ -112,6 +112,14 @@ def nearby_infos(lat, lng, app_id, access_key, aff):
     return infos
 
 
+# ライブに行くファン向けのページなので、大人専用（18禁）の宿は載せない（宿名に楽天の表示がある）
+ADULT = re.compile(r'大人専用|18禁|１８禁')
+
+
+def adult(h):
+    return bool(ADULT.search(h.get('hotelName') or ''))
+
+
 HUBS = {k: v for k, v in json.load(open(os.path.join(ROOT, 'scripts/hotel_hubs.json'), encoding='utf-8')).items() if not k.startswith('_')}
 HUB_RADIUS_KM = 1.0
 HUB_MAX = 12
@@ -135,7 +143,7 @@ def hub_rows(hb, app_id, access_key, aff, skip):
         except (KeyError, TypeError, ValueError):
             continue
         url = h.get('hotelInformationUrl') or ''
-        if not url or d > HUB_RADIUS_KM or url in skip or any(x['u'] == url for x in rows):
+        if not url or adult(h) or d > HUB_RADIUS_KM or url in skip or any(x['u'] == url for x in rows):
             continue
         rows.append({'n': (h.get('hotelName') or '').strip(), 'u': url, 'm': int(round(d * 1000, -1)),
                      'st': (h.get('nearestStation') or '').strip(), 'ac': (h.get('access') or '').strip(),
@@ -168,7 +176,7 @@ def main():
             except (KeyError, TypeError, ValueError):
                 continue
             url = h.get('hotelInformationUrl') or ''
-            if not url or d > RADIUS_KM:
+            if not url or d > RADIUS_KM or adult(h):
                 continue
             if any(x['u'] == url for x in rows):
                 continue
@@ -184,7 +192,7 @@ def main():
             hrows = hub_rows(hb, app_id, access_key, aff, {r['u'] for r in rows})
             print('  ', hb['name'], len(hrows), '軒')
             if hrows:
-                hubs.append({'name': hb['name'], 'access': hb['access'], 'hotels': hrows})
+                hubs.append({'name': hb['name'], 'access': hb['access'], 'hotels': hrows, **({'src': hb['src']} if hb.get('src') else {})})
         if rows or hubs:
             # hotels: 記事に出す近い順の6軒（venue-hotels.html）／all: ホテルのページの30軒（access＝宿が出しているアクセスの文。改変しない）
             out[k] = {'hotels': [{x: y for x, y in r.items() if x != 'ac'} for r in rows[:MAX_HOTELS]], 'all': rows[:MAX_ALL],
