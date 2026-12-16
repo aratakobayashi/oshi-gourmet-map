@@ -10,6 +10,7 @@ JS でデータを読み込む前に、最初の一覧や「近くの聖地グ�
   _data/group_ix.json    グループID → {l: 表示名, c: 色, n: 件数}（Liquid から引く用）
   _data/group_detail.json グループID → {ids: 新着24件, genres/prefs/stations: [[名前, 件数]], by_genre: {ジャンル: [ID]}}
   _data/nearby.json      店舗ID → 近い順の店舗ID（3km以内・最大6件）と距離m
+  _data/same_group.json  店舗ID → [同じ主グループのほかの店ID, 同じメンバー] の配列（最大6件。店のページの「○○がほかに行ったお店」）
   _data/venue_nearby.json 会場キー → {n: r km以内の件数, r: 3（少ない会場は10）, ids: 近い順8件}
   data/explore.json      /shops/ の絞り込み用（配列: id,name,slug,genre,groups,pref,city,station,walk,lat,lng,
                          youtube_id,thumb,reservable,members,source,visited_date,closed）
@@ -405,6 +406,31 @@ def main():
         cand.sort()
         nearby[sid] = [{'id': oid, 'm': int(round(d * 1000, -1))} for d, oid in cand[:6]]
 
+    # --- 同じ推しのほかのお店（店のページの「○○がほかに行ったお店」。最大6件） ---
+    # 主グループの閉店していない店から。同じメンバーが多い店 → 写真（動画・店の写真）のある店 → 同じ市区町村 → 近い店 → 新しい回 の順
+    def real_img(s):
+        return 1 if s.get('youtube_id') or s.get('hotpepper_photo') else 0
+    same_group = {}
+    for s in shops:
+        g = s.get('group')
+        if not g or s.get('closed'):
+            continue
+        mem = set(s.get('members') or [])
+        p = (s.get('lat'), s.get('lng')) if s.get('lat') and s.get('lng') else None
+        cand = []
+        for o in by_group.get(g, []):
+            if o['id'] == s['id'] or o.get('closed') or o.get('group') != g:
+                continue
+            q = (o.get('lat'), o.get('lng')) if o.get('lat') and o.get('lng') else None
+            d = km(p, q) if p and q else 9999
+            cand.append((-len(mem & set(o.get('members') or [])), -real_img(o),
+                         0 if o.get('city') and o.get('city') == s.get('city') else 1,
+                         round(d, 1), [-ord(ch) for ch in (o.get('visited_date') or '')], o['id']))
+        cand.sort()
+        if cand:
+            # [店ID, この店と同じメンバー（最大2人。カードの上段に出す）]
+            same_group[s['id']] = [[c[-1], [m for m in (by_id[c[-1]].get('members') or []) if m in mem][:2]] for c in cand[:6]]
+
     # --- 会場ガイド: 会場から3km以内の店（近い順・最大8件）と件数 ---
     venues = json.load(open(os.path.join(DATA, 'venues.json'), encoding='utf-8'))
     venue_nearby = {}
@@ -489,6 +515,7 @@ def main():
                                   'ph': 1 if os.path.exists(os.path.join(ROOT, 'assets', 'images', 'groups', g['id'] + '_120.webp')) else 0}
                             for g in meta})
     dump('nearby.json', nearby)
+    dump('same_group.json', same_group)
     dump('group_detail.json', detail)
     dump('venue_nearby.json', venue_nearby)
     dump('article_rel.json', article_rel)
