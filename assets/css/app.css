@@ -166,16 +166,10 @@ button.chip { cursor: pointer; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; }
 .thumb--noimg { --g: var(--ink-3); background: color-mix(in srgb, var(--g) 16%, #fff); display: grid; place-items: center; border-top: 5px solid var(--g); }
 .thumb--noimg .stamp { --c: var(--g); }
-/* 看板風（写真のない店・番組ポスターを何軒もで使っている店）: 暖簾に店名＋ジャンル印。文字の大きさはサムネイルの幅に合わせる */
-.thumb--sign { --g: var(--ink-3); container-type: size; background: #efe6d8 radial-gradient(circle at 20% 15%, rgba(255,255,255,.55), transparent 60%); }
-.thumb--sign .noren { position: absolute; left: 11%; right: 11%; top: 15%; bottom: 20%; display: flex; align-items: center; justify-content: center; padding: 0 6% 9%; border-radius: 0 0 3px 3px; background: color-mix(in srgb, var(--g) 80%, #20160f); box-shadow: 0 3px 0 rgba(32,22,15,.12); }
-.thumb--sign .noren::before { content: ""; position: absolute; left: -7%; right: -7%; top: -6cqh; height: max(3px, 5cqh); border-radius: 3px; background: #6b5440; }
-.thumb--sign .noren::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(90deg, transparent calc(33.3% - .8px), #efe6d8 calc(33.3% - .8px) calc(33.3% + .8px), transparent calc(33.3% + .8px) calc(66.6% - .8px), #efe6d8 calc(66.6% - .8px) calc(66.6% + .8px), transparent calc(66.6% + .8px)); }
-.thumb--sign .noren b { position: relative; z-index: 1; color: #fff; font-family: var(--serif); font-weight: 800; line-height: 1.18; letter-spacing: .02em; text-align: center; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 9cqw; }
-.thumb--sign .noren--1 b { font-size: 17cqw; letter-spacing: .12em; }
-.thumb--sign .noren--2 b { font-size: 11.5cqw; letter-spacing: .03em; }
-.thumb--sign .noren--3 b { font-size: 10cqw; }
-.thumb--sign .stamp { position: absolute; right: 5%; bottom: 5%; width: 24cqw; height: 24cqw; max-width: 64px; max-height: 64px; font-size: min(12cqw, 30px); border-width: max(1.5px, .8cqw); --c: color-mix(in srgb, var(--g) 70%, #20160f); background: #efe6d8; }
+/* 写真のない店: ジャンルの料理のイラストを、グループ色の壁と卓の上に置く */
+.thumb--art { --g: var(--ink-3); background: linear-gradient(to bottom, color-mix(in srgb, var(--g) 20%, #fbf7f0) 0 70%, color-mix(in srgb, var(--g) 34%, #efe4d2) 70% 100%); display: grid; place-items: end center; }
+.thumb--art::after { content: "イラスト"; position: absolute; left: 6px; top: 5px; font-size: 10px; line-height: 1; color: color-mix(in srgb, var(--g) 55%, #20160f); opacity: .75; }
+.thumb.thumb--art img { width: 78%; height: auto; max-height: 92%; object-fit: contain; margin-bottom: 4%; }
 .thumb .play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 44px; height: 44px; border-radius: 50%; background: rgba(36,31,26,.85); display: grid; place-items: center; }
 .thumb .play::after { content: ""; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; margin-left: 3px; }
 

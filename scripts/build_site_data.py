@@ -24,9 +24,12 @@ import math
 import os
 import re
 import urllib.parse
+import zlib
 from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# ジャンル → 写真のない店に使うイラストの枚数（_data/genres.json の art。assets/img/genre/<ジャンル>.svg, -2.svg, -3.svg）
+GENRE_ART = {k: v.get('art', 1) for k, v in json.load(open(os.path.join(ROOT, '_data', 'genres.json'), encoding='utf-8')).items()}
 DATA = os.path.join(ROOT, '_data')
 
 # グループ名の読み（絞り込みシートの五十音タブ・検索用）
@@ -312,6 +315,12 @@ def main():
             cards[s['id']]['tb'] = s['tabelog_url']
         if not s.get('youtube_id') and not s.get('hotpepper_photo') and shared_img[s.get('thumbnail_url')] >= 4:
             cards[s['id']]['sp'] = 1
+        # 写真のない店のイラスト（assets/img/genre/<a>.svg）。ジャンルに絵が何枚かあれば店IDで1枚に決める（一覧で同じ絵が続かないように）
+        c = cards[s['id']]
+        if not c['v'] and (not c['t'] or c.get('sp')):
+            ga = c['g'] if c['g'] in GENRE_ART else 'others'
+            k = zlib.crc32(s['id'].encode()) % GENRE_ART[ga]
+            c['a'] = ga + ('-%d' % (k + 1) if k else '')
         hk = hotel_keyword(s, st)
         if hk:
             # じゃらんの検索は Shift_JIS のため、ここでエンコードしておく
@@ -500,7 +509,7 @@ def main():
             cd['p'], sh.get('city') or '', cd['st'], cd['w'],
             round(sh['lat'], 4) if sh.get('lat') else 0, round(sh['lng'], 4) if sh.get('lng') else 0,
             cd['v'], t, cd['r'], [m for m in (sh.get('members') or []) if m and len(m) < 15],
-            cd['src'][:28], sh.get('visited_date') or '', 1 if sh.get('closed') else 0, cd.get('sp', 0),
+            cd['src'][:28], sh.get('visited_date') or '', 1 if sh.get('closed') else 0, cd.get('sp', 0), cd.get('a', ''),
         ])
     with open(os.path.join(ROOT, 'data', 'explore.json'), 'w', encoding='utf-8') as f:
         json.dump(explore, f, ensure_ascii=False, separators=(',', ':'))
