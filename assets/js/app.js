@@ -78,6 +78,29 @@
   }
   window.shopUI = { I: I, esc: esc, thumb: thumb, meta: meta, row: row, favs: favs, sort: sortRows, load: loadData };
 
+  // ---------- 使われ方を GA4 に記録（2026-12-16〜。一覧の操作と、どこから店のページを開いたか）。名前は scripts/analytics/report.mjs の UI_EVENTS ----------
+  var pageType = (function (p) {
+    if (p === '/') return 'top';
+    if (p === '/shops/') return 'explore';
+    if (/^\/shops\/[^/]+\/$/.test(p)) return 'shop';
+    return p.split('/')[1] || 'other';
+  })(location.pathname);
+  window.track = function (name, params) {
+    if (typeof window.gtag !== 'function') return;
+    params = params || {};
+    params.page_type = pageType;
+    window.gtag('event', name, params);
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a || a.hostname !== location.hostname || !/^\/shops\/[^/]+\/$/.test(a.pathname) || a.pathname === location.pathname) return;
+    // どの部品から開いたか（行・カード・小さいカード・まとめ記事の行・はじめての3軒・近くの店・地図・そのほか）
+    var place = a.closest('.wr') ? 'matome_row' : a.closest('.pick') ? 'pick' : a.closest('.leaflet-container, .map') ? 'map'
+      : a.closest('.nearby, [data-nearby]') ? 'nearby' : a.closest('.row') ? 'row' : a.closest('.card') ? 'card'
+      : a.closest('.mini') ? 'mini' : 'other';
+    window.track('shop_open', { place: place });
+  });
+
   // ---------- 外部の予約・宿・広告リンクのクリックを GA4 に記録（どのページのどのボタンが押されたか） ----------
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[data-aff], a[rel~="sponsored"]');

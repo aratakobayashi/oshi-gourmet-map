@@ -122,6 +122,61 @@ try {
   // ホテルのページ（/guide/<会場>/hotels/）に、どこから来たか
   const hotelLanding = await run({ dateRanges: [cur], dimensions: [{ name: 'landingPage' }, { name: 'sessionSourceMedium' }], metrics: [{ name: 'sessions' }], dimensionFilter: { filter: { fieldName: 'landingPage', stringFilter: { matchType: 'CONTAINS', value: '/hotels/' } } }, orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 200 })
   save('ga4-hotels-landing.json', hotelLanding)
+  // ── 使われ方（2026-12-16〜。UI/UX の改善の前後を比べるため） ──
+  // ページの種類（URL から）。店のページは /shops/<店>/、/shops/ は探す
+  const kindOf = p => {
+    p = (p || '/').replace(/\?.*$/, '')
+    if (!p.endsWith('/')) p += '/'
+    if (p === '/') return 'top'
+    if (p === '/shops/') return 'explore'
+    if (/^\/shops\/[^/]+\/$/.test(p)) return 'shop'
+    if (/^\/groups\/[^/]+\/[^/]+\/$/.test(p) || p.startsWith('/area/')) return 'area'
+    if (p.startsWith('/groups/')) return 'group'
+    if (p.startsWith('/list/')) return 'list'
+    if (p.endsWith('/hotels/')) return 'hotels'
+    if (p.startsWith('/guide/')) return 'guide'
+    if (p.startsWith('/articles/')) return 'article'
+    return 'other'
+  }
+  // 入口のページごとの直帰率・エンゲージメント率・平均のセッション時間・1回に見たページ数
+  const landingQ = await run({ dateRanges: [cur], dimensions: [{ name: 'landingPage' }], metrics: [{ name: 'sessions' }, { name: 'engagementRate' }, { name: 'bounceRate' }, { name: 'averageSessionDuration' }, { name: 'screenPageViewsPerSession' }], orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 2000 })
+  save('ga4-landing-quality.json', landingQ)
+  // 最後まで読まれたか（GA4 の拡張計測の scroll＝ページの90%まで）。ページの表示回数と比べる
+  const scrolls = await run({ dateRanges: [cur], dimensions: [{ name: 'pagePath' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { value: 'scroll' } } }, orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }], limit: 2000 })
+  save('ga4-scroll-pages.json', scrolls)
+  const allPages = await run({ dateRanges: [cur], dimensions: [{ name: 'pagePath' }], metrics: [{ name: 'screenPageViews' }, { name: 'activeUsers' }, { name: 'userEngagementDuration' }], orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }], limit: 20000 })
+  // 一覧の操作と、どこから店のページを開いたか（assets/js/app.js の track。2026-12-16〜）
+  const UI_EVENTS = ['list_more', 'list_sort', 'list_member', 'list_filter', 'list_search', 'shop_open']
+  const uiEvents = await run({ dateRanges: [cur], dimensions: [{ name: 'eventName' }, { name: 'pagePath' }], metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }], dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: UI_EVENTS } } }, orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }], limit: 2000 })
+  save('ga4-ui-events.json', uiEvents)
+  try {
+    const r = await run({ dateRanges: [cur], dimensions: [{ name: 'eventName' }, { name: 'customEvent:place' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: UI_EVENTS } } }, orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }], limit: 200 })
+    save('ga4-ui-place.json', r)
+  } catch (e) {
+    problems.push('GA4 のカスタム定義「place」が未登録のため、一覧の操作・店を開いた場所の内訳は取れませんでした（イベントの数はページ別に取れています）')
+  }
+  // 種類ごとにまとめる
+  const types = {}
+  const T = k => (types[k] ??= { landingSessions: 0, engaged: 0, bounced: 0, durSum: 0, pvSum: 0, views: 0, users: 0, engagementSec: 0, scrolls: 0, uiEvents: {} })
+  for (const r of landingQ) {
+    const t = T(kindOf(r.landingPage))
+    t.landingSessions += r.sessions; t.engaged += r.engagementRate * r.sessions; t.bounced += r.bounceRate * r.sessions
+    t.durSum += r.averageSessionDuration * r.sessions; t.pvSum += r.screenPageViewsPerSession * r.sessions
+  }
+  for (const r of allPages) { const t = T(kindOf(r.pagePath)); t.views += r.screenPageViews; t.users += r.activeUsers; t.engagementSec += r.userEngagementDuration }
+  for (const r of scrolls) T(kindOf(r.pagePath)).scrolls += r.eventCount
+  for (const r of uiEvents) { const u = T(kindOf(r.pagePath)).uiEvents; u[r.eventName] = (u[r.eventName] ?? 0) + r.eventCount }
+  const typeRows = Object.entries(types).map(([k, t]) => ({
+    type: k, landingSessions: t.landingSessions,
+    engagementRate: t.landingSessions ? +(t.engaged / t.landingSessions).toFixed(3) : null,
+    bounceRate: t.landingSessions ? +(t.bounced / t.landingSessions).toFixed(3) : null,
+    avgSessionSec: t.landingSessions ? Math.round(t.durSum / t.landingSessions) : null,
+    pagesPerSession: t.landingSessions ? +(t.pvSum / t.landingSessions).toFixed(2) : null,
+    views: t.views, engagementSecPerUser: t.users ? Math.round(t.engagementSec / t.users) : null,
+    scrollRate: t.views ? +(t.scrolls / t.views).toFixed(3) : null, uiEvents: t.uiEvents,
+  })).sort((a, b) => b.views - a.views)
+  save('ga4-page-types.json', typeRows)
+
   const sources = await run({ dateRanges: [cur], dimensions: [{ name: 'sessionSourceMedium' }], metrics: [{ name: 'sessions' }, { name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 50 })
   save('ga4-sources.json', sources)
   // どの箱で押されたか（link_place）・どのサービスか（aff_service）。GA4 のカスタム定義に登録されていれば取れる
@@ -145,6 +200,13 @@ try {
   }
   summary.push('', '### よく見られたページ（上位15）', '')
   pages.slice(0, 15).forEach(r => summary.push(`- ${r.pagePath}：${r.screenPageViews.toLocaleString()}`))
+  summary.push('', '### ページの種類ごとの使われ方', '', '| 種類 | 入口のセッション | エンゲージメント率 | 直帰率 | 平均セッション | 1回のページ数 | 1人あたりの滞在 | 最後まで（90%） |', '|---|---|---|---|---|---|---|---|')
+  const P = x => (x == null ? '—' : `${Math.round(x * 100)}%`)
+  typeRows.forEach(r => summary.push(`| ${r.type} | ${r.landingSessions.toLocaleString()} | ${P(r.engagementRate)} | ${P(r.bounceRate)} | ${r.avgSessionSec ?? '—'}秒 | ${r.pagesPerSession ?? '—'} | ${r.engagementSecPerUser ?? '—'}秒 | ${P(r.scrollRate)} |`))
+  const uiTotal = {}
+  uiEvents.forEach(r => { uiTotal[r.eventName] = (uiTotal[r.eventName] ?? 0) + r.eventCount })
+  summary.push('', '### 一覧の操作・店を開いた回数', '')
+  Object.keys(uiTotal).length ? Object.entries(uiTotal).forEach(([k, v]) => summary.push(`- ${k}：${v.toLocaleString()}`)) : summary.push('- まだ記録がありません（2026-12-16 から記録）')
   summary.push('', '### 流入元（セッション）', '')
   channels.filter(r => (r.dateRange ?? 'date_range_0') === 'date_range_0').forEach(r => summary.push(`- ${r.sessionDefaultChannelGroup}：${r.sessions.toLocaleString()}`))
   summary.push('', '### 宿・予約のリンクのクリック（リンク先のドメイン別・直近28日）', '')
