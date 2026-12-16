@@ -116,23 +116,31 @@ layout: default
 
       <div style="--g:{{ gcolor }}">{% include page-facts.html key=key label=page.group_label %}</div>
 
-      {%- assign lists = site.list_pages | where: "group", key | sort: "shop_count" | reverse %}
-      {%- assign gposts = site.posts | where: "group", key %}
-      {%- if lists.size > 0 or gposts.size > 0 %}
+      {%- comment -%} 特集・まとめ: まとめ記事 → メンバー別 → ツアーまとめ → ほか → 参戦ガイドの順に4本まで（ジャンル別の一覧は上の「よく行くジャンル」から行ける） {%- endcomment -%}
+      {%- assign _gp = site.posts | where: "group", key %}
+      {%- assign _g1 = _gp | where: "article_type", "matome" %}{% assign _g2 = _gp | where: "article_type", "member" %}{% assign _g3 = _gp | where: "article_type", "tourhub" %}
+      {%- assign _g4 = "" | split: "" %}{% for p in _gp %}{% unless p.article_type == 'matome' or p.article_type == 'member' or p.article_type == 'tourhub' or p.article_type == 'live' %}{% assign _g4 = _g4 | push: p %}{% endunless %}{% endfor %}{% assign _g5 = _gp | where: "article_type", "live" %}
+      {%- assign gposts = _g1 | concat: _g2 | concat: _g3 | concat: _g4 | concat: _g5 %}
+      {%- if gposts.size > 0 %}
       <section class="section">
         <h2 class="h2" style="margin-bottom:16px">{{ page.group_label }}の特集・まとめ</h2>
         <div class="linkcards">
-          {%- for p in gposts limit: 6 %}<a class="linkcard" href="{{ p.url | relative_url }}">{{ p.title }}{% if p.shop_count %}<span class="cnt">{{ p.shop_count }}軒</span>{% endif %}</a>{% endfor %}
-          {%- for l in lists %}<a class="linkcard" href="{{ l.url | relative_url }}">{{ page.group_label }}が行った{{ site.data.genres[l.genre].label | default: l.genre }}<span class="cnt">{{ l.shop_count }}軒</span></a>{% endfor %}
+          {%- for p in gposts limit: 4 %}<a class="linkcard" href="{{ p.url | relative_url }}">{{ p.title }}{% if p.shop_count %}<span class="cnt">{{ p.shop_count }}軒</span>{% endif %}</a>{% endfor %}
         </div>
+        {%- if gposts.size > 4 %}<p class="more-wrap"><a class="link-more" href="{{ '/articles/' | relative_url }}">特集記事をすべて見る →</a></p>{% endif %}
       </section>
       {%- endif %}
 
+      {%- comment -%} ほかの推し: 同じなかま（種類と小見出しが同じ。STARTO・坂道・K-POP・テレビ番組など）を店の多い順に12組。全部は /groups/ へ {%- endcomment -%}
+      {%- assign _me = site.data.group_meta | where: "id", key | first %}
+      {%- assign _kin = site.data.group_meta | where: "type", _me.type %}{% if _me.org != '' %}{% assign _kin = _kin | where: "org", _me.org %}{% endif %}
+      {%- assign _kin = _kin | sort: "count" | reverse %}
       <section class="section">
-        <h2 class="h2" style="margin-bottom:16px">ほかの推しを見る</h2>
+        <h2 class="h2" style="margin-bottom:16px">{% case _me.type %}{% when 'tv' %}ほかの番組を見る{% else %}ほかの推しを見る{% endcase %}</h2>
         <div class="chips">
-          {%- for g in site.data.group_meta %}{% unless g.id == key %}<a class="chip" style="--g:{{ g.color }}" href="{{ g.url | relative_url }}"><span class="dot"></span>{{ g.label }}<span class="cnt">{{ g.count }}</span></a>{% endunless %}{% endfor %}
+          {%- assign _kn = 0 %}{% for g in _kin %}{% unless g.id == key %}{% if _kn < 12 %}<a class="chip" style="--g:{{ g.color }}" href="{{ g.url | relative_url }}"><span class="dot"></span>{{ g.label }}<span class="cnt">{{ g.count }}</span></a>{% assign _kn = _kn | plus: 1 %}{% endif %}{% endunless %}{% endfor %}
         </div>
+        <p class="more-wrap"><a class="link-more" href="{{ '/groups/' | relative_url }}">すべての推し・番組を見る（{{ site.data.group_meta.size }}組）→</a></p>
       </section>
     </div>
   </div>
