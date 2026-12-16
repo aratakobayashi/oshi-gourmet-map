@@ -1,11 +1,11 @@
-{%- comment -%} 店舗カード（グリッド）。引数: id / eager / m（距離 m）/ from（距離の起点の名前） {%- endcomment -%}
+{%- comment -%} 店舗カード（グリッド）。引数: id / eager / m（距離 m）/ from（距離の起点の名前）/ label（上段の文字。省略時はグループ・ジャンル） {%- endcomment -%}
 {%- assign _c = site.data.shop_cards[include.id] -%}
 {%- if _c -%}
 {%- assign _gi = site.data.group_ix[_c.gr] -%}
 <a class="card" href="{{ _c.u | relative_url }}" style="--g:{{ _gi.c }}">
   {% include thumb.html c=_c eager=include.eager %}
   <div class="card__body">
-    <p class="card__meta"><span class="dot"></span>{{ _gi.l | default: _c.gr }}・{{ site.data.genres[_c.g].label | default: _c.g }}</p>
+    <p class="card__meta"><span class="dot"></span>{% if include.label %}{{ include.label }}{% else %}{{ _gi.l | default: _c.gr }}・{{ site.data.genres[_c.g].label | default: _c.g }}{% endif %}</p>
     <p class="card__name">{{ _c.n }}</p>
     {%- if _c.st != '' %}<p class="card__st">{{ _c.st }}{% if _c.w != '' %} {{ _c.w }}{% endif %}</p>{% endif %}
     {%- if _c.r == 1 %}<p class="card__bk"><span class="badge--ok badge">予約可</span></p>{% endif %}

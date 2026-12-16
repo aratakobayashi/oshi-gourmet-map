@@ -150,6 +150,14 @@ body_class: has-sticky
         </section>
         {%- endif %}
       </div>
+      {%- assign same = site.data.same_group[s.shop_id] %}
+      {%- if same and same.size > 0 %}
+      <section class="section same" id="same">
+        <h2 class="h2">{{ glabel }}がほかに行ったお店</h2>
+        <div class="cards">{% for _x in same %}{% assign _sid = _x[0] %}{% assign _sc = site.data.shop_cards[_sid] %}{% capture _lb %}{{ site.data.genres[_sc.g].label | default: _sc.g }}{% if _x[1].size > 0 %}・{{ _x[1] | join: '・' }}{% endif %}{% endcapture %}{% include card.html id=_sid label=_lb %}{% endfor %}</div>
+        {%- if gi %}<p class="more-wrap"><a class="link-more" href="{{ gi.u | relative_url }}">{{ glabel }}が行ったお店をすべて見る（{{ gi.n }}軒）→</a></p>{% endif %}
+      </section>
+      {%- endif %}
       {%- assign _svk = c.vv[0] %}{% unless s.closed %}{% include next-live.html group=s.group skip=_svk %}{% endunless %}
     </div>
 
@@ -167,7 +175,7 @@ body_class: has-sticky
         {%- elsif tb_url or other_links.size > 0 %}
         <div class="action__group">
           <p class="action__label">お店の情報を見る</p>
-          {%- if tb_url %}{% include affiliate-link.html url=tb_url label=tb_label class="btn btn--accent btn--block btn--arrow" arrow=true service="tabelog" %}{% endif %}
+          {%- if tb_url %}{% include affiliate-link.html url=tb_url label=tb_label class="btn btn--block btn--arrow" arrow=true service="tabelog" %}{% endif %}
         </div>
         {%- endif %}
         {%- if other_links.size > 0 %}
@@ -253,9 +261,9 @@ body_class: has-sticky
   {%- if can_book %}
   {%- if route_url %}<a class="btn" href="{{ route_url }}" target="_blank" rel="noopener">ルート</a>{% else %}<button type="button" class="btn" data-share>共有</button>{% endif %}
   <a class="btn btn--accent" href="#go">予約する</a>
-  {%- elsif tb_url %}
+  {%- elsif same and same.size > 0 %}
   {%- if route_url %}<a class="btn" href="{{ route_url }}" target="_blank" rel="noopener">ルート</a>{% else %}<button type="button" class="btn" data-share>共有</button>{% endif %}
-  <a class="btn btn--accent" href="#go">お店の情報</a>
+  <a class="btn btn--accent" href="#same">ほかのお店</a>
   {%- else %}
   <button type="button" class="btn" data-share>共有</button>
   {%- if route_url %}<a class="btn btn--accent" href="{{ route_url }}" target="_blank" rel="noopener">ルートを調べる</a>{% else %}<a class="btn btn--accent" href="{{ '/shops/' | relative_url }}">ほかのお店を探す</a>{% endif %}
