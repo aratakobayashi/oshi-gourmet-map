@@ -271,7 +271,7 @@ heysayjump:        '#ef4444'  // レッド
 - CSS は `assets/css/app.css` の1ファイル（色・文字・余白はファイル先頭の変数）。JS は `assets/js/app.js`（全ページ共通: 保存・動画・地図・共有・目次・店舗の行の組み立て）と `assets/js/explore.js`（/shops/ の絞り込み・地図）だけ。どちらも素のJS
 - 店舗カードの部品: `_includes/card.html`（グリッド）・`row.html`（行）・`mini.html`（小）・`thumb.html`。中身は `_data/shop_cards.json` から引く。JSで作る行は app.js の shopUI.row（row.html と同じ形に保つ）
 - include の中で使う変数は `_c` `_gi` のように _ を付ける（Jekyll の include は変数を呼び出し元と共有するため、付けないとページ側の値を上書きする）
-- 写真のない店はグループ色の面＋ジャンル印（`_data/genres.json` の mark）で表す
+- 写真のない店はジャンルの料理のイラスト（2026-12-16〜。`assets/img/genre/<ジャンル>[-2|-3].svg` を、グループ色の壁と卓の上に置き、左上に「イラスト」。枚数は `_data/genres.json` の art。どの絵かは build_site_data.py が店IDで決めて shop_cards の a・explore.json の20番目に入れる。thumb.html と app.js の thumb() が使う）。旧: 暖簾に店名
 - 一覧は `.rows`（スマホは行）に `.rows--grid` を付けるとPC（1024px以上）で写真カードのグリッドになる（`.rows--4` で4列）。グループ・一覧ページの並び替え・メンバー絞り込み・もっと見るは `assets/js/listpage.js`
 - PCの記事・ガイドは1200px以上で「目次｜本文｜サイド」の3列。/shops/ は body_class: page-wide で画面いっぱいに広げる
 - レイアウトの front matter の body_class は default.html が layout.body_class として読む
