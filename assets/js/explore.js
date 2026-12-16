@@ -11,7 +11,7 @@
   var I = window.shopUI.I;
   var BYID = {}, DATA = null, loading = null, shown = PAGE, current = [];
 
-  function emptyState() { return { groups: [], members: [], prefs: [], cities: [], stations: [], genres: [], q: '', sort: 'new', view: 'list', near: null, nl: '' }; }
+  function emptyState() { return { groups: [], members: [], prefs: [], cities: [], stations: [], genres: [], q: '', sort: 'pick', view: 'list', near: null, nl: '' }; }
   var state = emptyState(), draft = null;
 
   // ---------- URL ⇄ 状態 ----------
@@ -24,7 +24,7 @@
     state.stations = list('st');
     state.genres = list('genre');
     state.q = p.get('q') || '';
-    state.sort = p.get('sort') || 'new';
+    state.sort = p.get('sort') || 'pick';
     state.view = p.get('view') === 'map' ? 'map' : 'list';
     // ?near=緯度,経度&nl=会場名 … 会場ガイドなどから「この場所の近く順」で開く
     var nr = (p.get('near') || '').split(',').map(Number);
@@ -40,7 +40,7 @@
     if (state.stations.length) p.set('st', state.stations.join(','));
     if (state.genres.length) p.set('genre', state.genres.join(','));
     if (state.q) p.set('q', state.q);
-    if (state.sort !== 'new') p.set('sort', state.sort);
+    if (state.sort !== 'pick') p.set('sort', state.sort);
     if (state.view === 'map') p.set('view', 'map');
     if (state.near) { p.set('near', state.near.join(',')); if (state.nl) p.set('nl', state.nl); }
     if (openShop) p.set('shop', openShop);
@@ -93,6 +93,8 @@
   function sortRows(rows, how) {
     var cmpNew = function (a, b) { return (b[I.d] > a[I.d]) - (b[I.d] < a[I.d]) || (!!b[I.v]) - (!!a[I.v]); };
     var f = {
+      // おすすめ順: build_site_data.py が決めた順位（推しの新しい回を先に。トップの新着・HTML の最初の20軒と同じ）
+      pick: function (a, b) { return a[I.pk] - b[I.pk]; },
       new: cmpNew,
       video: function (a, b) { return (!!b[I.v]) - (!!a[I.v]) || cmpNew(a, b); },
       book: function (a, b) { return b[I.r] - a[I.r] || cmpNew(a, b); },
@@ -553,7 +555,7 @@
   $('q').value = state.q;
   $('sort').value = state.sort;
   if (location.hash === '#q') $('q').focus();
-  var needNow = hasFilter(state) || state.sort !== 'new' || state.view === 'map' || state.near;
+  var needNow = hasFilter(state) || state.sort !== 'pick' || state.view === 'map' || state.near;
   if (needNow) load().then(function () { render(); restore(); });
   applyView();
   if (!needNow) {

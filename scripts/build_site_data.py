@@ -483,7 +483,39 @@ def main():
         v.pop('all3', None)
 
     # --- サイト全体の数字 ---
-    latest = [s['id'] for s in sorted(shops, key=recent_key, reverse=True) if not s.get('closed')][:20]
+    # 「おすすめ順」（/shops/ の初めの並び・トップの新着）: 推しの新しい回を先に。
+    # 種類の順 アイドル・K-POP → YouTuber・芸人 → テレビ番組。先頭はアイドル・K-POP の店（スタジオだけの店を除く）を20軒ごとに1グループ2軒までにして、いろいろな推しが並ぶようにする
+    TIER = {'idol': 0, 'kpop': 0, 'youtube': 1, 'talent': 1, 'tv': 2}
+    def tier(s):
+        g = (s.get('groups') or [s.get('group')])[0]
+        return TIER.get((GCLASS.get(g) or {}).get('t'), 1)
+    by_new = sorted((s for s in shops if not s.get('closed')), key=recent_key, reverse=True)
+    # 20軒ずつ5回（100軒）まで、1グループ2軒までにして混ぜる。そのあとは種類の順・新しい順
+    head, used = [], set()
+    for _ in range(5):
+        per, block = Counter(), []
+        for s in by_new:
+            g = (s.get('groups') or [s.get('group')])[0]
+            if s['id'] not in used and tier(s) == 0 and not s.get('studio_only') and per[g] < 2:
+                per[g] += 1
+                block.append(s['id'])
+                used.add(s['id'])
+                if len(block) == 20:
+                    break
+        # 20軒の中では、動画・店の写真がある店を先に（番組のポスターや絵だけの店はあと）
+        head += sorted(block, key=lambda i: 0 if (cards[i]['v'] or by_id[i].get('hotpepper_photo')) else 1)
+    latest = head[:20]
+    pick_order = head + [s['id'] for s in sorted(by_new, key=tier) if s['id'] not in used]
+    pick_rank = {sid: i for i, sid in enumerate(pick_order)}
+    # トップの「動画あり」: 同じ考え方で、動画のある店を種類の順・1グループ2軒まで
+    latest_video, per = [], Counter()
+    for s in sorted(by_new, key=tier):
+        g = (s.get('groups') or [s.get('group')])[0]
+        if s.get('youtube_id') and not s.get('studio_only') and per[g] < 2:
+            per[g] += 1
+            latest_video.append(s['id'])
+            if len(latest_video) == 6:
+                break
     stations = Counter(station_of(s)[0] for s in shops if station_of(s)[0])
     prefs = Counter(s.get('prefecture') for s in shops if s.get('prefecture'))
     genres = Counter(s.get('genre') for s in shops if s.get('genre'))
@@ -491,7 +523,7 @@ def main():
         'shops': len(shops), 'groups': len(meta), 'prefs': len(prefs),
         'hp_photos': sum(1 for s in shops if s.get('hotpepper_photo')),  # 1件以上でフッターにクレジット
         'latest': latest,
-        'latest_video': [s['id'] for s in sorted(shops, key=recent_key, reverse=True) if not s.get('closed') and s.get('youtube_id')][:6],
+        'latest_video': latest_video,
         'stations': [{'name': n, 'count': c} for n, c in stations.most_common(12)],
         'prefectures': [{'name': n, 'count': c} for n, c in prefs.most_common(10)],
         'genres': dict(genres),
@@ -509,7 +541,7 @@ def main():
             cd['p'], sh.get('city') or '', cd['st'], cd['w'],
             round(sh['lat'], 4) if sh.get('lat') else 0, round(sh['lng'], 4) if sh.get('lng') else 0,
             cd['v'], t, cd['r'], [m for m in (sh.get('members') or []) if m and len(m) < 15],
-            cd['src'][:28], sh.get('visited_date') or '', 1 if sh.get('closed') else 0, cd.get('sp', 0), cd.get('a', ''),
+            cd['src'][:28], sh.get('visited_date') or '', 1 if sh.get('closed') else 0, cd.get('sp', 0), cd.get('a', ''), pick_rank.get(sh['id'], len(pick_rank)),
         ])
     with open(os.path.join(ROOT, 'data', 'explore.json'), 'w', encoding='utf-8') as f:
         json.dump(explore, f, ensure_ascii=False, separators=(',', ':'))

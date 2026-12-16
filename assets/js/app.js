@@ -32,7 +32,7 @@
   });
 
   // ---------- 店舗の行（_includes/row.html と同じ形。data/explore.json の1件から作る） ----------
-  var I = { id: 0, n: 1, u: 2, g: 3, gr: 4, p: 5, c: 6, st: 7, w: 8, la: 9, ln: 10, v: 11, t: 12, r: 13, m: 14, src: 15, d: 16, x: 17, sp: 18, a: 19 };
+  var I = { id: 0, n: 1, u: 2, g: 3, gr: 4, p: 5, c: 6, st: 7, w: 8, la: 9, ln: 10, v: 11, t: 12, r: 13, m: 14, src: 15, d: 16, x: 17, sp: 18, a: 19, pk: 20 };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var GIX = function () { return window.GIX || {}; }, GEN = function () { return window.GENRES || {}; };
   function genreLabel(g) { return GEN()[g] ? GEN()[g].label : g; }
