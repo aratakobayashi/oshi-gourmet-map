@@ -38,12 +38,13 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   function update() { ui.load().then(function (data) { compute(data); draw(); }); }
 
-  if (sortEl) sortEl.addEventListener('change', function () { state.sort = sortEl.value; state.shown = PAGE; update(); });
-  if (moreBtn) moreBtn.addEventListener('click', function () { state.shown += PAGE; update(); });
+  if (sortEl) sortEl.addEventListener('change', function () { state.sort = sortEl.value; state.shown = PAGE; update(); if (window.track) window.track('list_sort', { place: sortEl.value }); });
+  if (moreBtn) moreBtn.addEventListener('click', function () { state.shown += PAGE; update(); if (window.track) window.track('list_more', { place: String(state.shown) }); });
   document.querySelectorAll('[data-member]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       e.preventDefault();
       state.member = a.dataset.member; state.shown = PAGE;
+      if (window.track) window.track('list_member', { place: state.member ? 'member' : 'all' });
       document.querySelectorAll('[data-member]').forEach(function (x) { x.classList.toggle('chip--on', x === a); });
       update();
       var top = root.getBoundingClientRect().top;

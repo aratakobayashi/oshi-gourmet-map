@@ -318,23 +318,32 @@
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   });
   $('sheet-reset').addEventListener('click', function () { var q = draft.q, so = draft.sort, v = draft.view; draft = emptyState(); draft.q = q; draft.sort = so; draft.view = v; refreshSheet(); if (tab === 'oshi') drawSheet(); });
-  $('sheet-apply').addEventListener('click', function () { state = draft; draft = null; closeSheet(); render(); });
+  $('sheet-apply').addEventListener('click', function () {
+    state = draft; draft = null; closeSheet(); render();
+    // 何で絞り込んだか（推し・メンバー・都道府県・区・駅・ジャンル）
+    var k = [['g', state.groups], ['m', state.members], ['pref', state.prefs], ['city', state.cities], ['st', state.stations], ['genre', state.genres]]
+      .filter(function (x) { return x[1].length; }).map(function (x) { return x[0]; }).join(',');
+    if (window.track) window.track('list_filter', { place: k || 'none' });
+  });
 
   // ---------- 検索・並び替え・もっと見る ----------
-  var timer;
+  var timer, timer2;
   $('q').addEventListener('input', function () {
     var v = this.value;
     clearTimeout(timer);
     timer = setTimeout(function () { load().then(function () { state.q = v.trim(); render(); }); }, 200);
+    clearTimeout(timer2);
+    timer2 = setTimeout(function () { if (v.trim() && window.track) window.track('list_search', { place: 'explore' }); }, 1500);
   });
   $('q').addEventListener('focus', load, { once: true });
   // スマホで「検索」を押したらキーボードを閉じて結果を見せる
   $('q').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); this.blur(); } });
-  $('sort').addEventListener('change', function () { var v = this.value; load().then(function () { state.sort = v; render(); }); });
+  $('sort').addEventListener('change', function () { var v = this.value; load().then(function () { state.sort = v; render(); }); if (window.track) window.track('list_sort', { place: v }); });
   $('more').addEventListener('click', function () {
     load().then(function () {
       if (!current.length) current = sortRows(filtered(state), state.sort);
       shown += PAGE; drawRows();
+      if (window.track) window.track('list_more', { place: String(shown) });
     });
   });
 
