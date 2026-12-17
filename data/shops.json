@@ -221121,7 +221121,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/uMscnwyuhZNV4AmoWnru9HzNkwG.jpg",
     "tmdb_id": 202628,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001197256/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/03/80/P030330380/P030330380_238.jpg"
   },
   {
     "id": "rosenbus-8c55d3e6-20210606",
@@ -288243,7 +288245,9 @@
       "まるごとひとつの桃のかき氷"
     ],
     "visit_kind": "own_tv",
-    "program": "あっちこっちAぇ!（#14 福岡県の旅）"
+    "program": "あっちこっちAぇ!（#14 福岡県の旅）",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001281903/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/57/71/P038555771/P038555771_238.jpg"
   },
   {
     "id": "agroup-337bd701-20240914",
@@ -288623,7 +288627,9 @@
       "センター焼きそば"
     ],
     "visit_kind": "own_tv",
-    "program": "あっちこっちAぇ!（ABCテレビ）"
+    "program": "あっちこっちAぇ!（ABCテレビ）",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001232427/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/28/99/P041992899/P041992899_238.jpg"
   },
   {
     "id": "agroup-ca33f315-20250614",
@@ -290476,7 +290482,9 @@
       "厚切り牛ステーキ・ジャークチキン生スパイスの石焼デビルチーズ鍋"
     ],
     "visit_kind": "own_tv",
-    "program": "ももクロChan（テレ朝動画）こってりパトロール"
+    "program": "ももクロChan（テレ朝動画）こってりパトロール",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001144693/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/04/08/P051640408/P051640408_238.jpg"
   },
   {
     "id": "momoclo-10458fa3-20200506",
@@ -292823,7 +292831,9 @@
     "tmdb_id": 229014,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "よるのブランチ（INIのチャレンジグルメ）"
+    "program": "よるのブランチ（INIのチャレンジグルメ）",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000000996/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/65/79/P051906579/P051906579_238.jpg"
   },
   {
     "id": "ini-b78b4d07-20231025",
@@ -294888,7 +294898,9 @@
       "きのこの煮込みハンバーグ"
     ],
     "visit_kind": "guest_tv",
-    "program": "ヒルナンデス！（日本テレビ）"
+    "program": "ヒルナンデス！（日本テレビ）",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003806155/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/15/43/P044271543/P044271543_238.jpg"
   },
   {
     "id": "jo1-dcb75c87-20241011",
@@ -298347,7 +298359,9 @@
     "visit_kind": "guest_tv",
     "program": "トークィーンズ（フジテレビ）",
     "tabelog_url": "https://tabelog.com/tokyo/A1307/A130701/13206799/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001216731/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/95/45/P050289545/P050289545_238.jpg"
   },
   {
     "id": "kingprince-4b886539-20230316",
@@ -300924,7 +300938,9 @@
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg",
     "tmdb_id": 227203,
     "tmdb_type": "tv",
-    "program": "吉田類の酒場放浪記"
+    "program": "吉田類の酒場放浪記",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001266598/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/02/06/P040230206/P040230206_238.jpg"
   },
   {
     "id": "burari-3da8109e-20261024",
@@ -301192,7 +301208,9 @@
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
     "tmdb_type": "tv",
-    "program": "ぶらり途中下車の旅"
+    "program": "ぶらり途中下車の旅",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003599533/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/46/55/P042264655/P042264655_238.jpg"
   },
   {
     "id": "machichuka-96f72d51-20261116",
@@ -301304,7 +301322,9 @@
     "tmdb_type": "tv",
     "program": "町中華で飲ろうぜ",
     "tabelog_url": "https://tabelog.com/aichi/A2301/A230113/23003735/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000391253/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/48/16/P037524816/P037524816_238.jpg"
   },
   {
     "id": "sakaba_horoki-a1207992-20261116",
@@ -301468,7 +301488,9 @@
     "tmdb_type": "tv",
     "program": "町中華で飲ろうぜ",
     "tabelog_url": "https://tabelog.com/saitama/A1101/A110103/11006896/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000237418/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/11/80/P037381180/P037381180_238.jpg"
   },
   {
     "id": "sakaba_horoki-2da8f977-20261123",
@@ -301576,7 +301598,9 @@
     "tmdb_type": "tv",
     "program": "町中華で飲ろうぜ",
     "tabelog_url": "https://tabelog.com/hyogo/A2801/A280103/28011338/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000481424/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/85/67/P018058567/P018058567_238.jpg"
   },
   {
     "id": "machichuka-b0c5f773-20261207",
@@ -301631,7 +301655,9 @@
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg",
     "tmdb_id": 227203,
     "tmdb_type": "tv",
-    "program": "吉田類の酒場放浪記"
+    "program": "吉田類の酒場放浪記",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001283330/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/09/65/P038550965/P038550965_238.jpg"
   },
   {
     "id": "sakaba_horoki-358bffbc-20261207",
