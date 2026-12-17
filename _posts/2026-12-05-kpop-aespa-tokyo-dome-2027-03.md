@@ -190,7 +190,7 @@ thumbnail: /assets/img/posts/kpop-aespa-tokyo-dome-2027-03/thumb.webp
 
   <li class="wr">{% include wr-open.html id="kpop_aespa-75f30bda-" %}<span class="wr__k"></span><b class="wr__name">アートマサシヤ</b><span class="wr__t">『ジゼル Instagram』／ジゼル／ラーメン（渋谷区 南平台町・会場から約7.7km）</span>{% include wr-close.html id="kpop_aespa-75f30bda-" %}</li>
 
-  <li class="wr">{% include wr-open.html id="kpop_aespa-e6d7a34f-" %}<span class="wr__k"></span><b class="wr__name">韓国酒場ハルハル</b><span class="wr__t">『店の公式Instagram』／ジゼル／タッカルビ・ユッケビビンバ（杉並区 高円寺北・会場から約8.8km）</span>{% include wr-close.html id="kpop_aespa-e6d7a34f-" %}</li>
+  <li class="wr">{% include wr-open.html id="kpop_aespa-e6d7a34f-" %}<span class="wr__k"></span><b class="wr__name">韓国酒場ハルハル</b><span class="wr__t">『店の公式Instagram』／ジゼル／タッカルビ・ユッケビビンバ（杉並区 高円寺北・会場から約8.8km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：ヤンニョムチキン</span></span>{% include wr-close.html id="kpop_aespa-e6d7a34f-" %}</li>
 
 </ul>
 

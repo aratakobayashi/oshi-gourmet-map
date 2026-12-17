@@ -13,6 +13,8 @@ source_video_title: "ENHYPEN"
 source_url: "https://oshito.online/news/15229.html"
 group: "kpop_enhypen"
 tabelog_url: "https://tabelog.com/tokyo/A1303/A130301/13140093/"
+hotpepper_url: "https://www.hotpepper.jp/strJ003851854/"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/12/94/P049711294/P049711294_238.jpg"
 visit_kind: "youtube"
 program: "ENHYPEN公式YouTube（ジェイクとソンフンの日本Vlog）"
 lat: 35.6596837

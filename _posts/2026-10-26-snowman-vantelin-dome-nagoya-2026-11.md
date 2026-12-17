@@ -181,7 +181,7 @@ thumbnail: /assets/img/posts/snowman-vantelin-dome-nagoya-2026-11/thumb.webp
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="7efac0da" %}<span class="wr__k"></span><b class="wr__name">覚王山とんかつ わだ福</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／阿部亮平／上ヒレ御膳（阿部）（名古屋市・会場から約2.1km）</span>{% include wr-close.html id="7efac0da" %}</li>
+  <li class="wr">{% include wr-open.html id="7efac0da" %}<span class="wr__k"></span><b class="wr__name">覚王山とんかつ わだ福</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／阿部亮平／上ヒレ御膳（阿部）（名古屋市・会場から約2.1km）</span><span class="wr__more"><span class="wr__seat">席：個室</span></span>{% include wr-close.html id="7efac0da" %}</li>
 
   <li class="wr">{% include wr-open.html id="snowman-1af405c2-20180627" %}<span class="wr__k">2018.6</span><b class="wr__name">立食いめん処 吉野屋</b><span class="wr__t">「Snow Man 佐久間企画【名古屋めし】デカ盛り＆珍デザート巡り！メンバーの胃…」／岩本照・深澤辰哉・渡辺翔太・阿部亮平ほか／きしめん（大盛）（名古屋市 中区新栄・会場から約3.0km）</span>{% include wr-close.html id="snowman-1af405c2-20180627" %}</li>
 

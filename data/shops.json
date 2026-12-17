@@ -36890,14 +36890,15 @@
     "description": "ENHYPENの公式YouTube「[Vlog] 제이크와 성훈의 일본 브이로그」で、ジェイクとソンフンが最後に訪れた渋谷ヒカリエの鉄板焼き・お好み焼き店。",
     "tags": [],
     "tabelog_url": "https://tabelog.com/tokyo/A1303/A130301/13140093/",
-    "hotpepper_url": "",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003851854/",
     "source_type": "",
     "tmdb_id": null,
     "tmdb_type": "",
     "ordered_items": [],
     "visit_kind": "youtube",
     "program": "ENHYPEN公式YouTube（ジェイクとソンフンの日本Vlog）",
-    "qa_note": "出典はファンまとめ（oshito.online）。「ソンジェク」を2人に分けた。店舗の特定はファン。"
+    "qa_note": "出典はファンまとめ（oshito.online）。「ソンジェク」を2人に分けた。店舗の特定はファン。",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/12/94/P049711294/P049711294_238.jpg"
   },
   {
     "id": "kpop_enhypen-399875a6-",
@@ -73542,7 +73543,9 @@
     "ordered_items": [
       "ラーメン中",
       "ライス"
-    ]
+    ],
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000766267/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/88/79/P017858879/P017858879_238.jpg"
   },
   {
     "id": "sekkaku_gourmet-900473c3-20260405",
@@ -76359,7 +76362,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1312/A131204/13063158/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000156486/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/09/84/P023220984/P023220984_238.jpg"
   },
   {
     "id": "machichuka-b8b954b3-20190408",
@@ -76915,7 +76920,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1313/A131303/13042317/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000131389/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/43/17/P019344317/P019344317_238.jpg"
   },
   {
     "id": "machichuka-e75966df-20190701",
@@ -77439,7 +77446,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1312/A131201/13108453/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001293159/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/88/63/P039158863/P039158863_238.jpg"
   },
   {
     "id": "machichuka-5e8f9851-20190909",
@@ -77804,7 +77813,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1311/A131101/13052834/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000128311/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/73/72/P021627372/P021627372_238.jpg"
   },
   {
     "id": "machichuka-704fa283-20191028",
@@ -83390,7 +83401,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1304/A130401/13041214/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000229889/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/92/88/P043409288/P043409288_238.jpg"
   },
   {
     "id": "machichuka-de39732b-20211228",
@@ -83913,7 +83926,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1304/A130402/13092946/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004723086/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/18/74/P051871874/P051871874_238.jpg"
   },
   {
     "id": "machichuka-5ef743b3-20220315",
@@ -84601,7 +84616,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/miyagi/A0401/A040101/4002706/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004745184/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/98/31/P052069831/P052069831_238.jpg"
   },
   {
     "id": "machichuka-84cda36f-20220531",
@@ -85560,7 +85577,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1306/A130601/13060157/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000140387/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/07/27/P035600727/P035600727_238.jpg"
   },
   {
     "id": "machichuka-e9e21266-20221129",
@@ -85615,7 +85634,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/tokyo/A1313/A131303/13032130/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000652772/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/20/24/P023122024/P023122024_238.jpg"
   },
   {
     "id": "machichuka-2ae4c9bb-20221129",
@@ -86878,7 +86899,9 @@
     "tmdb_id": 273426,
     "tmdb_type": "tv",
     "tabelog_url": "https://tabelog.com/aichi/A2301/A230105/23033961/",
-    "tabelog_verified": true
+    "tabelog_verified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000768135/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/60/03/P023766003/P023766003_238.jpg"
   },
   {
     "id": "machichuka-6af9e34d-20230605",
@@ -109614,7 +109637,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg",
     "tmdb_id": 227203,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000112352/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/27/37/P051642737/P051642737_238.jpg"
   },
   {
     "id": "sakaba_horoki-f504e35e-20141231",
@@ -111168,7 +111193,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg",
     "tmdb_id": 227203,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003390000/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/17/46/P040471746/P040471746_238.jpg"
   },
   {
     "id": "sakaba_horoki-b938b4f7-20151231",
@@ -134093,7 +134120,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004536526/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/94/60/P051179460/P051179460_238.jpg"
   },
   {
     "id": "burari-24c68c4e-20260822",
@@ -134853,7 +134882,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004402205/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/54/70/P047585470/P047585470_238.jpg"
   },
   {
     "id": "burari-8059875d-20260509",
@@ -134978,7 +135009,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001245616/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/36/93/P051153693/P051153693_238.jpg"
   },
   {
     "id": "burari-8da2bc49-20260425",
@@ -135432,7 +135465,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003984991/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/14/74/P046201474/P046201474_238.jpg"
   },
   {
     "id": "burari-7161f283-20260228",
@@ -136352,7 +136387,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004004990/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/10/32/P046531032/P046531032_238.jpg"
   },
   {
     "id": "burari-d126fac0-20250927",
@@ -137553,7 +137590,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001239100/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/09/14/P035070914/P035070914_238.jpg"
   },
   {
     "id": "burari-e444bd63-20250405",
@@ -138107,7 +138146,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001202042/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/70/08/P030417008/P030417008_238.jpg"
   },
   {
     "id": "burari-cb133820-20250125",
@@ -138290,7 +138331,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004723523/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/70/32/P051447032/P051447032_238.jpg"
   },
   {
     "id": "burari-2c4d4b9b-20250111",
@@ -140273,7 +140316,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003715200/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/96/21/P043469621/P043469621_238.jpg"
   },
   {
     "id": "burari-a60aed04-20240406",
@@ -141617,7 +141662,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004723373/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/58/64/P051255864/P051255864_238.jpg"
   },
   {
     "id": "burari-64fa743d-20231007",
@@ -147832,7 +147879,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001293564/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/77/02/P039167702/P039167702_238.jpg"
   },
   {
     "id": "burari-03538e99-20210515",
@@ -149454,7 +149503,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001152647/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/03/35/P049880335/P049880335_238.jpg"
   },
   {
     "id": "burari-a78e36be-20200829",
@@ -151076,7 +151127,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000718024/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/34/74/P051623474/P051623474_238.jpg"
   },
   {
     "id": "burari-ccfc7cbf-20191207",
@@ -151482,7 +151535,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001216691/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/72/62/P032387262/P032387262_238.jpg"
   },
   {
     "id": "burari-82f4f8b3-20190928",
@@ -153435,7 +153490,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000232715/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/60/88/P035226088/P035226088_238.jpg"
   },
   {
     "id": "jinsei_saiko-a9c2ef28-20260725",
@@ -157699,7 +157756,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004723549/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/92/99/P051419299/P051419299_238.jpg"
   },
   {
     "id": "jinsei_saiko-68687fbd-20241207",
@@ -157899,7 +157958,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004633512/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/51/12/P050785112/P050785112_238.jpg"
   },
   {
     "id": "jinsei_saiko-0b1c2dbc-20241116",
@@ -159299,7 +159360,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004444430/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/58/08/P048145808/P048145808_238.jpg"
   },
   {
     "id": "jinsei_saiko-9bac0fa7-20240504",
@@ -160311,7 +160374,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000743127/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/03/54/P047360354/P047360354_238.jpg"
   },
   {
     "id": "jinsei_saiko-9bb1c57b-20231209",
@@ -166587,7 +166652,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000978837/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/79/59/P039057959/P039057959_238.jpg"
   },
   {
     "id": "jinsei_saiko-5b9505f8-20210904",
@@ -168967,7 +169034,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001005693/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/55/61/P030875561/P030875561_238.jpg"
   },
   {
     "id": "jinsei_saiko-63e124ec-20201219",
@@ -171608,7 +171677,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg",
     "tmdb_id": 112042,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003365998/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/08/10/P040100810/P040100810_238.jpg"
   },
   {
     "id": "jinsei_saiko-b0727179-20191116",
@@ -173607,7 +173678,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/btcKtyyCEnh875hno2eAjqyQ13H.jpg",
     "tmdb_id": 111343,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001295580/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/74/80/P049927480/P049927480_238.jpg"
   },
   {
     "id": "otonatabi-31bf353b-20260411",
@@ -176755,7 +176828,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/btcKtyyCEnh875hno2eAjqyQ13H.jpg",
     "tmdb_id": 111343,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001269966/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/75/23/P051467523/P051467523_238.jpg"
   },
   {
     "id": "otonatabi-f58e4201-20250614",
@@ -176859,7 +176934,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/btcKtyyCEnh875hno2eAjqyQ13H.jpg",
     "tmdb_id": 111343,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003736062/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/26/97/P049582697/P049582697_238.jpg"
   },
   {
     "id": "otonatabi-b08dece7-20250607",
@@ -177740,7 +177817,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/btcKtyyCEnh875hno2eAjqyQ13H.jpg",
     "tmdb_id": 111343,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000827215/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/87/72/P044018772/P044018772_238.jpg"
   },
   {
     "id": "otonatabi-a3de31c0-20250329",
@@ -184218,7 +184297,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/iTa3f7mNEyeoKNAR9D8728F8m4d.jpg",
     "tmdb_id": 158358,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001194147/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/82/89/P051958289/P051958289_238.jpg"
   },
   {
     "id": "ohaasa-dbf5cf1d-20230511",
@@ -184916,7 +184997,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/iTa3f7mNEyeoKNAR9D8728F8m4d.jpg",
     "tmdb_id": 158358,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000018587/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/66/22/P031346622/P031346622_238.jpg"
   },
   {
     "id": "ohaasa-6fe57d33-20211204",
@@ -189025,7 +189108,9 @@
       "チキンカツ",
       "たくあんパン"
     ],
-    "location_unverified": true
+    "location_unverified": true,
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000003420/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/55/60/P012615560/P012615560_238.jpg"
   },
   {
     "id": "yuyake_sakaba-a4a9cd7b-",
@@ -189797,7 +189882,9 @@
       "肉じゃが",
       "アイスバイン",
       "焼きおにぎり茶漬け"
-    ]
+    ],
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000671080/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/51/02/P023835102/P023835102_238.jpg"
   },
   {
     "id": "yuyake_sakaba-c8e38a7f-",
@@ -190464,7 +190551,9 @@
       "とうもろこしのかき揚げ",
       "貝風呂",
       "炊き込みご飯"
-    ]
+    ],
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000138128/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/74/34/P031207434/P031207434_238.jpg"
   },
   {
     "id": "yuyake_sakaba-8424b02f-",
@@ -195762,7 +195851,9 @@
     "ordered_items": [
       "ひともじのぐるぐる",
       "だご汁"
-    ]
+    ],
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001119333/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/92/86/P022019286/P022019286_238.jpg"
   },
   {
     "id": "yuyake_sakaba-fd62f026-",
@@ -199007,7 +199098,9 @@
     "ordered_items": [
       "漬け物チャンプルー",
       "焼き鳥グラタン"
-    ]
+    ],
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003671018/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/13/76/P042961376/P042961376_238.jpg"
   },
   {
     "id": "yuyake_sakaba-87fd695c-",
@@ -202460,7 +202553,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004421946/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/81/72/P048508172/P048508172_238.jpg"
   },
   {
     "id": "gochi-9471ac76-20260212",
@@ -202530,7 +202625,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000012200/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/90/59/P029939059/P029939059_238.jpg"
   },
   {
     "id": "gochi-edcb0c4b-20260122",
@@ -202952,7 +203049,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001177234/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/55/26/P045165526/P045165526_238.jpg"
   },
   {
     "id": "gochi-e05c442f-20250508",
@@ -203021,7 +203120,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003942010/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/62/13/P051416213/P051416213_238.jpg"
   },
   {
     "id": "gochi-ce33ef73-20250410",
@@ -203091,7 +203192,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000726862/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/33/60/P051283360/P051283360_238.jpg"
   },
   {
     "id": "gochi-8d2a872b-20250320",
@@ -203195,7 +203298,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001209633/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/03/13/P050940313/P050940313_238.jpg"
   },
   {
     "id": "gochi-dadd03f4-20250130",
@@ -203686,7 +203791,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000694391/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/50/38/P047185038/P047185038_238.jpg"
   },
   {
     "id": "gochi-b0dc1bdd-20240620",
@@ -203754,7 +203861,9 @@
     "tmdb_id": 106412,
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
-    "program": "ぐるぐるナインティナイン ゴチになります"
+    "program": "ぐるぐるナインティナイン ゴチになります",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001233685/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/45/21/P034734521/P034734521_238.jpg"
   },
   {
     "id": "gochi-31000f60-20240516",
@@ -207784,7 +207893,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/2isnUzsBDvAqJHQWfIWStkP3OpP.jpg",
     "tmdb_id": 123590,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004403673/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/45/41/P047944541/P047944541_238.jpg"
   },
   {
     "id": "shuichi-16dcc4a7-20260314",
@@ -208843,7 +208954,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/2isnUzsBDvAqJHQWfIWStkP3OpP.jpg",
     "tmdb_id": 123590,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004067006/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/85/73/P047198573/P047198573_238.jpg"
   },
   {
     "id": "shuichi-9855943a-20250621",
@@ -209552,7 +209665,9 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/jubZAwFlffMPxwYU55YWCphK7ze.jpg",
     "tmdb_id": 124588,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004403673/",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/45/41/P047944541/P047944541_238.jpg"
   },
   {
     "id": "zip-91f26569-20231213",
