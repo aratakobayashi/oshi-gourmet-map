@@ -182,7 +182,9 @@ def main():
                 continue
             rows.append({'n': (h.get('hotelName') or '').strip(), 'u': url, 'm': int(round(d * 1000, -1)),
                          'st': (h.get('nearestStation') or '').strip(), 'ac': (h.get('access') or '').strip(),
-                         'img': (h.get('hotelThumbnailUrl') or '').replace('http://', 'https://')})
+                         'img': (h.get('hotelThumbnailUrl') or '').replace('http://', 'https://'),
+                         # 宿の位置（ホテルのページの地図に番号で出す。APIの値のまま）
+                         'la': round(float(h['latitude']), 5), 'lo': round(float(h['longitude']), 5)})
         rows.sort(key=lambda x: x['m'])
         print(k, v['name'], len(infos), '件中', len(rows[:MAX_ALL]), '軒')
         # 会場のまわりの宿が少ない会場は、大きな駅の近くの宿も読む（scripts/hotel_hubs.json）
@@ -195,7 +197,7 @@ def main():
                 hubs.append({'name': hb['name'], 'access': hb['access'], 'hotels': hrows, **({'src': hb['src']} if hb.get('src') else {})})
         if rows or hubs:
             # hotels: 記事に出す近い順の6軒（venue-hotels.html）／all: ホテルのページの30軒（access＝宿が出しているアクセスの文。改変しない）
-            out[k] = {'hotels': [{x: y for x, y in r.items() if x != 'ac'} for r in rows[:MAX_HOTELS]], 'all': rows[:MAX_ALL],
+            out[k] = {'hotels': [{x: y for x, y in r.items() if x not in ('ac', 'la', 'lo')} for r in rows[:MAX_HOTELS]], 'all': rows[:MAX_ALL],
                       'r': RADIUS_KM, 'at': time.strftime('%Y-%m-%d')}
             if hubs:
                 out[k]['hubs'] = hubs

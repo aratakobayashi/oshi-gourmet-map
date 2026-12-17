@@ -3749,7 +3749,9 @@
     "m": 450,
     "st": "笠寺",
     "ac": "名古屋駅⇒ＪＲ東海道本線笠寺駅（約１０分）　笠寺駅より徒歩７分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/447.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/447.jpg",
+    "la": 35.09248,
+    "lo": 136.92607
    },
    {
     "n": "ｓａｋｕｒａ．ｎａｇｏｙａ　＾",
@@ -3757,7 +3759,9 @@
     "m": 560,
     "st": "笠寺",
     "ac": "笠寺駅から徒歩で2分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/199899.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/199899.jpg",
+    "la": 35.09823,
+    "lo": 136.9287
    },
    {
     "n": "ｓａｋｕｒａ．ｎａｇｏｙａ",
@@ -3765,7 +3769,9 @@
     "m": 560,
     "st": "笠寺",
     "ac": "笠寺駅から徒歩5分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/202059.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/202059.jpg",
+    "la": 35.09823,
+    "lo": 136.9287
    },
    {
     "n": "和のホテル新月　（旧：新月旅館）",
@@ -3773,7 +3779,9 @@
     "m": 570,
     "st": "笠寺",
     "ac": "JR笠寺駅より徒歩約5分。名鉄本笠寺駅より徒歩約5分。名古屋高速３号線 笠寺出口より約3分、呼続出口より約7分。",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/8471.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/8471.jpg",
+    "la": 35.09795,
+    "lo": 136.92897
    },
    {
     "n": "ビジネスホテル大生",
@@ -3781,7 +3789,9 @@
     "m": 930,
     "st": "大江（愛知）",
     "ac": "名鉄常滑・河和線『大江駅』より徒歩3分／JR『笠寺駅』より徒歩15分。日本ガイシ スポーツプラザまで徒歩15分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/13869.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/13869.jpg",
+    "la": 35.09249,
+    "lo": 136.91401
    },
    {
     "n": "現代風古民家／民泊",
@@ -3789,7 +3799,9 @@
     "m": 960,
     "st": "本笠寺",
     "ac": "本笠寺駅より徒歩で3分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/199610.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/199610.jpg",
+    "la": 35.10301,
+    "lo": 136.92923
    },
    {
     "n": "エクセルイン名古屋熱田",
@@ -3797,7 +3809,9 @@
     "m": 2830,
     "st": "伝馬町",
     "ac": "名古屋駅から地下鉄２０分　金山駅から地下鉄６分　最寄り駅「熱田神宮伝馬町」からホテルまで徒歩３分",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/6040.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/6040.jpg",
+    "la": 35.1194,
+    "lo": 136.91175
    },
    {
     "n": "名古屋ビジネスホテルサンクロック",
@@ -3805,11 +3819,13 @@
     "m": 2960,
     "st": "柴田",
     "ac": "柴田駅前すぐ。金山15分、名古屋駅25分。 名古屋中心、南区・熱田・東海市・知多方面・セントレアへのアクセスが便利です。",
-    "img": "https://img.travel.rakuten.co.jp/HIMG/90/73990.jpg"
+    "img": "https://img.travel.rakuten.co.jp/HIMG/90/73990.jpg",
+    "la": 35.07182,
+    "lo": 136.90929
    }
   ],
   "r": 3.0,
-  "at": "2026-12-14",
+  "at": "2026-12-17",
   "hubs": [
    {
     "name": "名古屋",
