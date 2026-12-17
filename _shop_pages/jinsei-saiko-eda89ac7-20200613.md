@@ -12,7 +12,9 @@ visited_date: "2020-06-13"
 source_video_title: "人生最高レストラン #163 ごちそう様 吉村崇さん（2020-06-13 TBS）"
 source_url: "https://www.tbs.co.jp/saikourestaurant/old/archive/20200613.html"
 group: "jinsei_saiko"
+hotpepper_url: "https://www.hotpepper.jp/strJ000650889/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/69/31/P032016931/P032016931_238.jpg"
 source_type: "tv"
 lat: 43.053875
 lng: 141.349716

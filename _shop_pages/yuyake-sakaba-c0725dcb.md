@@ -11,7 +11,9 @@ address: "東京都墨田区東駒形3-25-4"
 source_video_title: "夕焼け酒場 #528 墨田区本所吾妻橋「もつ焼 稲垣」（2025年 BS-TBS）"
 source_url: "https://bs.tbs.co.jp/yuyakesakaba/shop/2025.html#num528"
 group: "yuyake_sakaba"
+hotpepper_url: "https://www.hotpepper.jp/strJ000129422/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/cMaykJ2Ew8oxhOyY7KKDZgPcjOs.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/65/62/P037396562/P037396562_238.jpg"
 source_type: "tv"
 lat: 35.707863
 lng: 139.802292

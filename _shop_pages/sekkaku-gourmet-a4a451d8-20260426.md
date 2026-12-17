@@ -12,7 +12,9 @@ visited_date: "2026-04-26"
 source_video_title: "バナナマンのせっかくグルメ!! 長野県軽井沢町で絶品グルメ探し!（2026年4月26日 TBS）"
 source_url: "https://www.tbs.co.jp/sekkaku-g/archive/202604262/"
 group: "sekkaku_gourmet"
+hotpepper_url: "https://www.hotpepper.jp/strJ000819261/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/f5qmqikojUENAhx44bECNMsFmBK.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/09/58/P049180958/P049180958_238.jpg"
 source_type: "tv"
 lat: 36.343979
 lng: 138.610291

@@ -12,7 +12,9 @@ nearest_station: "穴水駅"
 source_video_title: "孤独のグルメ2024大晦日スペシャル 太平洋から日本海 五郎、北へ あの人たちの所まで。"
 group: "kodoku_no_gurume"
 tabelog_url: "https://tabelog.com/ishikawa/A1704/A170403/17003854/"
+hotpepper_url: "https://www.hotpepper.jp/strJ000885786/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/A4cVK2r2cOfmrYYRGBEnoVkgv1G.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/74/84/P037967484/P037967484_238.jpg"
 source_type: "drama"
 lat: 37.2305548
 lng: 136.9125817

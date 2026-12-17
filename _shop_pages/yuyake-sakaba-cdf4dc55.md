@@ -11,7 +11,9 @@ address: "東京都品川区上大崎2-18-14 生井ビル2F"
 source_video_title: "夕焼け酒場 #322 品川区上大崎「居酒屋 友」（2021年 BS-TBS）"
 source_url: "https://bs.tbs.co.jp/yuyakesakaba/shop/2021.html#num322"
 group: "yuyake_sakaba"
+hotpepper_url: "https://www.hotpepper.jp/strJ000131959/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/cMaykJ2Ew8oxhOyY7KKDZgPcjOs.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/63/63/P012336363/P012336363_238.jpg"
 source_type: "tv"
 lat: 35.6357
 lng: 139.714859
