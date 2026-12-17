@@ -12,7 +12,9 @@ visited_date: "2007-01-09"
 source_video_title: "吉田類の酒場放浪記 #172 飯田橋「島」（2007-01-09 BS-TBS）"
 source_url: "https://bs.tbs.co.jp/sakaba/shop/172.html"
 group: "sakaba_horoki"
+hotpepper_url: "https://www.hotpepper.jp/strJ000103435/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/25/46/P036902546/P036902546_238.jpg"
 source_type: "tv"
 lat: 35.699612
 lng: 139.745865

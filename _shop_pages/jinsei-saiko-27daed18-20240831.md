@@ -12,7 +12,9 @@ visited_date: "2024-08-31"
 source_video_title: "人生最高レストラン ごちそう様 タカアンドトシさん（2024-08-31 TBS）"
 source_url: "https://www.tbs.co.jp/saikourestaurant/oldv8/202408311/"
 group: "jinsei_saiko"
+hotpepper_url: "https://www.hotpepper.jp/strJ001195000/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/c22w9jg6fOKBaILsxT1a9gR7Ajd.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/29/98/P051862998/P051862998_238.jpg"
 source_type: "tv"
 lat: 43.056576
 lng: 141.352249

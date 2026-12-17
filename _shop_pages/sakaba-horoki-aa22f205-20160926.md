@@ -12,7 +12,9 @@ visited_date: "2016-09-26"
 source_video_title: "吉田類の酒場放浪記 #740 奈良「いづみ」（2016-09-26 BS-TBS）"
 source_url: "https://bs.tbs.co.jp/sakaba/shop/740.html"
 group: "sakaba_horoki"
+hotpepper_url: "https://www.hotpepper.jp/strJ000497210/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/hDDHfw4aNAaYauPQkByeVlUjZtF.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/46/52/P020394652/P020394652_238.jpg"
 source_type: "tv"
 lat: 34.681137
 lng: 135.830154
