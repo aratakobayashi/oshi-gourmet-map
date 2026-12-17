@@ -9,11 +9,11 @@ permalink: /groups/rosenbus/nerima/
 shop_count: 5
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-9891bbad-20210613"
   - "rosenbus-89131d38-20260405"
   - "rosenbus-4e225d4f-20260405"
   - "rosenbus-6cc95176-20260405"
   - "rosenbus-264e73f1-20221030"
-  - "rosenbus-9891bbad-20210613"
 siblings:
   - ["江東区", "/groups/rosenbus/koto/", 21]
   - ["港区", "/groups/rosenbus/minato/", 21]

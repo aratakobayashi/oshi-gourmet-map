@@ -9,19 +9,19 @@ permalink: /groups/news/shibuya/
 shop_count: 13
 parent_url: /groups/news/tokyo/
 ids:
+  - "gochi-8385adce-20240912"
+  - "gochi-c2e19490-20240704"
+  - "gochi-00bef0a3-20240229"
+  - "gochi-095d9f18-20200611"
+  - "gochi-2c3bb373-20200611"
   - "gochi-37d5067e-20251120"
   - "gochi-2ecdceb6-20250619"
   - "gochi-3469fce2-20241010"
-  - "gochi-8385adce-20240912"
   - "gochi-e3fb663b-20240829"
-  - "gochi-c2e19490-20240704"
-  - "gochi-00bef0a3-20240229"
   - "gochi-b73046ee-20230713"
   - "gochi-eaf8ea16-20211202"
   - "gochi-6ef3f07b-20210128"
   - "gochi-4ef2570c-20200625"
-  - "gochi-095d9f18-20200611"
-  - "gochi-2c3bb373-20200611"
 siblings:
   - ["港区", "/groups/news/minato/", 37]
   - ["千代田区", "/groups/news/chiyoda/", 25]

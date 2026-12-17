@@ -8,13 +8,13 @@ area_name: "中野区"
 permalink: /groups/yuyake-sakaba/nakano/
 shop_count: 9
 ids:
+  - "yuyake_sakaba-89769baa-"
+  - "yuyake_sakaba-06634418-"
   - "yuyake_sakaba-f61e1b42-"
   - "yuyake_sakaba-02238000-"
   - "yuyake_sakaba-0ca15a19-"
-  - "yuyake_sakaba-89769baa-"
   - "yuyake_sakaba-5464330e-"
   - "yuyake_sakaba-79844594-"
-  - "yuyake_sakaba-06634418-"
   - "yuyake_sakaba-7f716750-"
   - "yuyake_sakaba-b61fb7ea-"
 siblings:

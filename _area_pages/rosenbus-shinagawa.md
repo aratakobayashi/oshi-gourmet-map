@@ -9,9 +9,9 @@ permalink: /groups/rosenbus/shinagawa/
 shop_count: 8
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-0a492d45-20251207"
   - "rosenbus-ccccbc55-20260705"
   - "rosenbus-f18c60af-20260208"
-  - "rosenbus-0a492d45-20251207"
   - "rosenbus-f2c26924-20251207"
   - "rosenbus-bb0aa632-20251207"
   - "rosenbus-7e5465e1-20241020"

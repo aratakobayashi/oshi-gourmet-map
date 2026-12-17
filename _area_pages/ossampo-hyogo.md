@@ -8,9 +8,9 @@ area_name: "兵庫"
 permalink: /groups/ossampo/hyogo/
 shop_count: 3
 ids:
+  - "ossampo-9fd5dac7-20251129"
   - "ossampo-38ee53ee-20251129"
   - "ossampo-3c5552de-20251129"
-  - "ossampo-9fd5dac7-20251129"
 siblings: []
 others:
   - ["otonatabi", "/groups/otonatabi/hyogo/", 74]

@@ -8,10 +8,10 @@ area_name: "栃木"
 permalink: /groups/jo1/tochigi/
 shop_count: 4
 ids:
-  - "jo1-8bcaecb2-20231113"
-  - "jo1-84598671-20231113"
   - "jo1-d613a862-"
   - "jo1-bf029468-"
+  - "jo1-8bcaecb2-20231113"
+  - "jo1-84598671-20231113"
 siblings:
   - ["東京", "/groups/jo1/tokyo/", 29]
   - ["神奈川", "/groups/jo1/kanagawa/", 9]

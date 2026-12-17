@@ -8,9 +8,10 @@ area_name: "品川区"
 permalink: /groups/shojikisanpo/shinagawa/
 shop_count: 15
 ids:
+  - "shojikisanpo-f9b82410-20170722"
+  - "shojikisanpo-c038a564-20130126"
   - "shojikisanpo-a700b8ad-20180324"
   - "shojikisanpo-ffb925da-20170722"
-  - "shojikisanpo-f9b82410-20170722"
   - "shojikisanpo-b006d666-20151017"
   - "shojikisanpo-a9bf9729-20150321"
   - "shojikisanpo-10ff6e75-20150321"
@@ -20,7 +21,6 @@ ids:
   - "shojikisanpo-1e800319-20130907"
   - "shojikisanpo-e44f2c1f-20130907"
   - "shojikisanpo-999df7a4-20130907"
-  - "shojikisanpo-c038a564-20130126"
   - "shojikisanpo-25136709-20120714"
   - "shojikisanpo-6da36f35-20120714"
 siblings:

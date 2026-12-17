@@ -8,12 +8,12 @@ area_name: "愛知"
 permalink: /groups/machichuka/aichi/
 shop_count: 13
 ids:
+  - "machichuka-cbd724c9-20261116"
+  - "machichuka-7e426731-20230605"
   - "machichuka-96f72d51-20261116"
   - "machichuka-e5ed6ab9-20261116"
   - "machichuka-905eb7cc-20261116"
-  - "machichuka-cbd724c9-20261116"
   - "machichuka-411dd787-20230605"
-  - "machichuka-7e426731-20230605"
   - "machichuka-6af9e34d-20230605"
   - "machichuka-5a69b295-20230605"
   - "machichuka-c54c7415-20211214"

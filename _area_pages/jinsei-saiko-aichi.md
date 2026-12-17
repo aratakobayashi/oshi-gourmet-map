@@ -9,15 +9,15 @@ permalink: /groups/jinsei-saiko/aichi/
 shop_count: 13
 ids:
   - "jinsei_saiko-9a7d6bad-20260718"
+  - "jinsei_saiko-2838b464-20240921"
+  - "jinsei_saiko-0c9090bb-20230114"
   - "jinsei_saiko-b44d01e6-20251220"
   - "jinsei_saiko-3dfe9579-20251115"
   - "jinsei_saiko-b6b7eaf0-20251115"
   - "jinsei_saiko-61b918b7-20251115"
-  - "jinsei_saiko-2838b464-20240921"
   - "jinsei_saiko-979b1517-20240608"
   - "jinsei_saiko-ea3cf85d-20230715"
   - "jinsei_saiko-c652c755-20230506"
-  - "jinsei_saiko-0c9090bb-20230114"
   - "jinsei_saiko-e54ac39b-20220924"
   - "jinsei_saiko-ccbf51e1-20210410"
   - "jinsei_saiko-92f230d4-20201107"

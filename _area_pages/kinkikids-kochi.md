@@ -8,8 +8,8 @@ area_name: "高知"
 permalink: /groups/kinkikids/kochi/
 shop_count: 4
 ids:
-  - "kinkikids-2076ec1f-20220423"
   - "kinkikids-184ba032-20220423"
+  - "kinkikids-2076ec1f-20220423"
   - "kinkikids-11_1-20220423"
   - "kinkikids-8a7a5dc6-20220423"
 siblings:

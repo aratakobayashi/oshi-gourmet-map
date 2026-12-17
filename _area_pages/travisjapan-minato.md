@@ -11,8 +11,8 @@ parent_url: /groups/travisjapan/tokyo/
 ids:
   - "travisjapan-af1ce5e1-20260603"
   - "travisjapan-339a01bf-20231024"
-  - "travisjapan-mercer_brunch_roppon-"
   - "travisjapan-mugen-"
+  - "travisjapan-mercer_brunch_roppon-"
 siblings:
   - ["江東区", "/groups/travisjapan/koto/", 3]
   - ["渋谷区", "/groups/travisjapan/shibuya/", 3]

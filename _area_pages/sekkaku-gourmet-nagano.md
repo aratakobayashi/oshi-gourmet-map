@@ -8,11 +8,11 @@ area_name: "長野"
 permalink: /groups/sekkaku-gourmet/nagano/
 shop_count: 6
 ids:
+  - "sekkaku_gourmet-79778cdd-20260426"
+  - "sekkaku_gourmet-a4a451d8-20260426"
   - "sekkaku_gourmet-0ab4ab8f-20260510"
   - "sekkaku_gourmet-5f8e9289-20260426"
-  - "sekkaku_gourmet-79778cdd-20260426"
   - "sekkaku_gourmet-04038b48-20260426"
-  - "sekkaku_gourmet-a4a451d8-20260426"
   - "sekkaku_gourmet-766481ad-20260426"
 siblings:
   - ["静岡", "/groups/sekkaku-gourmet/shizuoka/", 12]

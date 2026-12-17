@@ -9,11 +9,11 @@ permalink: /groups/jinsei-saiko/nagano/
 shop_count: 7
 ids:
   - "jinsei_saiko-4c15ac42-20250719"
+  - "jinsei_saiko-2d1a5682-20231028"
+  - "jinsei_saiko-88a9256a-20221029"
   - "jinsei_saiko-6e417688-20250118"
   - "jinsei_saiko-b1da260b-20240224"
-  - "jinsei_saiko-2d1a5682-20231028"
   - "jinsei_saiko-313a3523-20230211"
-  - "jinsei_saiko-88a9256a-20221029"
   - "jinsei_saiko-995e572a-20220423"
 siblings:
   - ["東京", "/groups/jinsei-saiko/tokyo/", 404]

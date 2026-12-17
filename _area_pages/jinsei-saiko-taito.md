@@ -9,15 +9,15 @@ permalink: /groups/jinsei-saiko/taito/
 shop_count: 10
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
-  - "jinsei_saiko-ba206e2e-20241026"
-  - "jinsei_saiko-cc70e989-20240224"
   - "jinsei_saiko-4e6b90a4-20230506"
-  - "jinsei_saiko-de47101a-20221119"
   - "jinsei_saiko-bf63158d-20220115"
   - "jinsei_saiko-7c1b870e-20210403"
+  - "jinsei_saiko-5b503991-20200118"
+  - "jinsei_saiko-ba206e2e-20241026"
+  - "jinsei_saiko-cc70e989-20240224"
+  - "jinsei_saiko-de47101a-20221119"
   - "jinsei_saiko-543c5341-20210320"
   - "jinsei_saiko-3557935e-20200208"
-  - "jinsei_saiko-5b503991-20200118"
   - "jinsei_saiko-3a08ee7c-20200104"
 siblings:
   - ["港区", "/groups/jinsei-saiko/minato/", 84]

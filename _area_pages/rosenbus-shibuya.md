@@ -9,12 +9,12 @@ permalink: /groups/rosenbus/shibuya/
 shop_count: 20
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-5b015645-20241020"
   - "rosenbus-d3f1575e-20260322"
   - "rosenbus-c10ef172-20260201"
   - "rosenbus-0dab50e6-20251207"
   - "rosenbus-f6f84380-20251207"
   - "rosenbus-32641ca0-20241020"
-  - "rosenbus-5b015645-20241020"
   - "rosenbus-e0ac726c-20240407"
   - "rosenbus-abf24026-20240204"
   - "rosenbus-cbd5b042-20231119"

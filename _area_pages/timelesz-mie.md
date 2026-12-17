@@ -8,9 +8,9 @@ area_name: "三重"
 permalink: /groups/timelesz/mie/
 shop_count: 3
 ids:
+  - "timelesz-fadd6c91-20250927"
   - "timelesz-db83f579-"
   - "timelesz-790cc89f-"
-  - "timelesz-fadd6c91-20250927"
 siblings:
   - ["東京", "/groups/timelesz/tokyo/", 41]
   - ["静岡", "/groups/timelesz/shizuoka/", 4]

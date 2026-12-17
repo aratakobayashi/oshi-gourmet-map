@@ -9,13 +9,13 @@ permalink: /groups/jo1/kanagawa/
 shop_count: 9
 ids:
   - "sixtones-enoshima-kaisaku"
+  - "jo1-09af4896-20240927"
   - "jo1-ce7f9122-20241011"
   - "jo1-dcb75c87-20241011"
   - "jo1-ae29c021-20241011"
   - "jo1-f99b288f-20241011"
   - "jo1-c6fc9387-20241011"
   - "jo1-baf5267c-20240927"
-  - "jo1-09af4896-20240927"
   - "burari-3f494c59-20221022"
 siblings:
   - ["東京", "/groups/jo1/tokyo/", 29]

@@ -8,8 +8,8 @@ area_name: "長野"
 permalink: /groups/timelesz/nagano/
 shop_count: 3
 ids:
-  - "timelesz-6b864d4d-20260728"
   - "timelesz-466a6542-20260728"
+  - "timelesz-6b864d4d-20260728"
   - "timelesz-7d382f6a-20260728"
 siblings:
   - ["東京", "/groups/timelesz/tokyo/", 41]

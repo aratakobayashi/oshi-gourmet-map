@@ -9,6 +9,8 @@ permalink: /groups/machichuka/suginami/
 shop_count: 19
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-11d5b6dc-20211228"
+  - "machichuka-ae6e976a-20190603"
   - "machichuka-8a59b78f-20260406"
   - "machichuka-b69e974b-20260119"
   - "machichuka-25e9f56a-20250825"
@@ -18,14 +20,12 @@ ids:
   - "machichuka-c8b67679-20220524"
   - "machichuka-03167b4b-20220524"
   - "machichuka-de39732b-20211228"
-  - "machichuka-11d5b6dc-20211228"
   - "machichuka-2ef15445-20211005"
   - "machichuka-2c394902-20200106"
   - "machichuka-8ac201db-20190603"
   - "machichuka-e679e4cb-20190603"
   - "machichuka-a7f6ccbf-20190603"
   - "machichuka-6616f9f4-20190603"
-  - "machichuka-ae6e976a-20190603"
   - "machichuka-4a95af3f-20190513"
   - "machichuka-a1c085e4-20190513"
 siblings:

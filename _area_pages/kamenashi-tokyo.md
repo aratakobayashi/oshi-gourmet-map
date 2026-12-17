@@ -11,7 +11,6 @@ ids:
   - "kamenashi-e2f413b9-20260822"
   - "kamenashi-b569fad1-20260815"
   - "kamenashi-be0b36e8-20260530"
-  - "gochi-b0c5fd14-20260312"
   - "kamenashi-ushigoro_s_ginza-20250816"
   - "kamenashi-9398d442-202508"
   - "kattun-c44a048d-"
@@ -29,10 +28,11 @@ ids:
   - "kamenashi-34069a08-202405"
   - "kamenashi-e27eb84b-202404"
   - "kamenashi-hohokam_diner-20240413"
-  - "gochi-09a1d46c-20240314"
   - "kamenashi-5a0737a4-20240127"
   - "kamenashi-223-202401"
   - "kamenashi-a69bae32-20231213"
+  - "gochi-b0c5fd14-20260312"
+  - "gochi-09a1d46c-20240314"
   - "gochi-bd0a1e01-20211104"
 siblings:
   - ["大阪", "/groups/kamenashi/osaka/", 4]

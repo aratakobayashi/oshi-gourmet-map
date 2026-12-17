@@ -9,6 +9,7 @@ permalink: /groups/sakaba-horoki/minato/
 shop_count: 18
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-ce2c6271-20101227"
   - "sakaba_horoki-b9f9a751-20240513"
   - "sakaba_horoki-de5af2aa-20230724"
   - "sakaba_horoki-b9dfe83a-20221226"
@@ -20,7 +21,6 @@ ids:
   - "sakaba_horoki-6c05d4d5-20120924"
   - "sakaba_horoki-911e9cc3-20120924"
   - "sakaba_horoki-44155d36-20110110"
-  - "sakaba_horoki-ce2c6271-20101227"
   - "sakaba_horoki-5641949b-20090928"
   - "sakaba_horoki-e4d2f506-20071009"
   - "sakaba_horoki-d144b082-20071009"

@@ -9,12 +9,12 @@ permalink: /groups/burari/meguro/
 shop_count: 15
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-1a3def5e-20240608"
+  - "burari-5ec3f4b5-20230401"
   - "burari-3847dbff-20261107"
   - "burari-e4d6d8e9-20250920"
   - "burari-41801a79-20250301"
   - "burari-c3450d89-20241005"
-  - "burari-1a3def5e-20240608"
-  - "burari-5ec3f4b5-20230401"
   - "burari-ee34b943-20220528"
   - "burari-a9da7290-20211120"
   - "burari-da4ab180-20210501"

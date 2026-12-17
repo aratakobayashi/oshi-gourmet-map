@@ -9,8 +9,9 @@ permalink: /groups/sakaba-horoki/adachi/
 shop_count: 28
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
-  - "sakaba_horoki-4531064f-20250303"
   - "sakaba_horoki-3bba8be5-20250106"
+  - "sakaba_horoki-49e51b15-20050905"
+  - "sakaba_horoki-4531064f-20250303"
   - "sakaba_horoki-ca66eac9-20241216"
   - "sakaba_horoki-d17f89fb-20230320"
   - "sakaba_horoki-033cfade-20221003"
@@ -36,7 +37,6 @@ ids:
   - "sakaba_horoki-cd1a795e-20080204"
   - "sakaba_horoki-8c37d8e1-20080204"
   - "sakaba_horoki-7f391abc-20050905"
-  - "sakaba_horoki-49e51b15-20050905"
 siblings:
   - ["世田谷区", "/groups/sakaba-horoki/setagaya/", 47]
   - ["新宿区", "/groups/sakaba-horoki/shinjuku/", 44]

@@ -9,8 +9,8 @@ permalink: /groups/kismai/shibuya/
 shop_count: 3
 parent_url: /groups/kismai/tokyo/
 ids:
-  - "burari-64f8c3ca-20250125"
   - "kismai-san_francisco_peaks-"
+  - "burari-64f8c3ca-20250125"
   - "kismai-ordinary_cafe-"
 siblings:
   - ["東京", "/groups/kismai/tokyo/", 12]

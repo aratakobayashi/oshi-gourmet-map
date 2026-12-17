@@ -11,11 +11,11 @@ parent_url: /groups/sixtones/tokyo/
 ids:
   - "sixtones-cafe_accueil-"
   - "sixtones-428441dc-20250124"
-  - "sixtones-5d896d96-"
   - "sixtones-seafood_bar_ermitage-"
-  - "sixtones-initial_omotesando-"
   - "sixtones-pizza_slice-20230501"
   - "sixtones-d5eb52bc-20191026"
+  - "sixtones-5d896d96-"
+  - "sixtones-initial_omotesando-"
 siblings:
   - ["港区", "/groups/sixtones/minato/", 12]
   - ["新宿区", "/groups/sixtones/shinjuku/", 8]

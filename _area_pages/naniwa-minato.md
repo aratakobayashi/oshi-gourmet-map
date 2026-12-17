@@ -9,6 +9,7 @@ permalink: /groups/naniwa/minato/
 shop_count: 10
 parent_url: /groups/naniwa/tokyo/
 ids:
+  - "naniwa-3692a4dc-20230818"
   - "naniwa-neo_nice_burger-20260123"
   - "naniwa-6e681b2c-20260123"
   - "naniwa-glace_letoile-20250411"
@@ -16,7 +17,6 @@ ids:
   - "naniwa-51fb8923-20231103"
   - "naniwa-kakigori_cafe_bar_ye-20231103"
   - "naniwa-tera_cafe_shien_zojo-20231020"
-  - "naniwa-3692a4dc-20230818"
   - "naniwa-88584f67-20230721"
   - "naniwa-pst-20210820"
 siblings:

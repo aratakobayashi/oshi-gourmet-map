@@ -9,24 +9,24 @@ permalink: /groups/gochi/chuo/
 shop_count: 19
 parent_url: /groups/gochi/tokyo/
 ids:
+  - "gochi-e2d81403-20241024"
+  - "gochi-a3987f0d-20240411"
+  - "gochi-fe546276-20220630"
+  - "gochi-b723e094-20220506"
+  - "gochi-6f05db03-20210923"
+  - "gochi-b6aaf9e0-20210812"
+  - "gochi-c7dd7306-20200827"
   - "gochi-c64ad1e0-20261001"
   - "gochi-b0c5fd14-20260312"
   - "gochi-9471ac76-20260212"
   - "gochi-c52e02c8-20250227"
-  - "gochi-e2d81403-20241024"
   - "gochi-b0dc1bdd-20240620"
-  - "gochi-a3987f0d-20240411"
   - "gochi-68018173-20240215"
   - "gochi-8b10ee34-20231109"
   - "gochi-f90afe02-20230622"
-  - "gochi-fe546276-20220630"
   - "gochi-fdeae3a5-20220609"
-  - "gochi-b723e094-20220506"
-  - "gochi-6f05db03-20210923"
   - "gochi-7e677d1c-20210916"
-  - "gochi-b6aaf9e0-20210812"
   - "gochi-685ae584-20201225"
-  - "gochi-c7dd7306-20200827"
   - "gochi-afb79b0e-20200618"
 siblings:
   - ["港区", "/groups/gochi/minato/", 37]

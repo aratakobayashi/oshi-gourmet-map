@@ -9,9 +9,9 @@ permalink: /groups/zip/minato/
 shop_count: 3
 parent_url: /groups/zip/tokyo/
 ids:
+  - "zip-11d59b00-20220615"
   - "zip-0e3eebd1-20240523"
   - "zip-91f26569-20231213"
-  - "zip-11d59b00-20220615"
 siblings:
   - ["渋谷区", "/groups/zip/shibuya/", 7]
   - ["新宿区", "/groups/zip/shinjuku/", 5]

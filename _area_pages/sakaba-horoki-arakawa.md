@@ -9,8 +9,9 @@ permalink: /groups/sakaba-horoki/arakawa/
 shop_count: 19
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
-  - "sakaba_horoki-c78e129a-20240715"
   - "sakaba_horoki-5e8d6428-20240115"
+  - "sakaba_horoki-b6e60a9c-20110207"
+  - "sakaba_horoki-c78e129a-20240715"
   - "sakaba_horoki-54f01402-20210405"
   - "sakaba_horoki-54756ef2-20201109"
   - "sakaba_horoki-3f074387-20190520"
@@ -21,7 +22,6 @@ ids:
   - "sakaba_horoki-51cbd6a1-20160321"
   - "sakaba_horoki-7b9b5f41-20151214"
   - "sakaba_horoki-48f04fa1-20150511"
-  - "sakaba_horoki-b6e60a9c-20110207"
   - "sakaba_horoki-47f1e6be-20110207"
   - "sakaba_horoki-9b69e7f5-20100329"
   - "sakaba_horoki-2721724f-20100329"

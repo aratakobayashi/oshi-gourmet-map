@@ -8,10 +8,10 @@ area_name: "宮城"
 permalink: /groups/sakaba-horoki/miyagi/
 shop_count: 7
 ids:
+  - "sakaba_horoki-224a0d08-20170925"
   - "sakaba_horoki-d41d353a-20171009"
   - "sakaba_horoki-3977a5b9-20171002"
   - "sakaba_horoki-a0c9476f-20171002"
-  - "sakaba_horoki-224a0d08-20170925"
   - "sakaba_horoki-e28bb0ff-20170925"
   - "sakaba_horoki-6f09398b-20170918"
   - "sakaba_horoki-5869d90b-20170911"

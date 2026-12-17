@@ -8,6 +8,7 @@ area_name: "三重"
 permalink: /groups/sakaba-horoki/mie/
 shop_count: 8
 ids:
+  - "sakaba_horoki-f5d14821-20091012"
   - "sakaba_horoki-064e3d0a-20250101"
   - "sakaba_horoki-5d53359d-20250101"
   - "sakaba_horoki-556c94ab-20250101"
@@ -15,7 +16,6 @@ ids:
   - "sakaba_horoki-edb2da83-20250101"
   - "sakaba_horoki-46d16811-20180101"
   - "sakaba_horoki-eeb5b08d-20091102"
-  - "sakaba_horoki-f5d14821-20091012"
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
   - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]

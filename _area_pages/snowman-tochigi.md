@@ -10,8 +10,8 @@ shop_count: 4
 ids:
   - "ff8a917f"
   - "f79e0ba9"
-  - "ab24cee8"
   - "1f3ce9cf"
+  - "ab24cee8"
 siblings:
   - ["東京", "/groups/snowman/tokyo/", 64]
   - ["埼玉", "/groups/snowman/saitama/", 9]

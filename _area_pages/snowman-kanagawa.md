@@ -8,13 +8,13 @@ area_name: "神奈川"
 permalink: /groups/snowman/kanagawa/
 shop_count: 8
 ids:
-  - "snowman-d65d4fd5-20250601"
   - "snowman-d82827ef-20250213"
   - "2ddca340"
+  - "be79694a"
+  - "snowman-d65d4fd5-20250601"
   - "49bfa5e1"
   - "b60b5d96"
   - "ea88757d"
-  - "be79694a"
   - "6509c28b"
 siblings:
   - ["東京", "/groups/snowman/tokyo/", 64]

@@ -8,10 +8,10 @@ area_name: "山口"
 permalink: /groups/sakaba-horoki/yamaguchi/
 shop_count: 6
 ids:
+  - "sakaba_horoki-37b39d0b-20130715"
   - "sakaba_horoki-03ee3101-20221231"
   - "sakaba_horoki-b7c635bb-20130729"
   - "sakaba_horoki-c6671066-20130722"
-  - "sakaba_horoki-37b39d0b-20130715"
   - "sakaba_horoki-8b2af9a9-20130708"
   - "sakaba_horoki-a3c9e567-20130701"
 siblings:

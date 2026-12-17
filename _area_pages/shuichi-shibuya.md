@@ -9,12 +9,12 @@ permalink: /groups/shuichi/shibuya/
 shop_count: 6
 parent_url: /groups/shuichi/tokyo/
 ids:
+  - "shuichi-8e8027db-20250524"
   - "shuichi-1cefe0c3-20260628"
   - "shuichi-b32b9599-20260314"
   - "shuichi-0f498143-20260131"
   - "shuichi-5216348c-20251206"
   - "shuichi-02fbec8e-20250614"
-  - "shuichi-8e8027db-20250524"
 siblings:
   - ["世田谷区", "/groups/shuichi/setagaya/", 5]
   - ["港区", "/groups/shuichi/minato/", 5]

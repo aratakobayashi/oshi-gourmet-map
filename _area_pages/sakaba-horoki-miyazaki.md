@@ -8,12 +8,12 @@ area_name: "宮崎"
 permalink: /groups/sakaba-horoki/miyazaki/
 shop_count: 6
 ids:
+  - "sakaba_horoki-3a3cc80f-20181001"
+  - "sakaba_horoki-3c6031a5-20180924"
   - "sakaba_horoki-98bd80bf-20181022"
   - "sakaba_horoki-9e16710a-20181022"
   - "sakaba_horoki-a39e72db-20181015"
   - "sakaba_horoki-e58eba5c-20181008"
-  - "sakaba_horoki-3a3cc80f-20181001"
-  - "sakaba_horoki-3c6031a5-20180924"
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
   - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]

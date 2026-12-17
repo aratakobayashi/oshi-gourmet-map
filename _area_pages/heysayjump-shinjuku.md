@@ -10,13 +10,13 @@ shop_count: 8
 parent_url: /groups/heysayjump/tokyo/
 ids:
   - "heysayjump-bee-20170201"
+  - "heysayjump-f83ecf9a-"
   - "heysayjump-0286c585-20160303"
   - "heysayjump-bwcafe-"
   - "heysayjump-tak_cafe-"
   - "heysayjump-snowy_village-"
   - "heysayjump-b9d2eaed-"
   - "heysayjump-b35ba790-"
-  - "heysayjump-f83ecf9a-"
 siblings:
   - ["中央区", "/groups/heysayjump/chuo/", 12]
   - ["渋谷区", "/groups/heysayjump/shibuya/", 8]

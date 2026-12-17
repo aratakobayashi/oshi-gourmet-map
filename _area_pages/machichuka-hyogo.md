@@ -8,11 +8,11 @@ area_name: "兵庫"
 permalink: /groups/machichuka/hyogo/
 shop_count: 5
 ids:
-  - "machichuka-077d7928-20261207"
   - "machichuka-8a6008e0-20261207"
+  - "machichuka-229656f3-20231016"
+  - "machichuka-077d7928-20261207"
   - "machichuka-4ba695e1-20250102"
   - "machichuka-d9f00b3b-20231016"
-  - "machichuka-229656f3-20231016"
 siblings:
   - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]

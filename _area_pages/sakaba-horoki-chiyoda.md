@@ -9,10 +9,12 @@ permalink: /groups/sakaba-horoki/chiyoda/
 shop_count: 20
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-1d476ccc-20191021"
+  - "sakaba_horoki-a1c57ea8-20110620"
+  - "sakaba_horoki-e39c12bf-20070109"
   - "sakaba_horoki-160071f8-20240422"
   - "sakaba_horoki-2c18da0c-20191028"
   - "sakaba_horoki-e6833aaa-20191028"
-  - "sakaba_horoki-1d476ccc-20191021"
   - "sakaba_horoki-c69634c3-20180416"
   - "sakaba_horoki-00f18e51-20160111"
   - "sakaba_horoki-b4b7eae3-20151228"
@@ -21,14 +23,12 @@ ids:
   - "sakaba_horoki-9589db9d-20150316"
   - "sakaba_horoki-bcdc72bb-20150309"
   - "sakaba_horoki-8fa80d5d-20120416"
-  - "sakaba_horoki-a1c57ea8-20110620"
   - "sakaba_horoki-75efb1bf-20100322"
   - "sakaba_horoki-c865d591-20100111"
   - "sakaba_horoki-a85fd658-20080110"
   - "sakaba_horoki-24474d23-20071206"
   - "sakaba_horoki-a2bd776b-20071204"
   - "sakaba_horoki-b98d9027-20071204"
-  - "sakaba_horoki-e39c12bf-20070109"
 siblings:
   - ["世田谷区", "/groups/sakaba-horoki/setagaya/", 47]
   - ["新宿区", "/groups/sakaba-horoki/shinjuku/", 44]

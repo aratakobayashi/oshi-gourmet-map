@@ -77,12 +77,6 @@ ids:
   - "kodoku_no_gurume-41d621a0-"
   - "kodoku_no_gurume-84b06962-"
   - "kodoku_no_gurume-a960c5c7-"
-  - "kodoku_no_gurume-991c519b-"
-  - "kodoku_no_gurume-38faf63c-"
-  - "kodoku_no_gurume-2eca520c-"
-  - "kodoku_no_gurume-4f784040-"
-  - "kodoku_no_gurume-c8d36684-"
-  - "kodoku_no_gurume-16bbe494-"
   - "kodoku_no_gurume-b768e841-"
   - "kodoku_no_gurume-7d53ea53-"
   - "kodoku_no_gurume-efe4ef60-"
@@ -96,6 +90,12 @@ ids:
   - "3de966d7"
   - "dbf1c3d0"
   - "6e5bac55"
+  - "kodoku_no_gurume-991c519b-"
+  - "kodoku_no_gurume-38faf63c-"
+  - "kodoku_no_gurume-2eca520c-"
+  - "kodoku_no_gurume-4f784040-"
+  - "kodoku_no_gurume-c8d36684-"
+  - "kodoku_no_gurume-16bbe494-"
 siblings:
   - ["神奈川", "/groups/kodoku-no-gurume/kanagawa/", 20]
   - ["千葉", "/groups/kodoku-no-gurume/chiba/", 9]

@@ -8,10 +8,10 @@ area_name: "港区"
 permalink: /groups/shojikisanpo/minato/
 shop_count: 9
 ids:
+  - "shojikisanpo-725bac19-20151205"
   - "shojikisanpo-2c67280e-20171111"
   - "shojikisanpo-a53e0a88-20171111"
   - "shojikisanpo-2ed88a81-20151212"
-  - "shojikisanpo-725bac19-20151205"
   - "shojikisanpo-b13d51a4-20150919"
   - "shojikisanpo-93139df1-20150919"
   - "shojikisanpo-4296f44e-20150502"

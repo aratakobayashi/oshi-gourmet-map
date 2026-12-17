@@ -9,8 +9,8 @@ permalink: /groups/burari/itabashi/
 shop_count: 8
 parent_url: /groups/burari/tokyo/
 ids:
-  - "burari-ac5bf2d4-20260117"
   - "burari-66af98d4-20250111"
+  - "burari-ac5bf2d4-20260117"
   - "burari-f137c204-20230902"
   - "burari-8145ee3e-20230902"
   - "burari-e1296689-20200725"

@@ -9,17 +9,18 @@ permalink: /groups/rosenbus/koto/
 shop_count: 21
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-1869d1fa-20241124"
+  - "rosenbus-2c89a821-20241006"
+  - "rosenbus-1c73704b-20240324"
+  - "rosenbus-fab4334b-20240317"
+  - "rosenbus-9deb2708-20211003"
   - "rosenbus-5ad20665-20260823"
   - "rosenbus-7115739f-20251102"
   - "rosenbus-c1793438-20250720"
-  - "rosenbus-1869d1fa-20241124"
-  - "rosenbus-2c89a821-20241006"
   - "rosenbus-3eea3590-20241006"
-  - "rosenbus-1c73704b-20240324"
   - "rosenbus-f62eff47-20240317"
   - "rosenbus-b5f5608a-20240317"
   - "rosenbus-85ec8369-20240317"
-  - "rosenbus-fab4334b-20240317"
   - "rosenbus-1818356b-20240225"
   - "rosenbus-cf879b55-20231008"
   - "rosenbus-5f97bcef-20230716"
@@ -29,7 +30,6 @@ ids:
   - "rosenbus-850b23c5-20230702"
   - "rosenbus-92432f43-20220724"
   - "rosenbus-9e031268-20220724"
-  - "rosenbus-9deb2708-20211003"
 siblings:
   - ["港区", "/groups/rosenbus/minato/", 21]
   - ["中央区", "/groups/rosenbus/chuo/", 20]

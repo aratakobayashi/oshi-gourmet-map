@@ -8,12 +8,12 @@ area_name: "埼玉"
 permalink: /groups/jinsei-saiko/saitama/
 shop_count: 9
 ids:
+  - "jinsei_saiko-918f105b-20210717"
   - "jinsei_saiko-cddeff28-20240914"
   - "jinsei_saiko-f5334e3c-20240203"
   - "jinsei_saiko-7ef8756b-20230812"
   - "jinsei_saiko-b4b19e74-20230812"
   - "jinsei_saiko-8cba3fb8-20230429"
-  - "jinsei_saiko-918f105b-20210717"
   - "jinsei_saiko-5976ab2c-20210220"
   - "jinsei_saiko-f513abc4-20200208"
   - "jinsei_saiko-c011a343-20191012"

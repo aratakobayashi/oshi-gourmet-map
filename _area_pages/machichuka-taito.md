@@ -9,6 +9,9 @@ permalink: /groups/machichuka/taito/
 shop_count: 24
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-05219035-20200330"
+  - "machichuka-704fa283-20191028"
+  - "machichuka-177d5b8e-20191021"
   - "machichuka-f65c08de-20240902"
   - "machichuka-0116d40b-20240624"
   - "machichuka-d9af78f9-20240624"
@@ -19,11 +22,8 @@ ids:
   - "machichuka-a93d4dc3-20210405"
   - "machichuka-36f22659-20210405"
   - "machichuka-d0ef8b2d-20200330"
-  - "machichuka-05219035-20200330"
-  - "machichuka-704fa283-20191028"
   - "machichuka-86af7dac-20191028"
   - "machichuka-9bf2b294-20191021"
-  - "machichuka-177d5b8e-20191021"
   - "machichuka-5e8f9851-20190909"
   - "machichuka-a5b18d26-20190729"
   - "machichuka-54359c8e-20190729"

@@ -11,8 +11,8 @@ parent_url: /groups/kodoku-no-gurume/tokyo/
 ids:
   - "kodoku_no_gurume-6d621f1f-"
   - "kodoku_no_gurume-0890de3d-"
-  - "kodoku_no_gurume-991c519b-"
   - "056e5f7c"
+  - "kodoku_no_gurume-991c519b-"
 siblings:
   - ["江東区", "/groups/kodoku-no-gurume/koto/", 6]
   - ["中野区", "/groups/kodoku-no-gurume/nakano/", 6]

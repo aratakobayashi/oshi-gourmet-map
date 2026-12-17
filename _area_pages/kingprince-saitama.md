@@ -8,10 +8,10 @@ area_name: "埼玉"
 permalink: /groups/kingprince/saitama/
 shop_count: 4
 ids:
+  - "kingprince-dd03f0e4-"
   - "kingprince-cb8b1705-"
   - "kingprince-e0956958-"
   - "kingprince-a8b94a8a-"
-  - "kingprince-dd03f0e4-"
 siblings:
   - ["東京", "/groups/kingprince/tokyo/", 92]
   - ["神奈川", "/groups/kingprince/kanagawa/", 14]

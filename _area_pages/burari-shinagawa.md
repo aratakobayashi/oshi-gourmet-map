@@ -9,21 +9,21 @@ permalink: /groups/burari/shinagawa/
 shop_count: 15
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-e444bd63-20250405"
+  - "burari-7e0d57f7-20210612"
+  - "burari-351ae463-20200905"
+  - "burari-a535165c-20190914"
   - "burari-216e33d1-20260523"
   - "burari-1708e3e8-20260124"
-  - "burari-e444bd63-20250405"
   - "burari-3cee085e-20241123"
   - "burari-c3ba48b5-20240420"
   - "burari-1b841e4f-20240413"
   - "burari-d514f6e1-20230204"
   - "burari-0b443fde-20220409"
-  - "burari-7e0d57f7-20210612"
   - "burari-05179075-20210213"
   - "burari-fb727a8a-20200905"
-  - "burari-351ae463-20200905"
   - "burari-d2661a02-20200718"
   - "burari-4e0dc8ad-20191019"
-  - "burari-a535165c-20190914"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]
   - ["新宿区", "/groups/burari/shinjuku/", 44]

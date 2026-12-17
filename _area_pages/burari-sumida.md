@@ -9,10 +9,10 @@ permalink: /groups/burari/sumida/
 shop_count: 5
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-59915e38-20200926"
   - "burari-e9412472-20231104"
   - "burari-64fa743d-20231007"
   - "burari-8fb1bf25-20231007"
-  - "burari-59915e38-20200926"
   - "burari-82f4f8b3-20190928"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]

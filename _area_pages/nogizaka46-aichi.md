@@ -11,8 +11,8 @@ ids:
   - "nogizaka46-6b31f43b-"
   - "nogizaka46-633aa5f2-20230817"
   - "nogizaka46-85374eb4-"
-  - "nogizaka46-bfe83dcc-"
   - "nogizaka46-milk-"
+  - "nogizaka46-bfe83dcc-"
   - "nogizaka46-6286381d-"
 siblings:
   - ["東京", "/groups/nogizaka46/tokyo/", 32]

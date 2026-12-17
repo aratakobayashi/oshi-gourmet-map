@@ -8,6 +8,7 @@ area_name: "埼玉"
 permalink: /groups/acees/saitama/
 shop_count: 10
 ids:
+  - "susuru-5dc99c64-20251215"
   - "shuichi-76e927d6-20260815"
   - "acees-a806cdce-20260730"
   - "acees-210eea7b-20260730"
@@ -17,7 +18,6 @@ ids:
   - "acees-a8e31485-20260716"
   - "acees-c262bf37-20260716"
   - "acees-6e1a4909-20260716"
-  - "susuru-5dc99c64-20251215"
 siblings:
   - ["静岡", "/groups/acees/shizuoka/", 4]
   - ["栃木", "/groups/acees/tochigi/", 3]

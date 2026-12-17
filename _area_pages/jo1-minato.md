@@ -10,10 +10,10 @@ shop_count: 5
 parent_url: /groups/jo1/tokyo/
 ids:
   - "jo1-b64336cf-20230206"
-  - "jo1-3f24ca53-20220521"
   - "jo1-fe2466a4-20220521"
   - "jo1-8039c446-"
   - "jo1-d540ba62-"
+  - "jo1-3f24ca53-20220521"
 siblings:
   - ["世田谷区", "/groups/jo1/setagaya/", 6]
   - ["中央区", "/groups/jo1/chuo/", 6]

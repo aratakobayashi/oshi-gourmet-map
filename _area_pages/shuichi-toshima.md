@@ -9,8 +9,8 @@ permalink: /groups/shuichi/toshima/
 shop_count: 3
 parent_url: /groups/shuichi/tokyo/
 ids:
-  - "shuichi-e5269cff-20260411"
   - "shuichi-18d2934f-20260131"
+  - "shuichi-e5269cff-20260411"
   - "shuichi-576e3d93-20251227"
 siblings:
   - ["渋谷区", "/groups/shuichi/shibuya/", 6]

@@ -16,9 +16,9 @@ ids:
   - "snowman-futago-roppongi"
   - "snowman-napure-minamiaoyama"
   - "snowman-sarashina-horii-motoazabu"
+  - "snowman-de-salita-akasaka"
   - "snowman-kihachi-20250128"
   - "snowman-4f130689-20240717"
-  - "snowman-de-salita-akasaka"
 siblings:
   - ["渋谷区", "/groups/snowman/shibuya/", 9]
   - ["新宿区", "/groups/snowman/shinjuku/", 8]

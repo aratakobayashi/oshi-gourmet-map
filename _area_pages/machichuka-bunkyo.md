@@ -9,10 +9,10 @@ permalink: /groups/machichuka/bunkyo/
 shop_count: 5
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-22a16286-20201005"
   - "machichuka-2942b336-20240408"
   - "machichuka-76886d7f-20210802"
   - "machichuka-d783b929-20201005"
-  - "machichuka-22a16286-20201005"
   - "machichuka-ae85a856-20200803"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]

@@ -10,13 +10,13 @@ shop_count: 8
 parent_url: /groups/naniwa/tokyo/
 ids:
   - "naniwa-9502d159-20250321"
+  - "naniwa-22c5cab0-20211029"
   - "naniwa-ajillo-20250321"
   - "naniwa-7f749e04-20230818"
   - "naniwa-1d6e8883-20230602"
   - "naniwa-a9a20a89-20220520"
   - "naniwa-795165bd-20220520"
   - "naniwa-akiba-20211126"
-  - "naniwa-22c5cab0-20211029"
 siblings:
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]

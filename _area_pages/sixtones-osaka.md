@@ -9,8 +9,8 @@ permalink: /groups/sixtones/osaka/
 shop_count: 6
 ids:
   - "ossampo-bef4d6a5-20251220"
-  - "sixtones-gbs_cafe_area1-"
   - "sixtones-22d9cc93-"
+  - "sixtones-gbs_cafe_area1-"
   - "sixtones-f5615971-20221205"
   - "sixtones-d0a476d5-20221205"
   - "sixtones-f8152996-20221205"

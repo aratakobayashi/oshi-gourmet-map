@@ -9,17 +9,17 @@ permalink: /groups/machichuka/shibuya/
 shop_count: 13
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-6a53f434-20230529"
+  - "machichuka-d890d696-20221115"
+  - "machichuka-39313276-20210329"
   - "machichuka-1c889443-20250421"
   - "machichuka-00c6028a-20240226"
   - "machichuka-73e2f170-20231218"
-  - "machichuka-6a53f434-20230529"
   - "machichuka-19a52ea7-20230529"
   - "machichuka-d264e516-20221115"
   - "machichuka-e0b9fbff-20221115"
-  - "machichuka-d890d696-20221115"
   - "machichuka-0a0b1663-20210913"
   - "machichuka-58697342-20210329"
-  - "machichuka-39313276-20210329"
   - "machichuka-fa326b42-20210329"
   - "machichuka-1cf93545-20210329"
 siblings:

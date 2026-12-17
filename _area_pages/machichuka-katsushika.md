@@ -9,12 +9,12 @@ permalink: /groups/machichuka/katsushika/
 shop_count: 23
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-49cc4e55-20220712"
   - "machichuka-2e6d3778-20240422"
   - "machichuka-2865ebad-20240422"
   - "machichuka-e029a95f-20240422"
   - "machichuka-2ae4c9bb-20221129"
   - "machichuka-544c8811-20221129"
-  - "machichuka-49cc4e55-20220712"
   - "machichuka-3428f95f-20220712"
   - "machichuka-607d1ff4-20220628"
   - "machichuka-630cff47-20220405"

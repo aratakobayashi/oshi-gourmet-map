@@ -8,8 +8,8 @@ area_name: "静岡"
 permalink: /groups/jinsei-saiko/shizuoka/
 shop_count: 6
 ids:
-  - "jinsei_saiko-d4bf5e92-20230812"
   - "jinsei_saiko-762e6529-20220618"
+  - "jinsei_saiko-d4bf5e92-20230812"
   - "jinsei_saiko-093579d1-20220604"
   - "jinsei_saiko-07d1602a-20210306"
   - "jinsei_saiko-50cee93a-20200829"

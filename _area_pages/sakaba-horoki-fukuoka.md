@@ -8,10 +8,10 @@ area_name: "福岡"
 permalink: /groups/sakaba-horoki/fukuoka/
 shop_count: 4
 ids:
+  - "sakaba_horoki-101eb4f1-20110228"
   - "sakaba_horoki-0ed6168a-20110328"
   - "sakaba_horoki-2ec0cdb6-20110321"
   - "sakaba_horoki-736fba23-20110307"
-  - "sakaba_horoki-101eb4f1-20110228"
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
   - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]

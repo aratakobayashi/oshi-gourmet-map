@@ -25,9 +25,9 @@ ids:
   - "agroup-94c8ca88-"
   - "agroup-tokyo-"
   - "agroup-9a0d678e-"
-  - "agroup-69aa242e-20230302"
   - "agroup-2f8015aa-"
   - "agroup-buzzed_lamb_brewing-"
+  - "agroup-69aa242e-20230302"
 siblings:
   - ["大阪", "/groups/agroup/osaka/", 11]
   - ["北海道", "/groups/agroup/hokkaido/", 5]

@@ -9,6 +9,8 @@ permalink: /groups/burari/suginami/
 shop_count: 17
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-3c3a59ff-20210626"
+  - "burari-55beafbb-20200620"
   - "burari-7ec04d61-20260620"
   - "burari-48e5079b-20260509"
   - "burari-c61f31a3-20250419"
@@ -21,9 +23,7 @@ ids:
   - "burari-4d00014e-20220716"
   - "burari-27fed607-20210703"
   - "burari-3c034c6f-20210626"
-  - "burari-3c3a59ff-20210626"
   - "burari-97775528-20210116"
-  - "burari-55beafbb-20200620"
   - "burari-1dd4cd59-20191130"
   - "burari-ede34d9f-20191005"
 siblings:

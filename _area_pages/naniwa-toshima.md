@@ -9,11 +9,11 @@ permalink: /groups/naniwa/toshima/
 shop_count: 5
 parent_url: /groups/naniwa/tokyo/
 ids:
-  - "naniwa-cheesetable-20251017"
-  - "naniwa-06078d89-20251017"
   - "naniwa-785ed299-20230623"
   - "naniwa-4cfc66d4-20211119"
   - "naniwa-9b0684c4-20211119"
+  - "naniwa-cheesetable-20251017"
+  - "naniwa-06078d89-20251017"
 siblings:
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]

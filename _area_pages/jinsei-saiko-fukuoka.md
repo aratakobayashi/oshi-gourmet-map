@@ -8,6 +8,8 @@ area_name: "福岡"
 permalink: /groups/jinsei-saiko/fukuoka/
 shop_count: 29
 ids:
+  - "jinsei_saiko-04e35292-20210821"
+  - "jinsei_saiko-cdf4c10e-20191102"
   - "jinsei_saiko-e6cb2412-20260912"
   - "jinsei_saiko-e184c249-20260328"
   - "jinsei_saiko-c9a577da-20260328"
@@ -30,13 +32,11 @@ ids:
   - "jinsei_saiko-b2784593-20220528"
   - "jinsei_saiko-58ef0a97-20220409"
   - "jinsei_saiko-5b9505f8-20210904"
-  - "jinsei_saiko-04e35292-20210821"
   - "jinsei_saiko-a17a3520-20210814"
   - "jinsei_saiko-4e97dba0-20201107"
   - "jinsei_saiko-3926b7b4-20201107"
   - "jinsei_saiko-50c9e086-20201107"
   - "jinsei_saiko-cee97dbf-20191221"
-  - "jinsei_saiko-cdf4c10e-20191102"
 siblings:
   - ["東京", "/groups/jinsei-saiko/tokyo/", 404]
   - ["大阪", "/groups/jinsei-saiko/osaka/", 78]

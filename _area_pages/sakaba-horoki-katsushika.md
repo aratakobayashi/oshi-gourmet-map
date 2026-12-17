@@ -9,8 +9,8 @@ permalink: /groups/sakaba-horoki/katsushika/
 shop_count: 40
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
-  - "sakaba_horoki-ccc549aa-20260302"
   - "sakaba_horoki-94a77309-20240909"
+  - "sakaba_horoki-ccc549aa-20260302"
   - "sakaba_horoki-29d313d3-20231218"
   - "sakaba_horoki-8438e5c5-20231218"
   - "sakaba_horoki-5dc1ddb9-20231127"

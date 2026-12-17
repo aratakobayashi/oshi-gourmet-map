@@ -8,9 +8,9 @@ area_name: "東京"
 permalink: /groups/numberi/tokyo/
 shop_count: 6
 ids:
+  - "numberi-a9a5b0f5-"
   - "numberi-cb05c833-"
   - "numberi-teddy_s_bigger_burge-"
-  - "numberi-a9a5b0f5-"
   - "numberi-361c2213-"
   - "numberi-lesolca-"
   - "numberi-e953882d-"

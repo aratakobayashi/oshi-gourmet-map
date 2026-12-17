@@ -9,8 +9,8 @@ permalink: /groups/rosenbus/shinjuku/
 shop_count: 10
 parent_url: /groups/rosenbus/tokyo/
 ids:
-  - "rosenbus-55420d91-20260920"
   - "rosenbus-513947cb-20260913"
+  - "rosenbus-55420d91-20260920"
   - "rosenbus-fbf7ec6d-20250504"
   - "rosenbus-f1b41480-20230702"
   - "rosenbus-95293ae6-20230702"

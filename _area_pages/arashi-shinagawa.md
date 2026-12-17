@@ -9,10 +9,10 @@ permalink: /groups/arashi/shinagawa/
 shop_count: 5
 parent_url: /groups/arashi/tokyo/
 ids:
-  - "arashi-2ad2858c-20201226"
   - "arashi-f24dc1f5-20201024"
-  - "arashi-697d33b6-20200125"
   - "arashi-4000-20190817"
+  - "arashi-2ad2858c-20201226"
+  - "arashi-697d33b6-20200125"
   - "arashi-93e7412b-20190727"
 siblings:
   - ["渋谷区", "/groups/arashi/shibuya/", 27]

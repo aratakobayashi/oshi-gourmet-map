@@ -10,8 +10,8 @@ shop_count: 4
 ids:
   - "otonatabi-5d8d1d0d-20251206"
   - "otonatabi-c4c7b64f-20250104"
-  - "otonatabi-0699fbe9-20240831"
   - "otonatabi-82e78e60-20240831"
+  - "otonatabi-0699fbe9-20240831"
 siblings:
   - ["大阪", "/groups/otonatabi/osaka/", 116]
   - ["兵庫", "/groups/otonatabi/hyogo/", 74]

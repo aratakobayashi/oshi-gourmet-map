@@ -9,13 +9,13 @@ permalink: /groups/kinkikids/chuo/
 shop_count: 8
 parent_url: /groups/kinkikids/tokyo/
 ids:
+  - "kinkikids-d831c178-"
+  - "42b487cd"
   - "kinkikids-58d88bae-"
   - "19de7df0"
   - "kinkikids-tsukiji_fish_burger-"
   - "kinkikids-33db77e2-"
-  - "kinkikids-d831c178-"
   - "fb8e470b"
-  - "42b487cd"
   - "kinkikids-5adebe74-20220211"
 siblings:
   - ["千代田区", "/groups/kinkikids/chiyoda/", 4]

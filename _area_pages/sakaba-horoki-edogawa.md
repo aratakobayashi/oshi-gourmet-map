@@ -9,6 +9,7 @@ permalink: /groups/sakaba-horoki/edogawa/
 shop_count: 24
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-4c3d8170-20151221"
   - "sakaba_horoki-960c29de-20260525"
   - "sakaba_horoki-232fd591-20241118"
   - "sakaba_horoki-8b41a3e9-20231127"
@@ -20,7 +21,6 @@ ids:
   - "sakaba_horoki-1f6684c9-20190128"
   - "sakaba_horoki-42db2cc4-20170501"
   - "sakaba_horoki-6e46f5cb-20170501"
-  - "sakaba_horoki-4c3d8170-20151221"
   - "sakaba_horoki-8e5087a5-20140519"
   - "sakaba_horoki-e9888d5f-20140428"
   - "sakaba_horoki-83287803-20140428"

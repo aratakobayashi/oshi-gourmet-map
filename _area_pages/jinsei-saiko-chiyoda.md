@@ -9,8 +9,8 @@ permalink: /groups/jinsei-saiko/chiyoda/
 shop_count: 15
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
-  - "jinsei_saiko-83b34b23-20260704"
   - "jinsei_saiko-6ea25fa6-20260207"
+  - "jinsei_saiko-83b34b23-20260704"
   - "jinsei_saiko-54f16c4a-20251227"
   - "jinsei_saiko-8c1dff37-20250920"
   - "jinsei_saiko-59bb8959-20250308"

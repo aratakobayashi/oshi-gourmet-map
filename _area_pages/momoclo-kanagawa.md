@@ -8,19 +8,19 @@ area_name: "神奈川"
 permalink: /groups/momoclo/kanagawa/
 shop_count: 13
 ids:
+  - "rosenbus-74688913-20250330"
+  - "rosenbus-3f42bc7d-20250330"
+  - "burari-f2c7d2ff-20240127"
   - "momoclo-0f33b1a3-20260706"
   - "momoclo-e26dbc6d-20260706"
   - "momoclo-c0777e96-20260622"
   - "momoclo-d81af93b-20260622"
   - "momoclo-1edaa517-20260622"
   - "rosenbus-94285c7e-20250330"
-  - "rosenbus-74688913-20250330"
-  - "rosenbus-3f42bc7d-20250330"
   - "momoclo-6c4a6438-20250330"
   - "burari-3a8c9e30-20240127"
   - "burari-802629b6-20240127"
   - "burari-da166f2d-20240127"
-  - "burari-f2c7d2ff-20240127"
 siblings:
   - ["東京", "/groups/momoclo/tokyo/", 20]
   - ["茨城", "/groups/momoclo/ibaraki/", 5]

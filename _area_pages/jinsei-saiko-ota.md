@@ -9,8 +9,8 @@ permalink: /groups/jinsei-saiko/ota/
 shop_count: 4
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
-  - "jinsei_saiko-fe91c127-20260228"
   - "jinsei_saiko-e1065d43-20220528"
+  - "jinsei_saiko-fe91c127-20260228"
   - "jinsei_saiko-5c6b000d-20220430"
   - "jinsei_saiko-20d38f97-20210130"
 siblings:

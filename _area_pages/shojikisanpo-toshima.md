@@ -8,13 +8,13 @@ area_name: "豊島区"
 permalink: /groups/shojikisanpo/toshima/
 shop_count: 10
 ids:
+  - "shojikisanpo-86026f9e-20150328"
+  - "shojikisanpo-a7400269-20140607"
   - "shojikisanpo-8f1cc5bc-20170930"
   - "shojikisanpo-d42ae0f0-20170624"
   - "shojikisanpo-51d5ed09-20170624"
   - "shojikisanpo-921b9f99-20150530"
   - "shojikisanpo-bfc735e9-20150530"
-  - "shojikisanpo-86026f9e-20150328"
-  - "shojikisanpo-a7400269-20140607"
   - "shojikisanpo-aacc6b22-20130914"
   - "shojikisanpo-a4732eb4-20130914"
   - "shojikisanpo-5ec91fe6-20130914"

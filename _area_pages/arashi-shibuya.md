@@ -9,18 +9,19 @@ permalink: /groups/arashi/shibuya/
 shop_count: 27
 parent_url: /groups/arashi/tokyo/
 ids:
+  - "arashi-35b5807f-20200328"
+  - "arashi-82d823db-20191207"
+  - "arashi-2442b2c8-20190817"
+  - "arashi-20b0b313-"
   - "arashi-0dca82e1-20200509"
   - "arashi-923bc326-20200509"
-  - "arashi-35b5807f-20200328"
   - "arashi-4f33bde7-20200125"
   - "arashi-b2f06b81-20191214"
-  - "arashi-82d823db-20191207"
   - "arashi-b4311f4e-20191207"
   - "arashi-5bca77ef-20191123"
   - "arashi-30de5f74-20191012"
   - "arashi-03fc71f6-20190928"
   - "arashi-b7e2fd4e-20190817"
-  - "arashi-2442b2c8-20190817"
   - "arashi-92b255e1-20190810"
   - "arashi-4f1d2095-20190720"
   - "arashi-yogoro-20190713"
@@ -34,7 +35,6 @@ ids:
   - "arashi-38c0ccba-20181124"
   - "arashi-f26cae35-20181027"
   - "arashi-216e71f1-20181020"
-  - "arashi-20b0b313-"
   - "arashi-6cfc01cf-"
 siblings:
   - ["港区", "/groups/arashi/minato/", 24]

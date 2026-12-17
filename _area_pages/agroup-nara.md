@@ -8,8 +8,8 @@ area_name: "奈良"
 permalink: /groups/agroup/nara/
 shop_count: 5
 ids:
-  - "agroup-57cc27b4-20250621"
   - "agroup-db5f5b3f-20250621"
+  - "agroup-57cc27b4-20250621"
   - "agroup-ca33f315-20250614"
   - "agroup-3f84db8c-20250614"
   - "agroup-d2a9b5f6-20250614"

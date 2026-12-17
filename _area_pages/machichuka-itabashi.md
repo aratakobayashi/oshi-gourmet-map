@@ -9,6 +9,7 @@ permalink: /groups/machichuka/itabashi/
 shop_count: 20
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-0e0bb639-20210802"
   - "machichuka-958f89e0-20260302"
   - "machichuka-a4b449df-20260302"
   - "machichuka-d1cf8c55-20250922"
@@ -18,7 +19,6 @@ ids:
   - "machichuka-8602f07f-20231002"
   - "machichuka-c5269797-20230207"
   - "machichuka-f4b84ee1-20230207"
-  - "machichuka-0e0bb639-20210802"
   - "machichuka-be69620d-20210503"
   - "machichuka-b965c205-20210503"
   - "machichuka-c75296b9-20200907"

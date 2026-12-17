@@ -8,8 +8,8 @@ area_name: "長崎"
 permalink: /groups/jinsei-saiko/nagasaki/
 shop_count: 3
 ids:
-  - "jinsei_saiko-0cf505c2-20240420"
   - "jinsei_saiko-db95c4e2-20231202"
+  - "jinsei_saiko-0cf505c2-20240420"
   - "jinsei_saiko-c7b0e76a-20221112"
 siblings:
   - ["東京", "/groups/jinsei-saiko/tokyo/", 404]

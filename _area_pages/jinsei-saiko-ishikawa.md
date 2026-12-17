@@ -8,9 +8,9 @@ area_name: "石川"
 permalink: /groups/jinsei-saiko/ishikawa/
 shop_count: 6
 ids:
+  - "jinsei_saiko-b20db9cc-20240601"
   - "jinsei_saiko-106f1e6f-20260627"
   - "jinsei_saiko-acda949e-20250705"
-  - "jinsei_saiko-b20db9cc-20240601"
   - "jinsei_saiko-ec3ad914-20240601"
   - "jinsei_saiko-ff021584-20230422"
   - "jinsei_saiko-a586d658-20210522"

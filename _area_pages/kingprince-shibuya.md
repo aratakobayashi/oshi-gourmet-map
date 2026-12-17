@@ -9,6 +9,8 @@ permalink: /groups/kingprince/shibuya/
 shop_count: 13
 parent_url: /groups/kingprince/tokyo/
 ids:
+  - "kingprince-9c6ed0bc-"
+  - "kingprince-a5e65145-"
   - "kingprince-f466a387-20230316"
   - "kingprince-6b77790e-20221022"
   - "kingprince-291d6518-20221015"
@@ -17,10 +19,8 @@ ids:
   - "kingprince-f9639215-20220813"
   - "kingprince-a7ca9129-20220813"
   - "kingprince-papas_cafe-"
-  - "kingprince-9c6ed0bc-"
   - "kingprince-eataly-"
   - "kingprince-143c3cae-"
-  - "kingprince-a5e65145-"
   - "kingprince-b6053fe5-"
 siblings:
   - ["港区", "/groups/kingprince/minato/", 14]

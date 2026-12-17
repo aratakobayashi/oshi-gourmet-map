@@ -10,13 +10,13 @@ shop_count: 9
 parent_url: /groups/kingprince/tokyo/
 ids:
   - "kingprince-88-20221210"
+  - "kingprince-a5f71e02-"
+  - "kingprince-7a6fcc4c-"
+  - "kingprince-trattoria_issei-"
   - "kingprince-2f025d31-20221210"
   - "kingprince-sarabeths-20221210"
   - "gochi-eea94aa6-20200402"
-  - "kingprince-a5f71e02-"
   - "kingprince-70f61cc7-"
-  - "kingprince-7a6fcc4c-"
-  - "kingprince-trattoria_issei-"
   - "kingprince-d94dcf02-"
 siblings:
   - ["港区", "/groups/kingprince/minato/", 14]

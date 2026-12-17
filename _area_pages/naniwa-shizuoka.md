@@ -9,6 +9,9 @@ permalink: /groups/naniwa/shizuoka/
 shop_count: 15
 ids:
   - "heysayjump-ac0c535e-20260922"
+  - "naniwa-7a9ca112-20241119"
+  - "naniwa-a47465ac-202410"
+  - "naniwa-9dadf389-20240905"
   - "naniwa-bonbonberry_atami_ho-20260327"
   - "naniwa-2c7cd0a3-20260327"
   - "naniwa-a9c8e6d3-20260327"
@@ -17,9 +20,6 @@ ids:
   - "naniwa-a9c8b77b-20260327"
   - "naniwa-bfe243ac-20251219"
   - "naniwa-bakery_table_sweets-20251219"
-  - "naniwa-7a9ca112-20241119"
-  - "naniwa-a47465ac-202410"
-  - "naniwa-9dadf389-20240905"
   - "naniwa-6e94e8ce-20240524"
   - "naniwa-0a8d3514-20220114"
   - "naniwa-b4071bf9-20220114"

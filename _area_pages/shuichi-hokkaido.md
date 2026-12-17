@@ -8,9 +8,9 @@ area_name: "北海道"
 permalink: /groups/shuichi/hokkaido/
 shop_count: 4
 ids:
-  - "shuichi-bae0eec3-20250614"
   - "shuichi-0a94f138-20250405"
   - "shuichi-c6d0a015-20250405"
+  - "shuichi-bae0eec3-20250614"
   - "shuichi-1eb69e89-20250405"
 siblings:
   - ["東京", "/groups/shuichi/tokyo/", 50]

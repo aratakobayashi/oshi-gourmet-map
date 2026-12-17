@@ -9,13 +9,13 @@ permalink: /groups/timelesz/minato/
 shop_count: 7
 parent_url: /groups/timelesz/tokyo/
 ids:
+  - "timelesz-udon_noodle_brasseri-"
   - "timelesz-6d806cbf-20260814"
   - "timelesz-b0ae9656-20260626"
   - "timelesz-ea0acb9b-20260112"
   - "timelesz-usotsuki_yogurt-"
   - "timelesz-719c6f08-"
   - "timelesz-itamae_sushi-"
-  - "timelesz-udon_noodle_brasseri-"
 siblings:
   - ["台東区", "/groups/timelesz/taito/", 8]
   - ["千代田区", "/groups/timelesz/chiyoda/", 5]

@@ -9,6 +9,10 @@ permalink: /groups/burari/minato/
 shop_count: 34
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-e0efff97-20241012"
+  - "burari-55270193-20240330"
+  - "burari-4ffc6ae5-20231125"
+  - "burari-03538e99-20210515"
   - "burari-d6f4698a-20261003"
   - "burari-24c68c4e-20260822"
   - "burari-e30f01d6-20260124"
@@ -18,11 +22,8 @@ ids:
   - "burari-8c498010-20250712"
   - "burari-3dcd7979-20250412"
   - "burari-ba6b8b8e-20241221"
-  - "burari-e0efff97-20241012"
   - "burari-ee9ebb81-20241005"
   - "burari-e29147d7-20240727"
-  - "burari-55270193-20240330"
-  - "burari-4ffc6ae5-20231125"
   - "burari-529f2da9-20231021"
   - "burari-455b6313-20230722"
   - "burari-6f66052f-20221022"
@@ -36,7 +37,6 @@ ids:
   - "burari-f3aa5c01-20210828"
   - "burari-5588888a-20210821"
   - "burari-a2c79c3a-20210522"
-  - "burari-03538e99-20210515"
   - "burari-3bdfe529-20210424"
   - "burari-bbb1853c-20210227"
   - "burari-f534844c-20210123"

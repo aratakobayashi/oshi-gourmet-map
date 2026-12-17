@@ -9,9 +9,9 @@ permalink: /groups/snowman/chiyoda/
 shop_count: 4
 parent_url: /groups/snowman/tokyo/
 ids:
-  - "snowman-de82a28d-20260124"
   - "snowman-8785c31f-20250712"
   - "567a45e0"
+  - "snowman-de82a28d-20260124"
   - "e9ac0dc6"
 siblings:
   - ["港区", "/groups/snowman/minato/", 10]

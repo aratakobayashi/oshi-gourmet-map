@@ -9,14 +9,14 @@ permalink: /groups/burari/ota/
 shop_count: 9
 parent_url: /groups/burari/tokyo/
 ids:
-  - "burari-99faad40-20261003"
   - "burari-a4643974-20250118"
+  - "burari-f828ba0b-20210508"
+  - "burari-9328331d-20200905"
+  - "burari-99faad40-20261003"
   - "burari-87393955-20240817"
   - "burari-f4ae75c1-20220806"
   - "burari-4df5b7b9-20210925"
-  - "burari-f828ba0b-20210508"
   - "burari-becf21e4-20210320"
-  - "burari-9328331d-20200905"
   - "burari-a2887b18-20200718"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]

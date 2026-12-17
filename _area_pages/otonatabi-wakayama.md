@@ -8,10 +8,11 @@ area_name: "和歌山"
 permalink: /groups/otonatabi/wakayama/
 shop_count: 21
 ids:
-  - "otonatabi-965d2eee-20260718"
-  - "otonatabi-735840c5-20260718"
   - "otonatabi-f5ad0706-20260509"
   - "otonatabi-95cf6800-20260509"
+  - "otonatabi-223baa4f-20250517"
+  - "otonatabi-965d2eee-20260718"
+  - "otonatabi-735840c5-20260718"
   - "otonatabi-7b5b2982-20260328"
   - "otonatabi-8d208df3-20251220"
   - "otonatabi-b246d1fe-20251220"
@@ -20,7 +21,6 @@ ids:
   - "otonatabi-fe1ecaf3-20250517"
   - "otonatabi-3fc1c1d4-20250517"
   - "otonatabi-2e3a07d3-20250517"
-  - "otonatabi-223baa4f-20250517"
   - "otonatabi-96fca8d7-20250322"
   - "otonatabi-cfd1a7ad-20250322"
   - "otonatabi-bff37f85-20250322"

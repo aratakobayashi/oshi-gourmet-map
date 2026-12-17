@@ -8,6 +8,10 @@ area_name: "渋谷区"
 permalink: /groups/yuyake-sakaba/shibuya/
 shop_count: 19
 ids:
+  - "yuyake_sakaba-cda41afa-"
+  - "yuyake_sakaba-d5682305-"
+  - "yuyake_sakaba-5d9a00b0-"
+  - "yuyake_sakaba-aa1cf731-"
   - "yuyake_sakaba-47fe8ee6-"
   - "yuyake_sakaba-c92d2e3e-"
   - "yuyake_sakaba-fbc385af-"
@@ -15,17 +19,13 @@ ids:
   - "yuyake_sakaba-b309a64e-"
   - "yuyake_sakaba-c8292b31-"
   - "yuyake_sakaba-c74bc63a-"
-  - "yuyake_sakaba-cda41afa-"
   - "yuyake_sakaba-bd6d97d4-"
   - "yuyake_sakaba-30fb7d75-"
   - "yuyake_sakaba-5acdc9c7-"
-  - "yuyake_sakaba-d5682305-"
-  - "yuyake_sakaba-5d9a00b0-"
   - "yuyake_sakaba-3eb4ace3-"
   - "yuyake_sakaba-1e9f2346-"
   - "yuyake_sakaba-dc7d2b08-"
   - "yuyake_sakaba-c67ac26a-"
-  - "yuyake_sakaba-aa1cf731-"
   - "yuyake_sakaba-45711d41-"
 siblings:
   - ["江東区", "/groups/yuyake-sakaba/koto/", 30]

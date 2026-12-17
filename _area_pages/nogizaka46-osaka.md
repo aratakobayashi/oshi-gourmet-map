@@ -16,8 +16,8 @@ ids:
   - "nogizaka46-994b4767-20221119"
   - "nogizaka46-fecce5b1-20221119"
   - "nogizaka46-af1569a8-"
-  - "nogizaka46-9e0252e2-"
   - "nogizaka46-b9eb6135-"
+  - "nogizaka46-9e0252e2-"
 siblings:
   - ["東京", "/groups/nogizaka46/tokyo/", 32]
   - ["北海道", "/groups/nogizaka46/hokkaido/", 15]

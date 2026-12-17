@@ -9,8 +9,8 @@ permalink: /groups/jinsei-saiko/yamagata/
 shop_count: 3
 ids:
   - "jinsei_saiko-269d742c-20261003"
-  - "jinsei_saiko-6d67a1f3-20260620"
   - "jinsei_saiko-64dad8fa-20250524"
+  - "jinsei_saiko-6d67a1f3-20260620"
 siblings:
   - ["東京", "/groups/jinsei-saiko/tokyo/", 404]
   - ["大阪", "/groups/jinsei-saiko/osaka/", 78]

@@ -9,10 +9,10 @@ permalink: /groups/kismai/kanagawa/
 shop_count: 5
 ids:
   - "df6209b5"
+  - "burari-d5c0564b-20220806"
   - "burari-9cf69b8c-20230325"
   - "burari-da4d5abe-20230325"
   - "burari-956be33c-20230325"
-  - "burari-d5c0564b-20220806"
 siblings:
   - ["東京", "/groups/kismai/tokyo/", 12]
   - ["千葉", "/groups/kismai/chiba/", 6]

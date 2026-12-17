@@ -8,15 +8,15 @@ area_name: "島根"
 permalink: /groups/otonatabi/shimane/
 shop_count: 10
 ids:
+  - "otonatabi-2d9ac9f7-20260606"
+  - "otonatabi-35f2c248-20250222"
+  - "otonatabi-d0a8c65a-20240323"
   - "otonatabi-44cbe6ec-20260606"
   - "otonatabi-7e2a06f9-20260606"
-  - "otonatabi-2d9ac9f7-20260606"
   - "otonatabi-fc27635c-20260606"
   - "otonatabi-ac375ef8-20250705"
   - "otonatabi-7d1e1f0d-20250705"
-  - "otonatabi-35f2c248-20250222"
   - "otonatabi-2cdf0b08-20240323"
-  - "otonatabi-d0a8c65a-20240323"
   - "otonatabi-af3d6eae-20240323"
 siblings:
   - ["大阪", "/groups/otonatabi/osaka/", 116]

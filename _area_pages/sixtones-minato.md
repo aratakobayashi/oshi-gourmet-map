@@ -9,18 +9,18 @@ permalink: /groups/sixtones/minato/
 shop_count: 12
 parent_url: /groups/sixtones/tokyo/
 ids:
-  - "sixtones-43d9756f-"
-  - "sixtones-rage-"
   - "sixtones-series-"
   - "sixtones-52936d22-"
   - "sixtones-d1e1872d-"
-  - "sixtones-bier_reise_98-"
   - "sixtones-8aa515cd-"
   - "sixtones-gyugyu-nishiazabu"
-  - "sixtones-cd8bce35-"
   - "sixtones-the_roof_bbq_garden-"
   - "sixtones-acb489bf-"
   - "sixtones-1040c0d2-20220429"
+  - "sixtones-43d9756f-"
+  - "sixtones-rage-"
+  - "sixtones-bier_reise_98-"
+  - "sixtones-cd8bce35-"
 siblings:
   - ["新宿区", "/groups/sixtones/shinjuku/", 8]
   - ["墨田区", "/groups/sixtones/sumida/", 7]

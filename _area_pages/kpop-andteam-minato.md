@@ -14,8 +14,8 @@ ids:
   - "kpop_andteam-85faa7a1-20250320"
   - "kpop_andteam-49facaa7-20250320"
   - "kpop_andteam-88e6947e-20250313"
-  - "jinsei_saiko-c683e3d1-20250201"
   - "dc3a86f8"
+  - "jinsei_saiko-c683e3d1-20250201"
 siblings:
   - ["東京", "/groups/kpop-andteam/tokyo/", 12]
 others:

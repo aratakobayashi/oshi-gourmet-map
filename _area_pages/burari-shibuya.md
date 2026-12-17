@@ -10,13 +10,16 @@ shop_count: 46
 parent_url: /groups/burari/tokyo/
 ids:
   - "burari-edf7e38b-20260829"
-  - "burari-498d623f-20260815"
-  - "burari-67752944-20260725"
   - "burari-02df3aa9-20260228"
-  - "burari-eb1fb460-20260110"
   - "burari-834b47e6-20250426"
   - "burari-e74d425e-20250412"
   - "burari-b3c37cbf-20250301"
+  - "burari-e0aad267-20210515"
+  - "burari-5454a55a-20191214"
+  - "burari-fbc3d861-20190622"
+  - "burari-498d623f-20260815"
+  - "burari-67752944-20260725"
+  - "burari-eb1fb460-20260110"
   - "burari-eaa04510-20250222"
   - "burari-64f8c3ca-20250125"
   - "burari-83526bd8-20240413"
@@ -41,7 +44,6 @@ ids:
   - "burari-b822d5dd-20210619"
   - "burari-c09389d2-20210619"
   - "burari-8f691b28-20210515"
-  - "burari-e0aad267-20210515"
   - "burari-bef4a61c-20210403"
   - "burari-4266f72a-20210220"
   - "burari-fe8d738c-20210213"
@@ -51,10 +53,8 @@ ids:
   - "burari-0fc3ab74-20200208"
   - "burari-79dc6a44-20200201"
   - "burari-ccefe831-20200125"
-  - "burari-5454a55a-20191214"
   - "burari-79746b8d-20191102"
   - "burari-6cd9c4ee-20190817"
-  - "burari-fbc3d861-20190622"
 siblings:
   - ["新宿区", "/groups/burari/shinjuku/", 44]
   - ["中央区", "/groups/burari/chuo/", 40]

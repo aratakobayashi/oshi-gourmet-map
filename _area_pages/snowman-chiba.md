@@ -9,12 +9,12 @@ permalink: /groups/snowman/chiba/
 shop_count: 8
 ids:
   - "snowman-c213ff6f-20260331"
-  - "snowman-0f821516-20251102"
   - "meshidora-d78f4bad-20251102"
   - "af1377cf"
+  - "60106d61"
+  - "snowman-0f821516-20251102"
   - "0d08448a"
   - "e4410337"
-  - "60106d61"
   - "3fc9a407"
 siblings:
   - ["東京", "/groups/snowman/tokyo/", 64]

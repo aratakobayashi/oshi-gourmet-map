@@ -10,18 +10,18 @@ shop_count: 14
 ids:
   - "travisjapan-a737d496-20260607"
   - "travisjapan-af1ce5e1-20260603"
-  - "sixtones-le_bois-"
-  - "sixtones-park_stand_tokyo-"
-  - "travisjapan-29b885e6-20240521"
   - "travisjapan-339a01bf-20231024"
   - "travisjapan-c4f938eb-20210419"
   - "kingprince-671d5e14-"
-  - "travisjapan-mercer_brunch_roppon-"
   - "travisjapan-mugen-"
   - "travisjapan-monkey_cafe-"
   - "travisjapan-mid-"
   - "travisjapan-e2b906f2-"
   - "travisjapan-bf20b0e5-"
+  - "sixtones-le_bois-"
+  - "sixtones-park_stand_tokyo-"
+  - "travisjapan-29b885e6-20240521"
+  - "travisjapan-mercer_brunch_roppon-"
 siblings:
   - ["山梨", "/groups/travisjapan/yamanashi/", 3]
   - ["千葉", "/groups/travisjapan/chiba/", 3]

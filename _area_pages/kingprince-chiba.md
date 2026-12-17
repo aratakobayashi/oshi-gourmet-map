@@ -8,10 +8,10 @@ area_name: "千葉"
 permalink: /groups/kingprince/chiba/
 shop_count: 6
 ids:
+  - "kingprince-963-"
   - "kingprince-25bfcbb3-"
   - "kingprince-bf29f5cc-"
   - "kingprince-729d85c4-"
-  - "kingprince-963-"
   - "kingprince-e7dd7ece-"
   - "kingprince-spaice_coffee_house-"
 siblings:

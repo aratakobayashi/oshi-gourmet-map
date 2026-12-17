@@ -9,8 +9,11 @@ permalink: /groups/momoclo/tokyo/
 shop_count: 20
 ids:
   - "momoclo-3553298e-20260704"
-  - "momoclo-56145272-20241122"
   - "momoclo-aa2132cf-20241101"
+  - "momoclo-5e072238-20230421"
+  - "momoclo-f525e67b-20230123"
+  - "momoclo-b590d6ac-20200415"
+  - "momoclo-56145272-20241122"
   - "momoclo-22bdba7d-20240526"
   - "momoclo-c6dd5239-20240526"
   - "kinkikids-tokyo_3-"
@@ -18,15 +21,12 @@ ids:
   - "kinkikids-33db77e2-"
   - "momoclo-314b1835-20231004"
   - "momoclo-34dd9ebe-20230505"
-  - "momoclo-5e072238-20230421"
-  - "momoclo-f525e67b-20230123"
   - "momoclo-b92da097-20221119"
   - "momoclo-662d6653-20220622"
   - "momoclo-48c1f00e-20220622"
   - "momoclo-d189f134-20220622"
   - "momoclo-a54415a4-20211210"
   - "momoclo-10458fa3-20200506"
-  - "momoclo-b590d6ac-20200415"
   - "west-dc46cf51-"
 siblings:
   - ["神奈川", "/groups/momoclo/kanagawa/", 13]

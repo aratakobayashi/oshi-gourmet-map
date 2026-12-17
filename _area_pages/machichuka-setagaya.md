@@ -9,10 +9,13 @@ permalink: /groups/machichuka/setagaya/
 shop_count: 31
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-c74e7675-20260322"
+  - "machichuka-f2c15a25-20220208"
+  - "machichuka-496dc4d4-20191118"
+  - "machichuka-da58d047-20191014"
   - "machichuka-b0c5f773-20261207"
   - "machichuka-ebc82ddf-20260601"
   - "machichuka-1950ecc5-20260601"
-  - "machichuka-c74e7675-20260322"
   - "machichuka-67861901-20260322"
   - "machichuka-5a6856ba-20260119"
   - "machichuka-eed734cd-20251117"
@@ -27,18 +30,15 @@ ids:
   - "machichuka-662bd643-20220913"
   - "machichuka-10ef350d-20220322"
   - "machichuka-ab86bd61-20220308"
-  - "machichuka-f2c15a25-20220208"
   - "machichuka-7962904d-20210920"
   - "machichuka-658fc2ab-20210802"
   - "machichuka-e69eda1b-20200810"
   - "machichuka-4b037ae8-20200810"
   - "machichuka-3e73470f-20200803"
   - "machichuka-04b22c43-20200803"
-  - "machichuka-496dc4d4-20191118"
   - "machichuka-c4a340ce-20191118"
   - "machichuka-cfd7f6f9-20191028"
   - "machichuka-d24380fe-20191028"
-  - "machichuka-da58d047-20191014"
   - "machichuka-9738790a-20191014"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]

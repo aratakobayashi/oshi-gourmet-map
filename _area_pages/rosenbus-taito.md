@@ -9,20 +9,20 @@ permalink: /groups/rosenbus/taito/
 shop_count: 16
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-53510ee4-20250720"
+  - "rosenbus-1efe261b-20220116"
   - "rosenbus-d5c03029-20260809"
   - "rosenbus-5ca2aa39-20260426"
   - "rosenbus-98e2ae8f-20260215"
   - "rosenbus-869bd69f-20260215"
   - "rosenbus-959a64df-20260104"
   - "rosenbus-8e4edd85-20260104"
-  - "rosenbus-53510ee4-20250720"
   - "rosenbus-0a6abe6b-20250518"
   - "rosenbus-c864ce79-20250504"
   - "rosenbus-eededee3-20250302"
   - "rosenbus-f5104008-20241124"
   - "rosenbus-77f0e7b1-20240707"
   - "rosenbus-28325ab5-20220116"
-  - "rosenbus-1efe261b-20220116"
   - "rosenbus-53ae2b73-20210718"
   - "rosenbus-a9adf445-20210718"
 siblings:

@@ -9,6 +9,10 @@ permalink: /groups/arashi/minato/
 shop_count: 24
 parent_url: /groups/arashi/tokyo/
 ids:
+  - "arashi-816e8d42-20190713"
+  - "arashi-fa73bca1-20190427"
+  - "arashi-d8c5c968-"
+  - "18b210b6"
   - "arashi-edf7b183-20201226"
   - "arashi-512_512_cafe_grill-20201219"
   - "arashi-519f21e4-20200919"
@@ -22,17 +26,13 @@ ids:
   - "arashi-ed30e7e4-20190803"
   - "arashi-tan-20190803"
   - "arashi-68917170-20190720"
-  - "arashi-816e8d42-20190713"
   - "arashi-f2485460-20190608"
   - "arashi-3bbe7ae9-20190427"
-  - "arashi-fa73bca1-20190427"
   - "arashi-gazta-20190309"
   - "arashi-adae973a-20190309"
   - "arashi-b71ef936-20190216"
   - "arashi-d46047ff-20180407"
-  - "arashi-d8c5c968-"
   - "arashi-0d55c6e8-"
-  - "18b210b6"
 siblings:
   - ["渋谷区", "/groups/arashi/shibuya/", 27]
   - ["千代田区", "/groups/arashi/chiyoda/", 18]

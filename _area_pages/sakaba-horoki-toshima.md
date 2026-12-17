@@ -10,10 +10,10 @@ shop_count: 36
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-4372c286-20260921"
+  - "sakaba_horoki-f6950285-20241125"
   - "sakaba_horoki-060c4296-20260817"
   - "sakaba_horoki-a49738b7-20260413"
   - "sakaba_horoki-0a9fe2a6-20250811"
-  - "sakaba_horoki-f6950285-20241125"
   - "sakaba_horoki-a2d39264-20240826"
   - "sakaba_horoki-c3f76b31-20221212"
   - "sakaba_horoki-2b5e3faf-20210111"

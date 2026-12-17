@@ -8,11 +8,11 @@ area_name: "大阪"
 permalink: /groups/arashi/osaka/
 shop_count: 5
 ids:
+  - "arashi-28689a1e-20190810"
+  - "arashi-plug-20180908"
   - "arashi-ef2566a7-20200404"
   - "arashi-862e4ca1-20191102"
-  - "arashi-28689a1e-20190810"
   - "arashi-d3f3c8d8-20190427"
-  - "arashi-plug-20180908"
 siblings:
   - ["東京", "/groups/arashi/tokyo/", 169]
   - ["神奈川", "/groups/arashi/kanagawa/", 17]

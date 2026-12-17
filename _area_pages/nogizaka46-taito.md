@@ -12,8 +12,8 @@ ids:
   - "nogizaka46-5b302f5e-"
   - "nogizaka46-6ebe4bd3-"
   - "nogizaka46-86952d9f-"
-  - "nogizaka46-7e8466b6-"
   - "nogizaka46-3bd4b889-"
+  - "nogizaka46-7e8466b6-"
   - "nogizaka46-cafe_bar_1_point-"
 siblings:
   - ["港区", "/groups/nogizaka46/minato/", 7]

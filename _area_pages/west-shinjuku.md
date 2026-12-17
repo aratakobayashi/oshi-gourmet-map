@@ -16,8 +16,9 @@ ids:
   - "west-1f9d5a10-20240805"
   - "west-f81dea2f-20240506"
   - "west-169545f1-20240304"
-  - "west-60c74b9e-20240112"
   - "west-46d8c86a-20230419"
+  - "west-e547e60d"
+  - "west-60c74b9e-20240112"
   - "30b87a7e"
   - "e32e482c"
   - "71358ce8"
@@ -25,7 +26,6 @@ ids:
   - "west-a8058eb0"
   - "west-6df0312a"
   - "west-e17c7cad"
-  - "west-e547e60d"
 siblings:
   - ["港区", "/groups/west/minato/", 16]
   - ["渋谷区", "/groups/west/shibuya/", 13]

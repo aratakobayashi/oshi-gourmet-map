@@ -9,18 +9,18 @@ permalink: /groups/machichuka/nerima/
 shop_count: 12
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-56c00ba2-20240610"
+  - "machichuka-dfd400df-20220823"
+  - "machichuka-a82245a5-20190909"
   - "machichuka-196721bc-20260105"
   - "machichuka-a64dae4d-20250602"
-  - "machichuka-56c00ba2-20240610"
   - "machichuka-e53d8da6-20240610"
   - "machichuka-7b944aee-20231218"
   - "machichuka-4d128a9f-20231218"
-  - "machichuka-dfd400df-20220823"
   - "machichuka-f78b0515-20201005"
   - "machichuka-4c9cdf7d-20201005"
   - "machichuka-6c549d0b-20200106"
   - "machichuka-39deff32-20190909"
-  - "machichuka-a82245a5-20190909"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]
   - ["世田谷区", "/groups/machichuka/setagaya/", 31]

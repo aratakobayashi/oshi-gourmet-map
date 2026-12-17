@@ -8,9 +8,9 @@ area_name: "兵庫"
 permalink: /groups/jinsei-saiko/hyogo/
 shop_count: 7
 ids:
+  - "jinsei_saiko-2f03b918-20240302"
   - "jinsei_saiko-567969bd-20261003"
   - "jinsei_saiko-d7c54753-20250531"
-  - "jinsei_saiko-2f03b918-20240302"
   - "jinsei_saiko-93f02082-20230429"
   - "jinsei_saiko-5f873e1b-20230429"
   - "jinsei_saiko-1b1f19f6-20210130"

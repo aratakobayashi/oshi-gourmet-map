@@ -9,6 +9,8 @@ permalink: /groups/arashi/chuo/
 shop_count: 16
 parent_url: /groups/arashi/tokyo/
 ids:
+  - "arashi-5531a449-20180804"
+  - "arashi-elbe-"
   - "arashi-e2f2efa6-20201226"
   - "arashi-087cbf10-20200509"
   - "arashi-d6352e5c-20200101"
@@ -22,8 +24,6 @@ ids:
   - "arashi-9fd0f6d6-20190216"
   - "arashi-70835efc-20181013"
   - "arashi-466393aa-20180929"
-  - "arashi-5531a449-20180804"
-  - "arashi-elbe-"
   - "arashi-45b23f44-"
 siblings:
   - ["渋谷区", "/groups/arashi/shibuya/", 27]

@@ -8,8 +8,8 @@ area_name: "福岡"
 permalink: /groups/sekkaku-gourmet/fukuoka/
 shop_count: 7
 ids:
-  - "sekkaku_gourmet-f945f1e0-20260510"
   - "sekkaku_gourmet-f327a7b7-20260322"
+  - "sekkaku_gourmet-f945f1e0-20260510"
   - "sekkaku_gourmet-2720aeb6-20260301"
   - "sekkaku_gourmet-21eb1291-20260301"
   - "sekkaku_gourmet-641dbb67-20260301"

@@ -10,20 +10,20 @@ shop_count: 17
 ids:
   - "yuyake_sakaba-2ba294cc-"
   - "yuyake_sakaba-7b2224ef-"
+  - "yuyake_sakaba-05bea0f5-"
+  - "yuyake_sakaba-fa696518-"
   - "yuyake_sakaba-95d03d1a-"
   - "yuyake_sakaba-b36b70c4-"
   - "yuyake_sakaba-c23e2d4b-"
   - "yuyake_sakaba-65ae717b-"
   - "yuyake_sakaba-88f0d641-"
   - "yuyake_sakaba-3a5a0202-"
-  - "yuyake_sakaba-05bea0f5-"
   - "yuyake_sakaba-2d6ee58f-"
   - "yuyake_sakaba-08ee4cda-"
   - "yuyake_sakaba-583337c3-"
   - "yuyake_sakaba-d17b598e-"
   - "yuyake_sakaba-c37a6c03-"
   - "yuyake_sakaba-0b538acd-"
-  - "yuyake_sakaba-fa696518-"
   - "yuyake_sakaba-99cb52b8-"
 siblings:
   - ["江東区", "/groups/yuyake-sakaba/koto/", 30]

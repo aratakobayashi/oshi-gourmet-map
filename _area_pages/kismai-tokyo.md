@@ -8,6 +8,7 @@ area_name: "東京"
 permalink: /groups/kismai/tokyo/
 shop_count: 12
 ids:
+  - "kismai-san_francisco_peaks-"
   - "burari-60f37f6e-20260221"
   - "burari-7dc8d1c4-20260221"
   - "burari-cb133820-20250125"
@@ -17,7 +18,6 @@ ids:
   - "burari-ba13006a-20220326"
   - "burari-cac4d4a9-20220326"
   - "jinsei_saiko-27218b1f-20200321"
-  - "kismai-san_francisco_peaks-"
   - "kismai-ordinary_cafe-"
   - "5c98eca5"
 siblings:

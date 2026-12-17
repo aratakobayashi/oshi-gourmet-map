@@ -9,10 +9,11 @@ permalink: /groups/sakaba-horoki/kita/
 shop_count: 28
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-1947e324-20211227"
+  - "sakaba_horoki-0964f24b-20070807"
   - "sakaba_horoki-d883372d-20260420"
   - "sakaba_horoki-817ec21d-20260119"
   - "sakaba_horoki-054def06-20231016"
-  - "sakaba_horoki-1947e324-20211227"
   - "sakaba_horoki-df0529f6-20211108"
   - "sakaba_horoki-0d490b3e-20190916"
   - "sakaba_horoki-111ffe99-20190909"
@@ -32,7 +33,6 @@ ids:
   - "sakaba_horoki-1fcf7121-20090207"
   - "sakaba_horoki-3cea6444-20080712"
   - "sakaba_horoki-3dded277-20080705"
-  - "sakaba_horoki-0964f24b-20070807"
   - "sakaba_horoki-3212f2bb-20060505"
   - "sakaba_horoki-df0d26cc-20060503"
   - "sakaba_horoki-8f47c3e3-20060501"

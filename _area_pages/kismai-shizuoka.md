@@ -8,8 +8,8 @@ area_name: "静岡"
 permalink: /groups/kismai/shizuoka/
 shop_count: 3
 ids:
-  - "burari-e466882a-20250726"
   - "burari-1b35f563-20250726"
+  - "burari-e466882a-20250726"
   - "burari-4ed58310-20250726"
 siblings:
   - ["東京", "/groups/kismai/tokyo/", 12]

@@ -12,9 +12,9 @@ ids:
   - "keytolit-4d23a9a6-20260823"
   - "keytolit-a7465e43-20260823"
   - "keytolit-023a67b5-20260823"
-  - "gochi-07b5b947-20260618"
   - "keytolit-3bdaa974-20251026"
   - "keytolit-fd47256f-20250713"
+  - "gochi-07b5b947-20260618"
   - "kattun-e483a667-"
 siblings:
   - ["渋谷区", "/groups/keytolit/shibuya/", 3]

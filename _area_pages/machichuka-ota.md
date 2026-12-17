@@ -9,10 +9,11 @@ permalink: /groups/machichuka/ota/
 shop_count: 32
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-3846d8af-20260119"
+  - "machichuka-cb609093-20220329"
   - "machichuka-cdb2426c-20260413"
   - "machichuka-8a2470dc-20260413"
   - "machichuka-eb7bef95-20260119"
-  - "machichuka-3846d8af-20260119"
   - "machichuka-b6a5fb09-20250804"
   - "machichuka-c1b94ac5-20250602"
   - "machichuka-c2ac9c42-20240401"
@@ -24,7 +25,6 @@ ids:
   - "machichuka-ca56a41a-20220614"
   - "machichuka-140c69d8-20220329"
   - "machichuka-2070271b-20220329"
-  - "machichuka-cb609093-20220329"
   - "machichuka-8497d644-20211005"
   - "machichuka-4713ed92-20210920"
   - "machichuka-feec6d40-20210816"

@@ -9,6 +9,8 @@ permalink: /groups/machichuka/sumida/
 shop_count: 13
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-69ae780b-20190902"
+  - "machichuka-245a318a-20190520"
   - "machichuka-e167c144-20260413"
   - "machichuka-ff229988-20260105"
   - "machichuka-01ea0d0f-20260105"
@@ -18,9 +20,7 @@ ids:
   - "machichuka-2af6dc9f-20200302"
   - "machichuka-cc7b5d35-20200302"
   - "machichuka-c85f2c90-20191209"
-  - "machichuka-69ae780b-20190902"
   - "machichuka-f6a4e36f-20190902"
-  - "machichuka-245a318a-20190520"
   - "machichuka-c5de28ed-20190520"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]

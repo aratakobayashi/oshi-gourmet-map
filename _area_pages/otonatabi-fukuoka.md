@@ -9,12 +9,12 @@ permalink: /groups/otonatabi/fukuoka/
 shop_count: 7
 ids:
   - "otonatabi-a71c239e-20261003"
+  - "otonatabi-185fc0d5-20240224"
   - "otonatabi-d83a5462-20261003"
   - "otonatabi-192d7c15-20261003"
   - "otonatabi-8d59dd3a-20261003"
   - "otonatabi-2bfc5742-20240224"
   - "otonatabi-b9302f97-20240224"
-  - "otonatabi-185fc0d5-20240224"
 siblings:
   - ["大阪", "/groups/otonatabi/osaka/", 116]
   - ["兵庫", "/groups/otonatabi/hyogo/", 74]

@@ -9,12 +9,12 @@ permalink: /groups/sakaba-horoki/chuo/
 shop_count: 21
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-a6a84e0e-20210503"
+  - "sakaba_horoki-ccd459d6-20180618"
   - "sakaba_horoki-610e687f-20220822"
   - "sakaba_horoki-d1586769-20220404"
   - "sakaba_horoki-a97a335a-20220404"
   - "sakaba_horoki-feaf2db1-20220124"
-  - "sakaba_horoki-a6a84e0e-20210503"
-  - "sakaba_horoki-ccd459d6-20180618"
   - "sakaba_horoki-7592a1f3-20180604"
   - "sakaba_horoki-b5c13ec4-20161205"
   - "sakaba_horoki-4d5b8ded-20160613"

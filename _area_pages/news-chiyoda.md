@@ -9,10 +9,12 @@ permalink: /groups/news/chiyoda/
 shop_count: 25
 parent_url: /groups/news/tokyo/
 ids:
-  - "gochi-07b5b947-20260618"
-  - "gochi-5f10e745-20260514"
   - "gochi-7157bab8-20260402"
   - "gochi-55ef4a91-20260205"
+  - "gochi-5d4437f8-20210520"
+  - "gochi-e799f2ee-20200217"
+  - "gochi-07b5b947-20260618"
+  - "gochi-5f10e745-20260514"
   - "gochi-02c355d9-20251023"
   - "gochi-8d2a872b-20250320"
   - "gochi-9f874840-20241227"
@@ -27,13 +29,11 @@ ids:
   - "gochi-0e61d470-20211001"
   - "gochi-f273a9f9-20210807"
   - "gochi-67a6b016-20210701"
-  - "gochi-5d4437f8-20210520"
   - "gochi-c84de363-20210318"
   - "gochi-f8a1936b-20210218"
   - "gochi-e4c86574-20201119"
   - "gochi-34413c54-20201022"
   - "gochi-eea94aa6-20200402"
-  - "gochi-e799f2ee-20200217"
 siblings:
   - ["港区", "/groups/news/minato/", 37]
   - ["中央区", "/groups/news/chuo/", 19]

@@ -9,17 +9,17 @@ permalink: /groups/kingprince/minato/
 shop_count: 14
 parent_url: /groups/kingprince/tokyo/
 ids:
-  - "gochi-5206663a-20230518"
   - "kingprince-4b886539-20230316"
   - "kingprince-9dbc1c53-20230309"
   - "kingprince-3a9cda24-20230304"
-  - "kingprince-racines_donut_ice_cr-20221015"
   - "kingprince-367cb2f4-20220903"
-  - "kingprince-dc646f2a-20220813"
   - "kingprince-4e9e2544-"
+  - "kingprince-trattoria_per_bacco-"
+  - "gochi-5206663a-20230518"
+  - "kingprince-racines_donut_ice_cr-20221015"
+  - "kingprince-dc646f2a-20220813"
   - "kingprince-aa01a4f8-"
   - "kingprince-bricolage_bread_co-"
-  - "kingprince-trattoria_per_bacco-"
   - "kingprince-nomuno-"
   - "kingprince-11c39259-"
   - "kingprince-957158d8-"

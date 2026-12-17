@@ -12,11 +12,11 @@ ids:
   - "west-23d5edb9-20260713"
   - "west-960ca128-20260608"
   - "west-467a93fd-20241202"
+  - "west-ribayon_attack-"
   - "west-44a11e80-20240112"
   - "0b87e764"
   - "2d80eba3"
   - "west-b1f5daca-"
-  - "west-ribayon_attack-"
   - "west-4a6a6c44"
 siblings:
   - ["新宿区", "/groups/west/shinjuku/", 17]

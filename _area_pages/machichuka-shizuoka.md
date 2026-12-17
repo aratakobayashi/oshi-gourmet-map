@@ -8,6 +8,8 @@ area_name: "静岡"
 permalink: /groups/machichuka/shizuoka/
 shop_count: 15
 ids:
+  - "machichuka-8731a32a-20230814"
+  - "machichuka-689d450a-20230814"
   - "machichuka-65625f3e-20260803"
   - "machichuka-f9e01d7d-20260803"
   - "machichuka-fb63178c-20260727"
@@ -15,10 +17,8 @@ ids:
   - "machichuka-c4ba8b15-20240805"
   - "machichuka-cfb18ccc-20240805"
   - "machichuka-79cf0146-20240805"
-  - "machichuka-8731a32a-20230814"
   - "machichuka-f4c13735-20230814"
   - "machichuka-42c6bc31-20230814"
-  - "machichuka-689d450a-20230814"
   - "machichuka-e7055dcd-20230814"
   - "machichuka-28a67266-20230103"
   - "machichuka-2075cc68-20230103"
