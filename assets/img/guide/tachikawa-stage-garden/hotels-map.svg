@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="sans-serif">
+<rect width="420" height="400" fill="#F7F3EC"/>
+<circle cx="210.0" cy="200.0" r="85.1" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>
+<text x="270.1" y="143.9" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">500m</text>
+<rect x="231.9" y="323.0" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="246.9" y="333.0" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">JR 立川駅</text>
+<rect x="213.4" y="296.3" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="228.4" y="306.3" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">多摩モノレール 立川北駅</text>
+<rect x="226.4" y="92.9" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="241.4" y="102.9" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">多摩モノレール 高松駅</text>
+<circle cx="204.4" cy="234.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="204.4" y="239.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<circle cx="230.5" cy="259.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="230.5" y="264.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<circle cx="260.5" cy="289.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="260.5" y="294.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<circle cx="281.8" cy="311.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="281.8" y="316.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<circle cx="306.2" cy="262.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="306.2" y="266.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<circle cx="172.1" cy="313.3" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="172.1" y="317.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<circle cx="153.3" cy="328.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="153.3" y="333.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<circle cx="329.0" cy="246.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="329.0" y="251.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">8</text>
+<circle cx="310.6" cy="317.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="310.6" y="322.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">9</text>
+<circle cx="232.7" cy="341.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="232.7" y="345.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">10</text>
+<circle cx="205.3" cy="348.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="205.3" y="352.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">11</text>
+<circle cx="174.1" cy="347.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="174.1" y="352.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">12</text>
+<circle cx="290.2" cy="334.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="290.2" y="338.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">13</text>
+<circle cx="287.2" cy="359.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="287.2" y="363.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">14</text>
+<circle cx="225.9" cy="374.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="225.9" y="379.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">15</text>
+<path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
+<text x="210.0" y="181.0" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">立川ステージガーデン</text>
+<text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
+<text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
+</svg>

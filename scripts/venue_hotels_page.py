@@ -69,7 +69,8 @@ def row(h, no=None):
 def hotel_map(key, v, allh):
     """会場と近くの宿（番号）・会場の公式の案内にある駅の位置の図（SVG）。宿の位置がない（取り直す前の）会場は作らない。
     道路は描かない位置関係の目安。番号は宿の一覧の番号と同じ（会場から近い順）"""
-    pts = [(i + 1, h) for i, h in enumerate(allh) if h.get('la') and h.get('lo')]
+    MAXN = 15   # 宿が多い会場は番号が重なるので、近い15軒だけ
+    pts = [(i + 1, h) for i, h in enumerate(allh) if h.get('la') and h.get('lo')][:MAXN]
     if len(pts) < 2:
         return ''
     import math
@@ -82,7 +83,13 @@ def hotel_map(key, v, allh):
         sts = [x for x in J(f'scripts/venue_data/{key}.json').get('stations', []) if x.get('lat') and x.get('lng')]
     # 図の広さは会場から1.5km以内の宿と駅が入る大きさ。それより遠い宿は図のふちに置き、距離を書く
     near = [math.hypot(*xy(h['la'], h['lo'])) for _, h in pts]
-    ext = max([d for d in near if d <= 1500] + [math.hypot(*xy(x['lat'], x['lng'])) for x in sts if math.hypot(*xy(x['lat'], x['lng'])) <= 2500] + [600])
+    # 1.5km以内に宿の6割があれば、その宿が入る広さ。宿が会場から離れた街に集まる会場（盛岡など）は、近い15軒の8割が入る広さ（〜3km）
+    inside = [d for d in near if d <= 1500]
+    if len(inside) >= len(near) * 0.6:
+        hx_ext = max(inside + [400])
+    else:
+        hx_ext = min(sorted(near)[max(0, -(-len(near) * 4 // 5) - 1)], 3000)
+    ext = max([hx_ext] + [math.hypot(*xy(x['lat'], x['lng'])) for x in sts if math.hypot(*xy(x['lat'], x['lng'])) <= max(hx_ext * 1.4, 800)])
     W, H, pad = 420, 400, 34
     sc = (min(W, H) / 2 - pad) / (ext * 1.04)
     cx, cy = W / 2, H / 2
@@ -99,6 +106,7 @@ def hotel_map(key, v, allh):
             o.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r * sc:.1f}" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>')
             lab = f'{r // 1000}km' if r >= 1000 else f'{r}m'
             o.append(f'<text x="{cx + dg[0] * r * sc * 0.707:.1f}" y="{cy + dg[1] * r * sc * 0.707 + 4:.1f}" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">{lab}</text>')
+    boxes = []
     for x in sts:
         m = xy(x['lat'], x['lng'])
         if math.hypot(*m) > ext * 1.05:
@@ -113,6 +121,12 @@ def hotel_map(key, v, allh):
             tx, ty, anchor = sx - 9, sy + 4, 'end'
         else:
             tx, ty, anchor = min(max(sx, tw / 2 + 4), W - tw / 2 - 4), sy + 22, 'middle'
+        x0 = tx if anchor == 'start' else (tx - tw if anchor == 'end' else tx - tw / 2)
+        k = 0
+        while any(x0 < b[2] and x0 + tw > b[0] and abs(ty - b[1]) < 15 for b in boxes) and k < 6:   # 駅の名前どうしが重なるときはずらす
+            ty += 15 if sy >= cy else -15
+            k += 1
+        boxes.append((x0, ty, x0 + tw))
         o.append(f'<rect x="{sx - 6:.1f}" y="{sy - 6:.1f}" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/>'
                  f'<text x="{tx:.1f}" y="{ty:.1f}" font-size="12" text-anchor="{anchor}" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">{nm}</text>')
     placed = []
@@ -125,19 +139,27 @@ def hotel_map(key, v, allh):
             far_lab = dist(h['m'])
         hx, hy = P(m)
         j = 0
-        while any(math.hypot(hx - a, hy - b2) < 19 for a, b2 in placed) and j < 12:   # 重なる宿は少しずらす
+        bx, by = hx, hy
+        while (any(math.hypot(hx - a, hy - b2) < 21 for a, b2 in placed) or math.hypot(hx - cx, hy - cy) < 18) and j < 40:   # 重なる宿は少しずつ外へずらす
             j += 1
-            hx, hy = P(m)[0] + 19 * math.cos(j * 1.3), P(m)[1] + 19 * math.sin(j * 1.3)
+            rr = 21 * (1 + j // 8)
+            hx, hy = bx + rr * math.cos(j * 0.785), by + rr * math.sin(j * 0.785)
         placed.append((hx, hy))
         o.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/>'
                  f'<text x="{hx:.1f}" y="{hy + 4.5:.1f}" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">{no}</text>')
-        if far_lab:
+        if far_lab and h['m'] >= 1000 and sum(1 for d in near if d > ext * 1.04) <= 4:
             o.append(f'<text x="{hx:.1f}" y="{hy + (24 if hy >= cy else -15):.1f}" font-size="12" text-anchor="middle" fill="#b4452f" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">{far_lab}</text>')
     vn = V.esc(v['name'])
     o.append(f'<path d="M{cx:.1f},{cy - 13:.1f} l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>')
     vw = len(v['name']) * 7
-    vy = min([(cy + 30), (cy - 19)], key=lambda y: sum(1 for a, b2 in hp if abs(a - cx) < vw + 10 and abs(b2 - (y - 4)) < 14))
-    o.append(f'<text x="{cx:.1f}" y="{vy:.1f}" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">{vn}</text>')
+    # 会場の名前は、宿の番号と重ならない向き（下・上・右・左）に
+    cands = [(cx, cy + 30, 'middle'), (cx, cy - 19, 'middle'), (cx + 16, cy + 5, 'start'), (cx - 16, cy + 5, 'end')]
+    def vhit(c):
+        x0 = c[0] - vw if c[2] == 'middle' else (c[0] if c[2] == 'start' else c[0] - 2 * vw)
+        out = 99 if x0 < 4 or x0 + 2 * vw > W - 4 else 0
+        return out + sum(1 for a, b2 in placed if x0 - 10 < a < x0 + 2 * vw + 10 and abs(b2 - (c[1] - 4)) < 16)
+    vx, vy, van = min(cands, key=vhit)
+    o.append(f'<text x="{vx:.1f}" y="{vy:.1f}" font-size="13" font-weight="700" text-anchor="{van}" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">{vn}</text>')
     o.append(f'<text x="{W - 12}" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>')
     o.append(f'<text x="12" y="{H - 12}" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>')
     o.append('</svg>')
@@ -149,7 +171,7 @@ def hotel_map(key, v, allh):
            + (f'。駅は{stn}' if stn else '') + '。')
     return (f'<h2 id="map">{esc(v["name"])}と近くの宿の地図</h2>\n'
             f'<figure class="fig"><img src="/assets/img/guide/{key}/hotels-map.svg" alt="{esc(alt)}" width="{W}" height="{H}" loading="lazy" decoding="async">'
-            f'<figcaption>宿の番号は、下の一覧の番号と同じです（会場から近い順）。図のふちにある宿は、図の外（書いてある距離）にあります。宿の位置は楽天トラベルの情報、駅は{esc(v["name"])}の公式サイトが案内している駅です。'
+            f'<figcaption>宿の番号は、下の一覧の番号と同じです（会場から近い順。図には近い{len(pts)}軒）。宿が重なる所は、番号を少しずらしています。図のふちにある宿は、図の外（書いてある距離）にあります。宿の位置は楽天トラベルの情報、駅は{esc(v["name"])}の公式サイトが案内している駅です。'
             '道路は描いていない、位置関係の目安です。</figcaption></figure>')
 
 

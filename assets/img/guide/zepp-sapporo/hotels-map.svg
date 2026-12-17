@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="sans-serif">
+<rect width="420" height="400" fill="#F7F3EC"/>
+<rect x="267.6" y="239.0" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="273.6" y="267.0" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">地下鉄南北線 中島公園駅</text>
+<rect x="94.3" y="225.3" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="100.3" y="253.3" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">市電 山鼻9条停留場</text>
+<circle cx="237.2" cy="220.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="237.2" y="225.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<circle cx="207.5" cy="220.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="207.5" y="225.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<circle cx="217.5" cy="240.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="217.5" y="244.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<circle cx="230.1" cy="192.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="230.1" y="196.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<circle cx="262.7" cy="219.3" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="262.7" y="223.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<circle cx="250.5" cy="249.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="250.5" y="253.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<circle cx="220.9" cy="261.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="220.9" y="265.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<circle cx="191.1" cy="249.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="191.1" y="253.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">8</text>
+<circle cx="178.7" cy="219.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="178.7" y="224.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">9</text>
+<circle cx="191.5" cy="189.9" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="191.5" y="194.4" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">10</text>
+<circle cx="248.7" cy="271.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="248.7" y="275.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">11</text>
+<circle cx="156.5" cy="194.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="156.5" y="199.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">12</text>
+<circle cx="227.2" cy="167.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="227.2" y="171.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">13</text>
+<circle cx="163.7" cy="171.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="163.7" y="176.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">14</text>
+<circle cx="200.4" cy="282.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="200.4" y="286.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">15</text>
+<path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
+<text x="226.0" y="205.0" font-size="13" font-weight="700" text-anchor="start" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">Zepp Sapporo</text>
+<text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
+<text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
+</svg>

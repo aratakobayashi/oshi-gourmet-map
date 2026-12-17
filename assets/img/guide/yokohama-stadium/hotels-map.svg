@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="sans-serif">
+<rect width="420" height="400" fill="#F7F3EC"/>
+<rect x="82.2" y="182.2" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="88.2" y="210.2" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">JR根岸線 関内駅</text>
+<rect x="86.4" y="128.6" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="92.4" y="156.6" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">市営地下鉄 関内駅</text>
+<rect x="259.2" y="66.8" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="265.2" y="94.8" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">みなとみらい線 日本大通り駅</text>
+<rect x="261.6" y="342.9" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="276.6" y="352.9" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">JR根岸線 石川町駅</text>
+<circle cx="235.0" cy="203.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="235.0" y="208.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<circle cx="253.8" cy="224.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="253.8" y="228.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<circle cx="225.9" cy="178.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="225.9" y="182.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<circle cx="260.4" cy="164.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="260.4" y="168.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<circle cx="290.8" cy="223.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="290.8" y="227.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<circle cx="310.8" cy="257.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="310.8" y="262.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<circle cx="285.6" cy="248.3" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="285.6" y="252.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<circle cx="322.8" cy="225.9" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="322.8" y="230.4" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">8</text>
+<circle cx="319.2" cy="166.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="319.2" y="170.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">9</text>
+<circle cx="99.9" cy="239.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="99.9" y="243.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">10</text>
+<circle cx="191.9" cy="85.3" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="191.9" y="89.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">11</text>
+<circle cx="316.8" cy="126.9" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="316.8" y="131.4" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">12</text>
+<circle cx="127.4" cy="308.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="127.4" y="313.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">13</text>
+<circle cx="127.4" cy="329.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="127.4" y="334.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">14</text>
+<circle cx="112.5" cy="294.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="112.5" y="298.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">15</text>
+<path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
+<text x="194.0" y="205.0" font-size="13" font-weight="700" text-anchor="end" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">横浜スタジアム</text>
+<text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
+<text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
+</svg>
