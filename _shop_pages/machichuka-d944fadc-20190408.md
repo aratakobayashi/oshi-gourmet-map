@@ -14,7 +14,9 @@ source_url: "https://bs.tbs.co.jp/machichuka/store/0003-kokuryu/"
 group: "machichuka"
 tabelog_url: "https://tabelog.com/tokyo/A1312/A131204/13063158/"
 tabelog_verified: "True"
+hotpepper_url: "https://www.hotpepper.jp/strJ000156486/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/09/84/P023220984/P023220984_238.jpg"
 source_type: "tv"
 lat: 35.713058
 lng: 139.862518

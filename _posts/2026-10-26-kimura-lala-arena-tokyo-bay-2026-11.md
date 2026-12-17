@@ -165,7 +165,7 @@ thumbnail: /assets/img/posts/kimura-lala-arena-tokyo-bay-2026-11/thumb.webp
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="kimura-cafe_nun-20240501" %}<span class="wr__k">2024.5</span><b class="wr__name">cafe nun</b><span class="wr__t">「【過去回】俺たちが振りまわされている「サーフィンが偉大なんだ」」／木村拓哉／おおまさり(ゆで落花生)・ドリンク(商品名不明)（山武郡 九十九里町片貝・会場から約45.1km）</span>{% include wr-close.html id="kimura-cafe_nun-20240501" %}</li>
+  <li class="wr">{% include wr-open.html id="kimura-cafe_nun-20240501" %}<span class="wr__k">2024.5</span><b class="wr__name">cafe nun</b><span class="wr__t">「【過去回】俺たちが振りまわされている「サーフィンが偉大なんだ」」／木村拓哉／おおまさり(ゆで落花生)・ドリンク(商品名不明)（山武郡 九十九里町片貝・会場から約45.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：生ハムサラダ・トマトソースのパスタ・生ビール</span></span>{% include wr-close.html id="kimura-cafe_nun-20240501" %}</li>
 
 </ul>
 

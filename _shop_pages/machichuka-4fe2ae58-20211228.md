@@ -14,7 +14,9 @@ source_url: "https://bs.tbs.co.jp/machichuka/store/0165-shoheiramen/"
 group: "machichuka"
 tabelog_url: "https://tabelog.com/tokyo/A1304/A130401/13041214/"
 tabelog_verified: "True"
+hotpepper_url: "https://www.hotpepper.jp/strJ000229889/"
 thumbnail_url: "https://image.tmdb.org/t/p/w500/6yeoOYU6Evt9nPV91ZsYm05zAkz.jpg"
+hotpepper_photo: "https://imgfp.hotp.jp/IMGH/92/88/P043409288/P043409288_238.jpg"
 source_type: "tv"
 lat: 35.693497
 lng: 139.696396
