@@ -9,12 +9,12 @@ permalink: /groups/arashi/meguro/
 shop_count: 10
 parent_url: /groups/arashi/tokyo/
 ids:
+  - "arashi-30101839-20190622"
   - "arashi-9d5089c5-20201219"
   - "arashi-dolala-20200718"
   - "arashi-a955273f-20200208"
   - "arashi-b49aeb8d-20200125"
   - "arashi-c2cb1393-20191102"
-  - "arashi-30101839-20190622"
   - "arashi-23c79e9f-20190622"
   - "arashi-6073e95a-20190126"
   - "arashi-198de8b0-20180915"

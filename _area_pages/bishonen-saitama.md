@@ -8,11 +8,11 @@ area_name: "埼玉"
 permalink: /groups/bishonen/saitama/
 shop_count: 9
 ids:
+  - "kanjani-4dd77ecf-20241017"
   - "bishonen-aae76795-20241031"
   - "bishonen-e6fa3ac6-20241031"
   - "bishonen-fa4e1396-20241031"
   - "bishonen-9bb1e5d7-20241031"
-  - "kanjani-4dd77ecf-20241017"
   - "bishonen-971be38e-20241017"
   - "bishonen-6e883927-20241017"
   - "bishonen-d7b60bef-20241017"

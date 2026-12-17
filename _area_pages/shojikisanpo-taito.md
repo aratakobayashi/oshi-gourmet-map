@@ -8,6 +8,7 @@ area_name: "台東区"
 permalink: /groups/shojikisanpo/taito/
 shop_count: 13
 ids:
+  - "shojikisanpo-cd71d48e-20140118"
   - "shojikisanpo-d207e172-20180113"
   - "shojikisanpo-0266369b-20180113"
   - "shojikisanpo-9da387b2-20160917"
@@ -16,7 +17,6 @@ ids:
   - "shojikisanpo-ac5a82e7-20160206"
   - "shojikisanpo-3f860f11-20150912"
   - "shojikisanpo-5e146e4a-20150912"
-  - "shojikisanpo-cd71d48e-20140118"
   - "shojikisanpo-a0d2fa20-20120922"
   - "shojikisanpo-2d5953f1-20120922"
   - "shojikisanpo-7a7a2201-20120526"

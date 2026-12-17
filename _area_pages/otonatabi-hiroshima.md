@@ -10,8 +10,8 @@ shop_count: 10
 ids:
   - "otonatabi-271215e9-20260523"
   - "otonatabi-83ac87d8-20260523"
-  - "otonatabi-2d02c562-20260307"
   - "otonatabi-e6610785-20260307"
+  - "otonatabi-2d02c562-20260307"
   - "otonatabi-4314610e-20250503"
   - "otonatabi-55c8a98f-20250503"
   - "otonatabi-4475ca9e-20250301"

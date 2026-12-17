@@ -9,9 +9,9 @@ permalink: /groups/shuichi/chuo/
 shop_count: 3
 parent_url: /groups/shuichi/tokyo/
 ids:
+  - "shuichi-095b9f32-20260321"
   - "shuichi-c2333ade-20260628"
   - "shuichi-71072e35-20260328"
-  - "shuichi-095b9f32-20260321"
 siblings:
   - ["渋谷区", "/groups/shuichi/shibuya/", 6]
   - ["世田谷区", "/groups/shuichi/setagaya/", 5]

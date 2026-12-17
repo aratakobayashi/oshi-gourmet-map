@@ -10,10 +10,10 @@ shop_count: 5
 parent_url: /groups/rosenbus/tokyo/
 ids:
   - "rosenbus-ce6f085f-20260920"
+  - "rosenbus-314c5148-20260816"
   - "rosenbus-198a66c9-20260920"
   - "rosenbus-c2fb5e09-20260920"
   - "rosenbus-9504060e-20260920"
-  - "rosenbus-314c5148-20260816"
 siblings:
   - ["江東区", "/groups/rosenbus/koto/", 21]
   - ["港区", "/groups/rosenbus/minato/", 21]

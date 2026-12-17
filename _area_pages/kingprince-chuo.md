@@ -10,9 +10,9 @@ shop_count: 9
 parent_url: /groups/kingprince/tokyo/
 ids:
   - "kingprince-41fc4dc8-20230304"
+  - "kingprince-8c0bf4f0-20220813"
   - "kingprince-andhra_dining_ginza-20221022"
   - "kingprince-6513cfda-20221022"
-  - "kingprince-8c0bf4f0-20220813"
   - "kingprince-5400b983-20220813"
   - "kingprince-4e7115c9-"
   - "kingprince-f30d7811-"

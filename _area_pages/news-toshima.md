@@ -9,12 +9,12 @@ permalink: /groups/news/toshima/
 shop_count: 7
 parent_url: /groups/news/tokyo/
 ids:
+  - "gochi-26860a76-20210401"
   - "gochi-1ebe04e5-20251226"
   - "gochi-6a67e782-20241107"
   - "gochi-ab390e3d-20231130"
   - "gochi-33008cde-20230316"
   - "gochi-e769a747-20220324"
-  - "gochi-26860a76-20210401"
   - "gochi-d593dee2-20200611"
 siblings:
   - ["港区", "/groups/news/minato/", 37]

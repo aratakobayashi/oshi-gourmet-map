@@ -9,9 +9,9 @@ permalink: /groups/sakaba-horoki/nakano/
 shop_count: 18
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-e7c5818e-20240603"
   - "sakaba_horoki-19bbf4d6-20260907"
   - "sakaba_horoki-14505f51-20240923"
-  - "sakaba_horoki-e7c5818e-20240603"
   - "sakaba_horoki-396f6439-20240415"
   - "sakaba_horoki-9a8e6256-20211129"
   - "sakaba_horoki-633c78ee-20210719"

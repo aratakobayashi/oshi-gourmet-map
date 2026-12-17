@@ -8,11 +8,11 @@ area_name: "青森"
 permalink: /groups/machichuka/aomori/
 shop_count: 7
 ids:
+  - "machichuka-2f065835-20230731"
   - "machichuka-bc1856bf-20260406"
   - "machichuka-5578bfb2-20260406"
   - "machichuka-8882eb62-20240819"
   - "machichuka-18b4190e-20230731"
-  - "machichuka-2f065835-20230731"
   - "machichuka-f41d11aa-20230731"
   - "machichuka-57e33957-20230731"
 siblings:

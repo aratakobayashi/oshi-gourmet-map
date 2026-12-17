@@ -8,15 +8,17 @@ area_name: "北海道"
 permalink: /groups/jinsei-saiko/hokkaido/
 shop_count: 24
 ids:
+  - "jinsei_saiko-27daed18-20240831"
+  - "jinsei_saiko-05ed45aa-20240120"
+  - "jinsei_saiko-fb3984f5-20220709"
+  - "jinsei_saiko-eda89ac7-20200613"
   - "jinsei_saiko-d1c8dbd9-20250906"
   - "jinsei_saiko-2717e6df-20250208"
   - "jinsei_saiko-378ec0fc-20250104"
   - "jinsei_saiko-47cc328e-20240921"
   - "jinsei_saiko-caeb0e3e-20240831"
-  - "jinsei_saiko-27daed18-20240831"
   - "jinsei_saiko-a412d390-20240323"
   - "jinsei_saiko-1a51747f-20240323"
-  - "jinsei_saiko-05ed45aa-20240120"
   - "jinsei_saiko-850316ae-20231111"
   - "jinsei_saiko-648d8d96-20231021"
   - "jinsei_saiko-d4753622-20230826"
@@ -25,12 +27,10 @@ ids:
   - "jinsei_saiko-be5906f9-20230128"
   - "jinsei_saiko-559f0d7f-20230128"
   - "jinsei_saiko-7471b97a-20230128"
-  - "jinsei_saiko-fb3984f5-20220709"
   - "jinsei_saiko-23fdd199-20220611"
   - "jinsei_saiko-e14c26ad-20220409"
   - "jinsei_saiko-1cf7591d-20220212"
   - "jinsei_saiko-dfa2298c-20210417"
-  - "jinsei_saiko-eda89ac7-20200613"
   - "jinsei_saiko-bc2623f7-20200613"
 siblings:
   - ["東京", "/groups/jinsei-saiko/tokyo/", 404]

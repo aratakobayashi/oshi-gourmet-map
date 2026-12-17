@@ -8,10 +8,10 @@ area_name: "山梨"
 permalink: /groups/jinsei-saiko/yamanashi/
 shop_count: 4
 ids:
+  - "jinsei_saiko-8af823ae-20230107"
   - "jinsei_saiko-43ac8c8a-20251018"
   - "jinsei_saiko-5a5825ad-20240629"
   - "jinsei_saiko-5dcdd49f-20231216"
-  - "jinsei_saiko-8af823ae-20230107"
 siblings:
   - ["東京", "/groups/jinsei-saiko/tokyo/", 404]
   - ["大阪", "/groups/jinsei-saiko/osaka/", 78]

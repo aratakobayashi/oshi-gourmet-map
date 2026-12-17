@@ -8,12 +8,12 @@ area_name: "奈良"
 permalink: /groups/sakaba-horoki/nara/
 shop_count: 6
 ids:
+  - "sakaba_horoki-897184ac-20161003"
+  - "sakaba_horoki-aa22f205-20160926"
   - "sakaba_horoki-07c9f696-20161024"
   - "sakaba_horoki-8c3f390e-20161017"
   - "sakaba_horoki-aa63e192-20161017"
   - "sakaba_horoki-1c690105-20161010"
-  - "sakaba_horoki-897184ac-20161003"
-  - "sakaba_horoki-aa22f205-20160926"
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
   - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]

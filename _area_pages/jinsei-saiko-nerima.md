@@ -9,8 +9,8 @@ permalink: /groups/jinsei-saiko/nerima/
 shop_count: 3
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
-  - "jinsei_saiko-041c3457-20230527"
   - "jinsei_saiko-d2709ef7-20221029"
+  - "jinsei_saiko-041c3457-20230527"
   - "jinsei_saiko-91b53712-20220507"
 siblings:
   - ["港区", "/groups/jinsei-saiko/minato/", 84]

@@ -9,9 +9,9 @@ permalink: /groups/machichuka/minato/
 shop_count: 8
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-2e034d9b-20220111"
   - "machichuka-8d6ac7f4-20220222"
   - "machichuka-9f347e26-20220222"
-  - "machichuka-2e034d9b-20220111"
   - "machichuka-32939852-20220111"
   - "machichuka-5744443b-20220111"
   - "machichuka-576bd5eb-20210920"

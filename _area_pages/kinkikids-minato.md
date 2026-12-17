@@ -9,10 +9,10 @@ permalink: /groups/kinkikids/minato/
 shop_count: 4
 parent_url: /groups/kinkikids/tokyo/
 ids:
+  - "kinkikids-c4cd9af3-20220702"
   - "bf738839"
   - "0fdb6efd"
   - "kinkikids-f41a9cec-20221008"
-  - "kinkikids-c4cd9af3-20220702"
 siblings:
   - ["中央区", "/groups/kinkikids/chuo/", 8]
   - ["千代田区", "/groups/kinkikids/chiyoda/", 4]

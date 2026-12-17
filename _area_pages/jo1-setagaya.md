@@ -9,12 +9,12 @@ permalink: /groups/jo1/setagaya/
 shop_count: 6
 parent_url: /groups/jo1/tokyo/
 ids:
-  - "jo1-1dc5b88b-20251014"
   - "yonino-spice-ramen-tenten"
-  - "jo1-377b9f43-20230401"
   - "jo1-4c9b2739-"
   - "jo1-305abb66-"
   - "jo1-a840f8a1-"
+  - "jo1-1dc5b88b-20251014"
+  - "jo1-377b9f43-20230401"
 siblings:
   - ["中央区", "/groups/jo1/chuo/", 6]
   - ["港区", "/groups/jo1/minato/", 5]

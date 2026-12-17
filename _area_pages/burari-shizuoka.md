@@ -8,8 +8,8 @@ area_name: "静岡"
 permalink: /groups/burari/shizuoka/
 shop_count: 8
 ids:
-  - "burari-e466882a-20250726"
   - "burari-1b35f563-20250726"
+  - "burari-e466882a-20250726"
   - "burari-4ed58310-20250726"
   - "burari-449fa5d2-20250104"
   - "burari-7a8ca7d3-20250104"

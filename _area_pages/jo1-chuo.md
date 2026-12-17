@@ -9,12 +9,12 @@ permalink: /groups/jo1/chuo/
 shop_count: 6
 parent_url: /groups/jo1/tokyo/
 ids:
+  - "jo1-ab1d7cb3-"
   - "jo1-78f6638e-20230405"
   - "jo1-52650535-20220926"
   - "jo1-e549727d-20220926"
   - "jo1-d759d76e-20220926"
   - "jo1-d3cf94fe-20220521"
-  - "jo1-ab1d7cb3-"
 siblings:
   - ["世田谷区", "/groups/jo1/setagaya/", 6]
   - ["港区", "/groups/jo1/minato/", 5]

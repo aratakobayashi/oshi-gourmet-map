@@ -9,6 +9,8 @@ permalink: /groups/sakaba-horoki/suginami/
 shop_count: 41
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-62cf4e9c-20160801"
+  - "sakaba_horoki-43ed2b33-20160208"
   - "sakaba_horoki-dd72a5cb-20261130"
   - "sakaba_horoki-7f3fc330-20260105"
   - "sakaba_horoki-52de2e38-20251222"
@@ -30,8 +32,6 @@ ids:
   - "sakaba_horoki-700d81f2-20161128"
   - "sakaba_horoki-0973cd34-20161128"
   - "sakaba_horoki-319ef51f-20160822"
-  - "sakaba_horoki-62cf4e9c-20160801"
-  - "sakaba_horoki-43ed2b33-20160208"
   - "sakaba_horoki-57e3d2a4-20160201"
   - "sakaba_horoki-40784687-20150629"
   - "sakaba_horoki-3f52d7a0-20141208"

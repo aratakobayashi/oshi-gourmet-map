@@ -8,6 +8,8 @@ area_name: "京都"
 permalink: /groups/jinsei-saiko/kyoto/
 shop_count: 25
 ids:
+  - "jinsei_saiko-9bac0fa7-20240504"
+  - "jinsei_saiko-fcb754c2-20200905"
   - "jinsei_saiko-db64e632-20260606"
   - "jinsei_saiko-7459db9f-20260418"
   - "jinsei_saiko-596eec99-20251018"
@@ -15,7 +17,6 @@ ids:
   - "jinsei_saiko-0b1f30af-20250705"
   - "jinsei_saiko-eb9124cb-20250614"
   - "jinsei_saiko-1fd35f96-20250201"
-  - "jinsei_saiko-9bac0fa7-20240504"
   - "jinsei_saiko-e8f95a49-20230520"
   - "jinsei_saiko-09f27cd5-20230311"
   - "jinsei_saiko-253cdbb4-20230311"
@@ -30,7 +31,6 @@ ids:
   - "jinsei_saiko-da069086-20201205"
   - "jinsei_saiko-07e09b85-20201128"
   - "jinsei_saiko-8b0fcf1a-20200919"
-  - "jinsei_saiko-fcb754c2-20200905"
   - "jinsei_saiko-478923e6-20200704"
   - "jinsei_saiko-d572d34f-20200104"
 siblings:

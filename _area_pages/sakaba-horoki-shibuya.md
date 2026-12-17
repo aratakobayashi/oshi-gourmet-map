@@ -9,25 +9,25 @@ permalink: /groups/sakaba-horoki/shibuya/
 shop_count: 20
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-664c3efd-20230508"
+  - "sakaba_horoki-0812d3e2-20190819"
+  - "sakaba_horoki-eaa30dad-20131021"
+  - "sakaba_horoki-2fd21c28-20080310"
   - "sakaba_horoki-c45293d2-20240812"
   - "sakaba_horoki-f52c548b-20230508"
-  - "sakaba_horoki-664c3efd-20230508"
   - "sakaba_horoki-4fc79260-20230206"
   - "sakaba_horoki-438cd29b-20210517"
   - "sakaba_horoki-3a05c226-20201026"
-  - "sakaba_horoki-0812d3e2-20190819"
   - "sakaba_horoki-35142c69-20171120"
   - "sakaba_horoki-fc542c89-20170605"
   - "sakaba_horoki-a277d7de-20170130"
   - "sakaba_horoki-5f062e88-20150713"
-  - "sakaba_horoki-eaa30dad-20131021"
   - "sakaba_horoki-9c387d43-20130624"
   - "sakaba_horoki-5b033f03-20130520"
   - "sakaba_horoki-0514340e-20130218"
   - "sakaba_horoki-70037cef-20110425"
   - "sakaba_horoki-b747a821-20080809"
   - "sakaba_horoki-0e5978b2-20080311"
-  - "sakaba_horoki-2fd21c28-20080310"
   - "sakaba_horoki-32f46bee-20060109"
 siblings:
   - ["世田谷区", "/groups/sakaba-horoki/setagaya/", 47]

@@ -8,9 +8,6 @@ area_name: "東京"
 permalink: /groups/hihijets/tokyo/
 shop_count: 18
 ids:
-  - "hihijets-27678128-20241205"
-  - "hihijets-13c90068-20241205"
-  - "hihijets-befef952-20241205"
   - "hihijets-72c09717-20241027"
   - "hihijets-725b7744-20240623"
   - "hihijets-0ce13172-20240519"
@@ -19,13 +16,16 @@ ids:
   - "hihijets-3bb3a601-20240218"
   - "hihijets-4822ccb7-20240211"
   - "hihijets-19eeb329-20240211"
-  - "zip-43d81f0e-20231212"
-  - "zip-7be71c55-20231212"
   - "hihijets-4f4a13af-20231210"
-  - "naniwa-2f3299d3-20230818"
   - "hihijets-d7d6b5a2-20220717"
   - "hihijets-cb639472-20200216"
   - "hihijets-b25344fc-20181007"
+  - "hihijets-27678128-20241205"
+  - "hihijets-13c90068-20241205"
+  - "hihijets-befef952-20241205"
+  - "zip-43d81f0e-20231212"
+  - "zip-7be71c55-20231212"
+  - "naniwa-2f3299d3-20230818"
 siblings:
   - ["神奈川", "/groups/hihijets/kanagawa/", 5]
   - ["江東区", "/groups/hihijets/koto/", 6]

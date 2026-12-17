@@ -9,18 +9,18 @@ permalink: /groups/rosenbus/meguro/
 shop_count: 13
 parent_url: /groups/rosenbus/tokyo/
 ids:
-  - "rosenbus-95858993-20260726"
   - "rosenbus-94255aee-20260726"
+  - "rosenbus-af6cd3c3-20241215"
+  - "rosenbus-630c6cd6-20221120"
+  - "rosenbus-95858993-20260726"
   - "rosenbus-2bca3907-20260419"
   - "rosenbus-471e4649-20251130"
   - "rosenbus-e2f57ccd-20250629"
-  - "rosenbus-af6cd3c3-20241215"
   - "rosenbus-f5938129-20241215"
   - "rosenbus-6841b7f8-20230423"
   - "rosenbus-26936b72-20230423"
   - "rosenbus-17fd3d4e-20230423"
   - "rosenbus-00b1b588-20221120"
-  - "rosenbus-630c6cd6-20221120"
   - "rosenbus-0b9d6173-20210411"
 siblings:
   - ["江東区", "/groups/rosenbus/koto/", 21]

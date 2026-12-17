@@ -8,12 +8,12 @@ area_name: "京都"
 permalink: /groups/ohaasa/kyoto/
 shop_count: 10
 ids:
+  - "ohaasa-76a6c6a7-20220702"
   - "ohaasa-8dbcfe38-20250210"
   - "ohaasa-3aa6d983-20241007"
   - "ohaasa-da8acbe2-20240617"
   - "ohaasa-3e348fb3-20240511"
   - "ohaasa-1f649f80-20220816"
-  - "ohaasa-76a6c6a7-20220702"
   - "ohaasa-7953966a-20220412"
   - "ohaasa-6aeac3e5-20211106"
   - "ohaasa-0d1db4de-20210527"

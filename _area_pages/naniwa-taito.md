@@ -10,10 +10,10 @@ shop_count: 6
 parent_url: /groups/naniwa/tokyo/
 ids:
   - "burari-c8abfc31-20250927"
+  - "naniwa-nautilus-20220708"
   - "naniwa-76bc3877-20231020"
   - "naniwa-annorum-20231020"
   - "naniwa-ecf1fc97-20220708"
-  - "naniwa-nautilus-20220708"
   - "naniwa-cafe_yue-"
 siblings:
   - ["港区", "/groups/naniwa/minato/", 10]

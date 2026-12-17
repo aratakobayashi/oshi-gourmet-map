@@ -8,10 +8,10 @@ area_name: "千葉"
 permalink: /groups/gochi/chiba/
 shop_count: 7
 ids:
+  - "gochi-e414d4a4-20230601"
   - "gochi-77c522cd-20251106"
   - "gochi-2edf3e79-20250828"
   - "gochi-7bb17840-20231012"
-  - "gochi-e414d4a4-20230601"
   - "gochi-044b8420-20230202"
   - "gochi-dea560ed-20221006"
   - "gochi-9d3792c3-20220728"

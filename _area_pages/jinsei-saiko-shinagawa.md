@@ -9,6 +9,8 @@ permalink: /groups/jinsei-saiko/shinagawa/
 shop_count: 16
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
+  - "jinsei_saiko-0f19ac4b-20210717"
+  - "jinsei_saiko-e315c4b3-20210501"
   - "jinsei_saiko-37277aaa-20260117"
   - "jinsei_saiko-b5518fa7-20250426"
   - "jinsei_saiko-0fb0fa0f-20250301"
@@ -21,9 +23,7 @@ ids:
   - "jinsei_saiko-efce7e91-20220212"
   - "jinsei_saiko-9e41f6e2-20220129"
   - "jinsei_saiko-0b29a1e7-20210925"
-  - "jinsei_saiko-0f19ac4b-20210717"
   - "jinsei_saiko-43d0d3f6-20210710"
-  - "jinsei_saiko-e315c4b3-20210501"
   - "jinsei_saiko-756a6adc-20200926"
 siblings:
   - ["港区", "/groups/jinsei-saiko/minato/", 84]

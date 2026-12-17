@@ -9,13 +9,14 @@ permalink: /groups/rosenbus/setagaya/
 shop_count: 19
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-d5a5e60e-20250112"
+  - "rosenbus-30454396-20231001"
   - "rosenbus-1bbdef54-20260726"
   - "rosenbus-be769f17-20260726"
   - "rosenbus-1f57f18a-20260308"
   - "rosenbus-5d75c951-20260215"
   - "rosenbus-3fd229e5-20260201"
   - "rosenbus-f9a7d701-20250323"
-  - "rosenbus-d5a5e60e-20250112"
   - "rosenbus-92782c45-20241020"
   - "rosenbus-8b0e9d4c-20240414"
   - "rosenbus-260bf107-20231210"
@@ -24,7 +25,6 @@ ids:
   - "rosenbus-1d59be2a-20231119"
   - "rosenbus-7aba7d2f-20231119"
   - "rosenbus-3083de8d-20231022"
-  - "rosenbus-30454396-20231001"
   - "rosenbus-f3ea9f74-20230416"
   - "rosenbus-a173db53-20220206"
   - "rosenbus-9cba40a5-20220130"

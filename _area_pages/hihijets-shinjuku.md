@@ -10,8 +10,8 @@ shop_count: 3
 parent_url: /groups/hihijets/tokyo/
 ids:
   - "hihijets-0b64927d-20240407"
-  - "zip-43d81f0e-20231212"
   - "hihijets-4f4a13af-20231210"
+  - "zip-43d81f0e-20231212"
 siblings:
   - ["江東区", "/groups/hihijets/koto/", 6]
   - ["目黒区", "/groups/hihijets/meguro/", 3]

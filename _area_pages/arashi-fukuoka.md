@@ -8,9 +8,9 @@ area_name: "福岡"
 permalink: /groups/arashi/fukuoka/
 shop_count: 4
 ids:
+  - "arashi-e95e8d9b-20190202"
   - "arashi-f44ce91d-20190914"
   - "arashi-f9cd2149-20190914"
-  - "arashi-e95e8d9b-20190202"
   - "arashi-8bde3192-20180421"
 siblings:
   - ["東京", "/groups/arashi/tokyo/", 169]

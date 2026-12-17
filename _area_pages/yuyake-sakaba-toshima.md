@@ -8,15 +8,15 @@ area_name: "豊島区"
 permalink: /groups/yuyake-sakaba/toshima/
 shop_count: 9
 ids:
-  - "yuyake_sakaba-9f7da899-"
-  - "yuyake_sakaba-0ea2f939-"
   - "yuyake_sakaba-8ff9072c-"
-  - "yuyake_sakaba-b845d11a-"
-  - "yuyake_sakaba-32cababe-"
   - "yuyake_sakaba-a67ece97-"
-  - "yuyake_sakaba-a519cb8d-"
   - "yuyake_sakaba-df5925e0-"
   - "yuyake_sakaba-ac6bf430-"
+  - "yuyake_sakaba-9f7da899-"
+  - "yuyake_sakaba-0ea2f939-"
+  - "yuyake_sakaba-b845d11a-"
+  - "yuyake_sakaba-32cababe-"
+  - "yuyake_sakaba-a519cb8d-"
 siblings:
   - ["江東区", "/groups/yuyake-sakaba/koto/", 30]
   - ["葛飾区", "/groups/yuyake-sakaba/katsushika/", 28]

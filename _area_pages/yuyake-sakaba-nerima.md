@@ -8,11 +8,11 @@ area_name: "練馬区"
 permalink: /groups/yuyake-sakaba/nerima/
 shop_count: 7
 ids:
+  - "yuyake_sakaba-9043922d-"
+  - "yuyake_sakaba-6f357309-"
   - "yuyake_sakaba-eaefd49d-"
   - "yuyake_sakaba-e28ce6f7-"
   - "yuyake_sakaba-a7db5d22-"
-  - "yuyake_sakaba-9043922d-"
-  - "yuyake_sakaba-6f357309-"
   - "yuyake_sakaba-6f36edc0-"
   - "yuyake_sakaba-15a52c14-"
 siblings:

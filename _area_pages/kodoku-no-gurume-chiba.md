@@ -14,8 +14,8 @@ ids:
   - "kodoku_no_gurume-0ddde1a8-"
   - "kodoku_no_gurume-c18e1597-"
   - "kodoku_no_gurume-f17863ed-"
-  - "kodoku_no_gurume-46f60530-"
   - "kodoku_no_gurume-bd15a5e8-"
+  - "kodoku_no_gurume-46f60530-"
   - "kodoku_no_gurume-d80cbad7-"
 siblings:
   - ["東京", "/groups/kodoku-no-gurume/tokyo/", 88]

@@ -9,14 +9,14 @@ permalink: /groups/rosenbus/minato/
 shop_count: 21
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-8522fd0f-20260329"
+  - "rosenbus-cb9a6986-20250309"
   - "rosenbus-c3f52828-20260802"
   - "rosenbus-90b2d69b-20260802"
   - "rosenbus-bd85e639-20260412"
-  - "rosenbus-8522fd0f-20260329"
   - "rosenbus-46915b42-20260104"
   - "rosenbus-d60434d4-20250316"
   - "rosenbus-b2f4aa92-20250316"
-  - "rosenbus-cb9a6986-20250309"
   - "rosenbus-ab961a36-20240310"
   - "rosenbus-b9bbc0a1-20240225"
   - "rosenbus-e5312493-20240121"

@@ -9,10 +9,10 @@ permalink: /groups/momoclo/shinjuku/
 shop_count: 4
 parent_url: /groups/momoclo/tokyo/
 ids:
+  - "momoclo-b590d6ac-20200415"
   - "momoclo-22bdba7d-20240526"
   - "momoclo-c6dd5239-20240526"
   - "momoclo-d189f134-20220622"
-  - "momoclo-b590d6ac-20200415"
 siblings:
   - ["中央区", "/groups/momoclo/chuo/", 5]
   - ["台東区", "/groups/momoclo/taito/", 4]

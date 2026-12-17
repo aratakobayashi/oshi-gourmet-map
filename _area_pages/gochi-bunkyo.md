@@ -9,15 +9,15 @@ permalink: /groups/gochi/bunkyo/
 shop_count: 9
 parent_url: /groups/gochi/tokyo/
 ids:
-  - "gochi-edcb0c4b-20260122"
-  - "gochi-0a1e5c06-20250605"
   - "gochi-84f0cf4f-20250403"
   - "gochi-0f870484-20230106"
-  - "gochi-7b0a435f-20221103"
-  - "gochi-f3b59f32-20220414"
   - "gochi-d7a96ef3-20220127"
   - "gochi-9468f4f2-20210429"
   - "gochi-a19195b2-20201217"
+  - "gochi-edcb0c4b-20260122"
+  - "gochi-0a1e5c06-20250605"
+  - "gochi-7b0a435f-20221103"
+  - "gochi-f3b59f32-20220414"
 siblings:
   - ["港区", "/groups/gochi/minato/", 37]
   - ["千代田区", "/groups/gochi/chiyoda/", 25]

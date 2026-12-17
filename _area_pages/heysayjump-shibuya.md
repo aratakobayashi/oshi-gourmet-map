@@ -9,8 +9,8 @@ permalink: /groups/heysayjump/shibuya/
 shop_count: 8
 parent_url: /groups/heysayjump/tokyo/
 ids:
-  - "heysayjump-a5e442e2-201603"
   - "heysayjump-2c7fa4f5-20151114"
+  - "heysayjump-a5e442e2-201603"
   - "heysayjump-a39d8572-"
   - "heysayjump-good_luck_curry-"
   - "heysayjump-58cf69d2-"

@@ -8,13 +8,13 @@ area_name: "新宿区"
 permalink: /groups/ini/shinjuku/
 shop_count: 7
 ids:
+  - "ini-e5203358-20230921"
+  - "sixtones-b64075df-20230916"
+  - "ini-0b828105-20220817"
   - "ini-0c73d80f-20250726"
   - "ini-b78b4d07-20231025"
   - "ini-35d3dadc-20230921"
-  - "ini-e5203358-20230921"
   - "ini-33d71970-20230921"
-  - "sixtones-b64075df-20230916"
-  - "ini-0b828105-20220817"
 siblings:
   - ["港区", "/groups/ini/minato/", 7]
   - ["渋谷区", "/groups/ini/shibuya/", 3]

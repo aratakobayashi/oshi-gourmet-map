@@ -9,14 +9,14 @@ permalink: /groups/machichuka/chiyoda/
 shop_count: 12
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-0b270bb2-20220222"
+  - "machichuka-20ec2b96-20220215"
+  - "machichuka-e56f76c5-20200907"
   - "machichuka-d8cd7de8-20230925"
   - "machichuka-b0d545ae-20230925"
   - "machichuka-451300a6-20230424"
   - "machichuka-50ab67e1-20220222"
-  - "machichuka-0b270bb2-20220222"
   - "machichuka-efaa1193-20220215"
-  - "machichuka-20ec2b96-20220215"
-  - "machichuka-e56f76c5-20200907"
   - "machichuka-3a07c9cb-20200210"
   - "machichuka-3600de0e-20200210"
   - "machichuka-700a820b-20200210"

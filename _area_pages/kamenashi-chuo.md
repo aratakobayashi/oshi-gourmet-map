@@ -10,11 +10,11 @@ shop_count: 6
 parent_url: /groups/kamenashi/tokyo/
 ids:
   - "kamenashi-be0b36e8-20260530"
-  - "gochi-b0c5fd14-20260312"
   - "kamenashi-ushigoro_s_ginza-20250816"
   - "kamenashi-9398d442-202508"
   - "kamenashi-6d080bbe-202503"
   - "kamenashi-814e2aa9-202408"
+  - "gochi-b0c5fd14-20260312"
 siblings:
   - ["渋谷区", "/groups/kamenashi/shibuya/", 6]
   - ["品川区", "/groups/kamenashi/shinagawa/", 3]

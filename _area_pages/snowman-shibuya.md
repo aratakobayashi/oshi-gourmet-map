@@ -11,13 +11,13 @@ parent_url: /groups/snowman/tokyo/
 ids:
   - "snowman-tooth_tooth_tokyo-20260123"
   - "snowman-ore-no-kappo-ebisu"
-  - "snowman-factory-20251209"
   - "snowman-yakuzenya-ebisu"
-  - "snowman-f88f8345-20250729"
   - "snowman-brettz-cafe-omotesando"
-  - "snowman-panda-restaurant-shibuya"
   - "snowman-64-20250421"
   - "snowman-jelly_jelly_cafe-20250320"
+  - "snowman-factory-20251209"
+  - "snowman-f88f8345-20250729"
+  - "snowman-panda-restaurant-shibuya"
 siblings:
   - ["港区", "/groups/snowman/minato/", 10]
   - ["新宿区", "/groups/snowman/shinjuku/", 8]

@@ -8,10 +8,10 @@ area_name: "群馬"
 permalink: /groups/sekkaku-gourmet/gunma/
 shop_count: 4
 ids:
-  - "sekkaku_gourmet-0e788ff7-20261004"
   - "sekkaku_gourmet-b460b41a-20261004"
-  - "sekkaku_gourmet-0c85e804-20260118"
   - "sekkaku_gourmet-2294f019-20260118"
+  - "sekkaku_gourmet-0e788ff7-20261004"
+  - "sekkaku_gourmet-0c85e804-20260118"
 siblings:
   - ["静岡", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["北海道", "/groups/sekkaku-gourmet/hokkaido/", 11]

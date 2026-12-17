@@ -8,6 +8,8 @@ area_name: "静岡"
 permalink: /groups/sekkaku-gourmet/shizuoka/
 shop_count: 12
 ids:
+  - "sekkaku_gourmet-c54541ed-20260201"
+  - "sekkaku_gourmet-cf4846ce-20251026"
   - "sekkaku_gourmet-1535707d-20260607"
   - "sekkaku_gourmet-2abd5e11-20260607"
   - "sekkaku_gourmet-8e61cfb8-20260607"
@@ -16,10 +18,8 @@ ids:
   - "sekkaku_gourmet-061cd577-20260412"
   - "sekkaku_gourmet-6dc26170-20260412"
   - "sekkaku_gourmet-9377b126-20260201"
-  - "sekkaku_gourmet-c54541ed-20260201"
   - "sekkaku_gourmet-1b29e762-20260104"
   - "sekkaku_gourmet-6b17c8cd-20260104"
-  - "sekkaku_gourmet-cf4846ce-20251026"
 siblings:
   - ["北海道", "/groups/sekkaku-gourmet/hokkaido/", 11]
   - ["神奈川", "/groups/sekkaku-gourmet/kanagawa/", 8]

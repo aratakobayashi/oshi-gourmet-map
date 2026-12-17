@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var mapLink = root.querySelector('[data-maplink]');
   var mapBase = mapLink ? mapLink.getAttribute('href') : '';
   var PAGE = rowsEl.children.length || 24;
-  var state = { member: '', sort: 'new', shown: PAGE }, list = null;
+  var state = { member: '', sort: 'pick', shown: PAGE }, list = null;
 
   function compute(data) {
     list = ui.sort(data.filter(function (r) {

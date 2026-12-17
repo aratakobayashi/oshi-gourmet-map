@@ -9,6 +9,8 @@ permalink: /groups/sakaba-horoki/meguro/
 shop_count: 17
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-f170a85c-20100510"
+  - "sakaba_horoki-b6247493-20060706"
   - "sakaba_horoki-34a8c167-20260615"
   - "sakaba_horoki-14beea4b-20250113"
   - "sakaba_horoki-c8143c8f-20250113"
@@ -17,7 +19,6 @@ ids:
   - "sakaba_horoki-d37f74ff-20180806"
   - "sakaba_horoki-ec302476-20160502"
   - "sakaba_horoki-94a056f5-20120528"
-  - "sakaba_horoki-f170a85c-20100510"
   - "sakaba_horoki-b60e5199-20090228"
   - "sakaba_horoki-ef3b8fd7-20090221"
   - "sakaba_horoki-f3e16434-20081129"
@@ -25,7 +26,6 @@ ids:
   - "sakaba_horoki-317bc962-20061207"
   - "sakaba_horoki-3915c8bc-20061002"
   - "sakaba_horoki-18e511ba-20061002"
-  - "sakaba_horoki-b6247493-20060706"
 siblings:
   - ["世田谷区", "/groups/sakaba-horoki/setagaya/", 47]
   - ["新宿区", "/groups/sakaba-horoki/shinjuku/", 44]

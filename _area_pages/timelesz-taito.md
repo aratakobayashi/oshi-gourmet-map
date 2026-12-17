@@ -9,6 +9,7 @@ permalink: /groups/timelesz/taito/
 shop_count: 8
 parent_url: /groups/timelesz/tokyo/
 ids:
+  - "timelesz-9610d641-20240919"
   - "timelesz-a44d3976-20260724"
   - "timelesz-34f1b72f-20260724"
   - "timelesz-de950d9e-20260522"
@@ -16,7 +17,6 @@ ids:
   - "timelesz-c10561a2-"
   - "timelesz-56bdf348-"
   - "timelesz-74fca107-20250501"
-  - "timelesz-9610d641-20240919"
 siblings:
   - ["港区", "/groups/timelesz/minato/", 7]
   - ["千代田区", "/groups/timelesz/chiyoda/", 5]

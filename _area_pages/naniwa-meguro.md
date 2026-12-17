@@ -9,10 +9,10 @@ permalink: /groups/naniwa/meguro/
 shop_count: 5
 parent_url: /groups/naniwa/tokyo/
 ids:
-  - "naniwa-getti-20260313"
-  - "naniwa-pizzeria_il_vicolo-20250711"
   - "naniwa-coco-202412"
   - "naniwa-739d194f-20240321"
+  - "naniwa-getti-20260313"
+  - "naniwa-pizzeria_il_vicolo-20250711"
   - "naniwa-2f3299d3-20230818"
 siblings:
   - ["港区", "/groups/naniwa/minato/", 10]

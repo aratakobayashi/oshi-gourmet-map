@@ -105,7 +105,7 @@ layout: default
     <div>
       <section class="section" data-listpage data-group="{{ key }}">
         <div class="section__head"><h2 class="h2">お店 <span data-count>{{ count }}</span>軒</h2>
-          <select class="sel" data-sort aria-label="並び順"><option value="new">新着順</option><option value="video">動画ありを先に</option><option value="book">予約できる店を先に</option><option value="name">名前順</option></select>
+          <select class="sel" data-sort aria-label="並び順"><option value="pick">おすすめ順（写真のある店を先に）</option><option value="new">新着順</option><option value="video">動画ありを先に</option><option value="book">予約できる店を先に</option><option value="name">名前順</option></select>
         </div>
         <div class="rows rows--grid" data-rows>{% for id in gd.ids %}{% include row.html id=id eager=forloop.first %}{% endfor %}</div>
         <div class="more-wrap listpage__btns">

@@ -9,13 +9,14 @@ permalink: /groups/rosenbus/suginami/
 shop_count: 16
 parent_url: /groups/rosenbus/tokyo/
 ids:
+  - "rosenbus-b767f822-20250824"
+  - "rosenbus-d231a6f3-20231203"
   - "rosenbus-8232c108-20260920"
   - "rosenbus-f6757939-20260816"
   - "rosenbus-9bdfb7fd-20260816"
   - "rosenbus-e05e07b7-20260419"
   - "rosenbus-da6819ab-20260419"
   - "rosenbus-73497fca-20250824"
-  - "rosenbus-b767f822-20250824"
   - "rosenbus-21717ec1-20250622"
   - "rosenbus-0da60307-20250622"
   - "rosenbus-f783704f-20250622"
@@ -23,7 +24,6 @@ ids:
   - "rosenbus-7cd7fcc4-20250112"
   - "rosenbus-6f6076ff-20250112"
   - "rosenbus-a59b9204-20250112"
-  - "rosenbus-d231a6f3-20231203"
   - "rosenbus-dbecd686-20231022"
 siblings:
   - ["江東区", "/groups/rosenbus/koto/", 21]

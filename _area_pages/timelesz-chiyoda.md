@@ -9,11 +9,11 @@ permalink: /groups/timelesz/chiyoda/
 shop_count: 5
 parent_url: /groups/timelesz/tokyo/
 ids:
+  - "timelesz-4c07b0de-20250622"
+  - "timelesz-87e9f39a-20240919"
   - "timelesz-no_4-20260320"
   - "timelesz-cbeb9cad-20250622"
-  - "timelesz-4c07b0de-20250622"
   - "timelesz-183396ac-20250622"
-  - "timelesz-87e9f39a-20240919"
 siblings:
   - ["台東区", "/groups/timelesz/taito/", 8]
   - ["港区", "/groups/timelesz/minato/", 7]

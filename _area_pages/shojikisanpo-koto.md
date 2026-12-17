@@ -8,8 +8,9 @@ area_name: "江東区"
 permalink: /groups/shojikisanpo/koto/
 shop_count: 11
 ids:
-  - "shojikisanpo-a1e78e0a-20170415"
   - "shojikisanpo-ed92e19b-20170415"
+  - "shojikisanpo-fd1564f4-20120616"
+  - "shojikisanpo-a1e78e0a-20170415"
   - "shojikisanpo-2c66c4e6-20170415"
   - "shojikisanpo-40a44da3-20170415"
   - "shojikisanpo-9a35bd8d-20170121"
@@ -18,7 +19,6 @@ ids:
   - "shojikisanpo-6e533f19-20120616"
   - "shojikisanpo-37a5477b-20120616"
   - "shojikisanpo-179adac9-20120616"
-  - "shojikisanpo-fd1564f4-20120616"
 siblings:
   - ["品川区", "/groups/shojikisanpo/shinagawa/", 15]
   - ["世田谷区", "/groups/shojikisanpo/setagaya/", 14]

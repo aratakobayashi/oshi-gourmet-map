@@ -8,6 +8,7 @@ area_name: "東京"
 permalink: /groups/mazzel/tokyo/
 shop_count: 9
 ids:
+  - "mazzel-6f7c69e8-20250208"
   - "mazzel-4ced3d29-20261020"
   - "mazzel-f46dfc8d-20261020"
   - "mazzel-8c0a8369-20261020"
@@ -16,7 +17,6 @@ ids:
   - "mazzel-e3d46218-20261020"
   - "mazzel-61338382-20261020"
   - "mazzel-d3e7b008-20260506"
-  - "mazzel-6f7c69e8-20250208"
 siblings:
   - ["台東区", "/groups/mazzel/taito/", 6]
 others:

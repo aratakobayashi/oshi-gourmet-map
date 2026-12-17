@@ -9,8 +9,8 @@ permalink: /groups/timelesz/chuo/
 shop_count: 3
 parent_url: /groups/timelesz/tokyo/
 ids:
-  - "timelesz-b1cf986a-20260724"
   - "timelesz-11cdabda-"
+  - "timelesz-b1cf986a-20260724"
   - "timelesz-6c0597af-20250902"
 siblings:
   - ["台東区", "/groups/timelesz/taito/", 8]

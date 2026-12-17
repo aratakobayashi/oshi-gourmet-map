@@ -8,10 +8,10 @@ area_name: "神奈川"
 permalink: /groups/kingprince/kanagawa/
 shop_count: 14
 ids:
+  - "kingprince-e615ef2c-"
   - "kingprince-8b0ad08d-20230429"
   - "kingprince-973526af-20230429"
   - "kingprince-fujimori-20220903"
-  - "kingprince-e615ef2c-"
   - "kingprince-diego_by_the_river-"
   - "kingprince-6eb74219-"
   - "kingprince-11d8f601-"

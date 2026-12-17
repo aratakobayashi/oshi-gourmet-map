@@ -9,10 +9,10 @@ permalink: /groups/zip/shinjuku/
 shop_count: 5
 parent_url: /groups/zip/tokyo/
 ids:
-  - "zip-3fb5f3d5-20241129"
-  - "zip-e805c778-20240604"
   - "zip-dfc047d8-20240604"
   - "zip-56c43678-20240108"
+  - "zip-3fb5f3d5-20241129"
+  - "zip-e805c778-20240604"
   - "zip-43d81f0e-20231212"
 siblings:
   - ["渋谷区", "/groups/zip/shibuya/", 7]

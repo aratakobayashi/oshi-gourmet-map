@@ -8,13 +8,13 @@ area_name: "新宿区"
 permalink: /groups/yuyake-sakaba/shinjuku/
 shop_count: 14
 ids:
+  - "yuyake_sakaba-aa36517a-"
   - "yuyake_sakaba-302ebbaa-"
   - "yuyake_sakaba-f4300f8d-"
   - "yuyake_sakaba-831df7c7-"
   - "yuyake_sakaba-434ece3e-"
   - "yuyake_sakaba-ab18b9f0-"
   - "yuyake_sakaba-3b05b335-"
-  - "yuyake_sakaba-aa36517a-"
   - "yuyake_sakaba-20bdc0b2-"
   - "yuyake_sakaba-080ccf6e-"
   - "yuyake_sakaba-7dd8b808-"

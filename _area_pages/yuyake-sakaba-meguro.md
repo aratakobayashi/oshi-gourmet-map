@@ -9,21 +9,21 @@ permalink: /groups/yuyake-sakaba/meguro/
 shop_count: 17
 ids:
   - "yuyake_sakaba-c8e38a7f-"
-  - "yuyake_sakaba-5c351fe7-"
   - "yuyake_sakaba-f1b0bac1-"
+  - "yuyake_sakaba-6e0f6269-"
+  - "yuyake_sakaba-0d080020-"
+  - "yuyake_sakaba-1e064151-"
+  - "yuyake_sakaba-c003cb21-"
+  - "yuyake_sakaba-32c0ed4b-"
+  - "yuyake_sakaba-d3e7c3ea-"
+  - "yuyake_sakaba-5c351fe7-"
   - "yuyake_sakaba-683c87f1-"
   - "yuyake_sakaba-0901f703-"
   - "yuyake_sakaba-531f18cc-"
   - "yuyake_sakaba-bbe49cae-"
   - "yuyake_sakaba-cea3624e-"
-  - "yuyake_sakaba-6e0f6269-"
-  - "yuyake_sakaba-0d080020-"
   - "yuyake_sakaba-0caebe55-"
-  - "yuyake_sakaba-1e064151-"
   - "yuyake_sakaba-5bb30eaf-"
-  - "yuyake_sakaba-c003cb21-"
-  - "yuyake_sakaba-32c0ed4b-"
-  - "yuyake_sakaba-d3e7c3ea-"
   - "yuyake_sakaba-1d7996e9-"
 siblings:
   - ["江東区", "/groups/yuyake-sakaba/koto/", 30]

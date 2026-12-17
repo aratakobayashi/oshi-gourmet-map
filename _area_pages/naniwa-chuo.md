@@ -9,13 +9,13 @@ permalink: /groups/naniwa/chuo/
 shop_count: 7
 parent_url: /groups/naniwa/tokyo/
 ids:
+  - "naniwa-9d3720a8-"
   - "naniwa-nib-20250411"
   - "naniwa-4a80cda9-20230602"
   - "naniwa-376379fa-20230505"
   - "naniwa-56665469-20211217"
   - "naniwa-987ebf82-20211217"
   - "naniwa-06702518-20211217"
-  - "naniwa-9d3720a8-"
 siblings:
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]

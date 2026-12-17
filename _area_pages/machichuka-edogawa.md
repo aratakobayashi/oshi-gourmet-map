@@ -9,6 +9,8 @@ permalink: /groups/machichuka/edogawa/
 shop_count: 24
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-c94749e5-20211102"
+  - "machichuka-d944fadc-20190408"
   - "machichuka-2f103921-20240527"
   - "machichuka-484fc566-20240325"
   - "machichuka-4923871e-20221101"
@@ -19,7 +21,6 @@ ids:
   - "machichuka-105432f6-20211102"
   - "machichuka-b5756f2d-20211102"
   - "machichuka-9f4ef75b-20211102"
-  - "machichuka-c94749e5-20211102"
   - "machichuka-aec18174-20210927"
   - "machichuka-24e2326d-20210823"
   - "machichuka-ac1a95e2-20210809"
@@ -32,7 +33,6 @@ ids:
   - "machichuka-a9dba4a5-20200921"
   - "machichuka-9453a485-20200224"
   - "machichuka-84aa6441-20200224"
-  - "machichuka-d944fadc-20190408"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]
   - ["世田谷区", "/groups/machichuka/setagaya/", 31]

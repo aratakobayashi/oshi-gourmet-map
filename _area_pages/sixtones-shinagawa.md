@@ -10,9 +10,9 @@ shop_count: 4
 parent_url: /groups/sixtones/tokyo/
 ids:
   - "sixtones-f292e213-"
+  - "sixtones-kaido_books_coffee-"
   - "sixtones-53510465-"
   - "sixtones-601a4bef-"
-  - "sixtones-kaido_books_coffee-"
 siblings:
   - ["港区", "/groups/sixtones/minato/", 12]
   - ["新宿区", "/groups/sixtones/shinjuku/", 8]

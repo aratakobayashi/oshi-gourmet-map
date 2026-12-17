@@ -8,9 +8,9 @@ area_name: "静岡"
 permalink: /groups/acees/shizuoka/
 shop_count: 4
 ids:
+  - "acees-808431cf-20251225"
   - "acees-f2c228e2-20251225"
   - "acees-b53bb487-20251225"
-  - "acees-808431cf-20251225"
   - "naniwa-b4071bf9-20220114"
 siblings:
   - ["埼玉", "/groups/acees/saitama/", 10]

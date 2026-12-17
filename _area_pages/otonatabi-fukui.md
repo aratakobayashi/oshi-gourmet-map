@@ -8,9 +8,9 @@ area_name: "福井"
 permalink: /groups/otonatabi/fukui/
 shop_count: 5
 ids:
+  - "otonatabi-e5d4b817-20250104"
   - "otonatabi-e32ee280-20250412"
   - "otonatabi-f6ec37f7-20250412"
-  - "otonatabi-e5d4b817-20250104"
   - "otonatabi-356f2532-20250104"
   - "otonatabi-76d12f19-20231028"
 siblings:

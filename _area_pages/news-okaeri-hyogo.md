@@ -8,8 +8,8 @@ area_name: "兵庫"
 permalink: /groups/news-okaeri/hyogo/
 shop_count: 4
 ids:
-  - "news_okaeri-ff17d55b-20260924"
   - "news_okaeri-3bee61c4-20260910"
+  - "news_okaeri-ff17d55b-20260924"
   - "news_okaeri-3e7b28a3-20260724"
   - "news_okaeri-519ce2bc-20260724"
 siblings:

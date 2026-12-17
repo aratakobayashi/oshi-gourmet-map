@@ -11,11 +11,11 @@ ids:
   - "sixtones-enoshima-kaisaku"
   - "sixtones-ef401f76-"
   - "sixtones-cow_bell-"
-  - "sixtones-coffee-"
   - "sixtones-lacocorico-akarenga"
   - "sixtones-houtenkaku-chinatown"
   - "sixtones-ryukaihanten-chinatown"
   - "sixtones-57696988-20230310"
+  - "sixtones-coffee-"
 siblings:
   - ["東京", "/groups/sixtones/tokyo/", 63]
   - ["静岡", "/groups/sixtones/shizuoka/", 7]

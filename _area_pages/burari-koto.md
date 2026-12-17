@@ -9,20 +9,20 @@ permalink: /groups/burari/koto/
 shop_count: 14
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-2d54daeb-20240210"
+  - "burari-47131c42-20220813"
+  - "burari-25e00f43-20210605"
+  - "burari-49788445-20191005"
   - "burari-74ec009d-20260829"
   - "burari-4a6e2faa-20250809"
   - "burari-2157a214-20241130"
   - "burari-681c431f-20241116"
-  - "burari-2d54daeb-20240210"
-  - "burari-47131c42-20220813"
   - "burari-77380894-20220416"
   - "burari-d646c72e-20211218"
   - "burari-0cf4542b-20211218"
   - "burari-00465eb9-20211127"
-  - "burari-25e00f43-20210605"
   - "burari-91501907-20210313"
   - "burari-5803e137-20200912"
-  - "burari-49788445-20191005"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]
   - ["新宿区", "/groups/burari/shinjuku/", 44]

@@ -9,13 +9,13 @@ permalink: /groups/naniwa/kanagawa/
 shop_count: 8
 ids:
   - "nogizaka46-e4afd786-20260623"
-  - "naniwa-09d3409f-20250314"
   - "naniwa-548e02be-20240613"
+  - "naniwa-4ee22f0b-20230720"
+  - "naniwa-373d44d2-20230720"
+  - "naniwa-09d3409f-20250314"
   - "naniwa-cbe15dcb-20240517"
   - "naniwa-evviva-20240517"
   - "naniwa-kosugi_grill_market-20240517"
-  - "naniwa-4ee22f0b-20230720"
-  - "naniwa-373d44d2-20230720"
 siblings:
   - ["東京", "/groups/naniwa/tokyo/", 88]
   - ["静岡", "/groups/naniwa/shizuoka/", 15]

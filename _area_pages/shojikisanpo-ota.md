@@ -8,9 +8,10 @@ area_name: "大田区"
 permalink: /groups/shojikisanpo/ota/
 shop_count: 13
 ids:
+  - "shojikisanpo-b49f1dae-20170819"
+  - "shojikisanpo-f4074dd0-20141101"
   - "shojikisanpo-a93d4d51-20180324"
   - "shojikisanpo-159ce8eb-20180324"
-  - "shojikisanpo-b49f1dae-20170819"
   - "shojikisanpo-6db61d07-20170429"
   - "shojikisanpo-0514b1e5-20170429"
   - "shojikisanpo-0b4acc63-20161224"
@@ -19,7 +20,6 @@ ids:
   - "shojikisanpo-b0ea4126-20141101"
   - "shojikisanpo-8e5a0e17-20141101"
   - "shojikisanpo-0aec8771-20141101"
-  - "shojikisanpo-f4074dd0-20141101"
   - "shojikisanpo-b998d3c7-20120428"
 siblings:
   - ["品川区", "/groups/shojikisanpo/shinagawa/", 15]

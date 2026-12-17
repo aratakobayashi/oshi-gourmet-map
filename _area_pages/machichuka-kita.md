@@ -9,6 +9,7 @@ permalink: /groups/machichuka/kita/
 shop_count: 11
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-93f54342-20191216"
   - "machichuka-8ef7ea5f-20230925"
   - "machichuka-144d1356-20230925"
   - "machichuka-58b94dbc-20230207"
@@ -19,7 +20,6 @@ ids:
   - "machichuka-273777d7-20210322"
   - "machichuka-65421939-20210322"
   - "machichuka-4bfc7c28-20191216"
-  - "machichuka-93f54342-20191216"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]
   - ["世田谷区", "/groups/machichuka/setagaya/", 31]

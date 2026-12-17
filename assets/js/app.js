@@ -58,10 +58,11 @@
       '<p class="row__tags">' + (r[I.x] ? '<span class="badge badge--closed">閉店</span>' : '') + (r[I.r] ? '<span class="badge--ok badge">予約可</span>' : '') + (r[I.src] ? '<span class="row__src">' + esc(r[I.src]) + '</span>' : '') + '<span class="row__go">詳しく<span aria-hidden="true"> ›</span></span></p>' +
       '</div><button type="button" class="fav-btn" data-fav="' + esc(r[I.id]) + '" aria-pressed="false" aria-label="' + esc(r[I.n]) + 'を保存"><span>保存</span></button></div>';
   }
-  // 並び替え（閉店は最後）。how: new / video / book / name
+  // 並び替え（閉店は最後）。how: pick（写真のある店を先に・新しい順） / new / video / book / name
   function sortRows(rows, how) {
     var cmpNew = function (a, b) { return (b[I.d] > a[I.d]) - (b[I.d] < a[I.d]) || (!!b[I.v]) - (!!a[I.v]); };
     var f = {
+      pick: function (a, b) { return (!!a[I.a]) - (!!b[I.a]) || cmpNew(a, b); },
       new: cmpNew,
       video: function (a, b) { return (!!b[I.v]) - (!!a[I.v]) || cmpNew(a, b); },
       book: function (a, b) { return b[I.r] - a[I.r] || cmpNew(a, b); },

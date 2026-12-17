@@ -8,9 +8,9 @@ area_name: "宮城"
 permalink: /groups/burari/miyagi/
 shop_count: 3
 ids:
+  - "burari-394522ed-20260314"
   - "burari-8fc2e0bf-20260314"
   - "burari-c2ba1e46-20260314"
-  - "burari-394522ed-20260314"
 siblings:
   - ["東京", "/groups/burari/tokyo/", 483]
   - ["神奈川", "/groups/burari/kanagawa/", 127]

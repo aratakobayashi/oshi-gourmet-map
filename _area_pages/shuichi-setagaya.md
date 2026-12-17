@@ -9,9 +9,9 @@ permalink: /groups/shuichi/setagaya/
 shop_count: 5
 parent_url: /groups/shuichi/tokyo/
 ids:
-  - "shuichi-401255ee-20261010"
   - "shuichi-13e0f481-20260628"
   - "shuichi-bc4b4ef7-20260328"
+  - "shuichi-401255ee-20261010"
   - "shuichi-daf26239-20251227"
   - "shuichi-583b2a02-20250503"
 siblings:

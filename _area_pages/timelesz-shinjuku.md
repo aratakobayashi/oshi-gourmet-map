@@ -10,9 +10,9 @@ shop_count: 4
 parent_url: /groups/timelesz/tokyo/
 ids:
   - "timelesz-cocochiyo_cafe-20251125"
+  - "timelesz-57478bac-20250912"
   - "timelesz-d63959b2-20250912"
   - "timelesz-dd1e0ef4-20250912"
-  - "timelesz-57478bac-20250912"
 siblings:
   - ["台東区", "/groups/timelesz/taito/", 8]
   - ["港区", "/groups/timelesz/minato/", 7]

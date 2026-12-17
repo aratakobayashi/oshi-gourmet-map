@@ -10,14 +10,14 @@ shop_count: 10
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-196cffb6-20260718"
+  - "jinsei_saiko-82e7b250-20210814"
+  - "jinsei_saiko-a4d7e5b9-20210109"
   - "jinsei_saiko-7c7d608b-20251220"
   - "jinsei_saiko-4e91f89a-20230624"
   - "jinsei_saiko-452e1192-20230513"
   - "jinsei_saiko-532a0c06-20221203"
   - "jinsei_saiko-2c25b78f-20220416"
   - "jinsei_saiko-7a116a89-20220416"
-  - "jinsei_saiko-82e7b250-20210814"
-  - "jinsei_saiko-a4d7e5b9-20210109"
   - "jinsei_saiko-31d78a04-20200229"
 siblings:
   - ["港区", "/groups/jinsei-saiko/minato/", 84]

@@ -8,9 +8,9 @@ area_name: "京都"
 permalink: /groups/burari/kyoto/
 shop_count: 11
 ids:
+  - "burari-64a719f8-20231223"
   - "burari-c3f5d270-20251227"
   - "burari-b70f8b4a-20231223"
-  - "burari-64a719f8-20231223"
   - "burari-55003530-20231223"
   - "burari-3392003f-20221231"
   - "burari-0760557a-20221231"

@@ -11,8 +11,8 @@ parent_url: /groups/west/tokyo/
 ids:
   - "west-facb2f6d-20260604"
   - "west-a9ae03bc-20260223"
-  - "94a328b8"
   - "west-db9f568c-"
+  - "94a328b8"
   - "west-arizona_kitchen-"
   - "west-ca775232"
   - "west-ef2b075c"

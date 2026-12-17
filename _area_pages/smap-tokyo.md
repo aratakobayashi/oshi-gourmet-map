@@ -10,8 +10,8 @@ shop_count: 4
 ids:
   - "smap-antichi_sapori-20230302"
   - "smap-jinnan_cafe-"
-  - "smap-5f60b859-"
   - "smap-a468d303-"
+  - "smap-5f60b859-"
 siblings: []
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]

@@ -8,12 +8,13 @@ area_name: "江戸川区"
 permalink: /groups/yuyake-sakaba/edogawa/
 shop_count: 17
 ids:
+  - "yuyake_sakaba-47995d27-"
+  - "yuyake_sakaba-30208156-"
   - "yuyake_sakaba-8ee33936-"
   - "yuyake_sakaba-1477e1d0-"
   - "yuyake_sakaba-b9b48c33-"
   - "yuyake_sakaba-fb901fa9-"
   - "yuyake_sakaba-4218b7d1-"
-  - "yuyake_sakaba-47995d27-"
   - "yuyake_sakaba-3fc12d6a-"
   - "yuyake_sakaba-b92a44d9-"
   - "yuyake_sakaba-ba1a2654-"
@@ -21,7 +22,6 @@ ids:
   - "yuyake_sakaba-71f92d39-"
   - "yuyake_sakaba-27a119bb-"
   - "yuyake_sakaba-477f0555-"
-  - "yuyake_sakaba-30208156-"
   - "yuyake_sakaba-8ef4b932-"
   - "yuyake_sakaba-29d27316-"
   - "yuyake_sakaba-3fa6a919-"

@@ -389,7 +389,7 @@ def main():
                     f'permalink: {url_of(slug)}\n'
                     f'shop_count: {n}\n'
                     + (f'parent_url: {parent}\n' if parent else '')
-                    + fm_list('ids', [s['id'] for s in items])
+                    + fm_list('ids', [s['id'] for s in sorted(items, key=lambda s: 1 if cards.get(s['id'], {}).get('a') else 0)])  # 写真のある店を先に（その中は新しい順）
                     + fm_list('siblings', sib)
                     + fm_list('others', others)
                     + '---\n')

@@ -8,6 +8,9 @@ area_name: "山口"
 permalink: /groups/otonatabi/yamaguchi/
 shop_count: 15
 ids:
+  - "otonatabi-ce7ea81f-20250927"
+  - "otonatabi-2e41c3c1-20240720"
+  - "otonatabi-36f4439b-20231118"
   - "otonatabi-0d696094-20260926"
   - "otonatabi-951e7923-20260926"
   - "otonatabi-df4c460e-20260926"
@@ -15,14 +18,11 @@ ids:
   - "otonatabi-286a2e32-20251122"
   - "otonatabi-fdc1742e-20250927"
   - "otonatabi-6c991411-20250927"
-  - "otonatabi-ce7ea81f-20250927"
   - "otonatabi-f076d4ed-20250111"
   - "otonatabi-1fbb0817-20250111"
   - "otonatabi-c246cbc4-20240720"
-  - "otonatabi-2e41c3c1-20240720"
   - "otonatabi-a49efaa1-20240720"
   - "otonatabi-66f08988-20231118"
-  - "otonatabi-36f4439b-20231118"
 siblings:
   - ["大阪", "/groups/otonatabi/osaka/", 116]
   - ["兵庫", "/groups/otonatabi/hyogo/", 74]

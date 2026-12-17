@@ -11,14 +11,14 @@ parent_url: /groups/news/tokyo/
 ids:
   - "gochi-f7c507e7-20260813"
   - "gochi-33d171e6-20260521"
-  - "gochi-e05c442f-20250508"
   - "gochi-a270f6f0-20250501"
   - "gochi-dadd03f4-20250130"
   - "gochi-de35d2d5-20240502"
+  - "gochi-6f31d25e-20210624"
+  - "gochi-e05c442f-20250508"
   - "gochi-f7f10c1b-20231214"
   - "gochi-0643370c-20230907"
   - "gochi-bd0a1e01-20211104"
-  - "gochi-6f31d25e-20210624"
   - "gochi-c08aede3-20210603"
 siblings:
   - ["港区", "/groups/news/minato/", 37]

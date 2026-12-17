@@ -8,11 +8,11 @@ area_name: "京都"
 permalink: /groups/sakaba-horoki/kyoto/
 shop_count: 14
 ids:
+  - "sakaba_horoki-67608666-20151231"
   - "sakaba_horoki-adb3e7ac-20181231"
   - "sakaba_horoki-1fdfb5f9-20181231"
   - "sakaba_horoki-6e25c766-20151231"
   - "sakaba_horoki-2a7e9b1e-20151231"
-  - "sakaba_horoki-67608666-20151231"
   - "sakaba_horoki-b938b4f7-20151231"
   - "sakaba_horoki-309cb27f-20151231"
   - "sakaba_horoki-49d52797-20151231"

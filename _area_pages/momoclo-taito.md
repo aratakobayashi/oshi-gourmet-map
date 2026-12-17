@@ -10,8 +10,8 @@ shop_count: 4
 parent_url: /groups/momoclo/tokyo/
 ids:
   - "momoclo-aa2132cf-20241101"
-  - "kinkikids-tokyo_3-"
   - "momoclo-f525e67b-20230123"
+  - "kinkikids-tokyo_3-"
   - "momoclo-b92da097-20221119"
 siblings:
   - ["中央区", "/groups/momoclo/chuo/", 5]

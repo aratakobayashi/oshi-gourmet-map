@@ -11,11 +11,11 @@ parent_url: /groups/sixtones/tokyo/
 ids:
   - "sixtones-57dde2bc-"
   - "sixtones-216345f9-"
-  - "gochi-68018173-20240215"
   - "sixtones-4ab100a4-"
   - "sixtones-e60bfe3c-"
   - "sixtones-1bf17a04-"
   - "sixtones-84944a15-"
+  - "gochi-68018173-20240215"
 siblings:
   - ["港区", "/groups/sixtones/minato/", 12]
   - ["新宿区", "/groups/sixtones/shinjuku/", 8]

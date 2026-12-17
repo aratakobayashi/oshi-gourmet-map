@@ -9,6 +9,7 @@ permalink: /groups/yuyake-sakaba/kanagawa/
 shop_count: 11
 ids:
   - "yuyake_sakaba-b5b9c278-"
+  - "yuyake_sakaba-e89ae9fe-"
   - "yuyake_sakaba-caad060e-"
   - "yuyake_sakaba-71ab9cb6-"
   - "yuyake_sakaba-5fc056db-"
@@ -18,7 +19,6 @@ ids:
   - "yuyake_sakaba-745f3226-"
   - "yuyake_sakaba-43d3c468-"
   - "yuyake_sakaba-96a21654-"
-  - "yuyake_sakaba-e89ae9fe-"
 siblings:
   - ["埼玉", "/groups/yuyake-sakaba/saitama/", 4]
   - ["江東区", "/groups/yuyake-sakaba/koto/", 30]

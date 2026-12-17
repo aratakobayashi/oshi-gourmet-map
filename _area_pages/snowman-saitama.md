@@ -8,14 +8,14 @@ area_name: "埼玉"
 permalink: /groups/snowman/saitama/
 shop_count: 9
 ids:
-  - "90284534"
   - "snowman-d1966575-20251119"
   - "snowman-692a804b-20250722"
+  - "2b379e5a"
+  - "ebe1f3a0"
+  - "90284534"
   - "snowman-8b324f1b-20250517"
   - "85994217"
-  - "2b379e5a"
   - "a9375da8"
-  - "ebe1f3a0"
   - "f0f80d7c"
 siblings:
   - ["東京", "/groups/snowman/tokyo/", 64]

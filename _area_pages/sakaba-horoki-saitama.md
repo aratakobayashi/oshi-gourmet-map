@@ -8,6 +8,8 @@ area_name: "埼玉"
 permalink: /groups/sakaba-horoki/saitama/
 shop_count: 62
 ids:
+  - "sakaba_horoki-cc8c03a1-20190429"
+  - "sakaba_horoki-89d002e2-20140324"
   - "sakaba_horoki-a1207992-20261116"
   - "sakaba_horoki-21840c43-20260914"
   - "sakaba_horoki-969d48a7-20260518"
@@ -45,7 +47,6 @@ ids:
   - "sakaba_horoki-7e951a62-20190902"
   - "sakaba_horoki-897f4e3c-20190902"
   - "sakaba_horoki-752ea815-20190708"
-  - "sakaba_horoki-cc8c03a1-20190429"
   - "sakaba_horoki-d6f22a68-20190422"
   - "sakaba_horoki-5a90d923-20180528"
   - "sakaba_horoki-9af7388a-20160808"
@@ -56,7 +57,6 @@ ids:
   - "sakaba_horoki-1012300b-20150518"
   - "sakaba_horoki-5b02b31b-20150216"
   - "sakaba_horoki-85b24637-20150216"
-  - "sakaba_horoki-89d002e2-20140324"
   - "sakaba_horoki-b5ce16a4-20130819"
   - "sakaba_horoki-33507710-20130805"
   - "sakaba_horoki-55a4aff1-20120709"

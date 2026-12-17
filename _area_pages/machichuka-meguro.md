@@ -9,6 +9,7 @@ permalink: /groups/machichuka/meguro/
 shop_count: 9
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-ee6ff316-20191114"
   - "machichuka-09e57941-20220823"
   - "machichuka-ce1c5415-20220208"
   - "machichuka-e1382104-20220125"
@@ -17,7 +18,6 @@ ids:
   - "machichuka-4ba2f4d1-20210125"
   - "machichuka-75b7386d-20210125"
   - "machichuka-03ec9d22-20191114"
-  - "machichuka-ee6ff316-20191114"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]
   - ["世田谷区", "/groups/machichuka/setagaya/", 31]

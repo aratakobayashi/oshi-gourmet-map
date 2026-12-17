@@ -9,11 +9,11 @@ permalink: /groups/burari/edogawa/
 shop_count: 5
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-577549b1-20220416"
+  - "burari-ccfc7cbf-20191207"
   - "burari-a9602f99-20260418"
   - "burari-7dc8d1c4-20260221"
-  - "burari-577549b1-20220416"
   - "burari-b56c519c-20200822"
-  - "burari-ccfc7cbf-20191207"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]
   - ["新宿区", "/groups/burari/shinjuku/", 44]

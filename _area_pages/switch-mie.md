@@ -8,12 +8,12 @@ area_name: "三重"
 permalink: /groups/switch/mie/
 shop_count: 10
 ids:
+  - "switch-f7a2d7d2-20260810"
   - "switch-00cae848-20260829"
   - "switch-8e28115f-20260829"
   - "switch-9a16e623-20260829"
   - "switch-08693228-20260829"
   - "switch-32ee5785-20260829"
-  - "switch-f7a2d7d2-20260810"
   - "switch-9c773419-20260810"
   - "switch-a2bc46f3-20260725"
   - "switch-9dbe03fb-20260725"

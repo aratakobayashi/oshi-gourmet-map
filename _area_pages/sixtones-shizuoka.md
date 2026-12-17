@@ -8,13 +8,13 @@ area_name: "静岡"
 permalink: /groups/sixtones/shizuoka/
 shop_count: 7
 ids:
-  - "sixtones-coda_rossa-"
-  - "sixtones-a3f2a949-"
-  - "sixtones-76220757-"
   - "naniwa-a47465ac-202410"
   - "sixtones-horaibashi-chaya"
   - "sixtones-e7a0b26f-20200214"
   - "sixtones-b10d3d18-"
+  - "sixtones-coda_rossa-"
+  - "sixtones-a3f2a949-"
+  - "sixtones-76220757-"
 siblings:
   - ["東京", "/groups/sixtones/tokyo/", 63]
   - ["神奈川", "/groups/sixtones/kanagawa/", 8]

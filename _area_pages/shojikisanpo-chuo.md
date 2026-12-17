@@ -8,18 +8,18 @@ area_name: "中央区"
 permalink: /groups/shojikisanpo/chuo/
 shop_count: 13
 ids:
+  - "shojikisanpo-088eb4f8-20150620"
+  - "shojikisanpo-1db63a99-20120922"
   - "shojikisanpo-06dd5f54-20161001"
   - "shojikisanpo-a1418031-20161001"
   - "shojikisanpo-3d5d1478-20160430"
   - "shojikisanpo-f9f46f9e-20160430"
   - "shojikisanpo-d747aa67-20160312"
   - "shojikisanpo-3474e3c2-20150620"
-  - "shojikisanpo-088eb4f8-20150620"
   - "shojikisanpo-8a315a54-20150131"
   - "shojikisanpo-600a5acd-20150124"
   - "shojikisanpo-d269130c-20141025"
   - "shojikisanpo-93baadbf-20130330"
-  - "shojikisanpo-1db63a99-20120922"
   - "shojikisanpo-2b464b9a-20120811"
 siblings:
   - ["品川区", "/groups/shojikisanpo/shinagawa/", 15]

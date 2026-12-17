@@ -8,10 +8,10 @@ area_name: "茨城"
 permalink: /groups/machichuka/ibaraki/
 shop_count: 6
 ids:
+  - "machichuka-21972a3e-20231113"
   - "machichuka-9863e25e-20240902"
   - "machichuka-e269dc7d-20240902"
   - "machichuka-ecb34ed5-20231113"
-  - "machichuka-21972a3e-20231113"
   - "machichuka-d003a946-20231113"
   - "machichuka-015192b0-20231113"
 siblings:

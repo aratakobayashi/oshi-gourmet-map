@@ -9,6 +9,7 @@ permalink: /groups/machichuka/adachi/
 shop_count: 24
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-af93e5c4-20220322"
   - "machichuka-b37c9f2d-20240401"
   - "machichuka-cdd85879-20240401"
   - "machichuka-2cd2ac94-20230403"
@@ -18,7 +19,6 @@ ids:
   - "machichuka-41e854f8-20230228"
   - "machichuka-499ec0f1-20230228"
   - "machichuka-57eb8ca0-20230228"
-  - "machichuka-af93e5c4-20220322"
   - "machichuka-6edf2abe-20220322"
   - "machichuka-a2f891df-20220208"
   - "machichuka-cd5cb0b9-20220208"

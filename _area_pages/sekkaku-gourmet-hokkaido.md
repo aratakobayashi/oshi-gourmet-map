@@ -9,9 +9,9 @@ permalink: /groups/sekkaku-gourmet/hokkaido/
 shop_count: 11
 ids:
   - "sekkaku_gourmet-66846e9d-20260802"
+  - "sekkaku_gourmet-160faa0c-20260208"
   - "sekkaku_gourmet-0f0126f6-20260802"
   - "sekkaku_gourmet-a8452c2e-20260802"
-  - "sekkaku_gourmet-160faa0c-20260208"
   - "sekkaku_gourmet-fc15e443-20260118"
   - "sekkaku_gourmet-418e8e26-20260118"
   - "sekkaku_gourmet-48c13bbd-20260104"

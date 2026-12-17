@@ -8,11 +8,11 @@ area_name: "目黒区"
 permalink: /groups/shojikisanpo/meguro/
 shop_count: 5
 ids:
+  - "shojikisanpo-c3d37169-20150228"
   - "shojikisanpo-c71701a1-20170722"
   - "shojikisanpo-60c309e6-20160213"
   - "shojikisanpo-db8e15f9-20150815"
   - "shojikisanpo-931f9ec2-20150815"
-  - "shojikisanpo-c3d37169-20150228"
 siblings:
   - ["品川区", "/groups/shojikisanpo/shinagawa/", 15]
   - ["世田谷区", "/groups/shojikisanpo/setagaya/", 14]

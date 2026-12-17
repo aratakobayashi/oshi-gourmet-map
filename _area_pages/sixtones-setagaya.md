@@ -10,9 +10,9 @@ shop_count: 4
 parent_url: /groups/sixtones/tokyo/
 ids:
   - "sixtones-maikagura-20250617"
+  - "sixtones-256a43c1-20221229"
   - "sixtones-cafe_apartment_183-"
   - "sixtones-cafe_8101-"
-  - "sixtones-256a43c1-20221229"
 siblings:
   - ["港区", "/groups/sixtones/minato/", 12]
   - ["新宿区", "/groups/sixtones/shinjuku/", 8]

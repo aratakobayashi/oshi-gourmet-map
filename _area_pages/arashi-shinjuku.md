@@ -9,18 +9,18 @@ permalink: /groups/arashi/shinjuku/
 shop_count: 12
 parent_url: /groups/arashi/tokyo/
 ids:
+  - "arashi-f099eb39-20190720"
+  - "arashi-1a054b8a-20190713"
+  - "arashi-8a6cc21b-"
   - "arashi-22d5a068-20191214"
   - "arashi-f23bc3d8-20191214"
   - "arashi-466cb811-20191123"
   - "arashi-968b1b53-20191012"
-  - "arashi-f099eb39-20190720"
-  - "arashi-1a054b8a-20190713"
   - "arashi-72b2d75b-20190406"
   - "arashi-648257b8-20190101"
   - "arashi-3f90aa7e-20181215"
   - "arashi-66d0da7c-20181215"
   - "arashi-96af6662-20181124"
-  - "arashi-8a6cc21b-"
 siblings:
   - ["渋谷区", "/groups/arashi/shibuya/", 27]
   - ["港区", "/groups/arashi/minato/", 24]

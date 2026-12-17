@@ -10,13 +10,13 @@ shop_count: 10
 ids:
   - "kingprince-76d19a8c-20240306"
   - "kingprince-419e4ff8-20240306"
+  - "kingprince-0102bcf9-"
+  - "kingprince-bar_lil_farm-"
   - "kingprince-ddabeb42-20230429"
   - "kingprince-8d5d65c4-"
   - "kingprince-kitchen-"
-  - "kingprince-0102bcf9-"
   - "kingprince-66d643bc-"
   - "kingprince-25d8fc80-"
-  - "kingprince-bar_lil_farm-"
   - "kingprince-c0675074-"
 siblings:
   - ["東京", "/groups/kingprince/tokyo/", 92]

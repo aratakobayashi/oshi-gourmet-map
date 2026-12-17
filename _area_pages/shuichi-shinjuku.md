@@ -9,10 +9,10 @@ permalink: /groups/shuichi/shinjuku/
 shop_count: 4
 parent_url: /groups/shuichi/tokyo/
 ids:
-  - "shuichi-37e90578-20260905"
-  - "shuichi-35ed21b3-20260411"
   - "shuichi-144d3507-20260321"
   - "shuichi-689aff24-20260321"
+  - "shuichi-37e90578-20260905"
+  - "shuichi-35ed21b3-20260411"
 siblings:
   - ["渋谷区", "/groups/shuichi/shibuya/", 6]
   - ["世田谷区", "/groups/shuichi/setagaya/", 5]

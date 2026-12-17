@@ -8,6 +8,7 @@ area_name: "神奈川"
 permalink: /groups/sekkaku-gourmet/kanagawa/
 shop_count: 8
 ids:
+  - "sekkaku_gourmet-09393e36-20260322"
   - "sekkaku_gourmet-0451e525-20260726"
   - "sekkaku_gourmet-5e4a9571-20260705"
   - "sekkaku_gourmet-a15f7036-20260705"
@@ -15,7 +16,6 @@ ids:
   - "sekkaku_gourmet-f4e7507c-20260524"
   - "sekkaku_gourmet-2df277fc-20260405"
   - "sekkaku_gourmet-5f6f2b09-20260322"
-  - "sekkaku_gourmet-09393e36-20260322"
 siblings:
   - ["静岡", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["北海道", "/groups/sekkaku-gourmet/hokkaido/", 11]

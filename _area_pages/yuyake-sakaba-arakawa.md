@@ -8,15 +8,15 @@ area_name: "荒川区"
 permalink: /groups/yuyake-sakaba/arakawa/
 shop_count: 17
 ids:
-  - "yuyake_sakaba-d19a46de-"
   - "yuyake_sakaba-f892758f-"
+  - "yuyake_sakaba-e9fde152-"
+  - "yuyake_sakaba-1de7efc5-"
+  - "yuyake_sakaba-d19a46de-"
   - "yuyake_sakaba-eec71b3c-"
   - "yuyake_sakaba-70a0c146-"
   - "yuyake_sakaba-40b141d3-"
   - "yuyake_sakaba-1988f783-"
-  - "yuyake_sakaba-e9fde152-"
   - "yuyake_sakaba-2fb82428-"
-  - "yuyake_sakaba-1de7efc5-"
   - "yuyake_sakaba-cb7763dd-"
   - "yuyake_sakaba-422f1dbd-"
   - "yuyake_sakaba-56cefd9a-"

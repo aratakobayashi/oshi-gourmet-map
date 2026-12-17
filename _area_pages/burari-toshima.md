@@ -9,10 +9,12 @@ permalink: /groups/burari/toshima/
 shop_count: 18
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-e2831b8c-20240810"
+  - "burari-596d993b-20220723"
+  - "burari-d7eb27fd-20220604"
   - "burari-a631b19a-20250705"
   - "burari-76bac3e3-20250614"
   - "burari-2c4d4b9b-20250111"
-  - "burari-e2831b8c-20240810"
   - "burari-37182170-20240810"
   - "burari-6364dec9-20240713"
   - "burari-d510d9cc-20240309"
@@ -23,8 +25,6 @@ ids:
   - "burari-ed9d7b9f-20220924"
   - "burari-72431580-20220910"
   - "burari-b63ae04a-20220910"
-  - "burari-596d993b-20220723"
-  - "burari-d7eb27fd-20220604"
   - "burari-e47be199-20190817"
   - "burari-5c01db92-20190706"
 siblings:

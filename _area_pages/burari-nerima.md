@@ -10,9 +10,9 @@ shop_count: 7
 parent_url: /groups/burari/tokyo/
 ids:
   - "burari-cf81b505-20230513"
+  - "burari-dc48a550-20210814"
   - "burari-74c86c6e-20230506"
   - "burari-5def229a-20230128"
-  - "burari-dc48a550-20210814"
   - "burari-818f3b71-20200912"
   - "burari-e40765ce-20200704"
   - "burari-6f28684d-20191109"

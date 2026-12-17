@@ -8,14 +8,14 @@ area_name: "板橋区"
 permalink: /groups/yuyake-sakaba/itabashi/
 shop_count: 9
 ids:
+  - "yuyake_sakaba-63d4ac0e-"
+  - "yuyake_sakaba-d08d4678-"
   - "yuyake_sakaba-bfca0c87-"
   - "yuyake_sakaba-cbb80910-"
-  - "yuyake_sakaba-63d4ac0e-"
   - "yuyake_sakaba-c3a5b557-"
   - "yuyake_sakaba-ebab8f56-"
   - "yuyake_sakaba-769aa269-"
   - "yuyake_sakaba-ee7667f2-"
-  - "yuyake_sakaba-d08d4678-"
   - "yuyake_sakaba-8b6014f3-"
 siblings:
   - ["江東区", "/groups/yuyake-sakaba/koto/", 30]

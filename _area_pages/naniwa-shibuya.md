@@ -9,6 +9,7 @@ permalink: /groups/naniwa/shibuya/
 shop_count: 9
 parent_url: /groups/naniwa/tokyo/
 ids:
+  - "naniwa-kamera-20220422"
   - "naniwa-ygyg-20260313"
   - "naniwa-the_matcha_tokyo_har-20251212"
   - "naniwa-d355c504-20251017"
@@ -16,7 +17,6 @@ ids:
   - "naniwa-83054c77-20231103"
   - "naniwa-3953b460-20220210"
   - "naniwa-2952f398-20220210"
-  - "naniwa-kamera-20220422"
   - "naniwa-doowop-20211126"
 siblings:
   - ["港区", "/groups/naniwa/minato/", 10]

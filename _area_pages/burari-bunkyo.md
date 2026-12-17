@@ -9,11 +9,11 @@ permalink: /groups/burari/bunkyo/
 shop_count: 13
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-9be0e407-20230715"
   - "burari-e785fe6e-20260725"
   - "burari-d9fa5441-20260131"
   - "burari-67c859d1-20250712"
   - "burari-e4eb8d8d-20250222"
-  - "burari-9be0e407-20230715"
   - "burari-2a4ad703-20230520"
   - "burari-ba8b6100-20230422"
   - "burari-bbe3434f-20201226"

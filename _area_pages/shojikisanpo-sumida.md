@@ -8,13 +8,13 @@ area_name: "墨田区"
 permalink: /groups/shojikisanpo/sumida/
 shop_count: 12
 ids:
+  - "shojikisanpo-aae078de-20161029"
+  - "shojikisanpo-5479ae48-20150404"
   - "shojikisanpo-3423f60e-20180505"
   - "shojikisanpo-68c99282-20170916"
   - "shojikisanpo-f5533b02-20161029"
   - "shojikisanpo-c655b900-20161029"
-  - "shojikisanpo-aae078de-20161029"
   - "shojikisanpo-7f457333-20160903"
-  - "shojikisanpo-5479ae48-20150404"
   - "shojikisanpo-aa6d347a-20150404"
   - "shojikisanpo-84f3f6f2-20140405"
   - "shojikisanpo-ac5660b1-20140405"

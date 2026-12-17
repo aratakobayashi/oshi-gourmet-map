@@ -8,6 +8,7 @@ area_name: "高知"
 permalink: /groups/sakaba-horoki/kochi/
 shop_count: 14
 ids:
+  - "sakaba_horoki-522b9661-20141231"
   - "sakaba_horoki-9f6c243d-20211231"
   - "sakaba_horoki-67f3fc19-20211231"
   - "sakaba_horoki-16b0e9c9-20211231"
@@ -16,7 +17,6 @@ ids:
   - "sakaba_horoki-5c534339-20211231"
   - "sakaba_horoki-63bd65b4-20211231"
   - "sakaba_horoki-fdc3a783-20211231"
-  - "sakaba_horoki-522b9661-20141231"
   - "sakaba_horoki-3cc0ffdc-20100628"
   - "sakaba_horoki-7de06fdb-20100621"
   - "sakaba_horoki-9db082c5-20100621"

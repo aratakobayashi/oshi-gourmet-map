@@ -10,17 +10,18 @@ shop_count: 28
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-56509168-20261019"
+  - "sakaba_horoki-2f9b4a63-20171113"
+  - "sakaba_horoki-2074eadf-20130318"
+  - "sakaba_horoki-10ad18c8-20060704"
   - "sakaba_horoki-22b53af6-20260601"
   - "sakaba_horoki-20a8129f-20230731"
   - "sakaba_horoki-5825362f-20190513"
-  - "sakaba_horoki-2f9b4a63-20171113"
   - "sakaba_horoki-889c4be2-20170612"
   - "sakaba_horoki-d4ce527d-20170508"
   - "sakaba_horoki-fdc195d2-20160418"
   - "sakaba_horoki-2586feab-20151005"
   - "sakaba_horoki-f57aa9fe-20150706"
   - "sakaba_horoki-280203fe-20140901"
-  - "sakaba_horoki-2074eadf-20130318"
   - "sakaba_horoki-2d21adce-20120625"
   - "sakaba_horoki-8cec5ddc-20120618"
   - "sakaba_horoki-0fa4e00a-20120521"
@@ -35,7 +36,6 @@ ids:
   - "sakaba_horoki-e31f0e1a-20060908"
   - "sakaba_horoki-697f3463-20060707"
   - "sakaba_horoki-6e1a30f3-20060705"
-  - "sakaba_horoki-10ad18c8-20060704"
   - "sakaba_horoki-403ef932-20060110"
 siblings:
   - ["世田谷区", "/groups/sakaba-horoki/setagaya/", 47]

@@ -9,6 +9,7 @@ permalink: /groups/sakaba-horoki/ota/
 shop_count: 34
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-00e59c1d-20100517"
   - "sakaba_horoki-c7b7e2f4-20231023"
   - "sakaba_horoki-f620c8b3-20211101"
   - "sakaba_horoki-d41815ba-20211025"
@@ -32,7 +33,6 @@ ids:
   - "sakaba_horoki-103e5608-20121105"
   - "sakaba_horoki-0e92bc69-20110523"
   - "sakaba_horoki-adcc7592-20110509"
-  - "sakaba_horoki-00e59c1d-20100517"
   - "sakaba_horoki-8c09659e-20100426"
   - "sakaba_horoki-e43085a5-20100419"
   - "sakaba_horoki-2411f865-20100419"

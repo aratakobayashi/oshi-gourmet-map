@@ -8,11 +8,11 @@ area_name: "静岡"
 permalink: /groups/rosenbus/shizuoka/
 shop_count: 11
 ids:
-  - "rosenbus-1972b471-20261004"
   - "rosenbus-44a9a02c-20261004"
+  - "rosenbus-bc513be8-20240609"
+  - "rosenbus-1972b471-20261004"
   - "rosenbus-88312d59-20240609"
   - "rosenbus-8d620a4f-20240609"
-  - "rosenbus-bc513be8-20240609"
   - "rosenbus-2055a9c3-20230723"
   - "rosenbus-44440199-20230723"
   - "rosenbus-d718de56-20230723"

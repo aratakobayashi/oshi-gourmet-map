@@ -9,8 +9,8 @@ permalink: /groups/heysayjump/chuo/
 shop_count: 12
 parent_url: /groups/heysayjump/tokyo/
 ids:
-  - "069d6a42"
   - "heysayjump-168350be-20221004"
+  - "069d6a42"
   - "heysayjump-e23d17b2-20160720"
   - "heysayjump-blt-20160720"
   - "heysayjump-1e541157-20160720"

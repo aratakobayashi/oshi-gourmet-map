@@ -8,17 +8,17 @@ area_name: "大阪"
 permalink: /groups/agroup/osaka/
 shop_count: 11
 ids:
-  - "agroup-f003940a-20250308"
   - "agroup-07409cdd-20240611"
+  - "agroup-1b551fbc-"
+  - "kingprince-0102bcf9-"
+  - "kingprince-bar_lil_farm-"
+  - "agroup-f003940a-20250308"
   - "agroup-83a4a154-"
   - "agroup-a17acf2d-"
-  - "agroup-1b551fbc-"
   - "kingprince-8d5d65c4-"
   - "kingprince-kitchen-"
-  - "kingprince-0102bcf9-"
   - "kingprince-66d643bc-"
   - "kingprince-25d8fc80-"
-  - "kingprince-bar_lil_farm-"
 siblings:
   - ["東京", "/groups/agroup/tokyo/", 20]
   - ["北海道", "/groups/agroup/hokkaido/", 5]

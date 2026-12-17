@@ -8,8 +8,8 @@ area_name: "神奈川"
 permalink: /groups/travisjapan/kanagawa/
 shop_count: 3
 ids:
-  - "travisjapan-9e95e49e-"
   - "travisjapan-c6b35fc4-"
+  - "travisjapan-9e95e49e-"
   - "travisjapan-4e89e274-"
 siblings:
   - ["東京", "/groups/travisjapan/tokyo/", 14]

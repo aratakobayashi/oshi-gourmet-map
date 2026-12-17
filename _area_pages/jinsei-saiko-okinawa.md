@@ -9,9 +9,9 @@ permalink: /groups/jinsei-saiko/okinawa/
 shop_count: 8
 ids:
   - "jinsei_saiko-a9c2ef28-20260725"
+  - "jinsei_saiko-0d2857da-20240323"
   - "jinsei_saiko-04eddd67-20250906"
   - "jinsei_saiko-9788451c-20241123"
-  - "jinsei_saiko-0d2857da-20240323"
   - "jinsei_saiko-3fdfa8bc-20230527"
   - "jinsei_saiko-57401d16-20230527"
   - "jinsei_saiko-d9a42a5a-20230311"

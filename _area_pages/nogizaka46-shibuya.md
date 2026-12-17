@@ -10,8 +10,8 @@ shop_count: 3
 parent_url: /groups/nogizaka46/tokyo/
 ids:
   - "nogizaka46-a04c2555-20241220"
-  - "nogizaka46-flamingo-"
   - "nogizaka46-c29396b9-"
+  - "nogizaka46-flamingo-"
 siblings:
   - ["港区", "/groups/nogizaka46/minato/", 7]
   - ["台東区", "/groups/nogizaka46/taito/", 6]

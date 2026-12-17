@@ -13,8 +13,8 @@ ids:
   - "kodoku_no_gurume-204cec7f-"
   - "kodoku_no_gurume-bba64785-"
   - "kodoku_no_gurume-a960c5c7-"
-  - "kodoku_no_gurume-38faf63c-"
   - "kodoku_no_gurume-478de61c-"
+  - "kodoku_no_gurume-38faf63c-"
 siblings:
   - ["江東区", "/groups/kodoku-no-gurume/koto/", 6]
   - ["台東区", "/groups/kodoku-no-gurume/taito/", 6]

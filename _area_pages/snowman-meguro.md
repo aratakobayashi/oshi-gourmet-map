@@ -9,10 +9,10 @@ permalink: /groups/snowman/meguro/
 shop_count: 4
 parent_url: /groups/snowman/tokyo/
 ids:
-  - "c3404362"
   - "snowman-donabe-gohan-ikushika"
   - "snowman-pablo-meguro"
   - "snowman-isomaru-jiyugaoka"
+  - "c3404362"
 siblings:
   - ["港区", "/groups/snowman/minato/", 10]
   - ["渋谷区", "/groups/snowman/shibuya/", 9]

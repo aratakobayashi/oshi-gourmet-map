@@ -8,8 +8,8 @@ area_name: "港区"
 permalink: /groups/kpop-enhypen/minato/
 shop_count: 4
 ids:
-  - "kpop_enhypen-255c5e9a-"
   - "kpop_enhypen-399875a6-"
+  - "kpop_enhypen-255c5e9a-"
   - "kpop_enhypen-kosari_tokyo-"
   - "kpop_enhypen-b21f31cf-"
 siblings: []

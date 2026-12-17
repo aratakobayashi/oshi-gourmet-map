@@ -8,10 +8,10 @@ area_name: "広島"
 permalink: /groups/machichuka/hiroshima/
 shop_count: 4
 ids:
-  - "machichuka-80cf25ca-20250224"
   - "machichuka-b8e08d20-20250224"
-  - "machichuka-b94ba65c-20250224"
   - "machichuka-24ad99de-20250224"
+  - "machichuka-80cf25ca-20250224"
+  - "machichuka-b94ba65c-20250224"
 siblings:
   - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]

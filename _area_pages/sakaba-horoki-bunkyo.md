@@ -9,16 +9,16 @@ permalink: /groups/sakaba-horoki/bunkyo/
 shop_count: 21
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-005506b0-20260706"
+  - "sakaba_horoki-065e768e-20141110"
   - "sakaba_horoki-40c631f5-20261109"
   - "sakaba_horoki-86030b21-20260817"
-  - "sakaba_horoki-005506b0-20260706"
   - "sakaba_horoki-e7998aa0-20250203"
   - "sakaba_horoki-86d93dd0-20240122"
   - "sakaba_horoki-e5fa881e-20210329"
   - "sakaba_horoki-05b3bee6-20180430"
   - "sakaba_horoki-4ba2b46c-20161121"
   - "sakaba_horoki-231d6a25-20151012"
-  - "sakaba_horoki-065e768e-20141110"
   - "sakaba_horoki-fadc35e7-20140421"
   - "sakaba_horoki-61170eb7-20140421"
   - "sakaba_horoki-0ef52ab4-20120402"

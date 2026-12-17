@@ -30,7 +30,7 @@ layout: default
 <div class="wrap">
   <section class="section" data-listpage data-group="{{ page.group }}" data-genre="{{ page.genre }}">
     <div class="section__head"><h2 class="h2">お店 <span data-count>{{ ids.size }}</span>軒</h2>
-      <select class="sel" data-sort aria-label="並び順"><option value="new">新着順</option><option value="video">動画ありを先に</option><option value="book">予約できる店を先に</option><option value="name">名前順</option></select>
+      <select class="sel" data-sort aria-label="並び順"><option value="pick">おすすめ順（写真のある店を先に）</option><option value="new">新着順</option><option value="video">動画ありを先に</option><option value="book">予約できる店を先に</option><option value="name">名前順</option></select>
     </div>
     <div class="rows rows--grid rows--4" data-rows>{% for id in ids %}{% include row.html id=id eager=forloop.first %}{% endfor %}</div>
     <div class="more-wrap listpage__btns"><a class="btn btn--ink btn--block" href="{{ '/shops/' | relative_url }}?g={{ page.group }}&amp;genre={{ page.genre }}&amp;view=map" data-maplink>{{ ids.size }}軒を地図で見る</a></div>

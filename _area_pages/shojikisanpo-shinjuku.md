@@ -8,15 +8,15 @@ area_name: "新宿区"
 permalink: /groups/shojikisanpo/shinjuku/
 shop_count: 9
 ids:
-  - "shojikisanpo-3ae233a3-20180421"
   - "shojikisanpo-74ff3b6d-20180421"
+  - "shojikisanpo-a86fd5a0-20131005"
+  - "shojikisanpo-3ae233a3-20180421"
   - "shojikisanpo-12b20b18-20160402"
   - "shojikisanpo-35c61f6c-20160102"
   - "shojikisanpo-bd3891b0-20151010"
   - "shojikisanpo-9a12919b-20151010"
   - "shojikisanpo-844dddd3-20151010"
   - "shojikisanpo-447a42bc-20131005"
-  - "shojikisanpo-a86fd5a0-20131005"
 siblings:
   - ["品川区", "/groups/shojikisanpo/shinagawa/", 15]
   - ["世田谷区", "/groups/shojikisanpo/setagaya/", 14]

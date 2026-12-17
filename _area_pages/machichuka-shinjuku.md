@@ -9,10 +9,13 @@ permalink: /groups/machichuka/shinjuku/
 shop_count: 19
 parent_url: /groups/machichuka/tokyo/
 ids:
+  - "machichuka-9497be52-20240408"
+  - "machichuka-b4eeff7a-20220308"
+  - "machichuka-4fe2ae58-20211228"
+  - "machichuka-5acc1053-20200803"
   - "machichuka-67364fec-20260322"
   - "machichuka-58aabdb5-20240610"
   - "machichuka-aa2d2aab-20240408"
-  - "machichuka-9497be52-20240408"
   - "machichuka-4c0e30b5-20240408"
   - "machichuka-8e2e1409-20230529"
   - "machichuka-0ff5538d-20230117"
@@ -21,11 +24,8 @@ ids:
   - "machichuka-5ef743b3-20220315"
   - "machichuka-d174c937-20220315"
   - "machichuka-1fcf223d-20220308"
-  - "machichuka-b4eeff7a-20220308"
-  - "machichuka-4fe2ae58-20211228"
   - "machichuka-edadde77-20210913"
   - "machichuka-35e4cf3e-20210208"
-  - "machichuka-5acc1053-20200803"
   - "machichuka-b8b954b3-20190408"
   - "machichuka-7c7df48f-20190408"
 siblings:

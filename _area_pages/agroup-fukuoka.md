@@ -8,9 +8,9 @@ area_name: "福岡"
 permalink: /groups/agroup/fukuoka/
 shop_count: 3
 ids:
+  - "agroup-27376a3b-20240907"
   - "agroup-337bd701-20240914"
   - "agroup-2048f2d6-20240914"
-  - "agroup-27376a3b-20240907"
 siblings:
   - ["東京", "/groups/agroup/tokyo/", 20]
   - ["大阪", "/groups/agroup/osaka/", 11]

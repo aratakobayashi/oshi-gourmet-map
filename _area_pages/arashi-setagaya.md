@@ -9,9 +9,9 @@ permalink: /groups/arashi/setagaya/
 shop_count: 11
 parent_url: /groups/arashi/tokyo/
 ids:
+  - "arashi-79df193b-20200208"
   - "arashi-8613c0c3-20200815"
   - "arashi-4257f490-20200801"
-  - "arashi-79df193b-20200208"
   - "arashi-5b5a3db2-20191116"
   - "arashi-bf847156-20190921"
   - "arashi-63b2abab-20190622"

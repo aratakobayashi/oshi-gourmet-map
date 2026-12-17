@@ -8,16 +8,16 @@ area_name: "大阪"
 permalink: /groups/naniwa/osaka/
 shop_count: 10
 ids:
+  - "kingprince-0102bcf9-"
+  - "kingprince-bar_lil_farm-"
   - "naniwa-f952337a-20260522"
   - "naniwa-5cac8d79-20241011"
   - "naniwa-d8d9bf1a-20241011"
   - "naniwa-65478ad5-"
   - "kingprince-8d5d65c4-"
   - "kingprince-kitchen-"
-  - "kingprince-0102bcf9-"
   - "kingprince-66d643bc-"
   - "kingprince-25d8fc80-"
-  - "kingprince-bar_lil_farm-"
 siblings:
   - ["東京", "/groups/naniwa/tokyo/", 88]
   - ["静岡", "/groups/naniwa/shizuoka/", 15]

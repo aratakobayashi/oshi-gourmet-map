@@ -9,11 +9,11 @@ permalink: /groups/burari/arakawa/
 shop_count: 5
 parent_url: /groups/burari/tokyo/
 ids:
+  - "burari-a926f110-20190511"
   - "burari-bff1264b-20251101"
   - "burari-5755d604-20200711"
   - "burari-599f164e-20200321"
   - "burari-49df4892-20190713"
-  - "burari-a926f110-20190511"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]
   - ["新宿区", "/groups/burari/shinjuku/", 44]

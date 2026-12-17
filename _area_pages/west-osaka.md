@@ -9,10 +9,10 @@ permalink: /groups/west/osaka/
 shop_count: 5
 ids:
   - "west-9391ab37-20260413"
+  - "west-8132aced-"
   - "146c6f8d"
   - "west-96a08422-"
   - "west-70e7c2c5-"
-  - "west-8132aced-"
 siblings:
   - ["東京", "/groups/west/tokyo/", 111]
   - ["神奈川", "/groups/west/kanagawa/", 17]

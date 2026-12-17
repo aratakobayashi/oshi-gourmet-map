@@ -9,6 +9,7 @@ permalink: /groups/sakaba-horoki/shinjuku/
 shop_count: 44
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
+  - "sakaba_horoki-9effb2e6-20150406"
   - "sakaba_horoki-1a534ddd-20240930"
   - "sakaba_horoki-6a260bd3-20231204"
   - "sakaba_horoki-c65c8353-20230807"
@@ -32,7 +33,6 @@ ids:
   - "sakaba_horoki-5a2c8163-20151026"
   - "sakaba_horoki-698312e3-20150824"
   - "sakaba_horoki-1fc11312-20150420"
-  - "sakaba_horoki-9effb2e6-20150406"
   - "sakaba_horoki-2ef2a30c-20130225"
   - "sakaba_horoki-6eacf32a-20130225"
   - "sakaba_horoki-6875b5cf-20120813"

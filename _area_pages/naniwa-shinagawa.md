@@ -9,8 +9,8 @@ permalink: /groups/naniwa/shinagawa/
 shop_count: 4
 parent_url: /groups/naniwa/tokyo/
 ids:
-  - "naniwa-goddog-20260313"
   - "naniwa-intellctuary-20250321"
+  - "naniwa-goddog-20260313"
   - "naniwa-606d04cb-20230818"
   - "naniwa-883c81e1-202204"
 siblings:

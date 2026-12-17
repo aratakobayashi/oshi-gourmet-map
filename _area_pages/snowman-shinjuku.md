@@ -11,11 +11,11 @@ parent_url: /groups/snowman/tokyo/
 ids:
   - "snowman-welovedonut-20260513"
   - "snowman-09af6680-202605"
-  - "snowman-flat-20260506"
   - "snowman-abura-gakkai-waseda"
   - "snowman-iseyashokudo-yodobashi"
   - "snowman-ryuho-kagurazaka"
   - "snowman-kitchen-nanagoku-waseda"
+  - "snowman-flat-20260506"
   - "be2efe73"
 siblings:
   - ["港区", "/groups/snowman/minato/", 10]

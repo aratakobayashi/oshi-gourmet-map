@@ -8,6 +8,8 @@ area_name: "港区"
 permalink: /groups/yuyake-sakaba/minato/
 shop_count: 15
 ids:
+  - "yuyake_sakaba-9daee575-"
+  - "yuyake_sakaba-d7ea7bde-"
   - "yuyake_sakaba-f0968b23-"
   - "yuyake_sakaba-0742e21f-"
   - "yuyake_sakaba-d0508829-"
@@ -17,9 +19,7 @@ ids:
   - "yuyake_sakaba-4ff7adc2-"
   - "yuyake_sakaba-2394c3d4-"
   - "yuyake_sakaba-b0cb17c5-"
-  - "yuyake_sakaba-9daee575-"
   - "yuyake_sakaba-92ae45de-"
-  - "yuyake_sakaba-d7ea7bde-"
   - "yuyake_sakaba-b2a39c35-"
   - "yuyake_sakaba-88cc0f07-"
   - "yuyake_sakaba-9352116d-"

@@ -8,11 +8,11 @@ area_name: "千葉"
 permalink: /groups/kismai/chiba/
 shop_count: 6
 ids:
+  - "burari-62c4e1a9-20240113"
+  - "burari-d5e96251-20230805"
   - "burari-5da35d2d-20260221"
   - "burari-5bc23966-20240113"
-  - "burari-62c4e1a9-20240113"
   - "burari-cd6f59fd-20230805"
-  - "burari-d5e96251-20230805"
   - "kismai-38687c6d-"
 siblings:
   - ["東京", "/groups/kismai/tokyo/", 12]

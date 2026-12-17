@@ -9,15 +9,15 @@ permalink: /groups/rosenbus/chiyoda/
 shop_count: 17
 parent_url: /groups/rosenbus/tokyo/
 ids:
-  - "rosenbus-56492f29-20260927"
   - "rosenbus-9f0de13f-20260823"
+  - "rosenbus-b85c611f-20240929"
+  - "rosenbus-22fe575b-20230507"
+  - "rosenbus-56492f29-20260927"
   - "rosenbus-5129b505-20260426"
   - "rosenbus-36719416-20260405"
-  - "rosenbus-b85c611f-20240929"
   - "rosenbus-62b2f0ff-20240225"
   - "rosenbus-e88693da-20231001"
   - "rosenbus-10e75791-20230507"
-  - "rosenbus-22fe575b-20230507"
   - "rosenbus-43c3d101-20221009"
   - "rosenbus-d5d2c273-20220710"
   - "rosenbus-ac0f3412-20220710"

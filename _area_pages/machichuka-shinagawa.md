@@ -9,22 +9,22 @@ permalink: /groups/machichuka/shinagawa/
 shop_count: 17
 parent_url: /groups/machichuka/tokyo/
 ids:
-  - "machichuka-54f372c8-20240722"
   - "machichuka-d4601c23-20220823"
+  - "machichuka-e8f08a5f-20220125"
+  - "machichuka-30821d3d-20200817"
+  - "machichuka-a5ef6856-20191125"
+  - "machichuka-ec87399e-20190708"
+  - "machichuka-54f372c8-20240722"
   - "machichuka-7919847a-20220125"
   - "machichuka-0525b67a-20220125"
-  - "machichuka-e8f08a5f-20220125"
   - "machichuka-5d17f75e-20201019"
   - "machichuka-00ba185d-20201019"
   - "machichuka-16142627-20200817"
   - "machichuka-050d183d-20200817"
-  - "machichuka-30821d3d-20200817"
-  - "machichuka-a5ef6856-20191125"
   - "machichuka-02e39cc5-20191125"
   - "machichuka-a1f62bdd-20191111"
   - "machichuka-b491cda9-20191111"
   - "machichuka-f5383f63-20190708"
-  - "machichuka-ec87399e-20190708"
   - "machichuka-bc6a1404-20190708"
 siblings:
   - ["大田区", "/groups/machichuka/ota/", 32]

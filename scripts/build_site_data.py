@@ -367,19 +367,23 @@ def main():
             img = next((s['hotpepper_photo'] for s in items if s.get('hotpepper_photo')), '')
         m['img'] = img
 
-    # グループページ用: 新着20件・よく行くジャンル／エリア／駅
+    # 写真（動画のサムネイル・店の写真・回ごとの画像）がある店。ない店はイラストになるので、一覧の初めの並び（おすすめ順）ではあとに回す
+    def no_photo(s):
+        return 1 if cards[s['id']].get('a') else 0
+
+    # グループページ用: 初めの24件（写真のある店を先に・新しい順）・よく行くジャンル／エリア／駅
     detail = {}
     for g, items in by_group.items():
         live = [s for s in items if not s.get('closed')]
         detail[g] = {
-            'ids': [s['id'] for s in sorted(live, key=recent_key, reverse=True)[:24]],
+            'ids': [s['id'] for s in sorted(sorted(live, key=recent_key, reverse=True), key=no_photo)[:24]],
             'genres': Counter(s.get('genre') for s in items if s.get('genre')).most_common(),
             'prefs': Counter(s.get('prefecture') for s in items if s.get('prefecture')).most_common(6),
             'stations': Counter(st for st in (station_of(s)[0] for s in items) if st).most_common(6),
-            # グループ×ジャンル一覧（/list/）用: ジャンル → 店舗ID（閉店は最後・新着順）
+            # グループ×ジャンル一覧（/list/）用: ジャンル → 店舗ID（閉店は最後・写真のある店を先に・新着順）
             'by_genre': {},
         }
-        for s in sorted(items, key=lambda s: (0 if s.get('closed') else 1,) + recent_key(s), reverse=True):
+        for s in sorted(sorted(items, key=recent_key, reverse=True), key=lambda s: (1 if s.get('closed') else 0, no_photo(s))):
             detail[g]['by_genre'].setdefault(s.get('genre') or 'others', []).append(s['id'])
         # グループページ上部の写真（新しい順に、違う画像を4枚まで: 動画のサムネイル・店の写真・回ごとの画像）
         strip = []
@@ -505,7 +509,8 @@ def main():
         # 20軒の中では、動画・店の写真がある店を先に（番組のポスターや絵だけの店はあと）
         head += sorted(block, key=lambda i: 0 if (cards[i]['v'] or by_id[i].get('hotpepper_photo')) else 1)
     latest = head[:20]
-    pick_order = head + [s['id'] for s in sorted(by_new, key=tier) if s['id'] not in used]
+    # 101軒目からは 種類の順 → 写真のある店 → 新しい順（写真のない店は種類ごとにあと）
+    pick_order = head + [s['id'] for s in sorted(by_new, key=lambda s: (tier(s), no_photo(s))) if s['id'] not in used]
     pick_rank = {sid: i for i, sid in enumerate(pick_order)}
     # トップの「動画あり」: 同じ考え方で、動画のある店を種類の順・1グループ2軒まで
     latest_video, per = [], Counter()

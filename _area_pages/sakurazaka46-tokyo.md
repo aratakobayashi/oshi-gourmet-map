@@ -15,10 +15,10 @@ ids:
   - "sakurazaka46-7d31a281-20231101"
   - "sakurazaka46-12da6055-20230809"
   - "sakurazaka46-b4ae6bc6-20220131"
-  - "sakurazaka46-bbfd13f7-20210927"
-  - "sakurazaka46-fa2fc099-20210927"
   - "sakurazaka46-bda7e0a5-20210510"
   - "sakurazaka46-tokyo-20210419"
+  - "sakurazaka46-bbfd13f7-20210927"
+  - "sakurazaka46-fa2fc099-20210927"
 siblings:
   - ["北海道", "/groups/sakurazaka46/hokkaido/", 7]
   - ["福岡", "/groups/sakurazaka46/fukuoka/", 5]

@@ -8,8 +8,9 @@ area_name: "千葉"
 permalink: /groups/jinsei-saiko/chiba/
 shop_count: 12
 ids:
-  - "jinsei_saiko-441dc50b-20260815"
   - "jinsei_saiko-0792260a-20260808"
+  - "jinsei_saiko-3c326671-20210612"
+  - "jinsei_saiko-441dc50b-20260815"
   - "jinsei_saiko-31e1f682-20260425"
   - "jinsei_saiko-94c66ee1-20251101"
   - "jinsei_saiko-b4f2d05b-20250524"
@@ -18,7 +19,6 @@ ids:
   - "jinsei_saiko-69230602-20240824"
   - "jinsei_saiko-324d83b3-20240817"
   - "jinsei_saiko-2f7df847-20210717"
-  - "jinsei_saiko-3c326671-20210612"
   - "jinsei_saiko-870a24fc-20210612"
 siblings:
   - ["東京", "/groups/jinsei-saiko/tokyo/", 404]
