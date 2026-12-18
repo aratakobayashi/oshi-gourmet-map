@@ -1243,3 +1243,4 @@ a.badge { min-height: 32px; }
 .hnear__list small { color: var(--ink-2); font-size: 12px; }
 @media (min-width: 720px) { .hnear__list { grid-template-columns: 1fr 1fr; } }
 .vhotels__no { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #b4452f; color: #fff; font-size: 12px; font-weight: 700; font-style: normal; } /* ホテルのページの地図の番号 */
+.pack__n { font-size: 13px; color: var(--ink-2); margin: 0 0 10px; }
