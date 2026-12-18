@@ -477,3 +477,4 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 10. ⬜ アフィリエイトリンク整備（食べログ直URL・ホットペッパー）
 11. ⬜ 乃木坂46 / 日向坂46 追加ファンブログ発掘
 12. ⬜ データ3000件達成
+- 新幹線・飛行機＋宿（2026-12-18）: `_includes/travel-pack.html key=<会場>`（じゃらんパック /dp/jr/・楽天トラベル /package/jr/。北海道・四国・九州は ANA楽パック・JAL楽パック、沖縄は飛行機だけ）をホテルのページ（venue_hotels_page.py）と会場ガイドの「泊まる」（venue-stay.html）に。link_place は pack。CD・円盤（2026-12-18）: はじめてのライブのアルバムの章とキテレツの紹介ページに楽天ブックスの検索（buy-box。link_place は buy_box）

@@ -422,6 +422,7 @@ def build(key, venues, hotels, vnear):
              + (f'    {{% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={hj}" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}}\n' if hj else '')
              + f'    {{% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query={urllib.parse.quote(hk)}" label="楽天トラベルで探す" class="btn" service="rakuten" %}}\n'
              '  </div>\n</div>')
+    b.append(f'{{% include travel-pack.html key="{key}" %}}')
 
     b.append(f'{{% include live-list.html venue="{key}" title="{esc(vname)}でこれからある公演" %}}')
 
