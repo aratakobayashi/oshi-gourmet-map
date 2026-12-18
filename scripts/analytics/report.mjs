@@ -176,6 +176,28 @@ try {
     scrollRate: t.views ? +(t.scrolls / t.views).toFixed(3) : null, uiEvents: t.uiEvents,
   })).sort((a, b) => b.views - a.views)
   save('ga4-page-types.json', typeRows)
+  // 日別×ページの種類（画面の直しの前後を日付で分けて比べるため。2026-12-18〜）
+  try {
+    const dq = await run({ dateRanges: [{ startDate: '35daysAgo', endDate: 'yesterday' }], dimensions: [{ name: 'date' }, { name: 'landingPage' }], metrics: [{ name: 'sessions' }, { name: 'engagementRate' }, { name: 'bounceRate' }, { name: 'averageSessionDuration' }, { name: 'screenPageViewsPerSession' }], limit: 50000 })
+    const dd = {}
+    for (const r of dq) {
+      const k = `${r.date}|${kindOf(r.landingPage)}`
+      const t = (dd[k] ??= { s: 0, e: 0, b: 0, d: 0, p: 0 })
+      t.s += r.sessions; t.e += r.engagementRate * r.sessions; t.b += r.bounceRate * r.sessions
+      t.d += r.averageSessionDuration * r.sessions; t.p += r.screenPageViewsPerSession * r.sessions
+    }
+    save('ga4-page-types-daily.json', Object.entries(dd).map(([k, t]) => {
+      const [date, type] = k.split('|')
+      return { date, type, landingSessions: t.s, engagementRate: +(t.e / t.s).toFixed(3), bounceRate: +(t.b / t.s).toFixed(3),
+        avgSessionSec: Math.round(t.d / t.s), pagesPerSession: +(t.p / t.s).toFixed(2) }
+    }).sort((a, b) => a.date.localeCompare(b.date) || a.type.localeCompare(b.type)))
+    const de = await run({ dateRanges: [{ startDate: '35daysAgo', endDate: 'yesterday' }], dimensions: [{ name: 'date' }, { name: 'eventName' }, { name: 'pagePath' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: UI_EVENTS } } }, limit: 50000 })
+    const ed = {}
+    for (const r of de) { const k = `${r.date}|${kindOf(r.pagePath)}|${r.eventName}`; ed[k] = (ed[k] ?? 0) + r.eventCount }
+    save('ga4-ui-events-daily.json', Object.entries(ed).map(([k, n]) => { const [date, type, event] = k.split('|'); return { date, type, event, count: n } }))
+  } catch (e) {
+    problems.push('日別×ページの種類の数字は取れませんでした')
+  }
 
   const sources = await run({ dateRanges: [cur], dimensions: [{ name: 'sessionSourceMedium' }], metrics: [{ name: 'sessions' }, { name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 50 })
   save('ga4-sources.json', sources)
