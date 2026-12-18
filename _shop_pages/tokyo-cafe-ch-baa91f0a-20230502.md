@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "銀座ブラジル 浅草支店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「銀座ブラジル 浅草支店」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「銀座ブラジル 浅草支店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「銀座ブラジル 浅草支店」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-baa91f0a-20230502"
 name: "銀座ブラジル 浅草支店"
 genre: "cafe"

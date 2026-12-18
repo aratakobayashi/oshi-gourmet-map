@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ぼんたぼんた 護国寺本店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ぼんたぼんた 護国寺本店」（東京都文京区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ぼんたぼんた 護国寺本店」"
+description: "三年食太郎のYouTubeで紹介された食事「ぼんたぼんた 護国寺本店」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-985e4a38-20240906"
 name: "ぼんたぼんた 護国寺本店"
 genre: "shokuji"

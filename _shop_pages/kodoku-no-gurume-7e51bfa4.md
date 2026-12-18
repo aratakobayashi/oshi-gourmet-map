@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「焼肉ふじ」"
+title: "『孤独のグルメ』に出てきた「焼肉ふじ」（伊東市）"
 description: "孤独のグルメ Season9 第5話で紹介された焼肉「焼肉ふじ」（静岡県伊東市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-7e51bfa4-"
 name: "焼肉ふじ"

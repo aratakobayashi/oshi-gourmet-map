@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "SO TIRED"
+title: "『人生最高レストラン』に出てきた「SO TIRED」（世田谷区）"
 description: "人生最高レストラン ごちそう様 岩城滉一さん（2024-05-18 TBS）で紹介された中華「SO TIRED」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-2a355dcd-20240518"
 name: "SO TIRED"

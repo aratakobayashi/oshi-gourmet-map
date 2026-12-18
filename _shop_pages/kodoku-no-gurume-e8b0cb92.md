@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「ノング インレイ」"
+title: "『孤独のグルメ』に出てきた「ノング インレイ」（新宿区）"
 description: "孤独のグルメ Season6 第6話で紹介された食事「ノング インレイ」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-e8b0cb92-"
 name: "ノング インレイ"

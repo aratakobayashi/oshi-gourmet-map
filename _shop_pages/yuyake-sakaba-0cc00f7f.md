@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "だれやめや"
+title: "『夕焼け酒場』に出てきた「だれやめや」（杉並区）"
 description: "夕焼け酒場 #134 杉並区「だれやめや」（2017年 BS-TBS）で紹介された居酒屋「だれやめや」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-0cc00f7f-"
 name: "だれやめや"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "高山珈琲"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「高山珈琲」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「高山珈琲」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「高山珈琲」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-db5132a9-20240913"
 name: "高山珈琲"
 genre: "cafe"

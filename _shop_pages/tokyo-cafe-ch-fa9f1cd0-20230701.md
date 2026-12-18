@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "eteco bread"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「eteco bread」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「eteco bread」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「eteco bread」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-fa9f1cd0-20230701"
 name: "eteco bread"
 genre: "cafe"

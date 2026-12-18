@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "洋食ヨシカミ浅草店"
-description: "tokyo_cafe_chのYouTubeで紹介された食事「洋食ヨシカミ浅草店」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「洋食ヨシカミ浅草店」"
+description: "東京カフェちゃんねるのYouTubeで紹介された食事「洋食ヨシカミ浅草店」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-bf63a426-20230502"
 name: "洋食ヨシカミ浅草店"
 genre: "shokuji"

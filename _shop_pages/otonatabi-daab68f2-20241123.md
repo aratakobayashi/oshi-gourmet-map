@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "CHINA進(しん)"
+title: "『おとな旅あるき旅』に出てきた「CHINA進(しん)」（東大阪市）"
 description: "おとな旅あるき旅 第759回 大阪・中河内石切（2024-11-23 テレビ大阪）で紹介された中華「CHINA進(しん)」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-daab68f2-20241123"
 name: "CHINA進(しん)"

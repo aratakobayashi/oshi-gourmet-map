@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "AMAZING JUICE"
+title: "『路線バスで寄り道の旅』に出てきた「AMAZING JUICE」（日立市）"
 description: "路線バスで寄り道の旅 吉祥寺~深大寺~都立大学、人気の街を巡る旅（2023-06-11 テレビ朝日）で紹介されたカフェ「AMAZING JUICE」（茨城県日立市）。推し活グルメ巡礼スポット。"
 shop_id: "rosenbus-ecda8f20-20230611"
 name: "AMAZING JUICE"

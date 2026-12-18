@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "みくに珈琲園"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「みくに珈琲園」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「みくに珈琲園」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「みくに珈琲園」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5e8e3a71-20241010"
 name: "みくに珈琲園"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SALON BAKE & TEA アトレ恵比寿店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「SALON BAKE & TEA アトレ恵比寿店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「SALON BAKE & TEA アトレ恵比寿店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「SALON BAKE & TEA アトレ恵比寿店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-fa55f0ed-20251213"
 name: "SALON BAKE & TEA アトレ恵比寿店"
 genre: "cafe"

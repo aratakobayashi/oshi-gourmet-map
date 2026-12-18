@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「つるや」"
+title: "『孤独のグルメ』に出てきた「つるや」（川崎市）"
 description: "孤独のグルメ Season1 第8話で紹介された焼肉「つるや」（神奈川県川崎市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-0b8d16e6-"
 name: "つるや"

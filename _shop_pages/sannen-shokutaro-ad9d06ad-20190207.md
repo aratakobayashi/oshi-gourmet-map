@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "香家 渋谷ヒカリエShinQs店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「香家 渋谷ヒカリエShinQs店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「香家 渋谷ヒカリエShinQs店」"
+description: "三年食太郎のYouTubeで紹介された食事「香家 渋谷ヒカリエShinQs店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ad9d06ad-20190207"
 name: "香家 渋谷ヒカリエShinQs店"
 genre: "shokuji"

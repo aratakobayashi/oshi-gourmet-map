@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "こま"
+title: "『夕焼け酒場』に出てきた「こま」（港区）"
 description: "夕焼け酒場 #302 港区麻布十番「こま」（2020年 BS-TBS）で紹介された居酒屋「こま」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-2394c3d4-"
 name: "こま"

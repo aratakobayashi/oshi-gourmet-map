@@ -8,9 +8,8 @@ slug_id: kanjani-izakaya
 shop_count: 8
 thumbnail_url: "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg"
 related_genres:
-  - kanjani-cafe
   - kanjani-shokuji
-  - kanjani-washoku
+  - kanjani-cafe
 related_groups:
   - sakaba-horoki-izakaya
   - yuyake-sakaba-izakaya

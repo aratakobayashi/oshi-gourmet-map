@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "味とめ"
+title: "『夕焼け酒場』に出てきた「味とめ」（世田谷区）"
 description: "夕焼け酒場 #35 三軒茶屋「味とめ」（2015年 BS-TBS）で紹介されたカフェ「味とめ」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-fa696518-"
 name: "味とめ"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「コロムビア」"
+title: "『孤独のグルメ』に出てきた「コロムビア」（甘楽郡下仁田町）"
 description: "孤独のグルメ Season7 第4話で紹介された食事「コロムビア」（群馬県甘楽郡下仁田町）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-8ff8f87d-"
 name: "コロムビア"

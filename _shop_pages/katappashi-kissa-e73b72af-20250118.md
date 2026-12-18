@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "陶器と喫茶 南窯"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「陶器と喫茶 南窯」（沖縄県那覇市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「陶器と喫茶 南窯」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「陶器と喫茶 南窯」（沖縄県那覇市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e73b72af-20250118"
 name: "陶器と喫茶 南窯"
 genre: "cafe"

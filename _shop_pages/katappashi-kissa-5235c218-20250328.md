@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶けんざん"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶けんざん」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶けんざん」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶けんざん」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5235c218-20250328"
 name: "喫茶けんざん"
 genre: "cafe"

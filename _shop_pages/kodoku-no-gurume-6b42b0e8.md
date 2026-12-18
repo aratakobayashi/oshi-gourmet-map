@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「とんかつしお田」"
+title: "『孤独のグルメ』に出てきた「とんかつしお田」（川崎市）"
 description: "孤独のグルメ Season9 第1話で紹介された和食「とんかつしお田」（神奈川県川崎市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-6b42b0e8-"
 name: "とんかつしお田"

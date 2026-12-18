@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Böel (ボエル)/2024年4月5日 NEW OPEN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Böel (ボエル)/2024年4月5日 NEW OPEN」（東京都杉並区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Böel (ボエル)/2024年4月5日 NEW OPEN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Böel (ボエル)/2024年4月5日 NEW OPEN」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e1b1fbb0-20240628"
 name: "Böel (ボエル)/2024年4月5日 NEW OPEN"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Cafe & Bar LIBER"
+title: "KAT-TUNが行った「Cafe & Bar LIBER」"
 description: "フジテレビ『何するカトゥーン？』のUSJ編（2022年7月25日放送の#16）で、KAT-TUNの3人がUSJのあとに打ち上げをしたホテルのカフェ＆バー。"
 shop_id: "aaabb96a"
 name: "Cafe & Bar LIBER"

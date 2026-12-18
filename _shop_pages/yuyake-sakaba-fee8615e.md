@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "より舟"
+title: "『夕焼け酒場』に出てきた「より舟」（大田区）"
 description: "夕焼け酒場 #581 大田区雑色「より舟」（2026年 BS-TBS）で紹介された和食「より舟」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-fee8615e-"
 name: "より舟"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Le coin"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Le coin」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Le coin」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Le coin」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-fa610bad-20250801"
 name: "Le coin"
 genre: "cafe"

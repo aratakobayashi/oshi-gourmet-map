@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "とり料理 かど弦"
+title: "『news おかえり』に出てきた「とり料理 かど弦」（高松市）"
 description: "news おかえり AmBitiousの絶品いただきシャス！（2026-10-01 ABCテレビ）で紹介された食事「とり料理 かど弦」（香川県高松市）。推し活グルメ巡礼スポット。"
 shop_id: "news_okaeri-fa6271fc-20261001"
 name: "とり料理 かど弦"

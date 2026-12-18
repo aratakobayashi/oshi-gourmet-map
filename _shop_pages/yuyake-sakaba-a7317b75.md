@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "小野屋"
+title: "『夕焼け酒場』に出てきた「小野屋」（中央区）"
 description: "夕焼け酒場 #16 中央区日本橋「小野屋」（2014年 BS-TBS）で紹介された居酒屋「小野屋」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a7317b75-"
 name: "小野屋"

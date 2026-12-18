@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "しゃん"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「しゃん」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「しゃん」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「しゃん」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f80aa7e7-20230502"
 name: "しゃん"
 genre: "cafe"

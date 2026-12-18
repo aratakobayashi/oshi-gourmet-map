@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ひろしげ珈琲倶楽部"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ひろしげ珈琲倶楽部」（大阪府泉南郡岬町）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ひろしげ珈琲倶楽部」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ひろしげ珈琲倶楽部」（大阪府泉南郡岬町）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d5068e33-20250226"
 name: "ひろしげ珈琲倶楽部"
 genre: "cafe"

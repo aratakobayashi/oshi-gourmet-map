@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥八"
+title: "『吉田類の酒場放浪記』に出てきた「鳥八」（新宿区）"
 description: "吉田類の酒場放浪記 #869 目白「鳥八」（2018-12-17 BS-TBS）で紹介された居酒屋「鳥八」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-b17fbdde-20181217"
 name: "鳥八"

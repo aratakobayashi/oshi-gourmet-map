@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "C'EST UNE BONNE IDÉE 自由が丘店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「C'EST UNE BONNE IDÉE 自由が丘店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「C'EST UNE BONNE IDÉE 自由が丘店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「C'EST UNE BONNE IDÉE 自由が丘店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-37e2be4f-20250319"
 name: "C'EST UNE BONNE IDÉE 自由が丘店"
 genre: "cafe"

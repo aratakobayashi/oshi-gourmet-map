@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "UNDER THE PALMO MORITO BEACH"
+title: "ももいろクローバーZが行った「UNDER THE PALMO MORITO BEACH」"
 description: "高城れにが『ヒルナンデス！』で訪れたお店。"
 shop_id: "momoclo-e26dbc6d-20260706"
 name: "UNDER THE PALMO MORITO BEACH"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "宝竜"
+title: "『町中華で飲ろうぜ』に出てきた「宝竜」（葛飾区）"
 description: "町中華で飲ろうぜ #3 新小岩編（2019-04-08 BS-TBS）で紹介された中華「宝竜」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-dcf5187e-20190408"
 name: "宝竜"

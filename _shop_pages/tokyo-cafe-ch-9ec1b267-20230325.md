@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "STARBUCKS RESERVE ROASTERY TOKYO"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「STARBUCKS RESERVE ROASTERY TOKYO」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「STARBUCKS RESERVE ROASTERY TOKYO」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「STARBUCKS RESERVE ROASTERY TOKYO」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-9ec1b267-20230325"
 name: "STARBUCKS RESERVE ROASTERY TOKYO"
 genre: "cafe"

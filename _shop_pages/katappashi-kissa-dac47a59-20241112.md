@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "真柄珈琲"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「真柄珈琲」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「真柄珈琲」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「真柄珈琲」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-dac47a59-20241112"
 name: "真柄珈琲"
 genre: "cafe"

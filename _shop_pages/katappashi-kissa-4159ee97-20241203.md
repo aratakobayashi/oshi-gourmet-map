@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "リズモ"
-description: "katappashi_kissaのYouTubeで紹介された食事「リズモ」（大阪府八尾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「リズモ」"
+description: "片っ端から喫茶店のYouTubeで紹介された食事「リズモ」（大阪府八尾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-4159ee97-20241203"
 name: "リズモ"
 genre: "shokuji"

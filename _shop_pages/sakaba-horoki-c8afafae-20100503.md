@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "佐原屋"
+title: "『吉田類の酒場放浪記』に出てきた「佐原屋」（台東区）"
 description: "吉田類の酒場放浪記 #360 御徒町「佐原屋」（2010-05-03 BS-TBS）で紹介された居酒屋「佐原屋」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-c8afafae-20100503"
 name: "佐原屋"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "まぜそば 田なか 東中野店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「まぜそば 田なか 東中野店」（東京都中野区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「まぜそば 田なか 東中野店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「まぜそば 田なか 東中野店」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-f8c41e81-20230428"
 name: "まぜそば 田なか 東中野店"
 genre: "ramen"

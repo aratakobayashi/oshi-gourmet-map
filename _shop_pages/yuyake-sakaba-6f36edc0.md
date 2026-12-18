@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酒菜 須みず"
+title: "『夕焼け酒場』に出てきた「酒菜 須みず」（練馬区）"
 description: "夕焼け酒場 #126 練馬区「酒菜 須みず」（2017年 BS-TBS）で紹介された居酒屋「酒菜 須みず」（東京都練馬区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-6f36edc0-"
 name: "酒菜 須みず"

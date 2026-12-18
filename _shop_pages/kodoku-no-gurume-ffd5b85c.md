@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「寿苑」"
+title: "『孤独のグルメ』に出てきた「寿苑」（川崎市）"
 description: "孤独のグルメ Season5 第1話で紹介された焼肉「寿苑」（神奈川県川崎市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-ffd5b85c-"
 name: "寿苑"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "串天 力一"
-description: "shiyagoのYouTubeで紹介された居酒屋「串天 力一」（奈良県奈良市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「串天 力一」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「串天 力一」（奈良県奈良市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-0d3bcb6f-20260923"
 name: "串天 力一"
 genre: "izakaya"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "INARI GLEAN"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「INARI GLEAN」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「INARI GLEAN」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「INARI GLEAN」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-adf1fea8-20250326"
 name: "INARI GLEAN"
 genre: "cafe"

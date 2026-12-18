@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "YAMMA(やんま)"
+title: "『夕焼け酒場』に出てきた「YAMMA(やんま)」（武蔵野市）"
 description: "夕焼け酒場 #386 武蔵野市吉祥寺「YAMMA」（2022年 BS-TBS）で紹介された居酒屋「YAMMA(やんま)」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-d87654a6-"
 name: "YAMMA(やんま)"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "純喫茶ジンガロ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「純喫茶ジンガロ」（東京都中野区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「純喫茶ジンガロ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「純喫茶ジンガロ」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ac6fb715-20230805"
 name: "純喫茶ジンガロ"
 genre: "cafe"

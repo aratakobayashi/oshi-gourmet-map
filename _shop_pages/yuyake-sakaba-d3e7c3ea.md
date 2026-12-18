@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "炭火串焼 昌"
+title: "『夕焼け酒場』に出てきた「炭火串焼 昌」（目黒区）"
 description: "夕焼け酒場 #59 目黒区「炭火串焼 昌」（2015年 BS-TBS）で紹介された居酒屋「炭火串焼 昌」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-d3e7c3ea-"
 name: "炭火串焼 昌"

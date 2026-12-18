@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CONTAINER CAFE&BAR"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「CONTAINER CAFE&BAR」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「CONTAINER CAFE&BAR」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「CONTAINER CAFE&BAR」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e5ee985b-20231006"
 name: "CONTAINER CAFE&BAR"
 genre: "cafe"

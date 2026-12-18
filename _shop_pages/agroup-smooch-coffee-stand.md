@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Smooch Coffee Stand（スムーチコーヒースタンド）"
+title: "Aぇ!groupが行った「Smooch Coffee Stand（スムーチコーヒースタンド）」"
 description: "Aぇ! groupの公式YouTubeの「絵文字だけで出会えるかin札幌」（2024年9月）で、正門良規が立ち寄ったコーヒースタンド。"
 shop_id: "agroup-smooch_coffee_stand-"
 name: "Smooch Coffee Stand（スムーチコーヒースタンド）"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "TAOTAO麻辣湯"
-description: "max_suzukiのYouTubeで紹介された食事「TAOTAO麻辣湯」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「TAOTAO麻辣湯」"
+description: "MAX鈴木のYouTubeで紹介された食事「TAOTAO麻辣湯」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-6fecc702-20260516"
 name: "TAOTAO麻辣湯"
 genre: "shokuji"

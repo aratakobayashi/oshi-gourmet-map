@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ひよこ"
+title: "『夕焼け酒場』に出てきた「ひよこ」（足立区）"
 description: "夕焼け酒場 #178 足立区竹の塚「ひよこ」（2018年 BS-TBS）で紹介された居酒屋「ひよこ」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-72e785d3-"
 name: "ひよこ"

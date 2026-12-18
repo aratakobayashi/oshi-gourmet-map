@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "千代乃家"
+title: "『夕焼け酒場』に出てきた「千代乃家」（台東区）"
 description: "夕焼け酒場 #218 台東区浅草「千代乃家」（2019年 BS-TBS）で紹介された居酒屋「千代乃家」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-effbb224-"
 name: "千代乃家"

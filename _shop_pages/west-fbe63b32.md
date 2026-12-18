@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "奥村茶屋"
+title: "WEST.が行った「奥村茶屋」"
 description: "WEST.の冠番組『リア突WEST』（2023年1月8日放送）で、藤井流星が山小屋グルメをはしごした企画で訪れた飯能市の茶屋。"
 shop_id: "west-fbe63b32-"
 name: "奥村茶屋"

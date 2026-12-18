@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "kapi parlor"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「kapi parlor」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「kapi parlor」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「kapi parlor」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-1c6b0efe-20240726"
 name: "kapi parlor"
 genre: "cafe"

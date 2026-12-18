@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラタン"
-description: "harapeko_twinsのYouTubeで紹介された食事「ラタン」（岩手県北上市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ラタン」"
+description: "はらぺこツインズのYouTubeで紹介された食事「ラタン」（岩手県北上市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-72f0e813-20260812"
 name: "ラタン"
 genre: "shokuji"

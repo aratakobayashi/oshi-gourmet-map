@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "かのや 新宿西口店"
-description: "haijiのYouTubeで紹介された和食「かのや 新宿西口店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「かのや 新宿西口店」"
+description: "はいじぃ迷作劇場のYouTubeで紹介された和食「かのや 新宿西口店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-dffedeb0-20250510"
 name: "かのや 新宿西口店"
 genre: "washoku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CAFE BINGGO"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「CAFE BINGGO」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「CAFE BINGGO」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「CAFE BINGGO」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-1ca9606f-20260731"
 name: "CAFE BINGGO"
 genre: "cafe"

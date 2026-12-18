@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "IVY PLACE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「IVY PLACE」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「IVY PLACE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「IVY PLACE」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-70adcd6b-20240712"
 name: "IVY PLACE"
 genre: "cafe"

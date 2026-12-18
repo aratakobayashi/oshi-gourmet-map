@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "本牧もつ煮食堂 GUTS"
-description: "sannen_shokutaroのYouTubeで紹介された食事「本牧もつ煮食堂 GUTS」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「本牧もつ煮食堂 GUTS」"
+description: "三年食太郎のYouTubeで紹介された食事「本牧もつ煮食堂 GUTS」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b54f009f-20200317"
 name: "本牧もつ煮食堂 GUTS"
 genre: "shokuji"

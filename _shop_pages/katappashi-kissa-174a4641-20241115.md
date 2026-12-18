@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "One Room Cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「One Room Cafe」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「One Room Cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「One Room Cafe」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-174a4641-20241115"
 name: "One Room Cafe"
 genre: "cafe"

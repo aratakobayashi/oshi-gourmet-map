@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ジオラマ食堂"
-description: "katappashi_kissaのYouTubeで紹介された食事「ジオラマ食堂」（大阪府大阪市天王寺区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ジオラマ食堂」"
+description: "片っ端から喫茶店のYouTubeで紹介された食事「ジオラマ食堂」（大阪府大阪市天王寺区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-122d0aba-20250306"
 name: "ジオラマ食堂"
 genre: "shokuji"

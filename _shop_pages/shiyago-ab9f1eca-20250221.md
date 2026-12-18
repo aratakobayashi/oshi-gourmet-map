@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "飯酒処 活意気"
-description: "shiyagoのYouTubeで紹介された居酒屋「飯酒処 活意気」（徳島県徳島市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「飯酒処 活意気」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「飯酒処 活意気」（徳島県徳島市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-ab9f1eca-20250221"
 name: "飯酒処 活意気"
 genre: "izakaya"

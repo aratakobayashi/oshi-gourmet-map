@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "からあげ まるなか"
-description: "shinokenのYouTubeで紹介されたラーメン「からあげ まるなか」（大阪府門真市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「からあげ まるなか」"
+description: "しのけん大食いのYouTubeで紹介されたラーメン「からあげ まるなか」（大阪府門真市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-caf27cbb-20200913"
 name: "からあげ まるなか"
 genre: "ramen"

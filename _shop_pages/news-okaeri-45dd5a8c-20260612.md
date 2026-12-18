@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "座呑み処 かすが"
+title: "『news おかえり』に出てきた「座呑み処 かすが」（大阪市此花区）"
 description: "news おかえり AmBitiousの絶品いただきシャス！（2026-06-12 ABCテレビ）で紹介された食事「座呑み処 かすが」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "news_okaeri-45dd5a8c-20260612"
 name: "座呑み処 かすが"

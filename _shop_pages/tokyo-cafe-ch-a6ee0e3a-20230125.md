@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ピノキオ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ピノキオ」（東京都板橋区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ピノキオ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ピノキオ」（東京都板橋区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a6ee0e3a-20230125"
 name: "ピノキオ"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Calbee+ 東京駅店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Calbee+ 東京駅店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Calbee+ 東京駅店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Calbee+ 東京駅店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f20d8ec0-20240329"
 name: "Calbee+ 東京駅店"
 genre: "cafe"

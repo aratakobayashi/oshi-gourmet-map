@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "かつ信"
+title: "『夕焼け酒場』に出てきた「かつ信」（墨田区）"
 description: "夕焼け酒場 #558 墨田区東向島「かつ信」（2026年 BS-TBS）で紹介された和食「かつ信」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a4f08a54-"
 name: "かつ信"

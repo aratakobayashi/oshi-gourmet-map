@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe AALIYA"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「cafe AALIYA」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「cafe AALIYA」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「cafe AALIYA」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-9ab1e60a-20241115"
 name: "cafe AALIYA"
 genre: "cafe"

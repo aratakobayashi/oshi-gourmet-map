@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "和"
+title: "『吉田類の酒場放浪記』に出てきた「和」（足立区）"
 description: "吉田類の酒場放浪記 #1219 綾瀬「和」（2024-12-16 BS-TBS）で紹介された居酒屋「和」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-ca66eac9-20241216"
 name: "和"

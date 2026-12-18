@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "八清"
+title: "『町中華で飲ろうぜ』に出てきた「八清」（仙台市宮城野区）"
 description: "町中華で飲ろうぜ #194 仙台SP（2022-05-31 BS-TBS）で紹介された中華「八清」（宮城県仙台市宮城野区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-84acea0f-20220531"
 name: "八清"

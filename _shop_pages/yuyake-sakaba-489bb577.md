@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥勝"
+title: "『夕焼け酒場』に出てきた「鳥勝」（葛飾区）"
 description: "夕焼け酒場 #132 葛飾区「鳥勝」（2017年 BS-TBS）で紹介された居酒屋「鳥勝」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-489bb577-"
 name: "鳥勝"

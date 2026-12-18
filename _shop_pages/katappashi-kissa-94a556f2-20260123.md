@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "いしばしや&KEYS CAFE阪急石橋駅前店"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「いしばしや&KEYS CAFE阪急石橋駅前店」（大阪府池田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「いしばしや&KEYS CAFE阪急石橋駅前店」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「いしばしや&KEYS CAFE阪急石橋駅前店」（大阪府池田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-94a556f2-20260123"
 name: "いしばしや&KEYS CAFE阪急石橋駅前店"
 genre: "cafe"

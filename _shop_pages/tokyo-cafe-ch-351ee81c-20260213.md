@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "フランセ 表参道本店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「フランセ 表参道本店」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「フランセ 表参道本店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「フランセ 表参道本店」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-351ee81c-20260213"
 name: "フランセ 表参道本店"
 genre: "cafe"

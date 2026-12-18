@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "オーセンティックAuthentic"
+title: "『人生最高レストラン』に出てきた「オーセンティックAuthentic」（港区）"
 description: "人生最高レストラン #139 ごちそう様 ラグビー日本代表 流大選手 松島幸太朗選手 中村亮土選手（2019-12-21 TBS）で紹介された食事「オーセンティックAuthentic」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-29dae959-20191221"
 name: "オーセンティックAuthentic"

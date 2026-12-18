@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Blau coffee"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Blau coffee」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Blau coffee」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Blau coffee」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-c1276c67-20241101"
 name: "Blau coffee"
 genre: "cafe"

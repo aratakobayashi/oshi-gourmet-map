@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "バウム工房ゆずの木"
+title: "超ときめき♡宣伝部が行った「バウム工房ゆずの木」"
 description: "吉川ひよりが『ヒルナンデス！』で訪れたお店。"
 shop_id: "tokisen-5fcdab97-20260505"
 name: "バウム工房ゆずの木"

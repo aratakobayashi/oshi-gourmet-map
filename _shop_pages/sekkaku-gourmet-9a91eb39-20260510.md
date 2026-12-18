@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Restaurant&Wine Barヒトメクリ."
+title: "『バナナマンのせっかくグルメ!!』に出てきた「Restaurant&Wine Barヒトメクリ.」（熊毛郡屋久島町）"
 description: "バナナマンのせっかくグルメ!! 屋久島で絶品グルメ探し!（2026年5月10日 TBS）で紹介された食事「Restaurant&Wine Barヒトメクリ.」（鹿児島県熊毛郡屋久島町）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-9a91eb39-20260510"
 name: "Restaurant&Wine Barヒトメクリ."

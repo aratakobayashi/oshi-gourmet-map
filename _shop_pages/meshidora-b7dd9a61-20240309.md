@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Forest cafe lien フォレスト カフェ リアン"
+title: "『メシドラ』に出てきた「Forest cafe lien フォレスト カフェ リアン」（常総市）"
 description: "『メシドラ』の常総市の回（2024年3月9日放送）で、兼近大樹・満島真之介・城田優が訪れたカフェの店。"
 shop_id: "meshidora-b7dd9a61-20240309"
 name: "Forest cafe lien フォレスト カフェ リアン"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼鳥 彦"
+title: "『夕焼け酒場』に出てきた「焼鳥 彦」（板橋区）"
 description: "夕焼け酒場 #309 板橋区大山「焼鳥彦」（2020年 BS-TBS）で紹介された居酒屋「焼鳥 彦」（東京都板橋区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-769aa269-"
 name: "焼鳥 彦"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "サイフォン式珈琲の店三番館高槻店"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「サイフォン式珈琲の店三番館高槻店」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「サイフォン式珈琲の店三番館高槻店」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「サイフォン式珈琲の店三番館高槻店」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-032fe926-20250616"
 name: "サイフォン式珈琲の店三番館高槻店"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "THE BURGER SHOP do"
+title: "『人生最高レストラン』に出てきた「THE BURGER SHOP do」（中央区）"
 description: "人生最高レストラン ごちそう様 舘ひろしさん（2026-06-27 TBS）で紹介された食事「THE BURGER SHOP do」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-f9758a9f-20260627"
 name: "THE BURGER SHOP do"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "花ゆず"
+title: "『夕焼け酒場』に出てきた「花ゆず」（荒川区）"
 description: "夕焼け酒場 #566 荒川区西日暮里「花ゆず」（2026年 BS-TBS）で紹介された居酒屋「花ゆず」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-f892758f-"
 name: "花ゆず"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "泰県"
+title: "『町中華で飲ろうぜ』に出てきた「泰県」（大阪市港区）"
 description: "町中華で飲ろうぜ #349 大阪万博記念SP（2025-06-16 BS-TBS）で紹介された中華「泰県」（大阪府大阪市港区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-dae40f6a-20250616"
 name: "泰県"

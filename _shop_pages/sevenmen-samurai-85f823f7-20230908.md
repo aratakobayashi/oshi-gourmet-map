@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "牛牛 西麻布 総本店"
+title: "7 MEN 侍が行った「牛牛 西麻布 総本店」"
 description: "ジュニアCHANNELの7 MEN 侍の回「リアルな打ち上げを大公開 サマパラの裏側…」（2023年9月）で打ち上げをした西麻布の焼肉店。"
 shop_id: "sevenmen_samurai-85f823f7-20230908"
 name: "牛牛 西麻布 総本店"

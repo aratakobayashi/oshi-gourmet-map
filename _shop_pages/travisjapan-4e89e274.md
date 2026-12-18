@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酔楼（スイロウ）"
+title: "Travis Japanが行った「酔楼（スイロウ）」"
 description: "日本テレビ『キントレ』の「痩せの大食い三銃士」（2026年2月28日放送）で、宮近海斗が鳥の巣カタ焼きそばを食べた横浜中華街の中華料理店。"
 shop_id: "travisjapan-4e89e274-"
 name: "酔楼（スイロウ）"

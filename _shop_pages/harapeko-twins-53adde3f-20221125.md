@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "肉屋の台所"
-description: "harapeko_twinsのYouTubeで紹介された食事「肉屋の台所」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「肉屋の台所」"
+description: "はらぺこツインズのYouTubeで紹介された食事「肉屋の台所」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-53adde3f-20221125"
 name: "肉屋の台所"
 genre: "shokuji"

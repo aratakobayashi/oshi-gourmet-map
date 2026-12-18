@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "松鶴楼"
-description: "sannen_shokutaroのYouTubeで紹介された中華「松鶴楼」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「松鶴楼」"
+description: "三年食太郎のYouTubeで紹介された中華「松鶴楼」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a808d23c-20190610"
 name: "松鶴楼"
 genre: "chuka"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "slon de the Tea shot"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「slon de the Tea shot」（大阪府大阪市城東区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「slon de the Tea shot」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「slon de the Tea shot」（大阪府大阪市城東区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ecfb9115-20260403"
 name: "slon de the Tea shot"
 genre: "cafe"

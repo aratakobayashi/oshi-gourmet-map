@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "想定外"
-description: "shiyagoのYouTubeで紹介された居酒屋「想定外」（岐阜県岐阜市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「想定外」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「想定外」（岐阜県岐阜市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-0d1afcd0-20250723"
 name: "想定外"
 genre: "izakaya"

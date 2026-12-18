@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "cucina tirolese 三輪亭 per famiglie"
+title: "『人生最高レストラン』に出てきた「cucina tirolese 三輪亭 per famiglie」（世田谷区）"
 description: "人生最高レストラン ごちそう様 森香澄さん（2026-01-17 TBS）で紹介された食事「cucina tirolese 三輪亭 per famiglie」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-4ac2fa65-20260117"
 name: "cucina tirolese 三輪亭 per famiglie"

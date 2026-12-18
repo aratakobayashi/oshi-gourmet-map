@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "COFFEE ROASTERY neel 北梅田"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「COFFEE ROASTERY neel 北梅田」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「COFFEE ROASTERY neel 北梅田」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「COFFEE ROASTERY neel 北梅田」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-318bb8a5-20260202"
 name: "COFFEE ROASTERY neel 北梅田"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚 ZENZOW"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「魚 ZENZOW」（北杜市）"
 description: "バナナマンのせっかくグルメ!! 山梨県北杜市で絶品グルメ探し!（2026年8月23日 TBS）で紹介された和食「魚 ZENZOW」（山梨県北杜市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-70745e6e-20260823"
 name: "魚 ZENZOW"

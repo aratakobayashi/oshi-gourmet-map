@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥やぶ"
+title: "『夕焼け酒場』に出てきた「鳥やぶ」（江東区）"
 description: "夕焼け酒場 #73 江東区「鳥やぶ」（2015年 BS-TBS）で紹介された居酒屋「鳥やぶ」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-76406b48-"
 name: "鳥やぶ"

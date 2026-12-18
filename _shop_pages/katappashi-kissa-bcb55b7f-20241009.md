@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ASSIST"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ASSIST」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ASSIST」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ASSIST」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-bcb55b7f-20241009"
 name: "ASSIST"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "まるや本店 銀座グラッセ店"
+title: "JO1が行った「まるや本店 銀座グラッセ店」"
 description: "川西拓実がYouTubeの動画で訪れたお店。"
 shop_id: "jo1-ab1d7cb3-"
 name: "まるや本店 銀座グラッセ店"

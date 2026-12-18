@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "膳所"
+title: "『夕焼け酒場』に出てきた「膳所」（中央区）"
 description: "夕焼け酒場 #45 中央区日本橋「膳所」（2015年 BS-TBS）で紹介された居酒屋「膳所」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-87fd695c-"
 name: "膳所"

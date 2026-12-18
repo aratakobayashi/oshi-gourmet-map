@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "はちきん"
+title: "『夕焼け酒場』に出てきた「はちきん」（調布市）"
 description: "夕焼け酒場 #329 調布市柴崎「はちきん」（2021年 BS-TBS）で紹介された居酒屋「はちきん」（東京都調布市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-c2c9fac4-"
 name: "はちきん"

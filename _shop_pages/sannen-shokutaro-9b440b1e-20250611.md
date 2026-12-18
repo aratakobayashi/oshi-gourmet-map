@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺屋 HERO"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「麺屋 HERO」（東京都文京区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「麺屋 HERO」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「麺屋 HERO」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-9b440b1e-20250611"
 name: "麺屋 HERO"
 genre: "ramen"

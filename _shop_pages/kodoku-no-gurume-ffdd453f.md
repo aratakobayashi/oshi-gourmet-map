@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「増英蒲鉾店」"
+title: "『孤独のグルメ』に出てきた「増英蒲鉾店」（江東区）"
 description: "孤独のグルメ Season2 第9話で紹介された食事「増英蒲鉾店」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-ffdd453f-"
 name: "増英蒲鉾店"

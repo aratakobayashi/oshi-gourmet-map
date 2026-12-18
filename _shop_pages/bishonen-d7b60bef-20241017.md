@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "刺繍屋カフェHariii"
+title: "美 少年が行った「刺繍屋カフェHariii」"
 description: "那須雄登が『ヒルナンデス！』で訪れたお店。"
 shop_id: "bishonen-d7b60bef-20241017"
 name: "刺繍屋カフェHariii"

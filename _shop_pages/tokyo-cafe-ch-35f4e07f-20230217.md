@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "新宿本店 フルーツパーラー"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「新宿本店 フルーツパーラー」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「新宿本店 フルーツパーラー」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「新宿本店 フルーツパーラー」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-35f4e07f-20230217"
 name: "新宿本店 フルーツパーラー"
 genre: "cafe"

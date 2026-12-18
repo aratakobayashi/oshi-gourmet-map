@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "トラスパレンテ 中目黒店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「トラスパレンテ 中目黒店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「トラスパレンテ 中目黒店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「トラスパレンテ 中目黒店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-24179bda-20250319"
 name: "トラスパレンテ 中目黒店"
 genre: "cafe"

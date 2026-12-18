@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "GOLAZO"
-description: "max_suzukiのYouTubeで紹介された食事「GOLAZO」（東京都日野市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「GOLAZO」"
+description: "MAX鈴木のYouTubeで紹介された食事「GOLAZO」（東京都日野市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-7b7d6c3f-20260901"
 name: "GOLAZO"
 genre: "shokuji"

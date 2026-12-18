@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らーめん バリ男 神楽坂店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「らーめん バリ男 神楽坂店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「らーめん バリ男 神楽坂店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「らーめん バリ男 神楽坂店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-f4ddfcc9-20210604"
 name: "らーめん バリ男 神楽坂店"
 genre: "ramen"

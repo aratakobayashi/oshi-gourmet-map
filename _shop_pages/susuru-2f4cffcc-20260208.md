@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ジャンクガレッジ 大宮駅前店"
-description: "susuruのYouTubeで紹介されたラーメン「ジャンクガレッジ 大宮駅前店」（埼玉県さいたま市大宮区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「ジャンクガレッジ 大宮駅前店」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「ジャンクガレッジ 大宮駅前店」（埼玉県さいたま市大宮区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-2f4cffcc-20260208"
 name: "ジャンクガレッジ 大宮駅前店"
 genre: "ramen"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Bam Bi COFFEE 西新宿店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Bam Bi COFFEE 西新宿店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Bam Bi COFFEE 西新宿店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Bam Bi COFFEE 西新宿店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-cc9e1be6-20260213"
 name: "Bam Bi COFFEE 西新宿店"
 genre: "cafe"

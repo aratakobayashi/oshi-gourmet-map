@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "光玉母食堂 めし しんちゃん"
-description: "gyoza_tvのYouTubeで紹介された食事「光玉母食堂 めし しんちゃん」（静岡県三島市）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「光玉母食堂 めし しんちゃん」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介された食事「光玉母食堂 めし しんちゃん」（静岡県三島市）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-faa8ffca-20260418"
 name: "光玉母食堂 めし しんちゃん"
 genre: "shokuji"

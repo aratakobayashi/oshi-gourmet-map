@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Katane Bakery"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Katane Bakery」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Katane Bakery」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Katane Bakery」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-becb3219-20240615"
 name: "Katane Bakery"
 genre: "cafe"

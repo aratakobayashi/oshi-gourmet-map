@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "つけ麺専門店 三田製麺所 池袋西口店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「つけ麺専門店 三田製麺所 池袋西口店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「つけ麺専門店 三田製麺所 池袋西口店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「つけ麺専門店 三田製麺所 池袋西口店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-944dca52-20231124"
 name: "つけ麺専門店 三田製麺所 池袋西口店"
 genre: "ramen"

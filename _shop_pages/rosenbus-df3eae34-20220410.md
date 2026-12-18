@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼きたてバウムクーヘンcafe cocoro"
+title: "『路線バスで寄り道の旅』に出てきた「焼きたてバウムクーヘンcafe cocoro」（川越市）"
 description: "路線バスで寄り道の旅 埼玉の人気スポットを巡る旅（2022-04-10 テレビ朝日）で紹介されたカフェ「焼きたてバウムクーヘンcafe cocoro」（埼玉県川越市）。推し活グルメ巡礼スポット。"
 shop_id: "rosenbus-df3eae34-20220410"
 name: "焼きたてバウムクーヘンcafe cocoro"

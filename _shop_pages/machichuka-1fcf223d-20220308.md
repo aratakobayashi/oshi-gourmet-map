@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "北京"
+title: "『町中華で飲ろうぜ』に出てきた「北京」（新宿区）"
 description: "町中華で飲ろうぜ #178 北京SP（2022-03-08 BS-TBS）で紹介された中華「北京」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-1fcf223d-20220308"
 name: "北京"

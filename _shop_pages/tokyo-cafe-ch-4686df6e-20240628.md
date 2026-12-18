@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "signe (シーニュ)/2024年2月14日 NEW OPEN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「signe (シーニュ)/2024年2月14日 NEW OPEN」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「signe (シーニュ)/2024年2月14日 NEW OPEN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「signe (シーニュ)/2024年2月14日 NEW OPEN」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4686df6e-20240628"
 name: "signe (シーニュ)/2024年2月14日 NEW OPEN"
 genre: "cafe"

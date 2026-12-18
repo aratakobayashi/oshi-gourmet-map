@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "パンパリー元睦會舘"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「パンパリー元睦會舘」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「パンパリー元睦會舘」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「パンパリー元睦會舘」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e607ccba-20260724"
 name: "パンパリー元睦會舘"
 genre: "cafe"

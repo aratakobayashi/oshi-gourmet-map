@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "菊乃井 無碍山房"
+title: "Aぇ!groupが行った「菊乃井 無碍山房」"
 description: "末澤誠也・小島健・佐野晶哉が『あっちこっちAぇ!（ABCテレビ）』で訪れたお店。"
 shop_id: "agroup-15ecface-20260425"
 name: "菊乃井 無碍山房"

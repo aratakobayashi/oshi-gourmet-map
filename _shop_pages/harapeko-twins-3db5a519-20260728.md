@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺屋小金"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「麺屋小金」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「麺屋小金」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「麺屋小金」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-3db5a519-20260728"
 name: "麺屋小金"
 genre: "ramen"

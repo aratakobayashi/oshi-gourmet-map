@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "NeriNe"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「NeriNe」（大阪府枚方市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「NeriNe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「NeriNe」（大阪府枚方市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d464b097-20260413"
 name: "NeriNe"
 genre: "sweets"

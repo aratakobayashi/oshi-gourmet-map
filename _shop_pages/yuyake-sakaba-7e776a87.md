@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "さくら"
+title: "『夕焼け酒場』に出てきた「さくら」（葛飾区）"
 description: "夕焼け酒場 #36 葛飾区柴又「さくら」（2015年 BS-TBS）で紹介された居酒屋「さくら」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-7e776a87-"
 name: "さくら"

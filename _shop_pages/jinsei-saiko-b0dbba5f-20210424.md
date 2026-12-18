@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "IVY PLACE"
+title: "『人生最高レストラン』に出てきた「IVY PLACE」（渋谷区）"
 description: "人生最高レストラン #204 ごちそう様 ゆりやんレトリィバァさん（2021-04-24 TBS）で紹介されたカフェ「IVY PLACE」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-b0dbba5f-20210424"
 name: "IVY PLACE"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ZUMI CAFE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ZUMI CAFE」（沖縄県宜野湾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ZUMI CAFE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ZUMI CAFE」（沖縄県宜野湾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-483d1838-20250110"
 name: "ZUMI CAFE"
 genre: "cafe"

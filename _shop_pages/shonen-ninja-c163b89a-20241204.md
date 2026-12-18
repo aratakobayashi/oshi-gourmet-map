@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "SHE WOLF DINER"
+title: "少年忍者が行った「SHE WOLF DINER」"
 description: "ジュニアCHANNELの少年忍者の回「2024年振り返り男子会」（2024年12月）で7人がハンバーガーを食べた、渋谷・宇田川町のダイナー。"
 shop_id: "shonen_ninja-c163b89a-20241204"
 name: "SHE WOLF DINER"

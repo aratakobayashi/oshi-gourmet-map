@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶・カラオケ 幸2号館"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶・カラオケ 幸2号館」（大阪府大阪市鶴見区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶・カラオケ 幸2号館」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶・カラオケ 幸2号館」（大阪府大阪市鶴見区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9e20e92c-20260720"
 name: "喫茶・カラオケ 幸2号館"
 genre: "cafe"

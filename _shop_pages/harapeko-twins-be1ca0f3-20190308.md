@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "雛鮨 池袋店"
-description: "harapeko_twinsのYouTubeで紹介された和食「雛鮨 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「雛鮨 池袋店」"
+description: "はらぺこツインズのYouTubeで紹介された和食「雛鮨 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-be1ca0f3-20190308"
 name: "雛鮨 池袋店"
 genre: "washoku"

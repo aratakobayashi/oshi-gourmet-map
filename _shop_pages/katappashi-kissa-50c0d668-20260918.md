@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶スリーエイト"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶スリーエイト」（大阪府大阪市港区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶スリーエイト」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶スリーエイト」（大阪府大阪市港区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-50c0d668-20260918"
 name: "喫茶スリーエイト"
 genre: "cafe"

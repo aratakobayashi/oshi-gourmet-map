@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "アルコールケーキ専門店 Happy Rummy"
+title: "『吉田類の酒場放浪記』に出てきた「アルコールケーキ専門店 Happy Rummy」（横浜市緑区）"
 description: "吉田類の酒場放浪記 #1097 鴨居「鳥みき」（2022-11-21 BS-TBS）で紹介されたスイーツ「アルコールケーキ専門店 Happy Rummy」（神奈川県横浜市緑区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-e36c9f0d-20221121"
 name: "アルコールケーキ専門店 Happy Rummy"

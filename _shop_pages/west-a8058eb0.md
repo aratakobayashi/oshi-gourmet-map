@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Katsuプリポー"
+title: "WEST.が行った「Katsuプリポー」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年3月28日放送）で、小瀧望がとんかつ好きの常連さんに密着した回で紹介されたとんかつ店。"
 shop_id: "west-a8058eb0"
 name: "Katsuプリポー"

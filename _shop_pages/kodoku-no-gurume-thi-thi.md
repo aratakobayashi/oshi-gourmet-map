@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「THI THI」"
+title: "『孤独のグルメ』に出てきた「THI THI」（大田区）"
 description: "孤独のグルメ Season4 第11話で紹介された食事「THI THI」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-thi_thi-"
 name: "THI THI"

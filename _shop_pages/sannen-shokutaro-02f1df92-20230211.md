@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺匠 えい蔵 田無店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「麺匠 えい蔵 田無店」（東京都西東京市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「麺匠 えい蔵 田無店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「麺匠 えい蔵 田無店」（東京都西東京市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-02f1df92-20230211"
 name: "麺匠 えい蔵 田無店"
 genre: "ramen"

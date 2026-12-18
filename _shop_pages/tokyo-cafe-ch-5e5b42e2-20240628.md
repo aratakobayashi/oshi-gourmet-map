@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Sweet Check(スイートチェック)/2024年3月15日 NEW OPEN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Sweet Check(スイートチェック)/2024年3月15日 NEW OPEN」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Sweet Check(スイートチェック)/2024年3月15日 NEW OPEN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Sweet Check(スイートチェック)/2024年3月15日 NEW OPEN」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-5e5b42e2-20240628"
 name: "Sweet Check(スイートチェック)/2024年3月15日 NEW OPEN"
 genre: "cafe"

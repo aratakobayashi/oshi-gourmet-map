@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "さぼうる"
+title: "WEST.が行った「さぼうる」"
 description: "日本テレビ『ヒルナンデス！』の神保町ロケで、WEST.の中間淳太がピザトーストを食べた喫茶店。"
 shop_id: "west-14dbe122-"
 name: "さぼうる"

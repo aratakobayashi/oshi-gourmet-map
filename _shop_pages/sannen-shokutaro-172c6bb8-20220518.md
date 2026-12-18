@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "日乃屋カレー 新小岩店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「日乃屋カレー 新小岩店」（東京都葛飾区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「日乃屋カレー 新小岩店」"
+description: "三年食太郎のYouTubeで紹介された食事「日乃屋カレー 新小岩店」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-172c6bb8-20220518"
 name: "日乃屋カレー 新小岩店"
 genre: "shokuji"

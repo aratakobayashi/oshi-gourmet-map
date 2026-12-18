@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "元町ばる子"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「元町ばる子」（大阪府茨木市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「元町ばる子」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「元町ばる子」（大阪府茨木市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e5b5cae0-20250912"
 name: "元町ばる子"
 genre: "cafe"

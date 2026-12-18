@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "irotohima"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「irotohima」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「irotohima」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「irotohima」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e909a820-20250616"
 name: "irotohima"
 genre: "cafe"

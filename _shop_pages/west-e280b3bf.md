@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "喫茶 天文図舘"
+title: "WEST.が行った「喫茶 天文図舘」"
 description: "WEST.の濵田崇裕が公式YouTubeの企画「喫茶と濵田。」（2025年8月）で訪れた喫茶店。"
 shop_id: "west-e280b3bf-"
 name: "喫茶 天文図舘"

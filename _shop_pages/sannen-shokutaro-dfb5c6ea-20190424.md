@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "牛牛 西麻布 総本店"
-description: "sannen_shokutaroのYouTubeで紹介された焼肉「牛牛 西麻布 総本店」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「牛牛 西麻布 総本店」"
+description: "三年食太郎のYouTubeで紹介された焼肉「牛牛 西麻布 総本店」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-dfb5c6ea-20190424"
 name: "牛牛 西麻布 総本店"
 genre: "yakiniku"

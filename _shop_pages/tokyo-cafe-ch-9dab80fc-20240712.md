@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Charles-Henry"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Charles-Henry」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Charles-Henry」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Charles-Henry」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-9dab80fc-20240712"
 name: "Charles-Henry"
 genre: "cafe"

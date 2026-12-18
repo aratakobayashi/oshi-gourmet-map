@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "neel 中目黒"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「neel 中目黒」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「neel 中目黒」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「neel 中目黒」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f4d7e583-20230805"
 name: "neel 中目黒"
 genre: "cafe"

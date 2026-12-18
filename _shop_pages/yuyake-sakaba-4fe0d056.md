@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "才谷屋"
+title: "『夕焼け酒場』に出てきた「才谷屋」（江東区）"
 description: "夕焼け酒場 #84 江東区「才谷屋」（2016年 BS-TBS）で紹介された居酒屋「才谷屋」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-4fe0d056-"
 name: "才谷屋"

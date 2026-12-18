@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "きんじ"
+title: "『吉田類の酒場放浪記』に出てきた「きんじ」（二戸市）"
 description: "吉田類の酒場放浪記 #934 二戸「きんじ」（2019-12-31 BS-TBS）で紹介された中華「きんじ」（岩手県二戸市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-bcdac60a-20191231"
 name: "きんじ"

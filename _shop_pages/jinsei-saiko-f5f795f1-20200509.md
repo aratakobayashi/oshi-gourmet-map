@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Let's 悟飯"
+title: "『人生最高レストラン』に出てきた「Let's 悟飯」（岡山市北区）"
 description: "人生最高レストラン #158 ごちそう様 眞栄田郷敦さん（2020-05-09 TBS）で紹介された和食「Let's 悟飯」（岡山県岡山市北区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-f5f795f1-20200509"
 name: "Let's 悟飯"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Laekker"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Laekker」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Laekker」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Laekker」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4e028b7d-20250319"
 name: "Laekker"
 genre: "cafe"

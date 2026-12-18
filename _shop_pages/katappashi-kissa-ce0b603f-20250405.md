@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "自家焙煎珈琲 濱田屋"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「自家焙煎珈琲 濱田屋」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「自家焙煎珈琲 濱田屋」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「自家焙煎珈琲 濱田屋」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ce0b603f-20250405"
 name: "自家焙煎珈琲 濱田屋"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "長寿庵"
+title: "『メシドラ』に出てきた「長寿庵」（市川市）"
 description: "『メシドラ』の市川市の回（2025年11月2日放送）で、兼近大樹・満島真之介・向井康二が訪れた和食の店。"
 shop_id: "meshidora-d78f4bad-20251102"
 name: "長寿庵"

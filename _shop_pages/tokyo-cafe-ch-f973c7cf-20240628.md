@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "繁邦 (シゲクニ)/2024年2月14日 NEW OPEN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「繁邦 (シゲクニ)/2024年2月14日 NEW OPEN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「繁邦 (シゲクニ)/2024年2月14日 NEW OPEN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「繁邦 (シゲクニ)/2024年2月14日 NEW OPEN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f973c7cf-20240628"
 name: "繁邦 (シゲクニ)/2024年2月14日 NEW OPEN"
 genre: "cafe"

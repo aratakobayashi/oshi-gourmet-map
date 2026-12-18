@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "めん屋 こがね"
-description: "shiyagoのYouTubeで紹介された食事「めん屋 こがね」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「めん屋 こがね」"
+description: "しやごちゃんねるのYouTubeで紹介された食事「めん屋 こがね」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-cb46eeb5-20251015"
 name: "めん屋 こがね"
 genre: "shokuji"

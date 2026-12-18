@@ -49,8 +49,8 @@ shop_ids:
   - kanjani-4dd77ecf-20241017
   - timelesz-87e9f39a-20240919
   - timelesz-9610d641-20240919
-  - kanjani-9dadf389-20240905
-  - kanjani-7e2ff3ef-20240815
+  - naniwa-9dadf389-20240905
+  - arashi-7e2ff3ef-20240815
   - kanjani-708240e5-20240718
   - kanjani-e71b85e5-20240222
   - kanjani-1ac04db5-20240222
@@ -156,8 +156,8 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="kanjani-4dd77ecf-20241017" %}<span class="wr__k">2024.10</span><b class="wr__name">釣船茶屋ざうお所沢店</b><span class="wr__t">今行きたい1日乗車券の旅／横山裕（埼玉県所沢市 牛沼）</span>{% include wr-close.html id="kanjani-4dd77ecf-20241017" %}</li>
   <li class="wr">{% include wr-open.html id="timelesz-87e9f39a-20240919" %}<span class="wr__k">2024.09</span><b class="wr__name">鳥つね自然洞</b><span class="wr__t">今行きたい1日乗車券の旅（谷中・上野・蔵前）／横山裕（千代田区 外神田）</span>{% include wr-close.html id="timelesz-87e9f39a-20240919" %}</li>
   <li class="wr">{% include wr-open.html id="timelesz-9610d641-20240919" %}<span class="wr__k">2024.09</span><b class="wr__name">海鮮丼 ころ九</b><span class="wr__t">今行きたい1日乗車券の旅（谷中・上野・蔵前）／横山裕（台東区 蔵前）</span>{% include wr-close.html id="timelesz-9610d641-20240919" %}</li>
-  <li class="wr">{% include wr-open.html id="kanjani-9dadf389-20240905" %}<span class="wr__k">2024.09</span><b class="wr__name">CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店</b><span class="wr__t">今行きたい1日乗車券の旅／横山裕（静岡県熱海市 銀座町）</span>{% include wr-close.html id="kanjani-9dadf389-20240905" %}</li>
-  <li class="wr">{% include wr-open.html id="kanjani-7e2ff3ef-20240815" %}<span class="wr__k">2024.08</span><b class="wr__name">あぐー豚しゃぶしゃぶ専門店 オーシャンBoo!恩納万座店</b><span class="wr__t">横山ドライブ倶楽部 この夏行きたい沖縄SP／横山裕（沖縄県恩納村）</span>{% include wr-close.html id="kanjani-7e2ff3ef-20240815" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-9dadf389-20240905" %}<span class="wr__k">2024.09</span><b class="wr__name">CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店</b><span class="wr__t">今行きたい1日乗車券の旅／横山裕（静岡県熱海市 銀座町）</span>{% include wr-close.html id="naniwa-9dadf389-20240905" %}</li>
+  <li class="wr">{% include wr-open.html id="arashi-7e2ff3ef-20240815" %}<span class="wr__k">2024.08</span><b class="wr__name">あぐー豚しゃぶしゃぶ専門店 オーシャンBoo!恩納万座店</b><span class="wr__t">横山ドライブ倶楽部 この夏行きたい沖縄SP／横山裕（沖縄県恩納村）</span>{% include wr-close.html id="arashi-7e2ff3ef-20240815" %}</li>
   <li class="wr">{% include wr-open.html id="kanjani-708240e5-20240718" %}<span class="wr__k">2024.07</span><b class="wr__name">BISTRO TORICOYA ビストロ トリコヤ</b><span class="wr__t">今行きたい1日乗車券の旅／横山裕（渋谷区 恵比寿南）</span>{% include wr-close.html id="kanjani-708240e5-20240718" %}</li>
   <li class="wr">{% include wr-open.html id="kanjani-e71b85e5-20240222" %}<span class="wr__k">2024.02</span><b class="wr__name">Cafe MAGNOLIA カフェ マグノリア</b><span class="wr__t">今行きたい1日乗車券の旅／横山裕（埼玉県川越市 新富町）</span>{% include wr-close.html id="kanjani-e71b85e5-20240222" %}</li>
   <li class="wr">{% include wr-open.html id="kanjani-1ac04db5-20240222" %}<span class="wr__k">2024.02</span><b class="wr__name">チーズの海に溺れたい 川越店</b><span class="wr__t">今行きたい1日乗車券の旅／横山裕（埼玉県川越市 新富町）</span>{% include wr-close.html id="kanjani-1ac04db5-20240222" %}</li>

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "チュー勇"
-description: "harapeko_twinsのYouTubeで紹介された食事「チュー勇」（埼玉県熊谷市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「チュー勇」"
+description: "はらぺこツインズのYouTubeで紹介された食事「チュー勇」（埼玉県熊谷市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-faafd47c-20191023"
 name: "チュー勇"
 genre: "shokuji"

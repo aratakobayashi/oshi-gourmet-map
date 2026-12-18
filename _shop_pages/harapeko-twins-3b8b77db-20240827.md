@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ありすえ"
-description: "harapeko_twinsのYouTubeで紹介された食事「ありすえ」（三重県南伊勢町）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ありすえ」"
+description: "はらぺこツインズのYouTubeで紹介された食事「ありすえ」（三重県南伊勢町）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-3b8b77db-20240827"
 name: "ありすえ"
 genre: "shokuji"

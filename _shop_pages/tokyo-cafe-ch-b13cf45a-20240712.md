@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "caffe Michelangelo"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「caffe Michelangelo」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「caffe Michelangelo」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「caffe Michelangelo」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-b13cf45a-20240712"
 name: "caffe Michelangelo"
 genre: "cafe"

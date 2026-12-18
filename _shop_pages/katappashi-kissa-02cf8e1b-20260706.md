@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SOBA cafe daining TAKIHAMA"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「SOBA cafe daining TAKIHAMA」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「SOBA cafe daining TAKIHAMA」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「SOBA cafe daining TAKIHAMA」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-02cf8e1b-20260706"
 name: "SOBA cafe daining TAKIHAMA"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "八百屋&caféはっぴ~べじたぶる"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「八百屋&caféはっぴ~べじたぶる」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「八百屋&caféはっぴ~べじたぶる」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「八百屋&caféはっぴ~べじたぶる」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1793fc6e-20241017"
 name: "八百屋&caféはっぴ~べじたぶる"
 genre: "cafe"

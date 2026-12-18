@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "THE BAKE FACTORY"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「THE BAKE FACTORY」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「THE BAKE FACTORY」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「THE BAKE FACTORY」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-5503a7ca-20250718"
 name: "THE BAKE FACTORY"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "旬味処 ふじせ"
+title: "『夕焼け酒場』に出てきた「旬味処 ふじせ」（墨田区）"
 description: "夕焼け酒場 #489 墨田区押上「旬味処 ふじせ」（2024年 BS-TBS）で紹介された居酒屋「旬味処 ふじせ」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-cdfec1e1-"
 name: "旬味処 ふじせ"

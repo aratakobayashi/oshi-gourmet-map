@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "COFFEE AND BAKED LOCASA"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「COFFEE AND BAKED LOCASA」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「COFFEE AND BAKED LOCASA」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「COFFEE AND BAKED LOCASA」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ebc10ef5-20250628"
 name: "COFFEE AND BAKED LOCASA"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "吉田のうどん とがわ"
-description: "max_suzukiのYouTubeで紹介された和食「吉田のうどん とがわ」（山梨県富士吉田市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「吉田のうどん とがわ」"
+description: "MAX鈴木のYouTubeで紹介された和食「吉田のうどん とがわ」（山梨県富士吉田市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-c0bd9f93-20260601"
 name: "吉田のうどん とがわ"
 genre: "washoku"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ジョナサン 武蔵小山店"
+title: "Aぇ!groupが行った「ジョナサン 武蔵小山店」"
 description: "Aぇ! groupの公式YouTubeの「被っちゃダメよ」（2026年9月）で、井ノ原快彦と4人がメニューを選び合ったファミリーレストラン。"
 shop_id: "agroup-3febac8c-20260901"
 name: "ジョナサン 武蔵小山店"

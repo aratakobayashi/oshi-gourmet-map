@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「大幸園 小宮本店」"
+title: "『孤独のグルメ』に出てきた「大幸園 小宮本店」（八王子市）"
 description: "孤独のグルメ Season4 第4話で紹介された焼肉「大幸園 小宮本店」（東京都八王子市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-b4ec36d5-"
 name: "大幸園 小宮本店"

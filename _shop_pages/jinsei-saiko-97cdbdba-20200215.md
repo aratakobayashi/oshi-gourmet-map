@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Benny’s Place"
+title: "『人生最高レストラン』に出てきた「Benny’s Place」（横浜市中区）"
 description: "人生最高レストラン #147 ごちそう様 SHELLYさん（2020-02-15 TBS）で紹介された食事「Benny’s Place」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-97cdbdba-20200215"
 name: "Benny’s Place"

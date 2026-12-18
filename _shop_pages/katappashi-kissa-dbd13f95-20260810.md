@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "タカラカレー&カフェ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「タカラカレー&カフェ」（大阪府豊中市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「タカラカレー&カフェ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「タカラカレー&カフェ」（大阪府豊中市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-dbd13f95-20260810"
 name: "タカラカレー&カフェ"
 genre: "cafe"

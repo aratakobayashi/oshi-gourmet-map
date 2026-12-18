@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼肉の名門 天壇 赤坂店"
+title: "7 MEN 侍が行った「焼肉の名門 天壇 赤坂店」"
 description: "ジュニアCHANNELの7 MEN 侍の回「忘年会だけど新年会」（2024年1月）で6人が食事をした赤坂の焼肉店。"
 shop_id: "sevenmen_samurai-72791f81-20240126"
 name: "焼肉の名門 天壇 赤坂店"

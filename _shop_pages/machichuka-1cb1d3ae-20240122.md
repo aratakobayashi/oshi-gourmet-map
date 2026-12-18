@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "東華園"
+title: "『町中華で飲ろうぜ』に出てきた「東華園」（富山市）"
 description: "町中華で飲ろうぜ #275 お礼参りSP 富山（2024-01-22 BS-TBS）で紹介された中華「東華園」（富山県富山市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-1cb1d3ae-20240122"
 name: "東華園"

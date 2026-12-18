@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ひもかわ桐生 池袋店"
-description: "max_suzukiのYouTubeで紹介された中華「ひもかわ桐生 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「ひもかわ桐生 池袋店」"
+description: "MAX鈴木のYouTubeで紹介された中華「ひもかわ桐生 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-d3de1ed0-20260208"
 name: "ひもかわ桐生 池袋店"
 genre: "chuka"

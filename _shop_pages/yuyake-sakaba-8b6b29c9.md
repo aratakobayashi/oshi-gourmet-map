@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酒小屋"
+title: "『夕焼け酒場』に出てきた「酒小屋」（台東区）"
 description: "夕焼け酒場 #534 台東区浅草橋「酒小屋」（2025年 BS-TBS）で紹介された居酒屋「酒小屋」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-8b6b29c9-"
 name: "酒小屋"

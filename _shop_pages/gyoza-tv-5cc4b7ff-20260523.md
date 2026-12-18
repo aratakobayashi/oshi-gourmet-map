@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "香林"
-description: "gyoza_tvのYouTubeで紹介されたラーメン「香林」（神奈川県相模原市中央区）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「香林」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介されたラーメン「香林」（神奈川県相模原市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-5cc4b7ff-20260523"
 name: "香林"
 genre: "ramen"

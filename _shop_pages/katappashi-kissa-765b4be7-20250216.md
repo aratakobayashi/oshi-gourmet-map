@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶・軽食 チャプリン"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「喫茶・軽食 チャプリン」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶・軽食 チャプリン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「喫茶・軽食 チャプリン」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-765b4be7-20250216"
 name: "喫茶・軽食 チャプリン"
 genre: "sweets"

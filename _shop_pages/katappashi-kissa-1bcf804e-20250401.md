@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "COLINA COFFEE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「COLINA COFFEE」（大阪府吹田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「COLINA COFFEE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「COLINA COFFEE」（大阪府吹田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1bcf804e-20250401"
 name: "COLINA COFFEE"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "季節料理 畦道"
+title: "『夕焼け酒場』に出てきた「季節料理 畦道」（港区）"
 description: "夕焼け酒場 #321 港区御成門「季節料理 畦道」（2021年 BS-TBS）で紹介された居酒屋「季節料理 畦道」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-4ff7adc2-"
 name: "季節料理 畦道"

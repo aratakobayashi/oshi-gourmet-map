@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "屋台屋 博多劇場 池袋東口店"
-description: "sannen_shokutaroのYouTubeで紹介された中華「屋台屋 博多劇場 池袋東口店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「屋台屋 博多劇場 池袋東口店」"
+description: "三年食太郎のYouTubeで紹介された中華「屋台屋 博多劇場 池袋東口店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-3fde5e80-20201112"
 name: "屋台屋 博多劇場 池袋東口店"
 genre: "chuka"

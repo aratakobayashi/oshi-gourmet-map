@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶エンゼル"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶エンゼル」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶エンゼル」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶エンゼル」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-2e4f83d3-20260222"
 name: "喫茶エンゼル"
 genre: "cafe"

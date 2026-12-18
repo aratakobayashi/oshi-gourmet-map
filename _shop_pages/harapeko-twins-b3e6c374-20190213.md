@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "肉汁麺ススム"
-description: "harapeko_twinsのYouTubeで紹介された食事「肉汁麺ススム」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「肉汁麺ススム」"
+description: "はらぺこツインズのYouTubeで紹介された食事「肉汁麺ススム」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-b3e6c374-20190213"
 name: "肉汁麺ススム"
 genre: "shokuji"

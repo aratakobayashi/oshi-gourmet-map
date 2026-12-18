@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ずんどう屋 小平天神店"
-description: "haijiのYouTubeで紹介されたラーメン「ずんどう屋 小平天神店」（東京都小平市）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「ずんどう屋 小平天神店」"
+description: "はいじぃ迷作劇場のYouTubeで紹介されたラーメン「ずんどう屋 小平天神店」（東京都小平市）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-ab9fded7-20250403"
 name: "ずんどう屋 小平天神店"
 genre: "ramen"

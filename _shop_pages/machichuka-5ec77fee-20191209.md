@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "楽楽"
+title: "『町中華で飲ろうぜ』に出てきた「楽楽」（江東区）"
 description: "町中華で飲ろうぜ #43 森下SP編（2019-12-09 BS-TBS）で紹介された中華「楽楽」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-5ec77fee-20191209"
 name: "楽楽"

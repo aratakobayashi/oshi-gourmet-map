@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ASOVIVA"
-description: "harapeko_twinsのYouTubeで紹介された食事「ASOVIVA」（茨城県古河市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ASOVIVA」"
+description: "はらぺこツインズのYouTubeで紹介された食事「ASOVIVA」（茨城県古河市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-f745d458-20240319"
 name: "ASOVIVA"
 genre: "shokuji"

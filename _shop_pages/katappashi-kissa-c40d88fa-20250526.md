@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "sweets gallery °C sesshi"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「sweets gallery °C sesshi」（大阪府大阪市阿倍野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「sweets gallery °C sesshi」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「sweets gallery °C sesshi」（大阪府大阪市阿倍野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-c40d88fa-20250526"
 name: "sweets gallery °C sesshi"
 genre: "cafe"

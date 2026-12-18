@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "toichi pancake 北堀江店"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「toichi pancake 北堀江店」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「toichi pancake 北堀江店」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「toichi pancake 北堀江店」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e66e50ac-20250221"
 name: "toichi pancake 北堀江店"
 genre: "sweets"

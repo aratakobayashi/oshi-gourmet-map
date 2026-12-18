@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "香港料理店 福全徳"
+title: "WEST.が行った「香港料理店 福全徳」"
 description: "King & Princeの冠番組『キントレ』の企画「まかないハンター」（2025年11月22日放送）で、WEST.の桐山照史が永瀬廉と訪れた香港料理店。"
 shop_id: "west-afb128a1-"
 name: "香港料理店 福全徳"

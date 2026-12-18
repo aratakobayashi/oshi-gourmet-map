@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "和気文具"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「和気文具」（大阪府大阪市福島区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「和気文具」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「和気文具」（大阪府大阪市福島区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-615e0e5f-20250718"
 name: "和気文具"
 genre: "cafe"

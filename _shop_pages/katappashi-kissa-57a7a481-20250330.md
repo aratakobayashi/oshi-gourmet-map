@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶一番館"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶一番館」（大阪府吹田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶一番館」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶一番館」（大阪府吹田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-57a7a481-20250330"
 name: "喫茶一番館"
 genre: "cafe"

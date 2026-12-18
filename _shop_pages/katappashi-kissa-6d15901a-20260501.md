@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェテリアエポカ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェテリアエポカ」（大阪府堺市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェテリアエポカ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェテリアエポカ」（大阪府堺市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-6d15901a-20260501"
 name: "カフェテリアエポカ"
 genre: "cafe"

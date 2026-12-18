@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "凛"
+title: "『町中華で飲ろうぜ』に出てきた「凛」（杉並区）"
 description: "町中華で飲ろうぜ #9 荻窪SP編（2019-06-03 BS-TBS）で紹介された中華「凛」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e679e4cb-20190603"
 name: "凛"

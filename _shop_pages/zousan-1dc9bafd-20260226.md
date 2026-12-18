@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "BEER STAND WORLD BURGER 池袋西口本店"
-description: "zousanのYouTubeで紹介された食事「BEER STAND WORLD BURGER 池袋西口本店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「BEER STAND WORLD BURGER 池袋西口本店」"
+description: "ぞうさんパクパクのYouTubeで紹介された食事「BEER STAND WORLD BURGER 池袋西口本店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-1dc9bafd-20260226"
 name: "BEER STAND WORLD BURGER 池袋西口本店"
 genre: "shokuji"

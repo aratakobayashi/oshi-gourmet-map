@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「一番」"
+title: "『孤独のグルメ』に出てきた「一番」（甘楽郡下仁田町）"
 description: "孤独のグルメ Season7 第4話で紹介された食事「一番」（群馬県甘楽郡下仁田町）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-6fea294b-"
 name: "一番"

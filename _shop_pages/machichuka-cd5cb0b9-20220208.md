@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大成軒"
+title: "『町中華で飲ろうぜ』に出てきた「大成軒」（足立区）"
 description: "町中華で飲ろうぜ #172 リクエストSP（2022-02-08 BS-TBS）で紹介された中華「大成軒」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-cd5cb0b9-20220208"
 name: "大成軒"

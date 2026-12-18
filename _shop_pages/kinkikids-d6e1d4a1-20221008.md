@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼餃子専門店 岐州"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「焼餃子専門店 岐州」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2022年10月8日放送）の「即完売の超人気グルメ」企画で、矢田亜希子と味わった岐阜の焼餃子の店。"
 shop_id: "kinkikids-d6e1d4a1-20221008"
 name: "焼餃子専門店 岐州"

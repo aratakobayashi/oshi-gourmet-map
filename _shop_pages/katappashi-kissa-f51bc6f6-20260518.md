@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "EAZY MARKET"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「EAZY MARKET」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「EAZY MARKET」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「EAZY MARKET」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f51bc6f6-20260518"
 name: "EAZY MARKET"
 genre: "cafe"

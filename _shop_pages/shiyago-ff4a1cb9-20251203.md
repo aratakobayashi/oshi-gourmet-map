@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "味の明太子ふくや 太宰府店"
-description: "shiyagoのYouTubeで紹介された食事「味の明太子ふくや 太宰府店」（福岡県太宰府市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「味の明太子ふくや 太宰府店」"
+description: "しやごちゃんねるのYouTubeで紹介された食事「味の明太子ふくや 太宰府店」（福岡県太宰府市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-ff4a1cb9-20251203"
 name: "味の明太子ふくや 太宰府店"
 genre: "shokuji"

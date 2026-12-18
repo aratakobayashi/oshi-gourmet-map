@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "伝説の串 新時代 秋葉原本店"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「伝説の串 新時代 秋葉原本店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「伝説の串 新時代 秋葉原本店」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「伝説の串 新時代 秋葉原本店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cb3a3bc3-20200824"
 name: "伝説の串 新時代 秋葉原本店"
 genre: "izakaya"

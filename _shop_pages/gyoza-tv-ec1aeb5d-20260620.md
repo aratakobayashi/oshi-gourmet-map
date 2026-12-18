@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "濃厚タンメン かめしげ"
-description: "gyoza_tvのYouTubeで紹介されたラーメン「濃厚タンメン かめしげ」（東京都江東区）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「濃厚タンメン かめしげ」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介されたラーメン「濃厚タンメン かめしげ」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-ec1aeb5d-20260620"
 name: "濃厚タンメン かめしげ"
 genre: "ramen"

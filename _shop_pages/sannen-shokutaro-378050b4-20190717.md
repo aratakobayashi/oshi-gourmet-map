@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "いわま餃子 Exotic Dining"
-description: "sannen_shokutaroのYouTubeで紹介された中華「いわま餃子 Exotic Dining」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「いわま餃子 Exotic Dining」"
+description: "三年食太郎のYouTubeで紹介された中華「いわま餃子 Exotic Dining」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-378050b4-20190717"
 name: "いわま餃子 Exotic Dining"
 genre: "chuka"

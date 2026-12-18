@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "LORE 和ビストロ NIHONBASHI"
+title: "『ぶらり途中下車の旅』に出てきた「LORE 和ビストロ NIHONBASHI」（中央区）"
 description: "ぶらり途中下車の旅 東西線の旅 旅人：丘みどり（2022-09-03 日本テレビ）で紹介された食事「LORE 和ビストロ NIHONBASHI」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-b4adccc4-20220903"
 name: "LORE 和ビストロ NIHONBASHI"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ガスト 谷原店"
+title: "美 少年が行った「ガスト 谷原店」"
 description: "那須雄登が『ヒルナンデス！』で訪れたお店。"
 shop_id: "bishonen-86cf7fde-20240829"
 name: "ガスト 谷原店"

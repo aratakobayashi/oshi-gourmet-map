@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ケンタッキーフライドチキン 所沢北中店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ケンタッキーフライドチキン 所沢北中店」（埼玉県所沢市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ケンタッキーフライドチキン 所沢北中店」"
+description: "三年食太郎のYouTubeで紹介された食事「ケンタッキーフライドチキン 所沢北中店」（埼玉県所沢市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-0b333246-20190411"
 name: "ケンタッキーフライドチキン 所沢北中店"
 genre: "shokuji"

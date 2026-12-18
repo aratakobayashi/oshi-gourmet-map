@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "熟成和牛焼肉エイジング・ビーフ TOKYO 新宿三丁目店"
+title: "Aぇ!groupが行った「熟成和牛焼肉エイジング・ビーフ TOKYO 新宿三丁目店」"
 description: "Aぇ! groupの公式YouTubeの「利き焼肉」（2024年12月）で、5人が部位の食べ比べに挑んだ新宿三丁目の焼肉店。"
 shop_id: "agroup-tokyo-"
 name: "熟成和牛焼肉エイジング・ビーフ TOKYO 新宿三丁目店"

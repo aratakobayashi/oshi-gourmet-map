@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "NATA O BICA"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「NATA O BICA」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「NATA O BICA」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「NATA O BICA」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-8a5c74c5-20240412"
 name: "NATA O BICA"
 genre: "cafe"

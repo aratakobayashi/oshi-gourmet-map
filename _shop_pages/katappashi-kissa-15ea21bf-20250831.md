@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶マック"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶マック」（大阪府茨木市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶マック」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶マック」（大阪府茨木市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-15ea21bf-20250831"
 name: "喫茶マック"
 genre: "cafe"

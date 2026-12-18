@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "unknown cafe 香月庵"
+title: "『おとな旅あるき旅』に出てきた「unknown cafe 香月庵」（向日市）"
 description: "おとな旅あるき旅 第787回 京都・乙訓（2025-06-21 テレビ大阪）で紹介されたカフェ「unknown cafe 香月庵」（京都府向日市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-a66baa83-20250621"
 name: "unknown cafe 香月庵"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ミノラス食堂"
-description: "harapeko_twinsのYouTubeで紹介された和食「ミノラス食堂」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ミノラス食堂」"
+description: "はらぺこツインズのYouTubeで紹介された和食「ミノラス食堂」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4ab2105c-20190408"
 name: "ミノラス食堂"
 genre: "washoku"

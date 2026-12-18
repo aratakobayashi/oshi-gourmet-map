@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "RISTRETTO&CROISSANT LABORATORIO"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「RISTRETTO&CROISSANT LABORATORIO」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「RISTRETTO&CROISSANT LABORATORIO」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「RISTRETTO&CROISSANT LABORATORIO」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-01ebb63f-20231230"
 name: "RISTRETTO&CROISSANT LABORATORIO"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェハウス ヤウゼ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェハウス ヤウゼ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェハウス ヤウゼ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェハウス ヤウゼ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-892cdfcc-20250202"
 name: "カフェハウス ヤウゼ"
 genre: "cafe"

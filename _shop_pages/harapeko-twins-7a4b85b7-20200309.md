@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "回転寿司 活"
-description: "harapeko_twinsのYouTubeで紹介された和食「回転寿司 活」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「回転寿司 活」"
+description: "はらぺこツインズのYouTubeで紹介された和食「回転寿司 活」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-7a4b85b7-20200309"
 name: "回転寿司 活"
 genre: "washoku"

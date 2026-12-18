@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "つくねとたまごアカイワ"
-description: "sannen_shokutaroのYouTubeで紹介された食事「つくねとたまごアカイワ」（東京都北区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「つくねとたまごアカイワ」"
+description: "三年食太郎のYouTubeで紹介された食事「つくねとたまごアカイワ」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-548b75e0-20251228"
 name: "つくねとたまごアカイワ"
 genre: "shokuji"

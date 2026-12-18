@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "弥平"
+title: "『夕焼け酒場』に出てきた「弥平」（横浜市神奈川区）"
 description: "夕焼け酒場 #51 横浜市「弥平」（2015年 BS-TBS）で紹介された居酒屋「弥平」（神奈川県横浜市神奈川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-e89ae9fe-"
 name: "弥平"

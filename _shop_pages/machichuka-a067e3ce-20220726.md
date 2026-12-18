@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "勘六"
+title: "『町中華で飲ろうぜ』に出てきた「勘六」（館山市）"
 description: "町中華で飲ろうぜ #201 千葉県館山SP（2022-07-26 BS-TBS）で紹介された中華「勘六」（千葉県館山市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-a067e3ce-20220726"
 name: "勘六"

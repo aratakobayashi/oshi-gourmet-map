@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "尾道ええもんや"
+title: "Number_iが行った「尾道ええもんや」"
 description: "Number_iの3人が広島公演の合間（2025年12月）に立ち寄った尾道の土産物店。平野紫耀がはっさくソフトを食べたことを店が公式Xで伝えている。"
 shop_id: "numberi-39dfe377-"
 name: "尾道ええもんや"

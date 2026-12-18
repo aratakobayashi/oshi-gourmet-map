@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "京焼肉 京之介"
-description: "sannen_shokutaroのYouTubeで紹介された焼肉「京焼肉 京之介」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「京焼肉 京之介」"
+description: "三年食太郎のYouTubeで紹介された焼肉「京焼肉 京之介」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-20d21b6b-20240923"
 name: "京焼肉 京之介"
 genre: "yakiniku"

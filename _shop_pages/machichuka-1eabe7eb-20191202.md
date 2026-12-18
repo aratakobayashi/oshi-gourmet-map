@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "豊閣"
+title: "『町中華で飲ろうぜ』に出てきた「豊閣」（横浜市旭区）"
 description: "町中華で飲ろうぜ #40 横浜市旭区編（2019-12-02 BS-TBS）で紹介された中華「豊閣」（神奈川県横浜市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-1eabe7eb-20191202"
 name: "豊閣"

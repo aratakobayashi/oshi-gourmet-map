@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "KAPITAPI (カピタピ)"
-description: "harapeko_twinsのYouTubeで紹介された食事「KAPITAPI (カピタピ)」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「KAPITAPI (カピタピ)」"
+description: "はらぺこツインズのYouTubeで紹介された食事「KAPITAPI (カピタピ)」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-65ea96ae-20210222"
 name: "KAPITAPI (カピタピ)"
 genre: "shokuji"

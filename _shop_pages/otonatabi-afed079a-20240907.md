@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Free Spirits Brewing"
+title: "『おとな旅あるき旅』に出てきた「Free Spirits Brewing」（姫路市）"
 description: "おとな旅あるき旅 第748回 兵庫・姫路（2024-09-07 テレビ大阪）で紹介された居酒屋「Free Spirits Brewing」（兵庫県姫路市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-afed079a-20240907"
 name: "Free Spirits Brewing"

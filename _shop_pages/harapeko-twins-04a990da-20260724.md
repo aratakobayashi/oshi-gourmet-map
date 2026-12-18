@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "松翔苑"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「松翔苑」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「松翔苑」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「松翔苑」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-04a990da-20260724"
 name: "松翔苑"
 genre: "ramen"

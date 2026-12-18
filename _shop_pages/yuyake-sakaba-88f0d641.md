@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "てるや"
+title: "『夕焼け酒場』に出てきた「てるや」（世田谷区）"
 description: "夕焼け酒場 #105 世田谷区「てるや」（2016年 BS-TBS）で紹介された居酒屋「てるや」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-88f0d641-"
 name: "てるや"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "千成"
+title: "『吉田類の酒場放浪記』に出てきた「千成」（豊島区）"
 description: "吉田類の酒場放浪記 #134 巣鴨「千成」（2006-05-04 BS-TBS）で紹介された居酒屋「千成」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-b49fb9cc-20060504"
 name: "千成"

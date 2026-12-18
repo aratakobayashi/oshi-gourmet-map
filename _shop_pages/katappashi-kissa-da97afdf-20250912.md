@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶いちご"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶いちご」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶いちご」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶いちご」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-da97afdf-20250912"
 name: "喫茶いちご"
 genre: "cafe"

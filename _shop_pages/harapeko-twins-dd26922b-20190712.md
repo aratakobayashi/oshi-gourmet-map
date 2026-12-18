@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ごはん処 雅家"
-description: "harapeko_twinsのYouTubeで紹介された和食「ごはん処 雅家」（島根県江津市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ごはん処 雅家」"
+description: "はらぺこツインズのYouTubeで紹介された和食「ごはん処 雅家」（島根県江津市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-dd26922b-20190712"
 name: "ごはん処 雅家"
 genre: "washoku"

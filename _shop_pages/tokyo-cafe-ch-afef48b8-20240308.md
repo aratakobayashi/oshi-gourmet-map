@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SAINT DENIS CAFE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「SAINT DENIS CAFE」（東京都三鷹市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「SAINT DENIS CAFE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「SAINT DENIS CAFE」（東京都三鷹市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-afef48b8-20240308"
 name: "SAINT DENIS CAFE"
 genre: "cafe"

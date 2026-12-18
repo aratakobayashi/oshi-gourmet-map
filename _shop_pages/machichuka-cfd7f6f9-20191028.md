@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "弘楽"
+title: "『町中華で飲ろうぜ』に出てきた「弘楽」（世田谷区）"
 description: "町中華で飲ろうぜ #31 経堂編（2019-10-28 BS-TBS）で紹介された中華「弘楽」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-cfd7f6f9-20191028"
 name: "弘楽"

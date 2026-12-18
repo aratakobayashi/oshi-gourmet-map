@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "かつ丼大樹 大須店"
-description: "max_suzukiのYouTubeで紹介された和食「かつ丼大樹 大須店」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「かつ丼大樹 大須店」"
+description: "MAX鈴木のYouTubeで紹介された和食「かつ丼大樹 大須店」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-4c2cd04f-20260628"
 name: "かつ丼大樹 大須店"
 genre: "washoku"

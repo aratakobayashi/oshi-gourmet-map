@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶りんでん"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶りんでん」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶りんでん」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶りんでん」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d42a090c-20251024"
 name: "喫茶りんでん"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶モクバ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶モクバ」（大阪府北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶モクバ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶モクバ」（大阪府北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-2c33e4c6-20250606"
 name: "喫茶モクバ"
 genre: "cafe"

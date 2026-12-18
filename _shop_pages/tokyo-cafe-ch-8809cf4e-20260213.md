@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ICHIBIKO KURAMAE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ICHIBIKO KURAMAE」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ICHIBIKO KURAMAE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ICHIBIKO KURAMAE」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-8809cf4e-20260213"
 name: "ICHIBIKO KURAMAE"
 genre: "cafe"

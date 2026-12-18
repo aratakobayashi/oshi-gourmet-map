@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "&イタリアーノ"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「&イタリアーノ」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「&イタリアーノ」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「&イタリアーノ」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-13002a56-20231023"
 name: "&イタリアーノ"
 genre: "ramen"

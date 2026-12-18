@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "三国港市場"
-description: "harapeko_twinsのYouTubeで紹介された和食「三国港市場」（福井県坂井市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「三国港市場」"
+description: "はらぺこツインズのYouTubeで紹介された和食「三国港市場」（福井県坂井市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-0d572d94-20241119"
 name: "三国港市場"
 genre: "washoku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶メイト"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶メイト」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶メイト」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶メイト」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a3535795-20250613"
 name: "喫茶メイト"
 genre: "cafe"

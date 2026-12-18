@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "秀来軒"
-description: "gyoza_tvのYouTubeで紹介された中華「秀来軒」（千葉県千葉市中央区）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「秀来軒」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介された中華「秀来軒」（千葉県千葉市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-a2cde0ab-20260725"
 name: "秀来軒"
 genre: "chuka"

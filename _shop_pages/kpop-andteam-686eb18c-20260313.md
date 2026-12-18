@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "台湾料理 故宮 渋谷道玄坂本店"
+title: "&TEAMが行った「台湾料理 故宮 渋谷道玄坂本店」"
 description: "EJ・KがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-686eb18c-20260313"
 name: "台湾料理 故宮 渋谷道玄坂本店"

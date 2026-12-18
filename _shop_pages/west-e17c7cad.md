@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "trefle"
+title: "WEST.が行った「trefle」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年11月8日放送）で、小瀧望がフルーツサンド好きの常連さんに密着した回で訪れたフルーツサンドの店。"
 shop_id: "west-e17c7cad"
 name: "trefle"

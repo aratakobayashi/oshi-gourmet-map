@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "柿の葉すし本舗たなか なら本店"
-description: "shiyagoのYouTubeで紹介された和食「柿の葉すし本舗たなか なら本店」（奈良県奈良市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「柿の葉すし本舗たなか なら本店」"
+description: "しやごちゃんねるのYouTubeで紹介された和食「柿の葉すし本舗たなか なら本店」（奈良県奈良市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-56a9acfa-20260923"
 name: "柿の葉すし本舗たなか なら本店"
 genre: "washoku"

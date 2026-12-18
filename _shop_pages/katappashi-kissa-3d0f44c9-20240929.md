@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe&Dining ON°C"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe&Dining ON°C」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe&Dining ON°C」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe&Dining ON°C」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-3d0f44c9-20240929"
 name: "cafe&Dining ON°C"
 genre: "cafe"

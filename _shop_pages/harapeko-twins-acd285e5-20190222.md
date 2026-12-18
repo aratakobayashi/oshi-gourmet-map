@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "池袋肉劇場"
-description: "harapeko_twinsのYouTubeで紹介された和食「池袋肉劇場」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「池袋肉劇場」"
+description: "はらぺこツインズのYouTubeで紹介された和食「池袋肉劇場」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-acd285e5-20190222"
 name: "池袋肉劇場"
 genre: "washoku"

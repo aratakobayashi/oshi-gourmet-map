@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "elm green coffee"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「elm green coffee」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「elm green coffee」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「elm green coffee」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4746b3eb-20230106"
 name: "elm green coffee"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "東京油そば処 ご縁"
-description: "susuruのYouTubeで紹介されたラーメン「東京油そば処 ご縁」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「東京油そば処 ご縁」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「東京油そば処 ご縁」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-acbc1d4d-20260730"
 name: "東京油そば処 ご縁"
 genre: "ramen"

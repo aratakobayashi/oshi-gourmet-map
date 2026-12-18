@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ワンモア"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ワンモア」（東京都江戸川区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ワンモア」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ワンモア」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-36a3c74f-20241115"
 name: "ワンモア"
 genre: "cafe"

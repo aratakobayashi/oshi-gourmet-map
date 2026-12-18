@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "武蔵家 白山店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「武蔵家 白山店」（東京都文京区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「武蔵家 白山店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「武蔵家 白山店」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e0d56009-20230628"
 name: "武蔵家 白山店"
 genre: "ramen"

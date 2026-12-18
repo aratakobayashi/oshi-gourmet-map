@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "AMOUR（アムール）"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「AMOUR（アムール）」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年9月9日放送）の「一流シェフの創作オムライス」企画で、高杉真宙と味わったスフレオムライスのフレンチレストラン。"
 shop_id: "8d6bec2c"
 name: "AMOUR（アムール）"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "cafe NAMS"
+title: "『大阪おっさんぽ』に出てきた「cafe NAMS」（大阪市住之江区）"
 description: "大阪おっさんぽ 今回のおっさんぽの舞台は…\"北加賀屋\"（2025-02-08 テレビ大阪）で紹介されたカフェ「cafe NAMS」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
 shop_id: "ossampo-3decda00-20250208"
 name: "cafe NAMS"

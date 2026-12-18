@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "海舟"
+title: "『夕焼け酒場』に出てきた「海舟」（葛飾区）"
 description: "夕焼け酒場 #521 葛飾区亀有「海舟」（2025年 BS-TBS）で紹介された居酒屋「海舟」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-3e972b22-"
 name: "海舟"

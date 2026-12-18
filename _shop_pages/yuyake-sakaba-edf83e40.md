@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "おんどり"
+title: "『夕焼け酒場』に出てきた「おんどり」（町田市）"
 description: "夕焼け酒場 #165 町田市「おんどり」（2017年 BS-TBS）で紹介された居酒屋「おんどり」（東京都町田市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-edf83e40-"
 name: "おんどり"

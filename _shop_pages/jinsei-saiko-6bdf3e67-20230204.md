@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "BRONCO(ブロンコ)"
+title: "『人生最高レストラン』に出てきた「BRONCO(ブロンコ)」（新潟市中央区）"
 description: "人生最高レストラン ごちそう様 佐藤栞里さん（2023-02-04 TBS）で紹介された食事「BRONCO(ブロンコ)」（新潟県新潟市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-6bdf3e67-20230204"
 name: "BRONCO(ブロンコ)"

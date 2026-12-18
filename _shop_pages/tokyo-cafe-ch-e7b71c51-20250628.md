@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Rodeo Bakery&Coffee"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Rodeo Bakery&Coffee」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Rodeo Bakery&Coffee」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Rodeo Bakery&Coffee」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e7b71c51-20250628"
 name: "Rodeo Bakery&Coffee"
 genre: "cafe"

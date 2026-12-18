@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "柏 濃麺や 39名"
-description: "max_suzukiのYouTubeで紹介されたラーメン「柏 濃麺や 39名」（千葉県柏市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「柏 濃麺や 39名」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「柏 濃麺や 39名」（千葉県柏市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-c5f441da-20260312"
 name: "柏 濃麺や 39名"
 genre: "ramen"

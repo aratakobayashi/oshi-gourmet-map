@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメンショップ北川辺店"
-description: "gyoza_tvのYouTubeで紹介されたラーメン「ラーメンショップ北川辺店」（埼玉県加須市）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「ラーメンショップ北川辺店」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介されたラーメン「ラーメンショップ北川辺店」（埼玉県加須市）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-2c1dfbb0-20260425"
 name: "ラーメンショップ北川辺店"
 genre: "ramen"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大盛軒"
+title: "『町中華で飲ろうぜ』に出てきた「大盛軒」（中野区）"
 description: "町中華で飲ろうぜ #21 東中野編（2019-09-02 BS-TBS）で紹介された中華「大盛軒」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-609badcf-20190902"
 name: "大盛軒"

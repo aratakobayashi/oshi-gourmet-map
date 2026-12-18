@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "豚大学 新宿校舎"
-description: "harapeko_twinsのYouTubeで紹介された和食「豚大学 新宿校舎」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「豚大学 新宿校舎」"
+description: "はらぺこツインズのYouTubeで紹介された和食「豚大学 新宿校舎」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-e296d124-20190325"
 name: "豚大学 新宿校舎"
 genre: "washoku"

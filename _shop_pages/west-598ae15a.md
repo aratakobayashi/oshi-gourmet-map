@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ミチナキミチ"
+title: "WEST.が行った「ミチナキミチ」"
 description: "WEST.の冠番組『リア突WEST』（2022年7月10日放送）で、重岡大毅が渋谷周辺の隠れ家レストランを探した回で登場した店。"
 shop_id: "west-598ae15a-"
 name: "ミチナキミチ"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲館アラスカ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲館アラスカ」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲館アラスカ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲館アラスカ」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-cef26cca-20260802"
 name: "珈琲館アラスカ"
 genre: "cafe"

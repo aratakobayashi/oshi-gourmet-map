@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "唐揚げ一筋"
-description: "harapeko_twinsのYouTubeで紹介された和食「唐揚げ一筋」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「唐揚げ一筋」"
+description: "はらぺこツインズのYouTubeで紹介された和食「唐揚げ一筋」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-61dad4ac-20230307"
 name: "唐揚げ一筋"
 genre: "washoku"

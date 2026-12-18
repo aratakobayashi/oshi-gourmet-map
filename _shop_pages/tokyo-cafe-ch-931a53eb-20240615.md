@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Repose sugi (ルポーゼすぎ)"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Repose sugi (ルポーゼすぎ)」（東京都杉並区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Repose sugi (ルポーゼすぎ)」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Repose sugi (ルポーゼすぎ)」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-931a53eb-20240615"
 name: "Repose sugi (ルポーゼすぎ)"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "MARII-KENT"
+title: "『人生最高レストラン』に出てきた「MARII-KENT」（大阪市此花区）"
 description: "人生最高レストラン ごちそう様 柿谷曜一朗さん（2026-09-19 TBS）で紹介された食事「MARII-KENT」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-37ae813b-20260919"
 name: "MARII-KENT"

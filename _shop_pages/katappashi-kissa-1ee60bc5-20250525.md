@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ウルルカフェ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ウルルカフェ」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ウルルカフェ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ウルルカフェ」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1ee60bc5-20250525"
 name: "ウルルカフェ"
 genre: "cafe"

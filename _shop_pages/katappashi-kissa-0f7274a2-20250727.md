@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ボリィズ ベイビー コーヒー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ボリィズ ベイビー コーヒー」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ボリィズ ベイビー コーヒー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ボリィズ ベイビー コーヒー」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-0f7274a2-20250727"
 name: "ボリィズ ベイビー コーヒー"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒーショップ藤ト"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒーショップ藤ト」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒーショップ藤ト」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒーショップ藤ト」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-6f742bad-20251215"
 name: "コーヒーショップ藤ト"
 genre: "cafe"

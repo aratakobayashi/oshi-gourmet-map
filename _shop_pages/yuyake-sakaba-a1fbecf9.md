@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "遊食 こいずみ"
+title: "『夕焼け酒場』に出てきた「遊食 こいずみ」（江東区）"
 description: "夕焼け酒場 #477 江東区亀戸「遊食こいずみ」（2024年 BS-TBS）で紹介された和食「遊食 こいずみ」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a1fbecf9-"
 name: "遊食 こいずみ"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らぁめん いちむじん 榎田店"
-description: "shiyagoのYouTubeで紹介された居酒屋「らぁめん いちむじん 榎田店」（福岡県福岡市博多区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「らぁめん いちむじん 榎田店」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「らぁめん いちむじん 榎田店」（福岡県福岡市博多区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-b6fa5baf-20251029"
 name: "らぁめん いちむじん 榎田店"
 genre: "izakaya"

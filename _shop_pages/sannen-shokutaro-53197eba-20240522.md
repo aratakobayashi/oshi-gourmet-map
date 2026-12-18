@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン 池田屋 高田馬場店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメン 池田屋 高田馬場店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメン 池田屋 高田馬場店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメン 池田屋 高田馬場店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-53197eba-20240522"
 name: "ラーメン 池田屋 高田馬場店"
 genre: "ramen"

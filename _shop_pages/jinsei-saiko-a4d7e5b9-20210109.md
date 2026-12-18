@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "FRANKY & TRINITY"
+title: "『人生最高レストラン』に出てきた「FRANKY & TRINITY」（中野区）"
 description: "人生最高レストラン #191 ごちそう様 上白石萌音さん（2021-01-09 TBS）で紹介された食事「FRANKY & TRINITY」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-a4d7e5b9-20210109"
 name: "FRANKY & TRINITY"

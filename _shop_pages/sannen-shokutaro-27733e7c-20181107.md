@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "豚星。"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「豚星。」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「豚星。」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「豚星。」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-27733e7c-20181107"
 name: "豚星。"
 genre: "ramen"

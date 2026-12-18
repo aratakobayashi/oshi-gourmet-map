@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CARABINA BREAD STAND"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「CARABINA BREAD STAND」（大阪府港区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「CARABINA BREAD STAND」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「CARABINA BREAD STAND」（大阪府港区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9493497b-20250115"
 name: "CARABINA BREAD STAND"
 genre: "cafe"

@@ -32,8 +32,8 @@ shop_ids:
 - kanjani-9e51b1cd-20241226
 - kanjani-f257d699-20241212
 - kanjani-4dd77ecf-20241017
-- kanjani-9dadf389-20240905
-- kanjani-7e2ff3ef-20240815
+- naniwa-9dadf389-20240905
+- arashi-7e2ff3ef-20240815
 - kanjani-708240e5-20240718
 - kanjani-e71b85e5-20240222
 - kanjani-1ac04db5-20240222
@@ -125,9 +125,9 @@ summary:
 
   <li class="wr">{% include wr-open.html id="kanjani-4dd77ecf-20241017" %}<span class="wr__k">2024.10</span><b class="wr__name">釣船茶屋ざうお所沢店</b><span class="wr__t">『ヒルナンデス！』／横山裕・松本伊代・那須雄登（所沢市 牛沼）</span>{% include wr-close.html id="kanjani-4dd77ecf-20241017" %}</li>
 
-  <li class="wr">{% include wr-open.html id="kanjani-9dadf389-20240905" %}<span class="wr__k">2024.9</span><b class="wr__name">CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店</b><span class="wr__t">『ヒルナンデス！』／横山裕・藤原丈一郎・辺見えみり・ゆいちゃみ（熱海市 銀座町）</span>{% include wr-close.html id="kanjani-9dadf389-20240905" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-9dadf389-20240905" %}<span class="wr__k">2024.9</span><b class="wr__name">CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店</b><span class="wr__t">『ヒルナンデス！』／横山裕・藤原丈一郎・辺見えみり・ゆいちゃみ（熱海市 銀座町）</span>{% include wr-close.html id="naniwa-9dadf389-20240905" %}</li>
 
-  <li class="wr">{% include wr-open.html id="kanjani-7e2ff3ef-20240815" %}<span class="wr__k">2024.8</span><b class="wr__name">あぐー豚しゃぶしゃぶ専門店 オーシャンBoo!恩納万座店</b><span class="wr__t">『ヒルナンデス！』／横山裕・相葉雅紀（国頭郡 恩納村恩納）</span>{% include wr-close.html id="kanjani-7e2ff3ef-20240815" %}</li>
+  <li class="wr">{% include wr-open.html id="arashi-7e2ff3ef-20240815" %}<span class="wr__k">2024.8</span><b class="wr__name">あぐー豚しゃぶしゃぶ専門店 オーシャンBoo!恩納万座店</b><span class="wr__t">『ヒルナンデス！』／横山裕・相葉雅紀（国頭郡 恩納村恩納）</span>{% include wr-close.html id="arashi-7e2ff3ef-20240815" %}</li>
 
   <li class="wr">{% include wr-open.html id="kanjani-708240e5-20240718" %}<span class="wr__k">2024.7</span><b class="wr__name">BISTRO TORICOYA ビストロ トリコヤ</b><span class="wr__t">『ヒルナンデス！』／横山裕・北斗晶・村重杏奈・永尾柚乃（渋谷区 恵比寿南）</span>{% include wr-close.html id="kanjani-708240e5-20240718" %}</li>
 

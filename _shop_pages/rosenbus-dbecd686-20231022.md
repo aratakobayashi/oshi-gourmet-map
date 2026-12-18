@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "INCredible COFFEE"
+title: "『路線バスで寄り道の旅』に出てきた「INCredible COFFEE」（杉並区）"
 description: "路線バスで寄り道の旅 今回の旅は、新宿〜高円寺〜三軒茶屋でお金をかけずに楽しむ旅（2023-10-22 テレビ朝日）で紹介されたカフェ「INCredible COFFEE」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "rosenbus-dbecd686-20231022"
 name: "INCredible COFFEE"

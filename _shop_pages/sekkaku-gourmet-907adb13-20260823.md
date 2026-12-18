@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ダイニングキッチンCIELO BLU"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「ダイニングキッチンCIELO BLU」（那須塩原市）"
 description: "バナナマンのせっかくグルメ!! 栃木県那須塩原市で絶品グルメ探し!（2026年8月23日 TBS）で紹介された食事「ダイニングキッチンCIELO BLU」（栃木県那須塩原市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-907adb13-20260823"
 name: "ダイニングキッチンCIELO BLU"

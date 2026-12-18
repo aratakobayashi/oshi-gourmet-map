@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "フジヤマ55さん名古屋西口店"
-description: "harapeko_twinsのYouTubeで紹介された食事「フジヤマ55さん名古屋西口店」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「フジヤマ55さん名古屋西口店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「フジヤマ55さん名古屋西口店」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-327f1b21-20240322"
 name: "フジヤマ55さん名古屋西口店"
 genre: "shokuji"

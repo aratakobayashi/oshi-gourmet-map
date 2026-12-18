@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "麟(りん)"
+title: "『夕焼け酒場』に出てきた「麟(りん)」（渋谷区）"
 description: "夕焼け酒場 #403 渋谷区笹塚「麟」（2022年 BS-TBS）で紹介された居酒屋「麟(りん)」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-f242c2e7-"
 name: "麟(りん)"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "三浦三崎港 上野店"
-description: "harapeko_twinsのYouTubeで紹介された和食「三浦三崎港 上野店」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「三浦三崎港 上野店」"
+description: "はらぺこツインズのYouTubeで紹介された和食「三浦三崎港 上野店」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-d930a268-20200224"
 name: "三浦三崎港 上野店"
 genre: "washoku"

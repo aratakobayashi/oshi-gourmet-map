@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "川㐂"
+title: "『吉田類の酒場放浪記』に出てきた「川㐂」（宮崎市）"
 description: "吉田類の酒場放浪記 #859 宮崎「川㐂」（2018-10-08 BS-TBS）で紹介された居酒屋「川㐂」（宮崎県宮崎市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-e58eba5c-20181008"
 name: "川㐂"

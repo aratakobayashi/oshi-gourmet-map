@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶マイニチ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶マイニチ」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶マイニチ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶マイニチ」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9a2e9ea0-20241215"
 name: "喫茶マイニチ"
 genre: "cafe"

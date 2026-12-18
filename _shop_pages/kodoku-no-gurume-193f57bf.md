@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「チャベ 目黒店」"
+title: "『孤独のグルメ』に出てきた「チャベ 目黒店」（品川区）"
 description: "孤独のグルメ Season10 第2話で紹介された食事「チャベ 目黒店」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-193f57bf-"
 name: "チャベ 目黒店"

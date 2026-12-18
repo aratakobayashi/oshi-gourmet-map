@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "東京油そば伝承館 陣矢 ~上野の陣~"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「東京油そば伝承館 陣矢 ~上野の陣~」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「東京油そば伝承館 陣矢 ~上野の陣~」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「東京油そば伝承館 陣矢 ~上野の陣~」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-e229c65a-20180525"
 name: "東京油そば伝承館 陣矢 ~上野の陣~"
 genre: "ramen"

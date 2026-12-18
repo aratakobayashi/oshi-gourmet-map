@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ももまる 渋谷店"
+title: "WEST.が行った「ももまる 渋谷店」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年3月7日放送）で、「“お客さん愛”がすぎる店SP」で中間淳太が密着した、常連さんにドッキリを仕掛ける居酒屋。"
 shop_id: "west-ac7dff0e"
 name: "ももまる 渋谷店"

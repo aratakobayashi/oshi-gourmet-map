@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "BUZZED LAMB BREWING（バズ ドラム ブルーイング）"
+title: "Aぇ!groupが行った「BUZZED LAMB BREWING（バズ ドラム ブルーイング）」"
 description: "『所さんお届けモノです！』（2025年6月27日放送）の谷中ロケで、Aぇ! groupの末澤誠也と小島健が訪れたクラフトビールの醸造所兼店。"
 shop_id: "agroup-buzzed_lamb_brewing-"
 name: "BUZZED LAMB BREWING（バズ ドラム ブルーイング）"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ふくちゃんラーメン"
-description: "shiyagoのYouTubeで紹介されたラーメン「ふくちゃんラーメン」（福岡県福岡市早良区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「ふくちゃんラーメン」"
+description: "しやごちゃんねるのYouTubeで紹介されたラーメン「ふくちゃんラーメン」（福岡県福岡市早良区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-cc5bb63a-20241030"
 name: "ふくちゃんラーメン"
 genre: "ramen"

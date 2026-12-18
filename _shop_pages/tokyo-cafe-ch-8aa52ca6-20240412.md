@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Trdlo"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Trdlo」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Trdlo」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Trdlo」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-8aa52ca6-20240412"
 name: "Trdlo"
 genre: "cafe"

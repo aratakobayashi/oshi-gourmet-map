@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "居酒屋ちょみ"
+title: "『夕焼け酒場』に出てきた「居酒屋ちょみ」（練馬区）"
 description: "夕焼け酒場 #441 練馬区大泉学園「居酒屋 ちょみ」（2023年 BS-TBS）で紹介された居酒屋「居酒屋ちょみ」（東京都練馬区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-eaefd49d-"
 name: "居酒屋ちょみ"

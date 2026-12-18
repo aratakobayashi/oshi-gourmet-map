@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "TOONBO CAFE（トンボカフェ）"
+title: "『吉田類の酒場放浪記』に出てきた「TOONBO CAFE（トンボカフェ）」（八千代市）"
 description: "吉田類の酒場放浪記 #964 勝田台「角一」（2020-08-10 BS-TBS）で紹介されたカフェ「TOONBO CAFE（トンボカフェ）」（千葉県八千代市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-9f73b7bc-20200810"
 name: "TOONBO CAFE（トンボカフェ）"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "元祖きんかどう 座間本店"
-description: "max_suzukiのYouTubeで紹介されたラーメン「元祖きんかどう 座間本店」（神奈川県座間市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「元祖きんかどう 座間本店」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「元祖きんかどう 座間本店」（神奈川県座間市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-eefb11cf-20260427"
 name: "元祖きんかどう 座間本店"
 genre: "ramen"

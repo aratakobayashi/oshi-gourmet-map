@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "豚どんちゃん 2号店"
-description: "max_suzukiのYouTubeで紹介されたスイーツ「豚どんちゃん 2号店」（栃木県佐野市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「豚どんちゃん 2号店」"
+description: "MAX鈴木のYouTubeで紹介されたスイーツ「豚どんちゃん 2号店」（栃木県佐野市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-bdf03d0e-20241013"
 name: "豚どんちゃん 2号店"
 genre: "sweets"

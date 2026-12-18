@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ヨックモック東京駅一番街店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ヨックモック東京駅一番街店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ヨックモック東京駅一番街店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ヨックモック東京駅一番街店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-6dcabd2e-20240329"
 name: "ヨックモック東京駅一番街店"
 genre: "cafe"

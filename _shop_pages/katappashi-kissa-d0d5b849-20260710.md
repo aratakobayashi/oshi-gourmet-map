@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "山本屋珈琲"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「山本屋珈琲」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「山本屋珈琲」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「山本屋珈琲」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d0d5b849-20260710"
 name: "山本屋珈琲"
 genre: "cafe"

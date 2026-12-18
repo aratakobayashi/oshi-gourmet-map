@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ウッドストック"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ウッドストック」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ウッドストック」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ウッドストック」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-180422f6-20260223"
 name: "ウッドストック"
 genre: "cafe"

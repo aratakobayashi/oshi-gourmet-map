@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "kitchen味彩"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「kitchen味彩」（三島市）"
 description: "バナナマンのせっかくグルメ!! 静岡県三島市で絶品グルメ探し!（2026年6月7日 TBS）で紹介された食事「kitchen味彩」（静岡県三島市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-8e61cfb8-20260607"
 name: "kitchen味彩"

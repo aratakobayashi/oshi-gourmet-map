@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "AU TEMPS JADIS"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「AU TEMPS JADIS」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「AU TEMPS JADIS」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「AU TEMPS JADIS」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a090aa72-20240308"
 name: "AU TEMPS JADIS"
 genre: "cafe"

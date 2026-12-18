@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らぁめん まるなか"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「らぁめん まるなか」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「らぁめん まるなか」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「らぁめん まるなか」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-2b0208fd-20200127"
 name: "らぁめん まるなか"
 genre: "ramen"

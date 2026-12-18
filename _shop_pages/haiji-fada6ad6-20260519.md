@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "十割舞そば忠庵 -水園亭-"
-description: "haijiのYouTubeで紹介された和食「十割舞そば忠庵 -水園亭-」（神奈川県藤沢市）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「十割舞そば忠庵 -水園亭-」"
+description: "はいじぃ迷作劇場のYouTubeで紹介された和食「十割舞そば忠庵 -水園亭-」（神奈川県藤沢市）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-fada6ad6-20260519"
 name: "十割舞そば忠庵 -水園亭-"
 genre: "washoku"

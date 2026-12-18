@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "THE GRAND LOUNGE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「THE GRAND LOUNGE」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「THE GRAND LOUNGE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「THE GRAND LOUNGE」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-9df7646d-20260306"
 name: "THE GRAND LOUNGE"
 genre: "cafe"

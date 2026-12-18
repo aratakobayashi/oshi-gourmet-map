@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "横浜家系ラーメン 町田商店 渋谷店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「横浜家系ラーメン 町田商店 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「横浜家系ラーメン 町田商店 渋谷店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「横浜家系ラーメン 町田商店 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-02ff56c7-20190417"
 name: "横浜家系ラーメン 町田商店 渋谷店"
 genre: "ramen"

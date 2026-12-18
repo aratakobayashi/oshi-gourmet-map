@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "しゃぶしゃぶ温野菜 六本木店"
+title: "Aぇ!groupが行った「しゃぶしゃぶ温野菜 六本木店」"
 description: "Aぇ! groupの公式YouTubeの大食い企画第4弾（2026年4月）で、4人がしゃぶしゃぶ60皿に挑んだ六本木の店。"
 shop_id: "agroup-f9963b8f-"
 name: "しゃぶしゃぶ温野菜 六本木店"

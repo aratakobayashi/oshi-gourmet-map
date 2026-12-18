@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ココイロカフェ 京橋店"
-description: "shinokenのYouTubeで紹介されたカフェ「ココイロカフェ 京橋店」（大阪府大阪市都島区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「ココイロカフェ 京橋店」"
+description: "しのけん大食いのYouTubeで紹介されたカフェ「ココイロカフェ 京橋店」（大阪府大阪市都島区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-7dceaefb-20211111"
 name: "ココイロカフェ 京橋店"
 genre: "cafe"

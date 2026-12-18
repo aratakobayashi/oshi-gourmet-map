@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "すし処まさ坊"
-description: "harapeko_twinsのYouTubeで紹介された和食「すし処まさ坊」（群馬県太田市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「すし処まさ坊」"
+description: "はらぺこツインズのYouTubeで紹介された和食「すし処まさ坊」（群馬県太田市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-95419d9b-20240424"
 name: "すし処まさ坊"
 genre: "washoku"

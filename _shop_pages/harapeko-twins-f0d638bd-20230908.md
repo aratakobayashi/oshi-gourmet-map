@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "デカ盛りからあげ丼専門店キッチンBUSSTOP"
-description: "harapeko_twinsのYouTubeで紹介された和食「デカ盛りからあげ丼専門店キッチンBUSSTOP」（埼玉県三郷市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「デカ盛りからあげ丼専門店キッチンBUSSTOP」"
+description: "はらぺこツインズのYouTubeで紹介された和食「デカ盛りからあげ丼専門店キッチンBUSSTOP」（埼玉県三郷市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-f0d638bd-20230908"
 name: "デカ盛りからあげ丼専門店キッチンBUSSTOP"
 genre: "washoku"

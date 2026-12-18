@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Cuisine PASSE PARTOUT"
+title: "『おとな旅あるき旅』に出てきた「Cuisine PASSE PARTOUT」（神戸市中央区）"
 description: "おとな旅あるき旅 第767回 兵庫・三ノ宮（2025-01-25 テレビ大阪）で紹介された居酒屋「Cuisine PASSE PARTOUT」（兵庫県神戸市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-28ff88cd-20250125"
 name: "Cuisine PASSE PARTOUT"

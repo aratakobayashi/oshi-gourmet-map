@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶&Beer TOHO"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶&Beer TOHO」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶&Beer TOHO」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶&Beer TOHO」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-54d58772-20251017"
 name: "喫茶&Beer TOHO"
 genre: "cafe"

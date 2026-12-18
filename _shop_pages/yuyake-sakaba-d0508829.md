@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼鳥 福屋"
+title: "『夕焼け酒場』に出てきた「焼鳥 福屋」（港区）"
 description: "夕焼け酒場 #261 港区「焼鳥 福屋」（2019年 BS-TBS）で紹介された居酒屋「焼鳥 福屋」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-d0508829-"
 name: "焼鳥 福屋"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「一富」"
+title: "『孤独のグルメ』に出てきた「一富」（福岡市）"
 description: "孤独のグルメ特別編！真夏の博多出張スペシャルで紹介された食事「一富」（福岡県福岡市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-afe6bc75-"
 name: "一富"

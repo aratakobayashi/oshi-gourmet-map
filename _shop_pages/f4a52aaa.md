@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "白鳳"
+title: "WEST.が行った「白鳳」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年10月11日放送）で、小瀧望が横浜中華街に詳しい常連さんに密着した回で紹介された中華料理店。"
 shop_id: "f4a52aaa"
 name: "白鳳"

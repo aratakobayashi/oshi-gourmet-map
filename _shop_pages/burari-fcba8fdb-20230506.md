@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Chanoma"
+title: "『ぶらり途中下車の旅』に出てきた「Chanoma」（豊島区）"
 description: "ぶらり途中下車の旅 有楽町線の旅 旅人：風間トオル（2023-05-06 日本テレビ）で紹介されたカフェ「Chanoma」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-fcba8fdb-20230506"
 name: "Chanoma"

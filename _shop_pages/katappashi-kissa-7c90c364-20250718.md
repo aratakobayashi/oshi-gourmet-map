@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "selva"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「selva」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「selva」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「selva」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7c90c364-20250718"
 name: "selva"
 genre: "cafe"

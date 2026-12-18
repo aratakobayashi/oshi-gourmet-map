@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "川越 椿の蔵 足湯喫茶TSUBAKIYA"
+title: "Aぇ!groupが行った「川越 椿の蔵 足湯喫茶TSUBAKIYA」"
 description: "『めざましテレビ』（2025年9月30日放送）で、Aぇ! groupの末澤誠也と佐野晶哉が着物姿で熟成焼き芋ブリュレソフトを食べた川越の足湯喫茶。"
 shop_id: "agroup-tsubakiya-"
 name: "川越 椿の蔵 足湯喫茶TSUBAKIYA"

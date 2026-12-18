@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "昭和食堂 秋葉原駅前店"
-description: "harapeko_twinsのYouTubeで紹介された和食「昭和食堂 秋葉原駅前店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「昭和食堂 秋葉原駅前店」"
+description: "はらぺこツインズのYouTubeで紹介された和食「昭和食堂 秋葉原駅前店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-086f863c-20190211"
 name: "昭和食堂 秋葉原駅前店"
 genre: "washoku"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「乙姫」"
+title: "『孤独のグルメ』に出てきた「乙姫」（知多郡南知多町）"
 description: "孤独のグルメ Season4 第5話で紹介された和食「乙姫」（愛知県知多郡南知多町）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-980f8c82-"
 name: "乙姫"

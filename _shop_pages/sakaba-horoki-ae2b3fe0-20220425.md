@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "小樽"
+title: "『吉田類の酒場放浪記』に出てきた「小樽」（松戸市）"
 description: "吉田類の酒場放浪記 #1067 元山「小樽」（2022-04-25 BS-TBS）で紹介された居酒屋「小樽」（千葉県松戸市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-ae2b3fe0-20220425"
 name: "小樽"

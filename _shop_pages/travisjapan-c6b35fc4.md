@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "中華街餃子館"
+title: "Travis Japanが行った「中華街餃子館」"
 description: "日本テレビ『キントレ』の「痩せの大食い三銃士」（2026年2月28日放送）で、宮近海斗が永瀬廉らと訪れ、大鶏排やカエルの丸揚げを食べた横浜中華街の店。"
 shop_id: "travisjapan-c6b35fc4-"
 name: "中華街餃子館"

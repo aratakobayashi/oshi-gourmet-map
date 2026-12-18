@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "黒龍"
+title: "『町中華で飲ろうぜ』に出てきた「黒龍」（江戸川区）"
 description: "町中華で飲ろうぜ #3 新小岩編（2019-04-08 BS-TBS）で紹介された中華「黒龍」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-d944fadc-20190408"
 name: "黒龍"

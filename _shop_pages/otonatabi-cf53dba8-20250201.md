@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鉄板 森-shin-"
+title: "『おとな旅あるき旅』に出てきた「鉄板 森-shin-」（岸和田市）"
 description: "おとな旅あるき旅 第768回 大阪・泉州（2025-02-01 テレビ大阪）で紹介された食事「鉄板 森-shin-」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-cf53dba8-20250201"
 name: "鉄板 森-shin-"

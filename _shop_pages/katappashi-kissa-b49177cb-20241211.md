@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "手作り雑貨と手芸カフェ コトリエ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「手作り雑貨と手芸カフェ コトリエ」（兵庫県宝塚市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「手作り雑貨と手芸カフェ コトリエ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「手作り雑貨と手芸カフェ コトリエ」（兵庫県宝塚市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b49177cb-20241211"
 name: "手作り雑貨と手芸カフェ コトリエ"
 genre: "cafe"

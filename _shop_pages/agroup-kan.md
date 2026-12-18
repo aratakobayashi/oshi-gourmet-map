@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "角打ち KAN（カン）"
+title: "Aぇ!groupが行った「角打ち KAN（カン）」"
 description: "Aぇ! groupの公式YouTubeの「被っちゃダメよグルメ〜おでん編」（2026年5月）で、西村拓哉と4人がおでんを選び合った虎ノ門ヒルズの居酒屋。"
 shop_id: "agroup-kan-"
 name: "角打ち KAN（カン）"

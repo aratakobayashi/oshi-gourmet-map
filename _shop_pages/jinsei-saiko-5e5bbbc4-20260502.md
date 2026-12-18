@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "sio AOYAMA"
+title: "『人生最高レストラン』に出てきた「sio AOYAMA」（港区）"
 description: "人生最高レストラン ごちそう様 岩田絵里奈さん（2026-05-02 TBS）で紹介された食事「sio AOYAMA」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-5e5bbbc4-20260502"
 name: "sio AOYAMA"

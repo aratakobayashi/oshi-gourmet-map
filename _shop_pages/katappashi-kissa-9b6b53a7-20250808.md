@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe Accordion"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe Accordion」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe Accordion」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe Accordion」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9b6b53a7-20250808"
 name: "cafe Accordion"
 genre: "cafe"

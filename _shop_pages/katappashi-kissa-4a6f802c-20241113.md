@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶 KMC ロクタニ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶 KMC ロクタニ」（大阪府大阪市西淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶 KMC ロクタニ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶 KMC ロクタニ」（大阪府大阪市西淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-4a6f802c-20241113"
 name: "喫茶 KMC ロクタニ"
 genre: "cafe"

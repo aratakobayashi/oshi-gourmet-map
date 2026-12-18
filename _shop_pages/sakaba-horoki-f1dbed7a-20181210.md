@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "富久晴"
+title: "『吉田類の酒場放浪記』に出てきた「富久晴」（豊島区）"
 description: "吉田類の酒場放浪記 #868 大塚「富久晴」（2018-12-10 BS-TBS）で紹介された居酒屋「富久晴」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-f1dbed7a-20181210"
 name: "富久晴"

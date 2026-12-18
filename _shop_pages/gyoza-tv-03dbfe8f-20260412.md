@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "中華Dining 揚子江"
-description: "gyoza_tvのYouTubeで紹介された中華「中華Dining 揚子江」（神奈川県相模原市中央区）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「中華Dining 揚子江」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介された中華「中華Dining 揚子江」（神奈川県相模原市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-03dbfe8f-20260412"
 name: "中華Dining 揚子江"
 genre: "chuka"

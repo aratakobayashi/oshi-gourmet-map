@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麻布十杯"
-description: "harapeko_twinsのYouTubeで紹介された食事「麻布十杯」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「麻布十杯」"
+description: "はらぺこツインズのYouTubeで紹介された食事「麻布十杯」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-b37164fa-20230303"
 name: "麻布十杯"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "一蘭 船橋店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「一蘭 船橋店」（千葉県船橋市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「一蘭 船橋店」"
+description: "三年食太郎のYouTubeで紹介された食事「一蘭 船橋店」（千葉県船橋市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-bd3728f4-20220513"
 name: "一蘭 船橋店"
 genre: "shokuji"

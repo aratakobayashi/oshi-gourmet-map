@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥福"
+title: "『吉田類の酒場放浪記』に出てきた「鳥福」（福生市）"
 description: "吉田類の酒場放浪記 #1065 福生「鳥福」（2022-04-11 BS-TBS）で紹介された居酒屋「鳥福」（東京都福生市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-9ddc6ae1-20220411"
 name: "鳥福"

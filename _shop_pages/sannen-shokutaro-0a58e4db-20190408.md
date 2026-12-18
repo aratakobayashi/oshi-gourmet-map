@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "火の豚 立川店"
-description: "sannen_shokutaroのYouTubeで紹介された中華「火の豚 立川店」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「火の豚 立川店」"
+description: "三年食太郎のYouTubeで紹介された中華「火の豚 立川店」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-0a58e4db-20190408"
 name: "火の豚 立川店"
 genre: "chuka"

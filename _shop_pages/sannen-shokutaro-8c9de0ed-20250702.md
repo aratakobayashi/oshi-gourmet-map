@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ひもかわ桐生 池袋店"
-description: "sannen_shokutaroのYouTubeで紹介された和食「ひもかわ桐生 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ひもかわ桐生 池袋店」"
+description: "三年食太郎のYouTubeで紹介された和食「ひもかわ桐生 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-8c9de0ed-20250702"
 name: "ひもかわ桐生 池袋店"
 genre: "washoku"

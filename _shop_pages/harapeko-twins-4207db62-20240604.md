@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "お魚いちば おとと"
-description: "harapeko_twinsのYouTubeで紹介された和食「お魚いちば おとと」（三重県尾鷲市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「お魚いちば おとと」"
+description: "はらぺこツインズのYouTubeで紹介された和食「お魚いちば おとと」（三重県尾鷲市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4207db62-20240604"
 name: "お魚いちば おとと"
 genre: "washoku"

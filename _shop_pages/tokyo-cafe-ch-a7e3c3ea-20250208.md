@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Le Pristine Café Tokyo(ル・プリスティン カフェ 東京)"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Le Pristine Café Tokyo(ル・プリスティン カフェ 東京)」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Le Pristine Café Tokyo(ル・プリスティン カフェ 東京)」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Le Pristine Café Tokyo(ル・プリスティン カフェ 東京)」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a7e3c3ea-20250208"
 name: "Le Pristine Café Tokyo(ル・プリスティン カフェ 東京)"
 genre: "cafe"

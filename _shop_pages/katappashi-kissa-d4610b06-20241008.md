@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶ANTICA"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶ANTICA」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶ANTICA」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶ANTICA」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d4610b06-20241008"
 name: "喫茶ANTICA"
 genre: "cafe"

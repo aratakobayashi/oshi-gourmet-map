@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "草々徒sousou."
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「草々徒sousou.」（大阪府枚方市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「草々徒sousou.」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「草々徒sousou.」（大阪府枚方市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-77a2ae12-20250120"
 name: "草々徒sousou."
 genre: "cafe"

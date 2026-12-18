@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "KBL THE GARAGE"
+title: "『おとな旅あるき旅』に出てきた「KBL THE GARAGE」（京都市下京区）"
 description: "おとな旅あるき旅 第823回 京都・梅小路（2026-03-14 テレビ大阪）で紹介された居酒屋「KBL THE GARAGE」（京都府京都市下京区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-de2afead-20260314"
 name: "KBL THE GARAGE"

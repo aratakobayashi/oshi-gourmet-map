@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "鶏とおさけ あてめあて"
-description: "max_suzukiのYouTubeで紹介された食事「鶏とおさけ あてめあて」（埼玉県新座市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「鶏とおさけ あてめあて」"
+description: "MAX鈴木のYouTubeで紹介された食事「鶏とおさけ あてめあて」（埼玉県新座市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-8ad6c9d2-20260513"
 name: "鶏とおさけ あてめあて"
 genre: "shokuji"

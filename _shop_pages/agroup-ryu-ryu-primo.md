@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "RYU-RYU Primo（リュリュプリモ）"
+title: "Aぇ!groupが行った「RYU-RYU Primo（リュリュプリモ）」"
 description: "『なるみ・岡村の過ぎるTV』（2024年11月18日放送）で、Aぇ! groupの佐野晶哉が西宮時代の常連店として紹介したパスタ店。好きなメニューは牛すじのカルボナーラ。"
 shop_id: "agroup-ryu_ryu_primo-"
 name: "RYU-RYU Primo（リュリュプリモ）"

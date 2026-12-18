@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "デルコス 八王子本店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「デルコス 八王子本店」（東京都八王子市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「デルコス 八王子本店」"
+description: "三年食太郎のYouTubeで紹介された食事「デルコス 八王子本店」（東京都八王子市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-02b747ce-20190125"
 name: "デルコス 八王子本店"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "百年本舗 秋葉原総本店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「百年本舗 秋葉原総本店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「百年本舗 秋葉原総本店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「百年本舗 秋葉原総本店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-00775e08-20200922"
 name: "百年本舗 秋葉原総本店"
 genre: "ramen"

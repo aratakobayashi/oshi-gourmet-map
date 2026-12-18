@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "iroHa"
-description: "harapeko_twinsのYouTubeで紹介されたスイーツ「iroHa」（滋賀県高島市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「iroHa」"
+description: "はらぺこツインズのYouTubeで紹介されたスイーツ「iroHa」（滋賀県高島市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-bf911926-20200904"
 name: "iroHa"
 genre: "sweets"

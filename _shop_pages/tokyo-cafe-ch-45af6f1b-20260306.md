@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ希香- kika -"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「カフェ希香- kika -」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「カフェ希香- kika -」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「カフェ希香- kika -」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-45af6f1b-20260306"
 name: "カフェ希香- kika -"
 genre: "cafe"

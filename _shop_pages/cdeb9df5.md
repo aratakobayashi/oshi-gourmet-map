@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大新園"
+title: "WEST.が行った「大新園」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年10月11日放送）で、小瀧望が横浜中華街に詳しい常連さんに密着した回で紹介された中華料理店。"
 shop_id: "cdeb9df5"
 name: "大新園"

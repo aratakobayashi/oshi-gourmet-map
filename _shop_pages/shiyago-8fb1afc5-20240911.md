@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "酒菜や香蔵"
-description: "shiyagoのYouTubeで紹介された居酒屋「酒菜や香蔵」（秋田県秋田市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「酒菜や香蔵」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「酒菜や香蔵」（秋田県秋田市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-8fb1afc5-20240911"
 name: "酒菜や香蔵"
 genre: "izakaya"

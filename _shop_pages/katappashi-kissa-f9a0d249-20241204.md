@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ・ベリー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ・ベリー」（大阪府八尾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ・ベリー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ・ベリー」（大阪府八尾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f9a0d249-20241204"
 name: "カフェ・ベリー"
 genre: "cafe"

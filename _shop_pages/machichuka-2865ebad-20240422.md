@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "平安"
+title: "『町中華で飲ろうぜ』に出てきた「平安」（葛飾区）"
 description: "町中華で飲ろうぜ #290 京成線SP（2024-04-22 BS-TBS）で紹介された中華「平安」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-2865ebad-20240422"
 name: "平安"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "幸来"
+title: "『町中華で飲ろうぜ』に出てきた「幸来」（台東区）"
 description: "町中華で飲ろうぜ #30 北上野編（2019-10-28 BS-TBS）で紹介された中華「幸来」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-86af7dac-20191028"
 name: "幸来"

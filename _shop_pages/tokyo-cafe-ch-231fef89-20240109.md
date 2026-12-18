@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Hana coffee"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Hana coffee」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Hana coffee」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Hana coffee」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-231fef89-20240109"
 name: "Hana coffee"
 genre: "cafe"

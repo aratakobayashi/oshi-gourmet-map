@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "季樂"
+title: "『夕焼け酒場』に出てきた「季樂」（国分寺市）"
 description: "夕焼け酒場 #124 東京・国分寺市「季樂」（2016年 BS-TBS）で紹介された居酒屋「季樂」（東京都国分寺市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-93c9c2e3-"
 name: "季樂"

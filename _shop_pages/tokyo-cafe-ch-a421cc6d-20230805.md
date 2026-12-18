@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "pain du boo"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「pain du boo」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「pain du boo」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「pain du boo」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a421cc6d-20230805"
 name: "pain du boo"
 genre: "cafe"

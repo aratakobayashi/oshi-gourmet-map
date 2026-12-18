@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "マロリーポークステーキ"
-description: "sannen_shokutaroのYouTubeで紹介された食事「マロリーポークステーキ」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「マロリーポークステーキ」"
+description: "三年食太郎のYouTubeで紹介された食事「マロリーポークステーキ」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-df9a35f0-20220422"
 name: "マロリーポークステーキ"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe HORANG-I"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe HORANG-I」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe HORANG-I」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe HORANG-I」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-014159a3-20241110"
 name: "cafe HORANG-I"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "りんごの花"
+title: "『夕焼け酒場』に出てきた「りんごの花」（新宿区）"
 description: "夕焼け酒場 #174 荒木町「りんごの花」（2018年 BS-TBS）で紹介された居酒屋「りんごの花」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-080ccf6e-"
 name: "りんごの花"

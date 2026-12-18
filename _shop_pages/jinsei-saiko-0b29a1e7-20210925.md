@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "café GIGLET"
+title: "『人生最高レストラン』に出てきた「café GIGLET」（品川区）"
 description: "人生最高レストラン #225 ごちそう様 ずん飯尾和樹さん（2021-09-25 TBS）で紹介されたカフェ「café GIGLET」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-0b29a1e7-20210925"
 name: "café GIGLET"

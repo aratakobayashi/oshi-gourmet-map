@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Cristiano’s"
+title: "『人生最高レストラン』に出てきた「Cristiano’s」（渋谷区）"
 description: "人生最高レストラン ごちそう様 東京03角田晃広さん（2023-11-04 TBS）で紹介された食事「Cristiano’s」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-6ad2201f-20231104"
 name: "Cristiano’s"

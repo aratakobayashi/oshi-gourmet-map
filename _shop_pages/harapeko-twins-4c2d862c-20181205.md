@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "野郎ラーメン 渋谷センター街総本店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「野郎ラーメン 渋谷センター街総本店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「野郎ラーメン 渋谷センター街総本店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「野郎ラーメン 渋谷センター街総本店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4c2d862c-20181205"
 name: "野郎ラーメン 渋谷センター街総本店"
 genre: "ramen"

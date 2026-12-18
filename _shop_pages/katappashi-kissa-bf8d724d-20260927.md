@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "桜さく"
-description: "katappashi_kissaのYouTubeで紹介された和食「桜さく」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「桜さく」"
+description: "片っ端から喫茶店のYouTubeで紹介された和食「桜さく」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-bf8d724d-20260927"
 name: "桜さく"
 genre: "washoku"

@@ -285954,42 +285954,11 @@
       "ゆいちゃみ"
     ],
     "groups": [
-      "naniwa"
+      "naniwa",
+      "kanjani"
     ],
     "group": "naniwa",
     "description": "なにわ男子の藤原丈一郎が『ヒルナンデス！』の「今行きたい1日乗車券の旅」（2024年9月5日放送）で訪れたカフェの店。",
-    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081jp8lwi2q9q8eyr6n.html",
-    "source_type": "tv",
-    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
-    "tmdb_id": 45931,
-    "tmdb_type": "tv",
-    "hotpepper_url": "https://www.hotpepper.jp/strJ004057001/",
-    "visit_kind": "guest_tv",
-    "program": "ヒルナンデス！",
-    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/93/71/P047079371/P047079371_238.jpg"
-  },
-  {
-    "id": "kanjani-9dadf389-20240905",
-    "name": "CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店",
-    "genre": "cafe",
-    "prefecture": "静岡県",
-    "city": "熱海市",
-    "address": "静岡県熱海市銀座町8-10",
-    "lat": 35.096863,
-    "lng": 139.073486,
-    "source_video_title": "今行きたい1日乗車券の旅（2024-09-05 日本テレビ『ヒルナンデス！』）",
-    "visited_date": "2024-09-05",
-    "members": [
-      "横山裕",
-      "藤原丈一郎",
-      "辺見えみり",
-      "ゆいちゃみ"
-    ],
-    "groups": [
-      "kanjani"
-    ],
-    "group": "kanjani",
-    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「今行きたい1日乗車券の旅」（2024年9月5日放送）で訪れたカフェの店。",
     "source_url": "https://www.ntv.co.jp/hirunan/articles/3081jp8lwi2q9q8eyr6n.html",
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
@@ -286048,41 +286017,11 @@
       "横山裕"
     ],
     "groups": [
-      "arashi"
+      "arashi",
+      "kanjani"
     ],
     "group": "arashi",
     "description": "嵐の相葉雅紀が『ヒルナンデス！』の「横山ドライブ倶楽部 この夏行きたい沖縄SP」（2024年8月15日放送）で訪れた和食の店。",
-    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081scpsdv7vhptnyuc3.html",
-    "source_type": "tv",
-    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
-    "tmdb_id": 45931,
-    "tmdb_type": "tv",
-    "hotpepper_url": "https://www.hotpepper.jp/strJ003388047/",
-    "location_unverified": true,
-    "visit_kind": "guest_tv",
-    "program": "ヒルナンデス！",
-    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/55/57/P040475557/P040475557_238.jpg"
-  },
-  {
-    "id": "kanjani-7e2ff3ef-20240815",
-    "name": "あぐー豚しゃぶしゃぶ専門店 オーシャンBoo!恩納万座店",
-    "genre": "washoku",
-    "prefecture": "沖縄県",
-    "city": "国頭郡恩納村",
-    "address": "沖縄県国頭郡恩納村恩納6497番1 K&Sビル南恩納村202",
-    "lat": 26.485386,
-    "lng": 127.858391,
-    "source_video_title": "横山ドライブ倶楽部 この夏行きたい沖縄SP（2024-08-15 日本テレビ『ヒルナンデス！』）",
-    "visited_date": "2024-08-15",
-    "members": [
-      "横山裕",
-      "相葉雅紀"
-    ],
-    "groups": [
-      "kanjani"
-    ],
-    "group": "kanjani",
-    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「横山ドライブ倶楽部 この夏行きたい沖縄SP」（2024年8月15日放送）で訪れた和食の店。",
     "source_url": "https://www.ntv.co.jp/hirunan/articles/3081scpsdv7vhptnyuc3.html",
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "海天丸 北23条店"
+title: "KEY TO LITが行った「海天丸 北23条店」"
 description: "KEY TO LITの公式YouTube（ジュニアCHANNEL）の「瑞稀大食いへの道 北海道編」（2026年1月）で、5人が訪れた札幌の回転寿司店。"
 shop_id: "keytolit-0d0fb6bd-20260111"
 name: "海天丸 北23条店"

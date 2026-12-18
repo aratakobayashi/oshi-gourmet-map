@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「うどんや藤」"
+title: "『孤独のグルメ』に出てきた「うどんや藤」（新座市）"
 description: "孤独のグルメ Season8 第4話で紹介された和食「うどんや藤」（埼玉県新座市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-f06c8c10-"
 name: "うどんや藤"

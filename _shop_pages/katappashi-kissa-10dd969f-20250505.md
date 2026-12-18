@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "雅楽茶"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「雅楽茶」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「雅楽茶」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「雅楽茶」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-10dd969f-20250505"
 name: "雅楽茶"
 genre: "cafe"

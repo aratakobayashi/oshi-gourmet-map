@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "助平屋 さぶちゃんの焼きまんじゅう"
-description: "shinokenのYouTubeで紹介された食事「助平屋 さぶちゃんの焼きまんじゅう」（群馬県前橋市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「助平屋 さぶちゃんの焼きまんじゅう」"
+description: "しのけん大食いのYouTubeで紹介された食事「助平屋 さぶちゃんの焼きまんじゅう」（群馬県前橋市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-781aadcb-20200804"
 name: "助平屋 さぶちゃんの焼きまんじゅう"
 genre: "shokuji"

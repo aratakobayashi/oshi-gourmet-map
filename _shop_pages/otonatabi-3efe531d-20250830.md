@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Shluv Kyoto"
+title: "『おとな旅あるき旅』に出てきた「Shluv Kyoto」（京都市中京区）"
 description: "おとな旅あるき旅 第797回 夏の京都 3（2025-08-30 テレビ大阪）で紹介された居酒屋「Shluv Kyoto」（京都府京都市中京区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-3efe531d-20250830"
 name: "Shluv Kyoto"

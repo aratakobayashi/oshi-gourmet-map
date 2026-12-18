@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "バーガーキング お茶の水サンクレール店"
-description: "max_suzukiのYouTubeで紹介された食事「バーガーキング お茶の水サンクレール店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「バーガーキング お茶の水サンクレール店」"
+description: "MAX鈴木のYouTubeで紹介された食事「バーガーキング お茶の水サンクレール店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-f7e01fdb-20241213"
 name: "バーガーキング お茶の水サンクレール店"
 genre: "shokuji"

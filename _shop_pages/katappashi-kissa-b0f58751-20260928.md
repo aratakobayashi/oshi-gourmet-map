@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶With"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶With」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶With」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶With」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b0f58751-20260928"
 name: "喫茶With"
 genre: "cafe"

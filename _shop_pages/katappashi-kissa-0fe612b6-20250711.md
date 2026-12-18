@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶・酒場 鼓屋"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶・酒場 鼓屋」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶・酒場 鼓屋」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶・酒場 鼓屋」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-0fe612b6-20250711"
 name: "喫茶・酒場 鼓屋"
 genre: "cafe"

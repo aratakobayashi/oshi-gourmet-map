@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "スパゲッティーのパンチョ 渋谷店"
-description: "harapeko_twinsのYouTubeで紹介された食事「スパゲッティーのパンチョ 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「スパゲッティーのパンチョ 渋谷店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「スパゲッティーのパンチョ 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-aed45b45-20180907"
 name: "スパゲッティーのパンチョ 渋谷店"
 genre: "shokuji"

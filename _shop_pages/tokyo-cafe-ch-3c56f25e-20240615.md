@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ou"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ou」（東京都杉並区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ou」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ou」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-3c56f25e-20240615"
 name: "ou"
 genre: "cafe"

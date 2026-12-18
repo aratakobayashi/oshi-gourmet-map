@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "日本珈琲焙煎研究所"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「日本珈琲焙煎研究所」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「日本珈琲焙煎研究所」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「日本珈琲焙煎研究所」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ade4a8fc-20250131"
 name: "日本珈琲焙煎研究所"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ウェルファン カフェ(Welfun Cafe)"
+title: "『人生最高レストラン』に出てきた「ウェルファン カフェ(Welfun Cafe)」（渋谷区）"
 description: "人生最高レストラン #175 ごちそう様 キムラ緑子さん（2020-09-05 TBS）で紹介されたカフェ「ウェルファン カフェ(Welfun Cafe)」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-80bfb2f1-20200905"
 name: "ウェルファン カフェ(Welfun Cafe)"

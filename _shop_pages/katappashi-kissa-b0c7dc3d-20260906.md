@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "キングオブキングス"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「キングオブキングス」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「キングオブキングス」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「キングオブキングス」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b0c7dc3d-20260906"
 name: "キングオブキングス"
 genre: "cafe"

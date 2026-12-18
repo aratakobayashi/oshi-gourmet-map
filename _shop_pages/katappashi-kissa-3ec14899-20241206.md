@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ALON ALON GARDEN"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ALON ALON GARDEN」（大阪府八尾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ALON ALON GARDEN」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ALON ALON GARDEN」（大阪府八尾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-3ec14899-20241206"
 name: "ALON ALON GARDEN"
 genre: "cafe"

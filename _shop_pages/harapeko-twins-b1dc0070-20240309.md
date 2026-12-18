@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "うどん居酒屋まさか"
-description: "harapeko_twinsのYouTubeで紹介された居酒屋「うどん居酒屋まさか」（群馬県高崎市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「うどん居酒屋まさか」"
+description: "はらぺこツインズのYouTubeで紹介された居酒屋「うどん居酒屋まさか」（群馬県高崎市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-b1dc0070-20240309"
 name: "うどん居酒屋まさか"
 genre: "izakaya"

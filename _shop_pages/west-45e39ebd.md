@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "PEGO&CO. 世田谷店"
+title: "WEST.が行った「PEGO&CO. 世田谷店」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年8月9日放送）で、小瀧望がソフトクリーム好きの常連さんに密着した回で訪れたソフトクリームとあんこの店。"
 shop_id: "west-45e39ebd"
 name: "PEGO&CO. 世田谷店"

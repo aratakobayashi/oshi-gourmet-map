@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "AIPAKU TOKYO"
+title: "『シューイチ』に出てきた「AIPAKU TOKYO」（渋谷区）"
 description: "シューイチ 【シューイチ★セブン】スクープ!いまここまできている!?ひえひえアイス特報最前線2025（2025-06-14 日本テレビ）で紹介された食事「AIPAKU TOKYO」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "shuichi-02fbec8e-20250614"
 name: "AIPAKU TOKYO"

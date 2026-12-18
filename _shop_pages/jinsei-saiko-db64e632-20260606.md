@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "yatono"
+title: "『人生最高レストラン』に出てきた「yatono」（京都市上京区）"
 description: "人生最高レストラン ごちそう様 本木雅弘さん（2026-06-06 TBS）で紹介された食事「yatono」（京都府京都市上京区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-db64e632-20260606"
 name: "yatono"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "G'day Coffee & wine"
+title: "『おとな旅あるき旅』に出てきた「G'day Coffee & wine」（大阪市住吉区）"
 description: "おとな旅あるき旅 第754回 大阪・長居（2024-10-19 テレビ大阪）で紹介された居酒屋「G'day Coffee & wine」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-bf563ee7-20241019"
 name: "G'day Coffee & wine"

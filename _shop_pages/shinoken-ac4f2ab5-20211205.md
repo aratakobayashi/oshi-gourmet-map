@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "スタンドB"
-description: "shinokenのYouTubeで紹介された食事「スタンドB」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「スタンドB」"
+description: "しのけん大食いのYouTubeで紹介された食事「スタンドB」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-ac4f2ab5-20211205"
 name: "スタンドB"
 genre: "shokuji"

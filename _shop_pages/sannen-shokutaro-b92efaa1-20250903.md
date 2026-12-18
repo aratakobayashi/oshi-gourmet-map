@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "鰻次郎 神楽坂"
-description: "sannen_shokutaroのYouTubeで紹介された和食「鰻次郎 神楽坂」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「鰻次郎 神楽坂」"
+description: "三年食太郎のYouTubeで紹介された和食「鰻次郎 神楽坂」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b92efaa1-20250903"
 name: "鰻次郎 神楽坂"
 genre: "washoku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "FRYER FLYER"
-description: "max_suzukiのYouTubeで紹介された食事「FRYER FLYER」（大阪府大阪市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「FRYER FLYER」"
+description: "MAX鈴木のYouTubeで紹介された食事「FRYER FLYER」（大阪府大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-dd7faa74-20210609"
 name: "FRYER FLYER"
 genre: "shokuji"

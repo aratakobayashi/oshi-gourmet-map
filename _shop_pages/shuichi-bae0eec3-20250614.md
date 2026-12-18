@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "FUWARI"
+title: "『シューイチ』に出てきた「FUWARI」（札幌市中央区）"
 description: "シューイチ 【シューイチ★セブン】スクープ!いまここまできている!?ひえひえアイス特報最前線2025（2025-06-14 日本テレビ）で紹介されたスイーツ「FUWARI」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "shuichi-bae0eec3-20250614"
 name: "FUWARI"

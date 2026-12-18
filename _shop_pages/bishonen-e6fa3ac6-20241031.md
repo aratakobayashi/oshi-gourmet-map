@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "negombo33"
+title: "美 少年が行った「negombo33」"
 description: "那須雄登が『ヒルナンデス！』で訪れたお店。"
 shop_id: "bishonen-e6fa3ac6-20241031"
 name: "negombo33"

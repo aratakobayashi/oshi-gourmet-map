@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "珈琲亭 ルアン"
+title: "WEST.が行った「珈琲亭 ルアン」"
 description: "WEST.の濵田崇裕が公式YouTubeの企画「喫茶と濵田。」（2024年8月）で訪れた喫茶店。"
 shop_id: "west-91ed6f5c-"
 name: "珈琲亭 ルアン"

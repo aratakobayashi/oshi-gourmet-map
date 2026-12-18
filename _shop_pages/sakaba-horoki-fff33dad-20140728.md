@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "珈琲calme（カルム）"
+title: "『吉田類の酒場放浪記』に出てきた「珈琲calme（カルム）」（足立区）"
 description: "吉田類の酒場放浪記 #613 北綾瀬「又兵衛」（2014-07-28 BS-TBS）で紹介されたカフェ「珈琲calme（カルム）」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-fff33dad-20140728"
 name: "珈琲calme（カルム）"

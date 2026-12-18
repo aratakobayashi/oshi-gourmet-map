@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「大安食堂」"
+title: "『孤独のグルメ』に出てきた「大安食堂」（下呂市）"
 description: "孤独のグルメ Season10 第6話で紹介された食事「大安食堂」（岐阜県下呂市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-547030ba-"
 name: "大安食堂"

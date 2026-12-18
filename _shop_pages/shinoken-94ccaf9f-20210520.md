@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "鉄板ベイビー 渋谷店"
-description: "shinokenのYouTubeで紹介された食事「鉄板ベイビー 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「鉄板ベイビー 渋谷店」"
+description: "しのけん大食いのYouTubeで紹介された食事「鉄板ベイビー 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-94ccaf9f-20210520"
 name: "鉄板ベイビー 渋谷店"
 genre: "shokuji"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "殿"
+title: "『夕焼け酒場』に出てきた「殿」（千代田区）"
 description: "夕焼け酒場 #362 千代田区秋葉原「殿」（2022年 BS-TBS）で紹介された居酒屋「殿」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ac8462b8-"
 name: "殿"

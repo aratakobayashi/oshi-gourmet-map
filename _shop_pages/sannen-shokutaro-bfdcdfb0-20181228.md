@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "リバーサイド"
-description: "sannen_shokutaroのYouTubeで紹介された食事「リバーサイド」（千葉県我孫子市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「リバーサイド」"
+description: "三年食太郎のYouTubeで紹介された食事「リバーサイド」（千葉県我孫子市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-bfdcdfb0-20181228"
 name: "リバーサイド"
 genre: "shokuji"

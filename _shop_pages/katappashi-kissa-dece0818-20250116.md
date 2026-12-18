@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶モンブラン"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶モンブラン」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶モンブラン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶モンブラン」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-dece0818-20250116"
 name: "喫茶モンブラン"
 genre: "cafe"

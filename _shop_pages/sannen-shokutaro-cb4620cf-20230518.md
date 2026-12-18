@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン 富士丸 西早稲田店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメン 富士丸 西早稲田店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメン 富士丸 西早稲田店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメン 富士丸 西早稲田店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cb4620cf-20230518"
 name: "ラーメン 富士丸 西早稲田店"
 genre: "ramen"

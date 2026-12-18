@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "丸福"
+title: "『吉田類の酒場放浪記』に出てきた「丸福」（足立区）"
 description: "吉田類の酒場放浪記 #346 北綾瀬「丸福」（2010-02-15 BS-TBS）で紹介された居酒屋「丸福」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-6fcf9f5c-20100215"
 name: "丸福"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "盛岡居酒屋 遊食屋 FUJI"
-description: "harapeko_twinsのYouTubeで紹介された居酒屋「盛岡居酒屋 遊食屋 FUJI」（岩手県盛岡市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「盛岡居酒屋 遊食屋 FUJI」"
+description: "はらぺこツインズのYouTubeで紹介された居酒屋「盛岡居酒屋 遊食屋 FUJI」（岩手県盛岡市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-3c4545ea-20190315"
 name: "盛岡居酒屋 遊食屋 FUJI"
 genre: "izakaya"

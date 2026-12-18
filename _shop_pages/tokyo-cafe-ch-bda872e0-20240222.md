@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Crepes NoKa'Oi"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Crepes NoKa'Oi」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Crepes NoKa'Oi」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Crepes NoKa'Oi」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-bda872e0-20240222"
 name: "Crepes NoKa'Oi"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "pelican coffee"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「pelican coffee」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「pelican coffee」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「pelican coffee」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-fc03f621-20240615"
 name: "pelican coffee"
 genre: "cafe"

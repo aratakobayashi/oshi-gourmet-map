@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "築地 魚政 Tsukiji Fish Burger MASA"
+title: "KinKi Kidsが行った「築地 魚政 Tsukiji Fish Burger MASA」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年12月9日放送）の築地グルメ企画で、ももいろクローバーZと訪れた築地場外のフィッシュバーガーの店。"
 shop_id: "kinkikids-tsukiji_fish_burger-"
 name: "築地 魚政 Tsukiji Fish Burger MASA"

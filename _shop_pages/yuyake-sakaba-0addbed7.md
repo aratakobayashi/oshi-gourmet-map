@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "味の店 きよの"
+title: "『夕焼け酒場』に出てきた「味の店 きよの」（千代田区）"
 description: "夕焼け酒場 #70 千代田区「味の店 きよの」（2015年 BS-TBS）で紹介された居酒屋「味の店 きよの」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-0addbed7-"
 name: "味の店 きよの"

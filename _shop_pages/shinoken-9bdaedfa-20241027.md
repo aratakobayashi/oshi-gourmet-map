@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ASOVIVA"
-description: "shinokenのYouTubeで紹介された食事「ASOVIVA」（茨城県古河市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「ASOVIVA」"
+description: "しのけん大食いのYouTubeで紹介された食事「ASOVIVA」（茨城県古河市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-9bdaedfa-20241027"
 name: "ASOVIVA"
 genre: "shokuji"

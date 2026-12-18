@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "一番軒"
+title: "『町中華で飲ろうぜ』に出てきた「一番軒」（熱海市）"
 description: "町中華で飲ろうぜ #254 熱海SP（2023-08-14 BS-TBS）で紹介された中華「一番軒」（静岡県熱海市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e7055dcd-20230814"
 name: "一番軒"

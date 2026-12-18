@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "café & books bibliotheque ルミネ有楽町店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「café & books bibliotheque ルミネ有楽町店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「café & books bibliotheque ルミネ有楽町店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「café & books bibliotheque ルミネ有楽町店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-cd637f50-20251213"
 name: "café & books bibliotheque ルミネ有楽町店"
 genre: "cafe"

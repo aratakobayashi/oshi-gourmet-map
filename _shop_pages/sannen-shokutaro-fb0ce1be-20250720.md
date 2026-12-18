@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麵屋 アニキ 高田馬場"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「麵屋 アニキ 高田馬場」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「麵屋 アニキ 高田馬場」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「麵屋 アニキ 高田馬場」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-fb0ce1be-20250720"
 name: "麵屋 アニキ 高田馬場"
 genre: "ramen"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "MAHOROBA"
+title: "『ぶらり途中下車の旅』に出てきた「MAHOROBA」（杉並区）"
 description: "ぶらり途中下車の旅 五日市線・青梅線・中央線の旅 旅人：田山涼成（2020-06-20 日本テレビ）で紹介された和食「MAHOROBA」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-55beafbb-20200620"
 name: "MAHOROBA"

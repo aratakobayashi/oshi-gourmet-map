@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "東印度カレー商会 築地場外店"
+title: "KinKi Kidsが行った「東印度カレー商会 築地場外店」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年12月9日放送）の築地グルメ企画で、ももいろクローバーZと訪れたカレー店。2人は上上豚カレーを食べた。"
 shop_id: "kinkikids-33db77e2-"
 name: "東印度カレー商会 築地場外店"

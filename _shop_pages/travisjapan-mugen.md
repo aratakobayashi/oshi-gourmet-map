@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼肉MUGEN 赤坂見附店"
+title: "Travis Japanが行った「焼肉MUGEN 赤坂見附店」"
 description: "カンテレ・フジテレビ系『グータンヌーボ2』（2024年7月1日放送）で、松田元太がウエンツ瑛士・満島真之介と焼肉を食べた赤坂の焼肉店。"
 shop_id: "travisjapan-mugen-"
 name: "焼肉MUGEN 赤坂見附店"

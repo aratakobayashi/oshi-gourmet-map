@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶ルビー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶ルビー」（大阪府大阪市大正区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶ルビー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶ルビー」（大阪府大阪市大正区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-957ad19b-20250311"
 name: "喫茶ルビー"
 genre: "cafe"

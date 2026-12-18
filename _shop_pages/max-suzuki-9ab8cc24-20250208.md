@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "煮込みや 左斜め上24°"
-description: "max_suzukiのYouTubeで紹介されたラーメン「煮込みや 左斜め上24°」（神奈川県横浜市青葉区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「煮込みや 左斜め上24°」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「煮込みや 左斜め上24°」（神奈川県横浜市青葉区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-9ab8cc24-20250208"
 name: "煮込みや 左斜め上24°"
 genre: "ramen"

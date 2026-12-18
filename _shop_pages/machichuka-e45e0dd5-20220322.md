@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大将"
+title: "『町中華で飲ろうぜ』に出てきた「大将」（北区）"
 description: "町中華で飲ろうぜ #182 リクエストSP（2022-03-22 BS-TBS）で紹介された中華「大将」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e45e0dd5-20220322"
 name: "大将"

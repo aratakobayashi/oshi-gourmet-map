@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "柏 濃麺や 39名"
-description: "harapeko_twinsのYouTubeで紹介された食事「柏 濃麺や 39名」（千葉県柏市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「柏 濃麺や 39名」"
+description: "はらぺこツインズのYouTubeで紹介された食事「柏 濃麺や 39名」（千葉県柏市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-1a0560e0-20231115"
 name: "柏 濃麺や 39名"
 genre: "shokuji"

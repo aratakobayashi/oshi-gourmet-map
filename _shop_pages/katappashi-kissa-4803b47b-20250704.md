@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒー焙煎所 ZERO"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒー焙煎所 ZERO」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒー焙煎所 ZERO」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒー焙煎所 ZERO」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-4803b47b-20250704"
 name: "コーヒー焙煎所 ZERO"
 genre: "cafe"

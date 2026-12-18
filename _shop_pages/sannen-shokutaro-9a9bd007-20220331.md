@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "焼肉男マンモス"
-description: "sannen_shokutaroのYouTubeで紹介された焼肉「焼肉男マンモス」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「焼肉男マンモス」"
+description: "三年食太郎のYouTubeで紹介された焼肉「焼肉男マンモス」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-9a9bd007-20220331"
 name: "焼肉男マンモス"
 genre: "yakiniku"

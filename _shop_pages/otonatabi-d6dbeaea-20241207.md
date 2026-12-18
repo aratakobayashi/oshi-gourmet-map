@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ISLAND BREWERY"
+title: "『おとな旅あるき旅』に出てきた「ISLAND BREWERY」（壱岐市）"
 description: "おとな旅あるき旅 第761回 長崎・壱岐（2024-12-07 テレビ大阪）で紹介された居酒屋「ISLAND BREWERY」（長崎県壱岐市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-d6dbeaea-20241207"
 name: "ISLAND BREWERY"

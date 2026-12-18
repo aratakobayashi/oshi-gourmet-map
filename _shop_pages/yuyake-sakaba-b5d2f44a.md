@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "割烹 ちよだ"
+title: "『夕焼け酒場』に出てきた「割烹 ちよだ」（調布市）"
 description: "夕焼け酒場 #454 調布市「割烹ちよだ」（2023年 BS-TBS）で紹介された和食「割烹 ちよだ」（東京都調布市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-b5d2f44a-"
 name: "割烹 ちよだ"

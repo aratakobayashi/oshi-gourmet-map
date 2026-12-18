@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "火の豚 南越谷駅前店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「火の豚 南越谷駅前店」（埼玉県越谷市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「火の豚 南越谷駅前店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「火の豚 南越谷駅前店」（埼玉県越谷市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ab1b6042-20190302"
 name: "火の豚 南越谷駅前店"
 genre: "ramen"

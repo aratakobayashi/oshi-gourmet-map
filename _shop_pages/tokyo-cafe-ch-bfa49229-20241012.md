@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "林檎と紅茶"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「林檎と紅茶」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「林檎と紅茶」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「林檎と紅茶」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-bfa49229-20241012"
 name: "林檎と紅茶"
 genre: "cafe"

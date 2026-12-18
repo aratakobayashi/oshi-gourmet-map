@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "COFFEE SHOPきき"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「COFFEE SHOPきき」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「COFFEE SHOPきき」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「COFFEE SHOPきき」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e5bc8e0a-20250722"
 name: "COFFEE SHOPきき"
 genre: "cafe"

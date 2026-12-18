@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "タイフードレストランRUFUS大宮東口店"
-description: "harapeko_twinsのYouTubeで紹介された食事「タイフードレストランRUFUS大宮東口店」（埼玉県さいたま市大宮区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「タイフードレストランRUFUS大宮東口店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「タイフードレストランRUFUS大宮東口店」（埼玉県さいたま市大宮区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-fe7e685f-20230728"
 name: "タイフードレストランRUFUS大宮東口店"
 genre: "shokuji"

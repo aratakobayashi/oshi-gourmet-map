@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "庄屋"
+title: "『町中華で飲ろうぜ』に出てきた「庄屋」（三鷹市）"
 description: "町中華で飲ろうぜ #91 三鷹編（2020-08-31 BS-TBS）で紹介された中華「庄屋」（東京都三鷹市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-b9608efe-20200831"
 name: "庄屋"

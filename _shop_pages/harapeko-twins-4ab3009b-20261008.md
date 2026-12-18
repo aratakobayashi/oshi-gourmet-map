@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "慈恩寺テラス"
-description: "harapeko_twinsのYouTubeで紹介された食事「慈恩寺テラス」（山形県寒河江市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「慈恩寺テラス」"
+description: "はらぺこツインズのYouTubeで紹介された食事「慈恩寺テラス」（山形県寒河江市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4ab3009b-20261008"
 name: "慈恩寺テラス"
 genre: "shokuji"

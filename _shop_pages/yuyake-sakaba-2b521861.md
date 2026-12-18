@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "青森Souls"
+title: "『夕焼け酒場』に出てきた「青森Souls」（江東区）"
 description: "夕焼け酒場 #448 江東区亀戸「青森Souls」（2023年 BS-TBS）で紹介された居酒屋「青森Souls」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-2b521861-"
 name: "青森Souls"

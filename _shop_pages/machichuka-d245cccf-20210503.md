@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "高龍軒"
+title: "『町中華で飲ろうぜ』に出てきた「高龍軒」（江東区）"
 description: "町中華で飲ろうぜ #131 砂町編（2021-05-03 BS-TBS）で紹介された中華「高龍軒」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-d245cccf-20210503"
 name: "高龍軒"

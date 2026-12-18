@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "松太郎 新宿小滝橋通り店"
-description: "haijiのYouTubeで紹介されたラーメン「松太郎 新宿小滝橋通り店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「松太郎 新宿小滝橋通り店」"
+description: "はいじぃ迷作劇場のYouTubeで紹介されたラーメン「松太郎 新宿小滝橋通り店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-cacd9aaa-20250730"
 name: "松太郎 新宿小滝橋通り店"
 genre: "ramen"

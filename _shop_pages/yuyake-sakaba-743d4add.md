@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "一心"
+title: "『夕焼け酒場』に出てきた「一心」（台東区）"
 description: "夕焼け酒場 #530 台東区上野「一心」（2025年 BS-TBS）で紹介された居酒屋「一心」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-743d4add-"
 name: "一心"

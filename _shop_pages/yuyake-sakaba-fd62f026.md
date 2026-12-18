@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "なおじん"
+title: "『夕焼け酒場』に出てきた「なおじん」（千代田区）"
 description: "夕焼け酒場 #271 千代田区「なおじん」（2020年 BS-TBS）で紹介された居酒屋「なおじん」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-fd62f026-"
 name: "なおじん"

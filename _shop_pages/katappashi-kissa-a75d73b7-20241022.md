@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶 ノスタルジア"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶 ノスタルジア」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶 ノスタルジア」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶 ノスタルジア」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a75d73b7-20241022"
 name: "喫茶 ノスタルジア"
 genre: "cafe"

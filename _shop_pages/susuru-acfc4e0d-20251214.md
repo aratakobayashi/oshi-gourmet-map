@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "厳選煮干しらーめん 初代 にぼ助"
-description: "susuruのYouTubeで紹介されたラーメン「厳選煮干しらーめん 初代 にぼ助」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「厳選煮干しらーめん 初代 にぼ助」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「厳選煮干しらーめん 初代 にぼ助」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-acfc4e0d-20251214"
 name: "厳選煮干しらーめん 初代 にぼ助"
 genre: "ramen"

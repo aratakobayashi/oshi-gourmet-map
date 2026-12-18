@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SHARES(シェアーズ)"
-description: "max_suzukiのYouTubeで紹介された和食「SHARES(シェアーズ)」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「SHARES(シェアーズ)」"
+description: "MAX鈴木のYouTubeで紹介された和食「SHARES(シェアーズ)」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-af18a4b3-20170726"
 name: "SHARES(シェアーズ)"
 genre: "washoku"

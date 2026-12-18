@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "御曹司 きよやす庵"
+title: "&TEAMが行った「御曹司 きよやす庵」"
 description: "NICHOLAS・HARUAがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-e95ce190-20250210"
 name: "御曹司 きよやす庵"

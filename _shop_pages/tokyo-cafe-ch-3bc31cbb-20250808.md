@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "BUCYO COFFEE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「BUCYO COFFEE」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「BUCYO COFFEE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「BUCYO COFFEE」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-3bc31cbb-20250808"
 name: "BUCYO COFFEE"
 genre: "cafe"

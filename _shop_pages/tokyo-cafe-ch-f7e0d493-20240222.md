@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "うんてん洋菓子店 四ツ谷店"
-description: "tokyo_cafe_chのYouTubeで紹介されたスイーツ「うんてん洋菓子店 四ツ谷店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「うんてん洋菓子店 四ツ谷店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたスイーツ「うんてん洋菓子店 四ツ谷店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f7e0d493-20240222"
 name: "うんてん洋菓子店 四ツ谷店"
 genre: "sweets"

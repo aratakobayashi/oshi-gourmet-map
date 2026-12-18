@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "一亀"
+title: "『夕焼け酒場』に出てきた「一亀」（千代田区）"
 description: "夕焼け酒場 #574 千代田区岩本町「一亀」（2026年 BS-TBS）で紹介された居酒屋「一亀」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-d7efd4d5-"
 name: "一亀"

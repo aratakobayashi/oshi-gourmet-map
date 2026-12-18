@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "太平楽"
+title: "『町中華で飲ろうぜ』に出てきた「太平楽」（下関市）"
 description: "町中華で飲ろうぜ #403 お礼参りSP 山口（2026-06-22 BS-TBS）で紹介された中華「太平楽」（山口県下関市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-b7a9cfa9-20260622"
 name: "太平楽"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "芝その更科"
+title: "WEST.が行った「芝その更科」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年10月17日放送）で、企画「中間淳太の激辛、どう？」Part3で中間淳太が激辛の煮込みうどんに挑んだそば店。"
 shop_id: "west-dc46cf51-"
 name: "芝その更科"

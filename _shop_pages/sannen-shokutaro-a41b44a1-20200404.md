@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "50えん焼とりきんちゃん家 津田沼本店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「50えん焼とりきんちゃん家 津田沼本店」（千葉県船橋市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「50えん焼とりきんちゃん家 津田沼本店」"
+description: "三年食太郎のYouTubeで紹介された食事「50えん焼とりきんちゃん家 津田沼本店」（千葉県船橋市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a41b44a1-20200404"
 name: "50えん焼とりきんちゃん家 津田沼本店"
 genre: "shokuji"

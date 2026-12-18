@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "食菜独歩 OHWADA"
+title: "『吉田類の酒場放浪記』に出てきた「食菜独歩 OHWADA」（杉並区）"
 description: "吉田類の酒場放浪記 #199 西荻窪「食菜独歩 OHWADA」（2007-06-07 BS-TBS）で紹介された居酒屋「食菜独歩 OHWADA」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-f5aee5df-20070607"
 name: "食菜独歩 OHWADA"

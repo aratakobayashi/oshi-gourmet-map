@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "花藤食堂"
-description: "shinokenのYouTubeで紹介された食事「花藤食堂」（山梨県甲州市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「花藤食堂」"
+description: "しのけん大食いのYouTubeで紹介された食事「花藤食堂」（山梨県甲州市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-0cfb74ec-20240919"
 name: "花藤食堂"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "トンマッコル"
-description: "sannen_shokutaroのYouTubeで紹介された食事「トンマッコル」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「トンマッコル」"
+description: "三年食太郎のYouTubeで紹介された食事「トンマッコル」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-8a5dcb20-20210615"
 name: "トンマッコル"
 genre: "shokuji"

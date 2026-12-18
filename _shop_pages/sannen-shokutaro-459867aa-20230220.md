@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン 鷹の目 蒲田店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメン 鷹の目 蒲田店」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメン 鷹の目 蒲田店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメン 鷹の目 蒲田店」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-459867aa-20230220"
 name: "ラーメン 鷹の目 蒲田店"
 genre: "ramen"

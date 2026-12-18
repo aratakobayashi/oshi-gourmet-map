@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ピエール・エルメ・パリ 丸の内"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ピエール・エルメ・パリ 丸の内」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ピエール・エルメ・パリ 丸の内」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ピエール・エルメ・パリ 丸の内」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-83be7a73-20260918"
 name: "ピエール・エルメ・パリ 丸の内"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "スイート・レディ・ジェーン（SWEET LADY JANE）"
+title: "Aぇ!groupが行った「スイート・レディ・ジェーン（SWEET LADY JANE）」"
 description: "Aぇ! groupの公式YouTubeの「絵文字だけで出会えるかin札幌」（2024年9月）で、佐野晶哉が味噌チーズタルトを食べ、メンバーへのお土産にクッキーを買った洋菓子店。"
 shop_id: "agroup-sweet_lady_jane-"
 name: "スイート・レディ・ジェーン（SWEET LADY JANE）"

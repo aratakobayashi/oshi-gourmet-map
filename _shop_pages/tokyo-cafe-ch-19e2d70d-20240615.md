@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "crisscross"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「crisscross」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「crisscross」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「crisscross」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-19e2d70d-20240615"
 name: "crisscross"
 genre: "cafe"

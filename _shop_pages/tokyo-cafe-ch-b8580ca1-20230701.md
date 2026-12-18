@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Spicier"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Spicier」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Spicier」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Spicier」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-b8580ca1-20230701"
 name: "Spicier"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Pom cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Pom cafe」（大阪府八尾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Pom cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Pom cafe」（大阪府八尾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ba5b8034-20241209"
 name: "Pom cafe"
 genre: "cafe"

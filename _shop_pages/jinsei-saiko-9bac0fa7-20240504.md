@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "菜館Wong"
+title: "『人生最高レストラン』に出てきた「菜館Wong」（京都市右京区）"
 description: "人生最高レストラン ごちそう様 加藤清史郎さん（2024-05-04 TBS）で紹介された中華「菜館Wong」（京都府京都市右京区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-9bac0fa7-20240504"
 name: "菜館Wong"

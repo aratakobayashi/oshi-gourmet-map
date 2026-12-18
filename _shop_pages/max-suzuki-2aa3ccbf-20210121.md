@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ひとり焼肉美そ乃"
-description: "max_suzukiのYouTubeで紹介された焼肉「ひとり焼肉美そ乃」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「ひとり焼肉美そ乃」"
+description: "MAX鈴木のYouTubeで紹介された焼肉「ひとり焼肉美そ乃」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-2aa3ccbf-20210121"
 name: "ひとり焼肉美そ乃"
 genre: "yakiniku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "COFFEE HOUSE if"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「COFFEE HOUSE if」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「COFFEE HOUSE if」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「COFFEE HOUSE if」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9e1001a2-20250613"
 name: "COFFEE HOUSE if"
 genre: "cafe"

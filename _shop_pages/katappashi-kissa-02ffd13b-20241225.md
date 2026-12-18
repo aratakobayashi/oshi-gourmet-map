@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶BAR 分福茶釜"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶BAR 分福茶釜」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶BAR 分福茶釜」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶BAR 分福茶釜」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-02ffd13b-20241225"
 name: "喫茶BAR 分福茶釜"
 genre: "cafe"

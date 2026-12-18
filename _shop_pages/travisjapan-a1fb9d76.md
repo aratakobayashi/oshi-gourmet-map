@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "中西食堂"
+title: "Travis Japanが行った「中西食堂」"
 description: "Travis JapanのジュニアCHANNELの福岡ロケ（2019年）で登場した志賀島のさざえ丼の食堂。"
 shop_id: "travisjapan-a1fb9d76-"
 name: "中西食堂"

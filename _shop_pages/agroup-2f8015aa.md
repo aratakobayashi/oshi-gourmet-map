@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "肉のサトー"
+title: "Aぇ!groupが行った「肉のサトー」"
 description: "『所さんお届けモノです！』（2025年6月21日放送）の谷中ロケで、Aぇ! groupの末澤誠也と小島健が谷中メンチを食べた精肉店。"
 shop_id: "agroup-2f8015aa-"
 name: "肉のサトー"

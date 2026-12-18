@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "かづ"
-description: "susuruのYouTubeで紹介されたラーメン「かづ」（東京都江戸川区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「かづ」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「かづ」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-caeeaece-20260311"
 name: "かづ"
 genre: "ramen"

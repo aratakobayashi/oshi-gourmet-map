@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "まるひろ食堂"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「まるひろ食堂」（山形県南陽市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「まるひろ食堂」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「まるひろ食堂」（山形県南陽市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-923af012-20261002"
 name: "まるひろ食堂"
 genre: "ramen"

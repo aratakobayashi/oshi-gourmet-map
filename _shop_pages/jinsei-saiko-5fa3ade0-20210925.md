@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Amalfi DELLA SERA"
+title: "『人生最高レストラン』に出てきた「Amalfi DELLA SERA」（鎌倉市）"
 description: "人生最高レストラン #225 ごちそう様 ずん飯尾和樹さん（2021-09-25 TBS）で紹介された食事「Amalfi DELLA SERA」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-5fa3ade0-20210925"
 name: "Amalfi DELLA SERA"

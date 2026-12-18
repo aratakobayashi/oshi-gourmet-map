@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ペドラブランカ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ペドラブランカ」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ペドラブランカ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ペドラブランカ」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-8b8d26bc-20230125"
 name: "ペドラブランカ"
 genre: "cafe"

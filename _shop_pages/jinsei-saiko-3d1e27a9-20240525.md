@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "LOTUS(ロータス)"
+title: "『人生最高レストラン』に出てきた「LOTUS(ロータス)」（渋谷区）"
 description: "人生最高レストラン ごちそう様 永野芽郁さん（2024-05-25 TBS）で紹介された食事「LOTUS(ロータス)」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-3d1e27a9-20240525"
 name: "LOTUS(ロータス)"

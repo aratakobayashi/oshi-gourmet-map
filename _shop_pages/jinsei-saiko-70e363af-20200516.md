@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "SILIN火龍園"
+title: "『人生最高レストラン』に出てきた「SILIN火龍園」（港区）"
 description: "人生最高レストラン #159 ごちそう様 井川遥さん（2020-05-16 TBS）で紹介された食事「SILIN火龍園」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-70e363af-20200516"
 name: "SILIN火龍園"

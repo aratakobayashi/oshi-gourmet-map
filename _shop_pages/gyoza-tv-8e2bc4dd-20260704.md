@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "チャーハン専門店 金龍 一宮森本本店"
-description: "gyoza_tvのYouTubeで紹介された中華「チャーハン専門店 金龍 一宮森本本店」（愛知県一宮市）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「チャーハン専門店 金龍 一宮森本本店」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介された中華「チャーハン専門店 金龍 一宮森本本店」（愛知県一宮市）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-8e2bc4dd-20260704"
 name: "チャーハン専門店 金龍 一宮森本本店"
 genre: "chuka"

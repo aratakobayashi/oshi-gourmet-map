@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "和蘭豆"
-description: "katappashi_kissaのYouTubeで紹介された食事「和蘭豆」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「和蘭豆」"
+description: "片っ端から喫茶店のYouTubeで紹介された食事「和蘭豆」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-22e8c065-20241107"
 name: "和蘭豆"
 genre: "shokuji"

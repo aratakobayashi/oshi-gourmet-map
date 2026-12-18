@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "HOOO CAFE"
+title: "『人生最高レストラン』に出てきた「HOOO CAFE」（豊島区）"
 description: "人生最高レストラン #240 ごちそう様 ディーン・フジオカさん（2022-01-22 TBS）で紹介されたカフェ「HOOO CAFE」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-7c5f2efb-20220122"
 name: "HOOO CAFE"

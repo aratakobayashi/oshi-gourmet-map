@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe neve"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe neve」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe neve」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe neve」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a99b1eff-20250325"
 name: "cafe neve"
 genre: "cafe"

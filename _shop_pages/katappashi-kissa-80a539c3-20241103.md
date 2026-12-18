@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "みみみ✫CAFE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「みみみ✫CAFE」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「みみみ✫CAFE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「みみみ✫CAFE」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-80a539c3-20241103"
 name: "みみみ✫CAFE"
 genre: "cafe"

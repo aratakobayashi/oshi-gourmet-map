@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Handmade cafe rara.y"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Handmade cafe rara.y」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Handmade cafe rara.y」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Handmade cafe rara.y」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-2b935315-20241210"
 name: "Handmade cafe rara.y"
 genre: "cafe"

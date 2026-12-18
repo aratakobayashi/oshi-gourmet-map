@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大天"
+title: "『吉田類の酒場放浪記』に出てきた「大天」（練馬区）"
 description: "吉田類の酒場放浪記 #474 中村橋「大天」（2012-03-19 BS-TBS）で紹介された居酒屋「大天」（東京都練馬区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-cdba6a68-20120319"
 name: "大天"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "AGATHA(アガサ)"
+title: "『人生最高レストラン』に出てきた「AGATHA(アガサ)」（港区）"
 description: "人生最高レストラン ごちそう様 北村有起哉さん（2022-12-17 TBS）で紹介された居酒屋「AGATHA(アガサ)」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-bb9d9032-20221217"
 name: "AGATHA(アガサ)"

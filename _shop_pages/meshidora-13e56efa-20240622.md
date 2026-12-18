@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Cafe Matilda カフェ マチルダ"
+title: "『メシドラ』に出てきた「Cafe Matilda カフェ マチルダ」（川越市）"
 description: "『メシドラ』の川越市の回（2024年6月22日放送）で、兼近大樹・満島真之介・増田貴久・片桐仁が訪れた居酒屋の店。"
 shop_id: "meshidora-13e56efa-20240622"
 name: "Cafe Matilda カフェ マチルダ"

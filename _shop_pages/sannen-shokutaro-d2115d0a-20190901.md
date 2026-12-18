@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "手打うどん庄司"
-description: "sannen_shokutaroのYouTubeで紹介された和食「手打うどん庄司」（埼玉県比企郡川島町）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「手打うどん庄司」"
+description: "三年食太郎のYouTubeで紹介された和食「手打うどん庄司」（埼玉県比企郡川島町）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-d2115d0a-20190901"
 name: "手打うどん庄司"
 genre: "washoku"

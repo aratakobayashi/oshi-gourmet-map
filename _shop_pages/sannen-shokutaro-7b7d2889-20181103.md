@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ピアピア 2号店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ピアピア 2号店」（東京都八王子市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ピアピア 2号店」"
+description: "三年食太郎のYouTubeで紹介された食事「ピアピア 2号店」（東京都八王子市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-7b7d2889-20181103"
 name: "ピアピア 2号店"
 genre: "shokuji"

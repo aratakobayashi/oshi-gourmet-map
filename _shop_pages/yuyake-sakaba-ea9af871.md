@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "和食 斉とう"
+title: "『夕焼け酒場』に出てきた「和食 斉とう」（文京区）"
 description: "夕焼け酒場 #354 文京区湯島「和食 斉とう」（2021年 BS-TBS）で紹介された和食「和食 斉とう」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ea9af871-"
 name: "和食 斉とう"

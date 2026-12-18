@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶パッション"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶パッション」（大阪府泉南市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶パッション」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶パッション」（大阪府泉南市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f59f3313-20250228"
 name: "喫茶パッション"
 genre: "cafe"

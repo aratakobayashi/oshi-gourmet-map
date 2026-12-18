@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "浅草橋 酒肴 肉寿司"
-description: "max_suzukiのYouTubeで紹介された和食「浅草橋 酒肴 肉寿司」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「浅草橋 酒肴 肉寿司」"
+description: "MAX鈴木のYouTubeで紹介された和食「浅草橋 酒肴 肉寿司」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-1bb685cf-20191209"
 name: "浅草橋 酒肴 肉寿司"
 genre: "washoku"

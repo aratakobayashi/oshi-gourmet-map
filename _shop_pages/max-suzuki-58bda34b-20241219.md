@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺屋 小金"
-description: "max_suzukiのYouTubeで紹介されたラーメン「麺屋 小金」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「麺屋 小金」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「麺屋 小金」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-58bda34b-20241219"
 name: "麺屋 小金"
 genre: "ramen"

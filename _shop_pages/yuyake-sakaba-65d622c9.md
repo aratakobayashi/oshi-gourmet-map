@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "一徳"
+title: "『夕焼け酒場』に出てきた「一徳」（杉並区）"
 description: "夕焼け酒場 #212 杉並区高円寺「一徳」（2018年 BS-TBS）で紹介された居酒屋「一徳」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-65d622c9-"
 name: "一徳"

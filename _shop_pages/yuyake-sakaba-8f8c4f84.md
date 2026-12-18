@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "おさけと小料理non"
+title: "『夕焼け酒場』に出てきた「おさけと小料理non」（杉並区）"
 description: "夕焼け酒場 #428 杉並区高円寺「おさけと小料理non」（2023年 BS-TBS）で紹介された居酒屋「おさけと小料理non」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-8f8c4f84-"
 name: "おさけと小料理non"

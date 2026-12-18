@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "古虎厨房"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「古虎厨房」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「古虎厨房」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「古虎厨房」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-fbf83ec9-20250304"
 name: "古虎厨房"
 genre: "cafe"

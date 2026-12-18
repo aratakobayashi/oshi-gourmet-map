@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "佐渡島へ渡れ 上野店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「佐渡島へ渡れ 上野店」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「佐渡島へ渡れ 上野店」"
+description: "三年食太郎のYouTubeで紹介された食事「佐渡島へ渡れ 上野店」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ad98039b-20190216"
 name: "佐渡島へ渡れ 上野店"
 genre: "shokuji"

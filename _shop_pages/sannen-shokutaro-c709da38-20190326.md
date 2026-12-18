@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "えぐぅ~カフェ"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「えぐぅ~カフェ」（東京都小平市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「えぐぅ~カフェ」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「えぐぅ~カフェ」（東京都小平市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-c709da38-20190326"
 name: "えぐぅ~カフェ"
 genre: "cafe"

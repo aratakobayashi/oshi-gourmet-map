@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "恵比寿 米ル"
+title: "WEST.が行った「恵比寿 米ル」"
 description: "WEST.の冠番組『リア突WEST』（2022年7月10日放送）で、重岡大毅が渋谷周辺の隠れ家レストランを探した回で登場した店。"
 shop_id: "west-f3a263f7-"
 name: "恵比寿 米ル"

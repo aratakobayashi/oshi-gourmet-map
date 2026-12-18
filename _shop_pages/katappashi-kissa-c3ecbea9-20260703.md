@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "プランタン珈琲商会"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「プランタン珈琲商会」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「プランタン珈琲商会」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「プランタン珈琲商会」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-c3ecbea9-20260703"
 name: "プランタン珈琲商会"
 genre: "cafe"

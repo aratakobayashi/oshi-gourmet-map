@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚力 奥渋谷店"
+title: "KinKi Kidsが行った「魚力 奥渋谷店」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2024年1月6日放送）の奥渋谷ロケで、柳沢慎吾と訪れた魚屋の定食店。さば味噌煮を食べた。"
 shop_id: "kinkikids-741826ef-"
 name: "魚力 奥渋谷店"

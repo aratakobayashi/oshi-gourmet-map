@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "東北酒場 赤べこ"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「東北酒場 赤べこ」（東京都練馬区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「東北酒場 赤べこ」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「東北酒場 赤べこ」（東京都練馬区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-84c29b91-20230806"
 name: "東北酒場 赤べこ"
 genre: "izakaya"

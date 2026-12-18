@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲専門店コッペル"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲専門店コッペル」（大阪府吹田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲専門店コッペル」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲専門店コッペル」（大阪府吹田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-4cc3d8cb-20260626"
 name: "珈琲専門店コッペル"
 genre: "cafe"

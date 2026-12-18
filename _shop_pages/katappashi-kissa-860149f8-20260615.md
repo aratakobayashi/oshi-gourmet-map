@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ウインドベル"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ウインドベル」（大阪府吹田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ウインドベル」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ウインドベル」（大阪府吹田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-860149f8-20260615"
 name: "ウインドベル"
 genre: "cafe"

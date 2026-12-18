@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "nicco"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「nicco」（宇和島市）"
 description: "バナナマンのせっかくグルメ!! 愛媛県宇和島市で絶品グルメ探し!（2026年6月21日 TBS）で紹介された食事「nicco」（愛媛県宇和島市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-ac504239-20260621"
 name: "nicco"

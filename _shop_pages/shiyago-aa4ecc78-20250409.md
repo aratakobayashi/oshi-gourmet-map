@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "𩵋屋"
-description: "shiyagoのYouTubeで紹介された居酒屋「𩵋屋」（青森県青森市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「𩵋屋」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「𩵋屋」（青森県青森市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-aa4ecc78-20250409"
 name: "𩵋屋"
 genre: "izakaya"

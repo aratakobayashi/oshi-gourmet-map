@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "幸龍"
+title: "『町中華で飲ろうぜ』に出てきた「幸龍」（新座市）"
 description: "町中華で飲ろうぜ #312 新座編（2024-10-07 BS-TBS）で紹介された中華「幸龍」（埼玉県新座市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-afa61f15-20241007"
 name: "幸龍"

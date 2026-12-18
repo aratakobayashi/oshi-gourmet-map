@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "TOMO TOMO"
-description: "sannen_shokutaroのYouTubeで紹介された和食「TOMO TOMO」（東京都調布市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「TOMO TOMO」"
+description: "三年食太郎のYouTubeで紹介された和食「TOMO TOMO」（東京都調布市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b585a21e-20190313"
 name: "TOMO TOMO"
 genre: "washoku"

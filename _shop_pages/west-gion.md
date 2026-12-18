@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "喫茶gion"
+title: "WEST.が行った「喫茶gion」"
 description: "WEST.の濵田崇裕が公式YouTubeの企画「喫茶と濵田。」（2025年7月）で訪れた喫茶店。"
 shop_id: "west-gion-"
 name: "喫茶gion"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "APOCパンケーキ"
+title: "KinKi Kidsが行った「APOCパンケーキ」"
 description: "堂本剛がゲスト出演した『人生最高レストラン』（2023年9月9日放送）で紹介した南青山のパンケーキ専門店。"
 shop_id: "0fdb6efd"
 name: "APOCパンケーキ"

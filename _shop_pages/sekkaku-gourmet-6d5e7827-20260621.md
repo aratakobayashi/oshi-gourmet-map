@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "KITCHEN NICORI"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「KITCHEN NICORI」（宇和島市）"
 description: "バナナマンのせっかくグルメ!! 愛媛県宇和島市で絶品グルメ探し!（2026年6月21日 TBS）で紹介された食事「KITCHEN NICORI」（愛媛県宇和島市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-6d5e7827-20260621"
 name: "KITCHEN NICORI"

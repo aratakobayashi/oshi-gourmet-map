@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "本家絶品! 煮込みカツカレーの店 幕張店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「本家絶品! 煮込みカツカレーの店 幕張店」（千葉県千葉市花見川区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「本家絶品! 煮込みカツカレーの店 幕張店」"
+description: "三年食太郎のYouTubeで紹介された食事「本家絶品! 煮込みカツカレーの店 幕張店」（千葉県千葉市花見川区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e54e9add-20190109"
 name: "本家絶品! 煮込みカツカレーの店 幕張店"
 genre: "shokuji"

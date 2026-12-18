@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe&bread SUN°ME"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe&bread SUN°ME」（大阪府大阪市大正区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe&bread SUN°ME」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe&bread SUN°ME」（大阪府大阪市大正区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-89d91b0a-20250310"
 name: "cafe&bread SUN°ME"
 genre: "cafe"

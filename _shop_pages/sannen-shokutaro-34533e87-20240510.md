@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "伊東食堂"
-description: "sannen_shokutaroのYouTubeで紹介された食事「伊東食堂」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「伊東食堂」"
+description: "三年食太郎のYouTubeで紹介された食事「伊東食堂」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-34533e87-20240510"
 name: "伊東食堂"
 genre: "shokuji"

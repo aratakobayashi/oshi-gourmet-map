@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "田舎家 長生店"
-description: "max_suzukiのYouTubeで紹介された和食「田舎家 長生店」（千葉県長生村）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「田舎家 長生店」"
+description: "MAX鈴木のYouTubeで紹介された和食「田舎家 長生店」（千葉県長生村）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-b8c03da9-20250319"
 name: "田舎家 長生店"
 genre: "washoku"

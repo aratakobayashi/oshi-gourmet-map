@@ -10,6 +10,7 @@ JS でデータを読み込む前に、最初の一覧や「近くの聖地グ�
   _data/group_ix.json    グループID → {l: 表示名, c: 色, n: 件数}（Liquid から引く用）
   _data/group_detail.json グループID → {ids: 新着24件, genres/prefs/stations: [[名前, 件数]], by_genre: {ジャンル: [ID]}}
   _data/nearby.json      店舗ID → 近い順の店舗ID（3km以内・最大6件）と距離m
+  _data/same_place.json  店舗ID → [[同じお店のほかの回の店ID, 「グループ名・年.月」], …]（店のページの「この店に来たほかの推し・番組」）
   _data/same_group.json  店舗ID → [同じ主グループのほかの店ID, 同じメンバー] の配列（最大6件。店のページの「○○がほかに行ったお店」）
   _data/venue_nearby.json 会場キー → {n: r km以内の件数, r: 3（少ない会場は10）, ids: 近い順8件}
   data/explore.json      /shops/ の絞り込み用（配列: id,name,slug,genre,groups,pref,city,station,walk,lat,lng,
@@ -425,6 +426,25 @@ def main():
     # 主グループの閉店していない店から。同じメンバーが多い店 → 写真（動画・店の写真）のある店 → 同じ市区町村 → 近い店 → 新しい回 の順
     def real_img(s):
         return 1 if s.get('youtube_id') or s.get('hotpepper_photo') else 0
+    # 同じお店のほかの回（同じ店名・住所で、別の推し・番組・回の記録が別のページになっている店）
+    # 店ID → [[ほかの回の店ID, 「グループ名・年.月」], …]（店のページの「この店に来たほかの推し・番組」）
+    def place_key(s):
+        a = re.sub(r'[\s　\-－‐ー−]', '', s.get('address') or '')
+        a = re.sub(r'丁目|番地|番|号', '', a)
+        return (re.sub(r'\s', '', s.get('name') or ''), a) if a and s.get('name') else None
+    by_place = defaultdict(list)
+    for s in shops:
+        if place_key(s):
+            by_place[place_key(s)].append(s)
+    same_place = {}
+    for v in by_place.values():
+        if len(v) < 2:
+            continue
+        v = sorted(v, key=lambda o: o.get('visited_date') or '', reverse=True)
+        for s in v:
+            same_place[s['id']] = [[o['id'], labels.get(o.get('group'), o.get('group') or '')
+                                    + ('・' + o['visited_date'][:7].replace('-', '.') if o.get('visited_date') else '')]
+                                   for o in v if o['id'] != s['id']]
     same_group = {}
     for s in shops:
         g = s.get('group')
@@ -434,7 +454,7 @@ def main():
         p = (s.get('lat'), s.get('lng')) if s.get('lat') and s.get('lng') else None
         cand = []
         for o in by_group.get(g, []):
-            if o['id'] == s['id'] or o.get('closed') or o.get('group') != g:
+            if o['id'] == s['id'] or o.get('closed') or o.get('group') != g or place_key(o) == place_key(s):
                 continue
             q = (o.get('lat'), o.get('lng')) if o.get('lat') and o.get('lng') else None
             d = km(p, q) if p and q else 9999
@@ -564,6 +584,7 @@ def main():
                             for g in meta})
     dump('nearby.json', nearby)
     dump('same_group.json', same_group)
+    dump('same_place.json', same_place)
     dump('group_detail.json', detail)
     dump('venue_nearby.json', venue_nearby)
     dump('article_rel.json', article_rel)

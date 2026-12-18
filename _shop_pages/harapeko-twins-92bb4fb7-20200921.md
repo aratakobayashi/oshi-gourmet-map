@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "伊勢ノ花天"
-description: "harapeko_twinsのYouTubeで紹介された食事「伊勢ノ花天」（三重県桑名市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「伊勢ノ花天」"
+description: "はらぺこツインズのYouTubeで紹介された食事「伊勢ノ花天」（三重県桑名市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-92bb4fb7-20200921"
 name: "伊勢ノ花天"
 genre: "shokuji"

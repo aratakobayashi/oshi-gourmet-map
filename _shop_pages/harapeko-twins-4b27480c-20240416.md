@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "お食事処ぼんち"
-description: "harapeko_twinsのYouTubeで紹介された食事「お食事処ぼんち」（山梨県甲斐市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「お食事処ぼんち」"
+description: "はらぺこツインズのYouTubeで紹介された食事「お食事処ぼんち」（山梨県甲斐市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4b27480c-20240416"
 name: "お食事処ぼんち"
 genre: "shokuji"

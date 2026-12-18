@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "麦屋カフェ"
+title: "Kis-My-Ft2が行った「麦屋カフェ」"
 description: "JR九州のキャンペーン「GO!GO!!キスマイクマモトオオイタ」（2017年）の「日田 タイムスリップ通り」で、Kis-My-Ft2の宮田俊哉が日田・豆田町を歩いたときに訪れたカフェ。"
 shop_id: "kismai-c1d8d497-"
 name: "麦屋カフェ"

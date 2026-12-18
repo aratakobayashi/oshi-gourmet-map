@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Fiore"
-description: "harapeko_twinsのYouTubeで紹介された食事「Fiore」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「Fiore」"
+description: "はらぺこツインズのYouTubeで紹介された食事「Fiore」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-12b400ae-20200106"
 name: "Fiore"
 genre: "shokuji"

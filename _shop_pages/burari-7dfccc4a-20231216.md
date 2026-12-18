@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "café Le Havre(カフェ ル・アーヴル)"
+title: "『ぶらり途中下車の旅』に出てきた「café Le Havre(カフェ ル・アーヴル)」（横浜市中区）"
 description: "ぶらり途中下車の旅 みなとみらい線・東横線の旅 旅人：石井正則（2023-12-16 日本テレビ）で紹介されたカフェ「café Le Havre(カフェ ル・アーヴル)」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-7dfccc4a-20231216"
 name: "café Le Havre(カフェ ル・アーヴル)"

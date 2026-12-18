@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "マメカン 百舌鳥店"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「マメカン 百舌鳥店」（大阪府堺市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「マメカン 百舌鳥店」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「マメカン 百舌鳥店」（大阪府堺市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e35cc2bb-20241120"
 name: "マメカン 百舌鳥店"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CAFE ORG"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「CAFE ORG」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「CAFE ORG」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「CAFE ORG」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-dcefaa0d-20251013"
 name: "CAFE ORG"
 genre: "cafe"

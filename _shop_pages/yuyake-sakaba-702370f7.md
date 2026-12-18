@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "干物ダイニングyoshi-魚-tei"
+title: "『夕焼け酒場』に出てきた「干物ダイニングyoshi-魚-tei」（熱海市）"
 description: "夕焼け酒場 #301 静岡県熱海市「干物ダイニングyoshi-魚-tei」（2020年 BS-TBS）で紹介された和食「干物ダイニングyoshi-魚-tei」（静岡県熱海市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-702370f7-"
 name: "干物ダイニングyoshi-魚-tei"

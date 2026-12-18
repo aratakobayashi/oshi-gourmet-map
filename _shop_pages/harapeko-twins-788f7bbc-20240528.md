@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "紀伊の松島"
-description: "harapeko_twinsのYouTubeで紹介された食事「紀伊の松島」（三重県紀北町）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「紀伊の松島」"
+description: "はらぺこツインズのYouTubeで紹介された食事「紀伊の松島」（三重県紀北町）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-788f7bbc-20240528"
 name: "紀伊の松島"
 genre: "shokuji"

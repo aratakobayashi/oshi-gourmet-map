@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "COFFEE&KITCHEN BASE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「COFFEE&KITCHEN BASE」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「COFFEE&KITCHEN BASE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「COFFEE&KITCHEN BASE」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-090a107c-20260320"
 name: "COFFEE&KITCHEN BASE"
 genre: "cafe"

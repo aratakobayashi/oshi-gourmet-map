@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「焼肉宝来軒」"
+title: "『孤独のグルメ』に出てきた「焼肉宝来軒」（藤岡市）"
 description: "孤独のグルメ Season8 第5話で紹介された焼肉「焼肉宝来軒」（群馬県藤岡市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-a27b3ef5-"
 name: "焼肉宝来軒"

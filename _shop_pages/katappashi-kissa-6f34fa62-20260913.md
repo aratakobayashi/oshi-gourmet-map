@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲店スパニョラ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲店スパニョラ」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲店スパニョラ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲店スパニョラ」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-6f34fa62-20260913"
 name: "珈琲店スパニョラ"
 genre: "cafe"

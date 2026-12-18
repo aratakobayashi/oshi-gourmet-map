@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "入鹿TOKYO 六本木"
+title: "Travis Japanが行った「入鹿TOKYO 六本木」"
 description: "松倉海斗がYouTubeの動画で訪れたお店。"
 shop_id: "travisjapan-af1ce5e1-20260603"
 name: "入鹿TOKYO 六本木"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "居酒屋酒呑"
-description: "harapeko_twinsのYouTubeで紹介された居酒屋「居酒屋酒呑」（岩手県奥州市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「居酒屋酒呑」"
+description: "はらぺこツインズのYouTubeで紹介された居酒屋「居酒屋酒呑」（岩手県奥州市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-2e20822b-20260902"
 name: "居酒屋酒呑"
 genre: "izakaya"

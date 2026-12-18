@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "PRONTO 王子店"
+title: "『人生最高レストラン』に出てきた「PRONTO 王子店」（北区）"
 description: "人生最高レストラン ごちそう様 中島歩さん（2026-08-29 TBS）で紹介された食事「PRONTO 王子店」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-40af83f9-20260829"
 name: "PRONTO 王子店"

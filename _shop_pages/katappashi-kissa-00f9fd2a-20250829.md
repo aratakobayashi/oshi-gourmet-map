@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SHIBA coffee"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「SHIBA coffee」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「SHIBA coffee」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「SHIBA coffee」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-00f9fd2a-20250829"
 name: "SHIBA coffee"
 genre: "cafe"

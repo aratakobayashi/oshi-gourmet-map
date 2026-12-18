@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲専門店 時計台MUC"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲専門店 時計台MUC」（大阪府堺市堺区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲専門店 時計台MUC」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲専門店 時計台MUC」（大阪府堺市堺区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-8a8dc514-20250517"
 name: "珈琲専門店 時計台MUC"
 genre: "cafe"

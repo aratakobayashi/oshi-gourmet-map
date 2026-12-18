@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "よしろう"
+title: "『夕焼け酒場』に出てきた「よしろう」（鎌倉市）"
 description: "夕焼け酒場 #109 鎌倉市「よしろう」（2016年 BS-TBS）で紹介された居酒屋「よしろう」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-43d3c468-"
 name: "よしろう"

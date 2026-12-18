@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "丼丸 政宗 中村橋店"
-description: "harapeko_twinsのYouTubeで紹介された和食「丼丸 政宗 中村橋店」（東京都練馬区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「丼丸 政宗 中村橋店」"
+description: "はらぺこツインズのYouTubeで紹介された和食「丼丸 政宗 中村橋店」（東京都練馬区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-78c16b9b-20231118"
 name: "丼丸 政宗 中村橋店"
 genre: "washoku"

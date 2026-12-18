@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "わだ泉"
-description: "harapeko_twinsのYouTubeで紹介された和食「わだ泉」（愛知県名古屋市守山区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「わだ泉」"
+description: "はらぺこツインズのYouTubeで紹介された和食「わだ泉」（愛知県名古屋市守山区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-21e157a8-20180323"
 name: "わだ泉"
 genre: "washoku"

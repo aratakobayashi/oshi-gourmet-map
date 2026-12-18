@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲館かたすみ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲館かたすみ」（大阪府池田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲館かたすみ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲館かたすみ」（大阪府池田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-472f684e-20260123"
 name: "珈琲館かたすみ"
 genre: "cafe"

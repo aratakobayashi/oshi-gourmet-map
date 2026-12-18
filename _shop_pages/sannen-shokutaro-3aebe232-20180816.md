@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CoCo壱番屋 豊島区南池袋店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「CoCo壱番屋 豊島区南池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「CoCo壱番屋 豊島区南池袋店」"
+description: "三年食太郎のYouTubeで紹介された食事「CoCo壱番屋 豊島区南池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-3aebe232-20180816"
 name: "CoCo壱番屋 豊島区南池袋店"
 genre: "shokuji"

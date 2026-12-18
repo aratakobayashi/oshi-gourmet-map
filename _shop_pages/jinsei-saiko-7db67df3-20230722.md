@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Café Cotton Club"
+title: "『人生最高レストラン』に出てきた「Café Cotton Club」（新宿区）"
 description: "人生最高レストラン ごちそう様 モーリー・ロバートソンさん（2023-07-22 TBS）で紹介されたカフェ「Café Cotton Club」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-7db67df3-20230722"
 name: "Café Cotton Club"

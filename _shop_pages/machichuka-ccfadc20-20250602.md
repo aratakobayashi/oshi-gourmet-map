@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "味楽"
+title: "『町中華で飲ろうぜ』に出てきた「味楽」（横浜市鶴見区）"
 description: "町中華で飲ろうぜ #347 リクエストSP（2025-06-02 BS-TBS）で紹介された中華「味楽」（神奈川県横浜市鶴見区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-ccfadc20-20250602"
 name: "味楽"

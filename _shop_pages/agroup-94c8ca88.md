@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "牛牛 西麻布 総本店（ぎゅうぎゅう）"
+title: "Aぇ!groupが行った「牛牛 西麻布 総本店（ぎゅうぎゅう）」"
 description: "Aぇ! groupの公式YouTubeの「デビュー1周年記念 5人だけの焼肉会」（2025年5月）で、5人がこれまでとこれからを語り合った西麻布の焼肉店。"
 shop_id: "agroup-94c8ca88-"
 name: "牛牛 西麻布 総本店（ぎゅうぎゅう）"

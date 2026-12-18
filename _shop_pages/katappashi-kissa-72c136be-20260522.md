@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe たいむ-待夢"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe たいむ-待夢」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe たいむ-待夢」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe たいむ-待夢」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-72c136be-20260522"
 name: "cafe たいむ-待夢"
 genre: "cafe"

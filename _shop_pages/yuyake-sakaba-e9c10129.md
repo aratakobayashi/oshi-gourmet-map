@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "関所"
+title: "『夕焼け酒場』に出てきた「関所」（台東区）"
 description: "夕焼け酒場 #39 台東区根岸「関所」（2015年 BS-TBS）で紹介された居酒屋「関所」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-e9c10129-"
 name: "関所"

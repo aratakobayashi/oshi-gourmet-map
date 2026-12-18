@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "つなぎや"
+title: "『夕焼け酒場』に出てきた「つなぎや」（品川区）"
 description: "夕焼け酒場 #423 品川区西小山「つなぎや」（2023年 BS-TBS）で紹介された居酒屋「つなぎや」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a5c05a06-"
 name: "つなぎや"

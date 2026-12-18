@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "San Francisco Peaks（サン フランシスコ ピークス）"
+title: "Kis-My-Ft2が行った「San Francisco Peaks（サン フランシスコ ピークス）」"
 description: "河合郁人のYouTube『かわいたちチャンネル』（2024年6月18日配信）で、Kis-My-Ft2の藤ヶ谷太輔が河合郁人と訪れたハンバーガー店。藤ヶ谷はベーコンチーズバーガーを食べた。"
 shop_id: "kismai-san_francisco_peaks-"
 name: "San Francisco Peaks（サン フランシスコ ピークス）"

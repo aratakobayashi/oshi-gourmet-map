@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Missa Marina produced by SORRISO"
-description: "zousanのYouTubeで紹介された食事「Missa Marina produced by SORRISO」（群馬県高崎市）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「Missa Marina produced by SORRISO」"
+description: "ぞうさんパクパクのYouTubeで紹介された食事「Missa Marina produced by SORRISO」（群馬県高崎市）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-f5ec4bbc-20261003"
 name: "Missa Marina produced by SORRISO"
 genre: "shokuji"

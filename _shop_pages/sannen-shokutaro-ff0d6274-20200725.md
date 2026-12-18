@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "プレイヤーズ"
-description: "sannen_shokutaroのYouTubeで紹介された食事「プレイヤーズ」（神奈川県横浜市西区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「プレイヤーズ」"
+description: "三年食太郎のYouTubeで紹介された食事「プレイヤーズ」（神奈川県横浜市西区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ff0d6274-20200725"
 name: "プレイヤーズ"
 genre: "shokuji"

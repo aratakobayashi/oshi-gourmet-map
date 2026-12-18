@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ライフイズベター...フロムユメヲカタレ"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ライフイズベター...フロムユメヲカタレ」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ライフイズベター...フロムユメヲカタレ」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ライフイズベター...フロムユメヲカタレ」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-640a87f5-20240324"
 name: "ライフイズベター...フロムユメヲカタレ"
 genre: "ramen"

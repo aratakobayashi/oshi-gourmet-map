@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "中華飯店ワスケ"
-description: "harapeko_twinsのYouTubeで紹介された中華「中華飯店ワスケ」（三重県伊勢市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「中華飯店ワスケ」"
+description: "はらぺこツインズのYouTubeで紹介された中華「中華飯店ワスケ」（三重県伊勢市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4c61fd09-20240524"
 name: "中華飯店ワスケ"
 genre: "chuka"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "蒲田物語"
+title: "『夕焼け酒場』に出てきた「蒲田物語」（大田区）"
 description: "夕焼け酒場 #63 大田区「蒲田物語」（2015年 BS-TBS）で紹介された居酒屋「蒲田物語」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-12dbed99-"
 name: "蒲田物語"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ベトナム料理カフェ aLo aLo"
+title: "『メシドラ』に出てきた「ベトナム料理カフェ aLo aLo」（大和市）"
 description: "『メシドラ』の大和市の回（2024年10月5日放送）で、兼近大樹・満島真之介・綾小路翔が訪れた店。"
 shop_id: "meshidora-2cde405b-20241005"
 name: "ベトナム料理カフェ aLo aLo"

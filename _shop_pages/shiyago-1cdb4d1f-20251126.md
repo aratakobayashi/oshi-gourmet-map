@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "宗庵 よこ長"
-description: "shiyagoのYouTubeで紹介された居酒屋「宗庵 よこ長」（佐賀県嬉野市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「宗庵 よこ長」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「宗庵 よこ長」（佐賀県嬉野市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-1cdb4d1f-20251126"
 name: "宗庵 よこ長"
 genre: "izakaya"

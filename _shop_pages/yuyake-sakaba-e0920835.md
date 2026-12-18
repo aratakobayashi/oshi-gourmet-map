@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "まるいち"
+title: "『夕焼け酒場』に出てきた「まるいち」（北区）"
 description: "夕焼け酒場 #18 赤羽「まるいち」（2014年 BS-TBS）で紹介された居酒屋「まるいち」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-e0920835-"
 name: "まるいち"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "スパゲッティーのパンチョ 池袋店"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「スパゲッティーのパンチョ 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「スパゲッティーのパンチョ 池袋店」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「スパゲッティーのパンチョ 池袋店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-56e6cc6b-20180809"
 name: "スパゲッティーのパンチョ 池袋店"
 genre: "cafe"

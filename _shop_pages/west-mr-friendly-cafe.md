@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "MR.FRIENDLY Café"
+title: "WEST.が行った「MR.FRIENDLY Café」"
 description: "日本テレビ『ヒルナンデス！』のロケで、WEST.の中間淳太と桐山照史が訪れたカフェ。"
 shop_id: "west-mr_friendly_cafe-"
 name: "MR.FRIENDLY Café"

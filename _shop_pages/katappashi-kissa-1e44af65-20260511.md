@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "絵画喫茶羽衣珈琲"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「絵画喫茶羽衣珈琲」（大阪府高石市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「絵画喫茶羽衣珈琲」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「絵画喫茶羽衣珈琲」（大阪府高石市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1e44af65-20260511"
 name: "絵画喫茶羽衣珈琲"
 genre: "cafe"

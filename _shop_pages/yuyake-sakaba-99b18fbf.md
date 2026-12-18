@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "居酒屋つき"
+title: "『夕焼け酒場』に出てきた「居酒屋つき」（品川区）"
 description: "夕焼け酒場 #305 品川区荏原「居酒屋つき」（2020年 BS-TBS）で紹介された居酒屋「居酒屋つき」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-99b18fbf-"
 name: "居酒屋つき"

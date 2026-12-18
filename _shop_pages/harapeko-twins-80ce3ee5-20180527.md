@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "STEAK&GINTONIC"
-description: "harapeko_twinsのYouTubeで紹介された和食「STEAK&GINTONIC」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「STEAK&GINTONIC」"
+description: "はらぺこツインズのYouTubeで紹介された和食「STEAK&GINTONIC」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-80ce3ee5-20180527"
 name: "STEAK&GINTONIC"
 genre: "washoku"

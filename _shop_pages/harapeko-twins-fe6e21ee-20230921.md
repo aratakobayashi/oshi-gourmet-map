@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "文福飯店"
-description: "harapeko_twinsのYouTubeで紹介された中華「文福飯店」（茨城県古河市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「文福飯店」"
+description: "はらぺこツインズのYouTubeで紹介された中華「文福飯店」（茨城県古河市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-fe6e21ee-20230921"
 name: "文福飯店"
 genre: "chuka"

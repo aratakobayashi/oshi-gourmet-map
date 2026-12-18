@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "牛百味"
-description: "shiyagoのYouTubeで紹介された居酒屋「牛百味」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「牛百味」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「牛百味」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-fbb0bd42-20260515"
 name: "牛百味"
 genre: "izakaya"

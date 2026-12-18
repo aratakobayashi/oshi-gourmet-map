@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "島"
+title: "『吉田類の酒場放浪記』に出てきた「島」（千代田区）"
 description: "吉田類の酒場放浪記 #172 飯田橋「島」（2007-01-09 BS-TBS）で紹介された居酒屋「島」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-e39c12bf-20070109"
 name: "島"

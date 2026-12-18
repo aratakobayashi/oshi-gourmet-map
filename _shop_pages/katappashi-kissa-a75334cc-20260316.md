@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶YMGM"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶YMGM」（大阪府大阪市城東区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶YMGM」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶YMGM」（大阪府大阪市城東区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a75334cc-20260316"
 name: "喫茶YMGM"
 genre: "cafe"

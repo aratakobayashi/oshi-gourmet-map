@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼肉 にくだらけ"
+title: "超特急が行った「焼肉 にくだらけ」"
 description: "超特急の公式YouTube「超チューバー」の「サシ飯」パロディ回（2026年5月）で撮影に使われた西麻布の焼肉店。"
 shop_id: "chotokkyu-0c30c1ac-20260508"
 name: "焼肉 にくだらけ"

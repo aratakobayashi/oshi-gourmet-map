@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "西洋茶館"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「西洋茶館」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「西洋茶館」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「西洋茶館」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a9a26f63-20260920"
 name: "西洋茶館"
 genre: "cafe"

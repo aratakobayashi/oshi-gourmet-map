@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "UmaUmaCafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「UmaUmaCafe」（大阪府豊中市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「UmaUmaCafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「UmaUmaCafe」（大阪府豊中市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-64d53eac-20260828"
 name: "UmaUmaCafe"
 genre: "cafe"

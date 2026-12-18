@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "梅乃香（大前神社）"
+title: "超ときめき♡宣伝部が行った「梅乃香（大前神社）」"
 description: "吉川ひよりが『ヒルナンデス！』で訪れたお店。"
 shop_id: "tokisen-2dcc3f2e-20260512"
 name: "梅乃香（大前神社）"

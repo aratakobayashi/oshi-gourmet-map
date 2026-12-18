@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "北京"
+title: "『町中華で飲ろうぜ』に出てきた「北京」（広島市南区）"
 description: "町中華で飲ろうぜ #329 広島SP（2025-02-24 BS-TBS）で紹介された中華「北京」（広島県広島市南区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-b94ba65c-20250224"
 name: "北京"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「食堂とだか」"
+title: "『孤独のグルメ』に出てきた「食堂とだか」（品川区）"
 description: "孤独のグルメ Season6 第12話で紹介された食事「食堂とだか」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-9ec04f1e-"
 name: "食堂とだか"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメンタロー 五反田の陣"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「ラーメンタロー 五反田の陣」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ラーメンタロー 五反田の陣」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「ラーメンタロー 五反田の陣」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-0ca3206f-20190812"
 name: "ラーメンタロー 五反田の陣"
 genre: "ramen"

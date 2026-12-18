@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "パスファインダー タイムスノブ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「パスファインダー タイムスノブ」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「パスファインダー タイムスノブ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「パスファインダー タイムスノブ」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-94e3e6a2-20261011"
 name: "パスファインダー タイムスノブ"
 genre: "cafe"

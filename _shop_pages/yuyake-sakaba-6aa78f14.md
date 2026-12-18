@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "虎の子"
+title: "『夕焼け酒場』に出てきた「虎の子」（台東区）"
 description: "夕焼け酒場 #498 台東区上野「虎の子」（2024年 BS-TBS）で紹介された居酒屋「虎の子」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-6aa78f14-"
 name: "虎の子"

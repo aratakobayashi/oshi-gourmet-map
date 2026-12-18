@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "YAMAGATA San-Dan-Delo"
+title: "『人生最高レストラン』に出てきた「YAMAGATA San-Dan-Delo」（中央区）"
 description: "人生最高レストラン #217 ごちそう様 渡辺えりさん（2021-07-24 TBS）で紹介された食事「YAMAGATA San-Dan-Delo」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-f47ef132-20210724"
 name: "YAMAGATA San-Dan-Delo"

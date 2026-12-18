@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ル・ブラン 新宿店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ル・ブラン 新宿店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ル・ブラン 新宿店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ル・ブラン 新宿店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-0e87ee90-20221210"
 name: "ル・ブラン 新宿店"
 genre: "cafe"

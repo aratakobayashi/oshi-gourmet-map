@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "佃島いさむ"
+title: "『夕焼け酒場』に出てきた「佃島いさむ」（中央区）"
 description: "夕焼け酒場 #249 中央区「佃島いさむ」（2019年 BS-TBS）で紹介された居酒屋「佃島いさむ」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ea34e2ec-"
 name: "佃島いさむ"

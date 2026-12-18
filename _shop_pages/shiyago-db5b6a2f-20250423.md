@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "第三共進丸"
-description: "shiyagoのYouTubeで紹介された居酒屋「第三共進丸」（福岡県福岡市中央区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「第三共進丸」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「第三共進丸」（福岡県福岡市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-db5b6a2f-20250423"
 name: "第三共進丸"
 genre: "izakaya"

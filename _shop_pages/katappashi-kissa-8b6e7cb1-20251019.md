@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe大阪黒船屋"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe大阪黒船屋」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe大阪黒船屋」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe大阪黒船屋」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-8b6e7cb1-20251019"
 name: "cafe大阪黒船屋"
 genre: "cafe"

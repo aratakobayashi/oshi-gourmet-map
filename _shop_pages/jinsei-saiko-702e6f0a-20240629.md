@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "sasaya 楽屋"
+title: "『人生最高レストラン』に出てきた「sasaya 楽屋」（東村山市）"
 description: "人生最高レストラン ごちそう様 筒井真理子さん（2024-06-29 TBS）で紹介された食事「sasaya 楽屋」（東京都東村山市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-702e6f0a-20240629"
 name: "sasaya 楽屋"

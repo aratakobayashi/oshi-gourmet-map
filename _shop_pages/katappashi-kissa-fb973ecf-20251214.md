@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェシュール"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェシュール」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェシュール」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェシュール」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-fb973ecf-20251214"
 name: "カフェシュール"
 genre: "cafe"

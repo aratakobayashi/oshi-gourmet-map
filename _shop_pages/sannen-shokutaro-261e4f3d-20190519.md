@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "しゃぶしゃぶ「きんのだし」秋葉原店"
-description: "sannen_shokutaroのYouTubeで紹介された和食「しゃぶしゃぶ「きんのだし」秋葉原店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「しゃぶしゃぶ「きんのだし」秋葉原店」"
+description: "三年食太郎のYouTubeで紹介された和食「しゃぶしゃぶ「きんのだし」秋葉原店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-261e4f3d-20190519"
 name: "しゃぶしゃぶ「きんのだし」秋葉原店"
 genre: "washoku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "かつ丼のかつさと 多摩センター店"
-description: "sannen_shokutaroのYouTubeで紹介された和食「かつ丼のかつさと 多摩センター店」（東京都多摩市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「かつ丼のかつさと 多摩センター店」"
+description: "三年食太郎のYouTubeで紹介された和食「かつ丼のかつさと 多摩センター店」（東京都多摩市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-3876045e-20180907"
 name: "かつ丼のかつさと 多摩センター店"
 genre: "washoku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "葉菜茶"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「葉菜茶」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「葉菜茶」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「葉菜茶」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-6c39259d-20260329"
 name: "葉菜茶"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "五月"
+title: "『吉田類の酒場放浪記』に出てきた「五月」（足立区）"
 description: "吉田類の酒場放浪記 #540 青井「五月」（2013-04-22 BS-TBS）で紹介された居酒屋「五月」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-3dccdc64-20130422"
 name: "五月"

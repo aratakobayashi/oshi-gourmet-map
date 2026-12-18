@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "有薫酒蔵 新橋店"
+title: "『夕焼け酒場』に出てきた「有薫酒蔵 新橋店」（港区）"
 description: "夕焼け酒場 #209 港区新橋「有薫酒蔵 新橋店」（2018年 BS-TBS）で紹介された居酒屋「有薫酒蔵 新橋店」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-d7ea7bde-"
 name: "有薫酒蔵 新橋店"

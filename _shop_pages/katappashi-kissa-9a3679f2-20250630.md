@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "愛茶カフェ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「愛茶カフェ」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「愛茶カフェ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「愛茶カフェ」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9a3679f2-20250630"
 name: "愛茶カフェ"
 genre: "cafe"

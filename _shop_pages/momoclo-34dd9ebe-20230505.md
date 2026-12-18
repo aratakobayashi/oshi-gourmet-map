@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "三軒茶屋 COFFEE AND TOAST"
+title: "ももいろクローバーZが行った「三軒茶屋 COFFEE AND TOAST」"
 description: "佐々木彩夏・玉井詩織が『ももクロChan（テレ朝動画）#653 こってりパトロール』で訪れたお店。"
 shop_id: "momoclo-34dd9ebe-20230505"
 name: "三軒茶屋 COFFEE AND TOAST"

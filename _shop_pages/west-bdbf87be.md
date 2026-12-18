@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "笑姜や"
+title: "WEST.が行った「笑姜や」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年10月25日放送）で、重岡大毅が生姜焼き好きの常連さんに密着し、6種類の生姜焼きを食べた専門店。"
 shop_id: "west-bdbf87be"
 name: "笑姜や"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "にぎりたてKITTE名古屋"
-description: "harapeko_twinsのYouTubeで紹介された食事「にぎりたてKITTE名古屋」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「にぎりたてKITTE名古屋」"
+description: "はらぺこツインズのYouTubeで紹介された食事「にぎりたてKITTE名古屋」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4a240c40-20240322"
 name: "にぎりたてKITTE名古屋"
 genre: "shokuji"

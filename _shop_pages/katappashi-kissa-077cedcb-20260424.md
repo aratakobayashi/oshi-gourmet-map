@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶コハク"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶コハク」（大阪府枚方市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶コハク」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶コハク」（大阪府枚方市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-077cedcb-20260424"
 name: "喫茶コハク"
 genre: "cafe"

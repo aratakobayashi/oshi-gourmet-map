@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Lotta cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Lotta cafe」（大阪府池田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Lotta cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Lotta cafe」（大阪府池田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-0a0ff964-20260119"
 name: "Lotta cafe"
 genre: "cafe"

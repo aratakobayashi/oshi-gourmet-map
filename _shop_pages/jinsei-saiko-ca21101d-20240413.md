@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "UDONZIN 美糸"
+title: "『人生最高レストラン』に出てきた「UDONZIN 美糸」（大阪市西区）"
 description: "人生最高レストラン ごちそう様 上沼恵美子さん（2024-04-13 TBS）で紹介された和食「UDONZIN 美糸」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-ca21101d-20240413"
 name: "UDONZIN 美糸"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "MOM'S TOUCH"
-description: "harapeko_twinsのYouTubeで紹介された食事「MOM'S TOUCH」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「MOM'S TOUCH」"
+description: "はらぺこツインズのYouTubeで紹介された食事「MOM'S TOUCH」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-50d3cfcc-20231027"
 name: "MOM'S TOUCH"
 genre: "shokuji"

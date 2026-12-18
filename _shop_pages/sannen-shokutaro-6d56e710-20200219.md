@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "農家レストラン結"
-description: "sannen_shokutaroのYouTubeで紹介された食事「農家レストラン結」（福島県耶麻郡猪苗代町）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「農家レストラン結」"
+description: "三年食太郎のYouTubeで紹介された食事「農家レストラン結」（福島県耶麻郡猪苗代町）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-6d56e710-20200219"
 name: "農家レストラン結"
 genre: "shokuji"

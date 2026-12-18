@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "かつ政 高松店"
-description: "max_suzukiのYouTubeで紹介された和食「かつ政 高松店」（静岡県静岡市駿河区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「かつ政 高松店」"
+description: "MAX鈴木のYouTubeで紹介された和食「かつ政 高松店」（静岡県静岡市駿河区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-e35b3b0a-20260527"
 name: "かつ政 高松店"
 genre: "washoku"

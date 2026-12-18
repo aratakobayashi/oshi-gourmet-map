@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Zuppa"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Zuppa」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Zuppa」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Zuppa」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e52ca6ab-20230602"
 name: "Zuppa"
 genre: "cafe"

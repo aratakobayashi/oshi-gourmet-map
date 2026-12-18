@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "かく庄"
+title: "SMAPが行った「かく庄」"
 description: "『SMAP×SMAP』の「SMAP5人旅」でSMAPの5人が訪れた、大阪・福島のお好み焼き店。"
 shop_id: "smap-ce103b88-"
 name: "かく庄"

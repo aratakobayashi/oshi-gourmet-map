@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "森永のおかしなおかし屋"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「森永のおかしなおかし屋」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「森永のおかしなおかし屋」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「森永のおかしなおかし屋」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-0d32c31a-20240329"
 name: "森永のおかしなおかし屋"
 genre: "cafe"

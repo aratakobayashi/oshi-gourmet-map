@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "純喫茶ヒロ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「純喫茶ヒロ」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「純喫茶ヒロ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「純喫茶ヒロ」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1562e824-20251226"
 name: "純喫茶ヒロ"
 genre: "cafe"

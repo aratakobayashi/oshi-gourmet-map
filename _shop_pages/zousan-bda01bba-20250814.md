@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン豚好 野上町店"
-description: "zousanのYouTubeで紹介されたラーメン「ラーメン豚好 野上町店」（東京都青梅市）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「ラーメン豚好 野上町店」"
+description: "ぞうさんパクパクのYouTubeで紹介されたラーメン「ラーメン豚好 野上町店」（東京都青梅市）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-bda01bba-20250814"
 name: "ラーメン豚好 野上町店"
 genre: "ramen"

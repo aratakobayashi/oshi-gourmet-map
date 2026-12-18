@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "衆楽"
+title: "『町中華で飲ろうぜ』に出てきた「衆楽」（新潟市中央区）"
 description: "町中華で飲ろうぜ #187 新潟SP（2022-04-19 BS-TBS）で紹介された中華「衆楽」（新潟県新潟市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-b35ab4ed-20220419"
 name: "衆楽"

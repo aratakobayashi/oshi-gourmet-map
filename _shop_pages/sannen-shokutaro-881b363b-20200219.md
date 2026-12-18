@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラビスパ裏磐梯"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ラビスパ裏磐梯」（福島県耶麻郡北塩原村）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラビスパ裏磐梯」"
+description: "三年食太郎のYouTubeで紹介された食事「ラビスパ裏磐梯」（福島県耶麻郡北塩原村）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-881b363b-20200219"
 name: "ラビスパ裏磐梯"
 genre: "shokuji"

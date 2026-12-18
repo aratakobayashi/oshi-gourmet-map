@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "味の磯平"
+title: "『夕焼け酒場』に出てきた「味の磯平」（品川区）"
 description: "夕焼け酒場 #121 品川区「味の磯平」（2016年 BS-TBS）で紹介された居酒屋「味の磯平」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-aed5afe8-"
 name: "味の磯平"

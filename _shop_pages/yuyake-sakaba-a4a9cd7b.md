@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "わか月"
+title: "『夕焼け酒場』に出てきた「わか月」（江戸川区）"
 description: "夕焼け酒場 #497 江戸川区小岩「わか月」（2024年 BS-TBS）で紹介された居酒屋「わか月」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a4a9cd7b-"
 name: "わか月"

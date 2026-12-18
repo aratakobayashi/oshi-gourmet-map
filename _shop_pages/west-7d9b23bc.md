@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "定峰峠の鬼うどん"
+title: "WEST.が行った「定峰峠の鬼うどん」"
 description: "WEST.の冠番組『リア突WEST』（2023年1月8日放送）で、藤井流星が山小屋グルメをはしごした企画で訪れたうどん店。"
 shop_id: "west-7d9b23bc-"
 name: "定峰峠の鬼うどん"

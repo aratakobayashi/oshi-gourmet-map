@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "feb's coffee & scone TOKYO"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「feb's coffee & scone TOKYO」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「feb's coffee & scone TOKYO」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「feb's coffee & scone TOKYO」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ebc369f3-20260918"
 name: "feb's coffee & scone TOKYO"
 genre: "cafe"

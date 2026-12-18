@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "俺の生きる道 白山"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「俺の生きる道 白山」（東京都文京区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「俺の生きる道 白山」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「俺の生きる道 白山」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a065600b-20240409"
 name: "俺の生きる道 白山"
 genre: "ramen"

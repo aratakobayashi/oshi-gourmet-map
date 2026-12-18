@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CafeRENGA"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「CafeRENGA」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「CafeRENGA」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「CafeRENGA」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-69543e89-20251201"
 name: "CafeRENGA"
 genre: "cafe"

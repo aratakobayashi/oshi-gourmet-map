@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "宮田屋珈琲 大通店"
+title: "Aぇ!groupが行った「宮田屋珈琲 大通店」"
 description: "Aぇ! groupの公式YouTubeの「絵文字だけで出会えるかin札幌」（2024年9月）で、末澤誠也がチーズケーキとアイスコーヒーを頼んだとされる大通のカフェ。"
 shop_id: "agroup-ae0fb5ac-"
 name: "宮田屋珈琲 大通店"

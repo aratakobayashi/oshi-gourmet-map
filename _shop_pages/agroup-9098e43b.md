@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "賛田飯店"
+title: "Aぇ!groupが行った「賛田飯店」"
 description: "Aぇ! groupの公式YouTubeの「被っちゃダメよグルメ～高級中華編」（2024年11月）で5人が料理を選び合った六本木の中華料理店。"
 shop_id: "agroup-9098e43b-"
 name: "賛田飯店"

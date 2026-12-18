@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "フジヤマドラゴンカレー 秋葉原店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「フジヤマドラゴンカレー 秋葉原店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「フジヤマドラゴンカレー 秋葉原店」"
+description: "三年食太郎のYouTubeで紹介された食事「フジヤマドラゴンカレー 秋葉原店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-c8eb4f77-20181127"
 name: "フジヤマドラゴンカレー 秋葉原店"
 genre: "shokuji"

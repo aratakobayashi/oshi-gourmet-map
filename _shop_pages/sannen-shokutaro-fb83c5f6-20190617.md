@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "チーズダイニング スマラクト"
-description: "sannen_shokutaroのYouTubeで紹介された食事「チーズダイニング スマラクト」（千葉県市原市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「チーズダイニング スマラクト」"
+description: "三年食太郎のYouTubeで紹介された食事「チーズダイニング スマラクト」（千葉県市原市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-fb83c5f6-20190617"
 name: "チーズダイニング スマラクト"
 genre: "shokuji"

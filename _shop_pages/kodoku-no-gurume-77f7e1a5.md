@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「田や」"
+title: "『孤独のグルメ』に出てきた「田や」（北区）"
 description: "孤独のグルメ Season2 第10話で紹介された食事「田や」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-77f7e1a5-"
 name: "田や"

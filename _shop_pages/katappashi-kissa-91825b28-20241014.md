@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "純喫茶 ふじ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「純喫茶 ふじ」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「純喫茶 ふじ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「純喫茶 ふじ」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-91825b28-20241014"
 name: "純喫茶 ふじ"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "半平"
+title: "『夕焼け酒場』に出てきた「半平」（北区）"
 description: "夕焼け酒場 #41 北区王子「半平」（2015年 BS-TBS）で紹介された居酒屋「半平」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-0387fa87-"
 name: "半平"

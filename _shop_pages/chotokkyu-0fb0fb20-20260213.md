@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "CAFE SHU（MURE Beppu）"
+title: "超特急が行った「CAFE SHU（MURE Beppu）」"
 description: "超特急の公式YouTube「超チューバー」のマネージャー密着回（2026年2月、大阪〜大分）で撮影に使われた別府のカフェ。"
 shop_id: "chotokkyu-0fb0fb20-20260213"
 name: "CAFE SHU（MURE Beppu）"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "インデアンカレー 中目黒"
-description: "sannen_shokutaroのYouTubeで紹介された食事「インデアンカレー 中目黒」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「インデアンカレー 中目黒」"
+description: "三年食太郎のYouTubeで紹介された食事「インデアンカレー 中目黒」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-68c8eadc-20200212"
 name: "インデアンカレー 中目黒"
 genre: "shokuji"

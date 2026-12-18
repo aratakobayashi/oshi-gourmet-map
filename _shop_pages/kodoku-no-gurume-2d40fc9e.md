@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「キセキ食堂 上尾店」"
+title: "『孤独のグルメ』に出てきた「キセキ食堂 上尾店」（上尾市）"
 description: "孤独のグルメ Season7 第1話で紹介された和食「キセキ食堂 上尾店」（埼玉県上尾市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-2d40fc9e-"
 name: "キセキ食堂 上尾店"

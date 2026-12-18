@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "亀楽"
+title: "『町中華で飲ろうぜ』に出てきた「亀楽」（練馬区）"
 description: "町中華で飲ろうぜ #101 豊島園編（2020-10-05 BS-TBS）で紹介された中華「亀楽」（東京都練馬区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-4c9cdf7d-20201005"
 name: "亀楽"

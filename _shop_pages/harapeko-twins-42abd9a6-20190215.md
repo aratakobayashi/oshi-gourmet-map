@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "アリランホットドック"
-description: "harapeko_twinsのYouTubeで紹介された食事「アリランホットドック」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「アリランホットドック」"
+description: "はらぺこツインズのYouTubeで紹介された食事「アリランホットドック」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-42abd9a6-20190215"
 name: "アリランホットドック"
 genre: "shokuji"

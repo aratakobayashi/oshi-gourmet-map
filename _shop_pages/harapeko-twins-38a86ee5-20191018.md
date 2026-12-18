@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "玄海寿司"
-description: "harapeko_twinsのYouTubeで紹介された和食「玄海寿司」（埼玉県さいたま市見沼区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「玄海寿司」"
+description: "はらぺこツインズのYouTubeで紹介された和食「玄海寿司」（埼玉県さいたま市見沼区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-38a86ee5-20191018"
 name: "玄海寿司"
 genre: "washoku"

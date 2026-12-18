@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "珍来"
+title: "『町中華で飲ろうぜ』に出てきた「珍来」（富士見市）"
 description: "町中華で飲ろうぜ #250 リクエストSP（2023-07-17 BS-TBS）で紹介された中華「珍来」（埼玉県富士見市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-ab5fdf4c-20230717"
 name: "珍来"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "タルトメッセ"
+title: "WEST.が行った「タルトメッセ」"
 description: "雑誌の取材でWEST.のメンバー（濵田崇裕以外）が訪れたタルトの店（ファンブログによる）。"
 shop_id: "west-70e7c2c5-"
 name: "タルトメッセ"

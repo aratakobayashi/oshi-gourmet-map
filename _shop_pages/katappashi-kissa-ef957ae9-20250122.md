@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶エリート"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶エリート」（大阪府枚方市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶エリート」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶エリート」（大阪府枚方市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ef957ae9-20250122"
 name: "喫茶エリート"
 genre: "cafe"

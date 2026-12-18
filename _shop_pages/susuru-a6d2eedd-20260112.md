@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "えーちゃん食堂"
-description: "susuruのYouTubeで紹介されたラーメン「えーちゃん食堂」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「えーちゃん食堂」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「えーちゃん食堂」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-a6d2eedd-20260112"
 name: "えーちゃん食堂"
 genre: "ramen"

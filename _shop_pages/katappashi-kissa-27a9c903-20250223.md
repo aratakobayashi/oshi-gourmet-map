@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶ロータリー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶ロータリー」（大阪府泉南郡岬町）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶ロータリー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶ロータリー」（大阪府泉南郡岬町）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-27a9c903-20250223"
 name: "喫茶ロータリー"
 genre: "cafe"

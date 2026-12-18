@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "百味"
+title: "『夕焼け酒場』に出てきた「百味」（所沢市）"
 description: "夕焼け酒場 #86 所沢「百味」（2016年 BS-TBS）で紹介された居酒屋「百味」（埼玉県所沢市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-3d686889-"
 name: "百味"

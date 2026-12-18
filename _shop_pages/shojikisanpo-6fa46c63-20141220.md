@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "CAFE FACON 代官山店"
+title: "『有吉くんの正直さんぽ』に出てきた「CAFE FACON 代官山店」（渋谷区）"
 description: "有吉くんの正直さんぽ 代官山・中目黒の路地裏グルメ探索SP！（2014-12-20 フジテレビ）で紹介されたカフェ「CAFE FACON 代官山店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "shojikisanpo-6fa46c63-20141220"
 name: "CAFE FACON 代官山店"

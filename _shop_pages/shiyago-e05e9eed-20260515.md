@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コメダ珈琲店 栄鉄砲町店"
-description: "shiyagoのYouTubeで紹介されたカフェ「コメダ珈琲店 栄鉄砲町店」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「コメダ珈琲店 栄鉄砲町店」"
+description: "しやごちゃんねるのYouTubeで紹介されたカフェ「コメダ珈琲店 栄鉄砲町店」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-e05e9eed-20260515"
 name: "コメダ珈琲店 栄鉄砲町店"
 genre: "cafe"

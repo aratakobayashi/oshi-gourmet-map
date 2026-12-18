@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "GOGIIYAGI 肉の物語"
+title: "『人生最高レストラン』に出てきた「GOGIIYAGI 肉の物語」（新宿区）"
 description: "人生最高レストラン ごちそう様 ゆうちゃみさん（2025-04-19 TBS）で紹介された食事「GOGIIYAGI 肉の物語」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-46bff1d0-20250419"
 name: "GOGIIYAGI 肉の物語"

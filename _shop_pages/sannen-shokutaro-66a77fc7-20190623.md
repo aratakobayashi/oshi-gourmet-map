@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "わんこそば たち花"
-description: "sannen_shokutaroのYouTubeで紹介された和食「わんこそば たち花」（神奈川県横浜市神奈川区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「わんこそば たち花」"
+description: "三年食太郎のYouTubeで紹介された和食「わんこそば たち花」（神奈川県横浜市神奈川区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-66a77fc7-20190623"
 name: "わんこそば たち花"
 genre: "washoku"

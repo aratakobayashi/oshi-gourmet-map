@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ココフル カフェ (cocofulu cafe)"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ココフル カフェ (cocofulu cafe)」（東京都北区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ココフル カフェ (cocofulu cafe)」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ココフル カフェ (cocofulu cafe)」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-c0bd2740-20260306"
 name: "ココフル カフェ (cocofulu cafe)"
 genre: "cafe"

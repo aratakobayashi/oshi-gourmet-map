@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "花かんざし"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「花かんざし」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年2月11日放送）の「おまけグルメ」企画で、中島裕翔・奈緒と味わった「どら焼きの皮」の和菓子店。"
 shop_id: "kinkikids-3b3cb1ab-20220211"
 name: "花かんざし"

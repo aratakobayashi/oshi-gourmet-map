@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "丸善"
-description: "susuruのYouTubeで紹介されたラーメン「丸善」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「丸善」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「丸善」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-cbcffab9-20260426"
 name: "丸善"
 genre: "ramen"

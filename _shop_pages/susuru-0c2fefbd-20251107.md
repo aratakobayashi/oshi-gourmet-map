@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "中華そば光"
-description: "susuruのYouTubeで紹介されたラーメン「中華そば光」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「中華そば光」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「中華そば光」（神奈川県川崎市中原区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-0c2fefbd-20251107"
 name: "中華そば光"
 genre: "ramen"

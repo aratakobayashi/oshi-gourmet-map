@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "人宿酒場TAKUNOMI"
-description: "shiyagoのYouTubeで紹介された居酒屋「人宿酒場TAKUNOMI」（静岡県静岡市葵区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「人宿酒場TAKUNOMI」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「人宿酒場TAKUNOMI」（静岡県静岡市葵区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-4f32febc-20250416"
 name: "人宿酒場TAKUNOMI"
 genre: "izakaya"

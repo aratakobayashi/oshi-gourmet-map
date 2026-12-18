@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "撮影地:第一牧志公設市場"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「撮影地:第一牧志公設市場」（沖縄県那覇市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「撮影地:第一牧志公設市場」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「撮影地:第一牧志公設市場」（沖縄県那覇市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-55d8fc75-20250111"
 name: "撮影地:第一牧志公設市場"
 genre: "cafe"

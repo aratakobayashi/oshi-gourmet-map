@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "dish-tokyogastronomycafe"
+title: "『人生最高レストラン』に出てきた「dish-tokyogastronomycafe」（渋谷区）"
 description: "人生最高レストラン #184 ごちそう様 児嶋一哉さん（2020-11-14 TBS）で紹介されたカフェ「dish-tokyogastronomycafe」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-e4be4ebf-20201114"
 name: "dish-tokyogastronomycafe"

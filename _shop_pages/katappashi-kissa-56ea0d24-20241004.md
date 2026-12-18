@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒーガーデン 守口店"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒーガーデン 守口店」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒーガーデン 守口店」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒーガーデン 守口店」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-56ea0d24-20241004"
 name: "コーヒーガーデン 守口店"
 genre: "cafe"

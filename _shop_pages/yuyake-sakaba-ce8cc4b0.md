@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥しづ"
+title: "『夕焼け酒場』に出てきた「鳥しづ」（新宿区）"
 description: "夕焼け酒場 #9 新宿区神楽坂「鳥しづ」（2014年 BS-TBS）で紹介された居酒屋「鳥しづ」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ce8cc4b0-"
 name: "鳥しづ"

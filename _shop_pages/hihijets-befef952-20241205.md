@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Trattoria CIAORO"
+title: "HiHi Jetsが行った「Trattoria CIAORO」"
 description: "作間龍斗が『ヒルナンデス！』で訪れたお店。"
 shop_id: "hihijets-befef952-20241205"
 name: "Trattoria CIAORO"

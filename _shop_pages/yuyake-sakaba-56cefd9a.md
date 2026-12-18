@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "どじょっこ"
+title: "『夕焼け酒場』に出てきた「どじょっこ」（荒川区）"
 description: "夕焼け酒場 #219 荒川区町屋「どじょっこ」（2019年 BS-TBS）で紹介された居酒屋「どじょっこ」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-56cefd9a-"
 name: "どじょっこ"

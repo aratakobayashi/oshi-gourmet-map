@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "九四六屋"
+title: "『夕焼け酒場』に出てきた「九四六屋」（渋谷区）"
 description: "夕焼け酒場 #281 渋谷区「九四六屋（くしろや）」（2020年 BS-TBS）で紹介された居酒屋「九四六屋」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-cda41afa-"
 name: "九四六屋"

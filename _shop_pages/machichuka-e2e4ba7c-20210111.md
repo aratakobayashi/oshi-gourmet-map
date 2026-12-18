@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "金華"
+title: "『町中華で飲ろうぜ』に出てきた「金華」（足立区）"
 description: "町中華で飲ろうぜ #113 綾瀬編（2021-01-11 BS-TBS）で紹介された中華「金華」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e2e4ba7c-20210111"
 name: "金華"

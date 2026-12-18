@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Hobar Kitchen"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Hobar Kitchen」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Hobar Kitchen」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Hobar Kitchen」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-33642f42-20250327"
 name: "Hobar Kitchen"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "JINNAN CAFE（ジンナンカフェ）渋谷"
+title: "SMAPが行った「JINNAN CAFE（ジンナンカフェ）渋谷」"
 description: "『日曜日の初耳学』（2023年1月22日放送）で木村拓哉が林修のインタビューを受け、中島健人も訪れた渋谷のカフェ。"
 shop_id: "smap-jinnan_cafe-"
 name: "JINNAN CAFE（ジンナンカフェ）渋谷"

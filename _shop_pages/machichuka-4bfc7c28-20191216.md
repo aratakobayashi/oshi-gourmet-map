@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大陸"
+title: "『町中華で飲ろうぜ』に出てきた「大陸」（北区）"
 description: "町中華で飲ろうぜ #45 赤羽編（2019-12-16 BS-TBS）で紹介された中華「大陸」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-4bfc7c28-20191216"
 name: "大陸"

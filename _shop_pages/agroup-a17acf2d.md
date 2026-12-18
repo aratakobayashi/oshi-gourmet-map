@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "あたりや"
+title: "Aぇ!groupが行った「あたりや」"
 description: "なにわ男子の公式YouTubeの「横山会第2弾」（2025年1月、撮影は2024年12月24日）で、横山裕の地元・此花区の行きつけとして訪れたお好み焼き店。"
 shop_id: "agroup-a17acf2d-"
 name: "あたりや"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ブラウン喫茶デルコッファー"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ブラウン喫茶デルコッファー」（東京都墨田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ブラウン喫茶デルコッファー」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ブラウン喫茶デルコッファー」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-c7ea8d31-20240913"
 name: "ブラウン喫茶デルコッファー"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "PARC"
-description: "harapeko_twinsのYouTubeで紹介された食事「PARC」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「PARC」"
+description: "はらぺこツインズのYouTubeで紹介された食事「PARC」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-ed3d8d9e-20181130"
 name: "PARC"
 genre: "shokuji"

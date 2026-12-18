@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Italian table BENCIA イタリアンテーブル ベンシア"
+title: "『メシドラ』に出てきた「Italian table BENCIA イタリアンテーブル ベンシア」（越谷市）"
 description: "『メシドラ』の越谷市の回（2024年9月7日放送）で、兼近大樹・満島真之介・森田剛が訪れた店。"
 shop_id: "meshidora-fd5c407b-20240907"
 name: "Italian table BENCIA イタリアンテーブル ベンシア"

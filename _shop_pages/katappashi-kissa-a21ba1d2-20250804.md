@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Franc et elegant YUZUYA CAFE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Franc et elegant YUZUYA CAFE」（大阪府箕面市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Franc et elegant YUZUYA CAFE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Franc et elegant YUZUYA CAFE」（大阪府箕面市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a21ba1d2-20250804"
 name: "Franc et elegant YUZUYA CAFE"
 genre: "cafe"

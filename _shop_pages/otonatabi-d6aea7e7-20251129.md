@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚屋 Fish.K"
+title: "『おとな旅あるき旅』に出てきた「魚屋 Fish.K」（堺市堺区）"
 description: "おとな旅あるき旅 第810回 大阪・堺（2025-11-29 テレビ大阪）で紹介された居酒屋「魚屋 Fish.K」（大阪府堺市堺区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-d6aea7e7-20251129"
 name: "魚屋 Fish.K"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珍来亭"
-description: "gyoza_tvのYouTubeで紹介された中華「珍来亭」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「珍来亭」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介された中華「珍来亭」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-daf0fc5b-20260926"
 name: "珍来亭"
 genre: "chuka"

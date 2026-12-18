@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "SunDolce（サンドルチェ）"
+title: "ACEesが行った「SunDolce（サンドルチェ）」"
 description: "那須雄登が『ヒルナンデス！』で訪れたお店。"
 shop_id: "acees-d0bb0aac-20260716"
 name: "SunDolce（サンドルチェ）"

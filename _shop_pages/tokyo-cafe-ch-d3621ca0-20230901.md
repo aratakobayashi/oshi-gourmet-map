@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "VENUTS"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「VENUTS」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「VENUTS」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「VENUTS」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-d3621ca0-20230901"
 name: "VENUTS"
 genre: "cafe"

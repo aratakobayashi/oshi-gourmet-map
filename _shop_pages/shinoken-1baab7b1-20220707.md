@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "すし 銚子丸 八柱店"
-description: "shinokenのYouTubeで紹介された和食「すし 銚子丸 八柱店」（千葉県松戸市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「すし 銚子丸 八柱店」"
+description: "しのけん大食いのYouTubeで紹介された和食「すし 銚子丸 八柱店」（千葉県松戸市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-1baab7b1-20220707"
 name: "すし 銚子丸 八柱店"
 genre: "washoku"

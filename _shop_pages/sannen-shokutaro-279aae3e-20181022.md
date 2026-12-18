@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CHERRY BURGER"
-description: "sannen_shokutaroのYouTubeで紹介された食事「CHERRY BURGER」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「CHERRY BURGER」"
+description: "三年食太郎のYouTubeで紹介された食事「CHERRY BURGER」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-279aae3e-20181022"
 name: "CHERRY BURGER"
 genre: "shokuji"

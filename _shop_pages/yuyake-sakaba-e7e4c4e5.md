@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "くらら"
+title: "『夕焼け酒場』に出てきた「くらら」（杉並区）"
 description: "夕焼け酒場 #48 高円寺「くらら」（2015年 BS-TBS）で紹介された居酒屋「くらら」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-e7e4c4e5-"
 name: "くらら"

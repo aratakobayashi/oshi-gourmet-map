@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コメコノトリコ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コメコノトリコ」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コメコノトリコ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コメコノトリコ」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-2d7549f5-20251005"
 name: "コメコノトリコ"
 genre: "cafe"

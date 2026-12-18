@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "来華"
+title: "『町中華で飲ろうぜ』に出てきた「来華」（墨田区）"
 description: "町中華で飲ろうぜ #64 押上編（2020-03-02 BS-TBS）で紹介された中華「来華」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-cc7b5d35-20200302"
 name: "来華"

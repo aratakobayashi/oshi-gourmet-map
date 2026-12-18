@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Go-En Project"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Go-En Project」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Go-En Project」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Go-En Project」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-449953ca-20241102"
 name: "Go-En Project"
 genre: "cafe"

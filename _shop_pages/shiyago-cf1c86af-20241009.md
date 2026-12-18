@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ろばた鎌蔵のらくろ"
-description: "shiyagoのYouTubeで紹介された居酒屋「ろばた鎌蔵のらくろ」（青森県青森市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「ろばた鎌蔵のらくろ」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「ろばた鎌蔵のらくろ」（青森県青森市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-cf1c86af-20241009"
 name: "ろばた鎌蔵のらくろ"
 genre: "izakaya"

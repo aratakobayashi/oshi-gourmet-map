@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚謙"
+title: "『夕焼け酒場』に出てきた「魚謙」（目黒区）"
 description: "夕焼け酒場 #253 目黒区「魚謙」（2019年 BS-TBS）で紹介された和食「魚謙」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-0caebe55-"
 name: "魚謙"

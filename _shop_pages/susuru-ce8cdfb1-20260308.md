@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "大総家"
-description: "susuruのYouTubeで紹介されたラーメン「大総家」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「大総家」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「大総家」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-ce8cdfb1-20260308"
 name: "大総家"
 genre: "ramen"

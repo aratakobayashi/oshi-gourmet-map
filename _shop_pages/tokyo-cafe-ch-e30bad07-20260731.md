@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "nomaru bake"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「nomaru bake」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「nomaru bake」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「nomaru bake」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e30bad07-20260731"
 name: "nomaru bake"
 genre: "cafe"

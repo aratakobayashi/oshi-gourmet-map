@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ブンカ堂"
+title: "『夕焼け酒場』に出てきた「ブンカ堂」（葛飾区）"
 description: "夕焼け酒場 #260 葛飾区「ブンカ堂」（2019年 BS-TBS）で紹介された居酒屋「ブンカ堂」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-c8961dee-"
 name: "ブンカ堂"

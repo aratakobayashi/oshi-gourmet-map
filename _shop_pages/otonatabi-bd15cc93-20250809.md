@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Japanese SAKE BAR"
+title: "『おとな旅あるき旅』に出てきた「Japanese SAKE BAR」（京都市東山区）"
 description: "おとな旅あるき旅 第794回 夏の京都 2（2025-08-09 テレビ大阪）で紹介された居酒屋「Japanese SAKE BAR」（京都府京都市東山区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-bd15cc93-20250809"
 name: "Japanese SAKE BAR"

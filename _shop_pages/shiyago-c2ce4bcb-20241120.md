@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "箱根居酒屋 鈴鹿"
-description: "shiyagoのYouTubeで紹介された居酒屋「箱根居酒屋 鈴鹿」（神奈川県足柄下郡箱根町）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「箱根居酒屋 鈴鹿」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「箱根居酒屋 鈴鹿」（神奈川県足柄下郡箱根町）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-c2ce4bcb-20241120"
 name: "箱根居酒屋 鈴鹿"
 genre: "izakaya"

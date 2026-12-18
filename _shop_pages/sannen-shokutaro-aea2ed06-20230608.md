@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "炭火やきとり 萩"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「炭火やきとり 萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「炭火やきとり 萩」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「炭火やきとり 萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-aea2ed06-20230608"
 name: "炭火やきとり 萩"
 genre: "izakaya"

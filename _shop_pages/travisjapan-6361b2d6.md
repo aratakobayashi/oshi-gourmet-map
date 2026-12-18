@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "もつ鍋 仙頭"
+title: "Travis Japanが行った「もつ鍋 仙頭」"
 description: "Travis JapanがジュニアCHANNELの「【福岡絶品グルメ】少数派だけが食べられるサバイバル！」（2019年9月）で訪れたもつ鍋店。松倉海斗がもつ鍋を食べた。"
 shop_id: "travisjapan-6361b2d6-"
 name: "もつ鍋 仙頭"

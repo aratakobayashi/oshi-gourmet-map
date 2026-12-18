@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "城崎ジェラートカフェChaya"
+title: "『有吉くんの正直さんぽ』に出てきた「城崎ジェラートカフェChaya」（豊岡市）"
 description: "有吉くんの正直さんぽ 新春さんぽ初めin城崎温泉（2018-01-02 フジテレビ）で紹介されたカフェ「城崎ジェラートカフェChaya」（兵庫県豊岡市）。推し活グルメ巡礼スポット。"
 shop_id: "shojikisanpo-42c8fe4c-20180102"
 name: "城崎ジェラートカフェChaya"

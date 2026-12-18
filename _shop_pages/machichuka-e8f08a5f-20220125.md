@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "陳民"
+title: "『町中華で飲ろうぜ』に出てきた「陳民」（品川区）"
 description: "町中華で飲ろうぜ #170 目黒編（2022-01-25 BS-TBS）で紹介された中華「陳民」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e8f08a5f-20220125"
 name: "陳民"

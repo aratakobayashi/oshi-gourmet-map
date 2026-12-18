@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Railside Cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Railside Cafe」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Railside Cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Railside Cafe」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-cd969c66-20250303"
 name: "Railside Cafe"
 genre: "cafe"

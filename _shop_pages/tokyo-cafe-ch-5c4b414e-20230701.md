@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "世界のパン「パダリア」"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「世界のパン「パダリア」」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「世界のパン「パダリア」」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「世界のパン「パダリア」」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-5c4b414e-20230701"
 name: "世界のパン「パダリア」"
 genre: "cafe"

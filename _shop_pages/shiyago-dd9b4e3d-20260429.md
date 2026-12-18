@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "牡蠣と肉と酒 MURO"
-description: "shiyagoのYouTubeで紹介された居酒屋「牡蠣と肉と酒 MURO」（広島県広島市中区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「牡蠣と肉と酒 MURO」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「牡蠣と肉と酒 MURO」（広島県広島市中区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-dd9b4e3d-20260429"
 name: "牡蠣と肉と酒 MURO"
 genre: "izakaya"

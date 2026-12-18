@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "蘭州陳記牛肉麺 池袋本店"
-description: "max_suzukiのYouTubeで紹介された食事「蘭州陳記牛肉麺 池袋本店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「蘭州陳記牛肉麺 池袋本店」"
+description: "MAX鈴木のYouTubeで紹介された食事「蘭州陳記牛肉麺 池袋本店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-a9bc0f44-20250806"
 name: "蘭州陳記牛肉麺 池袋本店"
 genre: "shokuji"

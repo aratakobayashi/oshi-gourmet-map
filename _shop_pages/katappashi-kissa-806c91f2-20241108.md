@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ ガーデン グランディス"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ ガーデン グランディス」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ ガーデン グランディス」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ ガーデン グランディス」（大阪府岸和田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-806c91f2-20241108"
 name: "カフェ ガーデン グランディス"
 genre: "cafe"

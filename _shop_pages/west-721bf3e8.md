@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "泥人形"
+title: "WEST.が行った「泥人形」"
 description: "WEST.の濵田崇裕が公式YouTubeの企画「喫茶と濵田。」#003（2024年6月）で訪れた喫茶店。"
 shop_id: "west-721bf3e8-"
 name: "泥人形"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "隠れ家・鶏DINING 杉六"
+title: "『夕焼け酒場』に出てきた「隠れ家・鶏DINING 杉六」（江東区）"
 description: "夕焼け酒場 #591 江東区門前仲町「杉六」（2026年 BS-TBS）で紹介された居酒屋「隠れ家・鶏DINING 杉六」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-8eb28733-"
 name: "隠れ家・鶏DINING 杉六"

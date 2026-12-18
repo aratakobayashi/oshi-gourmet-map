@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶ノーチェ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶ノーチェ」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶ノーチェ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶ノーチェ」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-fa9ef75c-20260628"
 name: "喫茶ノーチェ"
 genre: "cafe"

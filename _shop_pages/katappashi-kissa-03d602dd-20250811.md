@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶バンカ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶バンカ」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶バンカ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶バンカ」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-03d602dd-20250811"
 name: "喫茶バンカ"
 genre: "cafe"

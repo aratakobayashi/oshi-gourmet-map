@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cocoiro(ココイロ) 東大阪店"
-description: "harapeko_twinsのYouTubeで紹介された食事「Cocoiro(ココイロ) 東大阪店」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「Cocoiro(ココイロ) 東大阪店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「Cocoiro(ココイロ) 東大阪店」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-bd903966-20190802"
 name: "Cocoiro(ココイロ) 東大阪店"
 genre: "shokuji"

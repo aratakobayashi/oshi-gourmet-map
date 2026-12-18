@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "扶餘(プヨ)仙台東口店"
-description: "harapeko_twinsのYouTubeで紹介された食事「扶餘(プヨ)仙台東口店」（宮城県仙台市若林区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「扶餘(プヨ)仙台東口店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「扶餘(プヨ)仙台東口店」（宮城県仙台市若林区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-7d412f76-20260905"
 name: "扶餘(プヨ)仙台東口店"
 genre: "shokuji"

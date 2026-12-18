@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "栗のいえ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「栗のいえ」（茨城県笠間市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「栗のいえ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「栗のいえ」（茨城県笠間市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-96fdc2d1-20241012"
 name: "栗のいえ"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "牡蠣小屋居酒屋 牡蠣狂イ。"
-description: "shiyagoのYouTubeで紹介された居酒屋「牡蠣小屋居酒屋 牡蠣狂イ。」（広島県広島市南区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「牡蠣小屋居酒屋 牡蠣狂イ。」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「牡蠣小屋居酒屋 牡蠣狂イ。」（広島県広島市南区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-f3e5e5db-20260429"
 name: "牡蠣小屋居酒屋 牡蠣狂イ。"
 genre: "izakaya"

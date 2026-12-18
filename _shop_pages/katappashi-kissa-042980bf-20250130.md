@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe Pine_tree"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe Pine_tree」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe Pine_tree」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe Pine_tree」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-042980bf-20250130"
 name: "cafe Pine_tree"
 genre: "cafe"

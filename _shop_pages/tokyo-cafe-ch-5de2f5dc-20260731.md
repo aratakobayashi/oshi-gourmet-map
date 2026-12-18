@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "FEBRUARY COFFEE ROASTERY"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「FEBRUARY COFFEE ROASTERY」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「FEBRUARY COFFEE ROASTERY」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「FEBRUARY COFFEE ROASTERY」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-5de2f5dc-20260731"
 name: "FEBRUARY COFFEE ROASTERY"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SAD CAFE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「SAD CAFE」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「SAD CAFE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「SAD CAFE」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-006894aa-20260712"
 name: "SAD CAFE"
 genre: "cafe"

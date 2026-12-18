@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "大輝家直系家系ラーメン 大総家 神田店"
-description: "max_suzukiのYouTubeで紹介されたラーメン「大輝家直系家系ラーメン 大総家 神田店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「大輝家直系家系ラーメン 大総家 神田店」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「大輝家直系家系ラーメン 大総家 神田店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-61abae32-20260830"
 name: "大輝家直系家系ラーメン 大総家 神田店"
 genre: "ramen"

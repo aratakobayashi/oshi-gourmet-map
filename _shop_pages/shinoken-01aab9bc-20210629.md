@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "イタリアン ピザ レストラン トスカーナ"
-description: "shinokenのYouTubeで紹介された食事「イタリアン ピザ レストラン トスカーナ」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「イタリアン ピザ レストラン トスカーナ」"
+description: "しのけん大食いのYouTubeで紹介された食事「イタリアン ピザ レストラン トスカーナ」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-01aab9bc-20210629"
 name: "イタリアン ピザ レストラン トスカーナ"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶アザリア"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶アザリア」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶アザリア」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶アザリア」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a358e531-20241126"
 name: "喫茶アザリア"
 genre: "cafe"

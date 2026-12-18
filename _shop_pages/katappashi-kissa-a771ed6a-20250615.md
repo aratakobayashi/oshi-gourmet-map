@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafeまろん"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafeまろん」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafeまろん」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafeまろん」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a771ed6a-20250615"
 name: "Cafeまろん"
 genre: "cafe"

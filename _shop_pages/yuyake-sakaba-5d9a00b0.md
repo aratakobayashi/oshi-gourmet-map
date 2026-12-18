@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "居酒屋 千"
+title: "『夕焼け酒場』に出てきた「居酒屋 千」（渋谷区）"
 description: "夕焼け酒場 #255 渋谷区「居酒屋千」（2019年 BS-TBS）で紹介された居酒屋「居酒屋 千」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-5d9a00b0-"
 name: "居酒屋 千"

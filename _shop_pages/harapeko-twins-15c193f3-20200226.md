@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "銀座沼津港"
-description: "harapeko_twinsのYouTubeで紹介された和食「銀座沼津港」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「銀座沼津港」"
+description: "はらぺこツインズのYouTubeで紹介された和食「銀座沼津港」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-15c193f3-20200226"
 name: "銀座沼津港"
 genre: "washoku"

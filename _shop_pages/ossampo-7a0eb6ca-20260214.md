@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Craft Beer Cafe Imazato"
+title: "『大阪おっさんぽ』に出てきた「Craft Beer Cafe Imazato」（大阪市東成区）"
 description: "大阪おっさんぽ 今回のおっさんぽの舞台は…\"今里\"（2026-02-14 テレビ大阪）で紹介されたカフェ「Craft Beer Cafe Imazato」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
 shop_id: "ossampo-7a0eb6ca-20260214"
 name: "Craft Beer Cafe Imazato"

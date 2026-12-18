@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "忠治"
+title: "『吉田類の酒場放浪記』に出てきた「忠治」（葛飾区）"
 description: "吉田類の酒場放浪記 #761 青砥駅「忠治」（2017-01-09 BS-TBS）で紹介された居酒屋「忠治」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-a31fb3fa-20170109"
 name: "忠治"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "秋葉原パセラ昭和通り館"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「秋葉原パセラ昭和通り館」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「秋葉原パセラ昭和通り館」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「秋葉原パセラ昭和通り館」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-95fdb3cf-20190313"
 name: "秋葉原パセラ昭和通り館"
 genre: "ramen"

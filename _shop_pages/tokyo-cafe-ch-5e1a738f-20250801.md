@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Donut and Meatball KEOkeo"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Donut and Meatball KEOkeo」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Donut and Meatball KEOkeo」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Donut and Meatball KEOkeo」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-5e1a738f-20250801"
 name: "Donut and Meatball KEOkeo"
 genre: "cafe"

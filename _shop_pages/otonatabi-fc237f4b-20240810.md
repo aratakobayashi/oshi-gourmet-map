@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "BAR DE GOZAR"
+title: "『おとな旅あるき旅』に出てきた「BAR DE GOZAR」（神戸市北区）"
 description: "おとな旅あるき旅 第744回 兵庫・有馬（2024-08-10 テレビ大阪）で紹介された居酒屋「BAR DE GOZAR」（兵庫県神戸市北区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-fc237f4b-20240810"
 name: "BAR DE GOZAR"

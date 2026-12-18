@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コピマルコーヒー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コピマルコーヒー」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コピマルコーヒー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コピマルコーヒー」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ecf8d812-20241218"
 name: "コピマルコーヒー"
 genre: "cafe"

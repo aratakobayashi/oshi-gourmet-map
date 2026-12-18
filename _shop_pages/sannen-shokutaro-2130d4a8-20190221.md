@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "俵飯"
-description: "sannen_shokutaroのYouTubeで紹介された和食「俵飯」（東京都小金井市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「俵飯」"
+description: "三年食太郎のYouTubeで紹介された和食「俵飯」（東京都小金井市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-2130d4a8-20190221"
 name: "俵飯"
 genre: "washoku"

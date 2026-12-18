@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "松"
+title: "『夕焼け酒場』に出てきた「松」（世田谷区）"
 description: "夕焼け酒場 #421 世田谷区下北沢「松 下北沢」（2023年 BS-TBS）で紹介された居酒屋「松」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-7b2224ef-"
 name: "松"

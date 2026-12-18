@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "筆と珈琲"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「筆と珈琲」（大阪府茨木市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「筆と珈琲」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「筆と珈琲」（大阪府茨木市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-bf19906a-20250916"
 name: "筆と珈琲"
 genre: "cafe"

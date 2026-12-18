@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "パーラーシシド"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「パーラーシシド」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「パーラーシシド」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「パーラーシシド」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e6bf0d7f-20260731"
 name: "パーラーシシド"
 genre: "cafe"

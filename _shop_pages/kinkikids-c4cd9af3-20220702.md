@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "赤坂おんがね"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「赤坂おんがね」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2022年7月2日放送）の韓国グルメ企画で、勝地涼と味わったサムゲタンの店。"
 shop_id: "kinkikids-c4cd9af3-20220702"
 name: "赤坂おんがね"

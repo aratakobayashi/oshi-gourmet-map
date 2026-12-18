@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "目黒ひいらぎ 学芸大学東口店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「目黒ひいらぎ 学芸大学東口店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「目黒ひいらぎ 学芸大学東口店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「目黒ひいらぎ 学芸大学東口店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-dbf5dd14-20230106"
 name: "目黒ひいらぎ 学芸大学東口店"
 genre: "cafe"

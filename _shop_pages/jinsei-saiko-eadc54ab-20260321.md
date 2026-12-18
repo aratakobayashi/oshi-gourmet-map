@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "cafe' na."
+title: "『人生最高レストラン』に出てきた「cafe' na.」（渋谷区）"
 description: "人生最高レストラン ごちそう様 斎藤工さん（2026-03-21 TBS）で紹介されたカフェ「cafe' na.」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-eadc54ab-20260321"
 name: "cafe' na."

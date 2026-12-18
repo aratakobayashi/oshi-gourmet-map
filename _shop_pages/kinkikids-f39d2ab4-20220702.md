@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ホンスチュクミ 新宿店"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「ホンスチュクミ 新宿店」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2022年7月2日放送）の韓国グルメ企画で、勝地涼と味わったチュクミ（イイダコ）の店。"
 shop_id: "kinkikids-f39d2ab4-20220702"
 name: "ホンスチュクミ 新宿店"

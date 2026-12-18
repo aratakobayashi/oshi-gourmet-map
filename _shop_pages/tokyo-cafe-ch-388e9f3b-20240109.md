@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe Andante"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「cafe Andante」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「cafe Andante」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「cafe Andante」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-388e9f3b-20240109"
 name: "cafe Andante"
 genre: "cafe"

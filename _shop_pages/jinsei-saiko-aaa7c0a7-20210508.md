@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "GOLD RU$H"
+title: "『人生最高レストラン』に出てきた「GOLD RU$H」（渋谷区）"
 description: "人生最高レストラン #206 ごちそう様 チョコレートプラネット 長田庄平さん・松尾駿さん（2021-05-08 TBS）で紹介された食事「GOLD RU$H」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-aaa7c0a7-20210508"
 name: "GOLD RU$H"

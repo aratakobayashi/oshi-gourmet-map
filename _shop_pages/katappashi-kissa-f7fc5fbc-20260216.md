@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cake cafe anosa"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cake cafe anosa」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cake cafe anosa」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cake cafe anosa」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f7fc5fbc-20260216"
 name: "Cake cafe anosa"
 genre: "cafe"

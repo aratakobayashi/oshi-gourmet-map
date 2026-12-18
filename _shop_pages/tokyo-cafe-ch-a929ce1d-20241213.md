@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "クリスマス亭"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「クリスマス亭」（東京都調布市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「クリスマス亭」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「クリスマス亭」（東京都調布市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a929ce1d-20241213"
 name: "クリスマス亭"
 genre: "cafe"

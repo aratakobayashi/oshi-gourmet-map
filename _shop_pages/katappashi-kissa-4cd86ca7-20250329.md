@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafe Tokiona"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafe Tokiona」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafe Tokiona」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafe Tokiona」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-4cd86ca7-20250329"
 name: "Cafe Tokiona"
 genre: "cafe"

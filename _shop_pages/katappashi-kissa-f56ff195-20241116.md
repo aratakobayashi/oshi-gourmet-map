@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Sweets&Bar 悠"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「Sweets&Bar 悠」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Sweets&Bar 悠」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「Sweets&Bar 悠」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f56ff195-20241116"
 name: "Sweets&Bar 悠"
 genre: "sweets"

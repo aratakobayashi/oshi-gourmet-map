@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "PATH"
+title: "『人生最高レストラン』に出てきた「PATH」（渋谷区）"
 description: "人生最高レストラン #222 ごちそう様 奈緒さん（2021-09-04 TBS）で紹介された食事「PATH」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-c0e2b616-20210904"
 name: "PATH"

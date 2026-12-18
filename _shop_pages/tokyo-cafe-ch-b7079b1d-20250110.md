@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "LIBERTÉ PÂTISSERIE BOULANGERIE 東京本店"
-description: "tokyo_cafe_chのYouTubeで紹介されたスイーツ「LIBERTÉ PÂTISSERIE BOULANGERIE 東京本店」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「LIBERTÉ PÂTISSERIE BOULANGERIE 東京本店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたスイーツ「LIBERTÉ PÂTISSERIE BOULANGERIE 東京本店」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-b7079b1d-20250110"
 name: "LIBERTÉ PÂTISSERIE BOULANGERIE 東京本店"
 genre: "sweets"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲専門店赤トンボ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲専門店赤トンボ」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲専門店赤トンボ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲専門店赤トンボ」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5d729a25-20250926"
 name: "珈琲専門店赤トンボ"
 genre: "cafe"

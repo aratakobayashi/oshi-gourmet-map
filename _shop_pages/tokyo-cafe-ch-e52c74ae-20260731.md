@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "パンとエスプレッソと GINZA LOUNGE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「パンとエスプレッソと GINZA LOUNGE」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「パンとエスプレッソと GINZA LOUNGE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「パンとエスプレッソと GINZA LOUNGE」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e52c74ae-20260731"
 name: "パンとエスプレッソと GINZA LOUNGE"
 genre: "cafe"

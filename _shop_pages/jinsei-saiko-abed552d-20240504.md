@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "博多DINING 伴ノ字"
+title: "『人生最高レストラン』に出てきた「博多DINING 伴ノ字」（福岡市博多区）"
 description: "人生最高レストラン ごちそう様 加藤清史郎さん（2024-05-04 TBS）で紹介されたスイーツ「博多DINING 伴ノ字」（福岡県福岡市博多区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-abed552d-20240504"
 name: "博多DINING 伴ノ字"

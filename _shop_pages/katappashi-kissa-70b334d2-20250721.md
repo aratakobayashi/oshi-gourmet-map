@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "久國紅仙堂Cobeni店"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「久國紅仙堂Cobeni店」（大阪府箕面市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「久國紅仙堂Cobeni店」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「久國紅仙堂Cobeni店」（大阪府箕面市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-70b334d2-20250721"
 name: "久國紅仙堂Cobeni店"
 genre: "sweets"

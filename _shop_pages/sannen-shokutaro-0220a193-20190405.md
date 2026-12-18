@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "たくぞうのらーめん"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「たくぞうのらーめん」（埼玉県さいたま市南区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「たくぞうのらーめん」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「たくぞうのらーめん」（埼玉県さいたま市南区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-0220a193-20190405"
 name: "たくぞうのらーめん"
 genre: "ramen"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "芋屋金次郎 高知本店"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「芋屋金次郎 高知本店」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2022年4月23日放送）の高知特集で、広末涼子と味わった芋けんぴの店。"
 shop_id: "kinkikids-8a7a5dc6-20220423"
 name: "芋屋金次郎 高知本店"

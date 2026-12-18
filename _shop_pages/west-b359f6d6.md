@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鮨 りんだ"
+title: "WEST.が行った「鮨 りんだ」"
 description: "King & Princeの冠番組『キントレ』の企画「まかないハンター」（2025年11月22日放送）で、WEST.の桐山照史が永瀬廉と訪れた寿司店。"
 shop_id: "west-b359f6d6-"
 name: "鮨 りんだ"

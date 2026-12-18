@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「三星青蔥文化館」"
+title: "『孤独のグルメ』に出てきた「三星青蔥文化館」（宜蘭県）"
 description: "孤独のグルメ Season5 第4話で紹介された食事「三星青蔥文化館」（台湾宜蘭県）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-7cec1f08-"
 name: "三星青蔥文化館"

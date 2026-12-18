@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "タブチ(高円寺)"
-description: "haijiのYouTubeで紹介された食事「タブチ(高円寺)」（東京都杉並区）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「タブチ(高円寺)」"
+description: "はいじぃ迷作劇場のYouTubeで紹介された食事「タブチ(高円寺)」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-bebee5c6-20251011"
 name: "タブチ(高円寺)"
 genre: "shokuji"

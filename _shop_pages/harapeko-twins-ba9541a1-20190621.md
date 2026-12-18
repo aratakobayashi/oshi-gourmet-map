@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "立川マシマシ9号店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「立川マシマシ9号店」（愛知県名古屋市西区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「立川マシマシ9号店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「立川マシマシ9号店」（愛知県名古屋市西区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-ba9541a1-20190621"
 name: "立川マシマシ9号店"
 genre: "ramen"

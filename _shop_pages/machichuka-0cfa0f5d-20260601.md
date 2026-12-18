@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "珍楽"
+title: "『町中華で飲ろうぜ』に出てきた「珍楽」（草加市）"
 description: "町中華で飲ろうぜ #399 ねじの日編（2026-06-01 BS-TBS）で紹介された中華「珍楽」（埼玉県草加市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-0cfa0f5d-20260601"
 name: "珍楽"

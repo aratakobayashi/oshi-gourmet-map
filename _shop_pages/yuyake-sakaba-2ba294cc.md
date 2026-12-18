@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "巌廻"
+title: "『夕焼け酒場』に出てきた「巌廻」（世田谷区）"
 description: "夕焼け酒場 #436 世田谷区桜新町「巌廻」（2023年 BS-TBS）で紹介された居酒屋「巌廻」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-2ba294cc-"
 name: "巌廻"

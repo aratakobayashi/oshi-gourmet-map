@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲館沸蘭$"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲館沸蘭$」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲館沸蘭$」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲館沸蘭$」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f3032f25-20260104"
 name: "珈琲館沸蘭$"
 genre: "cafe"

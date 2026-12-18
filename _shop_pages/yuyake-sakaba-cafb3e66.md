@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "煮込 蔦八"
+title: "『夕焼け酒場』に出てきた「煮込 蔦八」（大田区）"
 description: "夕焼け酒場 #129 大田区「煮込 蔦八」（2017年 BS-TBS）で紹介された居酒屋「煮込 蔦八」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-cafb3e66-"
 name: "煮込 蔦八"

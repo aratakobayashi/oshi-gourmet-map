@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "おいで"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「おいで」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「おいで」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「おいで」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-fd2f2829-20241222"
 name: "おいで"
 genre: "cafe"

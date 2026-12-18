@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "青竹手打ちラーメン 桂林 小山店"
-description: "max_suzukiのYouTubeで紹介されたラーメン「青竹手打ちラーメン 桂林 小山店」（栃木県小山市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「青竹手打ちラーメン 桂林 小山店」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「青竹手打ちラーメン 桂林 小山店」（栃木県小山市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-4bdafed2-20260606"
 name: "青竹手打ちラーメン 桂林 小山店"
 genre: "ramen"

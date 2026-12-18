@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "フィオレンティーナ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「フィオレンティーナ」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「フィオレンティーナ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「フィオレンティーナ」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-266ec1b4-20260213"
 name: "フィオレンティーナ"
 genre: "cafe"

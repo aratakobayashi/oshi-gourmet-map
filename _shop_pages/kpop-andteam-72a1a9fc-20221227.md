@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "すき焼割烹 日山"
+title: "&TEAMが行った「すき焼割烹 日山」"
 description: "JOがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-72a1a9fc-20221227"
 name: "すき焼割烹 日山"

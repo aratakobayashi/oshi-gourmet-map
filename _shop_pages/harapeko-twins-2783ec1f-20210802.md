@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン鷹の目 蒲田店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「ラーメン鷹の目 蒲田店」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ラーメン鷹の目 蒲田店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「ラーメン鷹の目 蒲田店」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-2783ec1f-20210802"
 name: "ラーメン鷹の目 蒲田店"
 genre: "ramen"

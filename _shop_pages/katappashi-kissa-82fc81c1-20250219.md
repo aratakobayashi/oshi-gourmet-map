@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "お食事カフェ asahi"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「お食事カフェ asahi」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「お食事カフェ asahi」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「お食事カフェ asahi」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-82fc81c1-20250219"
 name: "お食事カフェ asahi"
 genre: "cafe"

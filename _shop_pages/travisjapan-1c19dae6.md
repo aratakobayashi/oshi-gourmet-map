@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ラーメンどでん"
+title: "Travis Japanが行った「ラーメンどでん」"
 description: "Travis Japanの番組『Travis Japanのダンスだぜ!!』シーズン1第1話の埼玉ロケで登場した西川口のラーメン店。"
 shop_id: "travisjapan-1c19dae6-"
 name: "ラーメンどでん"

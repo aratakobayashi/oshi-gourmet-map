@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "餃子と大衆中華 まるい飯店"
-description: "gyoza_tvのYouTubeで紹介された中華「餃子と大衆中華 まるい飯店」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「餃子と大衆中華 まるい飯店」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介された中華「餃子と大衆中華 まるい飯店」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-724bfecc-20260321"
 name: "餃子と大衆中華 まるい飯店"
 genre: "chuka"

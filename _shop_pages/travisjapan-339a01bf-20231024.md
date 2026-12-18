@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "THE ROOF BBQ GARDEN"
+title: "Travis Japanが行った「THE ROOF BBQ GARDEN」"
 description: "宮近海斗・七五三掛龍也・松倉海斗がYouTubeの動画で訪れたお店。"
 shop_id: "travisjapan-339a01bf-20231024"
 name: "THE ROOF BBQ GARDEN"

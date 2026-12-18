@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ミユキ珈琲"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ミユキ珈琲」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ミユキ珈琲」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ミユキ珈琲」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1cb219da-20251010"
 name: "ミユキ珈琲"
 genre: "cafe"

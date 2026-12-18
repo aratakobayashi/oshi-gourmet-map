@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ファットバーガー 渋谷店"
-description: "harapeko_twinsのYouTubeで紹介された食事「ファットバーガー 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ファットバーガー 渋谷店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「ファットバーガー 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-cedc9ac9-20180601"
 name: "ファットバーガー 渋谷店"
 genre: "shokuji"

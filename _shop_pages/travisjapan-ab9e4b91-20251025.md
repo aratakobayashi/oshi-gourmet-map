@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "駄菓子屋リュウ君の店"
+title: "Travis Japanが行った「駄菓子屋リュウ君の店」"
 description: "松倉海斗が『キントレ（日本テレビ）』で訪れたお店。"
 shop_id: "travisjapan-ab9e4b91-20251025"
 name: "駄菓子屋リュウ君の店"

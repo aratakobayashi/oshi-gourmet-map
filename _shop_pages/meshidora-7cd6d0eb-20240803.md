@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "surfers逗子"
+title: "『メシドラ』に出てきた「surfers逗子」（逗子市）"
 description: "『メシドラ』の逗子市の回（2024年8月3日放送）で、兼近大樹・満島真之介・生瀬勝久が訪れた居酒屋の店。"
 shop_id: "meshidora-7cd6d0eb-20240803"
 name: "surfers逗子"

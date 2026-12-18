@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「いろり家」"
+title: "『孤独のグルメ』に出てきた「いろり家」（足柄下郡箱根町）"
 description: "孤独のグルメ Season4 第3話で紹介された焼肉「いろり家」（神奈川県足柄下郡箱根町）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-92ab84a8-"
 name: "いろり家"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶フレンド"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶フレンド」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶フレンド」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶フレンド」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5951e4a6-20250128"
 name: "喫茶フレンド"
 genre: "cafe"

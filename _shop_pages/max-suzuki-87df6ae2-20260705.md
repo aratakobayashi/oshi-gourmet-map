@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺屋 旭 錦糸町店"
-description: "max_suzukiのYouTubeで紹介されたラーメン「麺屋 旭 錦糸町店」（東京都墨田区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「麺屋 旭 錦糸町店」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「麺屋 旭 錦糸町店」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-87df6ae2-20260705"
 name: "麺屋 旭 錦糸町店"
 genre: "ramen"

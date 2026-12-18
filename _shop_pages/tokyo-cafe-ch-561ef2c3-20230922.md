@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "アトリエルル"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「アトリエルル」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「アトリエルル」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「アトリエルル」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-561ef2c3-20230922"
 name: "アトリエルル"
 genre: "cafe"

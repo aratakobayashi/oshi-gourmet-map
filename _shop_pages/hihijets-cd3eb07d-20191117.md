@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "清香園"
+title: "HiHi Jetsが行った「清香園」"
 description: "HiHi Jetsの髙橋優斗・井上瑞稀・猪狩蒼弥がジュニアCHANNELの「【真ん中争奪】横浜中華街で値段予想バトル！」（2019年11月）で訪れた横浜中華街の中華料理店。"
 shop_id: "hihijets-cd3eb07d-20191117"
 name: "清香園"

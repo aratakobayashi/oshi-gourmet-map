@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "さらばBAR"
+title: "『人生最高レストラン』に出てきた「さらばBAR」（品川区）"
 description: "人生最高レストラン ごちそう様 さらば青春の光（2024-07-06 TBS）で紹介された居酒屋「さらばBAR」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-1a2e1cd6-20240706"
 name: "さらばBAR"

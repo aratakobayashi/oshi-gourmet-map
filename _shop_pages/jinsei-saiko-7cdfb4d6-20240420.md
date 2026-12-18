@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Wonderful Tonight"
+title: "『人生最高レストラン』に出てきた「Wonderful Tonight」（世田谷区）"
 description: "人生最高レストラン ごちそう様 川口春奈さん（2024-04-20 TBS）で紹介された和食「Wonderful Tonight」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-7cdfb4d6-20240420"
 name: "Wonderful Tonight"

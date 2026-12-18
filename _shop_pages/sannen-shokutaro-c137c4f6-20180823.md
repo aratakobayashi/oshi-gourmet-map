@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "萩"
-description: "sannen_shokutaroのYouTubeで紹介された和食「萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「萩」"
+description: "三年食太郎のYouTubeで紹介された和食「萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-c137c4f6-20180823"
 name: "萩"
 genre: "washoku"

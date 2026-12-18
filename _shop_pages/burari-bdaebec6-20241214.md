@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "北千住fuji"
+title: "『ぶらり途中下車の旅』に出てきた「北千住fuji」（足立区）"
 description: "ぶらり途中下車の旅 日比谷線の旅 旅人：石井正則（2024-12-14 日本テレビ）で紹介された居酒屋「北千住fuji」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-bdaebec6-20241214"
 name: "北千住fuji"

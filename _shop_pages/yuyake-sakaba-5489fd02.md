@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥雅"
+title: "『夕焼け酒場』に出てきた「鳥雅」（杉並区）"
 description: "夕焼け酒場 #173 永福町「鳥雅」（2018年 BS-TBS）で紹介された居酒屋「鳥雅」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-5489fd02-"
 name: "鳥雅"

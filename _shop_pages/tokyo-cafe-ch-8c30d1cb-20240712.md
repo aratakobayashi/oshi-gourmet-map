@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "松之助 N.Y. 東京・代官山店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「松之助 N.Y. 東京・代官山店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「松之助 N.Y. 東京・代官山店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「松之助 N.Y. 東京・代官山店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-8c30d1cb-20240712"
 name: "松之助 N.Y. 東京・代官山店"
 genre: "cafe"

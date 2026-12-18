@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "家康"
-description: "shiyagoのYouTubeで紹介された居酒屋「家康」（岐阜県岐阜市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「家康」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「家康」（岐阜県岐阜市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-ea64d4ef-20250918"
 name: "家康"
 genre: "izakaya"
