@@ -1,5 +1,5 @@
 {%- comment -%}
-  遠くから行く人向けの「新幹線・飛行機と宿をまとめて予約」の箱（楽天トラベルとじゃらんのパックの入口。どちらも提携済み）。
+  遠くから行く人向けの「新幹線・飛行機と宿をまとめて予約」の箱（楽天トラベルのパックの入口。じゃらんパックの JR＋宿 はバリューコマースの成果の対象外なので出さない＝2026-12-18 確認）。
   使い方: {% include travel-pack.html key="会場キー" %}（ホテルのページの「じゃらん・楽天トラベルで探す」・会場ガイドの「泊まる」の章）
   飛行機のボタンは北海道・四国・九州・沖縄の会場だけ。沖縄はJRのボタンを出さない。値段・おすすめは書かない（行き先・日付はリンク先で選ぶ）。
   楽天ウェブサービスのデータ（宿の一覧）の箱とは別の箱にする。
@@ -15,8 +15,7 @@
   <p class="pack__n">遠くから行くときは、往復の{% if _jr %}新幹線・特急{% if _air %}や飛行機{% endif %}{% else %}飛行機{% endif %}と宿をいっしょに申し込めるパックもあります。出発地・行き先（{{ _tv.address | slice: 0, 3 }}）・日付・人数はリンク先で選びます。</p>
   <div class="btn-row">
     {%- if _jr %}
-    {% include affiliate-link.html url="https://www.jalan.net/dp/jr/" label="じゃらんパック（JR＋宿）" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://travel.rakuten.co.jp/package/jr/" label="楽天トラベル（JR・新幹線＋宿）" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://travel.rakuten.co.jp/package/jr/" label="楽天トラベル（JR・新幹線＋宿）" class="btn btn--accent" service="rakuten" %}
     {%- endif %}
     {%- if _air %}
     {% include affiliate-link.html url="https://travel.rakuten.co.jp/package/ana/" label="ANA楽パック（飛行機＋宿）" class="btn" service="rakuten" %}
