@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="sans-serif">
+<rect width="420" height="400" fill="#F7F3EC"/>
+<rect x="232.5" y="98.0" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="247.5" y="108.0" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">JR京浜東北・根岸線 関内駅</text>
+<rect x="83.5" y="192.8" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="89.5" y="220.8" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">市営地下鉄 伊勢佐木長者町駅</text>
+<rect x="216.3" y="34.9" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="231.3" y="44.9" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">市営地下鉄 関内駅</text>
+<circle cx="180.9" cy="204.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="180.9" y="208.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<circle cx="179.2" cy="173.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="179.2" y="178.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<circle cx="206.8" cy="153.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="206.8" y="157.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<circle cx="231.7" cy="150.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="231.7" y="155.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<circle cx="261.2" cy="225.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="261.2" y="230.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<circle cx="261.2" cy="246.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="261.2" y="251.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<circle cx="240.2" cy="225.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="240.2" y="230.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<circle cx="275.1" cy="284.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="275.1" y="289.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">8</text>
+<circle cx="144.2" cy="115.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="144.2" y="119.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">9</text>
+<circle cx="291.9" cy="313.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="291.9" y="317.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">10</text>
+<circle cx="90.8" cy="175.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="90.8" y="179.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">11</text>
+<circle cx="315.9" cy="312.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="315.9" y="317.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">12</text>
+<circle cx="278.4" cy="338.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="278.4" y="343.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">13</text>
+<circle cx="317.2" cy="290.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="317.2" y="294.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">14</text>
+<circle cx="104.4" cy="105.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="104.4" y="110.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">15</text>
+<path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
+<text x="226.0" y="205.0" font-size="13" font-weight="700" text-anchor="start" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">横浜BUNTAI</text>
+<text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
+<text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
+</svg>

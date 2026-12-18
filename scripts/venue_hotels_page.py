@@ -55,14 +55,124 @@ def sname(s):
     return re.sub(r'（[^）]*）$', '', s) + '駅'
 
 
-def row(h):
+def row(h, no=None):
+    num = f'<i class="vhotels__no" aria-label="地図の{no}">{no}</i>' if no else ''
     img = (f'<img src="{esc(h["img"])}" alt="" width="56" height="56" loading="lazy" decoding="async">' if h.get('img')
            else '<span class="vhotels__ph" aria-hidden="true">🏨</span>')
     meta = dist(h['m']) + (f'・最寄り {esc(h["st"])}' if h.get('st') else '')
     ac = f'<span class="vhotels__ac">{esc(h["ac"])}</span>' if h.get('ac') else ''
-    return (f'    <li><a href="{esc(h["u"])}" target="_blank" rel="sponsored noopener" data-aff="rakuten">{img}'
+    return (f'    <li><a href="{esc(h["u"])}" target="_blank" rel="sponsored noopener" data-aff="rakuten">{num}{img}'
             f'<span class="vhotels__b"><b>{esc(h["n"])}</b><small>{meta}</small>{ac}</span>'
             f'<span class="vhotels__go" aria-hidden="true">楽天<br>トラベル</span></a></li>')
+
+
+def hotel_map(key, v, allh):
+    """会場と近くの宿（番号）・会場の公式の案内にある駅の位置の図（SVG）。宿の位置がない（取り直す前の）会場は作らない。
+    道路は描かない位置関係の目安。番号は宿の一覧の番号と同じ（会場から近い順）"""
+    MAXN = 15   # 宿が多い会場は番号が重なるので、近い15軒だけ
+    pts = [(i + 1, h) for i, h in enumerate(allh) if h.get('la') and h.get('lo')][:MAXN]
+    if len(pts) < 2:
+        return ''
+    import math
+    vla, vlo = v['lat'], v['lng']
+    kx = 111320 * math.cos(math.radians(vla))
+    xy = lambda la, lo: ((lo - vlo) * kx, (vla - la) * 110540)   # m（東が+x、南が+y）
+    sts = []
+    p = os.path.join(ROOT, 'scripts/venue_data', key + '.json')
+    if os.path.exists(p):
+        sts = [x for x in J(f'scripts/venue_data/{key}.json').get('stations', []) if x.get('lat') and x.get('lng')]
+    # 図の広さは会場から1.5km以内の宿と駅が入る大きさ。それより遠い宿は図のふちに置き、距離を書く
+    near = [math.hypot(*xy(h['la'], h['lo'])) for _, h in pts]
+    # 1.5km以内に宿の6割があれば、その宿が入る広さ。宿が会場から離れた街に集まる会場（盛岡など）は、近い15軒の8割が入る広さ（〜3km）
+    inside = [d for d in near if d <= 1500]
+    if len(inside) >= len(near) * 0.6:
+        hx_ext = max(inside + [400])
+    else:
+        hx_ext = min(sorted(near)[max(0, -(-len(near) * 4 // 5) - 1)], 3000)
+    ext = max([hx_ext] + [math.hypot(*xy(x['lat'], x['lng'])) for x in sts if math.hypot(*xy(x['lat'], x['lng'])) <= max(hx_ext * 1.4, 800)])
+    W, H, pad = 420, 400, 34
+    sc = (min(W, H) / 2 - pad) / (ext * 1.04)
+    cx, cy = W / 2, H / 2
+    P = lambda m: (cx + m[0] * sc, cy + m[1] * sc)
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="sans-serif">',
+         f'<rect width="{W}" height="{H}" fill="#F7F3EC"/>']
+    hp = [P(xy(h['la'], h['lo'])) for _, h in pts]
+    def crowd(x, y):
+        return sum(1 for a, b2 in hp if abs(a - x) < 30 and abs(b2 - y) < 22)
+    # 距離の円の文字は、宿の少ない斜めの向きに
+    dg = min([(1, -1), (1, 1), (-1, 1), (-1, -1)], key=lambda q: sum(crowd(cx + q[0] * r * sc * .707, cy + q[1] * r * sc * .707) for r in (500, 1000)))
+    for r in (500, 1000, 2000, 3000):
+        if r <= ext * 1.04:
+            o.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r * sc:.1f}" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>')
+            lab = f'{r // 1000}km' if r >= 1000 else f'{r}m'
+            o.append(f'<text x="{cx + dg[0] * r * sc * 0.707:.1f}" y="{cy + dg[1] * r * sc * 0.707 + 4:.1f}" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">{lab}</text>')
+    boxes = []
+    for x in sts:
+        m = xy(x['lat'], x['lng'])
+        if math.hypot(*m) > ext * 1.05:
+            continue
+        sx, sy = P(m)
+        nm = V.esc(x['name'])
+        tw = len(x['name']) * 12
+        # 駅の名前は会場と反対の側に。図からはみ出すときは駅の下に、図の中におさめて置く
+        if sx >= cx and sx + 9 + tw <= W - 4:
+            tx, ty, anchor = sx + 9, sy + 4, 'start'
+        elif sx < cx and sx - 9 - tw >= 4:
+            tx, ty, anchor = sx - 9, sy + 4, 'end'
+        else:
+            tx, ty, anchor = min(max(sx, tw / 2 + 4), W - tw / 2 - 4), sy + 22, 'middle'
+        x0 = tx if anchor == 'start' else (tx - tw if anchor == 'end' else tx - tw / 2)
+        k = 0
+        while any(x0 < b[2] and x0 + tw > b[0] and abs(ty - b[1]) < 15 for b in boxes) and k < 6:   # 駅の名前どうしが重なるときはずらす
+            ty += 15 if sy >= cy else -15
+            k += 1
+        boxes.append((x0, ty, x0 + tw))
+        o.append(f'<rect x="{sx - 6:.1f}" y="{sy - 6:.1f}" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/>'
+                 f'<text x="{tx:.1f}" y="{ty:.1f}" font-size="12" text-anchor="{anchor}" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">{nm}</text>')
+    placed = []
+    for no, h in pts:
+        m = xy(h['la'], h['lo'])
+        dm = math.hypot(*m)
+        far_lab = ''
+        if dm > ext * 1.04:   # 図の外の宿はふちに置く
+            m = (m[0] * ext * 1.04 / dm, m[1] * ext * 1.04 / dm)
+            far_lab = dist(h['m'])
+        hx, hy = P(m)
+        j = 0
+        bx, by = hx, hy
+        while (any(math.hypot(hx - a, hy - b2) < 21 for a, b2 in placed) or math.hypot(hx - cx, hy - cy) < 18) and j < 40:   # 重なる宿は少しずつ外へずらす
+            j += 1
+            rr = 21 * (1 + j // 8)
+            hx, hy = bx + rr * math.cos(j * 0.785), by + rr * math.sin(j * 0.785)
+        placed.append((hx, hy))
+        o.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/>'
+                 f'<text x="{hx:.1f}" y="{hy + 4.5:.1f}" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">{no}</text>')
+        if far_lab and h['m'] >= 1000 and sum(1 for d in near if d > ext * 1.04) <= 4:
+            o.append(f'<text x="{hx:.1f}" y="{hy + (24 if hy >= cy else -15):.1f}" font-size="12" text-anchor="middle" fill="#b4452f" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">{far_lab}</text>')
+    vn = V.esc(v['name'])
+    o.append(f'<path d="M{cx:.1f},{cy - 13:.1f} l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>')
+    vw = len(v['name']) * 7
+    # 会場の名前は、宿の番号と重ならない向き（下・上・右・左）に
+    cands = [(cx, cy + 30, 'middle'), (cx, cy - 19, 'middle'), (cx + 16, cy + 5, 'start'), (cx - 16, cy + 5, 'end')]
+    def vhit(c):
+        x0 = c[0] - vw if c[2] == 'middle' else (c[0] if c[2] == 'start' else c[0] - 2 * vw)
+        out = 99 if x0 < 4 or x0 + 2 * vw > W - 4 else 0
+        return out + sum(1 for a, b2 in placed if x0 - 10 < a < x0 + 2 * vw + 10 and abs(b2 - (c[1] - 4)) < 16)
+    vx, vy, van = min(cands, key=vhit)
+    o.append(f'<text x="{vx:.1f}" y="{vy:.1f}" font-size="13" font-weight="700" text-anchor="{van}" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">{vn}</text>')
+    o.append(f'<text x="{W - 12}" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>')
+    o.append(f'<text x="12" y="{H - 12}" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>')
+    o.append('</svg>')
+    d = os.path.join(ROOT, 'assets/img/guide', key)
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'hotels-map.svg'), 'w', encoding='utf-8').write('\n'.join(o) + '\n')
+    stn = '・'.join(x['name'] for x in sts)
+    alt = (f'{v["name"]}と近くの宿{len(pts)}軒の位置の図。会場を中心に、会場からの距離の円と、宿を会場から近い順の番号で示しています'
+           + (f'。駅は{stn}' if stn else '') + '。')
+    return (f'<h2 id="map">{esc(v["name"])}と近くの宿の地図</h2>\n'
+            f'<figure class="fig"><img src="/assets/img/guide/{key}/hotels-map.svg" alt="{esc(alt)}" width="{W}" height="{H}" loading="lazy" decoding="async">'
+            f'<figcaption>宿の番号は、下の一覧の番号と同じです（会場から近い順。図には近い{len(pts)}軒）。宿が重なる所は、番号を少しずらしています。図のふちにある宿は、図の外（書いてある距離）にあります。宿の位置は楽天トラベルの情報、駅は{esc(v["name"])}の公式サイトが案内している駅です。'
+            '道路は描いていない、位置関係の目安です。</figcaption></figure>')
 
 
 def thumb_html(name, n, far, stations):
@@ -185,15 +295,18 @@ def build(key, venues, hotels, vnear):
     rng = '1km以内' if far < 1000 else f'{dist(far).replace("約", "")}以内'
     few = n < 30 or far > 2000   # 会場のまわりの宿が少ない（大きな駅の章は「宿が少ないとき」の案内になる）
     route = ROUTES.get(key)
+    # 題名は「会場名 近くのホテル」で始める（検索語の形のまま）。旧名は最後に（2026-12-17。「クロコくんホール 近くのホテル」が約10位だったため）
+    tail = f'｜旧 {old}' if old else ''
+    tname = vname
     if route:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜{route["from"]}周辺・{route["short"]}（会場への行き方つき）'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜{route["from"]}周辺・{route["short"]}（会場への行き方つき）{tail}'
     elif hubs:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】＋{hub_txt}周辺{nhub}軒｜会場への行き方つき'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】＋{hub_txt}周辺{nhub}軒' + (tail or '｜会場への行き方つき')
     elif st_txt:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}・最寄り駅ごと（{st_txt}）'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}・最寄り駅ごと（{st_txt}）{tail}'
     else:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}（最寄り駅・アクセスつき）'
-    desc = (f'{tname}{"（" + alias + "）" if alias else ""}の近くのホテル・周辺の宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
+        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}（最寄り駅・アクセスつき）{tail}'
+    desc = (f'{vname}{"（旧 " + old + "）" if old else ""}{"（" + alias + "）" if alias else ""}の近くのホテル・周辺の宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
             f'（いちばん遠い宿で{dist(far)}・直線距離）を、最寄り駅ごとに、宿が案内しているアクセスと一緒にまとめました'
             + (f'。会場のまわりの宿が少ないので、{hub_txt}の近くの宿{nhub}軒と、そこから会場への行き方も載せています' if hubs else '')
             + f'（{atl}時点）。')
@@ -225,6 +338,15 @@ def build(key, venues, hotels, vnear):
     if n1k:
         faq.append({'q': f'{vname}から1km以内の宿は何軒ありますか？',
                     'a': f'楽天トラベルに載っている宿では{n1k}軒です（会場からの直線距離・{atl}時点）。いちばん近いのは{near1["n"]}です。'})
+    walk = [h for h in allh if h['m'] <= 1000]
+    if walk:
+        faq.insert(1, {'q': f'{vname}から歩いて行けるホテルはありますか？',
+                       'a': f'会場から直線1km以内の宿は、楽天トラベルに載っている宿では{len(walk)}軒です：'
+                            + '、'.join(f'{h["n"]}（{dist(h["m"])}）' for h in walk[:6])
+                            + f'（{atl}時点）。直線距離なので、歩く道のりはこれより長くなります。'})
+    if old:
+        faq.append({'q': f'{old}の近くのホテルを探しています。',
+                    'a': f'{old}は、今の{vname}です。この記事の宿は、{vname}（旧 {old}）から近い順に並べています（{atl}時点・楽天トラベルの情報）。'})
     for h in allh[:3]:
         faq.append({'q': f'{h["n"]}から{vname}まではどのくらいですか？',
                     'a': f'直線距離で{dist(h["m"])}です' + (f'（最寄り駅は{sname(h["st"])}）' if h.get('st') else '')
@@ -251,7 +373,8 @@ def build(key, venues, hotels, vnear):
     b.append(f'{{% include stay-dates.html key="{key}" %}}')
     top5 = allh[:5]
     b.append(f'<div class="vhotels vhotels--top5">\n  <h2 class="vhotels__h" id="near">{esc(vname)}からいちばん近い宿{len(top5)}軒<span>会場からの直線距離</span><small class="stay-in__pr">PR</small></h2>\n  <ul>')
-    b += [row(h) for h in top5]
+    nos = {h['u']: i + 1 for i, h in enumerate(allh)} if any(h.get('la') for h in allh) else {}
+    b += [row(h, nos.get(h['u'])) for h in top5]
     b.append('  </ul>\n</div>')
     if route:
         b.append(f'<div class="hub-route"><p class="hub-route__h">🚌 {esc(route["from"])}から{esc(vname)}へ</p>'
@@ -267,6 +390,9 @@ def build(key, venues, hotels, vnear):
             for i, (s, _, hs) in enumerate(sections)) + ''.join(
             f'<a class="chip chip--area" href="#hub{i + 1}">{esc(sname(x["name"]))}周辺<span class="cnt">{len(x["hotels"])}</span></a>'
             for i, x in enumerate(hubs)) + '</nav>')
+    mp = hotel_map(key, v, allh)
+    if mp:
+        b.append(mp)
     b.append(f'<h2 id="hotels">{esc(vname)}周辺のホテルを最寄り駅で選ぶ</h2>')
     notes = station_notes(key)
     for i, (s, label, hs) in enumerate(sections):
@@ -274,7 +400,7 @@ def build(key, venues, hotels, vnear):
         if nt:
             b.append(f'<p class="vhotels__st" id="st{i + 1}h">🚉 ' + '／'.join(esc(x) for x in nt) + f'（{esc(vname)}の公式の案内より）</p>')
         b.append(f'<div class="vhotels vhotels--full" id="st{i + 1}">\n  <h3 class="vhotels__h">{esc(label)}<span>{len(hs)}軒・会場から近い順</span><small class="stay-in__pr">PR</small></h3>\n  <ul>')
-        b += [row(h) for h in hs]
+        b += [row(h, nos.get(h['u'])) for h in hs]
         b.append('  </ul>\n</div>')
     for i, x in enumerate(hubs):
         hn = sname(x['name'])

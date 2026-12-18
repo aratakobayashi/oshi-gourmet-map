@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="sans-serif">
+<rect width="420" height="400" fill="#F7F3EC"/>
+<circle cx="210.0" cy="200.0" r="32.5" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>
+<text x="233.0" y="181.0" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">500m</text>
+<circle cx="210.0" cy="200.0" r="65.0" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>
+<text x="256.0" y="158.0" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">1km</text>
+<circle cx="210.0" cy="200.0" r="130.1" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>
+<text x="302.0" y="112.0" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">2km</text>
+<rect x="262.5" y="253.2" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="277.5" y="263.2" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">地下鉄南北線 真駒内駅</text>
+<rect x="209.1" y="176.9" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="224.1" y="186.9" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">じょうてつバス 曙町</text>
+<circle cx="231.2" cy="200.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="231.2" y="204.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<circle cx="140.8" cy="234.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="140.8" y="238.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<circle cx="178.9" cy="292.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="178.9" y="296.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<circle cx="97.3" cy="197.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="97.3" y="201.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<circle cx="73.9" cy="196.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="73.9" y="200.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<circle cx="319.4" cy="94.6" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="319.4" y="99.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<circle cx="343.5" cy="118.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="343.5" y="122.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<circle cx="326.8" cy="70.3" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="326.8" y="74.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">8</text>
+<circle cx="297.6" cy="84.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="297.6" y="88.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">9</text>
+<text x="297.6" y="69.2" font-size="12" text-anchor="middle" fill="#b4452f" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">約2.7km</text>
+<circle cx="181.6" cy="36.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="181.6" y="41.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">10</text>
+<text x="181.6" y="21.5" font-size="12" text-anchor="middle" fill="#b4452f" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">約2.8km</text>
+<path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
+<text x="210.0" y="181.0" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">真駒内セキスイハイムアイスアリーナ</text>
+<text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
+<text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
+</svg>
