@@ -192,6 +192,10 @@ def build(gid):
         b.append('<ol class="fl-tracks">\n' + ''.join(
             f'  <li><b>{esc(t)}</b>{"<small>ツアーで披露</small>" if t in live else ""}</li>\n' for t in al['tracks']) + '</ol>')
         b.append(f'<p class="note">{al["note"]}</p>')
+        # 買う場所（楽天ブックスの検索結果へ。値段・在庫・感想・おすすめ順位は書かない）
+        q = urllib.parse.quote(f'{name} {al["title"]}')
+        b.append('{% include buy-box.html title="' + f'『{esc(al["title"])}』を探す' + '" note="形態（通常盤・初回盤など）と値段は、リンク先で確かめてください。" links="'
+                 + f'楽天ブックスで探す|https://books.rakuten.co.jp/search?sitem={q}' + '" %}')
 
     b.append('<h2 id="goods">🛍 グッズの買い方</h2>')
     b.append('<div class="fl-goods">' + ''.join(f'<div><b>{esc(t)}</b><span>{x}</span></div>' for t, x in d['goods']) + '</div>')

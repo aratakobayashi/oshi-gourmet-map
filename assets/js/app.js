@@ -112,7 +112,7 @@
       page_type: location.pathname.split('/')[1] || 'top',
       // ページのどの箱で押されたか（宿の一覧・上部の泊まる・本文の泊まる・お店の行・店舗ページの「この店に行くなら」）
       link_place: a.closest('.sdates') ? 'stay_dates' : a.closest('.vhotels') ? 'hotel_list' : a.closest('.stay-in--top') ? 'stay_top'
-        : a.closest('.stay-in, .post-stay') ? 'stay' : a.closest('.wr, .row') ? 'shop_row'
+        : a.closest('.stay-in, .post-stay') ? 'stay' : a.closest('.wr, .row') ? 'shop_row' : a.closest('.buybox') ? 'buy_box'
         : a.closest('.shop') ? 'shop_page' : 'other'
     });
   });
