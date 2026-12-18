@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "喫茶アメリカン"
+title: "アンジュルムが行った「喫茶アメリカン」"
 description: "伊勢鈴蘭が『キタに恋した！』で訪れたお店。"
 shop_id: "angerme-3cfdec92-20250125"
 name: "喫茶アメリカン"

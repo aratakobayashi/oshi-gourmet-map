@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "なかめくん"
+title: "『夕焼け酒場』に出てきた「なかめくん」（目黒区）"
 description: "夕焼け酒場 #166 中目黒「なかめくん」（2017年 BS-TBS）で紹介された居酒屋「なかめくん」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-c003cb21-"
 name: "なかめくん"

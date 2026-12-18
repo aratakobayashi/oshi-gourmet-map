@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafe FU-plus"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafe FU-plus」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafe FU-plus」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafe FU-plus」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5506b47f-20241128"
 name: "Cafe FU-plus"
 genre: "cafe"

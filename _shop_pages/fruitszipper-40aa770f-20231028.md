@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "旬゛喫茶パンエス"
+title: "FRUITS ZIPPERが行った「旬゛喫茶パンエス」"
 description: "鎮西寿々歌・櫻井優衣・真中まな・月足天音・仲川瑠夏・早瀬ノエル・松本かれんがYouTubeの動画で訪れたお店。"
 shop_id: "fruitszipper-40aa770f-20231028"
 name: "旬゛喫茶パンエス"

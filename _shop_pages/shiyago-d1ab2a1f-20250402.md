@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "徳島らぁ麺 堂の浦 駅前店"
-description: "shiyagoのYouTubeで紹介されたラーメン「徳島らぁ麺 堂の浦 駅前店」（徳島県徳島市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「徳島らぁ麺 堂の浦 駅前店」"
+description: "しやごちゃんねるのYouTubeで紹介されたラーメン「徳島らぁ麺 堂の浦 駅前店」（徳島県徳島市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-d1ab2a1f-20250402"
 name: "徳島らぁ麺 堂の浦 駅前店"
 genre: "ramen"

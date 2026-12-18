@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "茂利多屋"
-description: "harapeko_twinsのYouTubeで紹介された食事「茂利多屋」（山形県天童市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「茂利多屋」"
+description: "はらぺこツインズのYouTubeで紹介された食事「茂利多屋」（山形県天童市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-0b2b2680-20260926"
 name: "茂利多屋"
 genre: "shokuji"

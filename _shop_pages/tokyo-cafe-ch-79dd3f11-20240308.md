@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ホルン"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ホルン」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ホルン」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ホルン」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-79dd3f11-20240308"
 name: "ホルン"
 genre: "cafe"

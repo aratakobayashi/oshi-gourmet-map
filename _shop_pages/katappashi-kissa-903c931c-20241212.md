@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "工房cafe Antai"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「工房cafe Antai」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「工房cafe Antai」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「工房cafe Antai」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-903c931c-20241212"
 name: "工房cafe Antai"
 genre: "cafe"

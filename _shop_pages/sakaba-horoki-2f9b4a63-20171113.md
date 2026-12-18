@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "友"
+title: "『吉田類の酒場放浪記』に出てきた「友」（品川区）"
 description: "吉田類の酒場放浪記 #805 目黒「友」（2017-11-13 BS-TBS）で紹介された居酒屋「友」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-2f9b4a63-20171113"
 name: "友"

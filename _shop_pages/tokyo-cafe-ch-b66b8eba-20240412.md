@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "lattencos"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「lattencos」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「lattencos」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「lattencos」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-b66b8eba-20240412"
 name: "lattencos"
 genre: "cafe"

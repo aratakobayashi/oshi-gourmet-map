@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "アンジェリーナ 東急プラザ原宿「ハラカド」店/2024年4月17日 NEW OPEN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「アンジェリーナ 東急プラザ原宿「ハラカド」店/2024年4月17日 NEW OPEN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「アンジェリーナ 東急プラザ原宿「ハラカド」店/2024年4月17日 NEW OPEN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「アンジェリーナ 東急プラザ原宿「ハラカド」店/2024年4月17日 NEW OPEN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ae010fc5-20240628"
 name: "アンジェリーナ 東急プラザ原宿「ハラカド」店/2024年4月17日 NEW OPEN"
 genre: "cafe"

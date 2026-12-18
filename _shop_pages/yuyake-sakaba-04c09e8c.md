@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "虎や"
+title: "『夕焼け酒場』に出てきた「虎や」（足立区）"
 description: "夕焼け酒場 #7 北千住「虎や」（2014年 BS-TBS）で紹介された居酒屋「虎や」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-04c09e8c-"
 name: "虎や"

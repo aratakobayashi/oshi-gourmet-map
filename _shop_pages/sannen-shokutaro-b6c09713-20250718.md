@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "食べて痩せたい"
-description: "sannen_shokutaroのYouTubeで紹介された食事「食べて痩せたい」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「食べて痩せたい」"
+description: "三年食太郎のYouTubeで紹介された食事「食べて痩せたい」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b6c09713-20250718"
 name: "食べて痩せたい"
 genre: "shokuji"

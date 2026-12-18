@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "楽膳"
+title: "『夕焼け酒場』に出てきた「楽膳」（目黒区）"
 description: "夕焼け酒場 #277 目黒区「楽膳」（2020年 BS-TBS）で紹介された居酒屋「楽膳」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-0d080020-"
 name: "楽膳"

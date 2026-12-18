@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "miffy cafe TOKYO"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「miffy cafe TOKYO」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「miffy cafe TOKYO」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「miffy cafe TOKYO」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-8b08b7eb-20240712"
 name: "miffy cafe TOKYO"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "笑広"
+title: "『夕焼け酒場』に出てきた「笑広」（世田谷区）"
 description: "夕焼け酒場 #269 世田谷区「笑広」（2020年 BS-TBS）で紹介された居酒屋「笑広」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-08ee4cda-"
 name: "笑広"

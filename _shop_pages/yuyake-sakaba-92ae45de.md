@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "はじめ"
+title: "『夕焼け酒場』に出てきた「はじめ」（港区）"
 description: "夕焼け酒場 #248 港区「はじめ」（2019年 BS-TBS）で紹介された居酒屋「はじめ」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-92ae45de-"
 name: "はじめ"

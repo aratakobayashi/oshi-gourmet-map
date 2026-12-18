@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Brooklyn Roasting Company (ブルックリン ロースティング カンパニー 下北沢店)"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Brooklyn Roasting Company (ブルックリン ロースティング カンパニー 下北沢店)」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Brooklyn Roasting Company (ブルックリン ロースティング カンパニー 下北沢店)」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Brooklyn Roasting Company (ブルックリン ロースティング カンパニー 下北沢店)」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-7ea709fd-20240615"
 name: "Brooklyn Roasting Company (ブルックリン ロースティング カンパニー 下北沢店)"
 genre: "cafe"

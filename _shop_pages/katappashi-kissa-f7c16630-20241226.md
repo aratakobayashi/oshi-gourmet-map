@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Ants' coffee company"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Ants' coffee company」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Ants' coffee company」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Ants' coffee company」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f7c16630-20241226"
 name: "Ants' coffee company"
 genre: "cafe"

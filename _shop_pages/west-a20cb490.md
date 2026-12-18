@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ベンガル"
+title: "WEST.が行った「ベンガル」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年8月23日放送）で、濵田崇裕がカレー好きの常連さんに密着し、ビーフ角切りカレーを食べたカレー店。"
 shop_id: "west-a20cb490"
 name: "ベンガル"

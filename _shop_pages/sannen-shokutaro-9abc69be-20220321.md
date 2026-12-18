@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "元祖 肉玉そば 越智"
-description: "sannen_shokutaroのYouTubeで紹介された和食「元祖 肉玉そば 越智」（千葉県八街市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「元祖 肉玉そば 越智」"
+description: "三年食太郎のYouTubeで紹介された和食「元祖 肉玉そば 越智」（千葉県八街市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-9abc69be-20220321"
 name: "元祖 肉玉そば 越智"
 genre: "washoku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "きんのだし"
-description: "harapeko_twinsのYouTubeで紹介された和食「きんのだし」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「きんのだし」"
+description: "はらぺこツインズのYouTubeで紹介された和食「きんのだし」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4c2e81fe-20230310"
 name: "きんのだし"
 genre: "washoku"

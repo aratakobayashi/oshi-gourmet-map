@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "松葉"
+title: "『町中華で飲ろうぜ』に出てきた「松葉」（豊島区）"
 description: "町中華で飲ろうぜ #87 東長崎編（2020-08-10 BS-TBS）で紹介された中華「松葉」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-b9cef2f6-20200810"
 name: "松葉"

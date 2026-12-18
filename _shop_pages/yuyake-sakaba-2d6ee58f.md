@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "仙太"
+title: "『夕焼け酒場』に出てきた「仙太」（世田谷区）"
 description: "夕焼け酒場 #280 世田谷区「仙太」（2020年 BS-TBS）で紹介されたカフェ「仙太」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-2d6ee58f-"
 name: "仙太"

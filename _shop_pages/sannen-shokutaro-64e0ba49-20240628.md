@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "煮干しNoodles Nibo Nibo Cino"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「煮干しNoodles Nibo Nibo Cino」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「煮干しNoodles Nibo Nibo Cino」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「煮干しNoodles Nibo Nibo Cino」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-64e0ba49-20240628"
 name: "煮干しNoodles Nibo Nibo Cino"
 genre: "ramen"

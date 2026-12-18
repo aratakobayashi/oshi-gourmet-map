@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Happy Medium Club"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「Happy Medium Club」（北杜市）"
 description: "バナナマンのせっかくグルメ!! 山梨県北杜市で絶品グルメ探し!（2026年8月23日 TBS）で紹介されたカフェ「Happy Medium Club」（山梨県北杜市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-4c1d6a63-20260823"
 name: "Happy Medium Club"

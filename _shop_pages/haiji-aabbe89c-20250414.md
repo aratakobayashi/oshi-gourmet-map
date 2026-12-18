@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "海鮮問屋 ふじ丸"
-description: "haijiのYouTubeで紹介された和食「海鮮問屋 ふじ丸」（神奈川県伊勢原市）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「海鮮問屋 ふじ丸」"
+description: "はいじぃ迷作劇場のYouTubeで紹介された和食「海鮮問屋 ふじ丸」（神奈川県伊勢原市）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-aabbe89c-20250414"
 name: "海鮮問屋 ふじ丸"
 genre: "washoku"

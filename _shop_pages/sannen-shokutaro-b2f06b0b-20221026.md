@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ハンバーグ&カレー クイック 新橋店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ハンバーグ&カレー クイック 新橋店」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ハンバーグ&カレー クイック 新橋店」"
+description: "三年食太郎のYouTubeで紹介された食事「ハンバーグ&カレー クイック 新橋店」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b2f06b0b-20221026"
 name: "ハンバーグ&カレー クイック 新橋店"
 genre: "shokuji"

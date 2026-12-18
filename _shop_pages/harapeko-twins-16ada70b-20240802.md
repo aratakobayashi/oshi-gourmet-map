@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "まごの店 三重県相可高等学校"
-description: "harapeko_twinsのYouTubeで紹介された食事「まごの店 三重県相可高等学校」（三重県多気町）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「まごの店 三重県相可高等学校」"
+description: "はらぺこツインズのYouTubeで紹介された食事「まごの店 三重県相可高等学校」（三重県多気町）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-16ada70b-20240802"
 name: "まごの店 三重県相可高等学校"
 genre: "shokuji"

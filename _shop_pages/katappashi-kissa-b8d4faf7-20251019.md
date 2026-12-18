@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Ricoprire"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Ricoprire」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Ricoprire」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Ricoprire」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b8d4faf7-20251019"
 name: "Ricoprire"
 genre: "cafe"

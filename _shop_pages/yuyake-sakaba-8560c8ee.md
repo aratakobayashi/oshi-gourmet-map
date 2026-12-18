@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "立呑ひろし"
+title: "『夕焼け酒場』に出てきた「立呑ひろし」（北区）"
 description: "夕焼け酒場 #136 豊島区「立呑ひろし」（2017年 BS-TBS）で紹介された居酒屋「立呑ひろし」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-8560c8ee-"
 name: "立呑ひろし"

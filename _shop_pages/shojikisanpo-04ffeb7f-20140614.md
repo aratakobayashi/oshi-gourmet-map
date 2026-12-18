@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Papabbule"
+title: "『有吉くんの正直さんぽ』に出てきた「Papabbule」（中野区）"
 description: "有吉くんの正直さんぽ ディープタウン中野で新名所に出会う！（2014-06-14 フジテレビ）で紹介されたスイーツ「Papabbule」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "shojikisanpo-04ffeb7f-20140614"
 name: "Papabbule"

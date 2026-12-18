@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "服部珈琲"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「服部珈琲」（大阪府豊中市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「服部珈琲」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「服部珈琲」（大阪府豊中市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-603784d6-20260817"
 name: "服部珈琲"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "JÉRÔME KISSA CAFÉ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「JÉRÔME KISSA CAFÉ」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「JÉRÔME KISSA CAFÉ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「JÉRÔME KISSA CAFÉ」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-2290cfa1-20251231"
 name: "JÉRÔME KISSA CAFÉ"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "スタンドバイミート 赤坂"
-description: "max_suzukiのYouTubeで紹介された食事「スタンドバイミート 赤坂」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「スタンドバイミート 赤坂」"
+description: "MAX鈴木のYouTubeで紹介された食事「スタンドバイミート 赤坂」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-b368d1de-20250210"
 name: "スタンドバイミート 赤坂"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "板前寿司 江戸"
-description: "sannen_shokutaroのYouTubeで紹介された和食「板前寿司 江戸」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「板前寿司 江戸」"
+description: "三年食太郎のYouTubeで紹介された和食「板前寿司 江戸」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-9cd0992a-20200131"
 name: "板前寿司 江戸"
 genre: "washoku"

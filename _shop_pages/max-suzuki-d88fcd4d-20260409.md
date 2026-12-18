@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ABCラーメン"
-description: "max_suzukiのYouTubeで紹介されたラーメン「ABCラーメン」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「ABCラーメン」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「ABCラーメン」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-d88fcd4d-20260409"
 name: "ABCラーメン"
 genre: "ramen"

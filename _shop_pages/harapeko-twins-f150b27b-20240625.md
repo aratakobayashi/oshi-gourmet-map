@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "深緑茶房"
-description: "harapeko_twinsのYouTubeで紹介された食事「深緑茶房」（三重県松阪市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「深緑茶房」"
+description: "はらぺこツインズのYouTubeで紹介された食事「深緑茶房」（三重県松阪市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-f150b27b-20240625"
 name: "深緑茶房"
 genre: "shokuji"

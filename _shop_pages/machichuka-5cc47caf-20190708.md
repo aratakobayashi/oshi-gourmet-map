@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "生駒軒"
+title: "『町中華で飲ろうぜ』に出てきた「生駒軒」（中央区）"
 description: "町中華で飲ろうぜ #16 月島編（2019-07-08 BS-TBS）で紹介された中華「生駒軒」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-5cc47caf-20190708"
 name: "生駒軒"

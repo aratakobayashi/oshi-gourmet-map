@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェクイーン"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェクイーン」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェクイーン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェクイーン」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-de4c3e59-20250512"
 name: "カフェクイーン"
 genre: "cafe"

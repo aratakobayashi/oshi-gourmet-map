@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "OKUDO"
+title: "WEST.が行った「OKUDO」"
 description: "WEST.の神山智洋が公式YouTubeの「KAMI Sweets #003」（2024年8月）で、Aぇ! groupの末澤誠也と訪れた新大久保の韓国スイーツカフェ。"
 shop_id: "west-okudo-"
 name: "OKUDO"

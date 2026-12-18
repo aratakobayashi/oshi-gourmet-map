@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "GELATERIA Gigi&Angela"
+title: "『シューイチ』に出てきた「GELATERIA Gigi&Angela」（鈴鹿市）"
 description: "シューイチ 【シューイチ★セブン】スクープ!いまここまできている!?ひえひえアイス特報最前線2025（2025-06-14 日本テレビ）で紹介されたスイーツ「GELATERIA Gigi&Angela」（三重県鈴鹿市）。推し活グルメ巡礼スポット。"
 shop_id: "shuichi-defd944e-20250614"
 name: "GELATERIA Gigi&Angela"

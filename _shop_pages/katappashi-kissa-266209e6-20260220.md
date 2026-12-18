@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ネルヤ"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「ネルヤ」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ネルヤ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「ネルヤ」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-266209e6-20260220"
 name: "ネルヤ"
 genre: "sweets"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "星の丘カフェ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「星の丘カフェ」（大阪府交野市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「星の丘カフェ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「星の丘カフェ」（大阪府交野市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-02c9226e-20250601"
 name: "星の丘カフェ"
 genre: "cafe"

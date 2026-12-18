@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "anywhere café"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「anywhere café」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「anywhere café」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「anywhere café」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5753a64e-20250427"
 name: "anywhere café"
 genre: "cafe"

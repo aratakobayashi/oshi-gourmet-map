@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "木村家"
+title: "『夕焼け酒場』に出てきた「木村家」（江戸川区）"
 description: "夕焼け酒場 #359 江戸川区小岩「木村家」（2021年 BS-TBS）で紹介された居酒屋「木村家」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-8ef4b932-"
 name: "木村家"

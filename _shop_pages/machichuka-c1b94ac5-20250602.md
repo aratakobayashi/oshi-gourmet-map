@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "龍"
+title: "『町中華で飲ろうぜ』に出てきた「龍」（大田区）"
 description: "町中華で飲ろうぜ #348 リクエストSP（2025-06-02 BS-TBS）で紹介された中華「龍」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-c1b94ac5-20250602"
 name: "龍"

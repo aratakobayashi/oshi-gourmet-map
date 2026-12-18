@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶Natural"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶Natural」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶Natural」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶Natural」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d30ba66e-20250622"
 name: "喫茶Natural"
 genre: "cafe"

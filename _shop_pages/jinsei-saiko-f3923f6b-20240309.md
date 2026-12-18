@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "PASTA ENZO"
+title: "『人生最高レストラン』に出てきた「PASTA ENZO」（広島市中区）"
 description: "人生最高レストラン ごちそう様 槙野智章さん（2024-03-09 TBS）で紹介された食事「PASTA ENZO」（広島県広島市中区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-f3923f6b-20240309"
 name: "PASTA ENZO"

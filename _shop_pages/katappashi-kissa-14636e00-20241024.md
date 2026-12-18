@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲館 チェリー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲館 チェリー」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲館 チェリー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲館 チェリー」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-14636e00-20241024"
 name: "珈琲館 チェリー"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "喜楽"
+title: "『町中華で飲ろうぜ』に出てきた「喜楽」（大田区）"
 description: "町中華で飲ろうぜ #95 大森編（2020-09-14 BS-TBS）で紹介された中華「喜楽」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-4a9fb93b-20200914"
 name: "喜楽"

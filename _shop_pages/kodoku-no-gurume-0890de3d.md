@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「カトリカ」"
+title: "『孤独のグルメ』に出てきた「カトリカ」（墨田区）"
 description: "孤独のグルメ Season7 第7話で紹介された食事「カトリカ」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-0890de3d-"
 name: "カトリカ"

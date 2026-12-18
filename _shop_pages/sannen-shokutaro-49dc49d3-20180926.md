@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "フォーシーズンズカフェ"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「フォーシーズンズカフェ」（東京都江戸川区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「フォーシーズンズカフェ」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「フォーシーズンズカフェ」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-49dc49d3-20180926"
 name: "フォーシーズンズカフェ"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "焼肉まるで"
-description: "harapeko_twinsのYouTubeで紹介された焼肉「焼肉まるで」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「焼肉まるで」"
+description: "はらぺこツインズのYouTubeで紹介された焼肉「焼肉まるで」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-1d9d4727-20220312"
 name: "焼肉まるで"
 genre: "yakiniku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "茶房 HISAYA LOUNGE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「茶房 HISAYA LOUNGE」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「茶房 HISAYA LOUNGE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「茶房 HISAYA LOUNGE」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-1e50e42c-20241012"
 name: "茶房 HISAYA LOUNGE"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "萃寿"
+title: "『町中華で飲ろうぜ』に出てきた「萃寿」（江戸川区）"
 description: "町中華で飲ろうぜ #158 船堀SP編（2021-11-02 BS-TBS）で紹介された中華「萃寿」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-9f4ef75b-20211102"
 name: "萃寿"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "自家製麺 No11"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「自家製麺 No11」（東京都板橋区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「自家製麺 No11」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「自家製麺 No11」（東京都板橋区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a1330a60-20210407"
 name: "自家製麺 No11"
 genre: "ramen"

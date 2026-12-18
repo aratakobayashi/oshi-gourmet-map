@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "No.4"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「No.4」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「No.4」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「No.4」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-296b1b7a-20250110"
 name: "No.4"
 genre: "cafe"

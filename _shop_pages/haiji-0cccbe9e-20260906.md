@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "松涛カフェ 渋谷本店"
-description: "haijiのYouTubeで紹介されたカフェ「松涛カフェ 渋谷本店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「松涛カフェ 渋谷本店」"
+description: "はいじぃ迷作劇場のYouTubeで紹介されたカフェ「松涛カフェ 渋谷本店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-0cccbe9e-20260906"
 name: "松涛カフェ 渋谷本店"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥しき"
+title: "『人生最高レストラン』に出てきた「鳥しき」（品川区）"
 description: "人生最高レストラン ごちそう様 EXILE HIROさん（2024-02-10 TBS）で紹介された居酒屋「鳥しき」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-e6ddcc98-20240210"
 name: "鳥しき"

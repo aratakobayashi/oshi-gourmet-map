@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Bar Amberjack (バー アンバージャック)"
+title: "『おとな旅あるき旅』に出てきた「Bar Amberjack (バー アンバージャック)」（奈良市）"
 description: "おとな旅あるき旅 第777回 奈良・奈良市内（2025-04-05 テレビ大阪）で紹介された居酒屋「Bar Amberjack (バー アンバージャック)」（奈良県奈良市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-b84a68fc-20250405"
 name: "Bar Amberjack (バー アンバージャック)"

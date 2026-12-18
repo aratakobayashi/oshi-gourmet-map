@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "KURA COFFEE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「KURA COFFEE」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「KURA COFFEE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「KURA COFFEE」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e0913859-20260308"
 name: "KURA COFFEE"
 genre: "cafe"

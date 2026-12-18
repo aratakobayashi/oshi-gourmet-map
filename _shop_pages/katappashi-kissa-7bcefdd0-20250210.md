@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ ドラン"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ ドラン」（大阪府豊中市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ ドラン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ ドラン」（大阪府豊中市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7bcefdd0-20250210"
 name: "カフェ ドラン"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメンショップ 石川店"
-description: "max_suzukiのYouTubeで紹介されたラーメン「ラーメンショップ 石川店」（神奈川県藤沢市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「ラーメンショップ 石川店」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「ラーメンショップ 石川店」（神奈川県藤沢市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-d05a2fa8-20261006"
 name: "ラーメンショップ 石川店"
 genre: "ramen"

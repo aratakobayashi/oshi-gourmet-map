@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶サンシャイン"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶サンシャイン」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶サンシャイン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶サンシャイン」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9c0861c4-20260907"
 name: "喫茶サンシャイン"
 genre: "cafe"

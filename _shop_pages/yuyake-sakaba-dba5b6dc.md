@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "壱ノ宮"
+title: "『夕焼け酒場』に出てきた「壱ノ宮」（北区）"
 description: "夕焼け酒場 #62 北区「壱ノ宮」（2015年 BS-TBS）で紹介された居酒屋「壱ノ宮」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-dba5b6dc-"
 name: "壱ノ宮"

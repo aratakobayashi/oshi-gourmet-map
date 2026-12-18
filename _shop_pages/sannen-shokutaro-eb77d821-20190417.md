@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "紅"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「紅」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「紅」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「紅」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-eb77d821-20190417"
 name: "紅"
 genre: "ramen"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "じゃじゃめん家 羽琉"
-description: "sannen_shokutaroのYouTubeで紹介された食事「じゃじゃめん家 羽琉」（岩手県盛岡市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「じゃじゃめん家 羽琉」"
+description: "三年食太郎のYouTubeで紹介された食事「じゃじゃめん家 羽琉」（岩手県盛岡市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-7a2b96c0-20180927"
 name: "じゃじゃめん家 羽琉"
 genre: "shokuji"

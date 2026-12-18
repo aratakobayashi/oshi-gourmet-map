@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "不二家  大宮北袋店"
-description: "sannen_shokutaroのYouTubeで紹介されたスイーツ「不二家  大宮北袋店」（埼玉県さいたま市大宮区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「不二家  大宮北袋店」"
+description: "三年食太郎のYouTubeで紹介されたスイーツ「不二家  大宮北袋店」（埼玉県さいたま市大宮区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-4ddff63c-20181017"
 name: "不二家  大宮北袋店"
 genre: "sweets"

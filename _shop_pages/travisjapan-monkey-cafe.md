@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Monkey Cafe（モンキーカフェ）"
+title: "七五三掛龍也出演『私たちが恋する理由』のロケ地「Monkey Cafe（モンキーカフェ）」"
 description: "七五三掛龍也が出演したドラマ『私たちが恋する理由』（2024年）第9話で、坂元（七五三掛龍也）と絢香（山崎紘菜）の初デートの場面に使われた代官山のカフェ。"
 shop_id: "travisjapan-monkey_cafe-"
 name: "Monkey Cafe（モンキーカフェ）"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "違う家"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「違う家」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「違う家」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「違う家」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-810356cd-20190906"
 name: "違う家"
 genre: "ramen"

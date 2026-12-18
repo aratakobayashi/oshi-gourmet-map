@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "おにぎり専門店 ぼんご"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「おにぎり専門店 ぼんご」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年3月4日放送）のおにぎり企画で取り上げられた大塚のおにぎり専門店。"
 shop_id: "kinkikids-16ce6058-"
 name: "おにぎり専門店 ぼんご"

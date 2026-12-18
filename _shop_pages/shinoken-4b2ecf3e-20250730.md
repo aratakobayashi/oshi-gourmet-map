@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "無限替麺 麺喰屋"
-description: "shinokenのYouTubeで紹介されたラーメン「無限替麺 麺喰屋」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「無限替麺 麺喰屋」"
+description: "しのけん大食いのYouTubeで紹介されたラーメン「無限替麺 麺喰屋」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-4b2ecf3e-20250730"
 name: "無限替麺 麺喰屋"
 genre: "ramen"

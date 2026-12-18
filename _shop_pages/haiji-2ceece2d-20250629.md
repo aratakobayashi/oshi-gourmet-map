@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン 富士豚"
-description: "haijiのYouTubeで紹介されたラーメン「ラーメン 富士豚」（東京都町田市）。推し活グルメ巡礼スポット。"
+title: "はいじぃ迷作劇場が行った「ラーメン 富士豚」"
+description: "はいじぃ迷作劇場のYouTubeで紹介されたラーメン「ラーメン 富士豚」（東京都町田市）。推し活グルメ巡礼スポット。"
 shop_id: "haiji-2ceece2d-20250629"
 name: "ラーメン 富士豚"
 genre: "ramen"

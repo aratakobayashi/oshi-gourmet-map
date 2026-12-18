@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "KEN"
+title: "『人生最高レストラン』に出てきた「KEN」（横浜市青葉区）"
 description: "人生最高レストラン #231 ごちそう様 髙藤直寿さん（2021-11-13 TBS）で紹介された食事「KEN」（神奈川県横浜市青葉区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-e4ebff2d-20211113"
 name: "KEN"

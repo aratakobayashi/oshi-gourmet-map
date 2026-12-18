@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "絵馬亭"
+title: "『夕焼け酒場』に出てきた「絵馬亭」（文京区）"
 description: "夕焼け酒場 #366 文京区湯島「絵馬亭」（2022年 BS-TBS）で紹介された居酒屋「絵馬亭」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-4b99cfa7-"
 name: "絵馬亭"

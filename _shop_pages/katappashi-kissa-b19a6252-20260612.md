@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェLUCK"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェLUCK」（大阪府大阪市平野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェLUCK」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェLUCK」（大阪府大阪市平野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b19a6252-20260612"
 name: "カフェLUCK"
 genre: "cafe"

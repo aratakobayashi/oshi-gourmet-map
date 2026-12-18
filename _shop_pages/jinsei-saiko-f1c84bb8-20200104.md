@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "amasora"
+title: "『人生最高レストラン』に出てきた「amasora」（芦屋市）"
 description: "人生最高レストラン #141 ごちそう様 松坂慶子さん（2020-01-04 TBS）で紹介された食事「amasora」（兵庫県芦屋市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-f1c84bb8-20200104"
 name: "amasora"

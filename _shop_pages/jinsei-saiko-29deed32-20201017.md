@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "オールデイダイニングORIGAMI"
+title: "『人生最高レストラン』に出てきた「オールデイダイニングORIGAMI」（千代田区）"
 description: "人生最高レストラン #180 ごちそう様 藤井隆さん（2020-10-17 TBS）で紹介されたスイーツ「オールデイダイニングORIGAMI」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-29deed32-20201017"
 name: "オールデイダイニングORIGAMI"

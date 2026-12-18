@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "アリーシアカフェ"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「アリーシアカフェ」（東京都多摩市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「アリーシアカフェ」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「アリーシアカフェ」（東京都多摩市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ccbc6aab-20190504"
 name: "アリーシアカフェ"
 genre: "cafe"

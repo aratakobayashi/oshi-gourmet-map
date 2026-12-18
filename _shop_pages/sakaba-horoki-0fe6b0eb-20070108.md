@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "串元"
+title: "『吉田類の酒場放浪記』に出てきた「串元」（新宿区）"
 description: "吉田類の酒場放浪記 #171 新宿「串元」（2007-01-08 BS-TBS）で紹介された中華「串元」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-0fe6b0eb-20070108"
 name: "串元"

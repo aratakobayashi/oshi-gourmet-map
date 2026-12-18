@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "若松屋"
-description: "harapeko_twinsのYouTubeで紹介された和食「若松屋」（東京都調布市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「若松屋」"
+description: "はらぺこツインズのYouTubeで紹介された和食「若松屋」（東京都調布市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-59f07da1-20190329"
 name: "若松屋"
 genre: "washoku"

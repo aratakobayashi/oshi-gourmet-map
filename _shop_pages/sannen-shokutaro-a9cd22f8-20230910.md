@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "俺の牛タンカレー食ってみな。 吉祥寺店"
-description: "sannen_shokutaroのYouTubeで紹介された焼肉「俺の牛タンカレー食ってみな。 吉祥寺店」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「俺の牛タンカレー食ってみな。 吉祥寺店」"
+description: "三年食太郎のYouTubeで紹介された焼肉「俺の牛タンカレー食ってみな。 吉祥寺店」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a9cd22f8-20230910"
 name: "俺の牛タンカレー食ってみな。 吉祥寺店"
 genre: "yakiniku"

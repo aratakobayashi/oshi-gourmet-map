@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Rapport du pain ラポールデュパン"
+title: "『人生最高レストラン』に出てきた「Rapport du pain ラポールデュパン」（輪島市）"
 description: "人生最高レストラン ごちそう様 舘ひろしさん（2026-06-27 TBS）で紹介されたその他「Rapport du pain ラポールデュパン」（石川県輪島市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-106f1e6f-20260627"
 name: "Rapport du pain ラポールデュパン"

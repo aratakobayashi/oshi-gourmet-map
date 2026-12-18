@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe SiLK"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe SiLK」（大阪府大阪市平野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe SiLK」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe SiLK」（大阪府大阪市平野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-3d4578dc-20260626"
 name: "cafe SiLK"
 genre: "cafe"

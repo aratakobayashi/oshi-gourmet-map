@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "MASA‘S KITCHEN"
+title: "『人生最高レストラン』に出てきた「MASA‘S KITCHEN」（渋谷区）"
 description: "人生最高レストラン ごちそう様 田中圭さん（2024-12-07 TBS）で紹介された食事「MASA‘S KITCHEN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-bd534f5a-20241207"
 name: "MASA‘S KITCHEN"

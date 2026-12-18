@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "中華そば 多賀野"
-description: "susuruのYouTubeで紹介されたラーメン「中華そば 多賀野」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「中華そば 多賀野」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「中華そば 多賀野」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-baf5f3cb-20260114"
 name: "中華そば 多賀野"
 genre: "ramen"

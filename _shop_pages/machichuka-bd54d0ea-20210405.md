@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "栄光軒"
+title: "『町中華で飲ろうぜ』に出てきた「栄光軒」（葛飾区）"
 description: "町中華で飲ろうぜ #128 亀有編（2021-04-05 BS-TBS）で紹介された中華「栄光軒」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-bd54d0ea-20210405"
 name: "栄光軒"

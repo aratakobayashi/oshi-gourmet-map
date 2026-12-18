@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "En cafe"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「En cafe」（福島県耶麻郡北塩原村）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「En cafe」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「En cafe」（福島県耶麻郡北塩原村）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-d743b936-20200219"
 name: "En cafe"
 genre: "cafe"

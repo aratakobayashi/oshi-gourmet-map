@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "洋食 アカシア 新宿本店"
+title: "ももいろクローバーZが行った「洋食 アカシア 新宿本店」"
 description: "高城れにが『シューイチ（日本テレビ）』で訪れたお店。"
 shop_id: "momoclo-22bdba7d-20240526"
 name: "洋食 アカシア 新宿本店"

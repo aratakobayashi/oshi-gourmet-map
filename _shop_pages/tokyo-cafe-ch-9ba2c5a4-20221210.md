@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "時屋 新宿小田急ハルク店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「時屋 新宿小田急ハルク店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「時屋 新宿小田急ハルク店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「時屋 新宿小田急ハルク店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-9ba2c5a4-20221210"
 name: "時屋 新宿小田急ハルク店"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲天国"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「珈琲天国」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「珈琲天国」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「珈琲天国」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-030cf3b6-20230502"
 name: "珈琲天国"
 genre: "cafe"

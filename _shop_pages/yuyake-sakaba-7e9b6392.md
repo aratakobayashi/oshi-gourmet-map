@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "三四郎"
+title: "『夕焼け酒場』に出てきた「三四郎」（墨田区）"
 description: "夕焼け酒場 #422 墨田区錦糸町「三四郎」（2023年 BS-TBS）で紹介された居酒屋「三四郎」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-7e9b6392-"
 name: "三四郎"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "テマヒマ"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「テマヒマ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「テマヒマ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「テマヒマ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9dd4401a-20250623"
 name: "テマヒマ"
 genre: "sweets"

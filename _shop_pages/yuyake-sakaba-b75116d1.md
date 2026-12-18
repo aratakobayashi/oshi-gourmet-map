@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚人"
+title: "『夕焼け酒場』に出てきた「魚人」（足立区）"
 description: "夕焼け酒場 #30 足立区西新井「魚人」（2014年 BS-TBS）で紹介された和食「魚人」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-b75116d1-"
 name: "魚人"

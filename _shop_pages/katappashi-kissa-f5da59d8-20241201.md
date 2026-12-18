@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe KUKURU"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe KUKURU」（大阪府八尾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe KUKURU」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe KUKURU」（大阪府八尾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f5da59d8-20241201"
 name: "cafe KUKURU"
 genre: "cafe"

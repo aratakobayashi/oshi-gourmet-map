@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「だるまや」"
+title: "『孤独のグルメ』に出てきた「だるまや」（品川区）"
 description: "孤独のグルメ Season3 第12話で紹介された和食「だるまや」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-e1afada2-"
 name: "だるまや"

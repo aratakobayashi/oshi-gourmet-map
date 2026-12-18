@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe guum"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「cafe guum」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「cafe guum」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「cafe guum」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-39eb79c6-20240412"
 name: "cafe guum"
 genre: "cafe"

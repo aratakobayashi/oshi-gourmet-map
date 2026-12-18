@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "古桑庵"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「古桑庵」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「古桑庵」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「古桑庵」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-5c4ebef8-20230922"
 name: "古桑庵"
 genre: "cafe"

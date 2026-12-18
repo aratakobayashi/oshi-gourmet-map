@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "NAGOMI-home cafe-"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「NAGOMI-home cafe-」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「NAGOMI-home cafe-」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「NAGOMI-home cafe-」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f0464f0f-20241003"
 name: "NAGOMI-home cafe-"
 genre: "cafe"

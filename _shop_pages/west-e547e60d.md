@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "山西亭"
+title: "WEST.が行った「山西亭」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年11月22日放送）で、中間淳太が焼きそば好きの常連さんに密着し、刀削麺の焼きそばを食べた中華料理店。"
 shop_id: "west-e547e60d"
 name: "山西亭"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン札幌 一粒庵"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「ラーメン札幌 一粒庵」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ラーメン札幌 一粒庵」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「ラーメン札幌 一粒庵」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-a613bbef-20190204"
 name: "ラーメン札幌 一粒庵"
 genre: "ramen"

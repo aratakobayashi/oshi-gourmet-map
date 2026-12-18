@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Book Cafe 羽月"
+title: "『有吉くんの正直さんぽ』に出てきた「Book Cafe 羽月」（大田区）"
 description: "有吉くんの正直さんぽ 空の玄関口“羽田”をさんぽ 有吉が機長に挑戦！（2017-08-19 フジテレビ）で紹介されたカフェ「Book Cafe 羽月」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "shojikisanpo-b49f1dae-20170819"
 name: "Book Cafe 羽月"

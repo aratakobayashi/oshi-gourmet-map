@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「末ぜん」"
+title: "『孤独のグルメ』に出てきた「末ぜん」（渋谷区）"
 description: "孤独のグルメ Season10 第2022話で紹介された食事「末ぜん」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-2eca520c-"
 name: "末ぜん"

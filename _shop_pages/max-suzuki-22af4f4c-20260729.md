@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "炒飯 とむら"
-description: "max_suzukiのYouTubeで紹介された中華「炒飯 とむら」（千葉県東金市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「炒飯 とむら」"
+description: "MAX鈴木のYouTubeで紹介された中華「炒飯 とむら」（千葉県東金市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-22af4f4c-20260729"
 name: "炒飯 とむら"
 genre: "chuka"

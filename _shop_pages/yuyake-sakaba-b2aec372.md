@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酒処 将"
+title: "『夕焼け酒場』に出てきた「酒処 将」（北区）"
 description: "夕焼け酒場 #511 北区赤羽「酒処 将」（2025年 BS-TBS）で紹介された中華「酒処 将」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-b2aec372-"
 name: "酒処 将"

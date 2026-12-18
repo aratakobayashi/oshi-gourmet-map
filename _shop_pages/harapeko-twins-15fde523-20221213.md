@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "じゅうじゅうカルビ 雑色店"
-description: "harapeko_twinsのYouTubeで紹介された焼肉「じゅうじゅうカルビ 雑色店」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「じゅうじゅうカルビ 雑色店」"
+description: "はらぺこツインズのYouTubeで紹介された焼肉「じゅうじゅうカルビ 雑色店」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-15fde523-20221213"
 name: "じゅうじゅうカルビ 雑色店"
 genre: "yakiniku"

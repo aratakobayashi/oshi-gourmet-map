@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ・ド 赤いばら"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ・ド 赤いばら」（大阪府堺市堺区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ・ド 赤いばら」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ・ド 赤いばら」（大阪府堺市堺区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-59b4f36c-20241120"
 name: "カフェ・ド 赤いばら"
 genre: "cafe"

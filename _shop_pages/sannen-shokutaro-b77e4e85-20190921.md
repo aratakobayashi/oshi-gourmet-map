@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "直白"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「直白」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「直白」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「直白」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b77e4e85-20190921"
 name: "直白"
 genre: "ramen"

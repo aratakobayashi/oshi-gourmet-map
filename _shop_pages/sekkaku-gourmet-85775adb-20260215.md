@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "伊・食・旬 Igatta"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「伊・食・旬 Igatta」（山形市）"
 description: "バナナマンのせっかくグルメ!! 山形県山形市で絶品グルメ探し!（2026年2月15日 TBS）で紹介された食事「伊・食・旬 Igatta」（山形県山形市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-85775adb-20260215"
 name: "伊・食・旬 Igatta"

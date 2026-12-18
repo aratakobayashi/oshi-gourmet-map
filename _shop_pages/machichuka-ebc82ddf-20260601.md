@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "劉邦"
+title: "『町中華で飲ろうぜ』に出てきた「劉邦」（世田谷区）"
 description: "町中華で飲ろうぜ #400 桜上水編（2026-06-01 BS-TBS）で紹介された中華「劉邦」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-ebc82ddf-20260601"
 name: "劉邦"

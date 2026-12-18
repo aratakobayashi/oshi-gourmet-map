@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ヴィクリディタ サマデ キリク"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ヴィクリディタ サマデ キリク」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ヴィクリディタ サマデ キリク」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ヴィクリディタ サマデ キリク」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a0a13271-20241020"
 name: "ヴィクリディタ サマデ キリク"
 genre: "cafe"

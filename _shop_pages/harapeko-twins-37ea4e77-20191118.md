@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "WHO'S TEA"
-description: "harapeko_twinsのYouTubeで紹介された食事「WHO'S TEA」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「WHO'S TEA」"
+description: "はらぺこツインズのYouTubeで紹介された食事「WHO'S TEA」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-37ea4e77-20191118"
 name: "WHO'S TEA"
 genre: "shokuji"

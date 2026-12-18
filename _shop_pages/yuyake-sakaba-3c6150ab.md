@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥新"
+title: "『夕焼け酒場』に出てきた「鳥新」（葛飾区）"
 description: "夕焼け酒場 #553 葛飾区青戸「鳥新」（2025年 BS-TBS）で紹介された居酒屋「鳥新」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-3c6150ab-"
 name: "鳥新"

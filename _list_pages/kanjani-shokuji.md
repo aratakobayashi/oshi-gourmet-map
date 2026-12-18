@@ -10,7 +10,6 @@ thumbnail_url: "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg"
 related_genres:
   - kanjani-izakaya
   - kanjani-cafe
-  - kanjani-washoku
 related_groups:
   - jinsei-saiko-shokuji
   - burari-shokuji

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "42195COFFEE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「42195COFFEE」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「42195COFFEE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「42195COFFEE」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-84173ee9-20260209"
 name: "42195COFFEE"
 genre: "cafe"

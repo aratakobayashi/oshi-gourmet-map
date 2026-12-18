@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶軽食マルコ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶軽食マルコ」（大阪府池田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶軽食マルコ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶軽食マルコ」（大阪府池田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-102493c3-20260119"
 name: "喫茶軽食マルコ"
 genre: "cafe"

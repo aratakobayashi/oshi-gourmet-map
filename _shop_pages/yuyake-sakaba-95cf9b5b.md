@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酔の助"
+title: "『夕焼け酒場』に出てきた「酔の助」（千代田区）"
 description: "夕焼け酒場 #190 千代田区神田神保町「酔の助」（2018年 BS-TBS）で紹介された居酒屋「酔の助」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-95cf9b5b-"
 name: "酔の助"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "maison owl"
+title: "『人生最高レストラン』に出てきた「maison owl」（宇部市）"
 description: "人生最高レストラン ごちそう様 中野信子さん（2026-01-24 TBS）で紹介された食事「maison owl」（山口県宇部市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-1714ce2e-20260124"
 name: "maison owl"

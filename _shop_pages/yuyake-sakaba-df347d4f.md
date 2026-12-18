@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "炉端 炭男"
+title: "『夕焼け酒場』に出てきた「炉端 炭男」（台東区）"
 description: "夕焼け酒場 #198 台東区浅草「炉端 炭男」（2018年 BS-TBS）で紹介された居酒屋「炉端 炭男」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-df347d4f-"
 name: "炉端 炭男"

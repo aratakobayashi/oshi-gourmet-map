@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメンダイニング絆"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメンダイニング絆」（千葉県四街道市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメンダイニング絆」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメンダイニング絆」（千葉県四街道市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-572cdae5-20190624"
 name: "ラーメンダイニング絆"
 genre: "ramen"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "食彩酒房 蕾"
+title: "『夕焼け酒場』に出てきた「食彩酒房 蕾」（中央区）"
 description: "夕焼け酒場 #319 中央区人形町「食彩酒房 蕾」（2021年 BS-TBS）で紹介された居酒屋「食彩酒房 蕾」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ab8a625d-"
 name: "食彩酒房 蕾"

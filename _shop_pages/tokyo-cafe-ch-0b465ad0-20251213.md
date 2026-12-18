@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ほわん"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ほわん」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ほわん」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ほわん」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-0b465ad0-20251213"
 name: "ほわん"
 genre: "cafe"

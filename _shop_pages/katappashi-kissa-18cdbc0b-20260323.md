@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "たなカフェakegokoro"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「たなカフェakegokoro」（大阪府大阪市城東区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「たなカフェakegokoro」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「たなカフェakegokoro」（大阪府大阪市城東区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-18cdbc0b-20260323"
 name: "たなカフェakegokoro"
 genre: "cafe"

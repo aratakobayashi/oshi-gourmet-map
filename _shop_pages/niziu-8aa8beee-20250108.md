@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "おめで鯛焼き本舗 戸越銀座店"
+title: "NiziUが行った「おめで鯛焼き本舗 戸越銀座店」"
 description: "MAKO・MIIHIが『ヒルナンデス！』で訪れたお店。"
 shop_id: "niziu-8aa8beee-20250108"
 name: "おめで鯛焼き本舗 戸越銀座店"

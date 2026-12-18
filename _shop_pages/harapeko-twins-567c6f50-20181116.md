@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェテラス ダッカ"
-description: "harapeko_twinsのYouTubeで紹介されたカフェ「カフェテラス ダッカ」（愛知県名古屋市東区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「カフェテラス ダッカ」"
+description: "はらぺこツインズのYouTubeで紹介されたカフェ「カフェテラス ダッカ」（愛知県名古屋市東区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-567c6f50-20181116"
 name: "カフェテラス ダッカ"
 genre: "cafe"

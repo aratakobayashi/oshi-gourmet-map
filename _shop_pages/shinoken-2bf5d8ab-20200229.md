@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ココイロ 東大阪店"
-description: "shinokenのYouTubeで紹介された食事「ココイロ 東大阪店」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「ココイロ 東大阪店」"
+description: "しのけん大食いのYouTubeで紹介された食事「ココイロ 東大阪店」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-2bf5d8ab-20200229"
 name: "ココイロ 東大阪店"
 genre: "shokuji"

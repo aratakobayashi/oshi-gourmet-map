@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "L’évo"
+title: "『人生最高レストラン』に出てきた「L’évo」（南砺市）"
 description: "人生最高レストラン ごちそう様 浜田岳文さん（2026-05-16 TBS）で紹介された食事「L’évo」（富山県南砺市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-51eddf84-20260516"
 name: "L’évo"

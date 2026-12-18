@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "文福飯店"
-description: "shinokenのYouTubeで紹介された中華「文福飯店」（茨城県古河市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「文福飯店」"
+description: "しのけん大食いのYouTubeで紹介された中華「文福飯店」（茨城県古河市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-f88c5fea-20241213"
 name: "文福飯店"
 genre: "chuka"

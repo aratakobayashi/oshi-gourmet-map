@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶 メリーマァム"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶 メリーマァム」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶 メリーマァム」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶 メリーマァム」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1e401e1a-20241016"
 name: "喫茶 メリーマァム"
 genre: "cafe"

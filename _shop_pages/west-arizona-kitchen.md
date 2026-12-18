@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Arizona Kitchen"
+title: "WEST.が行った「Arizona Kitchen」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年7月18日放送）で、桐山照史が浅草グルメ好きの常連さんと巡り、ビーフシチューを食べた洋食店。"
 shop_id: "west-arizona_kitchen-"
 name: "Arizona Kitchen"

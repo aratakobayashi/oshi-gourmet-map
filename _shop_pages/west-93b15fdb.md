@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "蕎麦 さだはる"
+title: "WEST.が行った「蕎麦 さだはる」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年6月27日放送）で、中間淳太が立ち食いそば好きの常連さんと巡ったかき揚げそばの立ち食いそば店。"
 shop_id: "west-93b15fdb-"
 name: "蕎麦 さだはる"

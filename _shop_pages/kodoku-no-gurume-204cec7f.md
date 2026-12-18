@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「平和苑」"
+title: "『孤独のグルメ』に出てきた「平和苑」（中野区）"
 description: "孤独のグルメ Season2 第3話で紹介された焼肉「平和苑」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-204cec7f-"
 name: "平和苑"

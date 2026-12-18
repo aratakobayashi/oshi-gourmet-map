@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "AMAZING STEAK"
-description: "max_suzukiのYouTubeで紹介された食事「AMAZING STEAK」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「AMAZING STEAK」"
+description: "MAX鈴木のYouTubeで紹介された食事「AMAZING STEAK」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-a134e0af-20251011"
 name: "AMAZING STEAK"
 genre: "shokuji"

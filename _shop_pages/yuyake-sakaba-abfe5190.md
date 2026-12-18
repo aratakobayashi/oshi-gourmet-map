@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "立呑みヒロ"
+title: "『夕焼け酒場』に出てきた「立呑みヒロ」（荒川区）"
 description: "夕焼け酒場 #47 町屋「立呑みヒロ」（2015年 BS-TBS）で紹介された居酒屋「立呑みヒロ」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-abfe5190-"
 name: "立呑みヒロ"

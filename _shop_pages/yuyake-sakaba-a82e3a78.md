@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "居酒屋 姫"
+title: "『夕焼け酒場』に出てきた「居酒屋 姫」（荒川区）"
 description: "夕焼け酒場 #327 荒川区東尾久「居酒屋 姫」（2021年 BS-TBS）で紹介された居酒屋「居酒屋 姫」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a82e3a78-"
 name: "居酒屋 姫"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "TORAYA GINZA"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「TORAYA GINZA」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「TORAYA GINZA」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「TORAYA GINZA」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-6a0bed50-20260418"
 name: "TORAYA GINZA"
 genre: "cafe"

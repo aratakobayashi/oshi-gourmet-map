@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "手打うどん 亀甲屋"
-description: "harapeko_twinsのYouTubeで紹介された和食「手打うどん 亀甲屋」（島根県益田市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「手打うどん 亀甲屋」"
+description: "はらぺこツインズのYouTubeで紹介された和食「手打うどん 亀甲屋」（島根県益田市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-edd654fe-20190809"
 name: "手打うどん 亀甲屋"
 genre: "washoku"

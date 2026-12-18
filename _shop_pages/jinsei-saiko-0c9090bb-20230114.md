@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Donmai京楽軒 豊川インター店"
+title: "『人生最高レストラン』に出てきた「Donmai京楽軒 豊川インター店」（豊川市）"
 description: "人生最高レストラン ごちそう様 松本若菜さん（2023-01-14 TBS）で紹介された食事「Donmai京楽軒 豊川インター店」（愛知県豊川市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-0c9090bb-20230114"
 name: "Donmai京楽軒 豊川インター店"

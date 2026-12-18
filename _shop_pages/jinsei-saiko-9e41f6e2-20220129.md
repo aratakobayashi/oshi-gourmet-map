@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "坊乃"
+title: "『人生最高レストラン』に出てきた「坊乃」（品川区）"
 description: "人生最高レストラン #241 ごちそう様 NON STYLE 石田明さん（2022-01-29 TBS）で紹介された食事「坊乃」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-9e41f6e2-20220129"
 name: "坊乃"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: ".donut本店"
+title: "『news おかえり』に出てきた「.donut本店」（神戸市中央区）"
 description: "news おかえり AmBitiousの絶品いただきシャス！（2026-07-24 ABCテレビ）で紹介された食事「.donut本店」（兵庫県神戸市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "news_okaeri-519ce2bc-20260724"
 name: ".donut本店"

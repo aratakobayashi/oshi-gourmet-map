@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "石松亭"
+title: "『夕焼け酒場』に出てきた「石松亭」（中央区）"
 description: "夕焼け酒場 #37 中央区銀座「石松亭」（2015年 BS-TBS）で紹介された居酒屋「石松亭」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-cf2c1d43-"
 name: "石松亭"

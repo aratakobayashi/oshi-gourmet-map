@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ホルモン 福"
-description: "sannen_shokutaroのYouTubeで紹介された焼肉「ホルモン 福」（千葉県千葉市中央区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ホルモン 福」"
+description: "三年食太郎のYouTubeで紹介された焼肉「ホルモン 福」（千葉県千葉市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-4171edbc-20230601"
 name: "ホルモン 福"
 genre: "yakiniku"

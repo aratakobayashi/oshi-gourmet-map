@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "waffle shuffle(ワッフルシャッフル)"
+title: "『ぶらり途中下車の旅』に出てきた「waffle shuffle(ワッフルシャッフル)」（相模原市南区）"
 description: "ぶらり途中下車の旅 小田急線の旅 旅人：瀧本美織（2022-04-30 日本テレビ）で紹介されたスイーツ「waffle shuffle(ワッフルシャッフル)」（神奈川県相模原市南区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-baa1d3ec-20220430"
 name: "waffle shuffle(ワッフルシャッフル)"

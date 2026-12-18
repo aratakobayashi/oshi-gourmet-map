@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "RAINBOW PANCAKE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「RAINBOW PANCAKE」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「RAINBOW PANCAKE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「RAINBOW PANCAKE」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-c37cba55-20240222"
 name: "RAINBOW PANCAKE"
 genre: "cafe"

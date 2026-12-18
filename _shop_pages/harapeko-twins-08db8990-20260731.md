@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ひろ亭"
-description: "harapeko_twinsのYouTubeで紹介された食事「ひろ亭」（岩手県奥州市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ひろ亭」"
+description: "はらぺこツインズのYouTubeで紹介された食事「ひろ亭」（岩手県奥州市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-08db8990-20260731"
 name: "ひろ亭"
 genre: "shokuji"

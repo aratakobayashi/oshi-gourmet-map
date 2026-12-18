@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "I’m donut ?原宿店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「I’m donut ?原宿店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「I’m donut ?原宿店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「I’m donut ?原宿店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-c9b4cd86-20230901"
 name: "I’m donut ?原宿店"
 genre: "cafe"

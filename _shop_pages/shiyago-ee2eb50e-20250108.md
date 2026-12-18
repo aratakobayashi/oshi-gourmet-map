@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "馬刺しともつやき おにくの大将"
-description: "shiyagoのYouTubeで紹介された食事「馬刺しともつやき おにくの大将」（熊本県熊本市中央区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「馬刺しともつやき おにくの大将」"
+description: "しやごちゃんねるのYouTubeで紹介された食事「馬刺しともつやき おにくの大将」（熊本県熊本市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-ee2eb50e-20250108"
 name: "馬刺しともつやき おにくの大将"
 genre: "shokuji"

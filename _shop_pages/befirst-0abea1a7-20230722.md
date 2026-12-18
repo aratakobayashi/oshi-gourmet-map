@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "RIVERSIDE CLUB（ALL DAY LOUNGE）"
-description: "befirstのYouTubeで紹介されたカフェ「RIVERSIDE CLUB（ALL DAY LOUNGE）」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "BE:FIRSTが行った「RIVERSIDE CLUB（ALL DAY LOUNGE）」"
+description: "BE:FIRSTのYouTubeで紹介されたカフェ「RIVERSIDE CLUB（ALL DAY LOUNGE）」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "befirst-0abea1a7-20230722"
 name: "RIVERSIDE CLUB（ALL DAY LOUNGE）"
 genre: "cafe"

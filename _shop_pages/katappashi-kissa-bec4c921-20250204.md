@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶IT's...."
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶IT's....」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶IT's....」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶IT's....」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-bec4c921-20250204"
 name: "喫茶IT's...."
 genre: "cafe"

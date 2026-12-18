@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "はんなり"
+title: "『夕焼け酒場』に出てきた「はんなり」（武蔵野市）"
 description: "夕焼け酒場 #33 武蔵野市吉祥寺「はんなり」（2014年 BS-TBS）で紹介された居酒屋「はんなり」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ab81f907-"
 name: "はんなり"

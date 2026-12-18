@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "幸楽"
+title: "『町中華で飲ろうぜ』に出てきた「幸楽」（目黒区）"
 description: "町中華で飲ろうぜ #34 中目黒編（2019-11-14 BS-TBS）で紹介された中華「幸楽」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-ee6ff316-20191114"
 name: "幸楽"

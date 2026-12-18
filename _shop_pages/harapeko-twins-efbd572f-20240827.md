@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "道の駅 紀宝町ウミガメ公園"
-description: "harapeko_twinsのYouTubeで紹介された食事「道の駅 紀宝町ウミガメ公園」（三重県紀宝町）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「道の駅 紀宝町ウミガメ公園」"
+description: "はらぺこツインズのYouTubeで紹介された食事「道の駅 紀宝町ウミガメ公園」（三重県紀宝町）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-efbd572f-20240827"
 name: "道の駅 紀宝町ウミガメ公園"
 genre: "shokuji"

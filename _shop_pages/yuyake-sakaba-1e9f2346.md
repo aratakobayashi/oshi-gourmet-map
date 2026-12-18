@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "赤頭巾"
+title: "『夕焼け酒場』に出てきた「赤頭巾」（渋谷区）"
 description: "夕焼け酒場 #215 渋谷区渋谷「赤頭巾」（2018年 BS-TBS）で紹介された居酒屋「赤頭巾」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-1e9f2346-"
 name: "赤頭巾"

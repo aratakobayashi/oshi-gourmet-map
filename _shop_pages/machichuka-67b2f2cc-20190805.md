@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "一番"
+title: "『町中華で飲ろうぜ』に出てきた「一番」（荒川区）"
 description: "町中華で飲ろうぜ #20 町屋SP編（2019-08-05 BS-TBS）で紹介された中華「一番」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-67b2f2cc-20190805"
 name: "一番"

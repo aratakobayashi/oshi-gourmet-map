@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "元祖木村家人形焼本舗"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「元祖木村家人形焼本舗」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「元祖木村家人形焼本舗」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「元祖木村家人形焼本舗」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-99ca10dd-20230502"
 name: "元祖木村家人形焼本舗"
 genre: "cafe"

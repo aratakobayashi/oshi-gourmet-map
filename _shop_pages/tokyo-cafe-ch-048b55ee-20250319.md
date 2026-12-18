@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ブーランジェリー スドウ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ブーランジェリー スドウ」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ブーランジェリー スドウ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ブーランジェリー スドウ」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-048b55ee-20250319"
 name: "ブーランジェリー スドウ"
 genre: "cafe"

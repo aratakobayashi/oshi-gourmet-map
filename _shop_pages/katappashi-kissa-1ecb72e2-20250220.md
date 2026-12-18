@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "GREEN CAB"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「GREEN CAB」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「GREEN CAB」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「GREEN CAB」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1ecb72e2-20250220"
 name: "GREEN CAB"
 genre: "cafe"

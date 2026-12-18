@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "治一郎 KITTE丸の内店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「治一郎 KITTE丸の内店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「治一郎 KITTE丸の内店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「治一郎 KITTE丸の内店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-3b383dac-20250418"
 name: "治一郎 KITTE丸の内店"
 genre: "cafe"

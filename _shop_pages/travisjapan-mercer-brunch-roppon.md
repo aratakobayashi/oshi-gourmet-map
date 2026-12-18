@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "MERCER BRUNCH ROPPONGI（マーサーブランチ 六本木）"
+title: "Travis Japanが行った「MERCER BRUNCH ROPPONGI（マーサーブランチ 六本木）」"
 description: "日本テレビ『あの頃からわたしたちは』（2025年3月9日放送）で、かつての「Sexy松」の松田元太・松倉海斗が松島聡と同窓会をした六本木のレストラン。"
 shop_id: "travisjapan-mercer_brunch_roppon-"
 name: "MERCER BRUNCH ROPPONGI（マーサーブランチ 六本木）"

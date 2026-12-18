@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "果実園 リーベル 目黒店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「果実園 リーベル 目黒店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「果実園 リーベル 目黒店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「果実園 リーベル 目黒店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-7be1cee7-20230217"
 name: "果実園 リーベル 目黒店"
 genre: "cafe"

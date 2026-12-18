@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "JAM COFFEE アルカスSASEBO店"
+title: "『バナナマンのせっかくグルメ!!』に出てきた「JAM COFFEE アルカスSASEBO店」（佐世保市）"
 description: "バナナマンのせっかくグルメ!! 長崎県佐世保市で絶品グルメ探し!（2026年5月10日 TBS）で紹介されたカフェ「JAM COFFEE アルカスSASEBO店」（長崎県佐世保市）。推し活グルメ巡礼スポット。"
 shop_id: "sekkaku_gourmet-7ec9f57f-20260510"
 name: "JAM COFFEE アルカスSASEBO店"

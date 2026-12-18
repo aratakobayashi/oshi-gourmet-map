@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "あべちゃん"
+title: "&TEAMが行った「あべちゃん」"
 description: "FUMA・TAKI・HARUAがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-c2a102c8-20250327"
 name: "あべちゃん"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン千里眼 駒場東大前店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「ラーメン千里眼 駒場東大前店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ラーメン千里眼 駒場東大前店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「ラーメン千里眼 駒場東大前店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-5976b1b7-20190817"
 name: "ラーメン千里眼 駒場東大前店"
 genre: "ramen"

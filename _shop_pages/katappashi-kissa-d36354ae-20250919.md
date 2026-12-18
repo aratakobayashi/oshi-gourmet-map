@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "爬虫類カフェedge"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「爬虫類カフェedge」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「爬虫類カフェedge」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「爬虫類カフェedge」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d36354ae-20250919"
 name: "爬虫類カフェedge"
 genre: "cafe"

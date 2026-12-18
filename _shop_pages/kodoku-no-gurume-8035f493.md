@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「菜苑」"
+title: "『孤独のグルメ』に出てきた「菜苑」（江東区）"
 description: "孤独のグルメ Season5 第10話で紹介された中華「菜苑」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-8035f493-"
 name: "菜苑"

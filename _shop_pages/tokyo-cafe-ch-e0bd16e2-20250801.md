@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ONIBUS COFFEE 自由が丘店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ONIBUS COFFEE 自由が丘店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ONIBUS COFFEE 自由が丘店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ONIBUS COFFEE 自由が丘店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e0bd16e2-20250801"
 name: "ONIBUS COFFEE 自由が丘店"
 genre: "cafe"

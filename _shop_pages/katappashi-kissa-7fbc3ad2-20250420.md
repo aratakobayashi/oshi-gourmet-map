@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SAKImoto bakerycafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「SAKImoto bakerycafe」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「SAKImoto bakerycafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「SAKImoto bakerycafe」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7fbc3ad2-20250420"
 name: "SAKImoto bakerycafe"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "山鯨屋"
+title: "『夕焼け酒場』に出てきた「山鯨屋」（豊島区）"
 description: "夕焼け酒場 #407 豊島区駒込「山鯨屋」（2022年 BS-TBS）で紹介された居酒屋「山鯨屋」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-0ea2f939-"
 name: "山鯨屋"

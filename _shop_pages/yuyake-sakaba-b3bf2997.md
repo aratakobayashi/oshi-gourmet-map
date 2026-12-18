@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "肴家 愛知屋"
+title: "『夕焼け酒場』に出てきた「肴家 愛知屋」（墨田区）"
 description: "夕焼け酒場 #88 墨田区「肴家愛知屋」（2016年 BS-TBS）で紹介された居酒屋「肴家 愛知屋」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-b3bf2997-"
 name: "肴家 愛知屋"

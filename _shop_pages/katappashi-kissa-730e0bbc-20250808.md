@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "DANKE SHINSAIBASHI"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「DANKE SHINSAIBASHI」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「DANKE SHINSAIBASHI」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「DANKE SHINSAIBASHI」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-730e0bbc-20250808"
 name: "DANKE SHINSAIBASHI"
 genre: "cafe"

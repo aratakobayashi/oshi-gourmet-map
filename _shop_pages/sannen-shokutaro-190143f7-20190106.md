@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン富士丸 神谷本店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメン富士丸 神谷本店」（東京都北区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメン富士丸 神谷本店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメン富士丸 神谷本店」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-190143f7-20190106"
 name: "ラーメン富士丸 神谷本店"
 genre: "ramen"

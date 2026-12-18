@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ARGOS"
+title: "『人生最高レストラン』に出てきた「ARGOS」（渋谷区）"
 description: "人生最高レストラン ごちそう様 平愛梨さん（2026-03-14 TBS）で紹介された食事「ARGOS」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-8ad4ea8b-20260314"
 name: "ARGOS"

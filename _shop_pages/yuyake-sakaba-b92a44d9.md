@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "春菜"
+title: "『夕焼け酒場』に出てきた「春菜」（江戸川区）"
 description: "夕焼け酒場 #524 江戸川区船堀「春菜」（2025年 BS-TBS）で紹介された居酒屋「春菜」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-b92a44d9-"
 name: "春菜"

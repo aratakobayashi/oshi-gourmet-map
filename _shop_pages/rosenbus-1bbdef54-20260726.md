@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "CRAFT CHOCOLATE WORKS"
+title: "『路線バスで寄り道の旅』に出てきた「CRAFT CHOCOLATE WORKS」（世田谷区）"
 description: "路線バスで寄り道の旅 目黒～三宿～自由が丘で“世界のアオキ”とやりたい5つの願いを叶える旅（2026-07-26 テレビ朝日）で紹介されたスイーツ「CRAFT CHOCOLATE WORKS」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "rosenbus-1bbdef54-20260726"
 name: "CRAFT CHOCOLATE WORKS"

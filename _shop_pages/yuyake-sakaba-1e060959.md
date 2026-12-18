@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "つち活"
+title: "『夕焼け酒場』に出てきた「つち活」（北区）"
 description: "夕焼け酒場 #545 北区東十条「つち活」（2025年 BS-TBS）で紹介された居酒屋「つち活」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-1e060959-"
 name: "つち活"

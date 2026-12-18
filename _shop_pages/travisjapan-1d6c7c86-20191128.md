@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ステーキハウス芦屋"
+title: "Travis Japanが行った「ステーキハウス芦屋」"
 description: "宮近海斗・中村海人・七五三掛龍也・川島如恵留・吉澤閑也・松田元太・松倉海斗がYouTubeの動画で訪れたお店。"
 shop_id: "travisjapan-1d6c7c86-20191128"
 name: "ステーキハウス芦屋"

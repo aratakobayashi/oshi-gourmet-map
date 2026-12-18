@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "たこ焼き王国"
+title: "HiHi Jetsが行った「たこ焼き王国」"
 description: "HiHi JetsがジュニアCHANNELの「【たこ焼き500個】これはイケる!!」（2023年2月）で5人で訪れた大阪・築港のたこ焼き店。"
 shop_id: "hihijets-9fbee1fa-20230212"
 name: "たこ焼き王国"

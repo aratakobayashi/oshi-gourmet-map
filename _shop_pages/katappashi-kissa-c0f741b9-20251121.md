@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶通天閣"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶通天閣」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶通天閣」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶通天閣」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-c0f741b9-20251121"
 name: "喫茶通天閣"
 genre: "cafe"

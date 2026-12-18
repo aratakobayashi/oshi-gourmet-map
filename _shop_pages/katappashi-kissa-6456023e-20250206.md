@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "緑町カフェ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「緑町カフェ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「緑町カフェ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「緑町カフェ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-6456023e-20250206"
 name: "緑町カフェ"
 genre: "cafe"

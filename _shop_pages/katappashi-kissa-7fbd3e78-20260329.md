@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "紅茶屋417TEA"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「紅茶屋417TEA」（大阪府大阪市天王寺区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「紅茶屋417TEA」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「紅茶屋417TEA」（大阪府大阪市天王寺区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7fbd3e78-20260329"
 name: "紅茶屋417TEA"
 genre: "cafe"

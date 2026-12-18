@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "あじろ亭"
+title: "WEST.が行った「あじろ亭」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年7月25日放送）で、藤井流星が老舗に残る料理「ミヤビヤ」を追い、チキンミヤビヤを食べた岐阜の洋食店。"
 shop_id: "west-1aba8e69-"
 name: "あじろ亭"

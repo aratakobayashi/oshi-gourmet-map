@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "HIGUMA Doughnuts学芸大学本店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「HIGUMA Doughnuts学芸大学本店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「HIGUMA Doughnuts学芸大学本店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「HIGUMA Doughnuts学芸大学本店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-1a57a0e4-20230901"
 name: "HIGUMA Doughnuts学芸大学本店"
 genre: "cafe"

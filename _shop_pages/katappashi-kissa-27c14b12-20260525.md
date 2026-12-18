@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "AmericanDinerLIT"
-description: "katappashi_kissaのYouTubeで紹介された食事「AmericanDinerLIT」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「AmericanDinerLIT」"
+description: "片っ端から喫茶店のYouTubeで紹介された食事「AmericanDinerLIT」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-27c14b12-20260525"
 name: "AmericanDinerLIT"
 genre: "shokuji"

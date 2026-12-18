@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "BPC donuts 表参道店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「BPC donuts 表参道店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「BPC donuts 表参道店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「BPC donuts 表参道店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4d288bc6-20230901"
 name: "BPC donuts 表参道店"
 genre: "cafe"

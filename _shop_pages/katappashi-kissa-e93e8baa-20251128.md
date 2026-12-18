@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "小島屋泰芳茶房"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「小島屋泰芳茶房」（大阪府堺市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「小島屋泰芳茶房」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「小島屋泰芳茶房」（大阪府堺市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e93e8baa-20251128"
 name: "小島屋泰芳茶房"
 genre: "cafe"

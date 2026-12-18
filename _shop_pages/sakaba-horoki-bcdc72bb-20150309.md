@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鶴亀"
+title: "『吉田類の酒場放浪記』に出てきた「鶴亀」（千代田区）"
 description: "吉田類の酒場放浪記 #653 神田「鶴亀」（2015-03-09 BS-TBS）で紹介された中華「鶴亀」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-bcdc72bb-20150309"
 name: "鶴亀"

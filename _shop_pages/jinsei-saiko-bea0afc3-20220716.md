@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "甚六"
+title: "『人生最高レストラン』に出てきた「甚六」（港区）"
 description: "人生最高レストラン ごちそう様 梨花さん（2022-07-16 TBS）で紹介された和食「甚六」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-bea0afc3-20220716"
 name: "甚六"

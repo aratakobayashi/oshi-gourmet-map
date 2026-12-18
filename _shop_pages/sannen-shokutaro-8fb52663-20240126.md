@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ピコピコポン"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ピコピコポン」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ピコピコポン」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ピコピコポン」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-8fb52663-20240126"
 name: "ピコピコポン"
 genre: "ramen"

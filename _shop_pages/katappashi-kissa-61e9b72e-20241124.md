@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ ベルツリー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ ベルツリー」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ ベルツリー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ ベルツリー」（大阪府大阪市西成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-61e9b72e-20241124"
 name: "カフェ ベルツリー"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "地鶏と網焼き 個室居酒屋 鶏進 水道橋駅前店"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「地鶏と網焼き 個室居酒屋 鶏進 水道橋駅前店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「地鶏と網焼き 個室居酒屋 鶏進 水道橋駅前店」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「地鶏と網焼き 個室居酒屋 鶏進 水道橋駅前店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cbb652c5-20251102"
 name: "地鶏と網焼き 個室居酒屋 鶏進 水道橋駅前店"
 genre: "izakaya"

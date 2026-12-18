@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "明治安田CAFE 丸の内"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「明治安田CAFE 丸の内」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「明治安田CAFE 丸の内」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「明治安田CAFE 丸の内」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e368fd3e-20260918"
 name: "明治安田CAFE 丸の内"
 genre: "cafe"

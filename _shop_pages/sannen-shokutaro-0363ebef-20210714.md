@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "アジアンパーム 神楽坂店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「アジアンパーム 神楽坂店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「アジアンパーム 神楽坂店」"
+description: "三年食太郎のYouTubeで紹介された食事「アジアンパーム 神楽坂店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-0363ebef-20210714"
 name: "アジアンパーム 神楽坂店"
 genre: "shokuji"

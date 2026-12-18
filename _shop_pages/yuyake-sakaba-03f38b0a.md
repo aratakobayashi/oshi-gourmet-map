@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥まさ"
+title: "『夕焼け酒場』に出てきた「鳥まさ」（江東区）"
 description: "夕焼け酒場 #543 江東区西大島「鳥まさ」（2025年 BS-TBS）で紹介された居酒屋「鳥まさ」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-03f38b0a-"
 name: "鳥まさ"

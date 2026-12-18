@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン二郎 八王子野猿街道店 2"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメン二郎 八王子野猿街道店 2」（東京都八王子市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメン二郎 八王子野猿街道店 2」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメン二郎 八王子野猿街道店 2」（東京都八王子市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-6f6ec514-20240605"
 name: "ラーメン二郎 八王子野猿街道店 2"
 genre: "ramen"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "関所食堂"
-description: "susuruのYouTubeで紹介されたラーメン「関所食堂」（群馬県安中市）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「関所食堂」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「関所食堂」（群馬県安中市）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-dfdaad4b-20260220"
 name: "関所食堂"
 genre: "ramen"

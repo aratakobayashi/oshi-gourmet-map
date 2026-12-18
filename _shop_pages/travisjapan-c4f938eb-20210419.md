@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ロクシタン・カフェ 渋谷"
+title: "Travis Japanが行った「ロクシタン・カフェ 渋谷」"
 description: "宮近海斗・中村海人・七五三掛龍也・川島如恵留・吉澤閑也・松田元太・松倉海斗がYouTubeの動画で訪れたお店。"
 shop_id: "travisjapan-c4f938eb-20210419"
 name: "ロクシタン・カフェ 渋谷"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Tanom cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Tanom cafe」（大阪府大阪市大正区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Tanom cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Tanom cafe」（大阪府大阪市大正区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5d20ff01-20250314"
 name: "Tanom cafe"
 genre: "cafe"

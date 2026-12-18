@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "和牛料理 要"
+title: "Aぇ!groupが行った「和牛料理 要」"
 description: "WEST.の公式YouTubeの「横山会【ラスト松竹座前夜祭】」（2026年4月）で、横山会が大阪松竹座の思い出を語り合った心斎橋の和牛・もつ鍋の店。"
 shop_id: "agroup-1b551fbc-"
 name: "和牛料理 要"

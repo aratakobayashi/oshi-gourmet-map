@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "彩彩"
+title: "『夕焼け酒場』に出てきた「彩彩」（足立区）"
 description: "夕焼け酒場 #341 足立区新田「彩彩」（2021年 BS-TBS）で紹介された中華「彩彩」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-0bf0254d-"
 name: "彩彩"

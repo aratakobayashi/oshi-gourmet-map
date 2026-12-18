@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ペストリー ブティック"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ペストリー ブティック」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ペストリー ブティック」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ペストリー ブティック」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-502eaaf6-20231006"
 name: "ペストリー ブティック"
 genre: "cafe"

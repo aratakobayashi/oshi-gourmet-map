@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "タカセ池袋本店喫茶室"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「タカセ池袋本店喫茶室」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「タカセ池袋本店喫茶室」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「タカセ池袋本店喫茶室」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-399f9dfc-20230602"
 name: "タカセ池袋本店喫茶室"
 genre: "cafe"

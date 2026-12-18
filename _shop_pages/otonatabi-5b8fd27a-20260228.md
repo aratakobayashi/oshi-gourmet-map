@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "燻製Switch"
+title: "『おとな旅あるき旅』に出てきた「燻製Switch」（大阪市北区）"
 description: "おとな旅あるき旅 第821回 兵庫・宝塚＆大阪 90分SP（2026-02-28 テレビ大阪）で紹介された居酒屋「燻製Switch」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-5b8fd27a-20260228"
 name: "燻製Switch"

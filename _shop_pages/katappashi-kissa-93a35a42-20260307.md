@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Kozy Coffee"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Kozy Coffee」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Kozy Coffee」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Kozy Coffee」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-93a35a42-20260307"
 name: "Kozy Coffee"
 genre: "cafe"

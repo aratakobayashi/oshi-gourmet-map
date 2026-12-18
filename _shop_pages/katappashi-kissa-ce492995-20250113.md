@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "リビングカフェ・タンポポ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「リビングカフェ・タンポポ」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「リビングカフェ・タンポポ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「リビングカフェ・タンポポ」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ce492995-20250113"
 name: "リビングカフェ・タンポポ"
 genre: "cafe"

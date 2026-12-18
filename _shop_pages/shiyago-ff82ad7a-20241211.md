@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "さんが郷土料理 こっから 千葉"
-description: "shiyagoのYouTubeで紹介された居酒屋「さんが郷土料理 こっから 千葉」（千葉県千葉市中央区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「さんが郷土料理 こっから 千葉」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「さんが郷土料理 こっから 千葉」（千葉県千葉市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-ff82ad7a-20241211"
 name: "さんが郷土料理 こっから 千葉"
 genre: "izakaya"

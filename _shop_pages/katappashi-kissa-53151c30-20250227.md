@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "純喫酒コパープル"
-description: "katappashi_kissaのYouTubeで紹介された居酒屋「純喫酒コパープル」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「純喫酒コパープル」"
+description: "片っ端から喫茶店のYouTubeで紹介された居酒屋「純喫酒コパープル」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-53151c30-20250227"
 name: "純喫酒コパープル"
 genre: "izakaya"

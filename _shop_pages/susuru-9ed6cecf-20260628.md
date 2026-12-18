@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "深谷らーめん 藤や"
-description: "susuruのYouTubeで紹介されたラーメン「深谷らーめん 藤や」（埼玉県深谷市）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「深谷らーめん 藤や」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「深谷らーめん 藤や」（埼玉県深谷市）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-9ed6cecf-20260628"
 name: "深谷らーめん 藤や"
 genre: "ramen"

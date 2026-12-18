@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「粥菜坊」"
+title: "『孤独のグルメ』に出てきた「粥菜坊」（川崎市）"
 description: "孤独のグルメ Season10 第10話で紹介された中華「粥菜坊」（神奈川県川崎市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-2fa4ed63-"
 name: "粥菜坊"

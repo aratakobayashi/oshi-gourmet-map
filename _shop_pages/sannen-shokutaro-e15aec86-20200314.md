@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "極楽うどんAh-麺"
-description: "sannen_shokutaroのYouTubeで紹介された和食「極楽うどんAh-麺」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「極楽うどんAh-麺」"
+description: "三年食太郎のYouTubeで紹介された和食「極楽うどんAh-麺」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e15aec86-20200314"
 name: "極楽うどんAh-麺"
 genre: "washoku"

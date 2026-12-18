@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "カシュク"
+title: "&TEAMが行った「カシュク」"
 description: "FUMA・TAKI・HARUAがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-7fa2ac02-20250327"
 name: "カシュク"

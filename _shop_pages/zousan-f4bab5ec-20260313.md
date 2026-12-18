@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "吉野屋"
-description: "zousanのYouTubeで紹介された和食「吉野屋」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「吉野屋」"
+description: "ぞうさんパクパクのYouTubeで紹介された和食「吉野屋」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-f4bab5ec-20260313"
 name: "吉野屋"
 genre: "washoku"

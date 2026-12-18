@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "古民家 nokisaki+"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「古民家 nokisaki+」（大阪府豊中市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「古民家 nokisaki+」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「古民家 nokisaki+」（大阪府豊中市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-07425a22-20250214"
 name: "古民家 nokisaki+"
 genre: "cafe"

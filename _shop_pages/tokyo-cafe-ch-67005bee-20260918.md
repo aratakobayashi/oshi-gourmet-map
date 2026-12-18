@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "TOKYO STATION CAFE THE NORTH DOME"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「TOKYO STATION CAFE THE NORTH DOME」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「TOKYO STATION CAFE THE NORTH DOME」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「TOKYO STATION CAFE THE NORTH DOME」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-67005bee-20260918"
 name: "TOKYO STATION CAFE THE NORTH DOME"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大船"
+title: "『吉田類の酒場放浪記』に出てきた「大船」（江東区）"
 description: "吉田類の酒場放浪記 #615 西大島「大船」（2014-08-11 BS-TBS）で紹介された居酒屋「大船」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-0afeae61-20140811"
 name: "大船"

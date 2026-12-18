@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "珍々軒"
+title: "『町中華で飲ろうぜ』に出てきた「珍々軒」（台東区）"
 description: "町中華で飲ろうぜ #69 上野編（2020-03-30 BS-TBS）で紹介された中華「珍々軒」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-d0ef8b2d-20200330"
 name: "珍々軒"

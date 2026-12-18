@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Newtowne Noodles"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「Newtowne Noodles」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「Newtowne Noodles」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「Newtowne Noodles」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e080c5a7-20240429"
 name: "Newtowne Noodles"
 genre: "ramen"

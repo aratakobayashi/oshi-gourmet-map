@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafe Yutte"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafe Yutte」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafe Yutte」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafe Yutte」（大阪府大阪市淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-164b62fa-20241007"
 name: "Cafe Yutte"
 genre: "cafe"

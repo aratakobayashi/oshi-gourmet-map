@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Mon Boeuf(モンブッフ)"
+title: "『人生最高レストラン』に出てきた「Mon Boeuf(モンブッフ)」（渋谷区）"
 description: "人生最高レストラン #135 ごちそう様 恵俊彰さん（2019-11-23 TBS）で紹介された食事「Mon Boeuf(モンブッフ)」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-686bc96f-20191123"
 name: "Mon Boeuf(モンブッフ)"

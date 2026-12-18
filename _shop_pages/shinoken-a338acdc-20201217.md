@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Pダイニング 浜大津アーカス店"
-description: "shinokenのYouTubeで紹介された食事「Pダイニング 浜大津アーカス店」（滋賀県大津市）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「Pダイニング 浜大津アーカス店」"
+description: "しのけん大食いのYouTubeで紹介された食事「Pダイニング 浜大津アーカス店」（滋賀県大津市）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-a338acdc-20201217"
 name: "Pダイニング 浜大津アーカス店"
 genre: "shokuji"

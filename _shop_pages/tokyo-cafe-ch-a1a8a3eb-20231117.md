@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "LENOTRE東京"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「LENOTRE東京」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「LENOTRE東京」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「LENOTRE東京」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a1a8a3eb-20231117"
 name: "LENOTRE東京"
 genre: "cafe"

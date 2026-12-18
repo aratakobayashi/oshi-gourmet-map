@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Label Cafe（レーベルカフェ）"
+title: "モーニング娘。'26が行った「Label Cafe（レーベルカフェ）」"
 description: "森戸知沙希・譜久村聖・牧野真莉愛がYouTubeの動画で訪れたお店。"
 shop_id: "morningmusume-03cadf55-20220618"
 name: "Label Cafe（レーベルカフェ）"

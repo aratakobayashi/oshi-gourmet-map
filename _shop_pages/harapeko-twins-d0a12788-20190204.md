@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺屋雪風 すすきの本店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「麺屋雪風 すすきの本店」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「麺屋雪風 すすきの本店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「麺屋雪風 すすきの本店」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-d0a12788-20190204"
 name: "麺屋雪風 すすきの本店"
 genre: "ramen"

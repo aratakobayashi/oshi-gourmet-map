@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "板前寿司 甲府店"
-description: "sannen_shokutaroのYouTubeで紹介された和食「板前寿司 甲府店」（山梨県甲府市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「板前寿司 甲府店」"
+description: "三年食太郎のYouTubeで紹介された和食「板前寿司 甲府店」（山梨県甲府市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-d688e209-20200131"
 name: "板前寿司 甲府店"
 genre: "washoku"

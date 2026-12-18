@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "FLOWER WALL MONE"
+title: "『ぶらり途中下車の旅』に出てきた「FLOWER WALL MONE」（新宿区）"
 description: "ぶらり途中下車の旅 副都心線の旅 旅人：風間トオル（2022-12-17 日本テレビ）で紹介されたカフェ「FLOWER WALL MONE」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-f5f7bdce-20221217"
 name: "FLOWER WALL MONE"

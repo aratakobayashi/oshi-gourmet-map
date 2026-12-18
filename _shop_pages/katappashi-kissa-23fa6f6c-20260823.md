@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒー専科 葉菜"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒー専科 葉菜」（大阪府南河内郡太子町）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒー専科 葉菜」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒー専科 葉菜」（大阪府南河内郡太子町）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-23fa6f6c-20260823"
 name: "コーヒー専科 葉菜"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ダカフェ 恵比寿店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ダカフェ 恵比寿店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ダカフェ 恵比寿店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ダカフェ 恵比寿店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-7780aad4-20240308"
 name: "ダカフェ 恵比寿店"
 genre: "cafe"

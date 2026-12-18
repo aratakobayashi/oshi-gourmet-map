@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "おむすびコロ鈴"
-description: "max_suzukiのYouTubeで紹介されたスイーツ「おむすびコロ鈴」（神奈川県秦野市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「おむすびコロ鈴」"
+description: "MAX鈴木のYouTubeで紹介されたスイーツ「おむすびコロ鈴」（神奈川県秦野市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-6fbf47ca-20240910"
 name: "おむすびコロ鈴"
 genre: "sweets"

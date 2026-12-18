@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "五色 GEMS市ヶ谷店"
+title: "『人生最高レストラン』に出てきた「五色 GEMS市ヶ谷店」（千代田区）"
 description: "人生最高レストラン ごちそう様 岡崎体育さん（2023-09-30 TBS）で紹介された和食「五色 GEMS市ヶ谷店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-f2253fbe-20230930"
 name: "五色 GEMS市ヶ谷店"

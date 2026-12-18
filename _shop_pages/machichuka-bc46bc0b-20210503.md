@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "三龍亭"
+title: "『町中華で飲ろうぜ』に出てきた「三龍亭」（江東区）"
 description: "町中華で飲ろうぜ #131 砂町編（2021-05-03 BS-TBS）で紹介された中華「三龍亭」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-bc46bc0b-20210503"
 name: "三龍亭"

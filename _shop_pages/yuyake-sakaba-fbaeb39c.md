@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "名舌亭"
+title: "『夕焼け酒場』に出てきた「名舌亭」（北区）"
 description: "夕焼け酒場 #246 北区「名舌亭」（2019年 BS-TBS）で紹介された居酒屋「名舌亭」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-fbaeb39c-"
 name: "名舌亭"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "茶々水 SASUI 伊藤園"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「茶々水 SASUI 伊藤園」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「茶々水 SASUI 伊藤園」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「茶々水 SASUI 伊藤園」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ceb2e055-20251231"
 name: "茶々水 SASUI 伊藤園"
 genre: "cafe"

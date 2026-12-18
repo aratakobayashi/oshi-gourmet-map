@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "京都舞鶴 ARIYOSHI"
+title: "『人生最高レストラン』に出てきた「京都舞鶴 ARIYOSHI」（舞鶴市）"
 description: "人生最高レストラン ごちそう様 南野陽子さん（2025-06-14 TBS）で紹介された食事「京都舞鶴 ARIYOSHI」（京都府舞鶴市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-eb9124cb-20250614"
 name: "京都舞鶴 ARIYOSHI"

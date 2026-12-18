@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "駿河"
+title: "『夕焼け酒場』に出てきた「駿河」（江戸川区）"
 description: "夕焼け酒場 #478 江戸川区葛西「駿河」（2024年 BS-TBS）で紹介された居酒屋「駿河」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-477f0555-"
 name: "駿河"

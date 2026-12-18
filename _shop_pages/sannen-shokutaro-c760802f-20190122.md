@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "大衆居酒屋福助"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「大衆居酒屋福助」（東京都調布市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「大衆居酒屋福助」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「大衆居酒屋福助」（東京都調布市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-c760802f-20190122"
 name: "大衆居酒屋福助"
 genre: "izakaya"

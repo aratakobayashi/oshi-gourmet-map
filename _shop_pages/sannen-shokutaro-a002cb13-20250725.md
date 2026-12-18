@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "覆麺 智"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「覆麺 智」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「覆麺 智」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「覆麺 智」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a002cb13-20250725"
 name: "覆麺 智"
 genre: "ramen"

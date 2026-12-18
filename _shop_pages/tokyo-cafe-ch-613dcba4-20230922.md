@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "MONT-NOM"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「MONT-NOM」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「MONT-NOM」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「MONT-NOM」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-613dcba4-20230922"
 name: "MONT-NOM"
 genre: "cafe"

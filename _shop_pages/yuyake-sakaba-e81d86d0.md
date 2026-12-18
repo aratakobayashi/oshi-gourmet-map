@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ハッピー"
+title: "『夕焼け酒場』に出てきた「ハッピー」（葛飾区）"
 description: "夕焼け酒場 #23 葛飾区亀有「ハッピー」（2014年 BS-TBS）で紹介された居酒屋「ハッピー」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-e81d86d0-"
 name: "ハッピー"

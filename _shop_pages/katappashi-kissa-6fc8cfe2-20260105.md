@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒーショップサーボ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒーショップサーボ」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒーショップサーボ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒーショップサーボ」（大阪府藤井寺市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-6fc8cfe2-20260105"
 name: "コーヒーショップサーボ"
 genre: "cafe"

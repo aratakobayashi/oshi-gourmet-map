@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "昆布とり"
+title: "『夕焼け酒場』に出てきた「昆布とり」（目黒区）"
 description: "夕焼け酒場 #175 中目黒「昆布とり」（2018年 BS-TBS）で紹介された居酒屋「昆布とり」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-531f18cc-"
 name: "昆布とり"

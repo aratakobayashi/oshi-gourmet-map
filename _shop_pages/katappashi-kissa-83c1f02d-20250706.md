@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafe&Gallery marina"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafe&Gallery marina」（大阪府大阪市福島区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafe&Gallery marina」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafe&Gallery marina」（大阪府大阪市福島区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-83c1f02d-20250706"
 name: "Cafe&Gallery marina"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "さわやか 静岡インター店"
+title: "&TEAMが行った「さわやか 静岡インター店」"
 description: "FUMAがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-f566ae2b-20260305"
 name: "さわやか 静岡インター店"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "CHEDI LUANG(チェディルアン)北堀江本店"
+title: "『人生最高レストラン』に出てきた「CHEDI LUANG(チェディルアン)北堀江本店」（大阪市西区）"
 description: "人生最高レストラン #204 ごちそう様 ゆりやんレトリィバァさん（2021-04-24 TBS）で紹介された食事「CHEDI LUANG(チェディルアン)北堀江本店」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-06315aca-20210424"
 name: "CHEDI LUANG(チェディルアン)北堀江本店"

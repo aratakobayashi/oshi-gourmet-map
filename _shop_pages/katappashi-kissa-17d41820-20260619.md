@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒハウスひらの"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒハウスひらの」（大阪府大阪市平野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒハウスひらの」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒハウスひらの」（大阪府大阪市平野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-17d41820-20260619"
 name: "コーヒハウスひらの"
 genre: "cafe"

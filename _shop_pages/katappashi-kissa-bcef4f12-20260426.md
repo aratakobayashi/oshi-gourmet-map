@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Miyabi Coffee Roastery"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Miyabi Coffee Roastery」（大阪府八尾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Miyabi Coffee Roastery」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Miyabi Coffee Roastery」（大阪府八尾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-bcef4f12-20260426"
 name: "Miyabi Coffee Roastery"
 genre: "cafe"

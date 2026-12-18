@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Le Premier Cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Le Premier Cafe」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Le Premier Cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Le Premier Cafe」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-699c320a-20250815"
 name: "Le Premier Cafe"
 genre: "cafe"

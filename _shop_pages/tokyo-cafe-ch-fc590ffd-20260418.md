@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "今菓子司 銀座凮月堂"
-description: "tokyo_cafe_chのYouTubeで紹介されたスイーツ「今菓子司 銀座凮月堂」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「今菓子司 銀座凮月堂」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたスイーツ「今菓子司 銀座凮月堂」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-fc590ffd-20260418"
 name: "今菓子司 銀座凮月堂"
 genre: "sweets"

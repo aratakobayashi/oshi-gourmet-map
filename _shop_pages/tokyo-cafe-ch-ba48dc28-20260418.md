@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CAPOON抹茶製造所 下北沢"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「CAPOON抹茶製造所 下北沢」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「CAPOON抹茶製造所 下北沢」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「CAPOON抹茶製造所 下北沢」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ba48dc28-20260418"
 name: "CAPOON抹茶製造所 下北沢"
 genre: "cafe"

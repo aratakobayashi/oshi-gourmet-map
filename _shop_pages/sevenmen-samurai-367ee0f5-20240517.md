@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "バーミヤン 神宮前店"
+title: "7 MEN 侍が行った「バーミヤン 神宮前店」"
 description: "ジュニアCHANNELの7 MEN 侍の「被っちゃダメよ」の回（2024年5月）で訪れた、原宿・神宮前のバーミヤン。"
 shop_id: "sevenmen_samurai-367ee0f5-20240517"
 name: "バーミヤン 神宮前店"

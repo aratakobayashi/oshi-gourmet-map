@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "和 NAGOMI"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「和 NAGOMI」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「和 NAGOMI」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「和 NAGOMI」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-97032e4d-20250324"
 name: "和 NAGOMI"
 genre: "cafe"

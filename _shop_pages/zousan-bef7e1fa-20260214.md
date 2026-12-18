@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ダイニングまさ坊"
-description: "zousanのYouTubeで紹介された和食「ダイニングまさ坊」（群馬県太田市）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「ダイニングまさ坊」"
+description: "ぞうさんパクパクのYouTubeで紹介された和食「ダイニングまさ坊」（群馬県太田市）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-bef7e1fa-20260214"
 name: "ダイニングまさ坊"
 genre: "washoku"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "居酒屋 田"
+title: "『夕焼け酒場』に出てきた「居酒屋 田」（新宿区）"
 description: "夕焼け酒場 #447 新宿区中井「居酒屋 田」（2023年 BS-TBS）で紹介された居酒屋「居酒屋 田」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-302ebbaa-"
 name: "居酒屋 田"

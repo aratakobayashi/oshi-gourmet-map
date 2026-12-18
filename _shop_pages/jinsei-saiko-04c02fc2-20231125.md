@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "VIV"
+title: "『人生最高レストラン』に出てきた「VIV」（目黒区）"
 description: "人生最高レストラン ごちそう様 武田真治さん（2023-11-25 TBS）で紹介された食事「VIV」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-04c02fc2-20231125"
 name: "VIV"

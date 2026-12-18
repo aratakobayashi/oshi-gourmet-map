@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "わんこそば 鉢公"
-description: "max_suzukiのYouTubeで紹介された和食「わんこそば 鉢公」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「わんこそば 鉢公」"
+description: "MAX鈴木のYouTubeで紹介された和食「わんこそば 鉢公」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-eee7156f-20260811"
 name: "わんこそば 鉢公"
 genre: "washoku"

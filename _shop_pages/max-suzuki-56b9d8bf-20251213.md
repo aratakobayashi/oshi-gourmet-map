@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "琉神"
-description: "max_suzukiのYouTubeで紹介されたラーメン「琉神」（千葉県千葉市緑区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「琉神」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「琉神」（千葉県千葉市緑区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-56b9d8bf-20251213"
 name: "琉神"
 genre: "ramen"

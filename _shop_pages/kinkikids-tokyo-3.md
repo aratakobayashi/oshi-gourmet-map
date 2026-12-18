@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "TOKYO焼肉ごぉ 3号店"
+title: "KinKi Kidsが行った「TOKYO焼肉ごぉ 3号店」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年12月16日放送）の「心残りグルメ」企画で、ももいろクローバーZと訪れた上野の焼肉店。ミルフィーユユッケなどを食べた。"
 shop_id: "kinkikids-tokyo_3-"
 name: "TOKYO焼肉ごぉ 3号店"

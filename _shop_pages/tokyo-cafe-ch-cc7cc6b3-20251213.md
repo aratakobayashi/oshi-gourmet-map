@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェのある暮らしとお菓子のお店"
-description: "tokyo_cafe_chのYouTubeで紹介されたスイーツ「カフェのある暮らしとお菓子のお店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「カフェのある暮らしとお菓子のお店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたスイーツ「カフェのある暮らしとお菓子のお店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-cc7cc6b3-20251213"
 name: "カフェのある暮らしとお菓子のお店"
 genre: "sweets"

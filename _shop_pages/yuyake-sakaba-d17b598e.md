@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ざこや"
+title: "『夕焼け酒場』に出てきた「ざこや」（世田谷区）"
 description: "夕焼け酒場 #217 世田谷区下北沢「ざこや」（2018年 BS-TBS）で紹介された居酒屋「ざこや」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-d17b598e-"
 name: "ざこや"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "大阪焼肉・ホルモン ふたご 赤坂店"
+title: "Lil かんさいが行った「大阪焼肉・ホルモン ふたご 赤坂店」"
 description: "嶋﨑斗亜・西村拓哉・大西風雅・岡﨑彪太郎・當間琉巧がYouTubeの動画で訪れたお店。"
 shop_id: "lilkansai-bd70d58d-20230216"
 name: "大阪焼肉・ホルモン ふたご 赤坂店"

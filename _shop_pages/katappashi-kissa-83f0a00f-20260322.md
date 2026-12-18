@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Malaysia coffee bakery 卯食"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Malaysia coffee bakery 卯食」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Malaysia coffee bakery 卯食」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Malaysia coffee bakery 卯食」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-83f0a00f-20260322"
 name: "Malaysia coffee bakery 卯食"
 genre: "cafe"

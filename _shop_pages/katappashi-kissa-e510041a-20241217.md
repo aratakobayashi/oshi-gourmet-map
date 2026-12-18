@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒーショップ RIO"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒーショップ RIO」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒーショップ RIO」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒーショップ RIO」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e510041a-20241217"
 name: "コーヒーショップ RIO"
 genre: "cafe"

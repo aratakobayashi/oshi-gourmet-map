@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "三田製麺所 五反田店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「三田製麺所 五反田店」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「三田製麺所 五反田店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「三田製麺所 五反田店」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-536730cc-20201010"
 name: "三田製麺所 五反田店"
 genre: "ramen"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "天将"
+title: "『吉田類の酒場放浪記』に出てきた「天将」（北区）"
 description: "吉田類の酒場放浪記 #568 十条「天将」（2013-10-28 BS-TBS）で紹介された居酒屋「天将」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-bff5e3e4-20131028"
 name: "天将"

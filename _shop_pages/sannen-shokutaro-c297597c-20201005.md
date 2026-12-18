@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "九州筑豊ラーメン 山小屋 君津店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「九州筑豊ラーメン 山小屋 君津店」（千葉県君津市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「九州筑豊ラーメン 山小屋 君津店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「九州筑豊ラーメン 山小屋 君津店」（千葉県君津市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-c297597c-20201005"
 name: "九州筑豊ラーメン 山小屋 君津店"
 genre: "ramen"

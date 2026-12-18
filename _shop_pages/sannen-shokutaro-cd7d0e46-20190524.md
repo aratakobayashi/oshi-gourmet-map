@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "提供:本格藁焼きダイニング 煌煌庵 - きらきらあん -"
-description: "sannen_shokutaroのYouTubeで紹介された和食「提供:本格藁焼きダイニング 煌煌庵 - きらきらあん -」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「提供:本格藁焼きダイニング 煌煌庵 - きらきらあん -」"
+description: "三年食太郎のYouTubeで紹介された和食「提供:本格藁焼きダイニング 煌煌庵 - きらきらあん -」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cd7d0e46-20190524"
 name: "提供:本格藁焼きダイニング 煌煌庵 - きらきらあん -"
 genre: "washoku"

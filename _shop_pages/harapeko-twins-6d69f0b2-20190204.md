@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らーめん五丈原"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「らーめん五丈原」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「らーめん五丈原」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「らーめん五丈原」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-6d69f0b2-20190204"
 name: "らーめん五丈原"
 genre: "ramen"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "安兵衛"
+title: "『吉田類の酒場放浪記』に出てきた「安兵衛」（徳島市）"
 description: "吉田類の酒場放浪記 #637 徳島 「安兵衛」（2014-12-31 BS-TBS）で紹介された居酒屋「安兵衛」（徳島県徳島市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-ca9e0cfe-20141231"
 name: "安兵衛"

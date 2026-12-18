@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カレーしか勝たん 防府店"
-description: "max_suzukiのYouTubeで紹介された和食「カレーしか勝たん 防府店」（山口県防府市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「カレーしか勝たん 防府店」"
+description: "MAX鈴木のYouTubeで紹介された和食「カレーしか勝たん 防府店」（山口県防府市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-1a80d5ca-20260820"
 name: "カレーしか勝たん 防府店"
 genre: "washoku"

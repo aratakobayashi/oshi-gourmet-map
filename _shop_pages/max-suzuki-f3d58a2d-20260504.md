@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺侍誠"
-description: "max_suzukiのYouTubeで紹介されたラーメン「麺侍誠」（神奈川県横浜市港南区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「麺侍誠」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「麺侍誠」（神奈川県横浜市港南区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-f3d58a2d-20260504"
 name: "麺侍誠"
 genre: "ramen"

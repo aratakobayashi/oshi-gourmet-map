@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Hohokam DINER"
+title: "FRUITS ZIPPERが行った「Hohokam DINER」"
 description: "鎮西寿々歌・櫻井優衣・真中まな・月足天音・仲川瑠夏・早瀬ノエル・松本かれんがYouTubeの動画で訪れたお店。"
 shop_id: "fruitszipper-b27d88f2-20230816"
 name: "Hohokam DINER"

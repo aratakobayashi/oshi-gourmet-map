@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "BUTAKIN 六本木店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「BUTAKIN 六本木店」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「BUTAKIN 六本木店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「BUTAKIN 六本木店」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-0e7ce7fa-20250614"
 name: "BUTAKIN 六本木店"
 genre: "ramen"

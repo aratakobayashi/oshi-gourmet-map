@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "旅cafe 黄色い家"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「旅cafe 黄色い家」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「旅cafe 黄色い家」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「旅cafe 黄色い家」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-49ad3895-20250502"
 name: "旅cafe 黄色い家"
 genre: "cafe"

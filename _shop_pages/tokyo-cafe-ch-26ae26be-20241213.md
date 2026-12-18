@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "MARRON PAPIER"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「MARRON PAPIER」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「MARRON PAPIER」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「MARRON PAPIER」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-26ae26be-20241213"
 name: "MARRON PAPIER"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "焼鳥 鳥伊那"
+title: "『夕焼け酒場』に出てきた「焼鳥 鳥伊那」（渋谷区）"
 description: "夕焼け酒場 #228 渋谷区幡ヶ谷「焼鳥 鳥伊那」（2019年 BS-TBS）で紹介された居酒屋「焼鳥 鳥伊那」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-3eb4ace3-"
 name: "焼鳥 鳥伊那"

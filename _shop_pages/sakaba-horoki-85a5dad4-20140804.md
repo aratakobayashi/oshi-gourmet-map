@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "渓"
+title: "『吉田類の酒場放浪記』に出てきた「渓」（葛飾区）"
 description: "吉田類の酒場放浪記 #614 亀有「渓」（2014-08-04 BS-TBS）で紹介された居酒屋「渓」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-85a5dad4-20140804"
 name: "渓"

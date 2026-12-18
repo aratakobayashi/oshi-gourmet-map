@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ遊夢"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ遊夢」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ遊夢」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ遊夢」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7c50be41-20260605"
 name: "カフェ遊夢"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Here Comes the Sun."
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Here Comes the Sun.」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Here Comes the Sun.」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Here Comes the Sun.」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f91c2b4c-20231230"
 name: "Here Comes the Sun."
 genre: "cafe"

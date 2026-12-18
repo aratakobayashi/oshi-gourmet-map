@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "荻窪うどん"
-description: "harapeko_twinsのYouTubeで紹介された和食「荻窪うどん」（山梨県都留市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「荻窪うどん」"
+description: "はらぺこツインズのYouTubeで紹介された和食「荻窪うどん」（山梨県都留市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-56bfbe21-20241210"
 name: "荻窪うどん"
 genre: "washoku"

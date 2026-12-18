@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Bar StarDust"
+title: "『人生最高レストラン』に出てきた「Bar StarDust」（横浜市神奈川区）"
 description: "人生最高レストラン #235 ごちそう様 小澤征悦さん（2021-12-11 TBS）で紹介された居酒屋「Bar StarDust」（神奈川県横浜市神奈川区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-a778ddb5-20211211"
 name: "Bar StarDust"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "お肉と私の酒場HASEGAWA"
+title: "『news おかえり』に出てきた「お肉と私の酒場HASEGAWA」（尼崎市）"
 description: "news おかえり AmBitiousの絶品いただきシャス！（2026-09-24 ABCテレビ）で紹介された居酒屋「お肉と私の酒場HASEGAWA」（兵庫県尼崎市）。推し活グルメ巡礼スポット。"
 shop_id: "news_okaeri-ff17d55b-20260924"
 name: "お肉と私の酒場HASEGAWA"

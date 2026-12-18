@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェMILKY WAY"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェMILKY WAY」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェMILKY WAY」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェMILKY WAY」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1586dfd1-20260215"
 name: "カフェMILKY WAY"
 genre: "cafe"

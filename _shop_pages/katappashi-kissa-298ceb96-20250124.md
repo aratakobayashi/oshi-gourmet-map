@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "HOUSE X"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「HOUSE X」（大阪府枚方市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「HOUSE X」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「HOUSE X」（大阪府枚方市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-298ceb96-20250124"
 name: "HOUSE X"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "いさりび食堂"
+title: "Kis-My-Ft2が行った「いさりび食堂」"
 description: "Kis-My-Ft2の藤ヶ谷太輔が2024年7月にマネージャーと訪れ、Instagramに焼きはまぐりなどを投稿した九十九里の浜焼きの店。"
 shop_id: "kismai-38687c6d-"
 name: "いさりび食堂"

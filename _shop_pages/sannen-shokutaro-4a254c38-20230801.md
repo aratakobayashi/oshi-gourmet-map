@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "吉野屋"
-description: "sannen_shokutaroのYouTubeで紹介された和食「吉野屋」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「吉野屋」"
+description: "三年食太郎のYouTubeで紹介された和食「吉野屋」（愛知県名古屋市中区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-4a254c38-20230801"
 name: "吉野屋"
 genre: "washoku"

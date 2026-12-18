@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "福喜"
+title: "『町中華で飲ろうぜ』に出てきた「福喜」（足立区）"
 description: "町中華で飲ろうぜ #181 リクエストSP（2022-03-22 BS-TBS）で紹介された中華「福喜」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-6edf2abe-20220322"
 name: "福喜"

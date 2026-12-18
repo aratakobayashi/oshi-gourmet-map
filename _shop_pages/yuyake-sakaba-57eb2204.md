@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "釧路食堂"
+title: "『夕焼け酒場』に出てきた「釧路食堂」（品川区）"
 description: "夕焼け酒場 #127 品川区「釧路食堂」（2017年 BS-TBS）で紹介された和食「釧路食堂」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-57eb2204-"
 name: "釧路食堂"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶メリメロ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶メリメロ」（大阪府大阪市阿倍野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶メリメロ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶メリメロ」（大阪府大阪市阿倍野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-67ef87ce-20250305"
 name: "喫茶メリメロ"
 genre: "cafe"

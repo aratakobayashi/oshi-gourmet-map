@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "栗林"
+title: "『町中華で飲ろうぜ』に出てきた「栗林」（府中市）"
 description: "町中華で飲ろうぜ #213 東京競馬場SP（2022-10-18 BS-TBS）で紹介された中華「栗林」（東京都府中市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-01aa9ac3-20221018"
 name: "栗林"

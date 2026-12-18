@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "朋友"
+title: "『町中華で飲ろうぜ』に出てきた「朋友」（大田区）"
 description: "町中華で飲ろうぜ #83 糀谷SP編（2020-07-27 BS-TBS）で紹介された中華「朋友」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-cf7ec73a-20200727"
 name: "朋友"

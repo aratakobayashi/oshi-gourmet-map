@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶サンローズ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶サンローズ」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶サンローズ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶サンローズ」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-dddc0060-20260125"
 name: "喫茶サンローズ"
 genre: "cafe"

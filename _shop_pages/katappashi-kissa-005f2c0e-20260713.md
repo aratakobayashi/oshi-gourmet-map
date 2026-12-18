@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "紅琲院ハマダ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「紅琲院ハマダ」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「紅琲院ハマダ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「紅琲院ハマダ」（大阪府泉大津市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-005f2c0e-20260713"
 name: "紅琲院ハマダ"
 genre: "cafe"

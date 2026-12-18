@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Pretty Good - coffee & donut"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Pretty Good - coffee & donut」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Pretty Good - coffee & donut」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Pretty Good - coffee & donut」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-eb5c1ebe-20230106"
 name: "Pretty Good - coffee & donut"
 genre: "cafe"

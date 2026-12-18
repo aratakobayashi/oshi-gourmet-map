@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "春"
+title: "『夕焼け酒場』に出てきた「春」（葛飾区）"
 description: "夕焼け酒場 #4 葛飾柴又「春」（2014年 BS-TBS）で紹介された居酒屋「春」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a1d79931-"
 name: "春"

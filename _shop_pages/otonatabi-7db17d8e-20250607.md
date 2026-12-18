@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "himomin"
+title: "『おとな旅あるき旅』に出てきた「himomin」（神戸市中央区）"
 description: "おとな旅あるき旅 第785回 兵庫・神戸（2025-06-07 テレビ大阪）で紹介された食事「himomin」（兵庫県神戸市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-7db17d8e-20250607"
 name: "himomin"

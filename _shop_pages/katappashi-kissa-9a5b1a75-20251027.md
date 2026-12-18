@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "あいがる"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「あいがる」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「あいがる」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「あいがる」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9a5b1a75-20251027"
 name: "あいがる"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン鷹の目 北千住店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメン鷹の目 北千住店」（東京都足立区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメン鷹の目 北千住店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメン鷹の目 北千住店」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-19674b5f-20240416"
 name: "ラーメン鷹の目 北千住店"
 genre: "ramen"

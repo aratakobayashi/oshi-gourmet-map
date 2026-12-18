@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "牛たん 徳茂 一番町店"
-description: "harapeko_twinsのYouTubeで紹介された食事「牛たん 徳茂 一番町店」（宮城県仙台市青葉区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「牛たん 徳茂 一番町店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「牛たん 徳茂 一番町店」（宮城県仙台市青葉区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-3a92f068-20260821"
 name: "牛たん 徳茂 一番町店"
 genre: "shokuji"

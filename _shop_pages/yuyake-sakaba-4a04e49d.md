@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "串焼 暖"
+title: "『夕焼け酒場』に出てきた「串焼 暖」（国立市）"
 description: "夕焼け酒場 #390 国立市「串焼 暖」（2022年 BS-TBS）で紹介された居酒屋「串焼 暖」（東京都国立市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-4a04e49d-"
 name: "串焼 暖"

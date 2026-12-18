@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "雄太"
+title: "『吉田類の酒場放浪記』に出てきた「雄太」（中央区）"
 description: "吉田類の酒場放浪記 #1054 築地駅「雄太」（2022-01-24 BS-TBS）で紹介された居酒屋「雄太」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-feaf2db1-20220124"
 name: "雄太"

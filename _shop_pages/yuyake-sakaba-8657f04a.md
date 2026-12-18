@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ふみ作"
+title: "『夕焼け酒場』に出てきた「ふみ作」（台東区）"
 description: "夕焼け酒場 #262 台東区「ふみ作」（2019年 BS-TBS）で紹介された居酒屋「ふみ作」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-8657f04a-"
 name: "ふみ作"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚目"
+title: "『夕焼け酒場』に出てきた「魚目」（渋谷区）"
 description: "夕焼け酒場 #306 渋谷区代々木上原「魚目」（2020年 BS-TBS）で紹介された和食「魚目」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-c74bc63a-"
 name: "魚目"

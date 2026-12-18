@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "VIRON 渋谷店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「VIRON 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「VIRON 渋谷店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「VIRON 渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-78a78bd1-20240308"
 name: "VIRON 渋谷店"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Trufful"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Trufful」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Trufful」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Trufful」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e8b73ec5-20230701"
 name: "Trufful"
 genre: "cafe"

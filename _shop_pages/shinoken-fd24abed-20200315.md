@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "十割蕎麦 玄盛"
-description: "shinokenのYouTubeで紹介された和食「十割蕎麦 玄盛」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「十割蕎麦 玄盛」"
+description: "しのけん大食いのYouTubeで紹介された和食「十割蕎麦 玄盛」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-fd24abed-20200315"
 name: "十割蕎麦 玄盛"
 genre: "washoku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "横浜家系ラーメン 大輝家"
-description: "max_suzukiのYouTubeで紹介されたラーメン「横浜家系ラーメン 大輝家」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「横浜家系ラーメン 大輝家」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「横浜家系ラーメン 大輝家」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-124cb9dd-20260311"
 name: "横浜家系ラーメン 大輝家"
 genre: "ramen"

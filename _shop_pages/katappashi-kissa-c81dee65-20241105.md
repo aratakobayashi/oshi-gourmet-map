@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲店 タイム"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲店 タイム」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲店 タイム」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲店 タイム」（大阪府泉佐野市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-c81dee65-20241105"
 name: "珈琲店 タイム"
 genre: "cafe"

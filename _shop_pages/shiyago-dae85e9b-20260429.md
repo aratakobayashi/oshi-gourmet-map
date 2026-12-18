@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "武蔵坊本店"
-description: "shiyagoのYouTubeで紹介された居酒屋「武蔵坊本店」（広島県広島市中区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「武蔵坊本店」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「武蔵坊本店」（広島県広島市中区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-dae85e9b-20260429"
 name: "武蔵坊本店"
 genre: "izakaya"

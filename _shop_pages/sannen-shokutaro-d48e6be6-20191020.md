@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "横浜ナポリタン PUNCH 本牧ふ頭店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「横浜ナポリタン PUNCH 本牧ふ頭店」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「横浜ナポリタン PUNCH 本牧ふ頭店」"
+description: "三年食太郎のYouTubeで紹介された食事「横浜ナポリタン PUNCH 本牧ふ頭店」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-d48e6be6-20191020"
 name: "横浜ナポリタン PUNCH 本牧ふ頭店"
 genre: "shokuji"

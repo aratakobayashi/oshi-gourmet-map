@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Minatoya 3"
+title: "WEST.が行った「Minatoya 3」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年6月27日放送）で、中間淳太が立ち食いそば好きの常連さんと巡ったメルセデス・ベンツと組んだ立ち食いそば店。"
 shop_id: "west-minatoya_3-"
 name: "Minatoya 3"

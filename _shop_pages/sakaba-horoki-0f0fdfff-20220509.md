@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "虎居"
+title: "『吉田類の酒場放浪記』に出てきた「虎居」（小平市）"
 description: "吉田類の酒場放浪記 #1069 花小金井「虎居」（2022-05-09 BS-TBS）で紹介された居酒屋「虎居」（東京都小平市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-0f0fdfff-20220509"
 name: "虎居"

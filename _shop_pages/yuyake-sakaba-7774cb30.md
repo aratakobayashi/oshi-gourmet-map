@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "和食Dining 笑酒"
+title: "『夕焼け酒場』に出てきた「和食Dining 笑酒」（墨田区）"
 description: "夕焼け酒場 #172 錦糸町「和食Dining 笑酒」（2018年 BS-TBS）で紹介された和食「和食Dining 笑酒」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-7774cb30-"
 name: "和食Dining 笑酒"

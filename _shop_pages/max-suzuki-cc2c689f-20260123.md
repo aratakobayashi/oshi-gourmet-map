@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ゴールドカレー 本店"
-description: "max_suzukiのYouTubeで紹介された食事「ゴールドカレー 本店」（石川県金沢市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「ゴールドカレー 本店」"
+description: "MAX鈴木のYouTubeで紹介された食事「ゴールドカレー 本店」（石川県金沢市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-cc2c689f-20260123"
 name: "ゴールドカレー 本店"
 genre: "shokuji"

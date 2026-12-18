@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "BAGEL CAFE 88"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「BAGEL CAFE 88」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「BAGEL CAFE 88」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「BAGEL CAFE 88」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-d860cc59-20230701"
 name: "BAGEL CAFE 88"
 genre: "cafe"

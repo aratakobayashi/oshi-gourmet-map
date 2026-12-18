@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "浅草ビーフシチュー"
-description: "harapeko_twinsのYouTubeで紹介された食事「浅草ビーフシチュー」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「浅草ビーフシチュー」"
+description: "はらぺこツインズのYouTubeで紹介された食事「浅草ビーフシチュー」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-1c8832f8-20230701"
 name: "浅草ビーフシチュー"
 genre: "shokuji"

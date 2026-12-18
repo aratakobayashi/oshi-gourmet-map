@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "青山壹番館 渋谷店"
+title: "WEST.が行った「青山壹番館 渋谷店」"
 description: "WEST.の濵田崇裕が公式YouTubeの企画「喫茶と濵田。」#001（2024年6月）で訪れた喫茶店。"
 shop_id: "west-aa9f583c-"
 name: "青山壹番館 渋谷店"

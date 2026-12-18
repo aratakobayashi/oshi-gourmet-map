@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Bum Bun BLau Café with BeeHive"
+title: "『人生最高レストラン』に出てきた「Bum Bun BLau Café with BeeHive」（品川区）"
 description: "人生最高レストラン ごちそう様 浅田真央さん（2022-09-24 TBS）で紹介されたカフェ「Bum Bun BLau Café with BeeHive」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-75ec14a7-20220924"
 name: "Bum Bun BLau Café with BeeHive"

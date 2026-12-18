@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "白玉茶房maruman (マルマン【旧店名】白玉茶房 円満堂)"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「白玉茶房maruman (マルマン【旧店名】白玉茶房 円満堂)」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「白玉茶房maruman (マルマン【旧店名】白玉茶房 円満堂)」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「白玉茶房maruman (マルマン【旧店名】白玉茶房 円満堂)」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-fdab1b8b-20260306"
 name: "白玉茶房maruman (マルマン【旧店名】白玉茶房 円満堂)"
 genre: "cafe"

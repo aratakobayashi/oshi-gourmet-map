@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鳥越 まめぞ"
+title: "『夕焼け酒場』に出てきた「鳥越 まめぞ」（台東区）"
 description: "夕焼け酒場 #506 台東区浅草橋「鳥越 まめぞ」（2024年 BS-TBS）で紹介された居酒屋「鳥越 まめぞ」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-86a0f0cd-"
 name: "鳥越 まめぞ"

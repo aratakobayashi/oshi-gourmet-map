@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "骨董品と珈琲 これこれ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「骨董品と珈琲 これこれ」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「骨董品と珈琲 これこれ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「骨董品と珈琲 これこれ」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-3b639ee3-20241219"
 name: "骨董品と珈琲 これこれ"
 genre: "cafe"

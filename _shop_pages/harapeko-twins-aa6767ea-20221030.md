@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "濃厚豚ボナーラポルコ"
-description: "harapeko_twinsのYouTubeで紹介された食事「濃厚豚ボナーラポルコ」（東京都葛飾区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「濃厚豚ボナーラポルコ」"
+description: "はらぺこツインズのYouTubeで紹介された食事「濃厚豚ボナーラポルコ」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-aa6767ea-20221030"
 name: "濃厚豚ボナーラポルコ"
 genre: "shokuji"

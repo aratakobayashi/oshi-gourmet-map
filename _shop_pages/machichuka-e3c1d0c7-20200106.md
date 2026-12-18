@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "四川"
+title: "『町中華で飲ろうぜ』に出てきた「四川」（葛飾区）"
 description: "町中華で飲ろうぜ #49 柴又編（2020-01-06 BS-TBS）で紹介された中華「四川」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e3c1d0c7-20200106"
 name: "四川"

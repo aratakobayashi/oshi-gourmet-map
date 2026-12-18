@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "季の芽"
+title: "『夕焼け酒場』に出てきた「季の芽」（墨田区）"
 description: "夕焼け酒場 #371 墨田区曳舟「季の芽」（2022年 BS-TBS）で紹介された居酒屋「季の芽」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-f4fc77c6-"
 name: "季の芽"

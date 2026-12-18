@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "みよし"
+title: "『夕焼け酒場』に出てきた「みよし」（江東区）"
 description: "夕焼け酒場 #213 江東区門前仲町「みよし」（2018年 BS-TBS）で紹介された居酒屋「みよし」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ce6d9b18-"
 name: "みよし"

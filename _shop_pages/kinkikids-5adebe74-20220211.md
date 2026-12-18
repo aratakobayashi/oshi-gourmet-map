@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "肉のたかさご"
+title: "KinKi Kids『KinKi Kidsのブンブブーン』に登場した「肉のたかさご」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年2月11日放送）の「おまけグルメ」企画で、中島裕翔・奈緒と味わったローストビーフの切り落としの精肉店。"
 shop_id: "kinkikids-5adebe74-20220211"
 name: "肉のたかさご"

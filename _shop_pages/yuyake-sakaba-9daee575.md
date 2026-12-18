@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚洋水産"
+title: "『夕焼け酒場』に出てきた「魚洋水産」（港区）"
 description: "夕焼け酒場 #279 港区「魚洋水産」（2020年 BS-TBS）で紹介された和食「魚洋水産」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-9daee575-"
 name: "魚洋水産"

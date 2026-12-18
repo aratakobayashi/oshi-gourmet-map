@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "翠燕"
+title: "『町中華で飲ろうぜ』に出てきた「翠燕」（立川市）"
 description: "町中華で飲ろうぜ #266 町中華フェス 直前SP（2023-10-30 BS-TBS）で紹介された中華「翠燕」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-d3c07dfc-20231030"
 name: "翠燕"

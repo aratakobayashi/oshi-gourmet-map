@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「豊栄(移転)」"
+title: "『孤独のグルメ』に出てきた「豊栄(移転)」（文京区）"
 description: "孤独のグルメ Season6 第11話で紹介された中華「豊栄(移転)」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-f7531f88-"
 name: "豊栄(移転)"

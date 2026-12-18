@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "来集軒"
+title: "『町中華で飲ろうぜ』に出てきた「来集軒」（葛飾区）"
 description: "町中華で飲ろうぜ #6 堀切編（2019-05-13 BS-TBS）で紹介された中華「来集軒」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-dd4d5efb-20190513"
 name: "来集軒"

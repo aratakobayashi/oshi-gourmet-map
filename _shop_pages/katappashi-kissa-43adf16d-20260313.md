@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶ブランコ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶ブランコ」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶ブランコ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶ブランコ」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-43adf16d-20260313"
 name: "喫茶ブランコ"
 genre: "cafe"

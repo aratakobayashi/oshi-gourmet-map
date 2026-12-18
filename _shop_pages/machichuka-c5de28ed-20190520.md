@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "菜来軒"
+title: "『町中華で飲ろうぜ』に出てきた「菜来軒」（墨田区）"
 description: "町中華で飲ろうぜ #7 錦糸町編（2019-05-20 BS-TBS）で紹介された中華「菜来軒」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-c5de28ed-20190520"
 name: "菜来軒"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶すわん"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶すわん」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶すわん」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶すわん」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7003efa6-20250915"
 name: "喫茶すわん"
 genre: "cafe"

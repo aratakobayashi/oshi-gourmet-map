@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "寿司華"
+title: "Travis Japanが行った「寿司華」"
 description: "松田元太が『帰れマンデー見っけ隊!!（テレビ朝日）』で訪れたお店。"
 shop_id: "travisjapan-75f9db77-20240610"
 name: "寿司華"

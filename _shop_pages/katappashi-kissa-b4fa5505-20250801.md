@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "花こまち"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「花こまち」（大阪府箕面市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「花こまち」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「花こまち」（大阪府箕面市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b4fa5505-20250801"
 name: "花こまち"
 genre: "cafe"

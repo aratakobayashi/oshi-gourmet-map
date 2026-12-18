@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "oyoppi coffee"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「oyoppi coffee」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「oyoppi coffee」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「oyoppi coffee」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-8ca68da1-20250718"
 name: "oyoppi coffee"
 genre: "cafe"

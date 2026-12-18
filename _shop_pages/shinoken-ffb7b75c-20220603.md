@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "焼肉 ホルモン 伊達のくら"
-description: "shinokenのYouTubeで紹介された焼肉「焼肉 ホルモン 伊達のくら」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「焼肉 ホルモン 伊達のくら」"
+description: "しのけん大食いのYouTubeで紹介された焼肉「焼肉 ホルモン 伊達のくら」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-ffb7b75c-20220603"
 name: "焼肉 ホルモン 伊達のくら"
 genre: "yakiniku"

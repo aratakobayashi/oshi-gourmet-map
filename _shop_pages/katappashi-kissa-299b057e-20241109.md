@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲専門店 マック"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲専門店 マック」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲専門店 マック」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲専門店 マック」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-299b057e-20241109"
 name: "珈琲専門店 マック"
 genre: "cafe"

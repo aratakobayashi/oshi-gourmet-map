@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafe&Goods B.S.C"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafe&Goods B.S.C」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafe&Goods B.S.C」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafe&Goods B.S.C」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f6ac614d-20241013"
 name: "Cafe&Goods B.S.C"
 genre: "cafe"

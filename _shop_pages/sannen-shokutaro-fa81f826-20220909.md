@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ステーキガスト 三郷谷口店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ステーキガスト 三郷谷口店」（埼玉県三郷市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ステーキガスト 三郷谷口店」"
+description: "三年食太郎のYouTubeで紹介された食事「ステーキガスト 三郷谷口店」（埼玉県三郷市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-fa81f826-20220909"
 name: "ステーキガスト 三郷谷口店"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶クール"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶クール」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶クール」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶クール」（大阪府大阪市旭区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9fab54f5-20250127"
 name: "喫茶クール"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "四つ角飯店"
+title: "Number_iが行った「四つ角飯店」"
 description: "フジテレビ『VS魂』の「背徳グルメ第4弾ワールドツアー」（2023年6月22日放送）で、岸優太がアルコ＆ピース平子祐希と角煮定食を食べた立川の中華料理店。"
 shop_id: "numberi-cb05c833-"
 name: "四つ角飯店"

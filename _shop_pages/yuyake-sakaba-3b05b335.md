@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "峰"
+title: "『夕焼け酒場』に出てきた「峰」（新宿区）"
 description: "夕焼け酒場 #293 新宿区「峰」（2020年 BS-TBS）で紹介された居酒屋「峰」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-3b05b335-"
 name: "峰"

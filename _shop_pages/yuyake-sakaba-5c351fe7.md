@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "星火"
+title: "『夕焼け酒場』に出てきた「星火」（目黒区）"
 description: "夕焼け酒場 #442 目黒区自由が丘「星火」（2023年 BS-TBS）で紹介された和食「星火」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-5c351fe7-"
 name: "星火"

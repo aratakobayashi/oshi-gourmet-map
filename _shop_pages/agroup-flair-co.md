@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "flair.co（フレア）"
+title: "Aぇ!groupが行った「flair.co（フレア）」"
 description: "Aぇ! groupの公式YouTubeの「絵文字だけで出会えるかin横浜」（2025年3月）で、佐野晶哉が昼休憩に昆布のおにぎりを食べたみなとみらいの紅茶カフェ。"
 shop_id: "agroup-flair_co-"
 name: "flair.co（フレア）"

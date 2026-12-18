@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "つぼ半"
+title: "『町中華で飲ろうぜ』に出てきた「つぼ半」（盛岡市）"
 description: "町中華で飲ろうぜ #276 お礼参りSP 盛岡（2024-01-22 BS-TBS）で紹介された中華「つぼ半」（岩手県盛岡市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-4ffb1bbd-20240122"
 name: "つぼ半"

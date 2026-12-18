@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Hilo Homemade Ice Cream (ヒロホームメイドアイスクリーム)"
+title: "『シューイチ』に出てきた「Hilo Homemade Ice Cream (ヒロホームメイドアイスクリーム)」（藤沢市）"
 description: "シューイチ 【シューイチ★セブン】夏の湘南・江の島 シェアサイクル乗り継ぎ旅（2025-08-02 日本テレビ）で紹介されたスイーツ「Hilo Homemade Ice Cream (ヒロホームメイドアイスクリーム)」（神奈川県藤沢市）。推し活グルメ巡礼スポット。"
 shop_id: "shuichi-ddd5e7dd-20250802"
 name: "Hilo Homemade Ice Cream (ヒロホームメイドアイスクリーム)"

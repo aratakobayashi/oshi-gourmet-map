@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "珍満"
+title: "『町中華で飲ろうぜ』に出てきた「珍満」（台東区）"
 description: "町中華で飲ろうぜ #143 緊急企画・焼きそば編（2021-08-23 BS-TBS）で紹介された中華「珍満」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-cf8ed4bf-20210823"
 name: "珍満"

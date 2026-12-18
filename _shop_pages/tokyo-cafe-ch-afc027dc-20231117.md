@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Brasserie VIRON丸の内店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Brasserie VIRON丸の内店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Brasserie VIRON丸の内店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Brasserie VIRON丸の内店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-afc027dc-20231117"
 name: "Brasserie VIRON丸の内店"
 genre: "cafe"

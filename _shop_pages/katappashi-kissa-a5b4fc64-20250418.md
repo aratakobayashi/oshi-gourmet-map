@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "RIMBA+"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「RIMBA+」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「RIMBA+」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「RIMBA+」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a5b4fc64-20250418"
 name: "RIMBA+"
 genre: "cafe"

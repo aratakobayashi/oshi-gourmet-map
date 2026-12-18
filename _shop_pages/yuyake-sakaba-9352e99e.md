@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "お魚sun"
+title: "『夕焼け酒場』に出てきた「お魚sun」（品川区）"
 description: "夕焼け酒場 #143 品川区「お魚sun」（2017年 BS-TBS）で紹介された和食「お魚sun」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-9352e99e-"
 name: "お魚sun"

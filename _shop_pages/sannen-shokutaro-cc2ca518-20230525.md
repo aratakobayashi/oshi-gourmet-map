@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "二代目蝦夷"
-description: "sannen_shokutaroのYouTubeで紹介された食事「二代目蝦夷」（埼玉県川越市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「二代目蝦夷」"
+description: "三年食太郎のYouTubeで紹介された食事「二代目蝦夷」（埼玉県川越市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cc2ca518-20230525"
 name: "二代目蝦夷"
 genre: "shokuji"

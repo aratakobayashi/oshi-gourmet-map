@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SOBOONG"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「SOBOONG」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「SOBOONG」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「SOBOONG」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f0e11fd9-20240412"
 name: "SOBOONG"
 genre: "cafe"

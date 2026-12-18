@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ポミエ"
-description: "sannen_shokutaroのYouTubeで紹介された和食「ポミエ」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ポミエ」"
+description: "三年食太郎のYouTubeで紹介された和食「ポミエ」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-9dfa0040-20200209"
 name: "ポミエ"
 genre: "washoku"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "澤"
+title: "『吉田類の酒場放浪記』に出てきた「澤」（豊島区）"
 description: "吉田類の酒場放浪記 #627 向原「澤」（2014-10-27 BS-TBS）で紹介された居酒屋「澤」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-1afe6f09-20141027"
 name: "澤"

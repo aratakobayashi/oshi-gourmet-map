@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ寿観庵(麻里子さんケーキ)"
-description: "katappashi_kissaのYouTubeで紹介されたスイーツ「カフェ寿観庵(麻里子さんケーキ)」（大阪府南河内郡太子町）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ寿観庵(麻里子さんケーキ)」"
+description: "片っ端から喫茶店のYouTubeで紹介されたスイーツ「カフェ寿観庵(麻里子さんケーキ)」（大阪府南河内郡太子町）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-8f5c7d3f-20260821"
 name: "カフェ寿観庵(麻里子さんケーキ)"
 genre: "sweets"

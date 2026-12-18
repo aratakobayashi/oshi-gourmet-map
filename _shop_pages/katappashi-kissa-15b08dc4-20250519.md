@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲館コーネル"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲館コーネル」（大阪府大阪市阿倍野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲館コーネル」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲館コーネル」（大阪府大阪市阿倍野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-15b08dc4-20250519"
 name: "珈琲館コーネル"
 genre: "cafe"

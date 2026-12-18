@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "創作串カツ 也々"
-description: "shinokenのYouTubeで紹介された食事「創作串カツ 也々」（京都府京都市下京区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「創作串カツ 也々」"
+description: "しのけん大食いのYouTubeで紹介された食事「創作串カツ 也々」（京都府京都市下京区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-1e6efbc2-20221107"
 name: "創作串カツ 也々"
 genre: "shokuji"

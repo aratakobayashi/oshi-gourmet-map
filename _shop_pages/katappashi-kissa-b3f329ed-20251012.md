@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶室はら"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶室はら」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶室はら」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶室はら」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b3f329ed-20251012"
 name: "喫茶室はら"
 genre: "cafe"

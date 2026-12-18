@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "竹や"
+title: "『夕焼け酒場』に出てきた「竹や」（江東区）"
 description: "夕焼け酒場 #17 門前仲町「竹や」（2014年 BS-TBS）で紹介された居酒屋「竹や」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-1b45f531-"
 name: "竹や"

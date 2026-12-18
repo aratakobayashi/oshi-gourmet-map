@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "PAYSAGE 代官山本店(ペイサージュ)/2024年2月22日 NEW OPEN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「PAYSAGE 代官山本店(ペイサージュ)/2024年2月22日 NEW OPEN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「PAYSAGE 代官山本店(ペイサージュ)/2024年2月22日 NEW OPEN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「PAYSAGE 代官山本店(ペイサージュ)/2024年2月22日 NEW OPEN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-2bb49a90-20240628"
 name: "PAYSAGE 代官山本店(ペイサージュ)/2024年2月22日 NEW OPEN"
 genre: "cafe"

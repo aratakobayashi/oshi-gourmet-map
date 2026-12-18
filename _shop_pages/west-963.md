@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "963"
+title: "WEST.が行った「963」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年6月6日放送）で、「なのにツアー」第2弾で桐山照史が訪れた船橋のラーメン店。"
 shop_id: "west-963-"
 name: "963"

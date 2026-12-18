@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "CHACOあめみや"
+title: "『人生最高レストラン』に出てきた「CHACOあめみや」（渋谷区）"
 description: "人生最高レストラン ごちそう様 白石加代子さん（2026-07-11 TBS）で紹介された食事「CHACOあめみや」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-d0dc4321-20260711"
 name: "CHACOあめみや"

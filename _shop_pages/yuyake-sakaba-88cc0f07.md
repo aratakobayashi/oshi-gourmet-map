@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "可呂久"
+title: "『夕焼け酒場』に出てきた「可呂久」（港区）"
 description: "夕焼け酒場 #171 白金「可呂久」（2017年 BS-TBS）で紹介された居酒屋「可呂久」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-88cc0f07-"
 name: "可呂久"

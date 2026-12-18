@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ベーカリーラウンジ沢村 中目黒"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ベーカリーラウンジ沢村 中目黒」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ベーカリーラウンジ沢村 中目黒」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ベーカリーラウンジ沢村 中目黒」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-39ab92e9-20231230"
 name: "ベーカリーラウンジ沢村 中目黒"
 genre: "cafe"

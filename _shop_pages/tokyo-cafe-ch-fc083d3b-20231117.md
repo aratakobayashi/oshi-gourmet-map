@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "TORAYA TOKYO"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「TORAYA TOKYO」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「TORAYA TOKYO」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「TORAYA TOKYO」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-fc083d3b-20231117"
 name: "TORAYA TOKYO"
 genre: "cafe"

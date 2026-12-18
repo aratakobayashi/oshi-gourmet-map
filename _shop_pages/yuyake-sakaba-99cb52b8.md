@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "とよ田"
+title: "『夕焼け酒場』に出てきた「とよ田」（世田谷区）"
 description: "夕焼け酒場 #3 等々力「とよ田」（2014年 BS-TBS）で紹介された居酒屋「とよ田」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-99cb52b8-"
 name: "とよ田"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ボードゲームカフェ7Gold"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ボードゲームカフェ7Gold」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ボードゲームカフェ7Gold」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ボードゲームカフェ7Gold」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-aeaab70d-20250908"
 name: "ボードゲームカフェ7Gold"
 genre: "cafe"

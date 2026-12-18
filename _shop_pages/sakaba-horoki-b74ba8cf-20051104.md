@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "路傍"
+title: "『吉田類の酒場放浪記』に出てきた「路傍」（中野区）"
 description: "吉田類の酒場放浪記 #115 中野「路傍」（2005-11-04 BS-TBS）で紹介された居酒屋「路傍」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-b74ba8cf-20051104"
 name: "路傍"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ 煙突の木"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「カフェ 煙突の木」（福島県耶麻郡猪苗代町）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「カフェ 煙突の木」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「カフェ 煙突の木」（福島県耶麻郡猪苗代町）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-0d470934-20200219"
 name: "カフェ 煙突の木"
 genre: "cafe"

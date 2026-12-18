@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "イサバヤ"
-description: "harapeko_twinsのYouTubeで紹介された食事「イサバヤ」（三重県尾鷲市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「イサバヤ」"
+description: "はらぺこツインズのYouTubeで紹介された食事「イサバヤ」（三重県尾鷲市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-fbca60f8-20240625"
 name: "イサバヤ"
 genre: "shokuji"

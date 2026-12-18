@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ステーキハウス リベラ 目黒店"
-description: "shinokenのYouTubeで紹介された食事「ステーキハウス リベラ 目黒店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「ステーキハウス リベラ 目黒店」"
+description: "しのけん大食いのYouTubeで紹介された食事「ステーキハウス リベラ 目黒店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-274eaacd-20220814"
 name: "ステーキハウス リベラ 目黒店"
 genre: "shokuji"

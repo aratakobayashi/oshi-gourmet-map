@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "宗楽"
+title: "『人生最高レストラン』に出てきた「宗楽」（目黒区）"
 description: "人生最高レストラン ごちそう様 EXILE HIROさん（2024-02-10 TBS）で紹介された中華「宗楽」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-e748b6f8-20240210"
 name: "宗楽"

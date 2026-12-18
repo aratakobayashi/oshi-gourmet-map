@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CREAM PAND BAKERs/クリーム パンド ベイカーズ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「CREAM PAND BAKERs/クリーム パンド ベイカーズ」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「CREAM PAND BAKERs/クリーム パンド ベイカーズ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「CREAM PAND BAKERs/クリーム パンド ベイカーズ」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-d1933d5e-20230106"
 name: "CREAM PAND BAKERs/クリーム パンド ベイカーズ"
 genre: "cafe"

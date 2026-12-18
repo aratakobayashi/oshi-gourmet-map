@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "花月堂 雷門店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「花月堂 雷門店」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「花月堂 雷門店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「花月堂 雷門店」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-3ccab630-20230502"
 name: "花月堂 雷門店"
 genre: "cafe"

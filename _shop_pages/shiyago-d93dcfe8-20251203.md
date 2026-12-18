@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "YAMAYA BASE DAZAIFU"
-description: "shiyagoのYouTubeで紹介された食事「YAMAYA BASE DAZAIFU」（福岡県太宰府市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「YAMAYA BASE DAZAIFU」"
+description: "しやごちゃんねるのYouTubeで紹介された食事「YAMAYA BASE DAZAIFU」（福岡県太宰府市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-d93dcfe8-20251203"
 name: "YAMAYA BASE DAZAIFU"
 genre: "shokuji"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "夜学洞"
+title: "『夕焼け酒場』に出てきた「夜学洞」（杉並区）"
 description: "夕焼け酒場 #394 杉並区高円寺「夜学洞」（2022年 BS-TBS）で紹介された居酒屋「夜学洞」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-f5713e38-"
 name: "夜学洞"

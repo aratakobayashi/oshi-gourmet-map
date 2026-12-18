@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "すし酒場 FUJIYAMA TOKYO 秋葉原本店"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「すし酒場 FUJIYAMA TOKYO 秋葉原本店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「すし酒場 FUJIYAMA TOKYO 秋葉原本店」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「すし酒場 FUJIYAMA TOKYO 秋葉原本店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ae2353b1-20260302"
 name: "すし酒場 FUJIYAMA TOKYO 秋葉原本店"
 genre: "izakaya"

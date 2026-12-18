@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "teal"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「teal」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「teal」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「teal」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4c5acea4-20240726"
 name: "teal"
 genre: "cafe"

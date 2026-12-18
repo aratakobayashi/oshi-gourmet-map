@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "氣楽"
+title: "『夕焼け酒場』に出てきた「氣楽」（北区）"
 description: "夕焼け酒場 #516 北区十条「氣楽」（2025年 BS-TBS）で紹介された居酒屋「氣楽」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-fefe1f31-"
 name: "氣楽"

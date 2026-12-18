@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "cafe despacio"
+title: "『有吉くんの正直さんぽ』に出てきた「cafe despacio」（大田区）"
 description: "有吉くんの正直さんぽ 新緑まぶしい！田園調布を散歩して再発見の巻（大田区田園調布）（2012-04-28 フジテレビ）で紹介されたカフェ「cafe despacio」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "shojikisanpo-b998d3c7-20120428"
 name: "cafe despacio"

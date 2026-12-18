@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "喫茶サテラ"
+title: "WEST.が行った「喫茶サテラ」"
 description: "WEST.の濵田崇裕が公式YouTubeの企画「喫茶と濵田。」#002（2024年6月）で訪れた喫茶店。"
 shop_id: "west-5236dc0d-"
 name: "喫茶サテラ"

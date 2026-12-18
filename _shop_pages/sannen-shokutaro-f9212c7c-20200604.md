@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ア.ストラーザ"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ア.ストラーザ」（東京都杉並区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ア.ストラーザ」"
+description: "三年食太郎のYouTubeで紹介された食事「ア.ストラーザ」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-f9212c7c-20200604"
 name: "ア.ストラーザ"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "俵飯"
-description: "harapeko_twinsのYouTubeで紹介された食事「俵飯」（東京都小金井市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「俵飯」"
+description: "はらぺこツインズのYouTubeで紹介された食事「俵飯」（東京都小金井市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-fedb4d3b-20230523"
 name: "俵飯"
 genre: "shokuji"

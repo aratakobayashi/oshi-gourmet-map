@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "会楽園"
+title: "Kis-My-Ft2が行った「会楽園」"
 description: "JR九州のキャンペーン「GO!GO!!キスマイクマモトオオイタ」（2017年）の「熊本 ソウルフードめぐり」で、当時Kis-My-Ft2の北山宏光が訪れた太平燕の店。"
 shop_id: "kismai-2f1d5b20-"
 name: "会楽園"

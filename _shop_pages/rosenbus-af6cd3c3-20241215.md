@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ARGENT"
+title: "『路線バスで寄り道の旅』に出てきた「ARGENT」（目黒区）"
 description: "路線バスで寄り道の旅 東急東横線沿いの萬田さんオススメスポットを巡る旅（2024-12-15 テレビ朝日）で紹介された食事「ARGENT」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "rosenbus-af6cd3c3-20241215"
 name: "ARGENT"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Italian &TeaRoom KANDY"
+title: "『路線バスで寄り道の旅』に出てきた「Italian &TeaRoom KANDY」（横浜市中区）"
 description: "路線バスで寄り道の旅 下積み時代を過ごした第二の故郷・横浜でゆかりの地巡り（2026-06-07 テレビ朝日）で紹介されたカフェ「Italian &TeaRoom KANDY」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
 shop_id: "rosenbus-3dd6ebda-20260607"
 name: "Italian &TeaRoom KANDY"

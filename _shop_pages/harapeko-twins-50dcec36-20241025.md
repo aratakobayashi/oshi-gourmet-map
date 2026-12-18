@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "漁連の魚屋 加古川店"
-description: "harapeko_twinsのYouTubeで紹介された食事「漁連の魚屋 加古川店」（兵庫県加古川市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「漁連の魚屋 加古川店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「漁連の魚屋 加古川店」（兵庫県加古川市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-50dcec36-20241025"
 name: "漁連の魚屋 加古川店"
 genre: "shokuji"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe raduno"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe raduno」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe raduno」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe raduno」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-4ba665b3-20241001"
 name: "cafe raduno"
 genre: "cafe"

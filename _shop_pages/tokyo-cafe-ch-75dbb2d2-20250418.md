@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "MAISON CACAO 丸の内店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「MAISON CACAO 丸の内店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「MAISON CACAO 丸の内店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「MAISON CACAO 丸の内店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-75dbb2d2-20250418"
 name: "MAISON CACAO 丸の内店"
 genre: "cafe"

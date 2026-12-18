@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "光龍"
+title: "『町中華で飲ろうぜ』に出てきた「光龍」（足立区）"
 description: "町中華で飲ろうぜ #39 竹ノ塚編（2019-11-25 BS-TBS）で紹介された中華「光龍」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-beec85f4-20191125"
 name: "光龍"

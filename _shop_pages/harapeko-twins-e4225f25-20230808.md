@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ユガネタッカルビ"
-description: "harapeko_twinsのYouTubeで紹介された食事「ユガネタッカルビ」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ユガネタッカルビ」"
+description: "はらぺこツインズのYouTubeで紹介された食事「ユガネタッカルビ」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-e4225f25-20230808"
 name: "ユガネタッカルビ"
 genre: "shokuji"

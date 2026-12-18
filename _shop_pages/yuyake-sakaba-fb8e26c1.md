@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "味処 浜の"
+title: "『夕焼け酒場』に出てきた「味処 浜の」（金沢市）"
 description: "夕焼け酒場 #200 石川県金沢市「味処 浜の」（2018年 BS-TBS）で紹介された居酒屋「味処 浜の」（石川県金沢市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-fb8e26c1-"
 name: "味処 浜の"

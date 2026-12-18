@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Studio BAIKafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Studio BAIKafe」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Studio BAIKafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Studio BAIKafe」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-298d0414-20250114"
 name: "Studio BAIKafe"
 genre: "cafe"

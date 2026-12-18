@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "GOLDEN GREEN COFFEE"
+title: "『おとな旅あるき旅』に出てきた「GOLDEN GREEN COFFEE」（大阪市港区）"
 description: "おとな旅あるき旅 第830回 大阪・弁天町（2026-05-02 テレビ大阪）で紹介されたカフェ「GOLDEN GREEN COFFEE」（大阪府大阪市港区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-4c97df2a-20260502"
 name: "GOLDEN GREEN COFFEE"

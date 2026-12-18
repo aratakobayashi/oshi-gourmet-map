@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "峰山"
+title: "『吉田類の酒場放浪記』に出てきた「峰山」（亀岡市）"
 description: "吉田類の酒場放浪記 #875 亀岡「峰山」（2018-12-31 BS-TBS）で紹介された居酒屋「峰山」（京都府亀岡市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-1fdfb5f9-20181231"
 name: "峰山"

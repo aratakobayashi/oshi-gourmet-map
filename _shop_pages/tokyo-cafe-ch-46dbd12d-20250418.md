@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "京橋千疋屋大丸東京3F フルーツパーラー"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「京橋千疋屋大丸東京3F フルーツパーラー」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「京橋千疋屋大丸東京3F フルーツパーラー」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「京橋千疋屋大丸東京3F フルーツパーラー」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-46dbd12d-20250418"
 name: "京橋千疋屋大丸東京3F フルーツパーラー"
 genre: "cafe"

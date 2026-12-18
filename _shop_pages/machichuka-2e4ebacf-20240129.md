@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "華苑"
+title: "『町中華で飲ろうぜ』に出てきた「華苑」（松戸市）"
 description: "町中華で飲ろうぜ #277 松戸編（2024-01-29 BS-TBS）で紹介された中華「華苑」（千葉県松戸市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-2e4ebacf-20240129"
 name: "華苑"

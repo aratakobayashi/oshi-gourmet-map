@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "かわ津"
+title: "『夕焼け酒場』に出てきた「かわ津」（板橋区）"
 description: "夕焼け酒場 #104 板橋区「かわ津」（2016年 BS-TBS）で紹介された居酒屋「かわ津」（東京都板橋区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-d08d4678-"
 name: "かわ津"

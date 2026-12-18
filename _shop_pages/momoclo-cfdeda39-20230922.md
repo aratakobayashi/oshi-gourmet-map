@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "青竹手打ちラーメン 麺屋貴"
+title: "ももいろクローバーZが行った「青竹手打ちラーメン 麺屋貴」"
 description: "高城れにが『おはよう！ももクロChan（BS朝日）#50 ぶらり高城れに in 佐野市』で訪れたお店。"
 shop_id: "momoclo-cfdeda39-20230922"
 name: "青竹手打ちラーメン 麺屋貴"

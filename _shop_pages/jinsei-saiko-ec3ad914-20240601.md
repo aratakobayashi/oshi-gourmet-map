@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "くら竹"
+title: "『人生最高レストラン』に出てきた「くら竹」（金沢市）"
 description: "人生最高レストラン ごちそう様 MEGUMIさん（2024-06-01 TBS）で紹介された和食「くら竹」（石川県金沢市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-ec3ad914-20240601"
 name: "くら竹"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "COFFEE STAND OSAKA EDOBORI blue-Line"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「COFFEE STAND OSAKA EDOBORI blue-Line」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「COFFEE STAND OSAKA EDOBORI blue-Line」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「COFFEE STAND OSAKA EDOBORI blue-Line」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-56dc285d-20250629"
 name: "COFFEE STAND OSAKA EDOBORI blue-Line"
 genre: "cafe"

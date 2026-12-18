@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "オクシモロン 二子玉川(OXYMORON)"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「オクシモロン 二子玉川(OXYMORON)」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「オクシモロン 二子玉川(OXYMORON)」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「オクシモロン 二子玉川(OXYMORON)」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4fa8a5fb-20250628"
 name: "オクシモロン 二子玉川(OXYMORON)"
 genre: "cafe"

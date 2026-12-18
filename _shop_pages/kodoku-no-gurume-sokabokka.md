@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「SokaBokka」"
+title: "『孤独のグルメ』に出てきた「SokaBokka」（目黒区）"
 description: "孤独のグルメ Season1 第12話で紹介された食事「SokaBokka」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-sokabokka-"
 name: "SokaBokka"

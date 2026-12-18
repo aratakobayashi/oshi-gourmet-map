@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らーめん526"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「らーめん526」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「らーめん526」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「らーめん526」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-e59b2f2c-20191223"
 name: "らーめん526"
 genre: "ramen"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らーめん工房 網地島屋 富谷本店"
-description: "max_suzukiのYouTubeで紹介されたラーメン「らーめん工房 網地島屋 富谷本店」（宮城県富谷市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「らーめん工房 網地島屋 富谷本店」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「らーめん工房 網地島屋 富谷本店」（宮城県富谷市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-dbd2d42f-20251102"
 name: "らーめん工房 網地島屋 富谷本店"
 genre: "ramen"

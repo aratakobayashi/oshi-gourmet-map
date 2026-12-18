@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "四季旬菜 いろり"
+title: "WEST.が行った「四季旬菜 いろり」"
 description: "濵田崇裕とSnow Man向井康二のYouTube『ハマちゃんとコージのお上手です』#43（2025年1月）で、木村拓哉・宮舘涼太と4人で食事をした店。"
 shop_id: "west-b0cf5596-"
 name: "四季旬菜 いろり"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "marble"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「marble」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「marble」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「marble」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4e5a1e9f-20221230"
 name: "marble"
 genre: "cafe"

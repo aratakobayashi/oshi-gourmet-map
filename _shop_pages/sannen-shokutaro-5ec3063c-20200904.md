@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "もみじ屋"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「もみじ屋」（東京都杉並区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「もみじ屋」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「もみじ屋」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-5ec3063c-20200904"
 name: "もみじ屋"
 genre: "ramen"

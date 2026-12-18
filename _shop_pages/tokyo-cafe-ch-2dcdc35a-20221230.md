@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "guf"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「guf」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「guf」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「guf」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-2dcdc35a-20221230"
 name: "guf"
 genre: "cafe"

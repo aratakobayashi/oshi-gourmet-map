@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "文福飯店"
-description: "sannen_shokutaroのYouTubeで紹介された中華「文福飯店」（茨城県古河市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「文福飯店」"
+description: "三年食太郎のYouTubeで紹介された中華「文福飯店」（茨城県古河市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cf142f3f-20230906"
 name: "文福飯店"
 genre: "chuka"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "村上カラシレンコン店"
+title: "Kis-My-Ft2が行った「村上カラシレンコン店」"
 description: "JR九州のキャンペーン「GO!GO!!キスマイクマモトオオイタ」（2017年）の「熊本 ソウルフードめぐり」で、当時Kis-My-Ft2の北山宏光が訪れたからしれんこんの店。"
 shop_id: "kismai-4128bf30-"
 name: "村上カラシレンコン店"

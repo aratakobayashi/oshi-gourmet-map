@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "だしいなり海木　日本橋店"
+title: "KinKi Kids『ニノさん』に登場した「だしいなり海木　日本橋店」"
 description: "堂本光一がゲスト出演した『ニノさん』（2025年2月14日放送）で、ご褒美として出た光一の好物「だしいなり」の店。"
 shop_id: "kinkikids-58d88bae-"
 name: "だしいなり海木　日本橋店"

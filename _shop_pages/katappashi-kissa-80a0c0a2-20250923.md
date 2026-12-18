@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "4coffee"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「4coffee」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「4coffee」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「4coffee」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-80a0c0a2-20250923"
 name: "4coffee"
 genre: "cafe"

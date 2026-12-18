@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "カフェ NO4"
+title: "KinKi Kidsが行った「カフェ NO4」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』の焼きたてパン企画で、ももいろクローバーZとロケをした市ヶ谷・四番町のカフェ＆ベーカリー。"
 shop_id: "kinkikids-no4-"
 name: "カフェ NO4"

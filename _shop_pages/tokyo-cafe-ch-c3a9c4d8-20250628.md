@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CLOVE DINING ROOM"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「CLOVE DINING ROOM」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「CLOVE DINING ROOM」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「CLOVE DINING ROOM」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-c3a9c4d8-20250628"
 name: "CLOVE DINING ROOM"
 genre: "cafe"

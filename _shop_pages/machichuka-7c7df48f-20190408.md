@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "秀永"
+title: "『町中華で飲ろうぜ』に出てきた「秀永」（新宿区）"
 description: "町中華で飲ろうぜ #4 高田馬場編（2019-04-08 BS-TBS）で紹介された中華「秀永」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-7c7df48f-20190408"
 name: "秀永"

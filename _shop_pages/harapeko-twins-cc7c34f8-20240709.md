@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "志摩地中海村"
-description: "harapeko_twinsのYouTubeで紹介された食事「志摩地中海村」（三重県志摩市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「志摩地中海村」"
+description: "はらぺこツインズのYouTubeで紹介された食事「志摩地中海村」（三重県志摩市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-cc7c34f8-20240709"
 name: "志摩地中海村"
 genre: "shokuji"

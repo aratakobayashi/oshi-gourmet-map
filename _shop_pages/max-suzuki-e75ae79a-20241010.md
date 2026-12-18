@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "藤"
-description: "max_suzukiのYouTubeで紹介された食事「藤」（栃木県宇都宮市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「藤」"
+description: "MAX鈴木のYouTubeで紹介された食事「藤」（栃木県宇都宮市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-e75ae79a-20241010"
 name: "藤"
 genre: "shokuji"

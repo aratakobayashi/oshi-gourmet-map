@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "下北果実"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「下北果実」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「下北果実」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「下北果実」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-71cc4c02-20240726"
 name: "下北果実"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "\"R\"RIVERSIDE GRILL&BEER GARDEN"
+title: "『大阪おっさんぽ』に出てきた「\"R\"RIVERSIDE GRILL&BEER GARDEN」（大阪市北区）"
 description: "大阪おっさんぽ 今回のおっさんぽの舞台は…\"中之島\"（2025-06-28 テレビ大阪）で紹介された食事「\"R\"RIVERSIDE GRILL&BEER GARDEN」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "ossampo-bedc13c0-20250628"
 name: "\"R\"RIVERSIDE GRILL&BEER GARDEN"

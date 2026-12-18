@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "寿司処「きんのだし」秋葉原店"
-description: "sannen_shokutaroのYouTubeで紹介された和食「寿司処「きんのだし」秋葉原店」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「寿司処「きんのだし」秋葉原店」"
+description: "三年食太郎のYouTubeで紹介された和食「寿司処「きんのだし」秋葉原店」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-8255fc45-20190519"
 name: "寿司処「きんのだし」秋葉原店"
 genre: "washoku"

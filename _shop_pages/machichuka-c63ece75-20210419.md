@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "華興"
+title: "『町中華で飲ろうぜ』に出てきた「華興」（北区）"
 description: "町中華で飲ろうぜ #130 荒川線SP編（2021-04-19 BS-TBS）で紹介された中華「華興」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-c63ece75-20210419"
 name: "華興"

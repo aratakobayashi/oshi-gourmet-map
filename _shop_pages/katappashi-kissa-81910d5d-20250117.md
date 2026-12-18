@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶 みどり"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶 みどり」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶 みどり」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶 みどり」（大阪府大阪市此花区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-81910d5d-20250117"
 name: "喫茶 みどり"
 genre: "cafe"

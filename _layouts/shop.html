@@ -150,6 +150,14 @@ body_class: has-sticky
         </section>
         {%- endif %}
       </div>
+      {%- assign place = site.data.same_place[s.shop_id] %}
+      {%- if place and place.size > 0 %}
+      <section class="section same" id="place">
+        <h2 class="h2">この店に来たほかの推し・番組</h2>
+        <p class="meta">「{{ s.name }}」には、ほかの回の記録もあります。</p>
+        <div class="cards">{% for _x in place %}{% assign _sid = _x[0] %}{% assign _plb = _x[1] %}{% include card.html id=_sid label=_plb %}{% endfor %}</div>
+      </section>
+      {%- endif %}
       {%- assign same = site.data.same_group[s.shop_id] %}
       {%- if same and same.size > 0 %}
       <section class="section same" id="same">

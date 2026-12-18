@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コスモス"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コスモス」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コスモス」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コスモス」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-20f75b82-20260116"
 name: "コスモス"
 genre: "cafe"

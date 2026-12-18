@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "THE Loaf cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「THE Loaf cafe」（大阪府豊中市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「THE Loaf cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「THE Loaf cafe」（大阪府豊中市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-0170a88b-20260126"
 name: "THE Loaf cafe"
 genre: "cafe"

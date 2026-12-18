@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶ふらんす"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶ふらんす」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶ふらんす」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶ふらんす」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a961a3c6-20241129"
 name: "喫茶ふらんす"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶マイフレンド"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶マイフレンド」（大阪府八尾市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶マイフレンド」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶マイフレンド」（大阪府八尾市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e02e9dea-20260510"
 name: "喫茶マイフレンド"
 genre: "cafe"

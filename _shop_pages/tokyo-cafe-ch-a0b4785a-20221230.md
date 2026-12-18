@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "UNI COFFEE ROASTERY PREMIUM 麻布十番"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「UNI COFFEE ROASTERY PREMIUM 麻布十番」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「UNI COFFEE ROASTERY PREMIUM 麻布十番」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「UNI COFFEE ROASTERY PREMIUM 麻布十番」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a0b4785a-20221230"
 name: "UNI COFFEE ROASTERY PREMIUM 麻布十番"
 genre: "cafe"

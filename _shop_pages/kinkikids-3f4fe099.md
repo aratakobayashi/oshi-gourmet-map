@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "そばうさ"
+title: "KinKi Kidsが行った「そばうさ」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』で、前田美波里と訪れた麹町のそば店。バジルそばやスタミナ牛すじそばを頼んだ。"
 shop_id: "kinkikids-3f4fe099-"
 name: "そばうさ"

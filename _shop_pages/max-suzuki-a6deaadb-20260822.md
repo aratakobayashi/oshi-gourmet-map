@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "二代目蝦夷"
-description: "max_suzukiのYouTubeで紹介された中華「二代目蝦夷」（埼玉県川越市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「二代目蝦夷」"
+description: "MAX鈴木のYouTubeで紹介された中華「二代目蝦夷」（埼玉県川越市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-a6deaadb-20260822"
 name: "二代目蝦夷"
 genre: "chuka"

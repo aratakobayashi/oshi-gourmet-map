@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "すし酒場"
-description: "harapeko_twinsのYouTubeで紹介された居酒屋「すし酒場」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「すし酒場」"
+description: "はらぺこツインズのYouTubeで紹介された居酒屋「すし酒場」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-369f63fe-20230923"
 name: "すし酒場"
 genre: "izakaya"

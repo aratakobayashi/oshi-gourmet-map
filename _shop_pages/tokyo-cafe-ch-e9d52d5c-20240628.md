@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Solo (ソロ)/2024年2月24日 NEW OPEN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Solo (ソロ)/2024年2月24日 NEW OPEN」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Solo (ソロ)/2024年2月24日 NEW OPEN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Solo (ソロ)/2024年2月24日 NEW OPEN」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e9d52d5c-20240628"
 name: "Solo (ソロ)/2024年2月24日 NEW OPEN"
 genre: "cafe"

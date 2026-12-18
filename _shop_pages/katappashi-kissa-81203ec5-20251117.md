@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ドラゴンコーヒー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ドラゴンコーヒー」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ドラゴンコーヒー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ドラゴンコーヒー」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-81203ec5-20251117"
 name: "ドラゴンコーヒー"
 genre: "cafe"

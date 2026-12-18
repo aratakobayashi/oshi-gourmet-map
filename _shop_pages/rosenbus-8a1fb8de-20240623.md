@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "カフェ シエスタ -hidamari cafe La SIESTA del Sol-"
+title: "『路線バスで寄り道の旅』に出てきた「カフェ シエスタ -hidamari cafe La SIESTA del Sol-」（逗子市）"
 description: "路線バスで寄り道の旅 今回の旅は、金沢八景~野島公園〜鎌倉でできるだけ歩いて回る旅（2024-06-23 テレビ朝日）で紹介されたカフェ「カフェ シエスタ -hidamari cafe La SIESTA del Sol-」（神奈川県逗子市）。推し活グルメ巡礼スポット。"
 shop_id: "rosenbus-8a1fb8de-20240623"
 name: "カフェ シエスタ -hidamari cafe La SIESTA del Sol-"

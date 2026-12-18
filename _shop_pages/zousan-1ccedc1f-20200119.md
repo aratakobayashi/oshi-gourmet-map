@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "シンガポールホーカーズ"
-description: "zousanのYouTubeで紹介された食事「シンガポールホーカーズ」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「シンガポールホーカーズ」"
+description: "ぞうさんパクパクのYouTubeで紹介された食事「シンガポールホーカーズ」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-1ccedc1f-20200119"
 name: "シンガポールホーカーズ"
 genre: "shokuji"

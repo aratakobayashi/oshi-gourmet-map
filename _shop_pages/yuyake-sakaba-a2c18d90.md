@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "下総屋"
+title: "『夕焼け酒場』に出てきた「下総屋」（江東区）"
 description: "夕焼け酒場 #333 江東区門前仲町「下総屋」（2021年 BS-TBS）で紹介された居酒屋「下総屋」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-a2c18d90-"
 name: "下総屋"

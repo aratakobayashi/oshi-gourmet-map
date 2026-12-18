@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Bolero"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Bolero」（大阪府富田林市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Bolero」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Bolero」（大阪府富田林市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-358b53bd-20260419"
 name: "Bolero"
 genre: "cafe"

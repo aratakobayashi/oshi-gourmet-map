@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "UNAGI PIE CAFE TOKYO"
+title: "『有吉くんの正直さんぽ』に出てきた「UNAGI PIE CAFE TOKYO」（渋谷区）"
 description: "有吉くんの正直さんぽ 表参道の路地裏限定グルメ！焼鳥屋のラーメン（2015-05-02 フジテレビ）で紹介されたカフェ「UNAGI PIE CAFE TOKYO」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "shojikisanpo-94dc04b9-20150502"
 name: "UNAGI PIE CAFE TOKYO"

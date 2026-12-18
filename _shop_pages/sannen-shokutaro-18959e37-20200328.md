@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "いきなりステーキ あけぼのばし店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「いきなりステーキ あけぼのばし店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「いきなりステーキ あけぼのばし店」"
+description: "三年食太郎のYouTubeで紹介された食事「いきなりステーキ あけぼのばし店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-18959e37-20200328"
 name: "いきなりステーキ あけぼのばし店"
 genre: "shokuji"

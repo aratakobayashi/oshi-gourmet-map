@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェレストラン COCO"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「カフェレストラン COCO」（東京都練馬区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「カフェレストラン COCO」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「カフェレストラン COCO」（東京都練馬区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-bf5f7e62-20220504"
 name: "カフェレストラン COCO"
 genre: "cafe"

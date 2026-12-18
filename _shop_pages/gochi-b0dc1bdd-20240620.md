@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "SPICE LAB TOKYO"
+title: "『ぐるナイ ゴチになります』に出てきた「SPICE LAB TOKYO」（中央区）"
 description: "高橋文哉・増田貴久・小芝風花・やす子・岡村隆史・盛山晋太郎・上戸彩が『ぐるぐるナインティナイン（ゴチになります）』で訪れたお店。"
 shop_id: "gochi-b0dc1bdd-20240620"
 name: "SPICE LAB TOKYO"

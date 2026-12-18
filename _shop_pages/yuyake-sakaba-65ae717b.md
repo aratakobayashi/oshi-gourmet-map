@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "つ串亭"
+title: "『夕焼け酒場』に出てきた「つ串亭」（世田谷区）"
 description: "夕焼け酒場 #355 世田谷区下北沢「つ串亭」（2021年 BS-TBS）で紹介された居酒屋「つ串亭」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-65ae717b-"
 name: "つ串亭"

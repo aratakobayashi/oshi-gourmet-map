@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「なじみ亭」"
+title: "『孤独のグルメ』に出てきた「なじみ亭」（中央区）"
 description: "孤独のグルメ Season4 第2話で紹介されたラーメン「なじみ亭」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-4b835120-"
 name: "なじみ亭"

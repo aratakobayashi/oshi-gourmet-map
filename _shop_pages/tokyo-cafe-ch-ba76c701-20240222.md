@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェリゼッタ 二子玉川店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「カフェリゼッタ 二子玉川店」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「カフェリゼッタ 二子玉川店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「カフェリゼッタ 二子玉川店」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ba76c701-20240222"
 name: "カフェリゼッタ 二子玉川店"
 genre: "cafe"

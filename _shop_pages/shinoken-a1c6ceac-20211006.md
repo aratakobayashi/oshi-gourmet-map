@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "焼肉ライク 難波御堂筋店"
-description: "shinokenのYouTubeで紹介された焼肉「焼肉ライク 難波御堂筋店」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「焼肉ライク 難波御堂筋店」"
+description: "しのけん大食いのYouTubeで紹介された焼肉「焼肉ライク 難波御堂筋店」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-a1c6ceac-20211006"
 name: "焼肉ライク 難波御堂筋店"
 genre: "yakiniku"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "TAKARAconfections"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「TAKARAconfections」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「TAKARAconfections」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「TAKARAconfections」（大阪府大阪市東住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-1fd148ad-20250606"
 name: "TAKARAconfections"
 genre: "cafe"

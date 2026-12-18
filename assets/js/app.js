@@ -94,7 +94,7 @@
     var a = e.target.closest('a[href]');
     if (!a || a.hostname !== location.hostname || !/^\/shops\/[^/]+\/$/.test(a.pathname) || a.pathname === location.pathname) return;
     // どの部品から開いたか（同じ推しのほかの店・行・カード・小さいカード・まとめ記事の行・はじめての3軒・近くの店・地図・そのほか）
-    var place = a.closest('.same') ? 'same' : a.closest('.wr') ? 'matome_row' : a.closest('.pick') ? 'pick' : a.closest('.leaflet-container, .map') ? 'map'
+    var place = a.closest('#place') ? 'place' : a.closest('.same') ? 'same' : a.closest('.wr') ? 'matome_row' : a.closest('.pick') ? 'pick' : a.closest('.leaflet-container, .map') ? 'map'
       : a.closest('.nearby, [data-nearby]') ? 'nearby' : a.closest('.row') ? 'row' : a.closest('.card') ? 'card'
       : a.closest('.mini') ? 'mini' : 'other';
     window.track('shop_open', { place: place });

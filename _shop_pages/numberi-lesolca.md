@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "LESOLCA"
+title: "Number_i『行列のできる相談所』に登場した「LESOLCA」"
 description: "日本テレビ『行列のできる相談所』のチーズ特集（2023年8月20日放送）で、岸優太が食べたチーズケーキの銀座の持ち帰り専門店。"
 shop_id: "numberi-lesolca-"
 name: "LESOLCA"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Ordinary Cafe"
+title: "Kis-My-Ft2が行った「Ordinary Cafe」"
 description: "Kis-My-Ft2の玉森裕太が2026年5月31日のInstagramでドバイチョコもちを投稿した原宿のカフェ。"
 shop_id: "kismai-ordinary_cafe-"
 name: "Ordinary Cafe"

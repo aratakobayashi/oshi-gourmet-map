@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SUNDAY VEGAN"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「SUNDAY VEGAN」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「SUNDAY VEGAN」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「SUNDAY VEGAN」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-ae050c55-20230901"
 name: "SUNDAY VEGAN"
 genre: "cafe"

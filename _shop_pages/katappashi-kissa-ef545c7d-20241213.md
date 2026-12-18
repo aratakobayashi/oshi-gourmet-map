@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "CRYDDERI CAFE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「CRYDDERI CAFE」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「CRYDDERI CAFE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「CRYDDERI CAFE」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-ef545c7d-20241213"
 name: "CRYDDERI CAFE"
 genre: "cafe"

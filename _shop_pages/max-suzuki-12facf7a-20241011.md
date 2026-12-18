@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "顎で喰らえ 草加店"
-description: "max_suzukiのYouTubeで紹介されたラーメン「顎で喰らえ 草加店」（埼玉県草加市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「顎で喰らえ 草加店」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「顎で喰らえ 草加店」（埼玉県草加市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-12facf7a-20241011"
 name: "顎で喰らえ 草加店"
 genre: "ramen"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "RIBAYON ATTACK"
+title: "WEST.が行った「RIBAYON ATTACK」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年9月6日放送）で、重岡大毅がチャーハン好きの常連さんに密着し、五目炒飯を食べた中華料理店。"
 shop_id: "west-ribayon_attack-"
 name: "RIBAYON ATTACK"

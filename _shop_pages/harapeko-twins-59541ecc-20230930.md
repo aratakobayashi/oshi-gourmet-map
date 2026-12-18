@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメンショップ 石川店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「ラーメンショップ 石川店」（神奈川県藤沢市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ラーメンショップ 石川店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「ラーメンショップ 石川店」（神奈川県藤沢市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-59541ecc-20230930"
 name: "ラーメンショップ 石川店"
 genre: "ramen"

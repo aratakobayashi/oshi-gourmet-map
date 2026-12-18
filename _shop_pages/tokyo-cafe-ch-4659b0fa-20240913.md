@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲オンリー南千住店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「珈琲オンリー南千住店」（東京都荒川区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「珈琲オンリー南千住店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「珈琲オンリー南千住店」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-4659b0fa-20240913"
 name: "珈琲オンリー南千住店"
 genre: "cafe"

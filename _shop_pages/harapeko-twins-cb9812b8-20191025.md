@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "プングム フレッシュ店"
-description: "harapeko_twinsのYouTubeで紹介された食事「プングム フレッシュ店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「プングム フレッシュ店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「プングム フレッシュ店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-cb9812b8-20191025"
 name: "プングム フレッシュ店"
 genre: "shokuji"

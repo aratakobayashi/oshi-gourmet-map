@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "旨辛ラーメン 表裏 高田馬場店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「旨辛ラーメン 表裏 高田馬場店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「旨辛ラーメン 表裏 高田馬場店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「旨辛ラーメン 表裏 高田馬場店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a8a13e9f-20231224"
 name: "旨辛ラーメン 表裏 高田馬場店"
 genre: "ramen"

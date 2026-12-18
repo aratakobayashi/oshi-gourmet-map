@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン富士丸西早稲田店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「ラーメン富士丸西早稲田店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ラーメン富士丸西早稲田店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「ラーメン富士丸西早稲田店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-62f53cb8-20240202"
 name: "ラーメン富士丸西早稲田店"
 genre: "ramen"

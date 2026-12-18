@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "山城屋酒場"
+title: "『夕焼け酒場』に出てきた「山城屋酒場」（江東区）"
 description: "夕焼け酒場 #19 南砂「山城屋酒場」（2014年 BS-TBS）で紹介された居酒屋「山城屋酒場」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-9c43cd41-"
 name: "山城屋酒場"

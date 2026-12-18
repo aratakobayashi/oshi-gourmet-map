@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「四馬路」"
+title: "『孤独のグルメ』に出てきた「四馬路」（中央区）"
 description: "孤独のグルメ Season8 第3話で紹介された食事「四馬路」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-ae19e1a8-"
 name: "四馬路"

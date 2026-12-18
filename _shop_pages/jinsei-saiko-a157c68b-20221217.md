@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "NEW-BURG(ニューバーグ)"
+title: "『人生最高レストラン』に出てきた「NEW-BURG(ニューバーグ)」（杉並区）"
 description: "人生最高レストラン ごちそう様 北村有起哉さん（2022-12-17 TBS）で紹介された食事「NEW-BURG(ニューバーグ)」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-a157c68b-20221217"
 name: "NEW-BURG(ニューバーグ)"

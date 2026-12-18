@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "侍MANEKI珈琲"
-description: "shiyagoのYouTubeで紹介されたカフェ「侍MANEKI珈琲」（兵庫県姫路市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「侍MANEKI珈琲」"
+description: "しやごちゃんねるのYouTubeで紹介されたカフェ「侍MANEKI珈琲」（兵庫県姫路市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-4dd0fbcd-20251231"
 name: "侍MANEKI珈琲"
 genre: "cafe"

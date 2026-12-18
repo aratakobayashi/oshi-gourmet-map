@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カイノ珈琲工房"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カイノ珈琲工房」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カイノ珈琲工房」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カイノ珈琲工房」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-279888cc-20241220"
 name: "カイノ珈琲工房"
 genre: "cafe"

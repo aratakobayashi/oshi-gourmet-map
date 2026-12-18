@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SHINCHON CAFE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「SHINCHON CAFE」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「SHINCHON CAFE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「SHINCHON CAFE」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e6138ca5-20250718"
 name: "SHINCHON CAFE"
 genre: "cafe"

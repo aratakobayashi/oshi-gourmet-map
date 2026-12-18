@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "鉢の木"
+title: "『夕焼け酒場』に出てきた「鉢の木」（荒川区）"
 description: "夕焼け酒場 #487 荒川区町屋「鉢の木」（2024年 BS-TBS）で紹介された居酒屋「鉢の木」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-e9fde152-"
 name: "鉢の木"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ease"
+title: "『ぶらり途中下車の旅』に出てきた「ease」（さいたま市大宮区）"
 description: "ぶらり途中下車の旅 埼京線の旅 旅人：かとうかず子（2023-11-18 日本テレビ）で紹介された食事「ease」（埼玉県さいたま市大宮区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-dcbbe6ee-20231118"
 name: "ease"

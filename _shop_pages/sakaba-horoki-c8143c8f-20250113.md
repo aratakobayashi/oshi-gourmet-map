@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "五本木茶舗／wacasu"
+title: "『吉田類の酒場放浪記』に出てきた「五本木茶舗／wacasu」（目黒区）"
 description: "吉田類の酒場放浪記 #1226 学芸大学駅「翔び翔（とびしょう）」（2025-01-13 BS-TBS）で紹介されたその他「五本木茶舗／wacasu」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-c8143c8f-20250113"
 name: "五本木茶舗／wacasu"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "nijyu-kyu"
-description: "sannen_shokutaroのYouTubeで紹介された食事「nijyu-kyu」（東京都町田市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「nijyu-kyu」"
+description: "三年食太郎のYouTubeで紹介された食事「nijyu-kyu」（東京都町田市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cd7eed7e-20190911"
 name: "nijyu-kyu"
 genre: "shokuji"

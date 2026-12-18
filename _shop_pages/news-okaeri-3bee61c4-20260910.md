@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "グリル一平 西宮店"
+title: "『news おかえり』に出てきた「グリル一平 西宮店」（西宮市）"
 description: "news おかえり AmBitiousの絶品いただきシャス！（2026-09-10 ABCテレビ）で紹介された食事「グリル一平 西宮店」（兵庫県西宮市）。推し活グルメ巡礼スポット。"
 shop_id: "news_okaeri-3bee61c4-20260910"
 name: "グリル一平 西宮店"

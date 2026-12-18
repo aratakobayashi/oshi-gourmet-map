@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酒呑気まるこ"
+title: "『夕焼け酒場』に出てきた「酒呑気まるこ」（渋谷区）"
 description: "夕焼け酒場 #128 渋谷区「酒呑気まるこ」（2017年 BS-TBS）で紹介された居酒屋「酒呑気まるこ」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-5acdc9c7-"
 name: "酒呑気まるこ"

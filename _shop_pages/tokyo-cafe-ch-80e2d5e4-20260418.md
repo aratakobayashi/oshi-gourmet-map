@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "池上 池田屋"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「池上 池田屋」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「池上 池田屋」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「池上 池田屋」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-80e2d5e4-20260418"
 name: "池上 池田屋"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "アンティーク家具と喫茶 キャバレー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「アンティーク家具と喫茶 キャバレー」（大阪府堺市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「アンティーク家具と喫茶 キャバレー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「アンティーク家具と喫茶 キャバレー」（大阪府堺市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5baa086f-20241118"
 name: "アンティーク家具と喫茶 キャバレー"
 genre: "cafe"

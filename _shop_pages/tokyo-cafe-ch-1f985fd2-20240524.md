@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "無心庵 (むしんあん)"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「無心庵 (むしんあん)」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「無心庵 (むしんあん)」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「無心庵 (むしんあん)」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-1f985fd2-20240524"
 name: "無心庵 (むしんあん)"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らーめん なじみ"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「らーめん なじみ」（千葉県君津市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「らーめん なじみ」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「らーめん なじみ」（千葉県君津市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e34a146e-20181010"
 name: "らーめん なじみ"
 genre: "ramen"

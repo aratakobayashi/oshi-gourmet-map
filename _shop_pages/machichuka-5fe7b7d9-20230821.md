@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "蟹谷"
+title: "『町中華で飲ろうぜ』に出てきた「蟹谷」（所沢市）"
 description: "町中華で飲ろうぜ #256 所沢編（2023-08-21 BS-TBS）で紹介された中華「蟹谷」（埼玉県所沢市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-5fe7b7d9-20230821"
 name: "蟹谷"

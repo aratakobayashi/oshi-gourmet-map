@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "権八 西麻布"
+title: "WEST.が行った「権八 西麻布」"
 description: "WEST.の冠番組『リア突WEST』（2023年6月18日放送）で、濵田崇裕を海外VIPに見立てた東京観光企画で訪れた和食店。"
 shop_id: "4dcae48d"
 name: "権八 西麻布"

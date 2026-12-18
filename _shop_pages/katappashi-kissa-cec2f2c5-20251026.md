@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Aoi no ma~珈琲と感性が交わる空間~"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Aoi no ma~珈琲と感性が交わる空間~」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Aoi no ma~珈琲と感性が交わる空間~」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Aoi no ma~珈琲と感性が交わる空間~」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-cec2f2c5-20251026"
 name: "Aoi no ma~珈琲と感性が交わる空間~"
 genre: "cafe"

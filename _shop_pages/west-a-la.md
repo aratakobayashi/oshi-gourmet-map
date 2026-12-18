@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "à la 麓屋"
+title: "WEST.が行った「à la 麓屋」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年6月27日放送）で、中間淳太が立ち食いそば好きの常連さんと巡った元フレンチシェフの立ち食いそば店。"
 shop_id: "west-a_la-"
 name: "à la 麓屋"

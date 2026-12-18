@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "とがわ"
-description: "sannen_shokutaroのYouTubeで紹介された和食「とがわ」（山梨県富士吉田市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「とがわ」"
+description: "三年食太郎のYouTubeで紹介された和食「とがわ」（山梨県富士吉田市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b3cb1b72-20210114"
 name: "とがわ"
 genre: "washoku"

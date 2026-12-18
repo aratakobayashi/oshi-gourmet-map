@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "BLUE+ ブルータス"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「BLUE+ ブルータス」（東京都大田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「BLUE+ ブルータス」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「BLUE+ ブルータス」（東京都大田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-07eb6cee-20240109"
 name: "BLUE+ ブルータス"
 genre: "cafe"

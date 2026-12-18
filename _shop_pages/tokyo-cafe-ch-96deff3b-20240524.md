@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "しらたまや"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「しらたまや」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「しらたまや」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「しらたまや」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-96deff3b-20240524"
 name: "しらたまや"
 genre: "cafe"

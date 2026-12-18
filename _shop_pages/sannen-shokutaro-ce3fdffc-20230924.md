@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメン鷹の目 明大前店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメン鷹の目 明大前店」（東京都世田谷区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメン鷹の目 明大前店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメン鷹の目 明大前店」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ce3fdffc-20230924"
 name: "ラーメン鷹の目 明大前店"
 genre: "ramen"

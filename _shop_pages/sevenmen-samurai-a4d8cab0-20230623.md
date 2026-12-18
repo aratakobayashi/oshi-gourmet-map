@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "天麩羅 秋光 浅草本店"
+title: "7 MEN 侍が行った「天麩羅 秋光 浅草本店」"
 description: "ジュニアCHANNELの7 MEN 侍の回「お願いだから食べさせて!! 超高級天丼で奇跡の展開に…」（2023年6月）で訪れた浅草の天ぷら店。"
 shop_id: "sevenmen_samurai-a4d8cab0-20230623"
 name: "天麩羅 秋光 浅草本店"

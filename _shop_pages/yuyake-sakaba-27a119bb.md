@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酒処 大林"
+title: "『夕焼け酒場』に出てきた「酒処 大林」（江戸川区）"
 description: "夕焼け酒場 #481 江戸川区篠崎「酒処 大林」（2024年 BS-TBS）で紹介された居酒屋「酒処 大林」（東京都江戸川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-27a119bb-"
 name: "酒処 大林"

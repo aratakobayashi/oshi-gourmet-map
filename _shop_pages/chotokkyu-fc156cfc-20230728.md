@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "雪うさぎ"
+title: "超特急が行った「雪うさぎ」"
 description: "超特急の公式YouTube「超チューバー」のユーキ企画「かき氷食べたい！」（2023年7月）で、ユーキがマサヒロを連れて訪れた桜新町のかき氷店。"
 shop_id: "chotokkyu-fc156cfc-20230728"
 name: "雪うさぎ"

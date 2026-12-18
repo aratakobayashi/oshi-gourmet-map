@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "TEDDY'S BIGGER BURGERS 原宿表参道店"
+title: "Number_iが行った「TEDDY'S BIGGER BURGERS 原宿表参道店」"
 description: "フジテレビ『VS魂』の「背徳グルメ第4弾ワールドツアー」（2023年6月22日放送）で、岸優太がアルコ＆ピース平子祐希、助っ人の佐々木大光と訪れたハンバーガー店。"
 shop_id: "numberi-teddy_s_bigger_burge-"
 name: "TEDDY'S BIGGER BURGERS 原宿表参道店"

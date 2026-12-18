@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "中毒飯チョモランマ"
-description: "gyoza_tvのYouTubeで紹介された中華「中毒飯チョモランマ」（愛知県豊田市）。推し活グルメ巡礼スポット。"
+title: "Gyoza Quest 毎日餃子TVが行った「中毒飯チョモランマ」"
+description: "Gyoza Quest 毎日餃子TVのYouTubeで紹介された中華「中毒飯チョモランマ」（愛知県豊田市）。推し活グルメ巡礼スポット。"
 shop_id: "gyoza_tv-f44ecb4e-20260905"
 name: "中毒飯チョモランマ"
 genre: "chuka"

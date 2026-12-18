@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "かんどころ"
+title: "『夕焼け酒場』に出てきた「かんどころ」（北区）"
 description: "夕焼け酒場 #589 北区赤羽「かんどころ」（2026年 BS-TBS）で紹介された和食「かんどころ」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-c328e2bb-"
 name: "かんどころ"

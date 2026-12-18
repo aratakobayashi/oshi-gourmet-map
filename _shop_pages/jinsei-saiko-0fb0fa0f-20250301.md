@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "千徳"
+title: "『人生最高レストラン』に出てきた「千徳」（品川区）"
 description: "人生最高レストラン ごちそう様 AIさん（2025-03-01 TBS）で紹介された食事「千徳」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-0fb0fa0f-20250301"
 name: "千徳"

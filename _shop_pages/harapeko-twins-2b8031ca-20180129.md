@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "王様とストロベリー"
-description: "harapeko_twinsのYouTubeで紹介されたスイーツ「王様とストロベリー」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「王様とストロベリー」"
+description: "はらぺこツインズのYouTubeで紹介されたスイーツ「王様とストロベリー」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-2b8031ca-20180129"
 name: "王様とストロベリー"
 genre: "sweets"

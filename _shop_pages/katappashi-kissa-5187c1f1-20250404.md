@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "純喫茶ストーリー"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「純喫茶ストーリー」（大阪府摂津市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「純喫茶ストーリー」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「純喫茶ストーリー」（大阪府摂津市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5187c1f1-20250404"
 name: "純喫茶ストーリー"
 genre: "cafe"

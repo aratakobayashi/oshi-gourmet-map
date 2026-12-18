@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶むらかみ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶むらかみ」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶むらかみ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶むらかみ」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-3effbec8-20251114"
 name: "喫茶むらかみ"
 genre: "cafe"

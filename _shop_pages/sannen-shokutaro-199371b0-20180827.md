@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ミートファブズ 4041"
-description: "sannen_shokutaroのYouTubeで紹介された和食「ミートファブズ 4041」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ミートファブズ 4041」"
+description: "三年食太郎のYouTubeで紹介された和食「ミートファブズ 4041」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-199371b0-20180827"
 name: "ミートファブズ 4041"
 genre: "washoku"

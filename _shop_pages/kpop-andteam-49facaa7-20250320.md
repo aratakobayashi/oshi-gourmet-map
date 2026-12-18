@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "BeBu"
+title: "&TEAMが行った「BeBu」"
 description: "NICHOLAS・JO・MAKIがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-49facaa7-20250320"
 name: "BeBu"

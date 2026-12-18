@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "おだしとお米 別邸KOKORI"
+title: "『ぶらり途中下車の旅』に出てきた「おだしとお米 別邸KOKORI」（千代田区）"
 description: "ぶらり途中下車の旅 丸ノ内線の旅 旅人：なぎら健壱（2021-07-03 日本テレビ）で紹介された和食「おだしとお米 別邸KOKORI」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "burari-bea5ebb6-20210703"
 name: "おだしとお米 別邸KOKORI"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "きっさ 茶異夢"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「きっさ 茶異夢」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「きっさ 茶異夢」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「きっさ 茶異夢」（大阪府大阪市生野区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-e726ef11-20241018"
 name: "きっさ 茶異夢"
 genre: "cafe"

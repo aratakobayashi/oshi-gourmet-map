@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ミネミネ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ミネミネ」（大阪府富田林市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ミネミネ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ミネミネ」（大阪府富田林市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-47da9bf0-20260412"
 name: "ミネミネ"
 genre: "cafe"

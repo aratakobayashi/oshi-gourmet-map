@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "居酒屋 雅"
+title: "『夕焼け酒場』に出てきた「居酒屋 雅」（国分寺市）"
 description: "夕焼け酒場 #125 東京・国分寺市「居酒屋 雅」（2016年 BS-TBS）で紹介された居酒屋「居酒屋 雅」（東京都国分寺市）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-757feefb-"
 name: "居酒屋 雅"

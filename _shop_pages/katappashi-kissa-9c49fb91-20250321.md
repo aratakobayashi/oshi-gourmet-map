@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Pit.in"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Pit.in」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Pit.in」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Pit.in」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9c49fb91-20250321"
 name: "Pit.in"
 genre: "cafe"

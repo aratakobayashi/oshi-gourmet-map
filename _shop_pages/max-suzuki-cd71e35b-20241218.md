@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "大黒屋"
-description: "max_suzukiのYouTubeで紹介された食事「大黒屋」（埼玉県川越市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「大黒屋」"
+description: "MAX鈴木のYouTubeで紹介された食事「大黒屋」（埼玉県川越市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-cd71e35b-20241218"
 name: "大黒屋"
 genre: "shokuji"

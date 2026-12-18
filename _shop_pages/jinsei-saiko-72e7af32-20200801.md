@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "MERCER CAFE"
+title: "『人生最高レストラン』に出てきた「MERCER CAFE」（渋谷区）"
 description: "人生最高レストラン #170 ごちそう様 田原俊彦さん（2020-08-01 TBS）で紹介されたカフェ「MERCER CAFE」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-72e7af32-20200801"
 name: "MERCER CAFE"

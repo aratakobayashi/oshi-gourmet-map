@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "LAGO 大津"
+title: "『おとな旅あるき旅』に出てきた「LAGO 大津」（大津市）"
 description: "おとな旅あるき旅 第803回 滋賀・大津（2025-10-11 テレビ大阪）で紹介されたカフェ「LAGO 大津」（滋賀県大津市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-4d775fba-20251011"
 name: "LAGO 大津"

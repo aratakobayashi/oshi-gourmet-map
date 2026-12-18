@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "bloomの休日"
-description: "katappashi_kissaのYouTubeで紹介された食事「bloomの休日」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「bloomの休日」"
+description: "片っ端から喫茶店のYouTubeで紹介された食事「bloomの休日」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-58eaa638-20250407"
 name: "bloomの休日"
 genre: "shokuji"

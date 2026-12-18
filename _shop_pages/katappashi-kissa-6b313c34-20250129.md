@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ローステリア"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ローステリア」（大阪府城東区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ローステリア」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ローステリア」（大阪府城東区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-6b313c34-20250129"
 name: "ローステリア"
 genre: "cafe"

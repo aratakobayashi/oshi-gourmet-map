@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "宝塔"
+title: "『町中華で飲ろうぜ』に出てきた「宝塔」（葛飾区）"
 description: "町中華で飲ろうぜ #55 立石編（2020-01-27 BS-TBS）で紹介された中華「宝塔」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-2fd11ded-20200127"
 name: "宝塔"

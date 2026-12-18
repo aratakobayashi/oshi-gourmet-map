@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "GGC 高崎本店"
+title: "『メシドラ』に出てきた「GGC 高崎本店」（高崎市）"
 description: "『メシドラ』の高崎市の回（2023年10月7日放送）で、兼近大樹・満島真之介・池松壮亮・勝地涼が訪れた店。"
 shop_id: "meshidora-0cc4a1c2-20231007"
 name: "GGC 高崎本店"

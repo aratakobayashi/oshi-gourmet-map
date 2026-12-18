@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Little Yummy"
-description: "harapeko_twinsのYouTubeで紹介された食事「Little Yummy」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「Little Yummy」"
+description: "はらぺこツインズのYouTubeで紹介された食事「Little Yummy」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-01dec94d-20221207"
 name: "Little Yummy"
 genre: "shokuji"

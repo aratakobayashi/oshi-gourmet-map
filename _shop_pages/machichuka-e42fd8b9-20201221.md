@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "菊屋"
+title: "『町中華で飲ろうぜ』に出てきた「菊屋」（江東区）"
 description: "町中華で飲ろうぜ #112 豊洲編（2020-12-21 BS-TBS）で紹介された中華「菊屋」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e42fd8b9-20201221"
 name: "菊屋"

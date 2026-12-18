@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "お台所 roji"
+title: "『おとな旅あるき旅』に出てきた「お台所 roji」（宇治市）"
 description: "おとな旅あるき旅 第832回 京都・宇治（2026-05-16 テレビ大阪）で紹介された居酒屋「お台所 roji」（京都府宇治市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-fbf4838a-20260516"
 name: "お台所 roji"

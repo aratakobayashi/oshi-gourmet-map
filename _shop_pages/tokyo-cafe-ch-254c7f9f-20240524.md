@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ブンブン紅茶店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「ブンブン紅茶店」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「ブンブン紅茶店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「ブンブン紅茶店」（神奈川県鎌倉市）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-254c7f9f-20240524"
 name: "ブンブン紅茶店"
 genre: "cafe"

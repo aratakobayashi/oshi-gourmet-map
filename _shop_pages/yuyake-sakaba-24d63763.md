@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酒処 蔵八"
+title: "『夕焼け酒場』に出てきた「酒処 蔵八」（北区）"
 description: "夕焼け酒場 #556 北区北赤羽「蔵八」（2026年 BS-TBS）で紹介された居酒屋「酒処 蔵八」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-24d63763-"
 name: "酒処 蔵八"

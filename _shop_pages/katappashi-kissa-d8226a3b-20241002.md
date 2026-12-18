@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "てづくりキッシュのみせ gokan"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「てづくりキッシュのみせ gokan」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「てづくりキッシュのみせ gokan」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「てづくりキッシュのみせ gokan」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-d8226a3b-20241002"
 name: "てづくりキッシュのみせ gokan"
 genre: "cafe"

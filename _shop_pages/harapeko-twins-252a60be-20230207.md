@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "PREMIUM海王"
-description: "harapeko_twinsのYouTubeで紹介された和食「PREMIUM海王」（東京都江東区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「PREMIUM海王」"
+description: "はらぺこツインズのYouTubeで紹介された和食「PREMIUM海王」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-252a60be-20230207"
 name: "PREMIUM海王"
 genre: "washoku"

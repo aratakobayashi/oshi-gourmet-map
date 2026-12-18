@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "大衆酒場 ちばチャン 池袋本店"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「大衆酒場 ちばチャン 池袋本店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「大衆酒場 ちばチャン 池袋本店」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「大衆酒場 ちばチャン 池袋本店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-4fa404f0-20181119"
 name: "大衆酒場 ちばチャン 池袋本店"
 genre: "izakaya"

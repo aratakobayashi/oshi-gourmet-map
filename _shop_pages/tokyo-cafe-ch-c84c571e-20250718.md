@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "PANNARA"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「PANNARA」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「PANNARA」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「PANNARA」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-c84c571e-20250718"
 name: "PANNARA"
 genre: "cafe"

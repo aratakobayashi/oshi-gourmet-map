@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "うさぎやCAFE"
+title: "『吉田類の酒場放浪記』に出てきた「うさぎやCAFE」（台東区）"
 description: "吉田類の酒場放浪記 #767 上野「たる松 上野店」（2017-02-20 BS-TBS）で紹介されたスイーツ「うさぎやCAFE」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-fb39897c-20170220"
 name: "うさぎやCAFE"

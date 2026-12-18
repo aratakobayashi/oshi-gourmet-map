@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "二代目蝦夷"
+title: "Kis-My-Ft2が行った「二代目蝦夷」"
 description: "冠番組『サンド&キスマイの気になるマン』（2026年4月6日放送の初回）で、Kis-My-Ft2の藤ヶ谷太輔が人生初のアルバイトに挑戦した川越の町中華。"
 shop_id: "kismai-bf42a39b-"
 name: "二代目蝦夷"

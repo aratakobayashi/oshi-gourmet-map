@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "すし之助"
-description: "harapeko_twinsのYouTubeで紹介された和食「すし之助」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「すし之助」"
+description: "はらぺこツインズのYouTubeで紹介された和食「すし之助」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-8255aff0-20200311"
 name: "すし之助"
 genre: "washoku"

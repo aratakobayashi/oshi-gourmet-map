@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶ロンタン"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶ロンタン」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶ロンタン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶ロンタン」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7758c0f1-20260531"
 name: "喫茶ロンタン"
 genre: "cafe"

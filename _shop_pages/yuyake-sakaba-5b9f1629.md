@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "三平"
+title: "『夕焼け酒場』に出てきた「三平」（葛飾区）"
 description: "夕焼け酒場 #513 葛飾区立石「三平」（2025年 BS-TBS）で紹介された居酒屋「三平」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-5b9f1629-"
 name: "三平"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "山清"
+title: "『吉田類の酒場放浪記』に出てきた「山清」（港区）"
 description: "吉田類の酒場放浪記 #1102 田町「山清」（2022-12-26 BS-TBS）で紹介された居酒屋「山清」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-b9dfe83a-20221226"
 name: "山清"

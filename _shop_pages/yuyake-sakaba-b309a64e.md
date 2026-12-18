@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "魚貞"
+title: "『夕焼け酒場』に出てきた「魚貞」（渋谷区）"
 description: "夕焼け酒場 #382 渋谷区幡ヶ谷「魚貞」（2022年 BS-TBS）で紹介された和食「魚貞」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-b309a64e-"
 name: "魚貞"

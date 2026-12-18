@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「川栄」"
+title: "『孤独のグルメ』に出てきた「川栄」（北区）"
 description: "孤独のグルメ Season3 第1話で紹介された食事「川栄」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-736a5d18-"
 name: "川栄"

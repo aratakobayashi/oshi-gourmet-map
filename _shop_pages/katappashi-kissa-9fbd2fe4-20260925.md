@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "珈琲館ロックヴィラ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「珈琲館ロックヴィラ」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「珈琲館ロックヴィラ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「珈琲館ロックヴィラ」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-9fbd2fe4-20260925"
 name: "珈琲館ロックヴィラ"
 genre: "cafe"

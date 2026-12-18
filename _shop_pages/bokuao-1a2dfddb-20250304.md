@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "伊東食堂"
-description: "bokuaoのYouTubeで紹介された食事「伊東食堂」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "僕が見たかった青空が行った「伊東食堂」"
+description: "僕が見たかった青空のYouTubeで紹介された食事「伊東食堂」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "bokuao-1a2dfddb-20250304"
 name: "伊東食堂"
 genre: "shokuji"

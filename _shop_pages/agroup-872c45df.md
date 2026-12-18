@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "サンライズ食堂"
+title: "Aぇ!groupが行った「サンライズ食堂」"
 description: "Aぇ! groupの冠番組『あっちこっちAぇ!』（2025年10月18日放送）の青森県の旅で訪れた、浪岡の津軽ラーメンの食堂。"
 shop_id: "agroup-872c45df-"
 name: "サンライズ食堂"

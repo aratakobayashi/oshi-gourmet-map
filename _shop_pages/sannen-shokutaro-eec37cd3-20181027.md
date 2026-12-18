@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "イタリアン ピザ レストラン トスカーナ"
-description: "sannen_shokutaroのYouTubeで紹介された食事「イタリアン ピザ レストラン トスカーナ」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「イタリアン ピザ レストラン トスカーナ」"
+description: "三年食太郎のYouTubeで紹介された食事「イタリアン ピザ レストラン トスカーナ」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-eec37cd3-20181027"
 name: "イタリアン ピザ レストラン トスカーナ"
 genre: "shokuji"

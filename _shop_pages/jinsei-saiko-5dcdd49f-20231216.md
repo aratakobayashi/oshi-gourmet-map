@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "M-2"
+title: "『人生最高レストラン』に出てきた「M-2」（富士吉田市）"
 description: "人生最高レストラン ごちそう様 ニューヨーク（2023-12-16 TBS）で紹介された食事「M-2」（山梨県富士吉田市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-5dcdd49f-20231216"
 name: "M-2"

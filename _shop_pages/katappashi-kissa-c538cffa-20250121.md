@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "KAORU COFFEE ROASTERY"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「KAORU COFFEE ROASTERY」（大阪府枚方市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「KAORU COFFEE ROASTERY」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「KAORU COFFEE ROASTERY」（大阪府枚方市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-c538cffa-20250121"
 name: "KAORU COFFEE ROASTERY"
 genre: "cafe"

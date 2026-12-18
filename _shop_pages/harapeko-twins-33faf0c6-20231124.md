@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "背脂チャチャチャ"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「背脂チャチャチャ」（埼玉県三郷市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「背脂チャチャチャ」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「背脂チャチャチャ」（埼玉県三郷市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-33faf0c6-20231124"
 name: "背脂チャチャチャ"
 genre: "ramen"

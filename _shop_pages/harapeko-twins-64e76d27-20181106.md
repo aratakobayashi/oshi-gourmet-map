@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ガッツグリル 中野"
-description: "harapeko_twinsのYouTubeで紹介された食事「ガッツグリル 中野」（東京都中野区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ガッツグリル 中野」"
+description: "はらぺこツインズのYouTubeで紹介された食事「ガッツグリル 中野」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-64e76d27-20181106"
 name: "ガッツグリル 中野"
 genre: "shokuji"

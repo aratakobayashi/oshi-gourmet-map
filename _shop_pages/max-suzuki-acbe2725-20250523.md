@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "らー麺土俵 鶴嶺峰"
-description: "max_suzukiのYouTubeで紹介されたラーメン「らー麺土俵 鶴嶺峰」（神奈川県横浜市鶴見区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「らー麺土俵 鶴嶺峰」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「らー麺土俵 鶴嶺峰」（神奈川県横浜市鶴見区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-acbe2725-20250523"
 name: "らー麺土俵 鶴嶺峰"
 genre: "ramen"

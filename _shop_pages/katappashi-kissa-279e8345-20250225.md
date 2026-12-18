@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶シラン"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶シラン」（大阪府泉南市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶シラン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶シラン」（大阪府泉南市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-279e8345-20250225"
 name: "喫茶シラン"
 genre: "cafe"

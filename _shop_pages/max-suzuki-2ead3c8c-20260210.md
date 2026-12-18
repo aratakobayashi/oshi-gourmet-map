@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "自家製麺 うどんの月見"
-description: "max_suzukiのYouTubeで紹介されたラーメン「自家製麺 うどんの月見」（山梨県南アルプス市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「自家製麺 うどんの月見」"
+description: "MAX鈴木のYouTubeで紹介されたラーメン「自家製麺 うどんの月見」（山梨県南アルプス市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-2ead3c8c-20260210"
 name: "自家製麺 うどんの月見"
 genre: "ramen"

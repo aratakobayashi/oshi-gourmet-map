@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Antichi Sapori（アンティキ・サポーリ）"
+title: "SMAPが行った「Antichi Sapori（アンティキ・サポーリ）」"
 description: "『トークィーンズ』（2023年6月15日・22日放送）の事前取材で、木村拓哉がファーストサマーウイカのインタビューを受けた紀尾井町のイタリア料理店。"
 shop_id: "smap-antichi_sapori-20230302"
 name: "Antichi Sapori（アンティキ・サポーリ）"

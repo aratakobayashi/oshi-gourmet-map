@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafe プラヌラ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafe プラヌラ」（沖縄県那覇市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafe プラヌラ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafe プラヌラ」（沖縄県那覇市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b4e0a0d3-20250201"
 name: "Cafe プラヌラ"
 genre: "cafe"

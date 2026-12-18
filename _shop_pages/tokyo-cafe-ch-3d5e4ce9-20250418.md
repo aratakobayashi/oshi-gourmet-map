@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Café1894"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Café1894」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Café1894」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Café1894」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-3d5e4ce9-20250418"
 name: "Café1894"
 genre: "cafe"

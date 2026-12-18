@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "波風タテヲ"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「波風タテヲ」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「波風タテヲ」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「波風タテヲ」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-7fa96ccf-20190703"
 name: "波風タテヲ"
 genre: "ramen"

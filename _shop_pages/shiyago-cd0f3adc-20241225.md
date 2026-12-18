@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "極濃湯麺 フタツメ 八千代店"
-description: "shiyagoのYouTubeで紹介された居酒屋「極濃湯麺 フタツメ 八千代店」（群馬県高崎市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「極濃湯麺 フタツメ 八千代店」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「極濃湯麺 フタツメ 八千代店」（群馬県高崎市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-cd0f3adc-20241225"
 name: "極濃湯麺 フタツメ 八千代店"
 genre: "izakaya"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Cafe 太陽ノ塔 別館"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Cafe 太陽ノ塔 別館」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Cafe 太陽ノ塔 別館」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Cafe 太陽ノ塔 別館」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-29973f0f-20250320"
 name: "Cafe 太陽ノ塔 別館"
 genre: "cafe"

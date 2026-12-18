@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ISHIDA-YA"
-description: "max_suzukiのYouTubeで紹介された和食「ISHIDA-YA」（東京都江東区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「ISHIDA-YA」"
+description: "MAX鈴木のYouTubeで紹介された和食「ISHIDA-YA」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-4d671cfb-20241205"
 name: "ISHIDA-YA"
 genre: "washoku"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "燻"
+title: "『人生最高レストラン』に出てきた「燻」（港区）"
 description: "人生最高レストラン #172 ごちそう様 中丸雄一さん（KAT-TUN）（2020-08-15 TBS）で紹介されたスイーツ「燻」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-4c9bafd9-20200815"
 name: "燻"

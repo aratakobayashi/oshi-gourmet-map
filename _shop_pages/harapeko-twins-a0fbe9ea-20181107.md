@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "油そば専門店春日亭 名古屋駅西店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「油そば専門店春日亭 名古屋駅西店」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「油そば専門店春日亭 名古屋駅西店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「油そば専門店春日亭 名古屋駅西店」（愛知県名古屋市中村区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-a0fbe9ea-20181107"
 name: "油そば専門店春日亭 名古屋駅西店"
 genre: "ramen"

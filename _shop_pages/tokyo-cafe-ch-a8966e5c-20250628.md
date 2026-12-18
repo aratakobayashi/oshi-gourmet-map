@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Brasserie la Maison"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Brasserie la Maison」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Brasserie la Maison」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Brasserie la Maison」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a8966e5c-20250628"
 name: "Brasserie la Maison"
 genre: "cafe"

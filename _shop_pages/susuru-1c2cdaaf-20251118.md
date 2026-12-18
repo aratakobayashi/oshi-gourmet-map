@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "あさ利"
-description: "susuruのYouTubeで紹介されたラーメン「あさ利」（青森県青森市）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「あさ利」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「あさ利」（青森県青森市）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-1c2cdaaf-20251118"
 name: "あさ利"
 genre: "ramen"

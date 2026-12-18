@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "NISHITOMIYA"
+title: "『人生最高レストラン』に出てきた「NISHITOMIYA」（京都市東山区）"
 description: "人生最高レストラン ごちそう様 内藤剛志さん（2026-04-18 TBS）で紹介された食事「NISHITOMIYA」（京都府京都市東山区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-7459db9f-20260418"
 name: "NISHITOMIYA"

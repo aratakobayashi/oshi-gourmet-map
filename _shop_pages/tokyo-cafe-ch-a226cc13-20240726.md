@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "INITIAL 表参道"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「INITIAL 表参道」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「INITIAL 表参道」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「INITIAL 表参道」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a226cc13-20240726"
 name: "INITIAL 表参道"
 genre: "cafe"

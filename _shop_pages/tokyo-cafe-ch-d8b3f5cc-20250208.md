@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Re : Wharf"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Re : Wharf」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Re : Wharf」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Re : Wharf」（神奈川県横浜市中区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-d8b3f5cc-20250208"
 name: "Re : Wharf"
 genre: "cafe"

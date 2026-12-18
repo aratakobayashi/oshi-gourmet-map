@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カメダセイカ"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「カメダセイカ」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「カメダセイカ」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「カメダセイカ」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-d9bfb02c-20240329"
 name: "カメダセイカ"
 genre: "cafe"

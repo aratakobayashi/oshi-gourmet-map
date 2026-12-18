@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "スパイシースパイシー センター街店"
-description: "harapeko_twinsのYouTubeで紹介された食事「スパイシースパイシー センター街店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「スパイシースパイシー センター街店」"
+description: "はらぺこツインズのYouTubeで紹介された食事「スパイシースパイシー センター街店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-ace4c0f4-20191218"
 name: "スパイシースパイシー センター街店"
 genre: "shokuji"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "馬料理 天國本店"
+title: "Kis-My-Ft2が行った「馬料理 天國本店」"
 description: "JR九州のキャンペーン「GO!GO!!キスマイクマモトオオイタ」（2017年）の「熊本 ソウルフードめぐり」で、当時Kis-My-Ft2の北山宏光らが訪れた馬料理の店（本店）。"
 shop_id: "kismai-390d86fc-"
 name: "馬料理 天國本店"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "café & books bibliothèque 東京・有楽町"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「café & books bibliothèque 東京・有楽町」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「café & books bibliothèque 東京・有楽町」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「café & books bibliothèque 東京・有楽町」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f6824ce9-20260731"
 name: "café & books bibliothèque 東京・有楽町"
 genre: "cafe"

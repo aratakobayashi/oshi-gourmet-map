@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "炭火やきとり萩"
-description: "shinokenのYouTubeで紹介された居酒屋「炭火やきとり萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「炭火やきとり萩」"
+description: "しのけん大食いのYouTubeで紹介された居酒屋「炭火やきとり萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-fbea4a32-20201227"
 name: "炭火やきとり萩"
 genre: "izakaya"

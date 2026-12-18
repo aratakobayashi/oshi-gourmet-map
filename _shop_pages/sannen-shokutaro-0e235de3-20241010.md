@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "そば処 栄久庵"
-description: "sannen_shokutaroのYouTubeで紹介された和食「そば処 栄久庵」（群馬県前橋市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「そば処 栄久庵」"
+description: "三年食太郎のYouTubeで紹介された和食「そば処 栄久庵」（群馬県前橋市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-0e235de3-20241010"
 name: "そば処 栄久庵"
 genre: "washoku"

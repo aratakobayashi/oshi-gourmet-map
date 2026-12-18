@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ブルドック"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ブルドック」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ブルドック」"
+description: "三年食太郎のYouTubeで紹介された食事「ブルドック」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-c4cb3816-20200610"
 name: "ブルドック"
 genre: "shokuji"

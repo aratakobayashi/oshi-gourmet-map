@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "plant-based cafe Alle"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「plant-based cafe Alle」（大阪府吹田市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「plant-based cafe Alle」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「plant-based cafe Alle」（大阪府吹田市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-3630b903-20260608"
 name: "plant-based cafe Alle"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Tiffany Blue Box Café"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Tiffany Blue Box Café」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Tiffany Blue Box Café」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Tiffany Blue Box Café」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-73cdcbed-20251231"
 name: "Tiffany Blue Box Café"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "SAND"
+title: "WEST.が行った「SAND」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2022年11月22日放送）で、中間淳太が焼きそば好きの常連さんに密着し、チョウメン・サンドイッチを食べた店。"
 shop_id: "west-dd8b86e7"
 name: "SAND"

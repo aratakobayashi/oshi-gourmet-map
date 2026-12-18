@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "シカゴピザ&ボルケーノパスタ Meat&Cheese Forne"
-description: "sannen_shokutaroのYouTubeで紹介された食事「シカゴピザ&ボルケーノパスタ Meat&Cheese Forne」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「シカゴピザ&ボルケーノパスタ Meat&Cheese Forne」"
+description: "三年食太郎のYouTubeで紹介された食事「シカゴピザ&ボルケーノパスタ Meat&Cheese Forne」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-7e45a788-20250630"
 name: "シカゴピザ&ボルケーノパスタ Meat&Cheese Forne"
 genre: "shokuji"

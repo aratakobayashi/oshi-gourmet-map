@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "根津の甚八"
+title: "『夕焼け酒場』に出てきた「根津の甚八」（文京区）"
 description: "夕焼け酒場 #167 根津「根津の甚八」（2017年 BS-TBS）で紹介された居酒屋「根津の甚八」（東京都文京区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ae792a76-"
 name: "根津の甚八"

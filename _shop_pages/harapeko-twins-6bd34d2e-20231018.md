@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ピコピコポン"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「ピコピコポン」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「ピコピコポン」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「ピコピコポン」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-6bd34d2e-20231018"
 name: "ピコピコポン"
 genre: "ramen"

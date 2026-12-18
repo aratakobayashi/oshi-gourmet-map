@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SUKEMASA COFFEE"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「SUKEMASA COFFEE」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「SUKEMASA COFFEE」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「SUKEMASA COFFEE」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f1e52f0e-20250208"
 name: "SUKEMASA COFFEE"
 genre: "cafe"

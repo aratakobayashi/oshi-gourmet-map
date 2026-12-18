@@ -16,20 +16,11 @@ os.makedirs(OUT_DIR, exist_ok=True)
 with open(SHOPS_JSON, encoding="utf-8") as f:
     shops = json.load(f)
 
-GROUP_LABELS_MAP = {
-    'yonino':'よにのちゃんねる','snowman':'Snow Man','sixtones':'SixTONES',
-    'naniwa':'なにわ男子','kamenashi':'亀梨和也','kamaitachi':'かまいたち',
-    'equal_love':'=LOVE','notme':'≠ME','neajoy':'≒JOY','nogizaka46':'乃木坂46',
-    'sakurazaka46':'櫻坂46','hinatazaka46':'日向坂46','ginga':'中丸雄一 銀河チャンネル',
-    'kodoku_no_gurume':'孤独のグルメ','timelesz':'timelesz',
-    'heysayjump':'Hey! Say! JUMP','kingprince':'King & Prince','shiori':'しおり',
-    'arashi':'嵐','kimura':'木村拓哉',
-    'kpop_enhypen':'ENHYPEN','kpop_seventeen':'SEVENTEEN',
-    'kpop_riize':'RIIZE','kpop_nct':'NCT','kpop_bts':'BTS','kpop_twice':'TWICE',
-    'kpop_straykids':'Stray Kids','kpop_lesserafim':'LE SSERAFIM','kpop_blackpink':'BLACKPINK',
-    'kpop_aespa':'aespa','kpop_ive':'IVE','kpop_newjeans':'NewJeans',
-    'kanjani':'関ジャニ∞',
-}
+# 表示名の正: _data/groups.json。種類（tv＝テレビ番組）: _data/group_class.json
+with open(os.path.join(ROOT, "_data", "groups.json"), encoding="utf-8") as _f:
+    GROUP_LABELS_MAP = json.load(_f)
+with open(os.path.join(ROOT, "_data", "group_class.json"), encoding="utf-8") as _f:
+    GROUP_TYPE = {k: v.get('t') for k, v in json.load(_f)['groups'].items()}
 
 def build_seo_description(shop):
     name       = shop.get('name', '')
@@ -52,7 +43,7 @@ def build_seo_description(shop):
     if source_vid and (source_type in ('tv', 'drama') or not youtube_id):
         opener = f'{source_vid}で紹介された'
     elif youtube_id and group_label:
-        opener = f'{group_label}のYouTubeで紹介された'
+        opener = f'{group_label}のYouTubeで紹介された' if GROUP_TYPE.get(group) != 'tv' else f'『{group_label}』で紹介された'
     elif group_label:
         opener = f'{group_label}が訪れた'
     else:
@@ -119,6 +110,10 @@ for shop in shops:
         page_title = f'{mem1}出演『{prog}』のロケ地「{name}」'
     elif group_label and shop.get('studio_only') and prog:
         page_title = f'{group_label}『{prog}』に登場した「{name}」'
+    elif group_label and GROUP_TYPE.get(shop.get('group', '')) == 'tv':
+        # テレビ番組＝に出てきた。同じ名前の店が多い（町中華の「喜楽」など）ので場所も
+        place = shop.get('city') or shop.get('prefecture') or ''
+        page_title = f'『{group_label}』に出てきた「{name}」' + (f'（{place}）' if place else '')
     elif group_label:
         page_title = f'{group_label}が行った「{name}」'
     else:

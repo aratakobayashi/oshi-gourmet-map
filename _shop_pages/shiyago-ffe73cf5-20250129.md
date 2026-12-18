@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "台湾ラーメン 江楽 名駅店"
-description: "shiyagoのYouTubeで紹介されたラーメン「台湾ラーメン 江楽 名駅店」（愛知県名古屋市西区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「台湾ラーメン 江楽 名駅店」"
+description: "しやごちゃんねるのYouTubeで紹介されたラーメン「台湾ラーメン 江楽 名駅店」（愛知県名古屋市西区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-ffe73cf5-20250129"
 name: "台湾ラーメン 江楽 名駅店"
 genre: "ramen"

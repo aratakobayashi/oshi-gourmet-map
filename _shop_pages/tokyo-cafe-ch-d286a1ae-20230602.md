@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "キッチンABC池袋東口店"
-description: "tokyo_cafe_chのYouTubeで紹介された食事「キッチンABC池袋東口店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「キッチンABC池袋東口店」"
+description: "東京カフェちゃんねるのYouTubeで紹介された食事「キッチンABC池袋東口店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-d286a1ae-20230602"
 name: "キッチンABC池袋東口店"
 genre: "shokuji"

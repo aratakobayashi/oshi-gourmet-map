@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "居酒屋凛"
-description: "max_suzukiのYouTubeで紹介された居酒屋「居酒屋凛」（埼玉県越谷市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「居酒屋凛」"
+description: "MAX鈴木のYouTubeで紹介された居酒屋「居酒屋凛」（埼玉県越谷市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-5d86aed8-20181106"
 name: "居酒屋凛"
 genre: "izakaya"

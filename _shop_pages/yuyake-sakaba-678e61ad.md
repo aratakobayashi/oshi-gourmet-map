@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ゑびす"
+title: "『夕焼け酒場』に出てきた「ゑびす」（葛飾区）"
 description: "夕焼け酒場 #12 葛飾区四つ木「ゑびす」（2014年 BS-TBS）で紹介された居酒屋「ゑびす」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-678e61ad-"
 name: "ゑびす"

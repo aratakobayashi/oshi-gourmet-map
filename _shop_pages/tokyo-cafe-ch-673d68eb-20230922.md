@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "オニバスコーヒー 自由が丘店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「オニバスコーヒー 自由が丘店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「オニバスコーヒー 自由が丘店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「オニバスコーヒー 自由が丘店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-673d68eb-20230922"
 name: "オニバスコーヒー 自由が丘店"
 genre: "cafe"

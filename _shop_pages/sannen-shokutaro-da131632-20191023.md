@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "大衆海鮮居酒屋 おっ魚"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「大衆海鮮居酒屋 おっ魚」（東京都立川市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「大衆海鮮居酒屋 おっ魚」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「大衆海鮮居酒屋 おっ魚」（東京都立川市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-da131632-20191023"
 name: "大衆海鮮居酒屋 おっ魚"
 genre: "izakaya"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Twinkle"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「Twinkle」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「Twinkle」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「Twinkle」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b2510989-20251124"
 name: "Twinkle"
 genre: "cafe"

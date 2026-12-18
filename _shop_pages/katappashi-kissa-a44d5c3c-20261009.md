@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ONDO obanzai&cafe"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ONDO obanzai&cafe」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ONDO obanzai&cafe」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ONDO obanzai&cafe」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a44d5c3c-20261009"
 name: "ONDO obanzai&cafe"
 genre: "cafe"

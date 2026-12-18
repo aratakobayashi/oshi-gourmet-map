@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Sophie at EDITION"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Sophie at EDITION」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Sophie at EDITION」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Sophie at EDITION」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-a1cf44c0-20250208"
 name: "Sophie at EDITION"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "志奈そば田なか"
-description: "harapeko_twinsのYouTubeで紹介された和食「志奈そば田なか」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「志奈そば田なか」"
+description: "はらぺこツインズのYouTubeで紹介された和食「志奈そば田なか」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-62a7e0a6-20230505"
 name: "志奈そば田なか"
 genre: "washoku"

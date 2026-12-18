@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "フジヤマドラゴンカレー"
-description: "harapeko_twinsのYouTubeで紹介された食事「フジヤマドラゴンカレー」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「フジヤマドラゴンカレー」"
+description: "はらぺこツインズのYouTubeで紹介された食事「フジヤマドラゴンカレー」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-79ca3ede-20191009"
 name: "フジヤマドラゴンカレー"
 genre: "shokuji"

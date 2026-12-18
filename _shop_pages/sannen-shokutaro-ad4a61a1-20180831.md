@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ラーメンショップ 堀切店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「ラーメンショップ 堀切店」（東京都葛飾区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ラーメンショップ 堀切店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「ラーメンショップ 堀切店」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-ad4a61a1-20180831"
 name: "ラーメンショップ 堀切店"
 genre: "ramen"

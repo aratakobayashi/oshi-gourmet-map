@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "PAUSE(ポーズ)"
+title: "『人生最高レストラン』に出てきた「PAUSE(ポーズ)」（北杜市）"
 description: "人生最高レストラン ごちそう様 藤あや子さん（2025-10-18 TBS）で紹介された食事「PAUSE(ポーズ)」（山梨県北杜市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-43ac8c8a-20251018"
 name: "PAUSE(ポーズ)"

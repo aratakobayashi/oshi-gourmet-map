@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カレー喫茶 エルディオス"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カレー喫茶 エルディオス」（大阪府枚方市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カレー喫茶 エルディオス」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カレー喫茶 エルディオス」（大阪府枚方市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-548a287d-20250203"
 name: "カレー喫茶 エルディオス"
 genre: "cafe"

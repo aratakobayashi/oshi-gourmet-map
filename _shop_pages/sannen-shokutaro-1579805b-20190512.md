@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "召しませ!闇市酒場"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「召しませ!闇市酒場」（千葉県千葉市稲毛区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「召しませ!闇市酒場」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「召しませ!闇市酒場」（千葉県千葉市稲毛区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-1579805b-20190512"
 name: "召しませ!闇市酒場"
 genre: "izakaya"

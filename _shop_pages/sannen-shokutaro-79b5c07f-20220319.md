@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "土龍"
-description: "sannen_shokutaroのYouTubeで紹介された食事「土龍」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「土龍」"
+description: "三年食太郎のYouTubeで紹介された食事「土龍」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-79b5c07f-20220319"
 name: "土龍"
 genre: "shokuji"

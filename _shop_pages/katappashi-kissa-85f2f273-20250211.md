@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "cafe&bar BOND"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「cafe&bar BOND」（大阪府豊中市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「cafe&bar BOND」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「cafe&bar BOND」（大阪府豊中市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-85f2f273-20250211"
 name: "cafe&bar BOND"
 genre: "cafe"

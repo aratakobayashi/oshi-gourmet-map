@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "高の"
+title: "『夕焼け酒場』に出てきた「高の」（江東区）"
 description: "夕焼け酒場 #292 江東区「亀戸養生料理 高の」（2020年 BS-TBS）で紹介された居酒屋「高の」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-9555150e-"
 name: "高の"

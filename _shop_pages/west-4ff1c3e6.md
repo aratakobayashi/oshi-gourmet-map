@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ニイガタスタイル マサト"
+title: "WEST.が行った「ニイガタスタイル マサト」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年3月7日放送）で、「“お客さん愛”がすぎる店SP」で濵田崇裕が密着した居酒屋。"
 shop_id: "west-4ff1c3e6"
 name: "ニイガタスタイル マサト"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "博多屋台LEF-yatai-"
+title: "『おとな旅あるき旅』に出てきた「博多屋台LEF-yatai-」（福岡市中央区）"
 description: "おとな旅あるき旅 第852回 グランドフィナーレ 2.5hSP（2026-10-03 テレビ大阪）で紹介された和食「博多屋台LEF-yatai-」（福岡県福岡市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-8d59dd3a-20261003"
 name: "博多屋台LEF-yatai-"

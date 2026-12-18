@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "活龍 境店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「活龍 境店」（茨城県猿島郡境町）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「活龍 境店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「活龍 境店」（茨城県猿島郡境町）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-5c5a6438-20230828"
 name: "活龍 境店"
 genre: "ramen"

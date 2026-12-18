@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "甘太郎 池袋60階通り店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「甘太郎 池袋60階通り店」（東京都豊島区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「甘太郎 池袋60階通り店」"
+description: "三年食太郎のYouTubeで紹介された食事「甘太郎 池袋60階通り店」（東京都豊島区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-f12fc6fc-20190203"
 name: "甘太郎 池袋60階通り店"
 genre: "shokuji"

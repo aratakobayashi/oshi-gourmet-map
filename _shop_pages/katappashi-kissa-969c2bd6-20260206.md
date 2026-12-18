@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "パインローズ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「パインローズ」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「パインローズ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「パインローズ」（大阪府大阪市住吉区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-969c2bd6-20260206"
 name: "パインローズ"
 genre: "cafe"

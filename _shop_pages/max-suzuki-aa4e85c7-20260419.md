@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "海鮮居酒屋 はなの舞 飯田店"
-description: "max_suzukiのYouTubeで紹介された居酒屋「海鮮居酒屋 はなの舞 飯田店」（長野県飯田市）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「海鮮居酒屋 はなの舞 飯田店」"
+description: "MAX鈴木のYouTubeで紹介された居酒屋「海鮮居酒屋 はなの舞 飯田店」（長野県飯田市）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-aa4e85c7-20260419"
 name: "海鮮居酒屋 はなの舞 飯田店"
 genre: "izakaya"

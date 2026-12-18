@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "麺屋我ガ 渋谷二丁目中央店"
-description: "susuruのYouTubeで紹介されたラーメン「麺屋我ガ 渋谷二丁目中央店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "SUSURU TV.が行った「麺屋我ガ 渋谷二丁目中央店」"
+description: "SUSURU TV.のYouTubeで紹介されたラーメン「麺屋我ガ 渋谷二丁目中央店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "susuru-7bce0ebb-20260414"
 name: "麺屋我ガ 渋谷二丁目中央店"
 genre: "ramen"

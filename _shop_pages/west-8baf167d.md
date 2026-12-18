@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "めん処 成"
+title: "WEST.が行った「めん処 成」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年5月16日放送）で、小瀧望が「郡山ブラック」好きの常連さんに密着した回で訪れたラーメン店。"
 shop_id: "west-8baf167d-"
 name: "めん処 成"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "博多ラーメン ばりちゃん 高田馬場本店"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「博多ラーメン ばりちゃん 高田馬場本店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「博多ラーメン ばりちゃん 高田馬場本店」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「博多ラーメン ばりちゃん 高田馬場本店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-f82f04ee-20190531"
 name: "博多ラーメン ばりちゃん 高田馬場本店"
 genre: "ramen"

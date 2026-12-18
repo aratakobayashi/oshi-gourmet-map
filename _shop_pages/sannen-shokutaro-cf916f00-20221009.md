@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "居酒屋 花門"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「居酒屋 花門」（東京都板橋区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「居酒屋 花門」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「居酒屋 花門」（東京都板橋区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-cf916f00-20221009"
 name: "居酒屋 花門"
 genre: "izakaya"

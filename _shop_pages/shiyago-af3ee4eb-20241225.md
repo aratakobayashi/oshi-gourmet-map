@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "きみ江さん家"
-description: "shiyagoのYouTubeで紹介された食事「きみ江さん家」（群馬県高崎市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「きみ江さん家」"
+description: "しやごちゃんねるのYouTubeで紹介された食事「きみ江さん家」（群馬県高崎市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-af3ee4eb-20241225"
 name: "きみ江さん家"
 genre: "shokuji"

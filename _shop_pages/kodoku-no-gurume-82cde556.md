@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「カヤシマ」"
+title: "『孤独のグルメ』に出てきた「カヤシマ」（武蔵野市）"
 description: "孤独のグルメ Season1 第7話で紹介されたカフェ「カヤシマ」（東京都武蔵野市）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-82cde556-"
 name: "カヤシマ"

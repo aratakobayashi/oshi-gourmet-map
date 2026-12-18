@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "宗庵 船橋店"
-description: "zousanのYouTubeで紹介されたラーメン「宗庵 船橋店」（千葉県船橋市）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「宗庵 船橋店」"
+description: "ぞうさんパクパクのYouTubeで紹介されたラーメン「宗庵 船橋店」（千葉県船橋市）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-4dccddcf-20250227"
 name: "宗庵 船橋店"
 genre: "ramen"

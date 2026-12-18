@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "モンスターグリル"
-description: "sannen_shokutaroのYouTubeで紹介された食事「モンスターグリル」（東京都品川区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「モンスターグリル」"
+description: "三年食太郎のYouTubeで紹介された食事「モンスターグリル」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e9fbee41-20190825"
 name: "モンスターグリル"
 genre: "shokuji"

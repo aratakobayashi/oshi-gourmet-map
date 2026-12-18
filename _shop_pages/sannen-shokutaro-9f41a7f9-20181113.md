@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "モンブラン 吾妻橋店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「モンブラン 吾妻橋店」（東京都墨田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「モンブラン 吾妻橋店」"
+description: "三年食太郎のYouTubeで紹介された食事「モンブラン 吾妻橋店」（東京都墨田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-9f41a7f9-20181113"
 name: "モンブラン 吾妻橋店"
 genre: "shokuji"

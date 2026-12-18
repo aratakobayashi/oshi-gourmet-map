@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Chợ nổi カントー水上マーケット"
+title: "WEST.が行った「Chợ nổi カントー水上マーケット」"
 description: "WEST.の冠番組『リア突WEST』（2023年5月21日放送）で、神山智洋がベトナム・カントーの水上マーケットを訪れ、パイナップルやドリアンを食べた回。"
 shop_id: "5aefb4c5"
 name: "Chợ nổi カントー水上マーケット"

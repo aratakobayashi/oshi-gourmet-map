@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "自分日和"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「自分日和」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「自分日和」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「自分日和」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b313690b-20250929"
 name: "自分日和"
 genre: "cafe"

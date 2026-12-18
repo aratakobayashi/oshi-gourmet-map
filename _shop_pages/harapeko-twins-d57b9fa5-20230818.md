@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "大勝軒まるいち渋谷店"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「大勝軒まるいち渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「大勝軒まるいち渋谷店」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「大勝軒まるいち渋谷店」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-d57b9fa5-20230818"
 name: "大勝軒まるいち渋谷店"
 genre: "ramen"

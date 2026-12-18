@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "相撲ばる 魁ちゃん"
-description: "harapeko_twinsのYouTubeで紹介された食事「相撲ばる 魁ちゃん」（東京都江東区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「相撲ばる 魁ちゃん」"
+description: "はらぺこツインズのYouTubeで紹介された食事「相撲ばる 魁ちゃん」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-4ebe18d1-20190130"
 name: "相撲ばる 魁ちゃん"
 genre: "shokuji"

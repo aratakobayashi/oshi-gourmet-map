@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "シカゴピザ&スフレオムレツ Meat&Cheese ARK2nd 新宿店"
-description: "sannen_shokutaroのYouTubeで紹介された食事「シカゴピザ&スフレオムレツ Meat&Cheese ARK2nd 新宿店」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「シカゴピザ&スフレオムレツ Meat&Cheese ARK2nd 新宿店」"
+description: "三年食太郎のYouTubeで紹介された食事「シカゴピザ&スフレオムレツ Meat&Cheese ARK2nd 新宿店」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-995d2495-20260913"
 name: "シカゴピザ&スフレオムレツ Meat&Cheese ARK2nd 新宿店"
 genre: "shokuji"

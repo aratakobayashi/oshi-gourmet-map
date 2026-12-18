@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "やきとんBOO"
+title: "『夕焼け酒場』に出てきた「やきとんBOO」（川崎市多摩区）"
 description: "夕焼け酒場 #416 川崎市向ヶ丘遊園「やきとんBOO」（2023年 BS-TBS）で紹介された居酒屋「やきとんBOO」（神奈川県川崎市多摩区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-71ab9cb6-"
 name: "やきとんBOO"

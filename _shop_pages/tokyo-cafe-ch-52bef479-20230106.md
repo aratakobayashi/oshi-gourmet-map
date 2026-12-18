@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "サクラ咲"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「サクラ咲」（東京都台東区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「サクラ咲」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「サクラ咲」（東京都台東区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-52bef479-20230106"
 name: "サクラ咲"
 genre: "cafe"

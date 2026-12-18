@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "メルシー"
+title: "WEST.が行った「メルシー」"
 description: "WEST.の冠番組『DEEPな店の常連さんに密着 イキスギさんについてった』（TBS、2023年2月21日放送）で、「なのにツアー」で桐山照史が訪れ、ラーメン店のオムライスを紹介した店。"
 shop_id: "west-6df0312a"
 name: "メルシー"

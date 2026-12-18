@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "無添くら寿司 京都伏見店"
-description: "shinokenのYouTubeで紹介された和食「無添くら寿司 京都伏見店」（京都府京都市伏見区）。推し活グルメ巡礼スポット。"
+title: "しのけん大食いが行った「無添くら寿司 京都伏見店」"
+description: "しのけん大食いのYouTubeで紹介された和食「無添くら寿司 京都伏見店」（京都府京都市伏見区）。推し活グルメ巡礼スポット。"
 shop_id: "shinoken-0d7efb6f-20211212"
 name: "無添くら寿司 京都伏見店"
 genre: "washoku"

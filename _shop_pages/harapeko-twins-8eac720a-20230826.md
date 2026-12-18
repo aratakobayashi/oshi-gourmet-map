@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "煮込みや 左斜め上24°"
-description: "harapeko_twinsのYouTubeで紹介された中華「煮込みや 左斜め上24°」（神奈川県横浜市青葉区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「煮込みや 左斜め上24°」"
+description: "はらぺこツインズのYouTubeで紹介された中華「煮込みや 左斜め上24°」（神奈川県横浜市青葉区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-8eac720a-20230826"
 name: "煮込みや 左斜め上24°"
 genre: "chuka"

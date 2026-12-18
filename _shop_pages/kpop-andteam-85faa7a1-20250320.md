@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "レストラン ケルン"
+title: "&TEAMが行った「レストラン ケルン」"
 description: "NICHOLAS・JO・MAKIがYouTubeの動画で訪れたお店。"
 shop_id: "kpop_andteam-85faa7a1-20250320"
 name: "レストラン ケルン"

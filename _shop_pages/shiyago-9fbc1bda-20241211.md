@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "船橋 馬喰ろう"
-description: "shiyagoのYouTubeで紹介された居酒屋「船橋 馬喰ろう」（千葉県船橋市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「船橋 馬喰ろう」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「船橋 馬喰ろう」（千葉県船橋市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-9fbc1bda-20241211"
 name: "船橋 馬喰ろう"
 genre: "izakaya"

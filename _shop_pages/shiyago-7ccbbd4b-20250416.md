@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "海ぼうず 本店"
-description: "shiyagoのYouTubeで紹介された居酒屋「海ぼうず 本店」（静岡県静岡市駿河区）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「海ぼうず 本店」"
+description: "しやごちゃんねるのYouTubeで紹介された居酒屋「海ぼうず 本店」（静岡県静岡市駿河区）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-7ccbbd4b-20250416"
 name: "海ぼうず 本店"
 genre: "izakaya"

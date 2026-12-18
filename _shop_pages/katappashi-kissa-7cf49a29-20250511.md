@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ・ドゥ・アンサンブル"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ・ドゥ・アンサンブル」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ・ドゥ・アンサンブル」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ・ドゥ・アンサンブル」（大阪府大阪市住之江区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-7cf49a29-20250511"
 name: "カフェ・ドゥ・アンサンブル"
 genre: "cafe"

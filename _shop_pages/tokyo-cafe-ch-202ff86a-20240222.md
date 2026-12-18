@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "lohas beans coffee"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「lohas beans coffee」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「lohas beans coffee」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「lohas beans coffee」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-202ff86a-20240222"
 name: "lohas beans coffee"
 genre: "cafe"

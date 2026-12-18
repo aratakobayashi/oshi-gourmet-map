@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "SHIBAURA CANAL CAFE"
+title: "『吉田類の酒場放浪記』に出てきた「SHIBAURA CANAL CAFE」（JR田町）"
 description: "吉田類の酒場放浪記 #406 田町「い奈本」（2010-12-27 BS-TBS）で紹介されたカフェ「SHIBAURA CANAL CAFE」（東京都JR田町）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-eed73f22-20101227"
 name: "SHIBAURA CANAL CAFE"

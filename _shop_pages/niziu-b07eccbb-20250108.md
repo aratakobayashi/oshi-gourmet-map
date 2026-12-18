@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "京都鳳焼売"
+title: "NiziUが行った「京都鳳焼売」"
 description: "MAKO・MIIHIが『ヒルナンデス！』で訪れたお店。"
 shop_id: "niziu-b07eccbb-20250108"
 name: "京都鳳焼売"

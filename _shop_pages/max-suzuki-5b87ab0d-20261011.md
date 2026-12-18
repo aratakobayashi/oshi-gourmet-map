@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "味福"
-description: "max_suzukiのYouTubeで紹介された和食「味福」（愛知県名古屋市緑区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「味福」"
+description: "MAX鈴木のYouTubeで紹介された和食「味福」（愛知県名古屋市緑区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-5b87ab0d-20261011"
 name: "味福"
 genre: "washoku"

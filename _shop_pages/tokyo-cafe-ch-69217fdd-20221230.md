@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "Canele de CHIANT 日本橋店"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「Canele de CHIANT 日本橋店」（東京都中央区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「Canele de CHIANT 日本橋店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「Canele de CHIANT 日本橋店」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-69217fdd-20221230"
 name: "Canele de CHIANT 日本橋店"
 genre: "cafe"

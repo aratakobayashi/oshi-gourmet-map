@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "昇龍"
+title: "『町中華で飲ろうぜ』に出てきた「昇龍」（八潮市）"
 description: "町中華で飲ろうぜ #396 八潮編（2026-05-11 BS-TBS）で紹介された中華「昇龍」（埼玉県八潮市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-27e75ded-20260511"
 name: "昇龍"

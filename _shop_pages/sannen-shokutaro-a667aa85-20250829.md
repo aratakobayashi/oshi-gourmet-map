@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "お酒と麺のたいくんち"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「お酒と麺のたいくんち」（埼玉県草加市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「お酒と麺のたいくんち」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「お酒と麺のたいくんち」（埼玉県草加市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-a667aa85-20250829"
 name: "お酒と麺のたいくんち"
 genre: "izakaya"

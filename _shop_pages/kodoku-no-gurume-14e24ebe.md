@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「わさび園 かどや」"
+title: "『孤独のグルメ』に出てきた「わさび園 かどや」（賀茂郡河津町）"
 description: "孤独のグルメ Season3 第3話で紹介された食事「わさび園 かどや」（静岡県賀茂郡河津町）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-14e24ebe-"
 name: "わさび園 かどや"

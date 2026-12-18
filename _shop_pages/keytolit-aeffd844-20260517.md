@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ベーカリー ペニーレイン 那須店"
+title: "KEY TO LITが行った「ベーカリー ペニーレイン 那須店」"
 description: "KEY TO LITの公式YouTube（ジュニアCHANNEL）の「ガリさん想い出の地ペニーレイン」（2026年5月）で、猪狩蒼弥の思い出の地として5人が訪れた那須のパン屋。"
 shop_id: "keytolit-aeffd844-20260517"
 name: "ベーカリー ペニーレイン 那須店"

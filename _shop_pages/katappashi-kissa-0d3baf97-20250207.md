@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ユゲゲカフェ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ユゲゲカフェ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ユゲゲカフェ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ユゲゲカフェ」（大阪府高槻市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-0d3baf97-20250207"
 name: "ユゲゲカフェ"
 genre: "cafe"

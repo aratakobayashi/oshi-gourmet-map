@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "個室会席 北大路 赤坂茶寮"
+title: "Aぇ!groupが行った「個室会席 北大路 赤坂茶寮」"
 description: "Aぇ! groupの公式YouTubeの「横山万博打ち上げ」（2026年3月）で、横山会が藤原丈一郎の30歳を祝った赤坂の個室会席の店。"
 shop_id: "agroup-bf1dfdd1-20260306"
 name: "個室会席 北大路 赤坂茶寮"

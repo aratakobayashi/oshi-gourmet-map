@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "森のキッチン山小屋Holahoo"
+title: "『人生最高レストラン』に出てきた「森のキッチン山小屋Holahoo」（阿蘇郡南阿蘇村）"
 description: "人生最高レストラン #191 ごちそう様 上白石萌音さん（2021-01-09 TBS）で紹介された食事「森のキッチン山小屋Holahoo」（熊本県阿蘇郡南阿蘇村）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-77be8f2f-20210109"
 name: "森のキッチン山小屋Holahoo"

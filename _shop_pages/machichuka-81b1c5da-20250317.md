@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "一品香"
+title: "『町中華で飲ろうぜ』に出てきた「一品香」（花巻市）"
 description: "町中華で飲ろうぜ #333 MLB開幕SP 岩手（2025-03-17 BS-TBS）で紹介された中華「一品香」（岩手県花巻市）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-81b1c5da-20250317"
 name: "一品香"

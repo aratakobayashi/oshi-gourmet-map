@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "酒場 浮雲"
+title: "『夕焼け酒場』に出てきた「酒場 浮雲」（目黒区）"
 description: "夕焼け酒場 #326 目黒区学芸大学「酒場 浮雲」（2021年 BS-TBS）で紹介された居酒屋「酒場 浮雲」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-bbe49cae-"
 name: "酒場 浮雲"

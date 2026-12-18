@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "千成屋珈琲"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「千成屋珈琲」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「千成屋珈琲」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「千成屋珈琲」（大阪府大阪市浪速区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-fb3432d7-20251103"
 name: "千成屋珈琲"
 genre: "cafe"

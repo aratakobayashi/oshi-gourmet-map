@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "喫茶セブン"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「喫茶セブン」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「喫茶セブン」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「喫茶セブン」（大阪府寝屋川市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-2ac85603-20250523"
 name: "喫茶セブン"
 genre: "cafe"

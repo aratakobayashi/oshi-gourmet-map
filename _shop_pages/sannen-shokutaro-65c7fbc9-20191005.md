@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "KRY cafe 20XX"
-description: "sannen_shokutaroのYouTubeで紹介されたカフェ「KRY cafe 20XX」（東京都足立区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「KRY cafe 20XX」"
+description: "三年食太郎のYouTubeで紹介されたカフェ「KRY cafe 20XX」（東京都足立区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-65c7fbc9-20191005"
 name: "KRY cafe 20XX"
 genre: "cafe"

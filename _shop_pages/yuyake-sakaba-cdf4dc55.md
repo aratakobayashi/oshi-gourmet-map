@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "居酒屋 友"
+title: "『夕焼け酒場』に出てきた「居酒屋 友」（品川区）"
 description: "夕焼け酒場 #322 品川区上大崎「居酒屋 友」（2021年 BS-TBS）で紹介された居酒屋「居酒屋 友」（東京都品川区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-cdf4dc55-"
 name: "居酒屋 友"

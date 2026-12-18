@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "階段下の北欧喫茶店 LOMA"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「階段下の北欧喫茶店 LOMA」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「階段下の北欧喫茶店 LOMA」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「階段下の北欧喫茶店 LOMA」（大阪府大阪市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f672d493-20241224"
 name: "階段下の北欧喫茶店 LOMA"
 genre: "cafe"

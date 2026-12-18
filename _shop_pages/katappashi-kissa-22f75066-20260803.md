@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "コーヒーショップホンダ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「コーヒーショップホンダ」（大阪府大阪市鶴見区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「コーヒーショップホンダ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「コーヒーショップホンダ」（大阪府大阪市鶴見区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-22f75066-20260803"
 name: "コーヒーショップホンダ"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "フライヤーフライヤー"
-description: "zousanのYouTubeで紹介された食事「フライヤーフライヤー」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「フライヤーフライヤー」"
+description: "ぞうさんパクパクのYouTubeで紹介された食事「フライヤーフライヤー」（大阪府大阪市西区）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-daee94dd-20251022"
 name: "フライヤーフライヤー"
 genre: "shokuji"

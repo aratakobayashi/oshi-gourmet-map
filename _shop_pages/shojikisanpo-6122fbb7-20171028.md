@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Ripery's Sugar"
+title: "『有吉くんの正直さんぽ』に出てきた「Ripery's Sugar」（世田谷区）"
 description: "有吉くんの正直さんぽ サブカルチャーの聖地・下北沢 食の激戦区の絶品洋食（2017-10-28 フジテレビ）で紹介されたスイーツ「Ripery's Sugar」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "shojikisanpo-6122fbb7-20171028"
 name: "Ripery's Sugar"

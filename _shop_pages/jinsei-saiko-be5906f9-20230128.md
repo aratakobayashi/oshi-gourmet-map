@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "CURRY YA! CONG"
+title: "『人生最高レストラン』に出てきた「CURRY YA! CONG」（札幌市中央区）"
 description: "人生最高レストラン ごちそう様 TEAM NACS 森崎博之さん（2023-01-28 TBS）で紹介された食事「CURRY YA! CONG」（北海道札幌市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-be5906f9-20230128"
 name: "CURRY YA! CONG"

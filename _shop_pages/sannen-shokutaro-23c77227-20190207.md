@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "唐そば"
-description: "sannen_shokutaroのYouTubeで紹介された和食「唐そば」（東京都渋谷区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「唐そば」"
+description: "三年食太郎のYouTubeで紹介された和食「唐そば」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-23c77227-20190207"
 name: "唐そば"
 genre: "washoku"

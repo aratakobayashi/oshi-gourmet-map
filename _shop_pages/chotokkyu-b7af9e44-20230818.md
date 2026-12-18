@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Reg-On Diner（レッグオンダイナー）"
+title: "超特急が行った「Reg-On Diner（レッグオンダイナー）」"
 description: "超特急の公式YouTube「超チューバー」の「超特急ビジレポ」（2023年8月）で、タカシがアロハを連れて訪れたダイナー。"
 shop_id: "chotokkyu-b7af9e44-20230818"
 name: "Reg-On Diner（レッグオンダイナー）"

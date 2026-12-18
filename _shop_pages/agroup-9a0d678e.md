@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "回転寿司みさき 渋谷東口店"
+title: "Aぇ!groupが行った「回転寿司みさき 渋谷東口店」"
 description: "Aぇ! groupの公式YouTubeの回転寿司大食い企画（2026年3月）で、WEST.の小瀧望と4人が挑戦した渋谷の回転寿司店。"
 shop_id: "agroup-9a0d678e-"
 name: "回転寿司みさき 渋谷東口店"

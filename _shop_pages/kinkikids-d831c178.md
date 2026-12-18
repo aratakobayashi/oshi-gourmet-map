@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "天ぷら 阿部"
+title: "KinKi Kidsが行った「天ぷら 阿部」"
 description: "KinKi Kidsの冠番組『KinKi Kidsのブンブブーン』（2023年12月2日放送）で、藤井隆と天ぷらの揚げ方を教わった銀座の天ぷら店。"
 shop_id: "kinkikids-d831c178-"
 name: "天ぷら 阿部"

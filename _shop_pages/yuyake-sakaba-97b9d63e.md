@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "三徳"
+title: "『夕焼け酒場』に出てきた「三徳」（江東区）"
 description: "夕焼け酒場 #94 江東区「三徳」（2016年 BS-TBS）で紹介された居酒屋「三徳」（東京都江東区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-97b9d63e-"
 name: "三徳"

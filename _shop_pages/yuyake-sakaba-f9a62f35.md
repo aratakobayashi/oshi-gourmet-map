@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "びっきぃ"
+title: "『夕焼け酒場』に出てきた「びっきぃ」（北区）"
 description: "夕焼け酒場 #46 北区赤羽「びっきぃ」（2015年 BS-TBS）で紹介された居酒屋「びっきぃ」（東京都北区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-f9a62f35-"
 name: "びっきぃ"

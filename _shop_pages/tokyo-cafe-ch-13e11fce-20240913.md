@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "欧風菓子 とばや"
-description: "tokyo_cafe_chのYouTubeで紹介されたスイーツ「欧風菓子 とばや」（東京都港区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「欧風菓子 とばや」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたスイーツ「欧風菓子 とばや」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-13e11fce-20240913"
 name: "欧風菓子 とばや"
 genre: "sweets"

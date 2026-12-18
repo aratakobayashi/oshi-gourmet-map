@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "横浜家系らーめん 二代目武道家"
-description: "harapeko_twinsのYouTubeで紹介されたラーメン「横浜家系らーめん 二代目武道家」（東京都中野区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「横浜家系らーめん 二代目武道家」"
+description: "はらぺこツインズのYouTubeで紹介されたラーメン「横浜家系らーめん 二代目武道家」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-e70aed5e-20200929"
 name: "横浜家系らーめん 二代目武道家"
 genre: "ramen"

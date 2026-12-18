@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "henteco 森の洋菓子店"
-description: "tokyo_cafe_chのYouTubeで紹介されたスイーツ「henteco 森の洋菓子店」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「henteco 森の洋菓子店」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたスイーツ「henteco 森の洋菓子店」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-7bae17b3-20251213"
 name: "henteco 森の洋菓子店"
 genre: "sweets"

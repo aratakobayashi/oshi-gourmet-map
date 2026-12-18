@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ミスタードーナツ 東中野ショップ"
-description: "sannen_shokutaroのYouTubeで紹介されたスイーツ「ミスタードーナツ 東中野ショップ」（東京都中野区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ミスタードーナツ 東中野ショップ」"
+description: "三年食太郎のYouTubeで紹介されたスイーツ「ミスタードーナツ 東中野ショップ」（東京都中野区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e4bdb8ce-20190803"
 name: "ミスタードーナツ 東中野ショップ"
 genre: "sweets"

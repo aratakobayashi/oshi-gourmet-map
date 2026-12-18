@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "otanto 料理人・W"
+title: "『人生最高レストラン』に出てきた「otanto 料理人・W」（中央区）"
 description: "人生最高レストラン #220 ごちそう様 田村淳さん（ロンドンブーツ1号2号）（2021-08-21 TBS）で紹介された食事「otanto 料理人・W」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-ca3890ad-20210821"
 name: "otanto 料理人・W"

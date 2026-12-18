@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "POCKET"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「POCKET」（大阪府大阪市天王寺区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「POCKET」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「POCKET」（大阪府大阪市天王寺区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-5fc57262-20261005"
 name: "POCKET"
 genre: "cafe"

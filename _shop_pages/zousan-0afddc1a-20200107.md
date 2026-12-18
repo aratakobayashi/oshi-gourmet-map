@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ココイロ 東大阪"
-description: "zousanのYouTubeで紹介された食事「ココイロ 東大阪」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
+title: "ぞうさんパクパクが行った「ココイロ 東大阪」"
+description: "ぞうさんパクパクのYouTubeで紹介された食事「ココイロ 東大阪」（大阪府東大阪市）。推し活グルメ巡礼スポット。"
 shop_id: "zousan-0afddc1a-20200107"
 name: "ココイロ 東大阪"
 genre: "shokuji"

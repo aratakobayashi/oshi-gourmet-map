@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "炭火焼 湯淺"
+title: "『夕焼け酒場』に出てきた「炭火焼 湯淺」（港区）"
 description: "夕焼け酒場 #72 港区「炭火焼 湯淺」（2015年 BS-TBS）で紹介された居酒屋「炭火焼 湯淺」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-b0cb17c5-"
 name: "炭火焼 湯淺"

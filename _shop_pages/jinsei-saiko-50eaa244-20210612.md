@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "しゃぶしゃぶ KINTAN"
+title: "『人生最高レストラン』に出てきた「しゃぶしゃぶ KINTAN」（渋谷区）"
 description: "人生最高レストラン #211 ごちそう様 伊藤沙莉さん（2021-06-12 TBS）で紹介された和食「しゃぶしゃぶ KINTAN」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-50eaa244-20210612"
 name: "しゃぶしゃぶ KINTAN"

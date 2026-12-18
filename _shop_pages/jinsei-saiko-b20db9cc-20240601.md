@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Cafe たもん"
+title: "『人生最高レストラン』に出てきた「Cafe たもん」（金沢市）"
 description: "人生最高レストラン ごちそう様 MEGUMIさん（2024-06-01 TBS）で紹介されたカフェ「Cafe たもん」（石川県金沢市）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-b20db9cc-20240601"
 name: "Cafe たもん"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "本場大阪串揚 絆"
-description: "sannen_shokutaroのYouTubeで紹介された居酒屋「本場大阪串揚 絆」（東京都新宿区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「本場大阪串揚 絆」"
+description: "三年食太郎のYouTubeで紹介された居酒屋「本場大阪串揚 絆」（東京都新宿区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-209005ee-20181025"
 name: "本場大阪串揚 絆"
 genre: "izakaya"

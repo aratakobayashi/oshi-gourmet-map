@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "歓喜"
+title: "『夕焼け酒場』に出てきた「歓喜」（杉並区）"
 description: "夕焼け酒場 #273 杉並区「歓喜」（2020年 BS-TBS）で紹介された居酒屋「歓喜」（東京都杉並区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-7e41d744-"
 name: "歓喜"

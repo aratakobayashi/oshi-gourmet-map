@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「ボラーチョ」"
+title: "『孤独のグルメ』に出てきた「ボラーチョ」（目黒区）"
 description: "孤独のグルメ Season3 第7話で紹介された食事「ボラーチョ」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-88831118-"
 name: "ボラーチョ"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "食事処 春夏秋冬"
-description: "max_suzukiのYouTubeで紹介された食事「食事処 春夏秋冬」（神奈川県箱根町）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「食事処 春夏秋冬」"
+description: "MAX鈴木のYouTubeで紹介された食事「食事処 春夏秋冬」（神奈川県箱根町）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-928cbaaa-20250406"
 name: "食事処 春夏秋冬"
 genre: "shokuji"

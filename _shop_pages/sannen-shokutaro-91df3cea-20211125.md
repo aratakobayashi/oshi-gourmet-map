@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "そば処 若松屋"
-description: "sannen_shokutaroのYouTubeで紹介された和食「そば処 若松屋」（東京都調布市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「そば処 若松屋」"
+description: "三年食太郎のYouTubeで紹介された和食「そば処 若松屋」（東京都調布市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-91df3cea-20211125"
 name: "そば処 若松屋"
 genre: "washoku"

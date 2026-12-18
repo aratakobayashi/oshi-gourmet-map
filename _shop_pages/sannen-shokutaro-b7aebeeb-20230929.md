@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ASOVIVA"
-description: "sannen_shokutaroのYouTubeで紹介された食事「ASOVIVA」（茨城県古河市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「ASOVIVA」"
+description: "三年食太郎のYouTubeで紹介された食事「ASOVIVA」（茨城県古河市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-b7aebeeb-20230929"
 name: "ASOVIVA"
 genre: "shokuji"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "麻布Lasen"
+title: "『ぐるナイ ゴチになります』に出てきた「麻布Lasen」（港区）"
 description: "佐野勇斗・矢部浩之・増田貴久・せいや・岡村隆史・白石麻衣・倉科カナ・吉田仁人・黒木メイサが『ぐるぐるナインティナイン（ゴチになります）』で訪れたお店。"
 shop_id: "gochi-0dfe1ddf-20260730"
 name: "麻布Lasen"

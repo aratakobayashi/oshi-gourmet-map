@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "FUTURE TRAIN KYOTO DINER & CAFÉ"
+title: "『おとな旅あるき旅』に出てきた「FUTURE TRAIN KYOTO DINER & CAFÉ」（京都市下京区）"
 description: "おとな旅あるき旅 第823回 京都・梅小路（2026-03-14 テレビ大阪）で紹介されたカフェ「FUTURE TRAIN KYOTO DINER & CAFÉ」（京都府京都市下京区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-175cfd7d-20260314"
 name: "FUTURE TRAIN KYOTO DINER & CAFÉ"

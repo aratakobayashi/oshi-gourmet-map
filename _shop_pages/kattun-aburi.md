@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ABURI 百貫 有明ガーデン店"
+title: "KAT-TUNが行った「ABURI 百貫 有明ガーデン店」"
 description: "フジテレビ『何するカトゥーン？』の回転寿司をはしごする回（2024年11月24日放送）で、亀梨和也と上田竜也が1軒目に訪れた回転寿司店。"
 shop_id: "kattun-aburi-"
 name: "ABURI 百貫 有明ガーデン店"

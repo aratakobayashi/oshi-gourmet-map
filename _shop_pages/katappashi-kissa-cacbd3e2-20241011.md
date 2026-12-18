@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "おかんの喫茶 運命の灯台"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「おかんの喫茶 運命の灯台」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「おかんの喫茶 運命の灯台」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「おかんの喫茶 運命の灯台」（大阪府大阪市東淀川区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-cacbd3e2-20241011"
 name: "おかんの喫茶 運命の灯台"
 genre: "cafe"

@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "レストラン一粒の麦"
-description: "sannen_shokutaroのYouTubeで紹介された食事「レストラン一粒の麦」（千葉県館山市）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「レストラン一粒の麦」"
+description: "三年食太郎のYouTubeで紹介された食事「レストラン一粒の麦」（千葉県館山市）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-d1389b4a-20200408"
 name: "レストラン一粒の麦"
 genre: "shokuji"

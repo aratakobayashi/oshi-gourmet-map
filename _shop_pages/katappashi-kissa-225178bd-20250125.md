@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ニュー・キタナカ"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「ニュー・キタナカ」（沖縄県中頭郡北中城村）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「ニュー・キタナカ」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「ニュー・キタナカ」（沖縄県中頭郡北中城村）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-225178bd-20250125"
 name: "ニュー・キタナカ"
 genre: "cafe"

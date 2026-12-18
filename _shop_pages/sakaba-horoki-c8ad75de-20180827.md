@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "番屋"
+title: "『吉田類の酒場放浪記』に出てきた「番屋」（船橋市）"
 description: "吉田類の酒場放浪記 #853 船橋「番屋」（2018-08-27 BS-TBS）で紹介された居酒屋「番屋」（千葉県船橋市）。推し活グルメ巡礼スポット。"
 shop_id: "sakaba_horoki-c8ad75de-20180827"
 name: "番屋"

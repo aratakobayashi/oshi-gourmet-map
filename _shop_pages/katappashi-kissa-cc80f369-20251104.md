@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ林檎の木"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ林檎の木」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ林檎の木」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ林檎の木」（大阪府大阪市東成区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-cc80f369-20251104"
 name: "カフェ林檎の木"
 genre: "cafe"

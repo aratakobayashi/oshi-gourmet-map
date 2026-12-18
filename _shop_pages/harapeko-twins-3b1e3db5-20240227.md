@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "炭火やきとり萩"
-description: "harapeko_twinsのYouTubeで紹介された居酒屋「炭火やきとり萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「炭火やきとり萩」"
+description: "はらぺこツインズのYouTubeで紹介された居酒屋「炭火やきとり萩」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-3b1e3db5-20240227"
 name: "炭火やきとり萩"
 genre: "izakaya"

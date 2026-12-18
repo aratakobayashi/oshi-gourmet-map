@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "永新"
+title: "『町中華で飲ろうぜ』に出てきた「永新」（港区）"
 description: "町中華で飲ろうぜ #176 麻布十番編（2022-02-22 BS-TBS）で紹介された中華「永新」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-8d6ac7f4-20220222"
 name: "永新"

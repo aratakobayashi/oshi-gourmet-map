@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "MILKLAND HOKKAIDO→TOKYO(ミルクランドホッカイドウ→トウキョウ )"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「MILKLAND HOKKAIDO→TOKYO(ミルクランドホッカイドウ→トウキョウ )」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「MILKLAND HOKKAIDO→TOKYO(ミルクランドホッカイドウ→トウキョウ )」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「MILKLAND HOKKAIDO→TOKYO(ミルクランドホッカイドウ→トウキョウ )」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-e9d1e2a0-20240726"
 name: "MILKLAND HOKKAIDO→TOKYO(ミルクランドホッカイドウ→トウキョウ )"
 genre: "cafe"

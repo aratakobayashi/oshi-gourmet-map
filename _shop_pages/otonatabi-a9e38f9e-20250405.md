@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Bar Savant (バー サヴァン)"
+title: "『おとな旅あるき旅』に出てきた「Bar Savant (バー サヴァン)」（奈良市）"
 description: "おとな旅あるき旅 第777回 奈良・奈良市内（2025-04-05 テレビ大阪）で紹介された居酒屋「Bar Savant (バー サヴァン)」（奈良県奈良市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-a9e38f9e-20250405"
 name: "Bar Savant (バー サヴァン)"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "高麗亭"
+title: "『人生最高レストラン』に出てきた「高麗亭」（渋谷区）"
 description: "人生最高レストラン ごちそう様 Perfume（2025-09-20 TBS）で紹介された焼肉「高麗亭」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-7b4fe947-20250920"
 name: "高麗亭"

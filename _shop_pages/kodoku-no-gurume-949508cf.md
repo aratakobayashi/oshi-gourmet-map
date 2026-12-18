@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「眞実一路」"
+title: "『孤独のグルメ』に出てきた「眞実一路」（荒川区）"
 description: "孤独のグルメ Season7 第5話で紹介された中華「眞実一路」（東京都荒川区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-949508cf-"
 name: "眞実一路"

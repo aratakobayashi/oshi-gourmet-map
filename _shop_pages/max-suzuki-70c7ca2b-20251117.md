@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "ハッピーステーキ 羊ちゃんち"
-description: "max_suzukiのYouTubeで紹介された食事「ハッピーステーキ 羊ちゃんち」（東京都目黒区）。推し活グルメ巡礼スポット。"
+title: "MAX鈴木が行った「ハッピーステーキ 羊ちゃんち」"
+description: "MAX鈴木のYouTubeで紹介された食事「ハッピーステーキ 羊ちゃんち」（東京都目黒区）。推し活グルメ巡礼スポット。"
 shop_id: "max_suzuki-70c7ca2b-20251117"
 name: "ハッピーステーキ 羊ちゃんち"
 genre: "shokuji"

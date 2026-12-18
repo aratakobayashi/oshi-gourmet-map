@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "OMO&COFFEE"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「OMO&COFFEE」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「OMO&COFFEE」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「OMO&COFFEE」（大阪府大阪市北区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-f673039d-20241123"
 name: "OMO&COFFEE"
 genre: "cafe"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "ダカフェ 恵比寿店"
+title: "超特急が行った「ダカフェ 恵比寿店」"
 description: "超特急の公式YouTube「超チューバー」の「超特急ビジレポ」第3弾（2022年9月）で、ユーキがタクヤを連れてかき氷を食べに訪れたカフェ。"
 shop_id: "chotokkyu-ee0ba1e9-20220916"
 name: "ダカフェ 恵比寿店"

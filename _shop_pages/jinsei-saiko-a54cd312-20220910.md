@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "風ふくkitchen"
+title: "『人生最高レストラン』に出てきた「風ふくkitchen」（福岡市中央区）"
 description: "人生最高レストラン ごちそう様 武田鉄矢さん（2022-09-10 TBS）で紹介された食事「風ふくkitchen」（福岡県福岡市中央区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-a54cd312-20220910"
 name: "風ふくkitchen"

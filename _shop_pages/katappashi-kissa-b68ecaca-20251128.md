@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "grow"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「grow」（大阪府堺市堺区）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「grow」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「grow」（大阪府堺市堺区）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-b68ecaca-20251128"
 name: "grow"
 genre: "cafe"

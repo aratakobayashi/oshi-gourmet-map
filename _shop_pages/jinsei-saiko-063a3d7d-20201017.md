@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Piccolo Grande"
+title: "『人生最高レストラン』に出てきた「Piccolo Grande」（港区）"
 description: "人生最高レストラン #180 ごちそう様 藤井隆さん（2020-10-17 TBS）で紹介された食事「Piccolo Grande」（東京都港区）。推し活グルメ巡礼スポット。"
 shop_id: "jinsei_saiko-063a3d7d-20201017"
 name: "Piccolo Grande"

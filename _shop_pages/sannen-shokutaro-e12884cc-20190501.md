@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カラオケパセラ 秋葉原昭和通り館"
-description: "sannen_shokutaroのYouTubeで紹介されたラーメン「カラオケパセラ 秋葉原昭和通り館」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "三年食太郎が行った「カラオケパセラ 秋葉原昭和通り館」"
+description: "三年食太郎のYouTubeで紹介されたラーメン「カラオケパセラ 秋葉原昭和通り館」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "sannen_shokutaro-e12884cc-20190501"
 name: "カラオケパセラ 秋葉原昭和通り館"
 genre: "ramen"

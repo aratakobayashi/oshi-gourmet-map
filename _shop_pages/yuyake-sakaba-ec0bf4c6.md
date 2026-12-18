@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "うたげ"
+title: "『夕焼け酒場』に出てきた「うたげ」（中央区）"
 description: "夕焼け酒場 #31 中央区八重洲「うたげ」（2014年 BS-TBS）で紹介された和食「うたげ」（東京都中央区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-ec0bf4c6-"
 name: "うたげ"

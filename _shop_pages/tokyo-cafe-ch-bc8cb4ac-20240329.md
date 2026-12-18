@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "東京あんぱん豆一豆"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「東京あんぱん豆一豆」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「東京あんぱん豆一豆」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「東京あんぱん豆一豆」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-bc8cb4ac-20240329"
 name: "東京あんぱん豆一豆"
 genre: "cafe"

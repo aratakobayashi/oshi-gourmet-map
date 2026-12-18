@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "孤独のグルメが行った「旬菜魚 いなだ」"
+title: "『孤独のグルメ』に出てきた「旬菜魚 いなだ」（世田谷区）"
 description: "孤独のグルメ Season8 第10話で紹介された和食「旬菜魚 いなだ」（東京都世田谷区）。推し活グルメ巡礼スポット。"
 shop_id: "kodoku_no_gurume-de3c1971-"
 name: "旬菜魚 いなだ"

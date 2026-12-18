@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "東邦酒場"
+title: "『夕焼け酒場』に出てきた「東邦酒場」（葛飾区）"
 description: "夕焼け酒場 #5 お花茶屋「東邦酒場」（2014年 BS-TBS）で紹介された居酒屋「東邦酒場」（東京都葛飾区）。推し活グルメ巡礼スポット。"
 shop_id: "yuyake_sakaba-e857daa7-"
 name: "東邦酒場"

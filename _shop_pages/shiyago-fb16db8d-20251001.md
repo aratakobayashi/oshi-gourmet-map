@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "阿蘇内牧カレー屋 BATH"
-description: "shiyagoのYouTubeで紹介された食事「阿蘇内牧カレー屋 BATH」（熊本県阿蘇市）。推し活グルメ巡礼スポット。"
+title: "しやごちゃんねるが行った「阿蘇内牧カレー屋 BATH」"
+description: "しやごちゃんねるのYouTubeで紹介された食事「阿蘇内牧カレー屋 BATH」（熊本県阿蘇市）。推し活グルメ巡礼スポット。"
 shop_id: "shiyago-fb16db8d-20251001"
 name: "阿蘇内牧カレー屋 BATH"
 genre: "shokuji"

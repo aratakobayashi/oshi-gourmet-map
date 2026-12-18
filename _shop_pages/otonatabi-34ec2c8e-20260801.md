@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "創作Dining杏"
+title: "『おとな旅あるき旅』に出てきた「創作Dining杏」（赤穂市）"
 description: "おとな旅あるき旅 第843回 兵庫・赤穂（2026-08-01 テレビ大阪）で紹介された和食「創作Dining杏」（兵庫県赤穂市）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-34ec2c8e-20260801"
 name: "創作Dining杏"

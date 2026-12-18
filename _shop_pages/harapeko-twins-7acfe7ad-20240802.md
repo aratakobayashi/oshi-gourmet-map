@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "鯨望荘"
-description: "harapeko_twinsのYouTubeで紹介された食事「鯨望荘」（三重県志摩市）。推し活グルメ巡礼スポット。"
+title: "はらぺこツインズが行った「鯨望荘」"
+description: "はらぺこツインズのYouTubeで紹介された食事「鯨望荘」（三重県志摩市）。推し活グルメ巡礼スポット。"
 shop_id: "harapeko_twins-7acfe7ad-20240802"
 name: "鯨望荘"
 genre: "shokuji"

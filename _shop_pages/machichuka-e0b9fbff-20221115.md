@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "昭和軒"
+title: "『町中華で飲ろうぜ』に出てきた「昭和軒」（渋谷区）"
 description: "町中華で飲ろうぜ #218 神宮球場編（2022-11-15 BS-TBS）で紹介された中華「昭和軒」（東京都渋谷区）。推し活グルメ巡礼スポット。"
 shop_id: "machichuka-e0b9fbff-20221115"
 name: "昭和軒"

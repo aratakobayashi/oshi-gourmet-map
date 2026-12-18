@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "カフェ実のり"
-description: "katappashi_kissaのYouTubeで紹介されたカフェ「カフェ実のり」（大阪府守口市）。推し活グルメ巡礼スポット。"
+title: "片っ端から喫茶店が行った「カフェ実のり」"
+description: "片っ端から喫茶店のYouTubeで紹介されたカフェ「カフェ実のり」（大阪府守口市）。推し活グルメ巡礼スポット。"
 shop_id: "katappashi_kissa-a121fe6b-20250714"
 name: "カフェ実のり"
 genre: "cafe"

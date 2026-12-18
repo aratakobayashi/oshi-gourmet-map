@@ -1,7 +1,7 @@
 ---
 layout: shop
-title: "SOBAP"
-description: "tokyo_cafe_chのYouTubeで紹介されたカフェ「SOBAP」（東京都千代田区）。推し活グルメ巡礼スポット。"
+title: "東京カフェちゃんねるが行った「SOBAP」"
+description: "東京カフェちゃんねるのYouTubeで紹介されたカフェ「SOBAP」（東京都千代田区）。推し活グルメ巡礼スポット。"
 shop_id: "tokyo_cafe_ch-f7fb154b-20240329"
 name: "SOBAP"
 genre: "cafe"

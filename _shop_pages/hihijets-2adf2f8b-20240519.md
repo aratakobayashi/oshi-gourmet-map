@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "Seafood Burger 島童子"
+title: "HiHi Jetsが行った「Seafood Burger 島童子」"
 description: "HiHi JetsがジュニアCHANNELの「【千客万来】豊洲の人気スポットを食い尽くせ！」（2024年5月）で5人で訪れた豊洲千客万来のシーフードバーガーの店。"
 shop_id: "hihijets-2adf2f8b-20240519"
 name: "Seafood Burger 島童子"

@@ -1,6 +1,6 @@
 ---
 layout: shop
-title: "有馬茅店 Bécassine"
+title: "『おとな旅あるき旅』に出てきた「有馬茅店 Bécassine」（神戸市北区）"
 description: "おとな旅あるき旅 第744回 兵庫・有馬（2024-08-10 テレビ大阪）で紹介されたスイーツ「有馬茅店 Bécassine」（兵庫県神戸市北区）。推し活グルメ巡礼スポット。"
 shop_id: "otonatabi-7bab81cc-20240810"
 name: "有馬茅店 Bécassine"
