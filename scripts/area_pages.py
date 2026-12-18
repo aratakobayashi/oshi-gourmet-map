@@ -52,6 +52,12 @@ WARD = {
 }
 
 
+# 呼び名で探されるグループ（Search Console で呼び名の検索があるもの）。題名と説明の頭を「呼び名（グループ名）」に
+NICK = {'keytolit': 'キテレツ', 'equal_love': 'イコラブ', 'sixtones': 'ストーンズ', 'kismai': 'キスマイ',
+        'kingprince': 'キンプリ', 'travisjapan': 'トラジャ', 'neajoy': 'ニアジョイ', 'notme': 'ノイミー',
+        'acees': 'エイシーズ', 'bandzai': 'バンザイ'}
+
+
 def short_pref(p):
     """検索で使われる短い呼び名（東京都→東京、北海道はそのまま）"""
     return p if p == '北海道' else re.sub(r'[都府県]$', '', p)
@@ -354,7 +360,8 @@ def main():
             verb, ga = verb_of(g, items)
             aname = area if kind == 'ward' else short_pref(area)
             tp = title_places(items, kind, area)
-            title = f'{label}の{aname}{"（" + "・".join(tp) + "）" if tp else ""}の聖地巡礼・ロケ地グルメ{n}軒【{asof_t}】'
+            tl = f'{NICK[g]}（{label}）' if g in NICK else label
+            title = f'{tl}の{aname}{"（" + "・".join(tp) + "）" if tp else ""}の聖地巡礼・ロケ地グルメ{n}軒【{asof_t}】'
             ward_urls = {}
             if kind == 'pref' and area == '東京都':
                 ward_urls = {a: url_of(s) for s, k, a, _ in by_g.get(g, []) if k == 'ward'}
@@ -362,7 +369,7 @@ def main():
             facts[f'{g}@{area}'] = {'asof': asof_t, 'points': pts, 'faq': faq}
             gs = Counter(s.get('genre') for s in items if s.get('genre') and s.get('genre') != 'others').most_common(2)
             sts = Counter(station_of(s)[0] for s in items if station_of(s)[0]).most_common(2)
-            d = f'【{asof_t}時点】{label}{ga}{area}で{"訪れた" if verb == "行った" else verb}お店{n}軒の聖地巡礼・ロケ地まとめ。'
+            d = f'【{asof_t}時点】{tl}{ga}{area}で{"訪れた" if verb == "行った" else verb}お店{n}軒の聖地巡礼・ロケ地まとめ。'
             if kind == 'pref' and tp:
                 d += f'{jp_list(tp)}など、'
             elif sts and sts[0][1] >= 2:

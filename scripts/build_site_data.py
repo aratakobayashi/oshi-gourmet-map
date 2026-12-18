@@ -224,7 +224,7 @@ def build_article_rel(shops, venues, venue_nearby, by_id):
         th = fm.get('thumbnail') or ''
         if th.startswith('/') and th.endswith('.webp'):
             th = th[:-5] + '_600.webp'
-        docs['g:' + name] = {'u': f'/guide/{jekyll_slug(name)}/', 't': fm.get('title', ''), 'img': th,
+        docs['g:' + name] = {'u': fm.get('permalink') or f'/guide/{jekyll_slug(name)}/', 'vk': fm.get('venue_key') or '', 't': fm.get('title', ''), 'img': th,
                              'cat': fm.get('guide_category') or '', 'group': '', 'ids': [], 'kind': 'guide',
                              'new': 1 if fm.get('checked_at') else 0}
 
@@ -251,10 +251,12 @@ def build_article_rel(shops, venues, venue_nearby, by_id):
             guides = [card('g:' + vk, f'この記事のお店{c}軒が近く') for c, vk in vs if c > 0][:3]
         else:
             slug = k[2:]
+            if d['cat'] == 'hotels' and d.get('vk') in venues:
+                slug = d['vk']  # ホテルのページは、その会場のガイドと近くの会場のガイド（近くのホテルのページは hotels-near.html）
             if slug in venues:
                 v0 = venues[slug]
-                near = sorted((km((v0['lat'], v0['lng']), (v['lat'], v['lng'])), vk) for vk, v in venues.items() if vk != slug and 'g:' + vk in docs)
-                guides = [card('g:' + vk, f'ここから{dk:.0f}km' if dk >= 1 else f'ここから{dk * 1000:.0f}m') for dk, vk in near[:6]]
+                near = sorted((km((v0['lat'], v0['lng']), (v['lat'], v['lng'])), vk) for vk, v in venues.items() if (vk != slug or k != 'g:' + slug) and 'g:' + vk in docs)
+                guides = [card('g:' + vk, 'この会場の参戦ガイド' if vk == slug else f'ここから{dk:.0f}km' if dk >= 1 else f'ここから{dk * 1000:.0f}m') for dk, vk in near[:6]]
                 mine = venue_shops.get(slug, set())
                 ps = sorted(((len(mine & set(docs[pk]['ids'])), pk) for pk in docs if pk.startswith('p:')), reverse=True)
                 posts = [card(pk, f'会場の近くのお店{c}軒') for c, pk in ps if c > 0][:4]
