@@ -567,6 +567,8 @@ def main():
     dump('group_detail.json', detail)
     dump('venue_nearby.json', venue_nearby)
     dump('article_rel.json', article_rel)
+    # OGP画像のあるグループ（head.html が、無いグループは default.png にする）
+    dump('ogp_groups.json', sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, 'assets', 'images', 'ogp')) if f.endswith('.png') and f != 'default.png'))
     dump('group_lives.json', build_group_lives())
     dump('venue_dates.json', build_venue_dates())
     dump('venue_neighbors.json', build_venue_neighbors())
