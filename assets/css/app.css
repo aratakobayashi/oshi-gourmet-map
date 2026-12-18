@@ -832,6 +832,7 @@ a.badge { min-height: 32px; }
   .pf-card__facts { grid-template-columns: repeat(3, 1fr); }
 }
 .pf .prose td, .prose .pf td { white-space: nowrap; }
+.prose .pf .pf-now td:nth-child(2) { white-space: normal; min-width: 15em; font-size: 13px; line-height: 1.6; } /* 少年忍者: メンバーの現在は折り返す */
 .pf-card__facts dd { margin: 0; }
 
 .card__bk { margin-top: 4px; line-height: 1; }

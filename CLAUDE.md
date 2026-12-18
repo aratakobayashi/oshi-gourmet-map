@@ -258,7 +258,7 @@ heysayjump:        '#ef4444'  // レッド
 - 店のページの動画の構造化データ（2026-12-11〜）: VideoObject（題名・公開日・長さ・チャンネル名は `python scripts/fetch_video_meta.py` が YouTube Data API から取った _data/yt_meta.json。build_pages.sh で新しい動画だけ読む。キーがなければ飛ばす）。取れた動画だけ出す。説明は「「店名」（場所）が出てくる動画。」だけ
 - 題名に場所の名前（2026-12-15。Search Console で県のページが「せっかくグルメ 金沢」「せっかくグルメ 軽井沢」「メシドラ 川越」「snowman 横浜」のように市町村の名前で探されていたため）: area_pages.py の title_places が、都道府県のページは店の多い市区町村（東京は区。「北佐久郡軽井沢町」→軽井沢・「横浜市中区」→横浜）、東京の区のページは店の多い駅を、2軒以上のものから2つまで（なければ1つ）題名の（）に入れる（「Snow Manの神奈川（三浦・川崎）の…」）。県のページの説明も「○○・○○など」。あわせて shops.json の市区町村の誤り（「山市」→郡山市・「四日市」→四日市市など）と、ありえない最寄り駅（本堂駅・寺務所駅）を直した
 - ホテルのページの地図（2026-12-17〜）: fetch_venue_hotels.py が宿の座標（all の la・lo）も保存し、venue_hotels_page.py が assets/img/guide/<会場>/hotels-map.svg（会場中心の距離の円・会場データの駅・近い15軒の番号。宿の一覧の番号と同じ）を作って「最寄り駅で選ぶ」の前に置く。題名は会場名から始め、旧名は最後（｜旧 …）と説明文の頭・FAQ。FAQ に「歩いて行けるホテル」（1km以内）。Search Console で「クロコくんホール 近くのホテル」が約10位だったため
-- キテレツの紹介ページ（2026-12-17）: デビューシングルのオリコン週間1位・初週106.9万枚（THE FIRST TIMES）・「ジャニーズですか？」のFAQ（デイリースポーツ）・MusicGroup の構造化データ（ページ本文の最後に inline）・顔の動画サムネイルの alt。「キテレツ メンバー」が8.6位・クリック率0.52%だったため。2026-12-18 にエーシーズ（題名を「エーシーズ（ACEes）…｜正しくは「エイシーズ」…」に）・バンザイ（題名の後ろを「デビュー前に約31年ぶりの日本武道館」に・「デビューはいつ？」のFAQ）も同じ型で直した
+- キテレツの紹介ページ（2026-12-17）: デビューシングルのオリコン週間1位・初週106.9万枚（THE FIRST TIMES）・「ジャニーズですか？」のFAQ（デイリースポーツ）・MusicGroup の構造化データ（ページ本文の最後に inline）・顔の動画サムネイルの alt。「キテレツ メンバー」が8.6位・クリック率0.52%だったため。2026-12-18 にエーシーズ（題名を「エーシーズ（ACEes）…｜正しくは「エイシーズ」…」に）・バンザイ（題名の後ろを「デビュー前に約31年ぶりの日本武道館」に・「デビューはいつ？」のFAQ）も同じ型で直した。2026-12-18 少年忍者（題名「少年忍者のメンバー16人の名前・読み方と現在｜…・何人・結成日」・答えの箱に16人の読みと元メンバーの現在・表の「現在（2026年12月時点）」を名前の右に（.pf-now で折り返す）・入所順・「解散したの？」「ジャニーズ？」のFAQ・MusicGroup に dissolutionDate。元メンバーの現在は ORICON NEWS・モデルプレス・ぴあ・ザテレビジョンの本文で確かめた分だけ。山井飛翔・長瀬結星・豊田陸人は見つからず「―」。豊田陸人は同名の別人（劇団の主宰）がいるので注意）
 - 次の候補: Search Console でエリアのページの表示・順位を見て、題名の言葉（「渋谷 ロケ地」「渋谷区 聖地巡礼」など）を合わせる
 
 ## 特集記事（/articles/）の新しい型（2026-10 全42本）
@@ -339,7 +339,7 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - 必要: Secrets の `GOOGLE_SA_KEY`（読み取り専用のサービスアカウントの鍵の JSON。GA4 のプロパティに「閲覧者」、Search Console に「制限付き」ユーザーとして招待）。Variables の GA4_PROPERTY_ID・GSC_SITE は任意（空なら探す）
 - 公開リポジトリなので、実行ページの Summary とログには数字を出さない（取れたかどうかとファイル名だけ）。成果物は GitHub にログインした人なら見られる点に注意
 - 取り出すもの: GA4＝合計・日別・ページ・流入元・ランディングページ・イベント・端末・affiliate_click のページ別／リンク先ドメイン別（楽天・じゃらん・一休＝収益あり、食べログ・ホットペッパー＝なし）／ドメイン×ページ・ホテルのページへの流入・カスタム定義 link_place・aff_service（登録されていれば）。Search Console＝検索語・ページ・検索語×ページ・日別・端末と、summary に「ホテル・宿」を含む検索語・伸びしろ・8〜20位
-- 使われ方（2026-12-16〜。UI/UX の改善の前後を比べるため）: ga4-landing-quality.json（入口のページごとのエンゲージメント率・直帰率・平均セッション・1回のページ数）・ga4-scroll-pages.json（90%まで読んだ scroll）・ga4-ui-events.json（一覧の操作 list_more・list_sort・list_member・list_filter・list_search と、店のページを開いた shop_open。assets/js/app.js の window.track。place に「どの部品から／何で絞ったか」）・ga4-page-types.json（ページの種類ごとにまとめたもの。summary.md にも表）。place の内訳はGA4 のカスタム定義「place」（イベント）を登録すると ga4-ui-place.json に出る
+- 使われ方（2026-12-16〜。UI/UX の改善の前後を比べるため）: ga4-landing-quality.json（入口のページごとのエンゲージメント率・直帰率・平均セッション・1回のページ数）・ga4-scroll-pages.json（90%まで読んだ scroll）・ga4-ui-events.json（一覧の操作 list_more・list_sort・list_member・list_filter・list_search と、店のページを開いた shop_open。assets/js/app.js の window.track。place に「どの部品から／何で絞ったか」）・ga4-page-types.json（ページの種類ごとにまとめたもの。summary.md にも表）。place の内訳はGA4 のカスタム定義「place」（イベント。2026-12-18 に登録済み。それ以降の分だけ）が ga4-ui-place.json に出る
 - Claude が読むとき: `gh api repos/aratakobayashi/oshi-gourmet-map/actions/artifacts` で最新の analytics を探し、archive_download_url を取って scratchpad に展開して読む
 
 ## 週1回の自動更新（2026-10-13〜。.github/workflows/weekly-update.yml）
