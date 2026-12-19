@@ -2,7 +2,7 @@
 layout: post
 title: Hey! Say! JUMP ドームツアー2026-2027「Juliet」まとめ｜みずほPayPayドーム福岡・バンテリンドーム ナゴヤ・東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: Hey! Say! JUMP DOME TOUR 2026-2027 Juliet（みずほPayPayドーム福岡 2026年12月12日（土）・13日（日）、バンテリンドーム ナゴヤ 2026年12月19日（土）・20日（日）、東京ドーム 2026年12月29日（火）・30日（水）・2027年1月1日（金）、京セラドーム大阪 2027年1月10日（日）・11日（月）・12日（火））の日程と会場、会場ごとの近い宿と近くのHey! Say! JUMPの聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
@@ -127,11 +127,11 @@ thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
 <div class="pf fl" style="--pc:#ef4444">
 
 <section class="fl-hero" aria-label="次の公演">
-  <p class="fl-hero__k">NEXT · みずほPayPayドーム福岡</p>
+  <p class="fl-hero__k">NEXT · バンテリンドーム ナゴヤ</p>
   <p class="fl-hero__v">Juliet</p>
   <p class="fl-hero__t">Hey! Say! JUMP DOME TOUR 2026-2027 Juliet　4会場・10公演</p>
-  <div class="fl-hero__days"><div><b>12.12</b><small>土</small></div><div><b>12.13</b><small>日</small></div></div>
-  <p class="live-cd" data-d="2026-12-12" data-e="2026-12-13"><b>公演日</b>2026年12月12日（土）・13日（日）</p>
+  <div class="fl-hero__days"><div><b>12.19</b><small>土</small></div><div><b>12.20</b><small>日</small></div></div>
+  <p class="live-cd" data-d="2026-12-19" data-e="2026-12-20"><b>公演日</b>2026年12月19日（土）・20日（日）</p>
 </section>
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡</a><a class="chip chip--area" href="#v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ</a><a class="chip chip--area" href="#v-tokyo-dome">🏟 東京ドーム</a><a class="chip chip--area" href="#v-kyocera-dome-osaka">🏟 京セラドーム大阪</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
@@ -141,8 +141,8 @@ thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>12.12</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.13</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.12</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.13</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-13' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.19</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.20</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開演 15:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.29</b><small>火</small></span><span class="tl-v"><b>東京ドーム</b><small>時刻は未発表</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'heysayjump' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-01' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="Hey! Say! JUMP 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
@@ -175,7 +175,7 @@ thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}
+{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}{% include travel-pack.html key="mizuho-paypay-dome" %}
 
 <h2 id="v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ（2026年12月19日（土）・20日（日））</h2>
 
@@ -195,7 +195,7 @@ thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <h2 id="v-tokyo-dome">🏟 東京ドーム（2026年12月29日（火）・30日（水）・2027年1月1日（金））</h2>
 
@@ -221,7 +221,7 @@ thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <h2 id="v-kyocera-dome-osaka">🏟 京セラドーム大阪（2027年1月10日（日）・11日（月）・12日（火））</h2>
 
@@ -241,7 +241,7 @@ thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -258,6 +258,8 @@ thumbnail: /assets/img/posts/heysayjump-dome-tour-2026-2027-juliet/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/heysayjump-first-live/">Hey! Say! JUMPのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="heysayjump" %}
 
 {% include live-list.html group="heysayjump" title="Hey! Say! JUMPのこれからの公演（参戦ガイド）" %}
 

@@ -2,7 +2,7 @@
 layout: post
 title: ももいろクローバーZ（ももクロ） アリーナツアー2027「VOGUE AND ROMANCE」まとめ｜ぴあアリーナMM・ワールド記念ホール・有明アリーナの日程・時刻・セトリ・近くのホテル
 date: '2026-11-23'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: MOMOIRO CLOVER Z ARENA TOUR 2027 “VOGUE AND ROMANCE”（ぴあアリーナMM 2027年3月20日（土）・21日（日）、ワールド記念ホール 2027年4月24日（土）・25日（日）、有明アリーナ 2027年5月8日（土）・9日（日））の日程と会場、会場ごとの近い宿と近くのももいろクローバーZの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -178,7 +178,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
 
 <h3 class="fl-h3">🍽 会場の近くのももいろクローバーZの聖地（3km以内に4軒）</h3>
 
-<ul class="wrs"><li class="wr">{% include wr-open.html id="burari-f2c7d2ff-20240127" %}<span class="wr__k">2024.1</span><b class="wr__name">いがぐり食堂</b><span class="wr__t">高城れに（横浜市 中区宮川町・会場から約1.1km）</span>{% include wr-close.html id="burari-f2c7d2ff-20240127" %}</li><li class="wr">{% include wr-open.html id="rosenbus-3f42bc7d-20250330" %}<span class="wr__k">2025.3</span><b class="wr__name">chano-ma横浜</b><span class="wr__t">徳光和夫・田中律子・高城れに・佐々木彩夏（横浜市 中区新港・会場から約1.4km）</span>{% include wr-close.html id="rosenbus-3f42bc7d-20250330" %}</li><li class="wr">{% include wr-open.html id="momoclo-6c4a6438-20250330" %}<span class="wr__k">2025.3</span><b class="wr__name">食彩和牛 しげ吉 横浜元町店</b><span class="wr__t">『路線バスで寄り道の旅』／高城れに・佐々木彩夏／上カルビ・幻タン塩（横浜市 中区石川町・会場から約2.4km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：幻三品盛</span></span>{% include wr-close.html id="momoclo-6c4a6438-20250330" %}</li></ul>
+<ul class="wrs"><li class="wr">{% include wr-open.html id="burari-f2c7d2ff-20240127" %}<span class="wr__k">2024.1</span><b class="wr__name">いがぐり食堂</b><span class="wr__t">高城れに（横浜市 中区宮川町・会場から約1.1km）</span>{% include wr-close.html id="burari-f2c7d2ff-20240127" %}</li><li class="wr">{% include wr-open.html id="rosenbus-3f42bc7d-20250330" %}<span class="wr__k">2025.3</span><b class="wr__name">chano-ma横浜</b><span class="wr__t">徳光和夫・田中律子・高城れに・佐々木彩夏（横浜市 中区新港・会場から約1.4km）</span>{% include wr-close.html id="rosenbus-3f42bc7d-20250330" %}</li><li class="wr">{% include wr-open.html id="momoclo-6c4a6438-20250330" %}<span class="wr__k">2025.3</span><b class="wr__name">食彩和牛 しげ吉 横浜元町店</b><span class="wr__t">『路線バスで寄り道の旅』／高城れに・佐々木彩夏／上カルビ・幻タン塩（横浜市 中区石川町・会場から約2.4km）</span>{% include wr-close.html id="momoclo-6c4a6438-20250330" %}</li></ul>
 
 <p class="tl-seichi"><a href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'momoclo' and p.venue_key == 'pia-arena-mm' and p.live_end == '2027-03-21' %}{{ p.url }}{% endif %}{% endfor %}#seichi">ほかの1軒も参戦ガイドで見る</a></p>
 
@@ -192,7 +192,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
   </div>
 </div>
 
-{% include venue-hotels.html key="pia-arena-mm" limit=3 top=true %}{% include hotels-link.html key="pia-arena-mm" %}
+{% include venue-hotels.html key="pia-arena-mm" limit=3 top=true %}{% include hotels-link.html key="pia-arena-mm" %}{% include travel-pack.html key="pia-arena-mm" %}
 
 <h2 id="v-kobe-world-kinen-hall">🏟 ワールド記念ホール（2027年4月24日（土）・25日（日））</h2>
 
@@ -212,7 +212,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
   </div>
 </div>
 
-{% include venue-hotels.html key="kobe-world-kinen-hall" limit=3 top=true %}{% include hotels-link.html key="kobe-world-kinen-hall" %}
+{% include venue-hotels.html key="kobe-world-kinen-hall" limit=3 top=true %}{% include hotels-link.html key="kobe-world-kinen-hall" %}{% include travel-pack.html key="kobe-world-kinen-hall" %}
 
 <h2 id="v-ariake-arena">🏟 有明アリーナ（2027年5月8日（土）・9日（日））</h2>
 
@@ -238,7 +238,7 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
   </div>
 </div>
 
-{% include venue-hotels.html key="ariake-arena" limit=3 top=true %}{% include hotels-link.html key="ariake-arena" %}
+{% include venue-hotels.html key="ariake-arena" limit=3 top=true %}{% include hotels-link.html key="ariake-arena" %}{% include travel-pack.html key="ariake-arena" %}
 
 <h2 id="goods">🛍 グッズ</h2>
 
@@ -259,6 +259,8 @@ thumbnail: /assets/img/posts/momoclo-arena-tour-2027-vogue-and-romance/thumb.web
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/momoclo-first-live/">ももクロのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="momoclo" %}
 
 {% include live-list.html group="momoclo" title="ももいろクローバーZのこれからの公演（参戦ガイド）" %}
 

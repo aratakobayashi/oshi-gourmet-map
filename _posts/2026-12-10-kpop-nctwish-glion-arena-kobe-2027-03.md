@@ -2,7 +2,7 @@
 layout: post
 title: NCT WISH（エヌシーティーウィッシュ） GLION ARENA KOBE公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: '『NCT WISH 2nd CONCERT TOUR ''INTO THE WISH : Face Our WISH'' IN JAPAN』のGLION ARENA KOBE公演（2027年3月5日（金）・6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の公式発表です。'
@@ -127,14 +127,13 @@ thumbnail: /assets/img/posts/kpop-nctwish-glion-arena-kobe-2027-03/thumb.webp
 
 <p>GLION ARENA KOBE公演のチケットの受付です（2026年12月10日時点の公式発表）。</p>
 
-<ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
-</ol>
-<details class="tk-done"><summary>終わった受付（2）</summary>
+
+<details class="tk-done"><summary>終わった受付（4）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-04T15:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット最速先行</b><span class="tk__p">11月4日（水）15:00〜11月16日（月）23:59</span><span class="tk__w">ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）・当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137082" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-done" data-s="2026-12-02T15:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット2次先行</b><span class="tk__p">12月2日（水）15:00〜12月9日（水）23:59</span><span class="tk__w">「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める。同行者は会員でなくてよい）・当落発表・入金は12月18日12:00から（入金は12月21日23:59まで）</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137591" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">3歳以上はチケットが必要で、3歳未満は入れません。1公演4枚まで。チケットはスマートフォンのアプリ「AnyPASS」で受け取り、同行者にはAnyPASSで分配します（同行者もAnyPASSの登録が必要）。ステージサイド席は、メインステージのパフォーマンスや映像が見えない可能性が高い席です。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -199,7 +198,7 @@ thumbnail: /assets/img/posts/kpop-nctwish-glion-arena-kobe-2027-03/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="glion-arena-kobe" %}{% include hotels-link.html key="glion-arena-kobe" %}
+{% include venue-hotels.html key="glion-arena-kobe" %}{% include hotels-link.html key="glion-arena-kobe" %}{% include travel-pack.html key="glion-arena-kobe" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -213,6 +212,8 @@ thumbnail: /assets/img/posts/kpop-nctwish-glion-arena-kobe-2027-03/thumb.webp
   <li><a href="/guide/glion-arena-kobe/">GLION ARENA KOBE ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'kpop-nctwish-into-the-wish-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}">エヌシーティーウィッシュ アリーナツアー2027「Face Our WISH」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
+
+{% include album-buy.html group="kpop_nctwish" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はGLION ARENA KOBEの公式サイトにもとづきます。</p>
 

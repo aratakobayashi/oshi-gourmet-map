@@ -2,7 +2,7 @@
 layout: post
 title: Number_i（ナンバーアイ） LIVE TOUR No.III 2026-2027まとめ｜京セラドーム大阪・東京ドーム・バンテリンドーム ナゴヤ・みずほPayPayドーム福岡の日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: Number_i LIVE TOUR No.Ⅲ（京セラドーム大阪 2026年12月2日（水）、東京ドーム 2026年12月9日（水）・10日（木）、バンテリンドーム ナゴヤ 2027年1月9日（土）・10日（日）・11日（月）、みずほPayPayドーム福岡 2027年1月16日（土）・17日（日））の日程と会場、会場ごとの近い宿と近くのNumber_iの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -132,11 +132,11 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
 <div class="pf fl" style="--pc:#111827">
 
 <section class="fl-hero" aria-label="次の公演">
-  <p class="fl-hero__k">NEXT · 東京ドーム</p>
+  <p class="fl-hero__k">NEXT · バンテリンドーム ナゴヤ</p>
   <p class="fl-hero__v">No.Ⅲ</p>
   <p class="fl-hero__t">Number_i LIVE TOUR No.Ⅲ　4会場・9公演</p>
-  <div class="fl-hero__days"><div><b>12.9</b><small>水</small></div><div><b>12.10</b><small>木</small></div></div>
-  <p class="live-cd" data-d="2026-12-09" data-e="2026-12-10"><b>公演日</b>2026年12月9日（水）・10日（木）</p>
+  <div class="fl-hero__days"><div><b>1.9</b><small>土</small></div><div><b>1.10</b><small>日</small></div><div><b>1.11</b><small>月</small></div></div>
+  <p class="live-cd" data-d="2027-01-09" data-e="2027-01-11"><b>公演日</b>2027年1月9日（土）・10日（日）・11日（月）</p>
 </section>
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#tickets">🎫 チケット</a><a class="chip chip--area" href="#v-kyocera-dome-osaka">🏟 京セラドーム大阪</a><a class="chip chip--area" href="#v-tokyo-dome">🏟 東京ドーム</a><a class="chip chip--area" href="#v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ</a><a class="chip chip--area" href="#v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡</a><a class="chip chip--area" href="#goods">🛍 グッズ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
@@ -147,8 +147,8 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
 
 <ol class="tl-sched">
   <li class="is-past"><span class="tl-d"><b>12.2</b><small>水</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2026-12-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-10' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>1.9</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>1.10</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>1回目 開場 10:30／開演 12:30、2回目 開場 17:00／開演 19:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>1.11</b><small>月</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'numberi' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2027-01-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="ナンバーアイ バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
@@ -232,7 +232,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <h2 id="v-tokyo-dome">🏟 東京ドーム（2026年12月9日（水）・10日（木））</h2>
 
@@ -258,7 +258,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <h2 id="v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ（2027年1月9日（土）・10日（日）・11日（月））</h2>
 
@@ -282,7 +282,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <h2 id="v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡（2027年1月16日（土）・17日（日））</h2>
 
@@ -302,7 +302,7 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}
+{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}{% include travel-pack.html key="mizuho-paypay-dome" %}
 
 <h2 id="goods">🛍 グッズ</h2>
 
@@ -327,6 +327,8 @@ thumbnail: /assets/img/posts/numberi-live-tour-no3-2026/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/numberi-first-live/">ナンバーアイのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="numberi" %}
 
 {% include live-list.html group="numberi" title="Number_iのこれからの公演（参戦ガイド）" %}
 

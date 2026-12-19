@@ -1,0 +1,14 @@
+{%- comment -%}
+  グループの CD・円盤を楽天ブックスで探す箱。データは _data/group_album.json（build_site_data.py が scripts/first_live_data の album と scripts/album_extra.json から作る）。
+  使い方: {% include album-buy.html group="snowman" %}（参戦ガイド・ツアーまとめ・紹介ページ・メンバー別記事）。データのないグループは何も出さない。
+  感想・おすすめ・値段は書かない（形態と値段はリンク先で）
+{%- endcomment -%}
+{%- assign _al = site.data.group_album[include.group] -%}
+{%- if _al -%}
+{%- if _al.t != "" -%}{%- capture _alt %}{{ _al.n }}の{{ _al.label }}『{{ _al.t }}』を探す{% endcapture -%}
+{%- assign _aln = "形態（通常盤・初回盤など）と値段は、リンク先で確かめてください。" -%}
+{%- else -%}{%- capture _alt %}{{ _al.n }}のCD・Blu-ray・DVDを探す{% endcapture -%}
+{%- assign _aln = "新しい作品・形態・値段は、リンク先で確かめてください。" -%}{%- endif -%}
+{%- capture _all %}楽天ブックスで探す|{{ _al.u }}{% endcapture -%}
+{% include buy-box.html title=_alt note=_aln links=_all %}
+{%- endif -%}

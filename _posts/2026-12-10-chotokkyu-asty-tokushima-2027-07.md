@@ -2,7 +2,7 @@
 layout: post
 title: 超特急 アスティとくしま公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: 『超特急 BULLET TRAIN FUN CLUB ARENA TOUR 2027』のアスティとくしま公演（2027年7月17日（土）・18日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に超特急のメンバーが行ったお店が1軒をまとめました。日程は2026年12月10日時点の公式発表です。
@@ -127,9 +127,12 @@ thumbnail: /assets/img/posts/chotokkyu-asty-tokushima-2027-07/thumb.webp
 
 <p>アスティとくしま公演のチケットの受付です（2026年12月10日時点の公式発表）。</p>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">指定席・着席指定席は1会員1公演4枚まで、ファミリー号車席は2〜4枚（中学生以下の子どもと18歳以上の大人が1人ずつ以上いることが条件）。同じ公演への申し込みは1会員1回まで。3歳以上はチケットが必要です。お知らせの一覧では締め切りが「12月13日 11:59」と表示されているので、早めに申し込むと安心です。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="access">会場への行き方</h2>
@@ -197,7 +200,7 @@ thumbnail: /assets/img/posts/chotokkyu-asty-tokushima-2027-07/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="asty-tokushima" %}{% include hotels-link.html key="asty-tokushima" %}
+{% include venue-hotels.html key="asty-tokushima" %}{% include hotels-link.html key="asty-tokushima" %}{% include travel-pack.html key="asty-tokushima" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -213,6 +216,8 @@ thumbnail: /assets/img/posts/chotokkyu-asty-tokushima-2027-07/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'chotokkyu-fc-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">超特急 FCアリーナツアー2027（BULLET TRAIN FUN CLUB ARENA TOUR）まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.chotokkyu.u }}">超特急のお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="chotokkyu" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はアスティとくしまの公式サイトにもとづきます。</p>
 

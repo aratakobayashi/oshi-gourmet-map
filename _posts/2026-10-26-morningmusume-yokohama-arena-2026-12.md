@@ -2,7 +2,7 @@
 layout: post
 title: モーニング娘。'26 横浜アリーナ公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-11-25'
 checked_label: 公演の日程と会場のルール
 description: 『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』の横浜アリーナ公演（2026年12月11日（金））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年11月25日時点の公式発表です。
@@ -69,7 +69,7 @@ thumbnail: /assets/img/posts/morningmusume-yokohama-arena-2026-12/thumb.webp
 
 <p class="live-cd" data-d="2026-12-11" data-e="2026-12-11"><b>公演日</b>2026年12月11日（金）</p>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#after">公演のあと</a><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
 {% include venue-hotels.html key="yokohama-arena" limit=3 top=true %}{% include hotels-link.html key="yokohama-arena" %}
 
@@ -150,7 +150,7 @@ thumbnail: /assets/img/posts/morningmusume-yokohama-arena-2026-12/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="yokohama-arena" %}{% include hotels-link.html key="yokohama-arena" %}
+{% include venue-hotels.html key="yokohama-arena" %}{% include hotels-link.html key="yokohama-arena" %}{% include travel-pack.html key="yokohama-arena" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -164,6 +164,8 @@ thumbnail: /assets/img/posts/morningmusume-yokohama-arena-2026-12/thumb.webp
   <li><a href="/guide/yokohama-arena/">横浜アリーナ ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
   <li><a href="{{ site.data.group_ix.morningmusume.u }}">モーニング娘。'26のお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="morningmusume" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は横浜アリーナの公式サイトにもとづきます。</p>
 

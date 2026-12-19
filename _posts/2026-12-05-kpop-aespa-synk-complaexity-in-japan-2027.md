@@ -2,7 +2,7 @@
 layout: post
 title: 'aespa ドームツアー2027「SYNK : COMPLæXITY」まとめ｜東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル'
 date: '2026-12-05'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: '2027 aespa LIVE TOUR – SYNK : COMPLæXITY in JAPAN（東京ドーム 2027年3月6日（土）・7日（日）、京セラドーム大阪 2027年4月3日（土）・4日（日））の日程と会場、会場ごとの近い宿と近くのaespaの聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。'
@@ -106,13 +106,13 @@ thumbnail: /assets/img/posts/kpop-aespa-synk-complaexity-in-japan-2027/thumb.web
 <h3 class="fl-h3">東京ドーム（2027年3月6日（土）・7日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">SMTOWN OFFICIAL JAPANチケット先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">SMTOWN OFFICIAL JAPANにログインして申し込む・全席指定（プレミアムシートへのアップグレードの対象外）</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-smtown/" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-open" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">ファンクラブ2次先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」会員（同行者は会員でなくてよい）・全席指定</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-fc02/" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">受付の日程は後日発表</span><span class="tk__w">ファンクラブ最速先行・2次先行で全席指定に当選・入金した人・プレミアムシート（アリーナ席保証・サウンドチェックイベント・会場グッズ売場の優先入場レーン）</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-premiumseat/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（3）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-16T18:00" data-e="2026-11-29T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ最速先行（抽選）</b><span class="tk__p">11月16日（月）18:00〜11月29日（日）23:59</span><span class="tk__w">「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」会員（同行者は会員でなくてよい）・全席指定</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-fc/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ2次先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」会員（同行者は会員でなくてよい）・全席指定</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-fc02/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">SMTOWN OFFICIAL JAPANチケット先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">SMTOWN OFFICIAL JAPANにログインして申し込む・全席指定（プレミアムシートへのアップグレードの対象外）</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-smtown/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -120,13 +120,13 @@ thumbnail: /assets/img/posts/kpop-aespa-synk-complaexity-in-japan-2027/thumb.web
 <h3 class="fl-h3">京セラドーム大阪（2027年4月3日（土）・4日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">SMTOWN OFFICIAL JAPANチケット先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">SMTOWN OFFICIAL JAPANにログインして申し込む・全席指定（プレミアムシートへのアップグレードの対象外）</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-smtown/" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-open" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">ファンクラブ2次先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」会員（同行者は会員でなくてよい）・全席指定</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-fc02/" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">受付の日程は後日発表</span><span class="tk__w">ファンクラブ最速先行・2次先行で全席指定に当選・入金した人・プレミアムシート（アリーナ席保証・サウンドチェックイベント・会場グッズ売場の優先入場レーン）</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-premiumseat/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（3）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-16T18:00" data-e="2026-11-29T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ最速先行（抽選）</b><span class="tk__p">11月16日（月）18:00〜11月29日（日）23:59</span><span class="tk__w">「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」会員（同行者は会員でなくてよい）・全席指定</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-fc/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ2次先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">「aespa OFFICIAL FANCLUB「MY-J」 MEMBERSHIP (JP)」会員（同行者は会員でなくてよい）・全席指定</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-fc02/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-30T18:00" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">SMTOWN OFFICIAL JAPANチケット先行（抽選）</b><span class="tk__p">11月30日（月）18:00〜12月13日（日）23:59</span><span class="tk__w">SMTOWN OFFICIAL JAPANにログインして申し込む・全席指定（プレミアムシートへのアップグレードの対象外）</span><a class="tk__go" href="https://aespa-official.jp/news/dometour2027-smtown/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">1人1公演につき1申し込み4枚まで。3歳以上はチケットが必要で、3歳未満は入れません。ファンクラブ先行はticket boardのケータイ電子チケットだけで、電子チケット1枚につきスマートフォン1台が必要です（同行者も）。申し込みにはWeverse Accountに登録したメールアドレスと、ファンクラブに登録した生年月日（8桁）を使います。譲渡はできません。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -155,7 +155,7 @@ thumbnail: /assets/img/posts/kpop-aespa-synk-complaexity-in-japan-2027/thumb.web
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <h2 id="v-kyocera-dome-osaka">🏟 京セラドーム大阪（2027年4月3日（土）・4日（日））</h2>
 
@@ -175,7 +175,7 @@ thumbnail: /assets/img/posts/kpop-aespa-synk-complaexity-in-japan-2027/thumb.web
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -192,6 +192,8 @@ thumbnail: /assets/img/posts/kpop-aespa-synk-complaexity-in-japan-2027/thumb.web
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/kpop-aespa-first-live/">aespaのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="kpop_aespa" %}
 
 {% include live-list.html group="kpop_aespa" title="aespaのこれからの公演（参戦ガイド）" %}
 

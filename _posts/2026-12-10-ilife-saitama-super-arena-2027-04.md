@@ -2,7 +2,7 @@
 layout: post
 title: iLiFE!（アイライフ） GMOアリーナさいたま公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: 『iLiFE! 全国ツアー「JAPANLiFE!」』のGMOアリーナさいたま公演（2027年4月6日（火））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の発表です。
@@ -158,7 +158,7 @@ thumbnail: /assets/img/posts/ilife-saitama-super-arena-2027-04/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="saitama-super-arena" %}{% include hotels-link.html key="saitama-super-arena" %}
+{% include venue-hotels.html key="saitama-super-arena" %}{% include hotels-link.html key="saitama-super-arena" %}{% include travel-pack.html key="saitama-super-arena" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -171,6 +171,8 @@ thumbnail: /assets/img/posts/ilife-saitama-super-arena-2027-04/thumb.webp
 <ul>
   <li><a href="/guide/saitama-super-arena/">GMOアリーナさいたま ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
 </ul>
+
+{% include album-buy.html group="ilife" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はGMOアリーナさいたまの公式サイトにもとづきます。</p>
 

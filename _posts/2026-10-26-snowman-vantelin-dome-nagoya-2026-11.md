@@ -2,7 +2,7 @@
 layout: post
 title: Snow Man バンテリンドーム ナゴヤ公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-11-26'
 checked_label: 公演の日程と会場のルール
 description: 『Snow Man DOME TOUR 2026-2027 ALL SUITE』のバンテリンドーム ナゴヤ公演（2026年11月26日（木）・27日（金）・28日（土）・29日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にSnow Manのメンバーが行ったお店が5軒をまとめました。日程は2026年11月26日時点の公式発表です。
@@ -181,7 +181,7 @@ thumbnail: /assets/img/posts/snowman-vantelin-dome-nagoya-2026-11/thumb.webp
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="7efac0da" %}<span class="wr__k"></span><b class="wr__name">覚王山とんかつ わだ福</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／阿部亮平／上ヒレ御膳（阿部）（名古屋市・会場から約2.1km）</span><span class="wr__more"><span class="wr__seat">席：個室</span></span>{% include wr-close.html id="7efac0da" %}</li>
+  <li class="wr">{% include wr-open.html id="7efac0da" %}<span class="wr__k"></span><b class="wr__name">覚王山とんかつ わだ福</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／阿部亮平／上ヒレ御膳（阿部）（名古屋市・会場から約2.1km）</span>{% include wr-close.html id="7efac0da" %}</li>
 
   <li class="wr">{% include wr-open.html id="snowman-1af405c2-20180627" %}<span class="wr__k">2018.6</span><b class="wr__name">立食いめん処 吉野屋</b><span class="wr__t">「Snow Man 佐久間企画【名古屋めし】デカ盛り＆珍デザート巡り！メンバーの胃…」／岩本照・深澤辰哉・渡辺翔太・阿部亮平ほか／きしめん（大盛）（名古屋市 中区新栄・会場から約3.0km）</span>{% include wr-close.html id="snowman-1af405c2-20180627" %}</li>
 
@@ -211,7 +211,7 @@ thumbnail: /assets/img/posts/snowman-vantelin-dome-nagoya-2026-11/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -227,6 +227,8 @@ thumbnail: /assets/img/posts/snowman-vantelin-dome-nagoya-2026-11/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'snowman-dome-tour-2026-2027-all-suite' %}{{ p.url }}{% endif %}{% endfor %}">Snow Man 5大ドームツアー2026-2027「ALL SUITE」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.snowman.u }}">Snow Manのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="snowman" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はバンテリンドーム ナゴヤの公式サイトにもとづきます。</p>
 

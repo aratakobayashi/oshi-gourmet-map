@@ -2,7 +2,7 @@
 layout: post
 title: 私立恵比寿中学（エビ中） 東京ガーデンシアター公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
 description: 私立恵比寿中学『大学芸会2027 This is GR8』の東京ガーデンシアター公演（2027年2月6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に私立恵比寿中学のメンバーが行ったお店が2軒をまとめました。日程は2026年12月8日時点の公式発表です。
@@ -205,7 +205,7 @@ thumbnail: /assets/img/posts/ebichu-tokyo-garden-theater-2027-02/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-garden-theater" %}{% include hotels-link.html key="tokyo-garden-theater" %}
+{% include venue-hotels.html key="tokyo-garden-theater" %}{% include hotels-link.html key="tokyo-garden-theater" %}{% include travel-pack.html key="tokyo-garden-theater" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -220,6 +220,8 @@ thumbnail: /assets/img/posts/ebichu-tokyo-garden-theater-2027-02/thumb.webp
   <li><a href="/guide/ebichu-first-live/">エビ中のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.ebichu.u }}">私立恵比寿中学のお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="ebichu" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は東京ガーデンシアターの公式サイトにもとづきます。</p>
 

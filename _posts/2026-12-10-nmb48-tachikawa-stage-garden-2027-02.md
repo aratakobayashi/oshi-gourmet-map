@@ -2,7 +2,7 @@
 layout: post
 title: NMB48 立川ステージガーデン公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: 『NMB48 LIVE 2027 〜結局、私でしょ？♡〜』の立川ステージガーデン公演（2027年2月11日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の公式発表です。
@@ -99,9 +99,12 @@ thumbnail: /assets/img/posts/nmb48-tachikawa-stage-garden-2027-02/thumb.webp
 
 <p>立川ステージガーデン公演のチケットの受付です（2026年12月10日時点の公式発表）。</p>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-28T12:00" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">NMB48オフィシャル先行（チケットぴあ・抽選）</b><span class="tk__p">11月28日（土）12:00〜12月13日（日）23:59</span><span class="tk__w">受付はチケットぴあ（公式のお知らせにある受付ページから申し込む）・指定席・女性エリア席・カメコ席・U-22指定席・着席指定席・車椅子エリア（それぞれグッズ付きもあり）。1申し込み4枚まで。当選発表は12月17日15:00</span><a class="tk__go" href="https://news.nmb48.com/event/20261128/120028.html" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-28T12:00" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">NMB48オフィシャル先行（チケットぴあ・抽選）</b><span class="tk__p">11月28日（土）12:00〜12月13日（日）23:59</span><span class="tk__w">受付はチケットぴあ（公式のお知らせにある受付ページから申し込む）・指定席・女性エリア席・カメコ席・U-22指定席・着席指定席・車椅子エリア（それぞれグッズ付きもあり）。1申し込み4枚まで。当選発表は12月17日15:00</span><a class="tk__go" href="https://news.nmb48.com/event/20261128/120028.html" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">チケットはセブン-イレブン・ファミリーマートで発券します。券面に申し込んだ人の名前が入り、入場のときにランダムで本人確認があるので、同行者も含めて本人確認書類（顔写真付きなら1点）を持っていきます。1人1枚チケットが必要です。U-22指定席は22歳以下が対象で、入場のときに年齢を確かめます。女性エリア席は女性だけです。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="access">会場への行き方</h2>
@@ -163,7 +166,7 @@ thumbnail: /assets/img/posts/nmb48-tachikawa-stage-garden-2027-02/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tachikawa-stage-garden" %}{% include hotels-link.html key="tachikawa-stage-garden" %}
+{% include venue-hotels.html key="tachikawa-stage-garden" %}{% include hotels-link.html key="tachikawa-stage-garden" %}{% include travel-pack.html key="tachikawa-stage-garden" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -177,6 +180,8 @@ thumbnail: /assets/img/posts/nmb48-tachikawa-stage-garden-2027-02/thumb.webp
   <li><a href="/guide/tachikawa-stage-garden/">立川ステージガーデン ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
   <li><a href="{{ site.data.group_ix.nmb48.u }}">NMB48のお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="nmb48" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は立川ステージガーデンの公式サイトにもとづきます。</p>
 

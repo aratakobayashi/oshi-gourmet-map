@@ -194,7 +194,7 @@ def build(name):
                  + (f'    {{% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={hj}" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}}\n' if hj else '')
                  + f'    {{% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query={urllib.parse.quote(hk)}" label="楽天トラベルで探す" class="btn" service="rakuten" %}}\n'
                  '  </div>\n</div>')
-        b.append(f'{{% include venue-hotels.html key="{key}" limit=3 top=true %}}{{% include hotels-link.html key="{key}" %}}')
+        b.append(f'{{% include venue-hotels.html key="{key}" limit=3 top=true %}}{{% include hotels-link.html key="{key}" %}}{{% include travel-pack.html key="{key}" %}}')
 
 
     if d.get('goods'):
@@ -218,6 +218,7 @@ def build(name):
         b.append('<ul class="setl-top">' + ''.join(f'<li>{esc(t)}</li>' for t in fd['setlist']['top']) + '</ul>')
         b.append(f'<div class="pf-cta">\n  <p>{esc(gl)}のライブにはじめて行く人へ</p>\n  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>\n'
                  f'  <a class="btn" href="/guide/{fl}/">{esc(aka or gl)}のライブ初参戦ガイド（ペンライトの色・コール）</a>\n</div>')
+    b.append(f'{{% include album-buy.html group="{g}" %}}')   # CD・円盤（_data/group_album.json にあるグループだけ）
     b.append(f'{{% include live-list.html group="{g}" title="{esc(gl)}のこれからの公演（参戦ガイド）" %}}')
     _src = d.get('source_note') or f'{esc(gl)}公式サイトの発表'   # 公式サイトを読めないグループは「大手報道と公式YouTube」など
     b.append(f'<p class="note">このページは{ckl}に、{_src}で確かめた内容です。会場のポイントは各会場の公式サイトにもとづく会場ガイドから、宿は楽天トラベルの情報です。</p>')

@@ -1,0 +1,7 @@
+{
+  "_note": "CD・円盤の箱（_includes/album-buy.html）のうち、scripts/first_live_data に album がないグループ。t が空なら「<名前>のCD・Blu-ray・DVDを探す」（楽天ブックスの検索）。CDを出していないグループ（ACEes・B&ZAI など）は入れない。名前が変わったグループ（関ジャニ∞・KinKi Kids など）は確かめてから足す",
+  "keytolit": {"n": "KEY TO LIT", "t": "KEY TERUYA2 ～キテルヤツ～", "label": "デビューシングル", "q": "KEY TO LIT KEY TERUYA2"},
+  "timelesz": {"n": "timelesz", "t": ""},
+  "west": {"n": "WEST.", "t": ""},
+  "agroup": {"n": "Aぇ! group", "t": ""}
+}

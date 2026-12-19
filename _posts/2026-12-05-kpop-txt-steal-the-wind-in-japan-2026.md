@@ -2,7 +2,7 @@
 layout: post
 title: TOMORROW X TOGETHER（TXT） ドームツアー「STEAL THE WIND」まとめ｜みずほPayPayドーム福岡・東京ドーム・京セラドーム大阪・バンテリンドーム ナゴヤの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN（みずほPayPayドーム福岡 2026年12月19日（土）・20日（日）、東京ドーム 2027年1月7日（木）・8日（金）、京セラドーム大阪 2027年1月30日（土）・31日（日）、バンテリンドーム ナゴヤ 2027年2月20日（土）・21日（日））の日程と会場、会場ごとの近い宿、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
@@ -229,7 +229,7 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}
+{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}{% include travel-pack.html key="mizuho-paypay-dome" %}
 
 <h2 id="v-tokyo-dome">🏟 東京ドーム（2027年1月7日（木）・8日（金））</h2>
 
@@ -249,7 +249,7 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <h2 id="v-kyocera-dome-osaka">🏟 京セラドーム大阪（2027年1月30日（土）・31日（日））</h2>
 
@@ -269,7 +269,7 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <h2 id="v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ（2027年2月20日（土）・21日（日））</h2>
 
@@ -289,7 +289,7 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -306,6 +306,8 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/kpop-txt-first-live/">TXTのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="kpop_txt" %}
 
 {% include live-list.html group="kpop_txt" title="TOMORROW X TOGETHERのこれからの公演（参戦ガイド）" %}
 

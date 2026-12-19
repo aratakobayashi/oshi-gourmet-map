@@ -2,7 +2,7 @@
 layout: post
 title: 超特急 FCアリーナツアー2027（BULLET TRAIN FUN CLUB ARENA TOUR）まとめ｜広島・仙台・富山・神戸・徳島・代々木ほか全9会場の日程・時刻・セトリ・近くのホテル
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程
 description: BULLET TRAIN FUN CLUB ARENA TOUR 2027（広島サンプラザホール 2027年5月29日（土）・30日（日）、ゼビオアリーナ仙台 2027年6月12日（土）・13日（日）、YKK AP ARENA 2027年6月26日（土）・27日（日）、ワールド記念ホール 2027年7月10日（土）・11日（日）、アスティとくしま 2027年7月17日（土）・18日（日）、国立代々木競技場第一体育館 2027年8月7日（土）・8日（日））の日程と会場、会場ごとの近い宿と近くの超特急の聖地、公演のあとのセットリストをまとめました。日程は2026年12月10日時点の公式発表です。
@@ -217,44 +217,62 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
 
 <h3 class="fl-h3">広島サンプラザホール（2027年5月29日（土）・30日（日））</h3>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h3 class="fl-h3">ゼビオアリーナ仙台（2027年6月12日（土）・13日（日））</h3>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h3 class="fl-h3">YKK AP ARENA（2027年6月26日（土）・27日（日））</h3>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h3 class="fl-h3">ワールド記念ホール（2027年7月10日（土）・11日（日））</h3>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h3 class="fl-h3">アスティとくしま（2027年7月17日（土）・18日（日））</h3>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h3 class="fl-h3">国立代々木競技場第一体育館（2027年8月7日（土）・8日（日））</h3>
 
+
+<details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-26T21:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">『夢の青春8きっぷ』会員限定先行（抽選）</b><span class="tk__p">11月26日（木）21:30〜12月13日（日）23:59</span><span class="tk__w">申し込む人・同行者とも『夢の青春8きっぷ』（ファンクラブ）の会員。公演の日まで会員を続ける・指定席・ファミリー号車席・着席指定席</span><a class="tk__go" href="https://bullettrain.jp/news/detail/110286" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
+</details>
 <p class="note">指定席・着席指定席は1会員1公演4枚まで、ファミリー号車席は2〜4枚（中学生以下の子どもと18歳以上の大人が1人ずつ以上いることが条件）。同じ公演への申し込みは1会員1回まで。3歳以上はチケットが必要です。お知らせの一覧では締め切りが「12月13日 11:59」と表示されているので、早めに申し込むと安心です。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="v-hiroshima-sunplaza-hall">🏟 広島サンプラザホール（2027年5月29日（土）・30日（日））</h2>
@@ -275,7 +293,7 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="hiroshima-sunplaza-hall" limit=3 top=true %}{% include hotels-link.html key="hiroshima-sunplaza-hall" %}
+{% include venue-hotels.html key="hiroshima-sunplaza-hall" limit=3 top=true %}{% include hotels-link.html key="hiroshima-sunplaza-hall" %}{% include travel-pack.html key="hiroshima-sunplaza-hall" %}
 
 <h2 id="v-xebio-arena-sendai">🏟 ゼビオアリーナ仙台（2027年6月12日（土）・13日（日））</h2>
 
@@ -295,7 +313,7 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="xebio-arena-sendai" limit=3 top=true %}{% include hotels-link.html key="xebio-arena-sendai" %}
+{% include venue-hotels.html key="xebio-arena-sendai" limit=3 top=true %}{% include hotels-link.html key="xebio-arena-sendai" %}{% include travel-pack.html key="xebio-arena-sendai" %}
 
 <h2 id="v-ykk-ap-arena">🏟 YKK AP ARENA（2027年6月26日（土）・27日（日））</h2>
 
@@ -315,7 +333,7 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="ykk-ap-arena" limit=3 top=true %}{% include hotels-link.html key="ykk-ap-arena" %}
+{% include venue-hotels.html key="ykk-ap-arena" limit=3 top=true %}{% include hotels-link.html key="ykk-ap-arena" %}{% include travel-pack.html key="ykk-ap-arena" %}
 
 <h2 id="v-kobe-world-kinen-hall">🏟 ワールド記念ホール（2027年7月10日（土）・11日（日））</h2>
 
@@ -335,7 +353,7 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kobe-world-kinen-hall" limit=3 top=true %}{% include hotels-link.html key="kobe-world-kinen-hall" %}
+{% include venue-hotels.html key="kobe-world-kinen-hall" limit=3 top=true %}{% include hotels-link.html key="kobe-world-kinen-hall" %}{% include travel-pack.html key="kobe-world-kinen-hall" %}
 
 <h2 id="v-asty-tokushima">🏟 アスティとくしま（2027年7月17日（土）・18日（日））</h2>
 
@@ -359,7 +377,7 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="asty-tokushima" limit=3 top=true %}{% include hotels-link.html key="asty-tokushima" %}
+{% include venue-hotels.html key="asty-tokushima" limit=3 top=true %}{% include hotels-link.html key="asty-tokushima" %}{% include travel-pack.html key="asty-tokushima" %}
 
 <h2 id="v-yoyogi-national-gymnasium">🏟 国立代々木競技場第一体育館（2027年8月7日（土）・8日（日））</h2>
 
@@ -385,7 +403,7 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}
+{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}{% include travel-pack.html key="yoyogi-national-gymnasium" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -402,6 +420,8 @@ thumbnail: /assets/img/posts/chotokkyu-fc-arena-tour-2027/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/chotokkyu-first-live/">超特急のライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="chotokkyu" %}
 
 {% include live-list.html group="chotokkyu" title="超特急のこれからの公演（参戦ガイド）" %}
 
