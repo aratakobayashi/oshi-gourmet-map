@@ -2,7 +2,7 @@
 layout: post
 title: ATEEZ（エイティーズ） ワールドツアー「ZERO TO ALL」日本公演2027まとめ｜代々木・神戸の日程・時刻・セトリ・近くのホテル
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
@@ -121,7 +121,7 @@ thumbnail: /assets/img/posts/kpop-ateez-zero-to-all-japan-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}
+{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}{% include travel-pack.html key="yoyogi-national-gymnasium" %}
 
 <h2 id="v-glion-arena-kobe">🏟 GLION ARENA KOBE（2027年2月13日（土）・14日（日））</h2>
 
@@ -141,13 +141,15 @@ thumbnail: /assets/img/posts/kpop-ateez-zero-to-all-japan-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}
+{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}{% include travel-pack.html key="glion-arena-kobe" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
 <p>日本公演は2027年2月2日からです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+{% include album-buy.html group="kpop_ateez" %}
 
 {% include live-list.html group="kpop_ateez" title="ATEEZのこれからの公演（参戦ガイド）" %}
 

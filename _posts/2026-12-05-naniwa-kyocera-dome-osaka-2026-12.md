@@ -2,7 +2,7 @@
 layout: post
 title: なにわ男子 京セラドーム大阪公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～』の京セラドーム大阪公演（2026年12月31日（木）・2027年1月1日（金））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から3km以内になにわ男子のメンバーが行ったお店が4軒をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -195,7 +195,7 @@ thumbnail: /assets/img/posts/naniwa-kyocera-dome-osaka-2026-12/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -211,6 +211,8 @@ thumbnail: /assets/img/posts/naniwa-kyocera-dome-osaka-2026-12/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'naniwa-dome-live-2026-2027' %}{{ p.url }}{% endif %}{% endfor %}">なにわ男子 ドームライブ2026-2027「ND⁵+」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.naniwa.u }}">なにわ男子のお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="naniwa" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は京セラドーム大阪の公式サイトにもとづきます。</p>
 

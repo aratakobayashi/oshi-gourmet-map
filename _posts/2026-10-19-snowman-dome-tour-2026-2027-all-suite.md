@@ -2,7 +2,7 @@
 layout: post
 title: Snow Man 5大ドームツアー2026-2027「ALL SUITE」まとめ｜大和ハウス プレミストドーム・バンテリンドーム ナゴヤ・みずほPayPayドーム福岡・東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-19'
 checked_at: '2026-11-26'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
@@ -239,7 +239,7 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="sapporo-dome" limit=3 top=true %}{% include hotels-link.html key="sapporo-dome" %}
+{% include venue-hotels.html key="sapporo-dome" limit=3 top=true %}{% include hotels-link.html key="sapporo-dome" %}{% include travel-pack.html key="sapporo-dome" %}
 
 <h2 id="v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ（2026年11月26日（木）・27日（金）・28日（土）・29日（日））</h2>
 
@@ -251,7 +251,7 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
 
 <h3 class="fl-h3">🍽 会場の近くのSnow Manの聖地（10km以内に5軒）</h3>
 
-<ul class="wrs"><li class="wr">{% include wr-open.html id="7efac0da" %}<span class="wr__k"></span><b class="wr__name">覚王山とんかつ わだ福</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／阿部亮平／上ヒレ御膳（阿部）（名古屋市・会場から約2.1km）</span><span class="wr__more"><span class="wr__seat">席：個室</span></span>{% include wr-close.html id="7efac0da" %}</li><li class="wr">{% include wr-open.html id="snowman-1af405c2-20180627" %}<span class="wr__k">2018.6</span><b class="wr__name">立食いめん処 吉野屋</b><span class="wr__t">「Snow Man 佐久間企画【名古屋めし】デカ盛り＆珍デザート巡り！メンバーの胃…」／岩本照・深澤辰哉・渡辺翔太・阿部亮平ほか／きしめん（大盛）（名古屋市 中区新栄・会場から約3.0km）</span>{% include wr-close.html id="snowman-1af405c2-20180627" %}</li><li class="wr">{% include wr-open.html id="66241ca4" %}<span class="wr__k"></span><b class="wr__name">気晴亭 鶴舞本店</b><span class="wr__t">「Snow Man 佐久間企画【名古屋めし】デカ盛り＆珍デザート巡り！メンバーの胃…」／岩本照・深澤辰哉・渡辺翔太・阿部亮平ほか／でらしゃちほこ丼（名古屋市 中区千代田・会場から約4.0km）</span>{% include wr-close.html id="66241ca4" %}</li></ul>
+<ul class="wrs"><li class="wr">{% include wr-open.html id="7efac0da" %}<span class="wr__k"></span><b class="wr__name">覚王山とんかつ わだ福</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／阿部亮平／上ヒレ御膳（阿部）（名古屋市・会場から約2.1km）</span>{% include wr-close.html id="7efac0da" %}</li><li class="wr">{% include wr-open.html id="snowman-1af405c2-20180627" %}<span class="wr__k">2018.6</span><b class="wr__name">立食いめん処 吉野屋</b><span class="wr__t">「Snow Man 佐久間企画【名古屋めし】デカ盛り＆珍デザート巡り！メンバーの胃…」／岩本照・深澤辰哉・渡辺翔太・阿部亮平ほか／きしめん（大盛）（名古屋市 中区新栄・会場から約3.0km）</span>{% include wr-close.html id="snowman-1af405c2-20180627" %}</li><li class="wr">{% include wr-open.html id="66241ca4" %}<span class="wr__k"></span><b class="wr__name">気晴亭 鶴舞本店</b><span class="wr__t">「Snow Man 佐久間企画【名古屋めし】デカ盛り＆珍デザート巡り！メンバーの胃…」／岩本照・深澤辰哉・渡辺翔太・阿部亮平ほか／でらしゃちほこ丼（名古屋市 中区千代田・会場から約4.0km）</span>{% include wr-close.html id="66241ca4" %}</li></ul>
 
 <p class="tl-seichi"><a href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-11-29' %}{{ p.url }}{% endif %}{% endfor %}#seichi">ほかの2軒も参戦ガイドで見る</a></p>
 
@@ -265,7 +265,7 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <h2 id="v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡（2026年12月4日（金）・5日（土）・6日（日））</h2>
 
@@ -289,7 +289,7 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}
+{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}{% include travel-pack.html key="mizuho-paypay-dome" %}
 
 <h2 id="v-tokyo-dome">🏟 東京ドーム（2026年12月23日（水）・24日（木）・25日（金）・26日（土））</h2>
 
@@ -301,7 +301,7 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
 
 <h3 class="fl-h3">🍽 会場の近くのSnow Manの聖地（3km以内に8軒）</h3>
 
-<ul class="wrs"><li class="wr">{% include wr-open.html id="snowman-09af6680-202605" %}<span class="wr__k">2026.5</span><b class="wr__name">しゃぶ禅 神楽坂店</b><span class="wr__t">「Snow Man【しゃぶしゃぶを食べよう！】ナベが鍋をチョイス！？」／ラウール・渡辺翔太・向井康二・宮舘涼太／しゃぶしゃぶ食べ放題「松」・和風さらだ（新宿区 神楽坂・会場から約1.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：鯛しゃぶ・土瓶蒸し・黒毛和牛炙り刺し</span><span class="wr__seat">席：Snow Manラウールさん・渡辺翔太さん・向井康二さん・宮舘涼太さんがしゃぶ禅神楽坂店で座ったお席は、4人用の掘りごたつの完全個室だと思われます。 お席については相談もできると公式サイトに記載がありました。 掘りごたつのお座敷席は、一人当たり330円の使用料がかかるそうです。予約時にお席の指定もできました。</span></span>{% include wr-close.html id="snowman-09af6680-202605" %}</li><li class="wr">{% include wr-open.html id="e9ac0dc6" %}<span class="wr__k"></span><b class="wr__name">タケウチ 神保町本店</b><span class="wr__t">『それSnow Manにやらせて下さい』／渡辺翔太・阿部亮平／煮込みハンバーグカレー膳（千代田区 神田神保町・会場から約1.2km）</span>{% include wr-close.html id="e9ac0dc6" %}</li><li class="wr">{% include wr-open.html id="snowman-ryuho-kagurazaka" %}<span class="wr__k">2024.12</span><b class="wr__name">龍朋</b><span class="wr__t">「Snow Man【街中華の名店で朝食】急きょ目黒がザクロ狩り!?」／岩本照・阿部亮平・目黒蓮・宮舘涼太／チャーハン(大)・つけ麵（岩本照皆）（新宿区 矢来町・会場から約1.3km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：チャーシュー麺（宮舘涼太）・ラーメン（目黒蓮）・肉野菜炒め（阿部亮平）</span><span class="wr__seat">席：4人が座った席は、入口入って右手エリア、入口から2個目のテーブル席（店内真ん中あたり）。 ショート動画に映っていたお席は、入り口から入って右手のソファ席です。</span></span>{% include wr-close.html id="snowman-ryuho-kagurazaka" %}</li></ul>
+<ul class="wrs"><li class="wr">{% include wr-open.html id="snowman-09af6680-202605" %}<span class="wr__k">2026.5</span><b class="wr__name">しゃぶ禅 神楽坂店</b><span class="wr__t">「Snow Man【しゃぶしゃぶを食べよう！】ナベが鍋をチョイス！？」／ラウール・渡辺翔太・向井康二・宮舘涼太／しゃぶしゃぶ食べ放題「松」・和風さらだ（新宿区 神楽坂・会場から約1.1km）</span>{% include wr-close.html id="snowman-09af6680-202605" %}</li><li class="wr">{% include wr-open.html id="e9ac0dc6" %}<span class="wr__k"></span><b class="wr__name">タケウチ 神保町本店</b><span class="wr__t">『それSnow Manにやらせて下さい』／渡辺翔太・阿部亮平／煮込みハンバーグカレー膳（千代田区 神田神保町・会場から約1.2km）</span>{% include wr-close.html id="e9ac0dc6" %}</li><li class="wr">{% include wr-open.html id="snowman-ryuho-kagurazaka" %}<span class="wr__k">2024.12</span><b class="wr__name">龍朋</b><span class="wr__t">「Snow Man【街中華の名店で朝食】急きょ目黒がザクロ狩り!?」／岩本照・阿部亮平・目黒蓮・宮舘涼太／チャーハン(大)・つけ麵（岩本照皆）（新宿区 矢来町・会場から約1.3km）</span>{% include wr-close.html id="snowman-ryuho-kagurazaka" %}</li></ul>
 
 <p class="tl-seichi"><a href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'snowman' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-26' %}{{ p.url }}{% endif %}{% endfor %}#seichi">ほかの5軒も参戦ガイドで見る</a></p>
 
@@ -315,7 +315,7 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <h2 id="v-kyocera-dome-osaka">🏟 京セラドーム大阪（2027年1月4日（月）・5日（火）・6日（水）・7日（木））</h2>
 
@@ -339,7 +339,7 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <h2 id="goods">🛍 グッズ</h2>
 
@@ -360,6 +360,8 @@ thumbnail: /assets/img/posts/snowman-dome-tour-2026-2027-all-suite/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/snowman-first-live/">Snow Manのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="snowman" %}
 
 {% include live-list.html group="snowman" title="Snow Manのこれからの公演（参戦ガイド）" %}
 

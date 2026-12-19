@@ -2,7 +2,7 @@
 layout: post
 title: BE:FIRST（ビーファースト） 東京ドーム公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: 『BE:FIRST 5th Anniversary DOME TOUR 2027』の東京ドーム公演（2027年1月11日（月）・12日（火））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にBE:FIRSTのメンバーが行ったお店が5軒をまとめました。日程は2026年12月3日時点の公式発表です。
@@ -220,7 +220,7 @@ thumbnail: /assets/img/posts/befirst-tokyo-dome-2027-01/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -236,6 +236,8 @@ thumbnail: /assets/img/posts/befirst-tokyo-dome-2027-01/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'befirst-dome-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">ビーファースト 5th Anniversary DOME TOUR 2027まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.befirst.u }}">BE:FIRSTのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="befirst" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は東京ドームの公式サイトにもとづきます。</p>
 

@@ -2,7 +2,7 @@
 layout: post
 title: BOYNEXTDOOR（ボネクド） ZOZOマリンスタジアム公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: 『BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' ENCORE IN JAPAN』のZOZOマリンスタジアム公演（2027年4月17日（土）・18日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の公式発表です。
@@ -109,7 +109,7 @@ thumbnail: /assets/img/posts/kpop-boynextdoor-zozo-marine-2027-04/thumb.webp
 <p>ZOZOマリンスタジアム公演のチケットの受付です（2026年12月10日時点の公式発表）。</p>
 
 <ol class="tk-list">
-  <li class="tk is-soon" data-s="2026-12-11T13:00" data-e="2026-12-20T23:59"><span class="tk__st">これから</span><b class="tk__n">ONEDOOR Membership (JP) 会員先行（抽選）</b><span class="tk__p">12月11日（金）13:00〜12月20日（日）23:59</span><span class="tk__w">BOYNEXTDOOR GLOBAL OFFICIAL ONEDOOR MEMBERSHIP (JP) の会員（12月20日23:59までに入会すれば申し込める。GLOBALだけの会員は対象外。同行者は会員でなくてよい）・アリーナ指定席・スタンド指定席・ステージ体感席。1会員1公演6枚まで、第3希望まで。結果の確認と入金は12月29日11:00〜2027年1月3日23:00（ローソン・ミニストップだけ）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-11T13:00" data-e="2026-12-20T23:59"><span class="tk__st">受付中</span><b class="tk__n">ONEDOOR Membership (JP) 会員先行（抽選）</b><span class="tk__p">12月11日（金）13:00〜12月20日（日）23:59</span><span class="tk__w">BOYNEXTDOOR GLOBAL OFFICIAL ONEDOOR MEMBERSHIP (JP) の会員（12月20日23:59までに入会すれば申し込める。GLOBALだけの会員は対象外。同行者は会員でなくてよい）・アリーナ指定席・スタンド指定席・ステージ体感席。1会員1公演6枚まで、第3希望まで。結果の確認と入金は12月29日11:00〜2027年1月3日23:00（ローソン・ミニストップだけ）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">ONEDOOR Membership (GLOBAL) 会員先行（抽選）</b><span class="tk__p">詳しくは Weverse のコミュニティで案内（2026年12月10日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">ONEDOOR Membership (JP) 会員2次先行・ローチケ先行・一般発売</b><span class="tk__p">公式ページに「Coming Soon」とあるだけで日程は未発表（2026年12月10日時点）。スタンド後方の「Welcomeシート」の詳細も後日発表</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">VIP席アップグレード抽選受付</b><span class="tk__p">JP会員先行でアリーナ指定席に当選・入金した人が対象。日程は未発表（2026年12月10日時点）。同行者も会員であること</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan" target="_blank" rel="noopener">公式のお知らせ</a></li>
@@ -174,7 +174,7 @@ thumbnail: /assets/img/posts/kpop-boynextdoor-zozo-marine-2027-04/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="zozo-marine" %}{% include hotels-link.html key="zozo-marine" %}
+{% include venue-hotels.html key="zozo-marine" %}{% include hotels-link.html key="zozo-marine" %}{% include travel-pack.html key="zozo-marine" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -187,6 +187,8 @@ thumbnail: /assets/img/posts/kpop-boynextdoor-zozo-marine-2027-04/thumb.webp
 <ul>
   <li><a href="/guide/zozo-marine/">ZOZOマリンスタジアム ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
 </ul>
+
+{% include album-buy.html group="kpop_boynextdoor" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はZOZOマリンスタジアムの公式サイトにもとづきます。</p>
 

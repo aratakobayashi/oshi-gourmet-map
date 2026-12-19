@@ -2,7 +2,7 @@
 layout: post
 title: Travis Japan（トラジャ） コンサートツアー2027「Jewelry Basket」まとめ｜横浜アリーナ・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館・Aichi Sky Expo・LaLa arena TOKYO-BAY・真駒内セキスイハイムアイスアリーナ・大阪城ホール・エコパアリーナの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
@@ -315,7 +315,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="yokohama-arena" limit=3 top=true %}{% include hotels-link.html key="yokohama-arena" %}
+{% include venue-hotels.html key="yokohama-arena" limit=3 top=true %}{% include hotels-link.html key="yokohama-arena" %}{% include travel-pack.html key="yokohama-arena" %}
 
 <h2 id="v-sekisui-heim-super-arena">🏟 セキスイハイムスーパーアリーナ（2027年1月16日（土）・17日（日））</h2>
 
@@ -335,7 +335,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="sekisui-heim-super-arena" limit=3 top=true %}{% include hotels-link.html key="sekisui-heim-super-arena" %}
+{% include venue-hotels.html key="sekisui-heim-super-arena" limit=3 top=true %}{% include hotels-link.html key="sekisui-heim-super-arena" %}{% include travel-pack.html key="sekisui-heim-super-arena" %}
 
 <h2 id="v-marine-messe-fukuoka">🏟 マリンメッセ福岡A館（2027年2月13日（土）・14日（日））</h2>
 
@@ -359,7 +359,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="marine-messe-fukuoka" limit=3 top=true %}{% include hotels-link.html key="marine-messe-fukuoka" %}
+{% include venue-hotels.html key="marine-messe-fukuoka" limit=3 top=true %}{% include hotels-link.html key="marine-messe-fukuoka" %}{% include travel-pack.html key="marine-messe-fukuoka" %}
 
 <h2 id="v-aichi-sky-expo">🏟 Aichi Sky Expo（2027年2月20日（土）・21日（日））</h2>
 
@@ -379,7 +379,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="aichi-sky-expo" limit=3 top=true %}{% include hotels-link.html key="aichi-sky-expo" %}
+{% include venue-hotels.html key="aichi-sky-expo" limit=3 top=true %}{% include hotels-link.html key="aichi-sky-expo" %}{% include travel-pack.html key="aichi-sky-expo" %}
 
 <h2 id="v-lala-arena-tokyo-bay">🏟 LaLa arena TOKYO-BAY（2027年3月26日（金）・27日（土）・28日（日））</h2>
 
@@ -403,7 +403,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="lala-arena-tokyo-bay" limit=3 top=true %}{% include hotels-link.html key="lala-arena-tokyo-bay" %}
+{% include venue-hotels.html key="lala-arena-tokyo-bay" limit=3 top=true %}{% include hotels-link.html key="lala-arena-tokyo-bay" %}{% include travel-pack.html key="lala-arena-tokyo-bay" %}
 
 <h2 id="v-makomanai-ice-arena">🏟 真駒内セキスイハイムアイスアリーナ（2027年4月3日（土）・4日（日））</h2>
 
@@ -423,7 +423,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="makomanai-ice-arena" limit=3 top=true %}{% include hotels-link.html key="makomanai-ice-arena" %}
+{% include venue-hotels.html key="makomanai-ice-arena" limit=3 top=true %}{% include hotels-link.html key="makomanai-ice-arena" %}{% include travel-pack.html key="makomanai-ice-arena" %}
 
 <h2 id="v-osaka-jo-hall">🏟 大阪城ホール（2027年5月1日（土）・2日（日））</h2>
 
@@ -443,7 +443,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="osaka-jo-hall" limit=3 top=true %}{% include hotels-link.html key="osaka-jo-hall" %}
+{% include venue-hotels.html key="osaka-jo-hall" limit=3 top=true %}{% include hotels-link.html key="osaka-jo-hall" %}{% include travel-pack.html key="osaka-jo-hall" %}
 
 <h2 id="v-shizuoka-ecopa-arena">🏟 エコパアリーナ（2027年5月22日（土）・23日（日））</h2>
 
@@ -463,7 +463,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="shizuoka-ecopa-arena" limit=3 top=true %}{% include hotels-link.html key="shizuoka-ecopa-arena" %}
+{% include venue-hotels.html key="shizuoka-ecopa-arena" limit=3 top=true %}{% include hotels-link.html key="shizuoka-ecopa-arena" %}{% include travel-pack.html key="shizuoka-ecopa-arena" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -480,6 +480,8 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/travisjapan-first-live/">トラジャのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="travisjapan" %}
 
 {% include live-list.html group="travisjapan" title="Travis Japanのこれからの公演（参戦ガイド）" %}
 

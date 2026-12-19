@@ -2,7 +2,7 @@
 layout: post
 title: Hey! Say! JUMP みずほPayPayドーム福岡公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『Hey! Say! JUMP DOME TOUR 2026-2027 Juliet』のみずほPayPayドーム福岡公演（2026年12月12日（土）・13日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -82,7 +82,7 @@ thumbnail: /assets/img/posts/heysayjump-mizuho-paypay-dome-2026-12/thumb.webp
 
 <p class="live-cd" data-d="2026-12-12" data-e="2026-12-13"><b>公演日</b>2026年12月12日（土）・13日（日）</p>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#after">公演のあと</a><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
 {% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}
 
@@ -160,7 +160,7 @@ thumbnail: /assets/img/posts/heysayjump-mizuho-paypay-dome-2026-12/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="mizuho-paypay-dome" %}{% include hotels-link.html key="mizuho-paypay-dome" %}
+{% include venue-hotels.html key="mizuho-paypay-dome" %}{% include hotels-link.html key="mizuho-paypay-dome" %}{% include travel-pack.html key="mizuho-paypay-dome" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -176,6 +176,8 @@ thumbnail: /assets/img/posts/heysayjump-mizuho-paypay-dome-2026-12/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'heysayjump-dome-tour-2026-2027-juliet' %}{{ p.url }}{% endif %}{% endfor %}">Hey! Say! JUMP ドームツアー2026-2027「Juliet」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.heysayjump.u }}">Hey! Say! JUMPのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="heysayjump" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はみずほPayPayドーム福岡の公式サイトにもとづきます。</p>
 

@@ -2,7 +2,7 @@
 layout: post
 title: Snow Man 東京ドーム公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-11-26'
 checked_label: 公演の日程と会場のルール
 description: 『Snow Man DOME TOUR 2026-2027 ALL SUITE』の東京ドーム公演（2026年12月23日（水）・24日（木）・25日（金）・26日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から3km以内にSnow Manのメンバーが行ったお店が8軒をまとめました。日程は2026年11月26日時点の公式発表です。
@@ -186,21 +186,21 @@ thumbnail: /assets/img/posts/snowman-tokyo-dome-2026-12/thumb.webp
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="snowman-09af6680-202605" %}<span class="wr__k">2026.5</span><b class="wr__name">しゃぶ禅 神楽坂店</b><span class="wr__t">「Snow Man【しゃぶしゃぶを食べよう！】ナベが鍋をチョイス！？」／ラウール・渡辺翔太・向井康二・宮舘涼太／しゃぶしゃぶ食べ放題「松」・和風さらだ（新宿区 神楽坂・会場から約1.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：鯛しゃぶ・土瓶蒸し・黒毛和牛炙り刺し</span><span class="wr__seat">席：Snow Manラウールさん・渡辺翔太さん・向井康二さん・宮舘涼太さんがしゃぶ禅神楽坂店で座ったお席は、4人用の掘りごたつの完全個室だと思われます。 お席については相談もできると公式サイトに記載がありました。 掘りごたつのお座敷席は、一人当たり330円の使用料がかかるそうです。予約時にお席の指定もできました。</span></span>{% include wr-close.html id="snowman-09af6680-202605" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-09af6680-202605" %}<span class="wr__k">2026.5</span><b class="wr__name">しゃぶ禅 神楽坂店</b><span class="wr__t">「Snow Man【しゃぶしゃぶを食べよう！】ナベが鍋をチョイス！？」／ラウール・渡辺翔太・向井康二・宮舘涼太／しゃぶしゃぶ食べ放題「松」・和風さらだ（新宿区 神楽坂・会場から約1.1km）</span>{% include wr-close.html id="snowman-09af6680-202605" %}</li>
 
   <li class="wr">{% include wr-open.html id="e9ac0dc6" %}<span class="wr__k"></span><b class="wr__name">タケウチ 神保町本店</b><span class="wr__t">『それSnow Manにやらせて下さい』／渡辺翔太・阿部亮平／煮込みハンバーグカレー膳（千代田区 神田神保町・会場から約1.2km）</span>{% include wr-close.html id="e9ac0dc6" %}</li>
 
-  <li class="wr">{% include wr-open.html id="snowman-ryuho-kagurazaka" %}<span class="wr__k">2024.12</span><b class="wr__name">龍朋</b><span class="wr__t">「Snow Man【街中華の名店で朝食】急きょ目黒がザクロ狩り!?」／岩本照・阿部亮平・目黒蓮・宮舘涼太／チャーハン(大)・つけ麵（岩本照皆）（新宿区 矢来町・会場から約1.3km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：チャーシュー麺（宮舘涼太）・ラーメン（目黒蓮）・肉野菜炒め（阿部亮平）</span><span class="wr__seat">席：4人が座った席は、入口入って右手エリア、入口から2個目のテーブル席（店内真ん中あたり）。 ショート動画に映っていたお席は、入り口から入って右手のソファ席です。</span></span>{% include wr-close.html id="snowman-ryuho-kagurazaka" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-ryuho-kagurazaka" %}<span class="wr__k">2024.12</span><b class="wr__name">龍朋</b><span class="wr__t">「Snow Man【街中華の名店で朝食】急きょ目黒がザクロ狩り!?」／岩本照・阿部亮平・目黒蓮・宮舘涼太／チャーハン(大)・つけ麵（岩本照皆）（新宿区 矢来町・会場から約1.3km）</span>{% include wr-close.html id="snowman-ryuho-kagurazaka" %}</li>
 
   <li class="wr">{% include wr-open.html id="567a45e0" %}<span class="wr__k"></span><b class="wr__name">MAJI CURRY 神田神保町店</b><span class="wr__t">『それSnow Manにやらせて下さい』／渡辺翔太・阿部亮平／グランプリカレー（千代田区 神田小川町・会場から約1.3km）</span>{% include wr-close.html id="567a45e0" %}</li>
 
   <li class="wr">{% include wr-open.html id="snowman-welovedonut-20260513" %}<span class="wr__k">2026.5</span><b class="wr__name">WeLoveDonut 神楽坂店</b><span class="wr__t">「Snow Man【アドリブほのぼのドライブ！】舘様さんって何！？」／ラウール・渡辺翔太・向井康二・宮舘涼太（新宿区 神楽坂・会場から約1.5km）</span>{% include wr-close.html id="snowman-welovedonut-20260513" %}</li>
 
-  <li class="wr">{% include wr-open.html id="12891750" %}<span class="wr__k"></span><b class="wr__name">OTOWA FUJIYA</b><span class="wr__t">『それSnow Manにやらせて下さい』／目黒蓮／パイシュークリーム（文京区・会場から約2.5km）</span><span class="wr__more"><span class="wr__seat">席：イートインスペース</span></span>{% include wr-close.html id="12891750" %}</li>
+  <li class="wr">{% include wr-open.html id="12891750" %}<span class="wr__k"></span><b class="wr__name">OTOWA FUJIYA</b><span class="wr__t">『それSnow Manにやらせて下さい』／目黒蓮／パイシュークリーム（文京区・会場から約2.5km）</span>{% include wr-close.html id="12891750" %}</li>
 
-  <li class="wr">{% include wr-open.html id="snowman-kitchen-nanagoku-waseda" %}<span class="wr__k">2024.5</span><b class="wr__name">キッチン南国</b><span class="wr__t">「Snow Man【俺たちが大学生だったら…】こんな感じでメシ食うよね！」／深澤辰哉・目黒蓮・宮舘涼太・佐久間大介／しょうが焼き・若鶏ささみフライ（深澤辰哉）・カニコロ・しょうが焼き（目黒蓮）（新宿区 戸塚町・会場から約2.8km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：しょうが焼き・チキンカツ（宮舘涼太）・ハーフカレールー（宮舘涼太）・エビフライ・しょうが焼き（佐久間大介）</span><span class="wr__seat">席：4人が座ったのは、真ん中のテーブル席だと思われます。</span></span>{% include wr-close.html id="snowman-kitchen-nanagoku-waseda" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-kitchen-nanagoku-waseda" %}<span class="wr__k">2024.5</span><b class="wr__name">キッチン南国</b><span class="wr__t">「Snow Man【俺たちが大学生だったら…】こんな感じでメシ食うよね！」／深澤辰哉・目黒蓮・宮舘涼太・佐久間大介／しょうが焼き・若鶏ささみフライ（深澤辰哉）・カニコロ・しょうが焼き（目黒蓮）（新宿区 戸塚町・会場から約2.8km）</span>{% include wr-close.html id="snowman-kitchen-nanagoku-waseda" %}</li>
 
-  <li class="wr">{% include wr-open.html id="snowman-abura-gakkai-waseda" %}<span class="wr__k">2025.4</span><b class="wr__name">武蔵野アブラ學会 早稲田別館</b><span class="wr__t">「Snow Man【油そばブーム到来🍜】人生初になります😄」／岩本照・ラウール・阿部亮平・宮舘涼太／特濃油そば・並盛（岩本照・阿部亮平・宮舘涼太）・武蔵野油そば・並盛（ラウール）（新宿区 西早稲田・会場から約3.0km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：海苔三昧トッピング・温玉トッピング・明太マヨトッピング</span><span class="wr__seat">席：2階の座敷席。無限ライスとお水が置いてあるカウンターのすぐそばのテーブルに着席。券売機で先に注文するシステム。昼時は学生・近隣客で混雑するため時間帯をずらすのがおすすめ。</span></span>{% include wr-close.html id="snowman-abura-gakkai-waseda" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-abura-gakkai-waseda" %}<span class="wr__k">2025.4</span><b class="wr__name">武蔵野アブラ學会 早稲田別館</b><span class="wr__t">「Snow Man【油そばブーム到来🍜】人生初になります😄」／岩本照・ラウール・阿部亮平・宮舘涼太／特濃油そば・並盛（岩本照・阿部亮平・宮舘涼太）・武蔵野油そば・並盛（ラウール）（新宿区 西早稲田・会場から約3.0km）</span>{% include wr-close.html id="snowman-abura-gakkai-waseda" %}</li>
 
 </ul>
 
@@ -222,7 +222,7 @@ thumbnail: /assets/img/posts/snowman-tokyo-dome-2026-12/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -238,6 +238,8 @@ thumbnail: /assets/img/posts/snowman-tokyo-dome-2026-12/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'snowman-dome-tour-2026-2027-all-suite' %}{{ p.url }}{% endif %}{% endfor %}">Snow Man 5大ドームツアー2026-2027「ALL SUITE」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.snowman.u }}">Snow Manのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="snowman" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は東京ドームの公式サイトにもとづきます。</p>
 

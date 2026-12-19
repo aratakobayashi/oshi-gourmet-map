@@ -2,7 +2,7 @@
 layout: post
 title: SixTONES（ストーンズ） ドームツアー2027「1’MM AHEAD」まとめ｜みずほPayPayドーム福岡・大和ハウス プレミストドーム・バンテリンドーム ナゴヤ・東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: SixTONES ドームツアー「1’MM AHEAD」（みずほPayPayドーム福岡 2027年2月20日（土）・21日（日）、大和ハウス プレミストドーム 2027年3月6日（土）・7日（日）、バンテリンドーム ナゴヤ 2027年3月27日（土）・28日（日）、東京ドーム 2027年4月18日（日）・19日（月）・20日（火）、京セラドーム大阪 2027年5月14日（金）・15日（土）・16日（日））の日程と会場、会場ごとの近い宿と近くのSixTONESの聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
@@ -185,7 +185,7 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}
+{% include venue-hotels.html key="mizuho-paypay-dome" limit=3 top=true %}{% include hotels-link.html key="mizuho-paypay-dome" %}{% include travel-pack.html key="mizuho-paypay-dome" %}
 
 <h2 id="v-sapporo-dome">🏟 大和ハウス プレミストドーム（2027年3月6日（土）・7日（日））</h2>
 
@@ -197,7 +197,7 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
 
 <h3 class="fl-h3">🍽 会場の近くのSixTONESの聖地（10km以内に3軒）</h3>
 
-<ul class="wrs"><li class="wr">{% include wr-open.html id="sixtones-034732d2-20260121" %}<span class="wr__k">2026.1</span><b class="wr__name">どんぐり 大通店</b><span class="wr__t">『イチモニ！（HTB）』／ジェシー（札幌市 中央区大通西・会場から約6.6km）</span>{% include wr-close.html id="sixtones-034732d2-20260121" %}</li><li class="wr">{% include wr-open.html id="sixtones-c1965cb5-" %}<span class="wr__k">2026.5</span><b class="wr__name">平塚ジンギスカン すすきの店</b><span class="wr__t">「SixTONES【緊急でカメラ回してます 笑】アリーナツアー打ち上げin札幌」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（樹・北斗）・ジンジャーエール（大我）（札幌市 中央区南四条西・会場から約7.3km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：コーン茶（髙地）・生ビール（ジェシー・慎太郎）・上ラム</span></span>{% include wr-close.html id="sixtones-c1965cb5-" %}</li><li class="wr">{% include wr-open.html id="sixtones-7a5f2495-20250807" %}<span class="wr__k">2025.8</span><b class="wr__name">らーめん とめ治</b><span class="wr__t">『ワイルドトリッパー!!（Prime Video）第10話』／髙地優吾（札幌市 北区北・会場から約9.1km）</span>{% include wr-close.html id="sixtones-7a5f2495-20250807" %}</li></ul>
+<ul class="wrs"><li class="wr">{% include wr-open.html id="sixtones-034732d2-20260121" %}<span class="wr__k">2026.1</span><b class="wr__name">どんぐり 大通店</b><span class="wr__t">『イチモニ！（HTB）』／ジェシー（札幌市 中央区大通西・会場から約6.6km）</span>{% include wr-close.html id="sixtones-034732d2-20260121" %}</li><li class="wr">{% include wr-open.html id="sixtones-c1965cb5-" %}<span class="wr__k">2026.5</span><b class="wr__name">平塚ジンギスカン すすきの店</b><span class="wr__t">「SixTONES【緊急でカメラ回してます 笑】アリーナツアー打ち上げin札幌」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（樹・北斗）・ジンジャーエール（大我）（札幌市 中央区南四条西・会場から約7.3km）</span>{% include wr-close.html id="sixtones-c1965cb5-" %}</li><li class="wr">{% include wr-open.html id="sixtones-7a5f2495-20250807" %}<span class="wr__k">2025.8</span><b class="wr__name">らーめん とめ治</b><span class="wr__t">『ワイルドトリッパー!!（Prime Video）第10話』／髙地優吾（札幌市 北区北・会場から約9.1km）</span>{% include wr-close.html id="sixtones-7a5f2495-20250807" %}</li></ul>
 
 <h3 class="fl-h3">🛏 大和ハウス プレミストドームの近くに泊まる</h3>
 
@@ -209,7 +209,7 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="sapporo-dome" limit=3 top=true %}{% include hotels-link.html key="sapporo-dome" %}
+{% include venue-hotels.html key="sapporo-dome" limit=3 top=true %}{% include hotels-link.html key="sapporo-dome" %}{% include travel-pack.html key="sapporo-dome" %}
 
 <h2 id="v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ（2027年3月27日（土）・28日（日））</h2>
 
@@ -221,7 +221,7 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
 
 <h3 class="fl-h3">🍽 会場の近くのSixTONESの聖地（10km以内に2軒）</h3>
 
-<ul class="wrs"><li class="wr">{% include wr-open.html id="sixtones-kurumi-shineimachi" %}<span class="wr__k">2024.4</span><b class="wr__name">くるみ</b><span class="wr__t">「SixTONES【ドーム公演の裏側話しちゃいます】波乱の打ち上げ...ありのまま…」／ジェシー・京本大我・松村北斗・髙地優吾ほか／ビール・もずく酢（名古屋市 中区新栄・会場から約2.9km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：山芋千切・トマトスライス・えのきホイル焼き</span></span>{% include wr-close.html id="sixtones-kurumi-shineimachi" %}</li><li class="wr">{% include wr-open.html id="sixtones-e6599dc3-" %}<span class="wr__k">2025.4</span><b class="wr__name">牛追道中 （ウシオイドウチュウ）</b><span class="wr__t">「SixTONES【撮れたてほやほや🎵】YOUNG OLD５大ドームツアー打上げ！」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（北斗）・ジンジャーエール辛口（髙地）（名古屋市 東区泉・会場から約5.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：ノンアルビール（樹・ウーロン茶（大我）・生ビール（ジェシー・慎太郎）</span></span>{% include wr-close.html id="sixtones-e6599dc3-" %}</li></ul>
+<ul class="wrs"><li class="wr">{% include wr-open.html id="sixtones-kurumi-shineimachi" %}<span class="wr__k">2024.4</span><b class="wr__name">くるみ</b><span class="wr__t">「SixTONES【ドーム公演の裏側話しちゃいます】波乱の打ち上げ...ありのまま…」／ジェシー・京本大我・松村北斗・髙地優吾ほか／ビール・もずく酢（名古屋市 中区新栄・会場から約2.9km）</span>{% include wr-close.html id="sixtones-kurumi-shineimachi" %}</li><li class="wr">{% include wr-open.html id="sixtones-e6599dc3-" %}<span class="wr__k">2025.4</span><b class="wr__name">牛追道中 （ウシオイドウチュウ）</b><span class="wr__t">「SixTONES【撮れたてほやほや🎵】YOUNG OLD５大ドームツアー打上げ！」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（北斗）・ジンジャーエール辛口（髙地）（名古屋市 東区泉・会場から約5.1km）</span>{% include wr-close.html id="sixtones-e6599dc3-" %}</li></ul>
 
 <h3 class="fl-h3">🛏 バンテリンドーム ナゴヤの近くに泊まる</h3>
 
@@ -233,7 +233,7 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" limit=3 top=true %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <h2 id="v-tokyo-dome">🏟 東京ドーム（2027年4月18日（日）・19日（月）・20日（火））</h2>
 
@@ -257,7 +257,7 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <h2 id="v-kyocera-dome-osaka">🏟 京セラドーム大阪（2027年5月14日（金）・15日（土）・16日（日））</h2>
 
@@ -283,7 +283,7 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -300,6 +300,8 @@ thumbnail: /assets/img/posts/sixtones-dome-tour-2027-1mm-ahead/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/sixtones-first-live/">ストーンズのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="sixtones" %}
 
 {% include live-list.html group="sixtones" title="SixTONESのこれからの公演（参戦ガイド）" %}
 

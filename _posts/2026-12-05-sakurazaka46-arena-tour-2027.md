@@ -2,7 +2,7 @@
 layout: post
 title: 櫻坂46 アリーナツアー2027まとめ｜クロコくんホール・大阪城ホール・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館・GMOアリーナさいたまの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
@@ -175,7 +175,7 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="nippon-gaishi-hall" limit=3 top=true %}{% include hotels-link.html key="nippon-gaishi-hall" %}
+{% include venue-hotels.html key="nippon-gaishi-hall" limit=3 top=true %}{% include hotels-link.html key="nippon-gaishi-hall" %}{% include travel-pack.html key="nippon-gaishi-hall" %}
 
 <h2 id="v-osaka-jo-hall">🏟 大阪城ホール（2027年3月20日（土）・21日（日））</h2>
 
@@ -199,7 +199,7 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="osaka-jo-hall" limit=3 top=true %}{% include hotels-link.html key="osaka-jo-hall" %}
+{% include venue-hotels.html key="osaka-jo-hall" limit=3 top=true %}{% include hotels-link.html key="osaka-jo-hall" %}{% include travel-pack.html key="osaka-jo-hall" %}
 
 <h2 id="v-sekisui-heim-super-arena">🏟 セキスイハイムスーパーアリーナ（2027年4月3日（土）・4日（日））</h2>
 
@@ -219,7 +219,7 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="sekisui-heim-super-arena" limit=3 top=true %}{% include hotels-link.html key="sekisui-heim-super-arena" %}
+{% include venue-hotels.html key="sekisui-heim-super-arena" limit=3 top=true %}{% include hotels-link.html key="sekisui-heim-super-arena" %}{% include travel-pack.html key="sekisui-heim-super-arena" %}
 
 <h2 id="v-marine-messe-fukuoka">🏟 マリンメッセ福岡A館（2027年4月10日（土）・11日（日））</h2>
 
@@ -243,7 +243,7 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="marine-messe-fukuoka" limit=3 top=true %}{% include hotels-link.html key="marine-messe-fukuoka" %}
+{% include venue-hotels.html key="marine-messe-fukuoka" limit=3 top=true %}{% include hotels-link.html key="marine-messe-fukuoka" %}{% include travel-pack.html key="marine-messe-fukuoka" %}
 
 <h2 id="v-saitama-super-arena">🏟 GMOアリーナさいたま（2027年4月21日（水）・22日（木））</h2>
 
@@ -263,7 +263,7 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="saitama-super-arena" limit=3 top=true %}{% include hotels-link.html key="saitama-super-arena" %}
+{% include venue-hotels.html key="saitama-super-arena" limit=3 top=true %}{% include hotels-link.html key="saitama-super-arena" %}{% include travel-pack.html key="saitama-super-arena" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
@@ -280,6 +280,8 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/sakurazaka46-first-live/">櫻坂46のライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="sakurazaka46" %}
 
 {% include live-list.html group="sakurazaka46" title="櫻坂46のこれからの公演（参戦ガイド）" %}
 

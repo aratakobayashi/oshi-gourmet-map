@@ -2,7 +2,7 @@
 layout: post
 title: AKB48 国立代々木競技場第一体育館公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-07'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
 description: 『AKB48 KICK OFF PARTY 2027 in YOYOGI Supported by ローソンチケット 30th ANNIVERSARY』の国立代々木競技場第一体育館公演（2027年2月20日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にAKB48のメンバーが行ったお店が8軒をまとめました。日程は2026年12月8日時点の公式発表です。
@@ -124,13 +124,13 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
 <p>国立代々木競技場第一体育館公演のチケットの受付です（2026年12月8日時点の公式発表）。</p>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-08T10:00" data-e="2026-12-17T23:59"><span class="tk__st">受付中</span><b class="tk__n">ローソンチケット先行受付</b><span class="tk__p">12月8日（火）10:00〜12月17日（木）23:59</span><span class="tk__w">L Encore会員・HMVプレミアム会員、またはローソンチケットのアカウントがある人・2月20日のコンサート: アリーナ席・Photographer席・1階スタンド席・女性エリア席・2階着席指定席・2階スタンド席・2階スタンド席（U-19）・車椅子席。当選結果発表は12月24日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/501149161" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-soon" data-s="2026-12-18T10:00" data-e="2027-01-07T23:59"><span class="tk__st">これから</span><b class="tk__n">プレリクエスト先行受付</b><span class="tk__p">12月18日（金）10:00〜1月7日（木）23:59</span><span class="tk__w">ローソンチケットのアカウントがある人・当選結果発表は2027年1月14日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/501149161" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-open" data-s="2026-12-18T10:00" data-e="2027-01-07T23:59"><span class="tk__st">受付中</span><b class="tk__n">プレリクエスト先行受付</b><span class="tk__p">12月18日（金）10:00〜1月7日（木）23:59</span><span class="tk__w">ローソンチケットのアカウントがある人・当選結果発表は2027年1月14日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/501149161" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（2）</summary>
+<details class="tk-done"><summary>終わった受付（3）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-21T12:00" data-e="2026-11-29T23:59"><span class="tk__st">終了</span><b class="tk__n">FC会員先行 1次受付（抽選）</b><span class="tk__p">11月21日（土）12:00〜11月29日（日）23:59</span><span class="tk__w">AKB48 OFFICIAL FAN CLUB「柱の会」・AKB48グループ映像倉庫 の会員・当選結果発表は12月3日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/497974910" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-done" data-s="2026-11-30T10:00" data-e="2026-12-07T23:59"><span class="tk__st">終了</span><b class="tk__n">FC会員先行 2次受付（抽選）</b><span class="tk__p">11月30日（月）10:00〜12月7日（月）23:59</span><span class="tk__w">AKB48 OFFICIAL FAN CLUB「柱の会」・AKB48グループ映像倉庫 の会員・2月20日のコンサート: アリーナ席・Photographer席・1階着席指定席・1階スタンド席・女性エリア席・2階着席指定席・2階スタンド席・2階スタンド席（U-19）・車椅子席。当選結果発表は12月11日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/499318685" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-08T10:00" data-e="2026-12-17T23:59"><span class="tk__st">終了</span><b class="tk__n">ローソンチケット先行受付</b><span class="tk__p">12月8日（火）10:00〜12月17日（木）23:59</span><span class="tk__w">L Encore会員・HMVプレミアム会員、またはローソンチケットのアカウントがある人・2月20日のコンサート: アリーナ席・Photographer席・1階スタンド席・女性エリア席・2階着席指定席・2階スタンド席・2階スタンド席（U-19）・車椅子席。当選結果発表は12月24日18:00以降</span><a class="tk__go" href="https://www.akb48.co.jp/news/detailpage/501149161" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">チケットはすべてローソンチケットで販売し、ローチケ電子チケット（スマートフォンのアプリ）だけです（海外受付は紙のチケット）。1申込4枚まで。2枚以上のときは入場までに同行者へのチケットの分配が必要です。1人1枚チケットが必要で、未就学児は入れません。入場時に、応募時に入力した氏名・住所・生年月日などで本人確認があります。抽選で、支払いは事前決済だけです。受付の日程は2月20日のコンサート（昼・夜）と2月21日の大運動会で共通です。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -217,7 +217,7 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="yoyogi-national-gymnasium" %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}
+{% include venue-hotels.html key="yoyogi-national-gymnasium" %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}{% include travel-pack.html key="yoyogi-national-gymnasium" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -232,6 +232,8 @@ thumbnail: /assets/img/posts/akb48-yoyogi-national-gymnasium-2027-02/thumb.webp
   <li><a href="/guide/akb48-first-live/">AKB48のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.akb48.u }}">AKB48のお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="akb48" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は国立代々木競技場第一体育館の公式サイトにもとづきます。</p>
 

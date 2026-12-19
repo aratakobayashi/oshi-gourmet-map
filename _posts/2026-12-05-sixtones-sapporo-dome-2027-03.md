@@ -2,7 +2,7 @@
 layout: post
 title: SixTONES（ストーンズ） 大和ハウス プレミストドーム公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『SixTONES ドームツアー「1’MM AHEAD」』の大和ハウス プレミストドーム公演（2027年3月6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にSixTONESのメンバーが行ったお店が3軒をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -167,7 +167,7 @@ thumbnail: /assets/img/posts/sixtones-sapporo-dome-2027-03/thumb.webp
 
   <li class="wr">{% include wr-open.html id="sixtones-034732d2-20260121" %}<span class="wr__k">2026.1</span><b class="wr__name">どんぐり 大通店</b><span class="wr__t">『イチモニ！（HTB）』／ジェシー（札幌市 中央区大通西・会場から約6.6km）</span>{% include wr-close.html id="sixtones-034732d2-20260121" %}</li>
 
-  <li class="wr">{% include wr-open.html id="sixtones-c1965cb5-" %}<span class="wr__k">2026.5</span><b class="wr__name">平塚ジンギスカン すすきの店</b><span class="wr__t">「SixTONES【緊急でカメラ回してます 笑】アリーナツアー打ち上げin札幌」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（樹・北斗）・ジンジャーエール（大我）（札幌市 中央区南四条西・会場から約7.3km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：コーン茶（髙地）・生ビール（ジェシー・慎太郎）・上ラム</span></span>{% include wr-close.html id="sixtones-c1965cb5-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-c1965cb5-" %}<span class="wr__k">2026.5</span><b class="wr__name">平塚ジンギスカン すすきの店</b><span class="wr__t">「SixTONES【緊急でカメラ回してます 笑】アリーナツアー打ち上げin札幌」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（樹・北斗）・ジンジャーエール（大我）（札幌市 中央区南四条西・会場から約7.3km）</span>{% include wr-close.html id="sixtones-c1965cb5-" %}</li>
 
   <li class="wr">{% include wr-open.html id="sixtones-7a5f2495-20250807" %}<span class="wr__k">2025.8</span><b class="wr__name">らーめん とめ治</b><span class="wr__t">『ワイルドトリッパー!!（Prime Video）第10話』／髙地優吾（札幌市 北区北・会場から約9.1km）</span>{% include wr-close.html id="sixtones-7a5f2495-20250807" %}</li>
 
@@ -191,7 +191,7 @@ thumbnail: /assets/img/posts/sixtones-sapporo-dome-2027-03/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="sapporo-dome" %}{% include hotels-link.html key="sapporo-dome" %}
+{% include venue-hotels.html key="sapporo-dome" %}{% include hotels-link.html key="sapporo-dome" %}{% include travel-pack.html key="sapporo-dome" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -207,6 +207,8 @@ thumbnail: /assets/img/posts/sixtones-sapporo-dome-2027-03/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'sixtones-dome-tour-2027-1mm-ahead' %}{{ p.url }}{% endif %}{% endfor %}">ストーンズ ドームツアー2027「1’MM AHEAD」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.sixtones.u }}">SixTONESのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="sixtones" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報は大和ハウス プレミストドームの公式サイトにもとづきます。</p>
 

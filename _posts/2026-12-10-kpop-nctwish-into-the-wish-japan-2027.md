@@ -2,7 +2,7 @@
 layout: post
 title: NCT WISH（エヌシーティーウィッシュ） アリーナツアー2027「Face Our WISH」まとめ｜代々木・神戸・北九州の日程・時刻・セトリ・近くのホテル
 date: '2026-12-10'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-10'
 checked_label: 公演の日程
 description: 'NCT WISH 2nd CONCERT TOUR ''INTO THE WISH : Face Our WISH'' IN JAPAN（国立代々木競技場第一体育館 2027年2月26日（金）・27日（土）・28日（日）、GLION ARENA KOBE 2027年3月5日（金）・6日（土）・7日（日）、北九州メッセ 2027年3月13日（土）・14日（日））の日程と会場、会場ごとの近い宿、公演のあとのセットリストをまとめました。日程は2026年12月10日時点の公式発表です。'
@@ -149,42 +149,39 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
 
 <h3 class="fl-h3">国立代々木競技場第一体育館（2027年2月26日（金）・27日（土）・28日（日））</h3>
 
-<ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
-</ol>
-<details class="tk-done"><summary>終わった受付（2）</summary>
+
+<details class="tk-done"><summary>終わった受付（4）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-04T15:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット最速先行</b><span class="tk__p">11月4日（水）15:00〜11月16日（月）23:59</span><span class="tk__w">ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）・当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137082" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-done" data-s="2026-12-02T15:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット2次先行</b><span class="tk__p">12月2日（水）15:00〜12月9日（水）23:59</span><span class="tk__w">「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める。同行者は会員でなくてよい）・当落発表・入金は12月18日12:00から（入金は12月21日23:59まで）</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137591" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h3 class="fl-h3">GLION ARENA KOBE（2027年3月5日（金）・6日（土）・7日（日））</h3>
 
-<ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
-</ol>
-<details class="tk-done"><summary>終わった受付（2）</summary>
+
+<details class="tk-done"><summary>終わった受付（4）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-04T15:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット最速先行</b><span class="tk__p">11月4日（水）15:00〜11月16日（月）23:59</span><span class="tk__w">ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）・当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137082" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-done" data-s="2026-12-02T15:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット2次先行</b><span class="tk__p">12月2日（水）15:00〜12月9日（水）23:59</span><span class="tk__w">「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める。同行者は会員でなくてよい）・当落発表・入金は12月18日12:00から（入金は12月21日23:59まで）</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137591" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h3 class="fl-h3">北九州メッセ（2027年3月13日（土）・14日（日））</h3>
 
-<ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
-  <li class="tk is-open" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">受付中</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
-</ol>
-<details class="tk-done"><summary>終わった受付（2）</summary>
+
+<details class="tk-done"><summary>終わった受付（4）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-04T15:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット最速先行</b><span class="tk__p">11月4日（水）15:00〜11月16日（月）23:59</span><span class="tk__w">ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）・当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137082" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-done" data-s="2026-12-02T15:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット2次先行</b><span class="tk__p">12月2日（水）15:00〜12月9日（水）23:59</span><span class="tk__w">「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める。同行者は会員でなくてよい）・当落発表・入金は12月18日12:00から（入金は12月21日23:59まで）</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137591" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">オフィシャル先行</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">公式のお知らせにある mu-mo の受付ページから申し込み・抽選。当落発表・入金は12月19日12:00から（入金は12月22日23:59まで）。プレミアムシートへのアップグレード抽選はなし</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137722" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-10T15:00" data-e="2026-12-14T23:59"><span class="tk__st">終了</span><b class="tk__n">ドコモ限定チケット販売</b><span class="tk__p">12月10日（木）15:00〜12月14日（月）23:59</span><span class="tk__w">NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者・抽選</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137728" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">3歳以上はチケットが必要で、3歳未満は入れません。1公演4枚まで。チケットはスマートフォンのアプリ「AnyPASS」で受け取り、同行者にはAnyPASSで分配します（同行者もAnyPASSの登録が必要）。ステージサイド席は、メインステージのパフォーマンスや映像が見えない可能性が高い席です。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -207,7 +204,7 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}
+{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}{% include travel-pack.html key="yoyogi-national-gymnasium" %}
 
 <h2 id="v-glion-arena-kobe">🏟 GLION ARENA KOBE（2027年3月5日（金）・6日（土）・7日（日））</h2>
 
@@ -227,7 +224,7 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}
+{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}{% include travel-pack.html key="glion-arena-kobe" %}
 
 <h2 id="v-kitakyushu-messe">🏟 北九州メッセ（2027年3月13日（土）・14日（日））</h2>
 
@@ -247,13 +244,15 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kitakyushu-messe" limit=3 top=true %}{% include hotels-link.html key="kitakyushu-messe" %}
+{% include venue-hotels.html key="kitakyushu-messe" limit=3 top=true %}{% include hotels-link.html key="kitakyushu-messe" %}{% include travel-pack.html key="kitakyushu-messe" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
 <p>ツアーは2027年2月26日からです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+{% include album-buy.html group="kpop_nctwish" %}
 
 {% include live-list.html group="kpop_nctwish" title="NCT WISHのこれからの公演（参戦ガイド）" %}
 

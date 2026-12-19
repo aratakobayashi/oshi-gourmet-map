@@ -2,7 +2,7 @@
 layout: post
 title: Da-iCE（ダイス） 初のドーム公演2027「DAY DOME PHASE」まとめ｜東京ドーム・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-11-25'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-11-25'
 checked_label: 公演の日程
 description: Da-iCE DAY DOME PHASE 2027（東京ドーム 2027年2月4日（木）、京セラドーム大阪 2027年2月13日（土）・14日（日））の日程と会場、会場ごとの近い宿と近くのDa-iCEの聖地、公演のあとのセットリストをまとめました。日程は2026年11月25日時点の公式発表です。
@@ -150,7 +150,7 @@ thumbnail: /assets/img/posts/daice-dome-phase-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}
+{% include venue-hotels.html key="tokyo-dome" limit=3 top=true %}{% include hotels-link.html key="tokyo-dome" %}{% include travel-pack.html key="tokyo-dome" %}
 
 <h2 id="v-kyocera-dome-osaka">🏟 京セラドーム大阪（2027年2月13日（土）・14日（日））</h2>
 
@@ -170,7 +170,7 @@ thumbnail: /assets/img/posts/daice-dome-phase-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}
+{% include venue-hotels.html key="kyocera-dome-osaka" limit=3 top=true %}{% include hotels-link.html key="kyocera-dome-osaka" %}{% include travel-pack.html key="kyocera-dome-osaka" %}
 
 <h2 id="goods">🛍 グッズ</h2>
 
@@ -191,6 +191,8 @@ thumbnail: /assets/img/posts/daice-dome-phase-2027/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/daice-first-live/">ダイスのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="daice" %}
 
 {% include live-list.html group="daice" title="Da-iCEのこれからの公演（参戦ガイド）" %}
 

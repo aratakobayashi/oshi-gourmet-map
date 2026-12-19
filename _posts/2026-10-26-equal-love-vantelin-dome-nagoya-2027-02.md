@@ -2,7 +2,7 @@
 layout: post
 title: =LOVE（イコラブ） バンテリンドーム ナゴヤ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-03'
 checked_label: 公演の日程と会場のルール
 description: =LOVE『＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」』のバンテリンドーム ナゴヤ公演（2027年2月24日（水）・25日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月3日時点の公式発表です。
@@ -119,12 +119,12 @@ thumbnail: /assets/img/posts/equal-love-vantelin-dome-nagoya-2027-02/thumb.webp
 <p>バンテリンドーム ナゴヤ公演のチケットの受付です（2026年12月3日時点の公式発表）。</p>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-05T17:30" data-e="2026-12-13T23:59"><span class="tk__st">受付中</span><b class="tk__n">FC先行</b><span class="tk__p">12月5日（土）17:30〜12月13日（日）23:59</span><span class="tk__w">「＝LOVE Official Fan Club」会員</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般先行</b><span class="tk__p">FC先行のあとに予定（日程は未発表・2026年11月25日時点）</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-20T18:00" data-e="2026-11-29T23:59"><span class="tk__st">終了</span><b class="tk__n">FC最速先行（抽選）</b><span class="tk__p">11月20日（金）18:00〜11月29日（日）23:59</span><span class="tk__w">応募者・同行者ともに「＝LOVE Official Fan Club」会員・プレミアムチケット・通常チケット</span><a class="tk__go" href="https://equal-love.jp/news/detail/12473" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-05T17:30" data-e="2026-12-13T23:59"><span class="tk__st">終了</span><b class="tk__n">FC先行</b><span class="tk__p">12月5日（土）17:30〜12月13日（日）23:59</span><span class="tk__w">「＝LOVE Official Fan Club」会員</span><a class="tk__go" href="https://equal-love.jp/news/detail/12275" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">1回の申し込みは4枚まで。チケットはすべて公式アプリ「＝LOVE Official App」の電子チケット（顔写真付き）で受け取ります。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -192,7 +192,7 @@ thumbnail: /assets/img/posts/equal-love-vantelin-dome-nagoya-2027-02/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -208,6 +208,8 @@ thumbnail: /assets/img/posts/equal-love-vantelin-dome-nagoya-2027-02/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'equal-love-dome-live-2027' %}{{ p.url }}{% endif %}{% endfor %}">イコラブ ドーム公演2027「全ては＝LOVE」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.equal_love.u }}">=LOVEのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="equal_love" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はバンテリンドーム ナゴヤの公式サイトにもとづきます。</p>
 

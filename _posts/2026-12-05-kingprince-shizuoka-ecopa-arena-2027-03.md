@@ -2,7 +2,7 @@
 layout: post
 title: King & Prince（キンプリ） エコパアリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『King & Prince LIVE TOUR 2027』のエコパアリーナ公演（2027年3月13日（土）・14日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -169,7 +169,7 @@ thumbnail: /assets/img/posts/kingprince-shizuoka-ecopa-arena-2027-03/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="shizuoka-ecopa-arena" %}{% include hotels-link.html key="shizuoka-ecopa-arena" %}
+{% include venue-hotels.html key="shizuoka-ecopa-arena" %}{% include hotels-link.html key="shizuoka-ecopa-arena" %}{% include travel-pack.html key="shizuoka-ecopa-arena" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -184,6 +184,8 @@ thumbnail: /assets/img/posts/kingprince-shizuoka-ecopa-arena-2027-03/thumb.webp
   <li><a href="/guide/kingprince-first-live/">キンプリのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.kingprince.u }}">King & Princeのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="kingprince" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はエコパアリーナの公式サイトにもとづきます。</p>
 

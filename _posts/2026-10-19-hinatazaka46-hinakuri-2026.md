@@ -2,7 +2,7 @@
 layout: post
 title: 日向坂46 アリーナツアー「ひなくり2026」まとめ｜ワールド記念ホール・国立代々木競技場第一体育館・クロコくんホールの日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: 日向坂46 ARENA TOUR「ひなくり2026」（ワールド記念ホール 2026年11月21日（土）・22日（日）・23日（月）、国立代々木競技場第一体育館 2026年12月9日（水）・10日（木）・11日（金）、クロコくんホール 2026年12月22日（火）・23日（水）・24日（木））の日程と会場、会場ごとの近い宿と近くの日向坂46の聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
@@ -119,11 +119,11 @@ thumbnail: /assets/img/posts/hinatazaka46-hinakuri-2026/thumb.webp
 <div class="pf fl" style="--pc:#f59e0b">
 
 <section class="fl-hero" aria-label="次の公演">
-  <p class="fl-hero__k">NEXT · 国立代々木競技場第一体育館</p>
+  <p class="fl-hero__k">NEXT · クロコくんホール</p>
   <p class="fl-hero__v">ひなくり2026</p>
   <p class="fl-hero__t">日向坂46 ARENA TOUR「ひなくり2026」　3会場・9公演</p>
-  <div class="fl-hero__days"><div><b>12.9</b><small>水</small></div><div><b>12.10</b><small>木</small></div><div><b>12.11</b><small>金</small></div></div>
-  <p class="live-cd" data-d="2026-12-09" data-e="2026-12-11"><b>公演日</b>2026年12月9日（水）・10日（木）・11日（金）</p>
+  <div class="fl-hero__days"><div><b>12.22</b><small>火</small></div><div><b>12.23</b><small>水</small></div><div><b>12.24</b><small>木</small></div></div>
+  <p class="live-cd" data-d="2026-12-22" data-e="2026-12-24"><b>公演日</b>2026年12月22日（火）・23日（水）・24日（木）</p>
 </section>
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#v-kobe-world-kinen-hall">🏟 ワールド記念ホール</a><a class="chip chip--area" href="#v-yoyogi-national-gymnasium">🏟 国立代々木競技場第一体育館</a><a class="chip chip--area" href="#v-nippon-gaishi-hall">🏟 クロコくんホール</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
@@ -136,9 +136,9 @@ thumbnail: /assets/img/posts/hinatazaka46-hinakuri-2026/thumb.webp
   <li class="is-past"><span class="tl-d"><b>11.21</b><small>土</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:00／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2026-11-23' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 ワールド記念ホール公演の参戦ガイド">参戦ガイド</a></li>
   <li class="is-past"><span class="tl-d"><b>11.22</b><small>日</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:00／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2026-11-23' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 ワールド記念ホール公演の参戦ガイド">参戦ガイド</a></li>
   <li class="is-past"><span class="tl-d"><b>11.23</b><small>月</small></span><span class="tl-v"><b>ワールド記念ホール</b><small>開場 16:00／開演 17:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'kobe-world-kinen-hall' and p.live_end == '2026-11-23' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 ワールド記念ホール公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.11</b><small>金</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.11</b><small>金</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.22</b><small>火</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.23</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.24</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
@@ -166,7 +166,7 @@ thumbnail: /assets/img/posts/hinatazaka46-hinakuri-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="kobe-world-kinen-hall" limit=3 top=true %}{% include hotels-link.html key="kobe-world-kinen-hall" %}
+{% include venue-hotels.html key="kobe-world-kinen-hall" limit=3 top=true %}{% include hotels-link.html key="kobe-world-kinen-hall" %}{% include travel-pack.html key="kobe-world-kinen-hall" %}
 
 <h2 id="v-yoyogi-national-gymnasium">🏟 国立代々木競技場第一体育館（2026年12月9日（水）・10日（木）・11日（金））</h2>
 
@@ -192,7 +192,7 @@ thumbnail: /assets/img/posts/hinatazaka46-hinakuri-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}
+{% include venue-hotels.html key="yoyogi-national-gymnasium" limit=3 top=true %}{% include hotels-link.html key="yoyogi-national-gymnasium" %}{% include travel-pack.html key="yoyogi-national-gymnasium" %}
 
 <h2 id="v-nippon-gaishi-hall">🏟 クロコくんホール（2026年12月22日（火）・23日（水）・24日（木））</h2>
 
@@ -212,13 +212,15 @@ thumbnail: /assets/img/posts/hinatazaka46-hinakuri-2026/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="nippon-gaishi-hall" limit=3 top=true %}{% include hotels-link.html key="nippon-gaishi-hall" %}
+{% include venue-hotels.html key="nippon-gaishi-hall" limit=3 top=true %}{% include hotels-link.html key="nippon-gaishi-hall" %}{% include travel-pack.html key="nippon-gaishi-hall" %}
 
 <h2 id="setlist">🎵 セットリスト</h2>
 
 <p>神戸公演（11月21日〜23日）のセットリストは、大手報道のライブレポートには載っていません（2026年12月5日時点）。載ったときだけ、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+{% include album-buy.html group="hinatazaka46" %}
 
 {% include live-list.html group="hinatazaka46" title="日向坂46のこれからの公演（参戦ガイド）" %}
 

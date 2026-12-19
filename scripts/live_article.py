@@ -418,7 +418,7 @@ def build(slug, ctx):
     b.append(f'<p>終演後は最寄り駅が混み合います。{"夜の公演のあと" if any("17" in t or "18" in t for t in times.values()) else "公演のあと"}に遠くまで移動しなくていいように、'
              f'会場の近くや乗り換えの少ない駅の近くの宿を早めに探しておくと安心です。</p>')
     b.append(stay_box(vname, hk, hj))
-    b.append(f'{{% include venue-hotels.html key="{key}" %}}{{% include hotels-link.html key="{key}" %}}')
+    b.append(f'{{% include venue-hotels.html key="{key}" %}}{{% include hotels-link.html key="{key}" %}}{{% include travel-pack.html key="{key}" %}}')
     b.append('<ul>\n  <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>\n'
              '  <li><a href="/guide/live-ensei-transport/">ライブ遠征の交通手段ガイド</a>：新幹線・飛行機・高速バスの使い分け</li>\n'
              '  <li><a href="/ensei/">ライブ遠征×聖地巡礼</a>：全国の会場の近くの聖地と宿</li>\n</ul>')
@@ -434,6 +434,7 @@ def build(slug, ctx):
     if has_shops:
         more.append(f'<li><a href="{{{{ site.data.group_ix.{g}.u }}}}">{gl}のお店一覧</a>（グループのページ）</li>')
     b.append('<ul>\n' + '\n'.join('  ' + x for x in more) + '\n</ul>')
+    b.append(f'{{% include album-buy.html group="{g}" %}}')   # CD・円盤（_data/group_album.json にあるグループだけ）
     b.append(f'<p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。'
              f'会場の情報は{T.esc(vname)}の公式サイトにもとづきます。</p>')
     b.append('</div>')

@@ -2,7 +2,7 @@
 layout: post
 title: SixTONES（ストーンズ） バンテリンドーム ナゴヤ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-10'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『SixTONES ドームツアー「1’MM AHEAD」』のバンテリンドーム ナゴヤ公演（2027年3月27日（土）・28日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にSixTONESのメンバーが行ったお店が2軒をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -165,9 +165,9 @@ thumbnail: /assets/img/posts/sixtones-vantelin-dome-nagoya-2027-03/thumb.webp
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="sixtones-kurumi-shineimachi" %}<span class="wr__k">2024.4</span><b class="wr__name">くるみ</b><span class="wr__t">「SixTONES【ドーム公演の裏側話しちゃいます】波乱の打ち上げ...ありのまま…」／ジェシー・京本大我・松村北斗・髙地優吾ほか／ビール・もずく酢（名古屋市 中区新栄・会場から約2.9km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：山芋千切・トマトスライス・えのきホイル焼き</span></span>{% include wr-close.html id="sixtones-kurumi-shineimachi" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-kurumi-shineimachi" %}<span class="wr__k">2024.4</span><b class="wr__name">くるみ</b><span class="wr__t">「SixTONES【ドーム公演の裏側話しちゃいます】波乱の打ち上げ...ありのまま…」／ジェシー・京本大我・松村北斗・髙地優吾ほか／ビール・もずく酢（名古屋市 中区新栄・会場から約2.9km）</span>{% include wr-close.html id="sixtones-kurumi-shineimachi" %}</li>
 
-  <li class="wr">{% include wr-open.html id="sixtones-e6599dc3-" %}<span class="wr__k">2025.4</span><b class="wr__name">牛追道中 （ウシオイドウチュウ）</b><span class="wr__t">「SixTONES【撮れたてほやほや🎵】YOUNG OLD５大ドームツアー打上げ！」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（北斗）・ジンジャーエール辛口（髙地）（名古屋市 東区泉・会場から約5.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：ノンアルビール（樹・ウーロン茶（大我）・生ビール（ジェシー・慎太郎）</span></span>{% include wr-close.html id="sixtones-e6599dc3-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-e6599dc3-" %}<span class="wr__k">2025.4</span><b class="wr__name">牛追道中 （ウシオイドウチュウ）</b><span class="wr__t">「SixTONES【撮れたてほやほや🎵】YOUNG OLD５大ドームツアー打上げ！」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（北斗）・ジンジャーエール辛口（髙地）（名古屋市 東区泉・会場から約5.1km）</span>{% include wr-close.html id="sixtones-e6599dc3-" %}</li>
 
 </ul>
 
@@ -189,7 +189,7 @@ thumbnail: /assets/img/posts/sixtones-vantelin-dome-nagoya-2027-03/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="vantelin-dome-nagoya" %}{% include hotels-link.html key="vantelin-dome-nagoya" %}
+{% include venue-hotels.html key="vantelin-dome-nagoya" %}{% include hotels-link.html key="vantelin-dome-nagoya" %}{% include travel-pack.html key="vantelin-dome-nagoya" %}
 
 <ul>
   <li><a href="/guide/live-ensei-checklist/">ライブ遠征の準備チェックリスト</a>：持ち物・宿・当日の動き方</li>
@@ -205,6 +205,8 @@ thumbnail: /assets/img/posts/sixtones-vantelin-dome-nagoya-2027-03/thumb.webp
   <li><a href="{% for p in site.posts %}{% if p.slug == 'sixtones-dome-tour-2027-1mm-ahead' %}{{ p.url }}{% endif %}{% endfor %}">ストーンズ ドームツアー2027「1’MM AHEAD」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.sixtones.u }}">SixTONESのお店一覧</a>（グループのページ）</li>
 </ul>
+
+{% include album-buy.html group="sixtones" %}
 
 <p class="note">お店の情報は、各お店の出典（番組・YouTube・ファンのロケ地ブログ）をもとにしています。会場からの距離は直線距離で、歩く距離とは違います。会場の情報はバンテリンドーム ナゴヤの公式サイトにもとづきます。</p>
 

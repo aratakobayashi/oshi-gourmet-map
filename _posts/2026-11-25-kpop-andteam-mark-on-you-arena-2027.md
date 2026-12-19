@@ -2,7 +2,7 @@
 layout: post
 title: '&TEAM（エンティーム） ツアー''Mark on You'' アリーナ公演2027（神戸・名古屋・横浜・香川・福岡・宮城）まとめ｜GLION ARENA KOBE・IGアリーナ・ぴあアリーナMM・あなぶきアリーナ香川・マリンメッセ福岡 B館・セキスイハイムスーパーアリーナの日程・時刻・セトリ・近くのホテル'
 date: '2026-11-25'
-last_modified_at: '2026-12-05'
+last_modified_at: '2026-12-19'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: 2026-2027 &TEAM CONCERT TOUR 'Mark on You'（GLION ARENA KOBE 2027年2月3日（水）・4日（木）、IGアリーナ 2027年2月6日（土）・7日（日）、ぴあアリーナMM 2027年2月13日（土）・14日（日）、あなぶきアリーナ香川 2027年2月27日（土）・28日（日）、マリンメッセ福岡 B館 2027年3月20日（土）・21日（日）・22日（月）、セキスイハイムスーパーアリーナ 2027年3月26日（金）・27日（土））の日程と会場、会場ごとの近い宿と近くの&TEAMの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -196,13 +196,13 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h3 class="fl-h3">GLION ARENA KOBE（2027年2月3日（水）・4日（木））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-15T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）</b><span class="tk__p">11月7日（土）13:00〜11月15日（日）23:59</span><span class="tk__w">ファンクラブ LUNÉ MEMBERSHIP（日本）の会員（同行者は会員でなくてよい）・指定席。当落と入金は11月24日11:00〜11月29日23:00（ローソン・ミニストップで支払い）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -210,13 +210,13 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h3 class="fl-h3">IGアリーナ（2027年2月6日（土）・7日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-15T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）</b><span class="tk__p">11月7日（土）13:00〜11月15日（日）23:59</span><span class="tk__w">ファンクラブ LUNÉ MEMBERSHIP（日本）の会員（同行者は会員でなくてよい）・指定席。当落と入金は11月24日11:00〜11月29日23:00（ローソン・ミニストップで支払い）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -224,13 +224,13 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h3 class="fl-h3">ぴあアリーナMM（2027年2月13日（土）・14日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-15T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）</b><span class="tk__p">11月7日（土）13:00〜11月15日（日）23:59</span><span class="tk__w">ファンクラブ LUNÉ MEMBERSHIP（日本）の会員（同行者は会員でなくてよい）・指定席。当落と入金は11月24日11:00〜11月29日23:00（ローソン・ミニストップで支払い）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -238,13 +238,13 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h3 class="fl-h3">あなぶきアリーナ香川（2027年2月27日（土）・28日（日））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-15T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）</b><span class="tk__p">11月7日（土）13:00〜11月15日（日）23:59</span><span class="tk__w">ファンクラブ LUNÉ MEMBERSHIP（日本）の会員（同行者は会員でなくてよい）・指定席。当落と入金は11月24日11:00〜11月29日23:00（ローソン・ミニストップで支払い）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -252,13 +252,13 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h3 class="fl-h3">マリンメッセ福岡 B館（2027年3月20日（土）・21日（日）・22日（月））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-15T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）</b><span class="tk__p">11月7日（土）13:00〜11月15日（日）23:59</span><span class="tk__w">ファンクラブ LUNÉ MEMBERSHIP（日本）の会員（同行者は会員でなくてよい）・指定席。当落と入金は11月24日11:00〜11月29日23:00（ローソン・ミニストップで支払い）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -266,13 +266,13 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h3 class="fl-h3">セキスイハイムスーパーアリーナ（2027年3月26日（金）・27日（土））</h3>
 
 <ol class="tk-list">
-  <li class="tk is-open" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">受付中</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">プレミアムシート アップグレード抽選</b><span class="tk__p">1次の会員先行の当選者が対象で「詳細は後日」。2次先行の当選者のアップグレードは予定なし（2026年12月2日時点）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-tba" data-s="" data-e=""><span class="tk__st">未発表</span><b class="tk__n">一般発売（アリーナ公演）</b><span class="tk__p">未発表（2026年12月3日時点）</span><a class="tk__go" href="https://www.hybejapan-concert.com/statics/andteam_mark_on_you" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
-<details class="tk-done"><summary>終わった受付（1）</summary>
+<details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-07T13:00" data-e="2026-11-15T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ MEMBERSHIP 会員先行（抽選・アリーナ公演）</b><span class="tk__p">11月7日（土）13:00〜11月15日（日）23:59</span><span class="tk__w">ファンクラブ LUNÉ MEMBERSHIP（日本）の会員（同行者は会員でなくてよい）・指定席。当落と入金は11月24日11:00〜11月29日23:00（ローソン・ミニストップで支払い）</span><a class="tk__go" href="https://www.andteam-official.jp/news/a19339147e37" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-12-02T13:00" data-e="2026-12-09T23:59"><span class="tk__st">終了</span><b class="tk__n">LUNÉ Membership 会員2次先行（抽選・アリーナ公演）</b><span class="tk__p">12月2日（水）13:00〜12月9日（水）23:59</span><span class="tk__w">LUNÉ Membership の会員（12月9日23:59までに入会すれば申し込める。GLOBAL会員だけの人は対象外。同行者は会員でなくてよい）・指定席・注釈付き指定席・ステージサイド体感席（兵庫・愛知・神奈川・香川・宮城）・立見（兵庫・神奈川・香川）。1公演4枚まで。当落と入金は12月19日11:00から</span><a class="tk__go" href="https://www.andteam-official.jp/news/4ad91edf9365" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
 <p class="note">チケットはローソン・ミニストップで発券する紙のチケットです。3歳以上はチケットが必要で、3歳未満は入れません。プレミアムシートの一般販売はありません。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
@@ -295,7 +295,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}
+{% include venue-hotels.html key="glion-arena-kobe" limit=3 top=true %}{% include hotels-link.html key="glion-arena-kobe" %}{% include travel-pack.html key="glion-arena-kobe" %}
 
 <h2 id="v-ig-arena">🏟 IGアリーナ（2027年2月6日（土）・7日（日））</h2>
 
@@ -315,7 +315,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="ig-arena" limit=3 top=true %}{% include hotels-link.html key="ig-arena" %}
+{% include venue-hotels.html key="ig-arena" limit=3 top=true %}{% include hotels-link.html key="ig-arena" %}{% include travel-pack.html key="ig-arena" %}
 
 <h2 id="v-pia-arena-mm">🏟 ぴあアリーナMM（2027年2月13日（土）・14日（日））</h2>
 
@@ -335,7 +335,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="pia-arena-mm" limit=3 top=true %}{% include hotels-link.html key="pia-arena-mm" %}
+{% include venue-hotels.html key="pia-arena-mm" limit=3 top=true %}{% include hotels-link.html key="pia-arena-mm" %}{% include travel-pack.html key="pia-arena-mm" %}
 
 <h2 id="v-anabuki-arena-kagawa">🏟 あなぶきアリーナ香川（2027年2月27日（土）・28日（日））</h2>
 
@@ -355,7 +355,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="anabuki-arena-kagawa" limit=3 top=true %}{% include hotels-link.html key="anabuki-arena-kagawa" %}
+{% include venue-hotels.html key="anabuki-arena-kagawa" limit=3 top=true %}{% include hotels-link.html key="anabuki-arena-kagawa" %}{% include travel-pack.html key="anabuki-arena-kagawa" %}
 
 <h2 id="v-marine-messe-fukuoka">🏟 マリンメッセ福岡 B館（2027年3月20日（土）・21日（日）・22日（月））</h2>
 
@@ -379,7 +379,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="marine-messe-fukuoka" limit=3 top=true %}{% include hotels-link.html key="marine-messe-fukuoka" %}
+{% include venue-hotels.html key="marine-messe-fukuoka" limit=3 top=true %}{% include hotels-link.html key="marine-messe-fukuoka" %}{% include travel-pack.html key="marine-messe-fukuoka" %}
 
 <h2 id="v-sekisui-heim-super-arena">🏟 セキスイハイムスーパーアリーナ（2027年3月26日（金）・27日（土））</h2>
 
@@ -399,7 +399,7 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
   </div>
 </div>
 
-{% include venue-hotels.html key="sekisui-heim-super-arena" limit=3 top=true %}{% include hotels-link.html key="sekisui-heim-super-arena" %}
+{% include venue-hotels.html key="sekisui-heim-super-arena" limit=3 top=true %}{% include hotels-link.html key="sekisui-heim-super-arena" %}{% include travel-pack.html key="sekisui-heim-super-arena" %}
 
 <h2 id="goods">🛍 グッズ</h2>
 
@@ -424,6 +424,8 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
   <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
   <a class="btn" href="/guide/kpop-andteam-first-live/">エンティームのライブ初参戦ガイド（ペンライトの色・コール）</a>
 </div>
+
+{% include album-buy.html group="kpop_andteam" %}
 
 {% include live-list.html group="kpop_andteam" title="&amp;TEAMのこれからの公演（参戦ガイド）" %}
 

@@ -129,6 +129,25 @@ def build_group_lives():
     return out
 
 
+def build_group_album():
+    """グループごとの CD・円盤の箱（_includes/album-buy.html）のデータ。scripts/first_live_data の album（予習するならこのアルバム）と
+    scripts/album_extra.json から。t＝作品名（空ならグループ名の検索）・u＝楽天ブックスの検索URL"""
+    import glob as _g
+    out = {}
+    for f in sorted(_g.glob(os.path.join(ROOT, 'scripts', 'first_live_data', '*.json'))):
+        d = json.load(open(f, encoding='utf-8'))
+        al = d.get('album') or {}
+        if d.get('group') and al.get('title'):
+            out[d['group']] = {'n': d['name'], 't': al['title'], 'label': 'アルバム', 'q': f"{d['name']} {al['title']}"}
+    ex = json.load(open(os.path.join(ROOT, 'scripts', 'album_extra.json'), encoding='utf-8'))
+    for g, v in ex.items():
+        if not g.startswith('_') and g not in out:
+            out[g] = dict(v, q=v.get('q') or (f"{v['n']} {v['t']}" if v.get('t') else v['n']))
+    for v in out.values():
+        v['u'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v.pop('q'))
+    return out
+
+
 def build_venue_dates():
     """会場ごとの、これからある公演の日（このサイトに参戦ガイドがある公演）と、その日に空室がある近くの宿を楽天トラベルで探すURL。
     _includes/stay-dates.html が使う。宿は _data/venue_hotels.json の近い順（最大30軒。少ない会場は大きな駅の近くの宿も）。
@@ -592,6 +611,7 @@ def main():
     dump('ogp_groups.json', sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, 'assets', 'images', 'ogp')) if f.endswith('.png') and f != 'default.png'))
     dump('group_lives.json', build_group_lives())
     dump('venue_dates.json', build_venue_dates())
+    dump('group_album.json', build_group_album())
     dump('venue_neighbors.json', build_venue_neighbors())
 
     # --- 店舗ページの「関連」用の対応表（ページごとに全記事・全一覧を検索しないで済むように。1万ページでの生成時間対策） ---
