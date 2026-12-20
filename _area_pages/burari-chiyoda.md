@@ -9,14 +9,13 @@ permalink: /groups/burari/chiyoda/
 shop_count: 30
 parent_url: /groups/burari/tokyo/
 ids:
-  - "burari-c9da8a27-20260711"
   - "burari-0ea3c493-20251206"
   - "burari-9d0144f1-20240224"
   - "burari-ced2693d-20230916"
   - "burari-39df04bf-20220521"
-  - "burari-6a3674e8-20211002"
   - "burari-a7c41643-20201031"
   - "burari-061c901e-20190817"
+  - "burari-c9da8a27-20260711"
   - "burari-05f29c39-20260509"
   - "burari-aee958aa-20250705"
   - "burari-6a3d6b3d-20250614"
@@ -31,6 +30,7 @@ ids:
   - "burari-57797acf-20211218"
   - "burari-039126df-20211211"
   - "burari-4f9a26c0-20211030"
+  - "burari-6a3674e8-20211002"
   - "burari-e971e3c2-20210925"
   - "burari-d6465563-20210918"
   - "burari-bea5ebb6-20210703"

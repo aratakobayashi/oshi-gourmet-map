@@ -2,7 +2,7 @@
 layout: post
 title: 超特急 国立代々木競技場第一体育館公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: 『超特急 BULLET TRAIN FUN CLUB ARENA TOUR 2027』の国立代々木競技場第一体育館公演（2027年8月7日（土）・8日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から3km以内に超特急のメンバーが行ったお店が6軒をまとめました。日程は2026年12月10日時点の公式発表です。
@@ -106,8 +106,8 @@ thumbnail: /assets/img/posts/chotokkyu-yoyogi-national-gymnasium-2027-08/thumb.w
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 国立代々木競技場第一体育館周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8D%91%97%A7%91%E3%81X%96%D8%8B%A3%8BZ%8F%EA%91%E6%88%EA%91%CC%88%E7%8A%D9" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4%E7%AC%AC%E4%B8%80%E4%BD%93%E8%82%B2%E9%A4%A8" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8C%B4%8Fh" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%8E%9F%E5%AE%BF" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 
@@ -213,8 +213,8 @@ thumbnail: /assets/img/posts/chotokkyu-yoyogi-national-gymnasium-2027-08/thumb.w
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 国立代々木競技場第一体育館周辺に泊まる<small class="stay-in__pr">PR</small></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8D%91%97%A7%91%E3%81X%96%D8%8B%A3%8BZ%8F%EA%91%E6%88%EA%91%CC%88%E7%8A%D9" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4%E7%AC%AC%E4%B8%80%E4%BD%93%E8%82%B2%E9%A4%A8" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8C%B4%8Fh" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%8E%9F%E5%AE%BF" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 

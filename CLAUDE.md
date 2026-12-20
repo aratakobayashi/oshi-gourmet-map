@@ -126,7 +126,7 @@ genre は英語コードで保存し、表示名・アイコンは `_data/genres
 |---------|----------|------------|------------|
 | yonino | よにのちゃんねる | UC2alHD2WkakOiTxCxF-uMAg | https://www.youtube.com/@yoninochannel |
 | snowman | すの日常（Snow Man） | UCuFPaemAaMR8R5cHzjy23dQ | https://www.youtube.com/@SnowMan.official.9 |
-| sixtones | ストチューブ（SixTONES） | 未確認 | https://www.youtube.com/@SixTONES_st |
+| sixtones | ストチューブ（SixTONES） | UCwjAKjycHHT1QzHrQN5Stww | https://www.youtube.com/@sixtones_official |
 | naniwa | なにわ男子 | UCDtVdj7sm41Ysg3XSiSUH3w | https://www.youtube.com/@naniwadanshi_official |
 | equal_love | イコラブ（=LOVE） | 未確認 | - |
 | nogizaka46 | 乃木坂46（公式MV） | UCUzpZpX2wRYOk3J8QTFGxDg | https://www.youtube.com/@nogizaka46SMEJ |
@@ -479,3 +479,4 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 12. ⬜ データ3000件達成
 - 新幹線・飛行機＋宿（2026-12-18）: `_includes/travel-pack.html key=<会場>`（楽天トラベル /package/jr/。じゃらんパックの JR＋宿 はバリューコマースの成果の対象外（じゃらんnet・じゃらんパックのどちらのプログラムでも。2026-12-18 確認）なので出さない。じゃらんパックのプログラム（ID 2127356・2026-12-18 提携・LinkSwitch 対応）は飛行機＋宿だけが対象なので、飛行機の会場にだけ「じゃらんパック（飛行機＋宿）」（/dp/?vos=afjadpvczzzzx00000001）。OZmall プレミアム予約（ID 2026062）も2026-12-18 提携（レストラン1件315円・LinkSwitch 対応）。OZmall は2026-12-11 から不正アクセスでサービス停止中なので、再開までリンクは足さない。北海道・四国・九州は ANA楽パック・JAL楽パック、沖縄は飛行機だけ）をホテルのページ（venue_hotels_page.py）と会場ガイドの「泊まる」（venue-stay.html）に。link_place は pack。CD・円盤（2026-12-18）: はじめてのライブのアルバムの章とキテレツの紹介ページに楽天ブックスの検索（buy-box。link_place は buy_box）
 - 参戦ガイド・ツアーまとめにも新幹線・飛行機＋宿（2026-12-19）: live_article.py は「泊まる」の章の宿の一覧のあと、tour_hub.py は会場ごとの近い宿のあとに `{% include travel-pack.html key=… %}`。CD・円盤の箱 `_includes/album-buy.html group=…`（楽天ブックスの検索。データ _data/group_album.json＝build_site_data.py が scripts/first_live_data の album と scripts/album_extra.json から作る。作品名を確かめていないグループは「<名前>のCD・Blu-ray・DVDを探す」）を参戦ガイドの「あわせて読みたい」のあと・ツアーまとめの「予習」・紹介ページ（profile）とメンバー別記事（member）の本文の最後（layout が出し、PR表記も自動。本文に箱があるページは出さない）に。CDを出していないグループ（ACEes・B&ZAI）と名前が変わったグループ（関ジャニ∞・KinKi Kids）は album_extra.json に入れない
+- リンクの点検（2026-12-20）: 外へのリンクを全部確かめた（内部リンク・PR表記・楽天ID・じゃらんの文字コード・YouTube・ホットペッパー・公式サイト）。直したもの: ①宿の検索（じゃらん・楽天トラベル）で宿が0件になる検索語が136語あった（会場名の「ホールA」「Zepp Shinjuku(TOKYO)」・小さな駅名など）。会場は _data/venues.json の `stay_kw`（実際に宿が出る言葉。例 Zepp Shinjuku→歌舞伎町・東京国際フォーラム ホールA→東京国際フォーラム・代々木第一体育館→原宿）、店は scripts/stay_kw_zero.json の語を飛ばして 駅→市区町村（郡を外した形）→政令市→都道府県。東京の区は「東京都中央区」の形（「中央区」「港」「北」だけだと全国の宿が出る・「大田」は島根県大田市）。表示は「中央区周辺に泊まる」のまま ②「動画を見る」が消えた動画を指していた36軒（source_video_url を youtube_id に合わせた）③ホットペッパーの掲載が終わっていた22軒のリンクと写真を外し、写真のURLが変わっていた17軒を API で取り直した ④公式サイトの移転（日本武道館のコンサートの案内・ヒルナンデス！・ananweb・代々木の設備一覧・SixTONES の公式YouTube @sixtones_official）。新しい店・会場を足したら、宿の検索語が0件にならないか確かめる（じゃらんは「見つかりませんでした」、楽天は「該当する宿泊施設が見つか」）。arsk.jp（倉敷市民会館）は中身があるのに 404 を返すサイトなのでそのまま

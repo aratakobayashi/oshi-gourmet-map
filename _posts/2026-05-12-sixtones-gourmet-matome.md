@@ -13,7 +13,7 @@ tags: [SixTONES, ストチューブ, 6SixTONES, グルメ, 聖地巡礼, ロケ�
 thumbnail_video_id: 0dnJrRmFRXo
 sources:
   - label: "SixTONES 公式YouTubeチャンネル"
-    url: "https://www.youtube.com/@SixTONES_st"
+    url: "https://www.youtube.com/@sixtones_official"
   - label: "確認に使った資料：fananablog「SixTONES ストチューブ 聖地」2019年"
     url: "https://fananablog.com/sixtones-seichi-youtube-2019/"
   - label: "確認に使った資料：fananablog「SixTONES ストチューブ 聖地」2024年"

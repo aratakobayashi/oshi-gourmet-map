@@ -9,7 +9,6 @@ permalink: /groups/burari/koto/
 shop_count: 14
 parent_url: /groups/burari/tokyo/
 ids:
-  - "burari-2d54daeb-20240210"
   - "burari-47131c42-20220813"
   - "burari-25e00f43-20210605"
   - "burari-49788445-20191005"
@@ -17,6 +16,7 @@ ids:
   - "burari-4a6e2faa-20250809"
   - "burari-2157a214-20241130"
   - "burari-681c431f-20241116"
+  - "burari-2d54daeb-20240210"
   - "burari-77380894-20220416"
   - "burari-d646c72e-20211218"
   - "burari-0cf4542b-20211218"

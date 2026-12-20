@@ -7,8 +7,8 @@ area: "台東区"
 area_name: "台東区"
 permalink: /area/taito/
 shop_count: 313
-stay_kw: "台東"
-stay_hj: "%91%E4%93%8C"
+stay_kw: "東京都台東区"
+stay_hj: "%93%8C%8B%9E%93s%91%E4%93%8C%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "sakaba_horoki-504bb59f-20261026"

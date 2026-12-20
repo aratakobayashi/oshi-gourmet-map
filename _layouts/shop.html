@@ -207,7 +207,8 @@ body_class: has-sticky
         </div>
         {%- elsif c.hk %}
         <div class="action__group">
-          <p class="action__label">{{ c.hk }}周辺に泊まる</p>
+          {%- assign _hl = c.hk | remove_first: '東京都' -%}{%- if _hl == '' -%}{%- assign _hl = c.hk -%}{%- endif %}
+          <p class="action__label">{{ _hl }}周辺に泊まる</p>
           <div class="btn-row">
             {%- capture jalan_url %}https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={{ c.hj }}{% endcapture %}
             {%- capture rakuten_url %}https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query={{ c.hk | url_encode }}{% endcapture %}

@@ -7,8 +7,8 @@ area: "葛飾区"
 area_name: "葛飾区"
 permalink: /area/katsushika/
 shop_count: 125
-stay_kw: "葛飾"
-stay_hj: "%8A%8B%8F%FC"
+stay_kw: "東京都葛飾区"
+stay_hj: "%93%8C%8B%9E%93s%8A%8B%8F%FC%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "susuru-29ffce94-20260617"

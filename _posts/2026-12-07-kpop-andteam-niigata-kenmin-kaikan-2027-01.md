@@ -2,7 +2,7 @@
 layout: post
 title: '&TEAM（エンティーム） 新潟県民会館 大ホール公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地'
 date: '2026-12-07'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-07'
 checked_label: 公演の日程と会場のルール
 description: 『&TEAM CONCERT TOUR 'Mark on You'』の新潟県民会館 大ホール公演（2027年1月15日（金）・16日（土））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月7日時点の発表です。
@@ -86,8 +86,8 @@ thumbnail: /assets/img/posts/kpop-andteam-niigata-kenmin-kaikan-2027-01/thumb.we
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 新潟県民会館 大ホール周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%90V%8A%83%8C%A7%96%AF%89%EF%8A%D9%20%91%E5%83z%81%5B%83%8B" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%B0%91%E4%BC%9A%E9%A4%A8%20%E5%A4%A7%E3%83%9B%E3%83%BC%E3%83%AB" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%90V%8A%83%8C%A7%96%AF%89%EF%8A%D9" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%B0%91%E4%BC%9A%E9%A4%A8" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 
@@ -178,8 +178,8 @@ thumbnail: /assets/img/posts/kpop-andteam-niigata-kenmin-kaikan-2027-01/thumb.we
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> 新潟県民会館 大ホール周辺に泊まる<small class="stay-in__pr">PR</small></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%90V%8A%83%8C%A7%96%AF%89%EF%8A%D9%20%91%E5%83z%81%5B%83%8B" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%B0%91%E4%BC%9A%E9%A4%A8%20%E5%A4%A7%E3%83%9B%E3%83%BC%E3%83%AB" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%90V%8A%83%8C%A7%96%AF%89%EF%8A%D9" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%B0%91%E4%BC%9A%E9%A4%A8" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 

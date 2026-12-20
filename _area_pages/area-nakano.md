@@ -7,8 +7,8 @@ area: "中野区"
 area_name: "中野区"
 permalink: /area/nakano/
 shop_count: 86
-stay_kw: "中野"
-stay_hj: "%92%86%96%EC"
+stay_kw: "東京都中野区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%96%EC%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "rosenbus-ce6f085f-20260920"

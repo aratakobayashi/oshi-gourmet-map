@@ -13,13 +13,13 @@ ids:
   - "yuyake_sakaba-bf4d5ead-"
   - "yuyake_sakaba-cdf4dc55-"
   - "yuyake_sakaba-99b18fbf-"
-  - "yuyake_sakaba-57eb2204-"
   - "yuyake_sakaba-aed5afe8-"
   - "yuyake_sakaba-bfb1f034-"
   - "yuyake_sakaba-a5c05a06-"
   - "yuyake_sakaba-73d410f1-"
   - "yuyake_sakaba-9352e99e-"
   - "yuyake_sakaba-8eacbc56-"
+  - "yuyake_sakaba-57eb2204-"
 siblings:
   - ["江東区", "/groups/yuyake-sakaba/koto/", 30]
   - ["葛飾区", "/groups/yuyake-sakaba/katsushika/", 28]

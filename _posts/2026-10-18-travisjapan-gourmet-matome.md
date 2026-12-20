@@ -86,7 +86,7 @@ courses:
   legs:
   - ''
   - ''
-stay_area: 港区
+stay_area: 東京都港区
 stay_note: 港区の3軒を歩くコースは、焼肉MUGEN 赤坂見附店から始めます。遠征で来るなら、港区の近くに泊まると朝から回りやすくなります。
 stay_inline: true
 summary:
