@@ -228,6 +228,7 @@ def build(gid):
                 '\' %}<a class="btn" href="{{ p.url }}">' + esc(name) + ' ' + esc(vname) + '公演' + ('{{ p.live_dates | first | date: "%Y年%-m月" }}' if key in multi else '') + ' 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}')
         b.append(f'<div class="fl-venue" id="stay-{key}">\n  <p class="fl-venue__h"><b>{esc(vname)}</b><span>{jdate(sh["dates"])}</span></p>\n'
                  f'  {{% include hotels-link.html key="{key}" %}}\n'
+                 f'  {{% include stay-dates.html key="{key}" group="{d["group"]}" compact=true %}}\n'
                  f'  <div class="btn-row">{live}<a class="btn" href="/guide/{key}/">{esc(vname)} ライブ参戦ガイド</a></div>\n'
                  '  <div class="stay-in">\n    <p class="stay-in__h"><span aria-hidden="true">🛏</span> ' + esc(hk) + '周辺に泊まる<small class="stay-in__pr">PR</small></p>\n    <div class="btn-row">\n'
                  + (f'      {{% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={hj}" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}}\n' if hj else '')

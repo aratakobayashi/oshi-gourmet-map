@@ -15,6 +15,7 @@
   <p class="nlive__h">🎤 {{ _nl_g }}の次のライブ</p>
   <a class="nlive__go" href="{{ _nl_nx[1] | relative_url }}"><span><small>{{ _nl_nx[3] | date: "%Y年%-m月%-d日" }}{% if _nl_nx[4] != _nl_nx[3] %}〜{{ _nl_nx[4] | date: "%-m月%-d日" }}{% endif %}</small><b>{{ _nl_g }} {{ _nl_v.name }}公演 参戦ガイド</b><em>行き方・座席・持ち込み・近くの宿</em></span><i aria-hidden="true">›</i></a>
   {%- if include.skip != _nl_vk %}{% include hotels-link.html key=_nl_vk %}{% endif %}
+  {%- assign _nl_gk = include.group %}{% include stay-dates.html key=_nl_vk group=_nl_gk compact=true %}
   {%- if _nl_d.fl and page.url != _nl_d.fl[0] %}<a class="nlive__sub" href="{{ _nl_d.fl[0] | relative_url }}">はじめて{{ _nl_g }}のライブに行くなら（ペンライトの色・定番曲・入場）›</a>{% endif %}
 </section>
 {%- elsif _nl_d.lv and page.url != _nl_d.lv[0] %}

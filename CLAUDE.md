@@ -343,6 +343,7 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - 公開リポジトリなので、実行ページの Summary とログには数字を出さない（取れたかどうかとファイル名だけ）。成果物は GitHub にログインした人なら見られる点に注意
 - 取り出すもの: GA4＝合計・日別・ページ・流入元・ランディングページ・イベント・端末・affiliate_click のページ別／リンク先ドメイン別（楽天・じゃらん・一休＝収益あり、食べログ・ホットペッパー＝なし）／ドメイン×ページ・ホテルのページへの流入・カスタム定義 link_place・aff_service（登録されていれば）。Search Console＝検索語・ページ・検索語×ページ・日別・端末と、summary に「ホテル・宿」を含む検索語・伸びしろ・8〜20位
 - 使われ方（2026-12-16〜。UI/UX の改善の前後を比べるため）: ga4-landing-quality.json（入口のページごとのエンゲージメント率・直帰率・平均セッション・1回のページ数）・ga4-scroll-pages.json（90%まで読んだ scroll）・ga4-ui-events.json（一覧の操作 list_more・list_sort・list_member・list_filter・list_search と、店のページを開いた shop_open。assets/js/app.js の window.track。place に「どの部品から／何で絞ったか」）・ga4-page-types.json（ページの種類ごとにまとめたもの。summary.md にも表）。日別×ページの種類（ga4-page-types-daily.json：直近35日の入口のセッション・直帰率など／ga4-ui-events-daily.json：一覧の操作と shop_open の日別。2026-12-18〜）で、直しの前後を日付で分けて比べる。place の内訳はGA4 のカスタム定義「place」（イベント。2026-12-18 に登録済み。それ以降の分だけ）が ga4-ui-place.json に出る
+- ホテルのページ（2026-12-20〜）: ga4-hotels-landing.json（入口×参照元。GA4 の landingPage・pagePath は最後の / がないことがあるので正規表現 /guide/[^/]+/hotels/? で当てる。それまでは0件だった）・ga4-hotels-pages.json（ページごとの表示）と、summary.md の「ホテルのページ」（表示・入口の参照元・楽天へのクリック）と「ホテルのページの検索」（表示で重みをつけた平均順位。目標8位以内）
 - Claude が読むとき: `gh api repos/aratakobayashi/oshi-gourmet-map/actions/artifacts` で最新の analytics を探し、archive_download_url を取って scratchpad に展開して読む
 
 ## 週1回の自動更新（2026-10-13〜。.github/workflows/weekly-update.yml）
@@ -393,6 +394,8 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - GA4 のカスタム定義 link_place は2026-12-05に登録済み（それ以降のクリックだけ場所が分かる）
 - 2026-12-10: ホテルのページは「公演の日に空いている宿を探す」（stay-dates）を冒頭の文のすぐ後に（venue_hotels_page.py）。参戦ガイドの上部は 公演の日の空室検索＋近い宿3軒（venue-hotels top）→ 宿の予約サイトの検索 の順（live_article.py）。エリアの入口（/area/<エリア>/）に「○○に泊まって聖地を巡る」（じゃらん・楽天トラベル。front matter の stay_kw・stay_hj を area_pages.py が書く。PR表記つき）
 - 公演の日の空室検索（2026-12-07）: `_includes/stay-dates.html`（会場の近くの宿＝_data/venue_hotels.json の近い順30軒の宿番号と、公演の日のチェックイン・翌日チェックアウトで楽天トラベルの空室検索 search.travel.rakuten.co.jp/ds/vacant/searchVacant を開く。1部屋1人）。日付は build_site_data.py が参戦ガイド（article_type: live）の live_dates から _data/venue_dates.json に作る。venue-hotels.html の上（グループのページでは、そのグループの公演の日だけ）とホテルのページ（いちばん近い宿5軒のあと）に出る。link_place は stay_dates。楽天トラベルの /ds/vacant/ は robots.txt で禁止なので読みに行かない（リンクだけ）。週1回の集計に楽天へのクリックを1回ずつ（ga4-rakuten-clicks.json：日時・ページ・リンクの文字）出すので、楽天の予約の時刻と突き合わせられる
+
+- 空室ボタンを広げる（2026-12-20。市場の調査で、楽天トラベルは「予約日から翌々月末日までに泊まり終えた予約」だけが成果になり、日付を入れずに飛べる空室検索がほかにない強みと分かったため）: stay-dates.html に compact=true（小さな箱・日付のボタン2列・そのグループの公演の日だけ）を足し、next-live.html（紹介・まとめ・メンバー別・店のページ）・group.html（次の公演の会場）・はじめてのライブの会場の章（first_live_article.py）に置いた。約1,130ページ
 
 ## ライブ・宿の計画（2026-11-06 決定。一つずつ進める）
 - 目的: ライブに行くファンが「グループ名＋会場」「会場＋ホテル」などで探したときに来てもらい、宿の予約（楽天トラベル・じゃらん）につなぐ。見る数字は Search Console（参戦ガイド・会場ガイドの表示・クリック・順位）・GA4 の affiliate_click（link_place で どの箱か: hotel_list / stay_top / stay / shop_row / shop_page）・楽天とバリューコマースの報酬
