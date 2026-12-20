@@ -279,10 +279,22 @@ def build(key, venues, hotels, vnear):
             alts[short] = [x for x in [st] + alts.pop(st) if x != short]
             order[order.index(st)] = short
     big = [s for s in order if s and len(groups[s]) >= 3]
-    rest = [h for s in order if s not in big for h in groups[s]]
-    sections = [(s, '・'.join(sname(x) for x in [s] + alts.get(s, [])) + 'が最寄りの宿', groups[s]) for s in big]
+    # 会場の公式の案内にある駅（会場データ）は、宿が1〜2軒でも区分を分けて先に出す（2026-12-20。いちばん近い宿が「そのほか」に入っていたため）
+    offi = {}
+    for nm, ex in station_notes(key):
+        sn = nm.split()[-1].removesuffix('駅').replace('ノ', '')
+        offi.setdefault(sn, ex)
+    okey = lambda s: re.sub(r'（[^）]*）$', '', s).replace('ノ', '')
+    is_off = lambda s: bool(s) and okey(s) in offi
+    secs = [s for s in order if is_off(s)] + [s for s in big if not is_off(s)]
+    rest = [h for s in order if s not in secs for h in groups[s]]
+    def walk(s):  # 会場データの出口の文から「徒歩5分」だけ
+        m = re.search(r'徒歩(約)?[0-9０-９〜~]+分', offi.get(okey(s), ''))
+        return m.group(0) if m else ''
+    off_lb = lambda s: (f'（会場まで{walk(s)}）' if walk(s) else '（会場の案内にある駅）') if is_off(s) else ''
+    sections = [(s, '・'.join(sname(x) for x in [s] + alts.get(s, [])) + off_lb(s) + 'が最寄りの宿', groups[s]) for s in secs]
     if rest:
-        sections.append(('', 'そのほかの駅が最寄りの宿' if big else '会場から近い宿', rest))
+        sections.append(('', 'そのほかの駅が最寄りの宿' if secs else '会場から近い宿', rest))
     top_st = sorted(big, key=lambda s: -len(groups[s]))
     near1, near2 = allh[0], (allh[1] if len(allh) > 1 else None)
     has_guide = os.path.exists(os.path.join(ROOT, '_guides', f'{key}.html'))
@@ -319,6 +331,9 @@ def build(key, venues, hotels, vnear):
                        + f'{sname(x["name"])}の近くの宿も{len(x["hotels"])}軒載せています（{x["access"]}）')
     if top_st:
         summary.append('最寄り駅で多いのは ' + '、'.join(f'{sname(s)}（{len(groups[s])}軒）' for s in top_st[:3]))
+    offs = [s for s in secs if is_off(s)]
+    if offs:
+        summary.append('会場の公式の案内にある駅が最寄りの宿は、' + '、'.join(sname(s) + (f'（会場まで{walk(s)}）' if walk(s) else '') + f'{len(groups[s])}軒' for s in offs))
     n1k = sum(1 for h in allh if h['m'] <= 1000)
     if n1k:
         summary.insert(1, f'{vname}から直線1km以内の宿は{n1k}軒（{atl}時点・楽天トラベルに載っている宿）')
@@ -329,6 +344,10 @@ def build(key, venues, hotels, vnear):
     if top_st:
         faq.append({'q': f'{vname}の近くの宿は、どの駅の近くに多いですか？',
                     'a': f'この記事に載せた{n}軒では、最寄り駅が' + '、'.join(f'{sname(s)}の宿が{len(groups[s])}軒' for s in top_st[:3]) + f'です（{atl}時点・楽天トラベルの情報）。'})
+    if offs:  # 「日本武道館 最寄り駅 ホテル」のような検索に（2026-12-20）
+        faq.append({'q': f'{vname}の最寄り駅の近くに泊まれる宿はありますか？',
+                    'a': f'{vname}の公式の案内にある駅のうち、' + '、'.join(sname(s) + (f'（会場まで{walk(s)}）' if walk(s) else '') + f'が最寄りの宿が{len(groups[s])}軒' for s in offs)
+                         + f'です（{atl}時点・楽天トラベルの情報）。駅から会場までの時間は会場の公式の案内、駅から宿までは各宿の案内です。'})
     if route:
         faq.insert(1, {'q': f'{route["from"]}から{vname}への行き方は？',
                        'a': f'{route["text"]}です（{route["src"]}）。この記事に載せた宿は、どれも最寄り駅が{route["from"]}です（{atl}時点・楽天トラベルの情報）。'})
