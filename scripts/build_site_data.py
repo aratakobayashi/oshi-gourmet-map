@@ -138,13 +138,17 @@ def build_group_album():
         d = json.load(open(f, encoding='utf-8'))
         al = d.get('album') or {}
         if d.get('group') and al.get('title'):
-            out[d['group']] = {'n': d['name'], 't': al['title'], 'label': 'アルバム', 'q': f"{d['name']} {al['title']}"}
+            if al.get('no_buy'):   # 楽天ブックスでCDが見つからない作品はグループ名の検索に
+                out[d['group']] = {'n': d['name'], 't': '', 'q': d['name']}
+            else:
+                out[d['group']] = {'n': d['name'], 't': al['title'], 'label': 'アルバム', 'q': f"{d['name']} {al['title']}"}
     ex = json.load(open(os.path.join(ROOT, 'scripts', 'album_extra.json'), encoding='utf-8'))
     for g, v in ex.items():
         if not g.startswith('_') and g not in out:
             out[g] = dict(v, q=v.get('q') or (f"{v['n']} {v['t']}" if v.get('t') else v['n']))
     for v in out.values():
-        v['u'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v.pop('q'))
+        # 作品名の検索は CD（g=002）に絞る（絞らないとライブの映像が先に出ることがある）
+        v['u'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v.pop('q')) + ('&g=002' if v.get('t') else '')
     return out
 
 
