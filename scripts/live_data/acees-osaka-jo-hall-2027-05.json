@@ -1,0 +1,25 @@
+{
+ "slug": "acees-osaka-jo-hall-2027-05",
+ "group": "acees",
+ "tour": "ACEes Arena Tour 2027 “Ⅰ”",
+ "official_url": "https://www.osaka-johall.com/event/?ym=202705",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "大阪城ホール イベント 2027年5月（日程・開演）",
+   "url": "https://www.osaka-johall.com/event/?ym=202705"
+  }
+ ],
+ "venue_key": "osaka-jo-hall",
+ "venue_official": "大阪城ホール",
+ "pref": "大阪府",
+ "dates": [
+  "2027-05-04",
+  "2027-05-05"
+ ],
+ "times": {
+  "2027-05-04": "開演18:00",
+  "2027-05-05": "1回目 開演12:30、2回目 開演17:30"
+ },
+ "public_note": "日程と開演の時刻は大阪城ホールの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

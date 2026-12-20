@@ -1,0 +1,31 @@
+{
+ "slug": "kingprince-yokohama-arena-2027-04",
+ "group": "kingprince",
+ "tour": "King & Prince LIVE TOUR 2027",
+ "official_url": "https://www.yokohama-arena.co.jp/event/2027-04",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "横浜アリーナ イベントカレンダー 2027年4月（日程・開演）",
+   "url": "https://www.yokohama-arena.co.jp/event/2027-04"
+  },
+  {
+   "label": "モデルプレス（ツアーの発表）",
+   "url": "https://mdpr.jp/music/detail/4867787"
+  }
+ ],
+ "venue_key": "yokohama-arena",
+ "venue_official": "横浜アリーナ",
+ "pref": "神奈川県",
+ "dates": [
+  "2027-04-28",
+  "2027-04-29",
+  "2027-04-30"
+ ],
+ "times": {
+  "2027-04-28": "開演18:00",
+  "2027-04-29": "1回目 開演13:00、2回目 開演18:00",
+  "2027-04-30": "1回目 開演13:00、2回目 開演18:00"
+ },
+ "public_note": "日程と開演の時刻は横浜アリーナの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

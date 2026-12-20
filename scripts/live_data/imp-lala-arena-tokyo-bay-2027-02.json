@@ -1,0 +1,27 @@
+{
+ "slug": "imp-lala-arena-tokyo-bay-2027-02",
+ "group": "imp",
+ "tour": "IMP. LIVE TOUR 2027 PERIOD.",
+ "official_url": "https://lalaarenatokyo-bay.com/event/3565/",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "LaLa arena TOKYO-BAY イベント情報（日程・開演）",
+   "url": "https://lalaarenatokyo-bay.com/event/3565/"
+  }
+ ],
+ "venue_key": "lala-arena-tokyo-bay",
+ "venue_official": "LaLa arena TOKYO-BAY",
+ "pref": "千葉県",
+ "dates": [
+  "2027-02-05",
+  "2027-02-06",
+  "2027-02-07"
+ ],
+ "times": {
+  "2027-02-05": "開演17:30",
+  "2027-02-06": "1回目 開演12:30、2回目 開演17:30",
+  "2027-02-07": "1回目 開演12:30、2回目 開演17:30"
+ },
+ "public_note": "日程と開演の時刻はLaLa arena TOKYO-BAYの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

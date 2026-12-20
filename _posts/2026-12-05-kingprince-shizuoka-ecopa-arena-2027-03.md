@@ -2,7 +2,7 @@
 layout: post
 title: King & Prince（キンプリ） エコパアリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『King & Prince LIVE TOUR 2027』のエコパアリーナ公演（2027年3月13日（土）・14日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の公式発表です。
@@ -108,7 +108,7 @@ thumbnail: /assets/img/posts/kingprince-shizuoka-ecopa-arena-2027-03/thumb.webp
 
 <p>会場：<strong>エコパアリーナ</strong>（）。公演名：King &amp; Prince LIVE TOUR 2027。</p>
 
-<p class="note">日程と開演の時刻はエコパアリーナの公式サイトより。ほかの会場の日程は、2026年12月5日時点で大手報道・会場の公式サイトで確かめられていません。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
+<p class="note">日程と開演の時刻はエコパアリーナの公式サイトより。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
 
 <p class="note">日程・時刻は2026年12月5日時点の<a href="https://www.ecopa.jp/event_list/detail/29638" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
 

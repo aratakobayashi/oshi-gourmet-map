@@ -1,0 +1,25 @@
+{
+ "slug": "acees-sekisui-heim-super-arena-2027-02",
+ "group": "acees",
+ "tour": "ACEes Arena Tour 2027 “Ⅰ”",
+ "official_url": "https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1056&target=event",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "グランディ・21（セキスイハイムスーパーアリーナ）イベント情報（日程・開演）",
+   "url": "https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1056&target=event"
+  }
+ ],
+ "venue_key": "sekisui-heim-super-arena",
+ "venue_official": "セキスイハイムスーパーアリーナ",
+ "pref": "宮城県",
+ "dates": [
+  "2027-02-06",
+  "2027-02-07"
+ ],
+ "times": {
+  "2027-02-06": "開演18:00",
+  "2027-02-07": "1回目 開演12:30、2回目 開演17:30"
+ },
+ "public_note": "日程と開演の時刻はセキスイハイムスーパーアリーナの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

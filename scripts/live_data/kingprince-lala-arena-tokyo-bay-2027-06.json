@@ -1,0 +1,31 @@
+{
+ "slug": "kingprince-lala-arena-tokyo-bay-2027-06",
+ "group": "kingprince",
+ "tour": "King & Prince LIVE TOUR 2027",
+ "official_url": "https://lalaarenatokyo-bay.com/event/3553/",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "LaLa arena TOKYO-BAY イベント情報（日程・開演）",
+   "url": "https://lalaarenatokyo-bay.com/event/3553/"
+  },
+  {
+   "label": "モデルプレス（ツアーの発表）",
+   "url": "https://mdpr.jp/music/detail/4867787"
+  }
+ ],
+ "venue_key": "lala-arena-tokyo-bay",
+ "venue_official": "LaLa arena TOKYO-BAY",
+ "pref": "千葉県",
+ "dates": [
+  "2027-06-25",
+  "2027-06-26",
+  "2027-06-27"
+ ],
+ "times": {
+  "2027-06-25": "開演18:00",
+  "2027-06-26": "1回目 開演13:00、2回目 開演18:00",
+  "2027-06-27": "開演15:00"
+ },
+ "public_note": "日程と開演の時刻はLaLa arena TOKYO-BAYの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

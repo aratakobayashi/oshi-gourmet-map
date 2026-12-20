@@ -1,0 +1,25 @@
+{
+ "slug": "imp-kobe-world-kinen-hall-2027-01",
+ "group": "imp",
+ "tour": "IMP. LIVE TOUR 2027 PERIOD.",
+ "official_url": "https://www.kobe-spokyo.jp/world-kobe/cal_event?ym=202701",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "ワールド記念ホール イベントカレンダー 2027年1月（日程・開演）",
+   "url": "https://www.kobe-spokyo.jp/world-kobe/cal_event?ym=202701"
+  }
+ ],
+ "venue_key": "kobe-world-kinen-hall",
+ "venue_official": "ワールド記念ホール",
+ "pref": "兵庫県",
+ "dates": [
+  "2027-01-23",
+  "2027-01-24"
+ ],
+ "times": {
+  "2027-01-23": "1回目 開演12:30、2回目 開演17:30",
+  "2027-01-24": "1回目 開演12:30、2回目 開演17:30"
+ },
+ "public_note": "日程と開演の時刻はワールド記念ホールの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}
