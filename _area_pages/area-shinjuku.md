@@ -1,16 +1,17 @@
 ---
 layout: area_hub
-title: "新宿区の聖地巡礼・ロケ地グルメ430軒【2026年12月】｜59組の推し・番組"
-description: "【2026年12月時点】新宿区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店430軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・吉田類の酒場放浪記・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
+title: "新宿区の聖地巡礼・ロケ地グルメ431軒【2026年12月】｜59組の推し・番組"
+description: "【2026年12月時点】新宿区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店431軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・吉田類の酒場放浪記・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "新宿区"
 area_name: "新宿区"
 permalink: /area/shinjuku/
-shop_count: 430
+shop_count: 431
 stay_kw: "東京都新宿区"
 stay_hj: "%93%8C%8B%9E%93s%90V%8Fh%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "burari-ec9f65d1-20261219"
   - "sannen_shokutaro-d00b135f-20260926"
   - "burari-0ed06b4b-20260926"
   - "max_suzuki-a2452c0d-20260924"
@@ -34,9 +35,8 @@ ids:
   - "gochi-33d171e6-20260521"
   - "susuru-8aea7bb7-20260516"
   - "snowman-welovedonut-20260513"
-  - "snowman-09af6680-202605"
 groups:
-  - ["burari", "/groups/burari/shinjuku/", 44]
+  - ["burari", "/groups/burari/shinjuku/", 45]
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinjuku/", 44]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/shinjuku/", 37]
   - ["jinsei_saiko", "/groups/jinsei-saiko/shinjuku/", 32]

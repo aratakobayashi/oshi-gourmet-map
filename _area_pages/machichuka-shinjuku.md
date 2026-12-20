@@ -54,7 +54,7 @@ siblings:
   - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
-  - ["千葉", "/groups/machichuka/chiba/", 32]
+  - ["千葉", "/groups/machichuka/chiba/", 35]
   - ["大阪", "/groups/machichuka/osaka/", 16]
   - ["静岡", "/groups/machichuka/shizuoka/", 15]
   - ["愛知", "/groups/machichuka/aichi/", 13]
@@ -76,8 +76,8 @@ siblings:
   - ["長崎", "/groups/machichuka/nagasaki/", 3]
   - ["山形", "/groups/machichuka/yamagata/", 3]
 others:
+  - ["burari", "/groups/burari/shinjuku/", 45]
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinjuku/", 44]
-  - ["burari", "/groups/burari/shinjuku/", 44]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/shinjuku/", 37]
   - ["jinsei_saiko", "/groups/jinsei-saiko/shinjuku/", 32]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]

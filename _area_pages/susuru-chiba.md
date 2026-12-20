@@ -99,7 +99,7 @@ siblings:
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiba/", 58]
   - ["burari", "/groups/burari/chiba/", 46]
-  - ["machichuka", "/groups/machichuka/chiba/", 32]
+  - ["machichuka", "/groups/machichuka/chiba/", 35]
   - ["zousan", "/groups/zousan/chiba/", 15]
   - ["rosenbus", "/groups/rosenbus/chiba/", 14]
   - ["max_suzuki", "/groups/max-suzuki/chiba/", 14]

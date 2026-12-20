@@ -61,8 +61,8 @@ siblings:
   - ["静岡", "/groups/susuru/shizuoka/", 3]
   - ["富山", "/groups/susuru/toyama/", 3]
 others:
+  - ["burari", "/groups/burari/shinjuku/", 45]
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinjuku/", 44]
-  - ["burari", "/groups/burari/shinjuku/", 44]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/shinjuku/", 37]
   - ["jinsei_saiko", "/groups/jinsei-saiko/shinjuku/", 32]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]

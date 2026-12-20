@@ -55,7 +55,7 @@ ids:
   - "burari-de18fb20-20190525"
   - "burari-949074e7-20190525"
 siblings:
-  - ["東京", "/groups/burari/tokyo/", 483]
+  - ["東京", "/groups/burari/tokyo/", 485]
   - ["神奈川", "/groups/burari/kanagawa/", 127]
   - ["埼玉", "/groups/burari/saitama/", 52]
   - ["京都", "/groups/burari/kyoto/", 11]
@@ -66,9 +66,9 @@ siblings:
   - ["宮城", "/groups/burari/miyagi/", 3]
   - ["山梨", "/groups/burari/yamanashi/", 3]
   - ["渋谷区", "/groups/burari/shibuya/", 46]
-  - ["新宿区", "/groups/burari/shinjuku/", 44]
+  - ["新宿区", "/groups/burari/shinjuku/", 45]
   - ["中央区", "/groups/burari/chuo/", 40]
-  - ["台東区", "/groups/burari/taito/", 35]
+  - ["台東区", "/groups/burari/taito/", 36]
   - ["港区", "/groups/burari/minato/", 34]
   - ["千代田区", "/groups/burari/chiyoda/", 30]
   - ["世田谷区", "/groups/burari/setagaya/", 28]
@@ -91,7 +91,7 @@ siblings:
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiba/", 58]
   - ["susuru", "/groups/susuru/chiba/", 49]
-  - ["machichuka", "/groups/machichuka/chiba/", 32]
+  - ["machichuka", "/groups/machichuka/chiba/", 35]
   - ["zousan", "/groups/zousan/chiba/", 15]
   - ["rosenbus", "/groups/rosenbus/chiba/", 14]
   - ["max_suzuki", "/groups/max-suzuki/chiba/", 14]

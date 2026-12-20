@@ -59,7 +59,7 @@ siblings:
   - ["埼玉", "/groups/yuyake-sakaba/saitama/", 4]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/taito/", 43]
-  - ["burari", "/groups/burari/taito/", 35]
+  - ["burari", "/groups/burari/taito/", 36]
   - ["machichuka", "/groups/machichuka/taito/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/taito/", 23]
   - ["rosenbus", "/groups/rosenbus/taito/", 16]

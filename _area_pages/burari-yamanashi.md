@@ -12,7 +12,7 @@ ids:
   - "burari-14dd49cd-20240706"
   - "burari-542655e6-20240706"
 siblings:
-  - ["東京", "/groups/burari/tokyo/", 483]
+  - ["東京", "/groups/burari/tokyo/", 485]
   - ["神奈川", "/groups/burari/kanagawa/", 127]
   - ["埼玉", "/groups/burari/saitama/", 52]
   - ["千葉", "/groups/burari/chiba/", 46]
@@ -23,9 +23,9 @@ siblings:
   - ["群馬", "/groups/burari/gunma/", 5]
   - ["宮城", "/groups/burari/miyagi/", 3]
   - ["渋谷区", "/groups/burari/shibuya/", 46]
-  - ["新宿区", "/groups/burari/shinjuku/", 44]
+  - ["新宿区", "/groups/burari/shinjuku/", 45]
   - ["中央区", "/groups/burari/chuo/", 40]
-  - ["台東区", "/groups/burari/taito/", 35]
+  - ["台東区", "/groups/burari/taito/", 36]
   - ["港区", "/groups/burari/minato/", 34]
   - ["千代田区", "/groups/burari/chiyoda/", 30]
   - ["世田谷区", "/groups/burari/setagaya/", 28]

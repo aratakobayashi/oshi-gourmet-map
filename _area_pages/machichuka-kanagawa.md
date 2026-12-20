@@ -85,7 +85,7 @@ ids:
 siblings:
   - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
-  - ["千葉", "/groups/machichuka/chiba/", 32]
+  - ["千葉", "/groups/machichuka/chiba/", 35]
   - ["大阪", "/groups/machichuka/osaka/", 16]
   - ["静岡", "/groups/machichuka/shizuoka/", 15]
   - ["愛知", "/groups/machichuka/aichi/", 13]
