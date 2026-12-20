@@ -1,0 +1,25 @@
+{
+ "slug": "imp-nippon-gaishi-hall-2027-03",
+ "group": "imp",
+ "tour": "IMP. LIVE TOUR 2027 PERIOD.",
+ "official_url": "https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "クロコくんホール コンサート予定（日程・開演）",
+   "url": "https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html"
+  }
+ ],
+ "venue_key": "nippon-gaishi-hall",
+ "venue_official": "クロコくんホール",
+ "pref": "愛知県",
+ "dates": [
+  "2027-03-25",
+  "2027-03-26"
+ ],
+ "times": {
+  "2027-03-25": "1回目 開演13:00、2回目 開演18:00",
+  "2027-03-26": "1回目 開演13:00、2回目 開演18:00"
+ },
+ "public_note": "日程と開演の時刻はクロコくんホールの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}

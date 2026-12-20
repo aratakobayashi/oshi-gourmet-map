@@ -1,0 +1,29 @@
+{
+ "slug": "kingprince-osaka-jo-hall-2027-08",
+ "group": "kingprince",
+ "tour": "King & Prince LIVE TOUR 2027",
+ "official_url": "https://www.osaka-johall.com/event/?ym=202708",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "大阪城ホール イベント 2027年8月（日程・開演）",
+   "url": "https://www.osaka-johall.com/event/?ym=202708"
+  },
+  {
+   "label": "モデルプレス（ツアーの発表）",
+   "url": "https://mdpr.jp/music/detail/4867787"
+  }
+ ],
+ "venue_key": "osaka-jo-hall",
+ "venue_official": "大阪城ホール",
+ "pref": "大阪府",
+ "dates": [
+  "2027-08-03",
+  "2027-08-04"
+ ],
+ "times": {
+  "2027-08-03": "1回目 開演13:00、2回目 開演18:00",
+  "2027-08-04": "開演15:00"
+ },
+ "public_note": "日程と開演の時刻は大阪城ホールの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}
