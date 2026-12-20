@@ -194,6 +194,7 @@ faq:
 <div class="fl-venue" id="stay-yoyogi-national-gymnasium">
   <p class="fl-venue__h"><b>国立代々木競技場第一体育館</b><span>2027年2月20日（土）</span></p>
   {% include hotels-link.html key="yoyogi-national-gymnasium" %}
+  {% include stay-dates.html key="yoyogi-national-gymnasium" group="akb48" compact=true %}
   <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'akb48' and p.venue_key == 'yoyogi-national-gymnasium' %}<a class="btn" href="{{ p.url }}">AKB48 国立代々木競技場第一体育館公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/yoyogi-national-gymnasium/">国立代々木競技場第一体育館 ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> 原宿周辺に泊まる<small class="stay-in__pr">PR</small></p>

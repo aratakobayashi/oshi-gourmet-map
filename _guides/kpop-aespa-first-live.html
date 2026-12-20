@@ -2,7 +2,7 @@
 title: 'aespa（エスパ）ライブ初参戦ガイド｜応援法・ペンライト・電子チケット・プレミアムシート・定番曲・ドームツアー「SYNK : COMPLæXITY」'
 description: 'aespa（エスパ）の日本のライブにはじめて行く人のために、公式の案内で確かめたことをまとめました。2度目のドームツアー『2027 aespa LIVE TOUR – SYNK : COMPLæXITY in JAPAN』（東京ドーム 2027年3月6日・7日・京セラドーム大阪 4月3日・4日）の開場・開演、スマホの電子チケットと入場、席の種類、決まり、公式ペンライト、公式の応援法（Cheering Guide）、前回のドームツアーのセットリスト、グッズ、会場の近くの宿まで。'
 date: '2026-12-08'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 guide_category: firstlive
 group: kpop_aespa
 thumbnail: /assets/img/guide/kpop-aespa-first-live.webp
@@ -244,6 +244,7 @@ faq:
 <div class="fl-venue" id="stay-tokyo-dome">
   <p class="fl-venue__h"><b>東京ドーム</b><span>2027年3月6日（土）・7日（日）</span></p>
   {% include hotels-link.html key="tokyo-dome" %}
+  {% include stay-dates.html key="tokyo-dome" group="kpop_aespa" compact=true %}
   <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_aespa' and p.venue_key == 'tokyo-dome' %}<a class="btn" href="{{ p.url }}">aespa 東京ドーム公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/tokyo-dome/">東京ドーム ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> 東京ドーム周辺に泊まる<small class="stay-in__pr">PR</small></p>
@@ -257,6 +258,7 @@ faq:
 <div class="fl-venue" id="stay-kyocera-dome-osaka">
   <p class="fl-venue__h"><b>京セラドーム大阪</b><span>2027年4月3日（土）・4日（日）</span></p>
   {% include hotels-link.html key="kyocera-dome-osaka" %}
+  {% include stay-dates.html key="kyocera-dome-osaka" group="kpop_aespa" compact=true %}
   <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_aespa' and p.venue_key == 'kyocera-dome-osaka' %}<a class="btn" href="{{ p.url }}">aespa 京セラドーム大阪公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/kyocera-dome-osaka/">京セラドーム大阪 ライブ参戦ガイド</a></div>
   <div class="stay-in">
     <p class="stay-in__h"><span aria-hidden="true">🛏</span> 京セラドーム大阪周辺に泊まる<small class="stay-in__pr">PR</small></p>
