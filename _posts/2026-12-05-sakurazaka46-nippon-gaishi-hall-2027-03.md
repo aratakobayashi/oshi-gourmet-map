@@ -2,7 +2,7 @@
 layout: post
 title: 櫻坂46 クロコくんホール公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『櫻坂46 アリーナツアー2027』のクロコくんホール公演（2027年3月10日（水）・11日（木））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に櫻坂46のメンバーが行ったお店が2軒をまとめました。日程は2026年12月5日時点の発表です。
@@ -66,6 +66,7 @@ events:
   door: '17:30'
   venue_key: nippon-gaishi-hall
   url: https://mdpr.jp/music/detail/4876813
+src_kind: 公式サイトと大手報道
 thumbnail: /assets/img/posts/sakurazaka46-nippon-gaishi-hall-2027-03/thumb.webp
 ---
 <div class="pf" style="--pc:#e11d48">
