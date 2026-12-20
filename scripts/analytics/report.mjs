@@ -120,8 +120,13 @@ try {
     problems.push('楽天へのクリックの日時の一覧は取れませんでした')
   }
   // ホテルのページ（/guide/<会場>/hotels/）に、どこから来たか
-  const hotelLanding = await run({ dateRanges: [cur], dimensions: [{ name: 'landingPage' }, { name: 'sessionSourceMedium' }], metrics: [{ name: 'sessions' }], dimensionFilter: { filter: { fieldName: 'landingPage', stringFilter: { matchType: 'CONTAINS', value: '/hotels/' } } }, orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 200 })
+  // GA4 の landingPage・pagePath は最後の / がないことがある（/guide/tokyo-dome/hotels）ので、/ はあってもなくても当てる
+  const hotelFilter = field => ({ filter: { fieldName: field, stringFilter: { matchType: 'FULL_REGEXP', value: '/guide/[^/]+/hotels/?' } } })
+  const hotelLanding = await run({ dateRanges: [cur], dimensions: [{ name: 'landingPage' }, { name: 'sessionSourceMedium' }], metrics: [{ name: 'sessions' }], dimensionFilter: hotelFilter('landingPage'), orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 500 })
   save('ga4-hotels-landing.json', hotelLanding)
+  // ホテルのページごとの表示（ga4-pages.json は上位300ページだけなので、ホテルのページは別に取る）
+  const hotelPages = await run({ dateRanges: [cur, prev], dimensions: [{ name: 'pagePath' }], metrics: [{ name: 'screenPageViews' }, { name: 'totalUsers' }], dimensionFilter: hotelFilter('pagePath'), orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }], limit: 500 })
+  save('ga4-hotels-pages.json', hotelPages)
   // ── 使われ方（2026-12-16〜。UI/UX の改善の前後を比べるため） ──
   // ページの種類（URL から）。店のページは /shops/<店>/、/shops/ は探す
   const kindOf = p => {
@@ -235,6 +240,22 @@ try {
   affDomain.filter(r => (r.dateRange ?? 'date_range_0') === 'date_range_0').slice(0, 10).forEach(r => summary.push(`- ${r.linkDomain || '(不明)'}：${r.eventCount}回・${r.totalUsers}人`))
   summary.push('', '### 広告リンクのクリックが多いページ（上位10）', '')
   affPages.slice(0, 10).forEach(r => summary.push(`- ${r.pagePath}：${r.eventCount}`))
+  // ホテルのページ：表示・入口の参照元・楽天へのクリック
+  const cur0 = r => (r.dateRange ?? 'date_range_0') === 'date_range_0'
+  const hv = hotelPages.filter(cur0), hvp = hotelPages.filter(r => r.dateRange === 'date_range_1')
+  const tot = (a, k) => a.reduce((x, r) => x + (r[k] || 0), 0)
+  const src = {}
+  hotelLanding.forEach(r => { src[r.sessionSourceMedium] = (src[r.sessionSourceMedium] || 0) + r.sessions })
+  const isHotel = p => /^\/guide\/[^/]+\/hotels\/?$/.test((p || '').replace(/\?.*$/, ''))
+  const hotelAff = affDomainPage.filter(r => isHotel(r.pagePath))
+  summary.push('', '### ホテルのページ（/guide/<会場>/hotels/）', '')
+  summary.push(`- 表示：${tot(hv, 'screenPageViews').toLocaleString()}（前の28日 ${tot(hvp, 'screenPageViews').toLocaleString()}）・${hv.length}ページ`)
+  summary.push(`- 入口のセッション：${tot(hotelLanding, 'sessions').toLocaleString()}`)
+  summary.push(`- 楽天へのクリック：${tot(hotelAff.filter(r => /rakuten/.test(r.linkDomain || '')), 'eventCount').toLocaleString()}（宿・予約のリンク全体 ${tot(hotelAff, 'eventCount').toLocaleString()}）`)
+  summary.push('', '入口の参照元（上位8）：', '')
+  Object.entries(src).sort((a, b) => b[1] - a[1]).slice(0, 8).forEach(([k, v]) => summary.push(`- ${k}：${v}`))
+  summary.push('', '表示の多いホテルのページ（上位10）：', '')
+  hv.slice(0, 10).forEach(r => summary.push(`- ${r.pagePath}：${r.screenPageViews}`))
   summary.push('')
 } catch (e) {
   problems.push(`GA4：${e.message}`)
@@ -276,6 +297,13 @@ try {
   queries.slice(0, 20).forEach(r => summary.push(`- ${r.query}：クリック ${r.clicks}・表示 ${r.impressions}・順位 ${r.position}`))
   summary.push('', '### 「ホテル・宿」を含む検索語（上位20）', '')
   queries.filter(r => /ホテル|宿泊|泊ま|hotel/i.test(r.query)).slice(0, 20).forEach(r => summary.push(`- ${r.query}：クリック ${r.clicks}・表示 ${r.impressions}・順位 ${r.position}`))
+  // ホテルのページの検索での位置（目標：平均順位を8位以内に）
+  const hp = pages.filter(r => /\/guide\/[^/]+\/hotels\/?$/.test(r.page))
+  const hpImp = hp.reduce((a, r) => a + r.impressions, 0)
+  const hpPos = hpImp ? Math.round(hp.reduce((a, r) => a + r.position * r.impressions, 0) / hpImp * 10) / 10 : '—'
+  summary.push('', '### ホテルのページの検索（表示で重みをつけた平均順位）', '')
+  summary.push(`- ${hp.length}ページ：クリック ${hp.reduce((a, r) => a + r.clicks, 0)}・表示 ${hpImp.toLocaleString()}・平均順位 ${hpPos}`)
+  hp.sort((a, b) => b.impressions - a.impressions).slice(0, 15).forEach(r => summary.push(`- ${r.page.replace(/^https?:\/\/[^/]+/, '')}：表示 ${r.impressions}・クリック ${r.clicks}・順位 ${r.position}`))
   summary.push('', '### 表示は多いのにクリックが少ない検索語（伸びしろ）', '')
   queries.filter(r => r.impressions >= 100 && r.ctr < 2).sort((a, b) => b.impressions - a.impressions).slice(0, 20)
     .forEach(r => summary.push(`- ${r.query}：表示 ${r.impressions}・クリック率 ${r.ctr}%・順位 ${r.position}`))
