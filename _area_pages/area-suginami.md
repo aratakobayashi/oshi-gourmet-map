@@ -7,8 +7,8 @@ area: "杉並区"
 area_name: "杉並区"
 permalink: /area/suginami/
 shop_count: 181
-stay_kw: "杉並"
-stay_hj: "%90%99%95%C0"
+stay_kw: "東京都杉並区"
+stay_hj: "%93%8C%8B%9E%93s%90%99%95%C0%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "sakaba_horoki-dd72a5cb-20261130"

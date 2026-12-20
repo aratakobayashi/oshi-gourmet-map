@@ -9,8 +9,8 @@ permalink: /groups/yuyake-sakaba/bunkyo/
 shop_count: 8
 ids:
   - "yuyake_sakaba-516ff770-"
-  - "yuyake_sakaba-9d6c9418-"
   - "yuyake_sakaba-4b99cfa7-"
+  - "yuyake_sakaba-9d6c9418-"
   - "yuyake_sakaba-d302cb84-"
   - "yuyake_sakaba-ea9af871-"
   - "yuyake_sakaba-3fefe727-"

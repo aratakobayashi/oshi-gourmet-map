@@ -106,7 +106,7 @@ courses:
   legs:
   - ''
   - ''
-stay_area: 中央区
+stay_area: 東京都中央区
 stay_note: 中央区の3軒を歩くコースは、かき氷専門店 Bar na つきそめから始めます。遠征で来るなら、中央区の近くに泊まると朝から回りやすくなります。
 stay_inline: true
 summary:

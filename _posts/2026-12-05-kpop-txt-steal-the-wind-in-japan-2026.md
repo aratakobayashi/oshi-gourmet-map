@@ -2,7 +2,7 @@
 layout: post
 title: TOMORROW X TOGETHER（TXT） ドームツアー「STEAL THE WIND」まとめ｜みずほPayPayドーム福岡・東京ドーム・京セラドーム大阪・バンテリンドーム ナゴヤの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: TOMORROW X TOGETHER WORLD TOUR <STEAL THE WIND> IN JAPAN（みずほPayPayドーム福岡 2026年12月19日（土）・20日（日）、東京ドーム 2027年1月7日（木）・8日（金）、京セラドーム大阪 2027年1月30日（土）・31日（日）、バンテリンドーム ナゴヤ 2027年2月20日（土）・21日（日））の日程と会場、会場ごとの近い宿、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
@@ -120,7 +120,7 @@ thumbnail: /assets/img/posts/kpop-txt-steal-the-wind-in-japan-2026/thumb.webp
 <h2 id="schedule">📅 日程と会場</h2>
 
 <ol class="tl-sched">
-  <li><span class="tl-d"><b>12.19</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_txt' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="TXT みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.19</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_txt' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="TXT みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>12.20</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 14:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_txt' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2026-12-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="TXT みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>1.7</b><small>木</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_txt' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-08' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="TXT 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>1.8</b><small>金</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_txt' and p.venue_key == 'tokyo-dome' and p.live_end == '2027-01-08' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="TXT 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>

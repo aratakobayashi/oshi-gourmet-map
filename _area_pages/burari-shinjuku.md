@@ -19,7 +19,6 @@ ids:
   - "burari-9f96c0b2-20230204"
   - "burari-f5f7bdce-20221217"
   - "burari-fa4eca98-20220827"
-  - "burari-7135fe09-20191102"
   - "burari-5b0d9fb3-20190518"
   - "burari-777f9eeb-20260711"
   - "burari-27ec10fe-20250405"
@@ -52,6 +51,7 @@ ids:
   - "burari-d62fe49c-20200404"
   - "burari-38d98f27-20200208"
   - "burari-aec598d4-20191109"
+  - "burari-7135fe09-20191102"
   - "burari-75d5f1d4-20190713"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]

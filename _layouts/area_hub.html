@@ -51,8 +51,8 @@ layout: default
 
   {%- if page.stay_kw %}
   <div class="stay-in">
-    <p class="stay-in__h"><span aria-hidden="true">🛏</span> {{ page.stay_kw }}に泊まって聖地を巡る<small class="stay-in__pr">PR</small></p>
-    <p class="stay-in__t">何軒か回るなら、{{ page.area_name }}の近くに泊まると移動が少なくて済みます。宿の予約サイトで{{ page.stay_kw }}の宿を探せます。</p>
+    <p class="stay-in__h"><span aria-hidden="true">🛏</span> {{ page.area_name }}に泊まって聖地を巡る<small class="stay-in__pr">PR</small></p>
+    <p class="stay-in__t">何軒か回るなら、{{ page.area_name }}の近くに泊まると移動が少なくて済みます。宿の予約サイトで{{ page.area_name }}の宿を探せます。</p>
     <div class="btn-row">
       {%- capture _j %}https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword={{ page.stay_hj }}{% endcapture %}
       {%- capture _r %}https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query={{ page.stay_kw | url_encode }}{% endcapture %}

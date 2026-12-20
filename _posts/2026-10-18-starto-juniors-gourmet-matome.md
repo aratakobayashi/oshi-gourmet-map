@@ -14,7 +14,7 @@ sources:
   - label: "ジュニアCHANNEL（YouTube）"
     url: "https://www.youtube.com/@juniorchannel_yt"
   - label: "ヒルナンデス！｜日本テレビ（番組公式サイト）"
-    url: "https://www.ntv.co.jp/hirunandesu/"
+    url: "https://www.ntv.co.jp/hirunan/"
   - label: "ORICON NEWS（ジュニアのグループ再編の発表）"
     url: "https://www.oricon.co.jp/news/2369425/full/"
   - label: "確認に使った資料：kosodate-and.net（ジュニアCHANNELのロケ地）"

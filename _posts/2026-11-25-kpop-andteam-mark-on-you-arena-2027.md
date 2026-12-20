@@ -2,7 +2,7 @@
 layout: post
 title: '&TEAM（エンティーム） ツアー''Mark on You'' アリーナ公演2027（神戸・名古屋・横浜・香川・福岡・宮城）まとめ｜GLION ARENA KOBE・IGアリーナ・ぴあアリーナMM・あなぶきアリーナ香川・マリンメッセ福岡 B館・セキスイハイムスーパーアリーナの日程・時刻・セトリ・近くのホテル'
 date: '2026-11-25'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
 description: 2026-2027 &TEAM CONCERT TOUR 'Mark on You'（GLION ARENA KOBE 2027年2月3日（水）・4日（木）、IGアリーナ 2027年2月6日（土）・7日（日）、ぴあアリーナMM 2027年2月13日（土）・14日（日）、あなぶきアリーナ香川 2027年2月27日（土）・28日（日）、マリンメッセ福岡 B館 2027年3月20日（土）・21日（日）・22日（月）、セキスイハイムスーパーアリーナ 2027年3月26日（金）・27日（土））の日程と会場、会場ごとの近い宿と近くの&TEAMの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
@@ -288,10 +288,10 @@ thumbnail: /assets/img/posts/kpop-andteam-mark-on-you-arena-2027/thumb.webp
 <h3 class="fl-h3">🛏 GLION ARENA KOBEの近くに泊まる</h3>
 
 <div class="stay-in">
-  <p class="stay-in__h"><span aria-hidden="true">🛏</span> GLION ARENA KOBE周辺に泊まる<small class="stay-in__pr">PR</small></p>
+  <p class="stay-in__h"><span aria-hidden="true">🛏</span> 三宮周辺に泊まる<small class="stay-in__pr">PR</small></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=GLION%20ARENA%20KOBE" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=GLION%20ARENA%20KOBE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8EO%8B%7B" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E4%B8%89%E5%AE%AE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 

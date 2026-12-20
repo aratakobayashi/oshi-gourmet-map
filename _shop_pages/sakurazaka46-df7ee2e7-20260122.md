@@ -14,7 +14,6 @@ source_video_title: "【帰省】櫻坂46の2026年始の過ごし方Vlog！【P
 source_video_url: "https://www.youtube.com/watch?v=HdDom_iHFUE"
 source_url: "https://sakamap.com/areas/hokkaido/groups/sakurazaka46"
 group: "sakurazaka46"
-hotpepper_url: "https://www.hotpepper.jp/strJ000250432/"
 source_type: "youtube"
 visit_kind: "youtube"
 program: "櫻坂チャンネル"

@@ -9,13 +9,13 @@ permalink: /groups/yuyake-sakaba/chiyoda/
 shop_count: 13
 ids:
   - "yuyake_sakaba-c53cae15-"
-  - "yuyake_sakaba-d6a1f182-"
   - "yuyake_sakaba-fd62f026-"
   - "yuyake_sakaba-c87cd0c8-"
   - "yuyake_sakaba-d7efd4d5-"
   - "yuyake_sakaba-0e5f9ab5-"
   - "yuyake_sakaba-36acb6d7-"
   - "yuyake_sakaba-ac8462b8-"
+  - "yuyake_sakaba-d6a1f182-"
   - "yuyake_sakaba-f4996200-"
   - "yuyake_sakaba-79cfd280-"
   - "yuyake_sakaba-95cf9b5b-"

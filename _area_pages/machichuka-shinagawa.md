@@ -9,12 +9,12 @@ permalink: /groups/machichuka/shinagawa/
 shop_count: 17
 parent_url: /groups/machichuka/tokyo/
 ids:
-  - "machichuka-d4601c23-20220823"
   - "machichuka-e8f08a5f-20220125"
   - "machichuka-30821d3d-20200817"
   - "machichuka-a5ef6856-20191125"
   - "machichuka-ec87399e-20190708"
   - "machichuka-54f372c8-20240722"
+  - "machichuka-d4601c23-20220823"
   - "machichuka-7919847a-20220125"
   - "machichuka-0525b67a-20220125"
   - "machichuka-5d17f75e-20201019"

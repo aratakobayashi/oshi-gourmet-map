@@ -7,8 +7,8 @@ area: "世田谷区"
 area_name: "世田谷区"
 permalink: /area/setagaya/
 shop_count: 319
-stay_kw: "世田谷"
-stay_hj: "%90%A2%93c%92J"
+stay_kw: "東京都世田谷区"
+stay_hj: "%93%8C%8B%9E%93s%90%A2%93c%92J%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "machichuka-b0c5f773-20261207"

@@ -193,7 +193,8 @@ def main():
     if course:
         ci, cs = course
         fm['courses'] = [{'title': f'{ci}の{len(cs)}軒を歩く', 'stops': [s['id'] for s in cs], 'labels': [s['name'][:14] for s in cs], 'legs': ['', '']}]
-        fm['stay_area'] = ci
+        # 東京の区は「東京都中央区」に（「中央区」「港区」だけだと札幌・大阪などの宿も出るため。2026-12-20）
+        fm['stay_area'] = '東京都' + ci if cs[0].get('prefecture') == '東京都' and re.fullmatch(r'.{1,4}区', ci) else ci
         fm['stay_note'] = f'{ci}の{len(cs)}軒を歩くコースは、{cs[0]["name"]}から始めます。遠征で来るなら、{ci}の近くに泊まると朝から回りやすくなります。'
         fm['stay_inline'] = True
     fm['summary'] = [f'{gl}の聖地{len(visited)}軒。{kind_counts}' + (f'。ほかにスタジオに料理が出たお店{len(bykind["studio"])}軒' if bykind.get('studio') else ''),

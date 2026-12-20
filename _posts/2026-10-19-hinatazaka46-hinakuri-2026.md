@@ -2,7 +2,7 @@
 layout: post
 title: 日向坂46 アリーナツアー「ひなくり2026」まとめ｜ワールド記念ホール・国立代々木競技場第一体育館・クロコくんホールの日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 description: 日向坂46 ARENA TOUR「ひなくり2026」（ワールド記念ホール 2026年11月21日（土）・22日（日）・23日（月）、国立代々木競技場第一体育館 2026年12月9日（水）・10日（木）・11日（金）、クロコくんホール 2026年12月22日（火）・23日（水）・24日（木））の日程と会場、会場ごとの近い宿と近くの日向坂46の聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
@@ -185,10 +185,10 @@ thumbnail: /assets/img/posts/hinatazaka46-hinakuri-2026/thumb.webp
 <h3 class="fl-h3">🛏 国立代々木競技場第一体育館の近くに泊まる</h3>
 
 <div class="stay-in">
-  <p class="stay-in__h"><span aria-hidden="true">🛏</span> 国立代々木競技場第一体育館周辺に泊まる<small class="stay-in__pr">PR</small></p>
+  <p class="stay-in__h"><span aria-hidden="true">🛏</span> 原宿周辺に泊まる<small class="stay-in__pr">PR</small></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8D%91%97%A7%91%E3%81X%96%D8%8B%A3%8BZ%8F%EA%91%E6%88%EA%91%CC%88%E7%8A%D9" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4%E7%AC%AC%E4%B8%80%E4%BD%93%E8%82%B2%E9%A4%A8" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8C%B4%8Fh" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%8E%9F%E5%AE%BF" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 

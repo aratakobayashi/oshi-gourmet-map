@@ -2,7 +2,7 @@
 layout: post
 title: NCT WISH（エヌシーティーウィッシュ） GLION ARENA KOBE公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: '『NCT WISH 2nd CONCERT TOUR ''INTO THE WISH : Face Our WISH'' IN JAPAN』のGLION ARENA KOBE公演（2027年3月5日（金）・6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の公式発表です。'
@@ -102,8 +102,8 @@ thumbnail: /assets/img/posts/kpop-nctwish-glion-arena-kobe-2027-03/thumb.webp
 <div class="stay-in stay-in--top">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> GLION ARENA KOBE周辺に泊まる<small class="stay-in__pr">PR</small><a class="stay-in__more" href="#stay">宿の選び方 ↓</a></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=GLION%20ARENA%20KOBE" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=GLION%20ARENA%20KOBE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8EO%8B%7B" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E4%B8%89%E5%AE%AE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 
@@ -193,8 +193,8 @@ thumbnail: /assets/img/posts/kpop-nctwish-glion-arena-kobe-2027-03/thumb.webp
 <div class="stay-in">
   <p class="stay-in__h"><span aria-hidden="true">🛏</span> GLION ARENA KOBE周辺に泊まる<small class="stay-in__pr">PR</small></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=GLION%20ARENA%20KOBE" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=GLION%20ARENA%20KOBE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8EO%8B%7B" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E4%B8%89%E5%AE%AE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 

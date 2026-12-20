@@ -77,14 +77,39 @@ def station_of(s):
     return name, ('徒歩' + w.group(1) + '分') if w else ''
 
 
+# じゃらん・楽天トラベルで検索しても宿が0件だった検索語（2026-12-20 のリンク点検で確かめた。scripts/stay_kw_zero.json）。
+# 店の「周辺に泊まる」はこれを飛ばして、次の候補（市区町村→政令市→都道府県）にする
+_ZERO_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stay_kw_zero.json')
+STAY_ZERO = set(json.load(open(_ZERO_PATH, encoding='utf-8'))['zero']) if os.path.exists(_ZERO_PATH) else set()
+
+
+# 全国にある名前で、検索すると別の地域の宿ばかり出る検索語（じゃらんで1,000件の上限に達した）
+STAY_VAGUE = {'駅前', '中央', '北', '港', '中央区', '北区', '港区'}
+
+
 def hotel_keyword(s, st):
-    """「周辺に泊まる」の検索語: 駅名（駅を除く）→ 市区町村 → 都道府県。国内のみ"""
+    """「周辺に泊まる」の検索語: 駅名（駅を除く）→ 市区町村（郡は外した形も）→ 政令市 → 都道府県。国内のみ。
+    宿が0件になる検索語（STAY_ZERO）は飛ばす"""
     pref = s.get('prefecture') or ''
     if not re.search(r'[都道府県]$', pref):
         return ''
+    cands = []
     if st:
-        return re.sub(r'駅$', '', st)
-    return s.get('city') or pref
+        cands.append(re.sub(r'駅$', '', st))
+    c = s.get('city') or ''
+    if c:
+        # 東京の区は「東京都中央区」に（「中央区」「北区」「港区」だけだと札幌・大阪・名古屋などの宿も出るため）
+        cands.append('東京都' + c if pref == '東京都' and re.fullmatch(r'.{1,4}区', c) else c)
+        if '郡' in c:
+            cands.append(re.sub(r'^.+?郡', '', c))
+        m = re.match(r'(.+?市).+区$', c)
+        if m:
+            cands.append(m.group(1))
+    cands.append(pref)
+    for k in cands:
+        if k and k not in STAY_ZERO and k not in STAY_VAGUE:
+            return k
+    return pref
 
 
 def km(a, b):
@@ -507,7 +532,7 @@ def main():
         venue_nearby[key] = {'n': len(cand), 'r': radius, 'ids': [{'id': oid, 'm': int(round(d * 1000, -1))} for d, oid in cand[:8]],
                              'all': [oid for _, oid in cand], 'all3': within3,
                              'gc': [[g, c] for g, c in gc.most_common(6)], 'lat': v['lat'], 'lng': v['lng'],
-                             'hk': v['name'], 'hj': urllib.parse.quote(v['name'], encoding='cp932', errors='ignore')}
+                             'hk': v.get('stay_kw') or v['name'], 'hj': urllib.parse.quote(v.get('stay_kw') or v['name'], encoding='cp932', errors='ignore')}
 
     # --- 店舗ページの「近くのライブ会場」: 会場から2.5km以内の店に、いちばん近い会場（ガイドのある会場だけ）---
     guide_keys = {os.path.splitext(f)[0] for f in os.listdir(os.path.join(ROOT, '_guides'))}

@@ -7,8 +7,8 @@ area: "豊島区"
 area_name: "豊島区"
 permalink: /area/toshima/
 shop_count: 202
-stay_kw: "豊島"
-stay_hj: "%96L%93%87"
+stay_kw: "東京都豊島区"
+stay_hj: "%93%8C%8B%9E%93s%96L%93%87%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "sixtones-0b5ae958-20260925"

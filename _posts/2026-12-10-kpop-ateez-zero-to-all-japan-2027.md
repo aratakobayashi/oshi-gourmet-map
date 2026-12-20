@@ -2,7 +2,7 @@
 layout: post
 title: ATEEZ（エイティーズ） ワールドツアー「ZERO TO ALL」日本公演2027まとめ｜代々木・神戸の日程・時刻・セトリ・近くのホテル
 date: '2026-12-10'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-10'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
@@ -114,10 +114,10 @@ thumbnail: /assets/img/posts/kpop-ateez-zero-to-all-japan-2027/thumb.webp
 <h3 class="fl-h3">🛏 国立代々木競技場第一体育館の近くに泊まる</h3>
 
 <div class="stay-in">
-  <p class="stay-in__h"><span aria-hidden="true">🛏</span> 国立代々木競技場第一体育館周辺に泊まる<small class="stay-in__pr">PR</small></p>
+  <p class="stay-in__h"><span aria-hidden="true">🛏</span> 原宿周辺に泊まる<small class="stay-in__pr">PR</small></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8D%91%97%A7%91%E3%81X%96%D8%8B%A3%8BZ%8F%EA%91%E6%88%EA%91%CC%88%E7%8A%D9" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4%E7%AC%AC%E4%B8%80%E4%BD%93%E8%82%B2%E9%A4%A8" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8C%B4%8Fh" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%8E%9F%E5%AE%BF" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 
@@ -134,10 +134,10 @@ thumbnail: /assets/img/posts/kpop-ateez-zero-to-all-japan-2027/thumb.webp
 <h3 class="fl-h3">🛏 GLION ARENA KOBEの近くに泊まる</h3>
 
 <div class="stay-in">
-  <p class="stay-in__h"><span aria-hidden="true">🛏</span> GLION ARENA KOBE周辺に泊まる<small class="stay-in__pr">PR</small></p>
+  <p class="stay-in__h"><span aria-hidden="true">🛏</span> 三宮周辺に泊まる<small class="stay-in__pr">PR</small></p>
   <div class="btn-row">
-    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=GLION%20ARENA%20KOBE" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
-    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=GLION%20ARENA%20KOBE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%8EO%8B%7B" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+    {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E4%B8%89%E5%AE%AE" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
 
