@@ -343,6 +343,7 @@ export RAKUTEN_ACCESS_KEY="..." # 楽天ウェブサービスのアクセスキ�
 - 公開リポジトリなので、実行ページの Summary とログには数字を出さない（取れたかどうかとファイル名だけ）。成果物は GitHub にログインした人なら見られる点に注意
 - 取り出すもの: GA4＝合計・日別・ページ・流入元・ランディングページ・イベント・端末・affiliate_click のページ別／リンク先ドメイン別（楽天・じゃらん・一休＝収益あり、食べログ・ホットペッパー＝なし）／ドメイン×ページ・ホテルのページへの流入・カスタム定義 link_place・aff_service（登録されていれば）。Search Console＝検索語・ページ・検索語×ページ・日別・端末と、summary に「ホテル・宿」を含む検索語・伸びしろ・8〜20位
 - 使われ方（2026-12-16〜。UI/UX の改善の前後を比べるため）: ga4-landing-quality.json（入口のページごとのエンゲージメント率・直帰率・平均セッション・1回のページ数）・ga4-scroll-pages.json（90%まで読んだ scroll）・ga4-ui-events.json（一覧の操作 list_more・list_sort・list_member・list_filter・list_search と、店のページを開いた shop_open。assets/js/app.js の window.track。place に「どの部品から／何で絞ったか」）・ga4-page-types.json（ページの種類ごとにまとめたもの。summary.md にも表）。日別×ページの種類（ga4-page-types-daily.json：直近35日の入口のセッション・直帰率など／ga4-ui-events-daily.json：一覧の操作と shop_open の日別。2026-12-18〜）で、直しの前後を日付で分けて比べる。place の内訳はGA4 のカスタム定義「place」（イベント。2026-12-18 に登録済み。それ以降の分だけ）が ga4-ui-place.json に出る
+- ホテルのページ（2026-12-20〜）: ga4-hotels-landing.json（入口×参照元。GA4 の landingPage・pagePath は最後の / がないことがあるので正規表現 /guide/[^/]+/hotels/? で当てる。それまでは0件だった）・ga4-hotels-pages.json（ページごとの表示）と、summary.md の「ホテルのページ」（表示・入口の参照元・楽天へのクリック）と「ホテルのページの検索」（表示で重みをつけた平均順位。目標8位以内）
 - Claude が読むとき: `gh api repos/aratakobayashi/oshi-gourmet-map/actions/artifacts` で最新の analytics を探し、archive_download_url を取って scratchpad に展開して読む
 
 ## 週1回の自動更新（2026-10-13〜。.github/workflows/weekly-update.yml）
