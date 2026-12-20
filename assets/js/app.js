@@ -111,10 +111,34 @@
       link_domain: a.hostname,
       page_type: location.pathname.split('/')[1] || 'top',
       // ページのどの箱で押されたか（宿の一覧・上部の泊まる・本文の泊まる・お店の行・店舗ページの「この店に行くなら」）
-      link_place: a.closest('.sdates') ? 'stay_dates' : a.closest('.vhotels') ? 'hotel_list' : a.closest('.stay-in--top') ? 'stay_top'
+      link_place: a.closest('.ssearch') ? 'stay_search' : a.closest('.sdates') ? 'stay_dates' : a.closest('.vhotels') ? 'hotel_list' : a.closest('.stay-in--top') ? 'stay_top'
         : a.closest('.pack') ? 'pack' : a.closest('.stay-in, .post-stay') ? 'stay' : a.closest('.wr, .row') ? 'shop_row' : a.closest('.buybox') ? 'buy_box'
         : a.closest('.shop') ? 'shop_page' : 'other'
     });
+  });
+
+  // ---------- 日付を選んで空室を探す（_includes/stay-search.html）: 選んだ日・泊数・人数で楽天トラベルの空室検索のリンクを作り直す ----------
+  document.querySelectorAll('.ssearch').forEach(function (box) {
+    var a = box.querySelector('.ssearch__btn'), di = box.querySelector('[name=d]');
+    if (!a || !di) return;
+    var pad = function (n) { return ('0' + n).slice(-2); };
+    var iso = function (t) { return t.getFullYear() + '-' + pad(t.getMonth() + 1) + '-' + pad(t.getDate()); };
+    var now = new Date(), today = iso(now);
+    di.min = today;
+    if (!di.value || di.value < today) { var t = new Date(now.getTime() + 14 * 864e5); di.value = iso(t); }
+    var rid = box.getAttribute('data-rid');
+    var build = function () {
+      var v = di.value || today, n = +box.querySelector('[name=n]').value || 1, p = +box.querySelector('[name=p]').value || 1;
+      var c1 = new Date(v + 'T00:00:00'), c2 = new Date(c1.getTime() + n * 864e5 + 36e5);
+      var q = 'f_nen1=' + c1.getFullYear() + '&f_tuki1=' + (c1.getMonth() + 1) + '&f_hi1=' + c1.getDate()
+        + '&f_nen2=' + c2.getFullYear() + '&f_tuki2=' + (c2.getMonth() + 1) + '&f_hi2=' + c2.getDate()
+        + '&f_heya_su=1&f_otona_su=' + p + '&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_no=' + encodeURIComponent(box.getAttribute('data-no'))
+        + '&f_image=1&f_hyoji=30&f_dai=japan&f_sort=hotel&f_teikei=';
+      var u = 'https://search.travel.rakuten.co.jp/ds/vacant/searchVacant?' + q;
+      a.href = rid ? 'https://hb.afl.rakuten.co.jp/hgc/' + rid + '/?pc=' + encodeURIComponent(u) + '&m=' + encodeURIComponent(u) : u;
+    };
+    box.addEventListener('change', build);
+    build();
   });
 
   // ---------- 公演の参戦ガイド: 公演までの日数（<p class="live-cd" data-d="初日" data-e="最終日">。JSなしでは日程のまま） ----------

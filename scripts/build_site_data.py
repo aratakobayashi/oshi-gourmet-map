@@ -177,6 +177,31 @@ def build_group_album():
     return out
 
 
+def venue_hotel_nos(v):
+    """会場の近くの宿の楽天トラベルの宿番号（近い順に最大30。少ない会場は大きな駅の近くの宿も）"""
+    rows = list(v.get('all') or v.get('hotels') or [])
+    if len(rows) < 10:
+        for hb in v.get('hubs') or []:
+            rows += hb.get('hotels') or []
+    nos = []
+    for h in rows:
+        m = re.search(r'f_no%3D(\d+)', h.get('u', ''))
+        if m and m.group(1) not in nos:
+            nos.append(m.group(1))
+    return nos[:30]
+
+
+def build_venue_nos():
+    """会場ごとの近くの宿の宿番号（_includes/stay-search.html の「日付を選んで空室を探す」が使う。2026-12-20）"""
+    vh = json.load(open(os.path.join(ROOT, '_data', 'venue_hotels.json'), encoding='utf-8'))
+    out = {}
+    for k in sorted(vh):
+        nos = venue_hotel_nos(vh[k])
+        if nos:
+            out[k] = {'n': len(nos), 'no': ','.join(nos)}
+    return out
+
+
 def build_venue_dates():
     """会場ごとの、これからある公演の日（このサイトに参戦ガイドがある公演）と、その日に空室がある近くの宿を楽天トラベルで探すURL。
     _includes/stay-dates.html が使う。宿は _data/venue_hotels.json の近い順（最大30軒。少ない会場は大きな駅の近くの宿も）。
@@ -202,16 +227,7 @@ def build_venue_dates():
     out = {}
     for k, dd in sorted(days.items()):
         v = vh[k]
-        rows = list(v.get('all') or v.get('hotels') or [])
-        if len(rows) < 10:
-            for hb in v.get('hubs') or []:
-                rows += hb.get('hotels') or []
-        nos = []
-        for h in rows:
-            m = re.search(r'f_no%3D(\d+)', h.get('u', ''))
-            if m and m.group(1) not in nos:
-                nos.append(m.group(1))
-        nos = nos[:30]
+        nos = venue_hotel_nos(v)
         if not nos:
             continue
         lst = []
@@ -640,6 +656,7 @@ def main():
     dump('ogp_groups.json', sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, 'assets', 'images', 'ogp')) if f.endswith('.png') and f != 'default.png'))
     dump('group_lives.json', build_group_lives())
     dump('venue_dates.json', build_venue_dates())
+    dump('venue_nos.json', build_venue_nos())
     dump('group_album.json', build_group_album())
     dump('venue_neighbors.json', build_venue_neighbors())
 

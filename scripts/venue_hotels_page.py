@@ -390,6 +390,8 @@ def build(key, venues, hotels, vnear):
          f'宿の名前を押すと、楽天トラベルの宿のページが開きます。</p>']
     # 公演の日の空室検索（公演がある会場だけ出る）を、いちばん上に。ライブの日が決まっている人はここから探せる
     b.append(f'{{% include stay-dates.html key="{key}" %}}')
+    # 日付・泊数・人数を選んで探す入力欄（公演の日のボタンが出ない会場・公演の日以外・2泊・2人以上のため。2026-12-20）
+    b.append(f'{{% include stay-search.html key="{key}" %}}')
     top5 = allh[:5]
     b.append(f'<div class="vhotels vhotels--top5">\n  <h2 class="vhotels__h" id="near">{esc(vname)}からいちばん近い宿{len(top5)}軒<span>会場からの直線距離</span><small class="stay-in__pr">PR</small></h2>\n  <ul>')
     nos = {h['u']: i + 1 for i, h in enumerate(allh)} if any(h.get('la') for h in allh) else {}
