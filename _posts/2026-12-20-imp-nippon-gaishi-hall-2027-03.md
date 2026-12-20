@@ -25,6 +25,8 @@ tags:
 - 遠征
 - 聖地巡礼
 sources:
+- label: TOBE 公式サイト IMP.「IMP. LIVE TOUR 2027 PERIOD.」（日程・開演・チケットの受付）
+  url: https://tobe-official.jp/artists/imp/concert/497
 - label: クロコくんホール コンサート予定（日程・開演）
   url: https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html
 - label: クロコくんホール公式サイト（NGKスポーツプラザ）
@@ -39,6 +41,8 @@ faq:
   a: 2027年3月25日（木）・26日（金）です（IMP. LIVE TOUR 2027 PERIOD.）。3月25日は1回目 開演13:00、2回目 開演18:00。3月26日は1回目 開演13:00、2回目 開演18:00。2026年12月20日時点の公式発表で、変わることがあります。最新はIMP.の公式サイトで確かめてください。
 - q: クロコくんホールの最寄り駅はどこですか？
   a: JR 笠寺駅です（徒歩約3分）。名鉄本線 本笠寺駅からは徒歩約15分。名鉄常滑線 大江駅からは徒歩約15分。
+- q: IMP.のクロコくんホール公演のチケットの受付は？
+  a: ファンクラブ受付（IMP.）（11月18日〜11月23日）、ファンクラブ受付（TRAINEE）（11月20日〜11月23日）があります（2026年12月20日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、クロコくんホールから近い順に宿を載せています（楽天トラベル）。「クロコくんホール周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
@@ -52,32 +56,32 @@ events:
   start: '13:00'
   door: ''
   venue_key: nippon-gaishi-hall
-  url: https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html
+  url: https://tobe-official.jp/artists/imp/concert/497
 - name: IMP. LIVE TOUR 2027 PERIOD.
   date: '2027-03-25'
   start: '18:00'
   door: ''
   venue_key: nippon-gaishi-hall
-  url: https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html
+  url: https://tobe-official.jp/artists/imp/concert/497
 - name: IMP. LIVE TOUR 2027 PERIOD.
   date: '2027-03-26'
   start: '13:00'
   door: ''
   venue_key: nippon-gaishi-hall
-  url: https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html
+  url: https://tobe-official.jp/artists/imp/concert/497
 - name: IMP. LIVE TOUR 2027 PERIOD.
   date: '2027-03-26'
   start: '18:00'
   door: ''
   venue_key: nippon-gaishi-hall
-  url: https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html
+  url: https://tobe-official.jp/artists/imp/concert/497
 thumbnail: /assets/img/posts/imp-nippon-gaishi-hall-2027-03/thumb.webp
 ---
 <div class="pf" style="--pc:#0ea5e9">
 
 
 
-{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。IMP.のこれからの公演は<a href="https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
+{% assign _today = site.time | date: "%Y-%m-%d" %}{% if _today > page.live_end %}<p class="notice">この公演は終わりました。IMP.のこれからの公演は<a href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式サイト</a>で確かめてください。</p>{% endif %}
 
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
@@ -85,11 +89,11 @@ thumbnail: /assets/img/posts/imp-nippon-gaishi-hall-2027-03/thumb.webp
 {% include live-list.html group="imp" title="IMP.のこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>IMP.</strong>『IMP. LIVE TOUR 2027 PERIOD.』の<strong>クロコくんホール</strong>公演は、<strong>2027年3月25日（木）・26日（金）</strong>です（<a href="https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月20日時点）。この記事では、クロコくんホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、IMP.のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>IMP.</strong>『IMP. LIVE TOUR 2027 PERIOD.』の<strong>クロコくんホール</strong>公演は、<strong>2027年3月25日（木）・26日（金）</strong>です（<a href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月20日時点）。この記事では、クロコくんホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、IMP.のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-03-25" data-e="2027-03-26"><b>公演日</b>2027年3月25日（木）・26日（金）</p>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#tickets">チケット</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
 {% include venue-hotels.html key="nippon-gaishi-hall" limit=3 top=true %}{% include hotels-link.html key="nippon-gaishi-hall" %}
 
@@ -110,9 +114,22 @@ thumbnail: /assets/img/posts/imp-nippon-gaishi-hall-2027-03/thumb.webp
 
 <p>会場：<strong>クロコくんホール</strong>（愛知県）。公演名：IMP. LIVE TOUR 2027 PERIOD.。</p>
 
-<p class="note">日程と開演の時刻はクロコくんホールの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
+<p class="note">日程・開演の時刻・チケットの受付はTOBEの公式サイトより。開場の時刻は2026年12月20日時点で発表されていません。公式の案内では、顔認証での入場のため、来場する人全員の顔写真を前もって登録する必要があります（公式の「顔認証ガイド」）。出演はIMP.のほか、wink first（TRAINEE）・TRAINEE（公演により異なる）。</p>
 
-<p class="note">日程・時刻は2026年12月20日時点の<a href="https://www.nespa.or.jp/sports-plaza/hall/event-schedule/concert.html" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
+<p class="note">日程・時刻は2026年12月20日時点の<a href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
+
+<h2 id="tickets">チケットの受付</h2>
+
+<p>クロコくんホール公演のチケットの受付です（2026年12月20日時点の公式発表）。</p>
+
+
+<details class="tk-done"><summary>終わった受付（2）</summary>
+<ol class="tk-list">
+  <li class="tk is-done" data-s="2026-11-18T11:00" data-e="2026-11-23T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ受付（IMP.）</b><span class="tk__p">11月18日（水）11:00〜11月23日（月）23:59</span><span class="tk__w">IMP. のファンクラブ会員</span><a class="tk__go" href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式のお知らせ</a></li>
+  <li class="tk is-done" data-s="2026-11-20T11:00" data-e="2026-11-23T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ受付（TRAINEE）</b><span class="tk__p">11月20日（金）11:00〜11月23日（月）23:59</span><span class="tk__w">TRAINEE のファンクラブ会員</span><a class="tk__go" href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
+</details>
+<p class="note">ファンクラブ受付は2026年11月23日で終わりました。ほかの受付は2026年12月20日時点で発表されていません。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="access">会場への行き方</h2>
 

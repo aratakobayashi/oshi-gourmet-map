@@ -2,9 +2,13 @@
  "slug": "imp-sekisui-heim-super-arena-2027-02",
  "group": "imp",
  "tour": "IMP. LIVE TOUR 2027 PERIOD.",
- "official_url": "https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1057&target=event",
+ "official_url": "https://tobe-official.jp/artists/imp/concert/497",
  "checked_at": "2026-12-20",
  "sources": [
+  {
+   "label": "TOBE 公式サイト IMP.「IMP. LIVE TOUR 2027 PERIOD.」（日程・開演・チケットの受付）",
+   "url": "https://tobe-official.jp/artists/imp/concert/497"
+  },
   {
    "label": "グランディ・21（セキスイハイムスーパーアリーナ）イベント情報（日程・開演）",
    "url": "https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1057&target=event"
@@ -21,5 +25,26 @@
   "2027-02-26": "開演18:00",
   "2027-02-27": "1回目 開演12:30、2回目 開演17:30"
  },
- "public_note": "日程と開演の時刻はセキスイハイムスーパーアリーナの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+ "public_note": "日程・開演の時刻・チケットの受付はTOBEの公式サイトより。開場の時刻は2026年12月20日時点で発表されていません。公式の案内では、顔認証での入場のため、来場する人全員の顔写真を前もって登録する必要があります（公式の「顔認証ガイド」）。出演はIMP.のほか、wink first（TRAINEE）・TRAINEE（公演により異なる）。",
+ "tickets": [
+  {
+   "name": "ファンクラブ受付（IMP.）",
+   "start": "2026-11-18T11:00",
+   "end": "2026-11-23T23:59",
+   "who": "IMP. のファンクラブ会員",
+   "what": "",
+   "url": "https://tobe-official.jp/artists/imp/concert/497",
+   "note": ""
+  },
+  {
+   "name": "ファンクラブ受付（TRAINEE）",
+   "start": "2026-11-20T11:00",
+   "end": "2026-11-23T23:59",
+   "who": "TRAINEE のファンクラブ会員",
+   "what": "",
+   "url": "https://tobe-official.jp/artists/imp/concert/497",
+   "note": ""
+  }
+ ],
+ "tickets_note": "ファンクラブ受付は2026年11月23日で終わりました。ほかの受付は2026年12月20日時点で発表されていません。"
 }

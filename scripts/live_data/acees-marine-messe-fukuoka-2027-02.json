@@ -1,0 +1,25 @@
+{
+ "slug": "acees-marine-messe-fukuoka-2027-02",
+ "group": "acees",
+ "tour": "ACEes Arena Tour 2027 “Ⅰ”",
+ "official_url": "https://www.marinemesse.or.jp/messe/event/",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "マリンメッセ福岡A館 イベント情報（日程・開演）",
+   "url": "https://www.marinemesse.or.jp/messe/event/"
+  }
+ ],
+ "venue_key": "marine-messe-fukuoka",
+ "venue_official": "マリンメッセ福岡A館",
+ "pref": "福岡県",
+ "dates": [
+  "2027-02-26",
+  "2027-02-27"
+ ],
+ "times": {
+  "2027-02-26": "開演18:30",
+  "2027-02-27": "1回目 開演12:30、2回目 開演17:30"
+ },
+ "public_note": "日程と開演の時刻はマリンメッセ福岡A館の公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+}
