@@ -41,7 +41,7 @@ AKA = {'equal_love': 'イコラブ', 'numberi': 'ナンバーアイ', 'befirst':
        'sixtones': 'ストーンズ', 'travisjapan': 'トラジャ', 'hihijets': 'ハイハイ',
        'kanjani': 'エイト', 'momoclo': 'ももクロ', 'ebichu': 'エビ中',
        'tokisen': '超とき宣', 'fruitszipper': 'ふるっぱー', 'bokuao': 'ぼくあお',
-       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー', 'kpop_nctwish': 'エヌシーティーウィッシュ', 'kpop_ateez': 'エイティーズ', 'kpop_zb1': 'ゼベワン', 'kpop_boynextdoor': 'ボネクド', 'candytune': 'きゃんちゅー', 'cutiestreet': 'きゅーすと', 'ilife': 'アイライフ', 'kpop_taeyeon': 'テヨン'}
+       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー', 'kpop_nctwish': 'エヌシーティーウィッシュ', 'kpop_ateez': 'エイティーズ', 'kpop_zb1': 'ゼベワン', 'kpop_boynextdoor': 'ボネクド', 'candytune': 'きゃんちゅー', 'cutiestreet': 'きゅーすと', 'ilife': 'アイライフ', 'kpop_taeyeon': 'テヨン', 'kpop_bts': 'バンタン', 'kpop_babymonster': 'ベビモン'}
 
 
 def J(p):
@@ -291,6 +291,8 @@ def build(slug, ctx):
         'shop_ids': ids, 'faq': faq, 'pr': True, 'summary': summary,
         'events': [e for d in dates for e in evs(tour, d, times.get(d), key, spec['official_url'], spec.get('venue_name', ''))],
     }
+    if news:  # 日程の出典が報道のときは「公式サイトで確かめた」と書かない（会場のルールは会場の公式サイト）
+        fm['src_kind'] = '公式サイトと大手報道'
     if os.path.exists(os.path.join(ROOT, 'assets/img/posts', slug, 'thumb.webp')):
         fm['thumbnail'] = f'/assets/img/posts/{slug}/thumb.webp'   # グループ名・会場・日程入り（scripts/live_thumbs.py）
     elif has_guide:

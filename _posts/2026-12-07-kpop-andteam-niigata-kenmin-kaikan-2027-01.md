@@ -61,6 +61,7 @@ events:
   door: ''
   venue_key: niigata-kenmin-kaikan
   url: https://mdpr.jp/music/detail/4840334
+src_kind: 公式サイトと大手報道
 thumbnail: /assets/img/posts/kpop-andteam-niigata-kenmin-kaikan-2027-01/thumb.webp
 ---
 <div class="pf" style="--pc:#334155">

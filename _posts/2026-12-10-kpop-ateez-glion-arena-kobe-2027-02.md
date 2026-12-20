@@ -61,6 +61,7 @@ events:
   door: ''
   venue_key: glion-arena-kobe
   url: https://www.thefirsttimes.jp/news/0000929278/
+src_kind: 公式サイトと大手報道
 thumbnail: /assets/img/posts/kpop-ateez-glion-arena-kobe-2027-02/thumb.webp
 ---
 <div class="pf" style="--pc:#f97316">

@@ -40,7 +40,7 @@ sources:
 - label: BE:FIRST 公式特設サイト（BE:4U）
   url: https://befirst-sp.com/BE4U/
 summary:
-- ドームツアーは 東京ドーム 2027年1月11日（月・祝）・12日（火）、京セラドーム大阪 1月16日・17日、みずほPayPayドーム福岡 2月13日・14日（開場15:00・開演17:00）、ベルーナドーム 3月6日・7日（開場14:30・開演17:00）。バンテリンドーム ナゴヤも2027年春に予定
+- ドームツアーは 東京ドーム 2027年1月11日（月・祝）・12日（火）、京セラドーム大阪 1月16日・17日、みずほPayPayドーム福岡 2月13日・14日（開場15:00・開演17:00）、ベルーナドーム 3月6日・7日（開場14:30・開演17:00）、バンテリンドーム ナゴヤ 4月3日（開場16:00・開演18:00）・4日（開場15:00・開演17:00）
 - チケットはAnyPASSアプリの電子チケットだけ（スクリーンショット不可）。申し込みの名前・連絡先と来場者が違うと入れない。SS席は全員が顔写真付きの書類
 - 応援に使えるのは公式グッズだけ。公式でないペンライト・うちわ・手作りのボードは使えない。ライトスティックとタオルは胸の高さで
 - 公式のコール案内は見当たらない。予習は公式YouTubeのライブ映像で。大きな単独公演3つすべてで歌われた曲は17曲
@@ -72,7 +72,7 @@ faq:
   <div class="fl-hero__days"><div><b>1.11</b><small>月</small></div><div><b>1.12</b><small>火</small></div></div>
   <div class="fl-hero__time"><span>開場 <b>15:00</b></span><span>開演 <b>17:00</b></span></div>
   <p class="live-cd" data-d="2027-01-11" data-e="2027-01-12"><b>公演日</b>2027年1月11日（月）・12日（火）</p>
-  <a class="fl-hero__next" href="#stay-kyocera-dome-osaka"><small>NEXT</small><b>京セラドーム大阪</b><span>2027年1月16日（土）・17日（日）</span></a><a class="fl-hero__next" href="#stay-mizuho-paypay-dome"><small>NEXT</small><b>みずほPayPayドーム福岡</b><span>2027年2月13日（土）・14日（日）</span></a><a class="fl-hero__next" href="#stay-belluna-dome"><small>NEXT</small><b>ベルーナドーム</b><span>2027年3月6日（土）・7日（日）</span></a>
+  <a class="fl-hero__next" href="#stay-kyocera-dome-osaka"><small>NEXT</small><b>京セラドーム大阪</b><span>2027年1月16日（土）・17日（日）</span></a><a class="fl-hero__next" href="#stay-mizuho-paypay-dome"><small>NEXT</small><b>みずほPayPayドーム福岡</b><span>2027年2月13日（土）・14日（日）</span></a><a class="fl-hero__next" href="#stay-belluna-dome"><small>NEXT</small><b>ベルーナドーム</b><span>2027年3月6日（土）・7日（日）</span></a><a class="fl-hero__next" href="#stay-vantelin-dome-nagoya"><small>NEXT</small><b>バンテリンドーム ナゴヤ</b><span>2027年4月3日（土）・4日（日）</span></a>
   <p class="fl-hero__src">両日とも同じ時刻。BE:FIRST公式の<a href="https://befirst.tokyo/tour/dometour2027/" target="_blank" rel="noopener">公演のお知らせ</a>より（2026年12月3日確認）。終演の時刻は未発表</p>
 </section>
 
@@ -299,6 +299,20 @@ faq:
     <div class="btn-row">
       {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%83x%83%8B%81%5B%83i%83h%81%5B%83%80" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
       {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E3%83%99%E3%83%AB%E3%83%BC%E3%83%8A%E3%83%89%E3%83%BC%E3%83%A0" label="楽天トラベルで探す" class="btn" service="rakuten" %}
+    </div>
+  </div>
+</div>
+
+<div class="fl-venue" id="stay-vantelin-dome-nagoya">
+  <p class="fl-venue__h"><b>バンテリンドーム ナゴヤ</b><span>2027年4月3日（土）・4日（日）</span></p>
+  {% include hotels-link.html key="vantelin-dome-nagoya" %}
+  {% include stay-dates.html key="vantelin-dome-nagoya" group="befirst" compact=true %}
+  <div class="btn-row">{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'befirst' and p.venue_key == 'vantelin-dome-nagoya' %}<a class="btn" href="{{ p.url }}">BE:FIRST バンテリンドーム ナゴヤ公演 参戦ガイド（座席・アクセス・近い宿）</a>{% endif %}{% endfor %}<a class="btn" href="/guide/vantelin-dome-nagoya/">バンテリンドーム ナゴヤ ライブ参戦ガイド</a></div>
+  <div class="stay-in">
+    <p class="stay-in__h"><span aria-hidden="true">🛏</span> バンテリンドーム ナゴヤ周辺に泊まる<small class="stay-in__pr">PR</small></p>
+    <div class="btn-row">
+      {% include affiliate-link.html url="https://www.jalan.net/uw/uwp2011/uww2011init.do?keyword=%83o%83%93%83e%83%8A%83%93%83h%81%5B%83%80%20%83i%83S%83%84" label="じゃらんで探す" class="btn btn--accent" service="jalan" %}
+      {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E3%83%90%E3%83%B3%E3%83%86%E3%83%AA%E3%83%B3%E3%83%89%E3%83%BC%E3%83%A0%20%E3%83%8A%E3%82%B4%E3%83%A4" label="楽天トラベルで探す" class="btn" service="rakuten" %}
     </div>
   </div>
 </div>

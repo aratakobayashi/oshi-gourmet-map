@@ -1,0 +1,71 @@
+{
+ "slug": "kpop-bts-national-stadium-2027-04",
+ "group": "kpop_bts",
+ "tour": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+ "official_url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "HYBE JAPAN 公式（BTS WORLD TOUR 'ARIRANG' IN JAPAN：日程・開場・開演・受付・注意事項）",
+   "url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan"
+  }
+ ],
+ "venue_key": "national-stadium",
+ "venue_official": "MUFGスタジアム（国立競技場）",
+ "pref": "東京都",
+ "dates": [
+  "2027-04-08",
+  "2027-04-10",
+  "2027-04-11",
+  "2027-04-24",
+  "2027-04-25",
+  "2027-04-27",
+  "2027-04-28"
+ ],
+ "times": {
+  "2027-04-08": "開場15:00／開演18:00",
+  "2027-04-10": "開場15:00／開演18:00",
+  "2027-04-11": "開場15:00／開演18:00",
+  "2027-04-24": "開場15:00／開演18:00",
+  "2027-04-25": "開場15:00／開演18:00",
+  "2027-04-27": "開場15:00／開演18:00",
+  "2027-04-28": "開場13:00／開演16:00"
+ },
+ "note": "2026-12-14 の公演追加の発表。GLOBAL/US 会員先行は Weverse のお知らせで案内",
+ "tickets": [
+  {
+   "name": "BTS JAPAN OFFICIAL FANCLUB会員限定『BTS The 5th Album ’ARIRANG’』CD購入者先行（抽選）",
+   "start": "2027-01-07T13:00",
+   "end": "2027-01-14T23:59",
+   "who": "BTS JAPAN OFFICIAL FANCLUB の会員のうち、対象の店で『BTS The 5th Album ’ARIRANG’』の対象商品を買った人",
+   "what": "対象商品・対象の店は公式の特設ページで案内",
+   "url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan"
+  },
+  {
+   "name": "BTS JAPAN OFFICIAL FANCLUB会員先行（抽選）",
+   "start": "2027-01-27T13:00",
+   "end": "2027-02-01T23:59",
+   "who": "BTS JAPAN OFFICIAL FANCLUB の会員",
+   "what": "",
+   "url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan"
+  },
+  {
+   "name": "BTS JAPAN OFFICIAL MOBILE会員先行（抽選）",
+   "start": "2027-02-10T13:00",
+   "end": "2027-02-15T23:59",
+   "who": "BTS JAPAN OFFICIAL MOBILE の会員",
+   "what": "",
+   "url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan"
+  },
+  {
+   "name": "一般発売",
+   "start": "",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan",
+   "note": "日程は未発表（2026年12月20日時点）"
+  }
+ ],
+ "public_note": "屋根のない会場です。公式の注意事項では、悪天候のときは公演の中止や内容の変更があるとされています。開場・開演の時刻は変わることがあります。"
+}

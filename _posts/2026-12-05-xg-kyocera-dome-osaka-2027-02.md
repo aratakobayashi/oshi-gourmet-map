@@ -2,7 +2,7 @@
 layout: post
 title: XG 京セラドーム大阪公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: '『XG WORLD TOUR: THE CORE FINAL "1"＆"7"』の京セラドーム大阪公演（2027年2月27日（土）・28日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の発表です。'
@@ -65,6 +65,7 @@ events:
   door: '15:00'
   venue_key: kyocera-dome-osaka
   url: https://www.thefirsttimes.jp/?p=852438
+src_kind: 公式サイトと大手報道
 thumbnail: /assets/img/posts/xg-kyocera-dome-osaka-2027-02/thumb.webp
 ---
 <div class="pf" style="--pc:#334155">

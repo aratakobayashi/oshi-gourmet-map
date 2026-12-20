@@ -1,0 +1,49 @@
+{
+ "slug": "befirst-vantelin-dome-nagoya-2027-04",
+ "group": "befirst",
+ "tour": "BE:FIRST 5th Anniversary DOME TOUR 2027",
+ "official_url": "https://befirst.tokyo/tour/dometour2027/",
+ "checked_at": "2026-12-20",
+ "sources": [
+  {
+   "label": "BE:FIRST公式（5th Anniversary DOME TOUR 2027：愛知公演の日程・時刻・受付）",
+   "url": "https://befirst.tokyo/tour/dometour2027/"
+  },
+  {
+   "label": "THE FIRST TIMES（バンテリンドーム ナゴヤ追加公演の発表）",
+   "url": "https://www.thefirsttimes.jp/news/0000937878/"
+  }
+ ],
+ "venue_key": "vantelin-dome-nagoya",
+ "venue_official": "バンテリンドーム ナゴヤ",
+ "pref": "愛知県",
+ "dates": [
+  "2027-04-03",
+  "2027-04-04"
+ ],
+ "times": {
+  "2027-04-03": "開場16:00／開演18:00",
+  "2027-04-04": "開場15:00／開演17:00"
+ },
+ "note": "2026-12-14 発表の追加公演",
+ "tickets": [
+  {
+   "name": "BESTY会員・B-Town〈Architect〉会員先行（愛知公演）",
+   "start": "2026-12-15T18:00",
+   "end": "2026-12-23T23:59",
+   "who": "ファンクラブ BESTY・B-Town〈Architect〉の会員",
+   "what": "",
+   "url": "https://befirst.tokyo/tour/dometour2027/"
+  },
+  {
+   "name": "B-Town〈Resident〉会員先行（愛知公演）",
+   "start": "2026-12-28T18:00",
+   "end": "2027-01-06T23:59",
+   "who": "B-Town〈Resident〉の会員",
+   "what": "",
+   "url": "https://befirst.tokyo/tour/dometour2027/"
+  }
+ ],
+ "tickets_note": "チケットはAnyPASSアプリの電子チケットです。",
+ "public_note": "開場・開演の時刻は変わることがあると公式に案内されています。"
+}

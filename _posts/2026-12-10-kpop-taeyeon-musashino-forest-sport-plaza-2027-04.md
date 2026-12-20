@@ -2,7 +2,7 @@
 layout: post
 title: TAEYEON（テヨン） 京王アリーナTOKYO公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: 『TAEYEON CONCERT – F.L.Y. in Tokyo』の京王アリーナTOKYO公演（2027年4月17日（土）・18日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の発表です。
@@ -61,6 +61,7 @@ events:
   door: '15:00'
   venue_key: musashino-forest-sport-plaza
   url: https://barks.jp/news/1105210/
+src_kind: 公式サイトと大手報道
 thumbnail: /assets/img/posts/kpop-taeyeon-musashino-forest-sport-plaza-2027-04/thumb.webp
 ---
 <div class="pf" style="--pc:#e11d48">

@@ -2,7 +2,7 @@
 layout: post
 title: Travis Japan（トラジャ） エコパアリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-20'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
 description: 『Travis Japan Concert Tour 2027 Jewelry Basket』のエコパアリーナ公演（2027年5月22日（土）・23日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月5日時点の発表です。
@@ -71,6 +71,7 @@ events:
   door: ''
   venue_key: shizuoka-ecopa-arena
   url: https://barks.jp/news/1105186/
+src_kind: 公式サイトと大手報道
 thumbnail: /assets/img/posts/travisjapan-shizuoka-ecopa-arena-2027-05/thumb.webp
 ---
 <div class="pf" style="--pc:#0d9488">
