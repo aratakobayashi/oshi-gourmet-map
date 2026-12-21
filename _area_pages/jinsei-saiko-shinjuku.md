@@ -90,8 +90,8 @@ siblings:
   - ["長崎", "/groups/jinsei-saiko/nagasaki/", 3]
   - ["滋賀", "/groups/jinsei-saiko/shiga/", 3]
 others:
+  - ["burari", "/groups/burari/shinjuku/", 45]
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinjuku/", 44]
-  - ["burari", "/groups/burari/shinjuku/", 44]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/shinjuku/", 37]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]
   - ["machichuka", "/groups/machichuka/shinjuku/", 19]

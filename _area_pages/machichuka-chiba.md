@@ -1,17 +1,20 @@
 ---
-title: "町中華で飲ろうぜの千葉（市川・船橋）の聖地巡礼・ロケ地グルメ32軒【2026年12月】"
-description: "【2026年12月時点】町中華で飲ろうぜに千葉県で出てきたお店32軒の聖地巡礼・ロケ地まとめ。市川・船橋など、中華32軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "町中華で飲ろうぜの千葉（市川・船橋）の聖地巡礼・ロケ地グルメ35軒【2026年12月】"
+description: "【2026年12月時点】町中華で飲ろうぜに千葉県で出てきたお店35軒の聖地巡礼・ロケ地まとめ。市川・船橋など、中華35軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: machichuka
 area_kind: pref
 area: "千葉県"
 area_name: "千葉"
 permalink: /groups/machichuka/chiba/
-shop_count: 32
+shop_count: 35
 ids:
   - "machichuka-e0941672-20251027"
   - "machichuka-721c0c58-20240205"
   - "machichuka-7a1ca2bd-20240129"
   - "machichuka-b7f396bc-20220726"
+  - "machichuka-a8560248-20261214"
+  - "machichuka-bf52cb22-20261214"
+  - "machichuka-48390d3a-20261214"
   - "machichuka-92accc1c-20260907"
   - "machichuka-9756662c-20260907"
   - "machichuka-d0ec5add-20260615"

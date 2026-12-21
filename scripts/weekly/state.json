@@ -1,12 +1,12 @@
 {
   "machichuka": {
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-14"
   },
   "sakaba_horoki": {
-    "last_id": 1332
+    "last_id": 1333
   },
   "burari": {
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-19"
   },
   "syokusai": {
     "last_date": "2026-10-17"
@@ -21,10 +21,10 @@
     "UCYidhqPbCWtPaFeXxOCDdNA": {}
   },
   "hirunan": {
-    "last_date": "2026-12-14"
+    "last_date": "2026-12-18"
   },
-  "_updated": "2026-12-14",
+  "_updated": "2026-12-21",
   "meshidora": {
-    "last_date": "2026-12-13"
+    "last_date": "2026-12-20"
   }
 }

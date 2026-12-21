@@ -61,8 +61,8 @@ siblings:
   - ["神奈川", "/groups/tokyo-cafe-ch/kanagawa/", 11]
   - ["愛知", "/groups/tokyo-cafe-ch/aichi/", 3]
 others:
+  - ["burari", "/groups/burari/shinjuku/", 45]
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinjuku/", 44]
-  - ["burari", "/groups/burari/shinjuku/", 44]
   - ["jinsei_saiko", "/groups/jinsei-saiko/shinjuku/", 32]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]
   - ["machichuka", "/groups/machichuka/shinjuku/", 19]

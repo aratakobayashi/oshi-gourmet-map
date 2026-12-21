@@ -19,7 +19,7 @@ siblings:
   - ["東京", "/groups/mazzel/tokyo/", 9]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/taito/", 43]
-  - ["burari", "/groups/burari/taito/", 35]
+  - ["burari", "/groups/burari/taito/", 36]
   - ["machichuka", "/groups/machichuka/taito/", 24]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/taito/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/taito/", 23]

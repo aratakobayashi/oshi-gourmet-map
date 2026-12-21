@@ -1,12 +1,12 @@
 ---
-title: "ぶらり途中下車の旅の東京（渋谷区・新宿区）の聖地巡礼・ロケ地グルメ483軒【2026年12月】"
-description: "【2026年12月時点】ぶらり途中下車の旅に東京都で出てきたお店483軒の聖地巡礼・ロケ地まとめ。渋谷区・新宿区など、カフェ104軒・食事102軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "ぶらり途中下車の旅の東京（渋谷区・新宿区）の聖地巡礼・ロケ地グルメ485軒【2026年12月】"
+description: "【2026年12月時点】ぶらり途中下車の旅に東京都で出てきたお店485軒の聖地巡礼・ロケ地まとめ。渋谷区・新宿区など、カフェ105軒・食事103軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: burari
 area_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /groups/burari/tokyo/
-shop_count: 483
+shop_count: 485
 ids:
   - "burari-0ed06b4b-20260926"
   - "burari-edf7e38b-20260829"
@@ -93,6 +93,8 @@ ids:
   - "burari-1d49a311-20190615"
   - "burari-5b0d9fb3-20190518"
   - "burari-a926f110-20190511"
+  - "burari-3f927e44-20261219"
+  - "burari-ec9f65d1-20261219"
   - "burari-d300fb1d-20261212"
   - "burari-86c3dfbc-20261121"
   - "burari-3847dbff-20261107"
@@ -503,9 +505,9 @@ siblings:
   - ["宮城", "/groups/burari/miyagi/", 3]
   - ["山梨", "/groups/burari/yamanashi/", 3]
   - ["渋谷区", "/groups/burari/shibuya/", 46]
-  - ["新宿区", "/groups/burari/shinjuku/", 44]
+  - ["新宿区", "/groups/burari/shinjuku/", 45]
   - ["中央区", "/groups/burari/chuo/", 40]
-  - ["台東区", "/groups/burari/taito/", 35]
+  - ["台東区", "/groups/burari/taito/", 36]
   - ["港区", "/groups/burari/minato/", 34]
   - ["千代田区", "/groups/burari/chiyoda/", 30]
   - ["世田谷区", "/groups/burari/setagaya/", 28]

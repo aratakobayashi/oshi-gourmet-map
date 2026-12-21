@@ -429,7 +429,7 @@ ids:
 siblings:
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
-  - ["千葉", "/groups/machichuka/chiba/", 32]
+  - ["千葉", "/groups/machichuka/chiba/", 35]
   - ["大阪", "/groups/machichuka/osaka/", 16]
   - ["静岡", "/groups/machichuka/shizuoka/", 15]
   - ["愛知", "/groups/machichuka/aichi/", 13]
@@ -475,7 +475,7 @@ siblings:
   - ["文京区", "/groups/machichuka/bunkyo/", 5]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["burari", "/groups/burari/tokyo/", 483]
+  - ["burari", "/groups/burari/tokyo/", 485]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]

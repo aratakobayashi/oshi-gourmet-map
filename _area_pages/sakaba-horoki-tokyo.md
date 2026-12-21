@@ -834,7 +834,7 @@ siblings:
   - ["港区", "/groups/sakaba-horoki/minato/", 18]
   - ["目黒区", "/groups/sakaba-horoki/meguro/", 17]
 others:
-  - ["burari", "/groups/burari/tokyo/", 483]
+  - ["burari", "/groups/burari/tokyo/", 485]
   - ["machichuka", "/groups/machichuka/tokyo/", 418]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]

@@ -1,15 +1,18 @@
 ---
 layout: area_hub
-title: "千葉の聖地巡礼・ロケ地グルメ376軒【2026年12月】｜41組の推し・番組"
-description: "【2026年12月時点】千葉県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店376軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・SUSURU TV.・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
+title: "千葉の聖地巡礼・ロケ地グルメ379軒【2026年12月】｜41組の推し・番組"
+description: "【2026年12月時点】千葉県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店379軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・SUSURU TV.・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "千葉県"
 area_name: "千葉"
 permalink: /area/chiba/
-shop_count: 376
+shop_count: 379
 stay_kw: "千葉"
 stay_hj: "%90%E7%97t"
 ids:
+  - "machichuka-a8560248-20261214"
+  - "machichuka-bf52cb22-20261214"
+  - "machichuka-48390d3a-20261214"
   - "sakaba_horoki-c097fa41-20261102"
   - "meshidora-37ebc592-20261018"
   - "gyoza_tv-f03f83fa-20261011"
@@ -31,14 +34,11 @@ ids:
   - "susuru-2b70ea44-20260811"
   - "haiji-5c74ecc4-20260811"
   - "susuru-8009968a-20260810"
-  - "jinsei_saiko-0792260a-20260808"
-  - "max_suzuki-581c5447-20260807"
-  - "haiji-c0773b4c-20260804"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiba/", 58]
   - ["susuru", "/groups/susuru/chiba/", 49]
   - ["burari", "/groups/burari/chiba/", 46]
-  - ["machichuka", "/groups/machichuka/chiba/", 32]
+  - ["machichuka", "/groups/machichuka/chiba/", 35]
   - ["zousan", "/groups/zousan/chiba/", 15]
   - ["max_suzuki", "/groups/max-suzuki/chiba/", 14]
   - ["rosenbus", "/groups/rosenbus/chiba/", 14]

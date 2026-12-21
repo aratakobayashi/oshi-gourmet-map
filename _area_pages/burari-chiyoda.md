@@ -41,9 +41,9 @@ ids:
   - "burari-e385aa39-20190525"
 siblings:
   - ["渋谷区", "/groups/burari/shibuya/", 46]
-  - ["新宿区", "/groups/burari/shinjuku/", 44]
+  - ["新宿区", "/groups/burari/shinjuku/", 45]
   - ["中央区", "/groups/burari/chuo/", 40]
-  - ["台東区", "/groups/burari/taito/", 35]
+  - ["台東区", "/groups/burari/taito/", 36]
   - ["港区", "/groups/burari/minato/", 34]
   - ["世田谷区", "/groups/burari/setagaya/", 28]
   - ["足立区", "/groups/burari/adachi/", 21]
@@ -62,7 +62,7 @@ siblings:
   - ["荒川区", "/groups/burari/arakawa/", 5]
   - ["墨田区", "/groups/burari/sumida/", 5]
   - ["葛飾区", "/groups/burari/katsushika/", 4]
-  - ["東京", "/groups/burari/tokyo/", 483]
+  - ["東京", "/groups/burari/tokyo/", 485]
   - ["神奈川", "/groups/burari/kanagawa/", 127]
   - ["埼玉", "/groups/burari/saitama/", 52]
   - ["千葉", "/groups/burari/chiba/", 46]

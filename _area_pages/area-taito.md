@@ -1,16 +1,17 @@
 ---
 layout: area_hub
-title: "台東区の聖地巡礼・ロケ地グルメ313軒【2026年12月】｜47組の推し・番組"
-description: "【2026年12月時点】台東区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店313軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "台東区の聖地巡礼・ロケ地グルメ314軒【2026年12月】｜47組の推し・番組"
+description: "【2026年12月時点】台東区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店314軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "台東区"
 area_name: "台東区"
 permalink: /area/taito/
-shop_count: 313
+shop_count: 314
 stay_kw: "東京都台東区"
 stay_hj: "%93%8C%8B%9E%93s%91%E4%93%8C%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "burari-3f927e44-20261219"
   - "sakaba_horoki-504bb59f-20261026"
   - "mazzel-4ced3d29-20261020"
   - "mazzel-f46dfc8d-20261020"
@@ -34,10 +35,9 @@ ids:
   - "west-facb2f6d-20260604"
   - "timelesz-de950d9e-20260522"
   - "haiji-68e13eaf-20260516"
-  - "susuru-18d5f757-20260515"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/taito/", 43]
-  - ["burari", "/groups/burari/taito/", 35]
+  - ["burari", "/groups/burari/taito/", 36]
   - ["machichuka", "/groups/machichuka/taito/", 24]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/taito/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/taito/", 23]

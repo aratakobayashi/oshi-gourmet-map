@@ -462,7 +462,7 @@ siblings:
   - ["江東区", "/groups/jinsei-saiko/koto/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["burari", "/groups/burari/tokyo/", 483]
+  - ["burari", "/groups/burari/tokyo/", 485]
   - ["machichuka", "/groups/machichuka/tokyo/", 418]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]

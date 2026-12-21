@@ -126,7 +126,7 @@ siblings:
   - ["千代田区", "/groups/kodoku-no-gurume/chiyoda/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["burari", "/groups/burari/tokyo/", 483]
+  - ["burari", "/groups/burari/tokyo/", 485]
   - ["machichuka", "/groups/machichuka/tokyo/", 418]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]

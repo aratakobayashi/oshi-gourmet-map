@@ -115,7 +115,7 @@ siblings:
   - ["山梨", "/groups/sakaba-horoki/yamanashi/", 3]
   - ["群馬", "/groups/sakaba-horoki/gunma/", 3]
 others:
-  - ["burari", "/groups/burari/shinjuku/", 44]
+  - ["burari", "/groups/burari/shinjuku/", 45]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/shinjuku/", 37]
   - ["jinsei_saiko", "/groups/jinsei-saiko/shinjuku/", 32]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]

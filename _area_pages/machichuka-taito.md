@@ -59,7 +59,7 @@ siblings:
   - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
-  - ["千葉", "/groups/machichuka/chiba/", 32]
+  - ["千葉", "/groups/machichuka/chiba/", 35]
   - ["大阪", "/groups/machichuka/osaka/", 16]
   - ["静岡", "/groups/machichuka/shizuoka/", 15]
   - ["愛知", "/groups/machichuka/aichi/", 13]
@@ -82,7 +82,7 @@ siblings:
   - ["山形", "/groups/machichuka/yamagata/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/taito/", 43]
-  - ["burari", "/groups/burari/taito/", 35]
+  - ["burari", "/groups/burari/taito/", 36]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/taito/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/taito/", 23]
   - ["rosenbus", "/groups/rosenbus/taito/", 16]

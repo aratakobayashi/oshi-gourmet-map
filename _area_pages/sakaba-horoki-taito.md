@@ -114,7 +114,7 @@ siblings:
   - ["山梨", "/groups/sakaba-horoki/yamanashi/", 3]
   - ["群馬", "/groups/sakaba-horoki/gunma/", 3]
 others:
-  - ["burari", "/groups/burari/taito/", 35]
+  - ["burari", "/groups/burari/taito/", 36]
   - ["machichuka", "/groups/machichuka/taito/", 24]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/taito/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/taito/", 23]

@@ -28,7 +28,7 @@ siblings:
   - ["東京", "/groups/machichuka/tokyo/", 418]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
-  - ["千葉", "/groups/machichuka/chiba/", 32]
+  - ["千葉", "/groups/machichuka/chiba/", 35]
   - ["静岡", "/groups/machichuka/shizuoka/", 15]
   - ["愛知", "/groups/machichuka/aichi/", 13]
   - ["青森", "/groups/machichuka/aomori/", 7]

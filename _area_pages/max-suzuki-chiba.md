@@ -44,7 +44,7 @@ others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiba/", 58]
   - ["susuru", "/groups/susuru/chiba/", 49]
   - ["burari", "/groups/burari/chiba/", 46]
-  - ["machichuka", "/groups/machichuka/chiba/", 32]
+  - ["machichuka", "/groups/machichuka/chiba/", 35]
   - ["zousan", "/groups/zousan/chiba/", 15]
   - ["rosenbus", "/groups/rosenbus/chiba/", 14]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/chiba/", 13]
