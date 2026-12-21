@@ -36,11 +36,13 @@ layout: default
       {%- comment %}紹介ページの CD・円盤の箱（本文にまだ箱がないとき）{% endcomment -%}
       {%- assign _album = false -%}{%- if page.guide_category == 'profile' and page.group and site.data.group_album[page.group] -%}{%- unless content contains 'class="buybox' -%}{%- assign _album = true -%}{%- assign _promo = true -%}{%- endunless -%}{%- endif -%}
       {%- if _promo %}<p class="pr-note pr-note--top">#アフィリエイト広告　本ページはプロモーションを含みます</p>{% endif %}
-      {%- if page.summary %}
-      <div class="points"><b>この記事の要点</b><ul>{% for item in page.summary %}<li>{{ item }}</li>{% endfor %}</ul></div>
+      {%- comment %}紹介ページで本文の最初に答えの箱（.pf-answer）があるときは、要点が同じ中身なので上に出さない（2026-12-21）{% endcomment -%}
+      {%- assign _pts = page.summary -%}{%- if page.guide_category == 'profile' and content contains 'class="pf-answer' -%}{%- assign _pts = nil -%}{%- endif -%}
+      {%- if _pts %}
+      {% include points.html items=_pts %}
       {%- endif %}
       {%- if page.guide_category == 'profile' and page.group %}{% include next-live.html group=page.group %}{% endif %}
-      {%- if page.guide_category == 'venue' %}{% include venue-stay.html compact=true %}{% include venue-hotels.html key=page.slug limit=3 top=true %}{% include hotels-link.html key=page.slug %}{% include live-list.html venue=page.slug title="この会場でこれからある公演" %}{% endif %}
+      {%- if page.guide_category == 'venue' %}{% include venue-stay.html compact=true %}{% include venue-hotels.html key=page.slug limit=3 top=true %}{% include hotels-link.html key=page.slug %}{% include live-list.html venue=page.slug title="この会場でこれからある公演" fold=4 %}{% endif %}
       {%- capture _notes %}
       {%- if page.checked_at %}
       {%- if page.sources.size > 5 %}

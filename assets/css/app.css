@@ -416,13 +416,19 @@ body.has-sticky { padding-bottom: calc(var(--nav-h) + var(--safe-b) + 66px); }
 .points { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-4); margin: var(--s-4) 0; }
 .points b { display: block; font-size: 14px; margin-bottom: var(--s-2); }
 .points li { position: relative; padding-left: 16px; font-size: 14px; margin-top: 4px; }
+.points__more summary { margin-top: 8px; font-size: 13px; font-weight: 700; color: var(--accent-ink); cursor: pointer; list-style: none; }
+.points__more summary::-webkit-details-marker { display: none; }
+.points__more[open] summary { display: none; }
+.lives__more summary { padding: 10px 4px; font-size: 13px; font-weight: 700; color: var(--accent-ink); cursor: pointer; list-style: none; }
+.lives__more summary::-webkit-details-marker { display: none; }
+.lives__more[open] summary { display: none; }
 .points li::before { content: ""; position: absolute; left: 2px; top: .65em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 .livecount { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); margin: var(--s-4) 0; padding: var(--s-3) var(--s-4); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); color: var(--ink); font-size: 14px; }
 .livecount:hover { text-decoration: none; border-color: var(--accent); }
 .livecount b { color: var(--accent-ink); }
 .livecount__go { flex: none; font-size: var(--fs-ui); font-weight: 700; color: var(--accent-ink); }
 
-.prose { font-size: var(--fs-body); line-height: 1.9; overflow-wrap: anywhere; }
+.prose { font-size: 16px; line-height: 1.9; overflow-wrap: anywhere; }
 .prose > * + * { margin-top: 1.1em; }
 .prose h2 { font-family: var(--serif); font-weight: 800; font-size: var(--fs-h2); line-height: 1.45; margin-top: 2.2em; letter-spacing: .03em; counter-increment: h2; }
 .prose { counter-reset: h2; }
@@ -1099,6 +1105,7 @@ a.badge { min-height: 32px; }
 /* 会場から近い宿（_includes/venue-hotels.html。楽天トラベルAPI）。じゃらんの箱とは別の箱にする（楽天の規約） */
 .vhotels { margin: var(--s-4) 0 var(--s-6); padding: 12px 14px 10px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); }
 .vhotels--top { margin: calc(-1 * var(--s-2)) 0 var(--s-6); }
+.sdates--c + .vhotels--top { margin-top: var(--s-3); }
 .vhotels__h { display: flex; align-items: baseline; gap: 6px; margin: 0 0 4px; font-weight: 700; font-size: 15px; }
 .vhotels__h span { font-size: 12px; font-weight: 400; color: var(--ink-2); }
 .vhotels__h .stay-in__pr { margin-left: auto; }
@@ -1248,7 +1255,7 @@ a.badge { min-height: 32px; }
 .ssearch .ssearch__btn { display: block; width: 100%; padding-top: 10px; padding-bottom: 10px; text-align: center; white-space: normal; text-decoration: none; font-size: 15px; }
 @media (min-width: 640px) { .ssearch__f { grid-template-columns: 2fr 1fr 1fr; } .ssearch__l--d { grid-column: auto; } }
 .sdates--c .sdates__btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
-.sdates--c .sdates__btn { height: auto; min-height: 40px; display: flex; align-items: center; justify-content: center; padding-top: 6px; padding-bottom: 6px; font-size: 13px; }
+.sdates--c .sdates__btn { height: auto; min-height: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-top: 6px; padding-bottom: 6px; font-size: 13px; }
 
 /* ホテルのページ：近くの会場のホテル（_includes/hotels-near.html） */
 .hnear__list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
