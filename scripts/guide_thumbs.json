@@ -1610,5 +1610,38 @@
   "logo_text": "STARGLOW",
   "logo_sub": "ARENA TOUR",
   "out": "assets/img/posts/starglow-arena-tour-2027-aurora/thumb"
+ },
+ "starglow-profile": {
+  "label": "グループ紹介",
+  "title": "STARGLOW",
+  "sub": "メンバー5人・誕生日・歩み",
+  "chips": [
+   "BMSG",
+   "スターグロウ",
+   "日本レコード大賞 新人賞"
+  ],
+  "color": "#0ea5e9"
+ },
+ "ko1keyz-profile": {
+  "label": "グループ紹介",
+  "title": "KO1KEYZ",
+  "sub": "メンバー12人・本名・順位",
+  "chips": [
+   "コイキーズ",
+   "日プ新世界",
+   "デビュー52.5万枚"
+  ],
+  "color": "#2563eb"
+ },
+ "howzit-profile": {
+  "label": "グループ紹介",
+  "title": "Howzit",
+  "sub": "メンバー5人・読み方・元グループ",
+  "chips": [
+   "ハウジー",
+   "STARTOジュニア",
+   "初ライブ35公演"
+  ],
+  "color": "#0f766e"
  }
 }
