@@ -1288,3 +1288,19 @@ a.badge { min-height: 32px; }
 .chbar__list a:hover { text-decoration: none; }
 @media (max-width: 1199px) { .prose h2[id], .prose h3[id] { scroll-margin-top: 112px; } }
 @media (min-width: 1200px) { .chbar { display: none; } }
+/* 押しやすさ（2026-12-21）: 指で押す部品の高さを40〜44pxに（見た目の文字の大きさはそのまま、押せる範囲を広げる） */
+.toc a { display: block; padding: 10px 0; }
+.toc ol { padding-top: var(--s-1); padding-bottom: var(--s-1); }
+.live-jump .chip, .selchip { height: 40px; }
+.chips .chip { height: 40px; }
+.badge { min-height: 32px; }
+a.badge { min-height: 40px; }
+.points__more summary { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0; }
+.lives__more summary { min-height: 44px; display: flex; align-items: center; }
+.tk__go { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; margin-top: 4px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); background: var(--surface); font-size: 13px; text-decoration: none; }
+.tk-done summary, .fl-more summary { padding: 11px 0; }
+.toc li::before { padding-top: 13px; }
+.prose .tl-go, .tl-go { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; font-size: 13px; }
+.fl-tracks a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; }
+.stay-in__more { display: inline-flex; align-items: center; min-height: 40px; padding: 0 4px; font-size: 13px; }
+.ecard__name { padding: 4px 0; }
