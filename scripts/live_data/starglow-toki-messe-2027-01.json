@@ -1,0 +1,86 @@
+{
+ "slug": "starglow-toki-messe-2027-01",
+ "group": "starglow",
+ "tour": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+ "official_url": "https://starglow.tokyo/news/live/1658/",
+ "checked_at": "2026-12-21",
+ "sources": [
+  {
+   "label": "STARGLOW公式（アリーナツアー開催決定・FC先行：日程・受付）",
+   "url": "https://starglow.tokyo/news/live/1420/"
+  },
+  {
+   "label": "STARGLOW公式（FC2次先行：開場・開演の時刻）",
+   "url": "https://starglow.tokyo/news/live/1447/"
+  },
+  {
+   "label": "STARGLOW公式（ローソン・ぴあ・イープラス先行）",
+   "url": "https://starglow.tokyo/news/live/1511/"
+  },
+  {
+   "label": "STARGLOW公式（アップグレード抽選受付）",
+   "url": "https://starglow.tokyo/news/live/1620/"
+  },
+  {
+   "label": "STARGLOW公式（一般発売：時刻・席の種類・公演の注意事項）",
+   "url": "https://starglow.tokyo/news/live/1658/"
+  }
+ ],
+ "venue_key": "toki-messe",
+ "venue_official": "朱鷺メッセ",
+ "pref": "新潟県",
+ "dates": [
+  "2027-01-16",
+  "2027-01-17"
+ ],
+ "times": {
+  "2027-01-16": "開場17:00／開演18:00",
+  "2027-01-17": "開場15:00／開演16:00"
+ },
+ "note": "全7会場14公演。広島グリーンアリーナ（3/13・14）は会場ガイドがないため除外",
+ "tickets": [
+  {
+   "name": "STARGLOW Official Fan Club「STARS」会員先行・B-Town〈Architect〉会員先行",
+   "start": "2026-09-22T00:00",
+   "end": "2026-10-04T23:59",
+   "who": "ファンクラブ「STARS」・B-Town〈Architect〉の会員",
+   "what": "一般指定席・着席指定席（抽選。当落は10月10日12:00から）",
+   "url": "https://starglow.tokyo/news/live/1420/"
+  },
+  {
+   "name": "STARS・B-Town〈Architect〉2次先行・B-Town〈Resident〉会員先行",
+   "start": "2026-10-10T12:00",
+   "end": "2026-10-15T23:59",
+   "who": "ファンクラブ「STARS」・B-Town〈Architect / Resident〉の会員",
+   "what": "抽選（当落は10月23日12:00から）",
+   "url": "https://starglow.tokyo/news/live/1447/"
+  },
+  {
+   "name": "ローソンチケット・チケットぴあ・イープラス先行",
+   "start": "2026-11-02T15:00",
+   "end": "2026-11-12T23:59",
+   "who": "各プレイガイド",
+   "what": "抽選（当落は11月19日12:00から）",
+   "url": "https://starglow.tokyo/news/live/1511/"
+  },
+  {
+   "name": "アップグレード抽選（SS指定席）",
+   "start": "2026-11-27T15:00",
+   "end": "2026-12-03T23:59",
+   "who": "STARS・B-Town先行で一般指定席に当選・入金した人",
+   "what": "SS指定席（同行者も会員。即時決済のみ。当日は全員に顔写真付きの身分証で本人確認。SS指定席の一般販売はなし）",
+   "url": "https://starglow.tokyo/news/live/1620/"
+  },
+  {
+   "name": "一般発売（先着）",
+   "start": "2026-12-12T10:00",
+   "end": "",
+   "who": "ローソンチケット・チケットぴあ・イープラス（海外在住の人はインバウンド受付）",
+   "what": "一般指定席・着席指定席・注釈指定席（注釈指定席は兵庫・東京公演だけ）",
+   "url": "https://starglow.tokyo/news/live/1658/",
+   "note": "予定枚数に達し次第終了"
+  }
+ ],
+ "tickets_note": "1人1公演4枚まで。3歳以上はチケットが必要で、3歳未満は入れません。チケットはAnyPASSアプリの電子チケットで、同行者にはAnyPASSで分配します。申し込んだときの名前・連絡先と来場者が違うと入れません。",
+ "public_note": "声出しはできます（公式の注意事項）。公式に売っているもの以外の応援グッズ（うちわ・ペンライトなど）は使えません。ファンレター・プレゼント・フラワースタンドは受け取っていません。飲酒しての入場はできません。開場・開演の時刻は変わることがあります。"
+}

@@ -2,7 +2,7 @@
 layout: post
 title: NiziU（ニジュー） 北九州メッセ公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-07'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-21'
 checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
 description: 『NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”』の北九州メッセ公演（2026年12月19日（土）・20日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月8日時点の公式発表です。
@@ -82,7 +82,7 @@ thumbnail: /assets/img/posts/niziu-kitakyushu-messe-2026-12/thumb.webp
 
 <p class="live-cd" data-d="2026-12-19" data-e="2026-12-20"><b>公演日</b>2026年12月19日（土）・20日（日）</p>
 
-<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
+<nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#after">公演のあと</a><a class="chip chip--area" href="#date">日程</a><a class="chip chip--area" href="#access">行き方</a><a class="chip chip--area" href="#seats">座席</a><a class="chip chip--area" href="#rules">持ち込み</a><a class="chip chip--area" href="#stay">泊まる</a><a class="chip chip--area" href="#seichi">近くの聖地</a></nav>
 
 {% include venue-hotels.html key="kitakyushu-messe" limit=3 top=true %}{% include hotels-link.html key="kitakyushu-messe" %}
 

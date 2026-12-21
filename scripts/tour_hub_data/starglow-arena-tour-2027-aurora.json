@@ -1,0 +1,47 @@
+{
+ "slug": "starglow-arena-tour-2027-aurora",
+ "group": "starglow",
+ "series": "Aurora – The Dawn -",
+ "series_long": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+ "title_core": "1st Arena Tour 2027「Aurora – The Dawn -」",
+ "title_venues": "新潟・愛知・福岡・北海道・広島・神戸・有明の7都市14公演",
+ "tag_kind": "アリーナツアー",
+ "lives": [
+  "starglow-toki-messe-2027-01",
+  "starglow-aichi-sky-expo-2027-01",
+  "starglow-marine-messe-fukuoka-2027-02",
+  "starglow-hokkai-kitaeru-2027-02",
+  "starglow-glion-arena-kobe-2027-03",
+  "starglow-ariake-arena-2027-04"
+ ],
+ "checked_at": "2026-12-21",
+ "lead": "STARGLOWの『STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -』は、グループ初の全国アリーナツアーで、2027年1月16日の朱鷺メッセ（新潟）から4月11日の有明アリーナ（東京）まで、7都市14公演です（STARGLOW公式サイト）。このサイトに会場ガイドがあるのは、朱鷺メッセ（1月16日・17日）・AICHI SKY EXPO HALL A（1月30日・31日）・マリンメッセ福岡 B館（2月6日・7日）・北海きたえーる（2月27日・28日）・GLION ARENA KOBE（3月27日・28日）・有明アリーナ（4月10日・11日）の6会場で、このページではこの6会場の日程と時刻、チケットの受付、近い宿と近くの聖地をまとめます。もう1会場は広島グリーンアリーナ（3月13日 開場16:00／開演17:00・14日 開場15:00／開演16:00）です",
+ "nagoya_note": "日程と開場・開演の時刻はSTARGLOW公式サイトのお知らせ（一般発売・FC2次先行）より。時刻は変わることがあります。チケットはAnyPASSの電子チケットで、声出しはできます。公式に売っているもの以外の応援グッズ（うちわ・ペンライトなど）は使えません。",
+ "times_src": "https://starglow.tokyo/news/live/1658/",
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "sources": [
+  [
+   "STARGLOW公式（アリーナツアー開催決定・FC先行）",
+   "https://starglow.tokyo/news/live/1420/"
+  ],
+  [
+   "STARGLOW公式（FC2次先行・開場と開演の時刻）",
+   "https://starglow.tokyo/news/live/1447/"
+  ],
+  [
+   "STARGLOW公式（ローソン・ぴあ・イープラス先行）",
+   "https://starglow.tokyo/news/live/1511/"
+  ],
+  [
+   "STARGLOW公式（アップグレード抽選受付）",
+   "https://starglow.tokyo/news/live/1620/"
+  ],
+  [
+   "STARGLOW公式（一般発売・公演の注意事項）",
+   "https://starglow.tokyo/news/live/1658/"
+  ]
+ ],
+ "total": "7都市・14公演"
+}
