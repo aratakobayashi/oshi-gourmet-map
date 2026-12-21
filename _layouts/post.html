@@ -52,10 +52,9 @@ layout: default
       <details class="notice notice--src"><summary>{{ page.checked_label | default: "この記事の情報" }}は{{ page.checked_at | date: "%Y年%-m月%-d日" }}に{{ page.src_kind | default: "公式サイト" }}（{{ page.sources.size }}件）で確かめた内容です。<span>確かめたページを見る</span></summary><ul>{% for src in page.sources %}<li><a href="{{ src.url }}" target="_blank" rel="noopener">{{ src.label }}</a></li>{% endfor %}</ul></details>
       {%- endif %}
       {%- endcapture %}
-      {%- unless page.techo %}{{ _notes }}{% endunless %}
       {% include toc.html html=content %}
       <div class="prose">{{ content }}{%- if _album %}{% include album-buy.html group=page.group %}{% endif %}</div>
-      {%- if page.techo %}<div class="art__notes">{{ _notes }}</div>{% endif %}
+      <div class="art__notes">{{ _notes }}</div>
       {%- if page.stay_area and page.stay_inline != true %}{% assign _sa = page.stay_area %}{% assign _sj = site.data.stay_kw[_sa] %}
       <div class="post-stay">{% include stay-block.html hk=_sa hj=_sj title=page.stay_title note=page.stay_note %}</div>
       {%- endif %}
@@ -63,7 +62,7 @@ layout: default
 
     <div class="artg__b">
       {%- comment -%} 巡礼帳のまとめ記事は本文にお店の行があるので、同じ店をカードでもう一度並べない {%- endcomment -%}
-      {%- if page.shop_ids and page.techo != true %}
+      {%- if page.shop_ids.size > 0 and page.techo != true %}
       <section class="section" id="shops">
         <div class="section__head"><h2 class="h2">この記事のお店</h2>{% if gx %}<a class="link-more" href="{{ '/shops/' | relative_url }}?g={{ page.group }}&amp;view=map">地図で見る →</a>{% endif %}</div>
         <div class="cards">{% for id in page.shop_ids limit: 12 %}{% include card.html id=id %}{% endfor %}</div>
