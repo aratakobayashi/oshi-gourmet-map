@@ -1273,3 +1273,18 @@ a.badge { min-height: 32px; }
 .pf-more > summary::after { content: "＋"; font-weight: 400; }
 .pf-more[open] > summary { margin-bottom: var(--s-3); }
 .pf-more[open] > summary::after { content: "－"; }
+/* 長い記事の「いまの章」バー（app.js。2026-12-21〜。1200px以上は左の目次があるので出さない） */
+.chbar { position: fixed; top: 56px; left: 0; right: 0; z-index: 39; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--s-2); height: 44px; padding: 0 0 0 max(16px, env(safe-area-inset-left, 0px)); background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); font-size: 14px; }
+.chbar[hidden] { display: none; }
+.chbar__n { font: 700 12px var(--mono); color: var(--accent-ink); }
+.chbar__t { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 700; color: var(--ink); }
+.chbar__b { height: 44px; padding: 0 max(16px, env(safe-area-inset-right, 0px)) 0 14px; border: 0; border-left: 1px solid var(--line); background: none; font: inherit; font-size: 13px; font-weight: 700; color: var(--accent-ink); cursor: pointer; }
+.chbar__b::after { content: " ▾"; }
+.chbar__b[aria-expanded="true"]::after { content: " ▴"; }
+.chbar__list { grid-column: 1 / -1; position: absolute; top: 44px; left: 0; right: 0; max-height: 65vh; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: var(--s-2) 0; list-style: none; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 10px 24px rgba(36,31,26,.16); }
+.chbar__list a { display: grid; grid-template-columns: 30px 1fr; padding: 10px max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); font-size: 14px; line-height: 1.5; color: var(--ink); }
+.chbar__list a::before { content: attr(data-n); font: 700 12px var(--mono); color: var(--accent-ink); padding-top: 2px; }
+.chbar__list a[aria-current] { background: var(--accent-soft); font-weight: 700; }
+.chbar__list a:hover { text-decoration: none; }
+@media (max-width: 1199px) { .prose h2[id], .prose h3[id] { scroll-margin-top: 112px; } }
+@media (min-width: 1200px) { .chbar { display: none; } }
