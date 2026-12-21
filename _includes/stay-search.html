@@ -1,0 +1,24 @@
+{%- comment -%}
+  日付・泊数・人数を選んで、会場の近くの宿（_data/venue_nos.json。build_site_data.py が作る）の空室を楽天トラベルで探す入力欄（2026-12-20）。
+  公演の日のボタン（stay-dates.html）が出ない会場・公演の日以外・2泊・2人以上のため。app.js が選んだ値でリンクを書き換える（JSなしでは2週間後の1泊1人）。
+  引数: key（会場キー）
+  楽天だけの箱（楽天ウェブサービスの宿の一覧と並べるため、楽天以外のリンクは置かない）。料金・空室の数は載せない
+{%- endcomment -%}
+{%- assign _ss = site.data.venue_nos[include.key] -%}
+{%- if _ss %}
+{%- assign _ss_t = site.time | date: "%s" | plus: 1209600 -%}
+{%- assign _ss_t2 = _ss_t | plus: 86400 -%}
+{%- assign _ss_d = _ss_t | date: "%Y-%m-%d" -%}
+{%- assign _ss_min = site.time | date: "%Y-%m-%d" -%}
+{%- capture _ss_u -%}https://search.travel.rakuten.co.jp/ds/vacant/searchVacant?f_nen1={{ _ss_t | date: "%Y" }}&f_tuki1={{ _ss_t | date: "%-m" }}&f_hi1={{ _ss_t | date: "%-d" }}&f_nen2={{ _ss_t2 | date: "%Y" }}&f_tuki2={{ _ss_t2 | date: "%-m" }}&f_hi2={{ _ss_t2 | date: "%-d" }}&f_heya_su=1&f_otona_su=1&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_no={{ _ss.no | replace: ',', '%2C' }}&f_image=1&f_hyoji=30&f_dai=japan&f_sort=hotel&f_teikei={%- endcapture -%}
+<div class="ssearch" data-no="{{ _ss.no }}" data-rid="{{ site.affiliate.rakuten.id }}">
+  <p class="sdates__h"><span aria-hidden="true">🔎</span> 日付を選んで空室を探す<small class="stay-in__pr">PR</small></p>
+  <p class="sdates__t">{{ site.data.venues[include.key].name }}の近くの宿{{ _ss.n }}軒のうち、選んだ日に空室がある宿だけを楽天トラベルで表示します。</p>
+  <div class="ssearch__f">
+    <label class="ssearch__l ssearch__l--d">泊まる日<input type="date" name="d" value="{{ _ss_d }}" min="{{ _ss_min }}" required></label>
+    <label class="ssearch__l">泊数<select name="n"><option value="1" selected>1泊</option><option value="2">2泊</option><option value="3">3泊</option></select></label>
+    <label class="ssearch__l">人数<select name="p"><option value="1" selected>1人</option><option value="2">2人</option><option value="3">3人</option><option value="4">4人</option></select></label>
+  </div>
+  {% include affiliate-link.html url=_ss_u label="空室がある宿を見る（楽天トラベル）" class="btn ssearch__btn" service="rakuten" %}
+</div>
+{%- endif -%}

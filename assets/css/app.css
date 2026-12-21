@@ -1238,6 +1238,13 @@ a.badge { min-height: 32px; }
 .sdates--c { margin: 12px 0 0; padding: 10px 12px; }
 .sdates--c .sdates__h { font-size: 14px; }
 .sdates--c .sdates__t { margin-bottom: 8px; font-size: 12px; }
+.ssearch { margin: var(--s-4) 0; padding: 12px 14px; border: 1.5px solid var(--accent, #c2410c); border-radius: var(--r-lg); background: var(--surface); }
+.ssearch__f { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 10px; }
+.ssearch__l { display: flex; flex-direction: column; gap: 3px; font-size: 12px; font-weight: 700; color: var(--ink-2); }
+.ssearch__l--d { grid-column: 1 / -1; }
+.ssearch__l input, .ssearch__l select { width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-md); background: #fff; color: var(--ink); font: inherit; font-size: 16px; font-weight: 400; box-sizing: border-box; }
+.ssearch .ssearch__btn { display: block; width: 100%; padding-top: 10px; padding-bottom: 10px; text-align: center; white-space: normal; text-decoration: none; font-size: 15px; }
+@media (min-width: 640px) { .ssearch__f { grid-template-columns: 2fr 1fr 1fr; } .ssearch__l--d { grid-column: auto; } }
 .sdates--c .sdates__btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .sdates--c .sdates__btn { height: auto; min-height: 40px; display: flex; align-items: center; justify-content: center; padding-top: 6px; padding-bottom: 6px; font-size: 13px; }
 
