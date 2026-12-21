@@ -151,7 +151,7 @@ try {
   save('ga4-scroll-pages.json', scrolls)
   const allPages = await run({ dateRanges: [cur], dimensions: [{ name: 'pagePath' }], metrics: [{ name: 'screenPageViews' }, { name: 'activeUsers' }, { name: 'userEngagementDuration' }], orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }], limit: 20000 })
   // 一覧の操作と、どこから店のページを開いたか（assets/js/app.js の track。2026-12-16〜）
-  const UI_EVENTS = ['list_more', 'list_sort', 'list_member', 'list_filter', 'list_search', 'shop_open']
+  const UI_EVENTS = ['list_more', 'list_sort', 'list_member', 'list_filter', 'list_search', 'shop_open', 'chapter_bar']
   const uiEvents = await run({ dateRanges: [cur], dimensions: [{ name: 'eventName' }, { name: 'pagePath' }], metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }], dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: UI_EVENTS } } }, orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }], limit: 2000 })
   save('ga4-ui-events.json', uiEvents)
   try {

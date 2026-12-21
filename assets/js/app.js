@@ -280,6 +280,55 @@
     }
   }
 
+  // ---------- 長い記事の「いまの章」バー（2026-12-21〜。スマホ〜1199px。章が5つ以上で画面12枚以上の記事・ガイド） ----------
+  // 画面の上に、いま読んでいる章の名前と「目次」を出す。押すと章の一覧が開き、選ぶとその章へ。計測は chapter_bar（place: open / jump）
+  window.addEventListener('load', function () {
+    var pr = document.querySelector('.prose');
+    var h2s = heads.filter(function (h) { return h.tagName === 'H2'; });
+    if (!pr || h2s.length < 5 || window.innerWidth >= 1200 || pr.offsetHeight < window.innerHeight * 12 || !('IntersectionObserver' in window)) return;
+    var bar = el('div', 'chbar'), lab = el('span', 'chbar__t'), btn = el('button', 'chbar__b', '目次');
+    btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
+    var no = el('b', 'chbar__n');
+    bar.appendChild(no); bar.appendChild(lab); bar.appendChild(btn);
+    var list = el('ol', 'chbar__list'); list.hidden = true;
+    var cur = -1;
+    h2s.forEach(function (h, i) {
+      var li = el('li'), a = el('a', '', h.textContent.trim());
+      a.href = '#' + h.id; a.setAttribute('data-n', ('0' + (i + 1)).slice(-2));
+      li.appendChild(a); list.appendChild(li);
+    });
+    bar.appendChild(list);
+    bar.hidden = true;
+    var hd = document.querySelector('.hdr'), barTop = hd ? hd.offsetHeight : 56; bar.style.top = barTop + 'px';
+    document.body.appendChild(bar);
+    function set(i) {
+      if (i === cur) return; cur = i;
+      if (i < 0) { bar.hidden = true; return; }
+      bar.hidden = false;
+      no.textContent = ('0' + (i + 1)).slice(-2);
+      lab.textContent = h2s[i].textContent.trim();
+      list.querySelectorAll('a[aria-current]').forEach(function (x) { x.removeAttribute('aria-current'); });
+      list.children[i].firstChild.setAttribute('aria-current', 'true');
+    }
+    function update() {
+      var y = barTop + 44 + 40, i = -1;
+      for (var k = 0; k < h2s.length; k++) { if (h2s[k].getBoundingClientRect().top < y) i = k; else break; }
+      if (pr.getBoundingClientRect().bottom < y) i = -1;
+      set(i);
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function () { if (ticking) return; ticking = true; requestAnimationFrame(function () { ticking = false; update(); }); }, { passive: true });
+    update();
+    function close() { list.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.textContent = '目次'; }
+    btn.addEventListener('click', function () {
+      if (list.hidden) { list.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.textContent = '閉じる'; window.track('chapter_bar', { place: 'open' });
+        var c = list.querySelector('[aria-current]'); if (c) list.scrollTop = c.parentNode.offsetTop - 40; }
+      else close();
+    });
+    list.addEventListener('click', function (e) { if (e.target.closest('a')) { close(); window.track('chapter_bar', { place: 'jump' }); } });
+    document.addEventListener('click', function (e) { if (!list.hidden && !bar.contains(e.target)) close(); });
+  });
+
   // ---------- 店の多い一覧（番組のまとめ記事）: 閉じた <details> に店のデータ（JSON）を入れておき、開いたときに行を作る ----------
   // 行の形は _includes/wr-open.html・wr-close.html（lite）と同じ。データ: [お店のページ, 年.月, 店名, 説明, 食べログ, ホットペッパー]
   function el(tag, cls, txt) { var x = document.createElement(tag); if (cls) x.className = cls; if (txt) x.textContent = txt; return x; }
