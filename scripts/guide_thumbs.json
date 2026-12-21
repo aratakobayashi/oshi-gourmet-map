@@ -1584,5 +1584,31 @@
   "logo_text": "ATEEZ",
   "logo_sub": "WORLD TOUR",
   "out": "assets/img/posts/kpop-ateez-zero-to-all-japan-2027/thumb"
+ },
+ "starglow-arena-tour-2027-aurora": {
+  "color": "#0ea5e9",
+  "group": "starglow",
+  "bg": [
+   "#020b1a",
+   "#0b2547",
+   "#01050d"
+  ],
+  "lights": [
+   "#38bdf8",
+   "#ffffff",
+   "#a5b4fc",
+   "#f0abfc"
+  ],
+  "label": "ツアーまとめ",
+  "title": "STARGLOW",
+  "sub": "Aurora\nThe Dawn",
+  "chips": [
+   "新潟 1.16〜",
+   "初の全国アリーナ",
+   "近くの宿"
+  ],
+  "logo_text": "STARGLOW",
+  "logo_sub": "ARENA TOUR",
+  "out": "assets/img/posts/starglow-arena-tour-2027-aurora/thumb"
  }
 }
