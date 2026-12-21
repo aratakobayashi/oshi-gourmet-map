@@ -1304,3 +1304,19 @@ a.badge { min-height: 40px; }
 .fl-tracks a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; }
 .stay-in__more { display: inline-flex; align-items: center; min-height: 40px; padding: 0 4px; font-size: 13px; }
 .ecard__name { padding: 4px 0; }
+/* 色の薄い文字（2026-12-21）: 色のついた背景の上で読みにくかった小さな文字を濃く */
+.prose .pf-quote footer { color: #5C5248; }
+.cnav__list small { color: #554C43; }
+.fl-venue__h span { color: color-mix(in srgb, var(--pc) 62%, #000); }
+/* PCの右の欄の「次のライブ」（_includes/side-live.html。2026-12-21） */
+.side-live { display: none; }
+@media (min-width: 1024px) {
+  .side-live { display: block; padding: var(--s-4); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); }
+  .side-live__h { margin: 0 0 var(--s-2); font-size: 14px; font-weight: 700; }
+  .side-live__go { display: flex; flex-direction: column; gap: 2px; margin: 0 0 var(--s-3); padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); color: var(--ink); }
+  .side-live__go:hover { text-decoration: none; }
+  .side-live__go small { font-size: 12px; color: var(--ink-2); }
+  .side-live__go b { font-size: 15px; line-height: 1.45; }
+  a.side-live__go b::after { content: " ›"; color: var(--accent-ink); }
+  .side-live .hotels-cta { margin: 0; }
+}

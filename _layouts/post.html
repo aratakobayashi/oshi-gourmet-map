@@ -96,6 +96,7 @@ layout: default
     </div>
 
     <aside class="artg__s">
+      {%- if page.group and page.guide_category != 'hotels' %}{% include side-live.html group=page.group %}{% endif %}
       {%- if gx %}
       <a class="darkblock darkblock--link" href="{{ gx.u | relative_url }}"><span><span class="meta">{{ glabel }}</span><br><b>行ったお店 {{ gx.n }}軒を見る</b></span><span aria-hidden="true">→</span></a>
       {%- else %}

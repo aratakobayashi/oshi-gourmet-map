@@ -100,6 +100,7 @@ layout: default
     </div>
 
     <aside class="artg__s">
+      {%- if page.group and page.guide_category != 'hotels' %}{% include side-live.html group=page.group %}{% endif %}
       {%- if venue and vn %}
       {% include stay-block.html hk=vn.hk hj=vn.hj %}
       {%- if vn.n > 0 %}<a class="darkblock darkblock--link" href="#nearby"><span><span class="meta">会場周辺の聖地</span><br><b>{{ venue.name }}周辺 {{ vn.n }}軒</b></span><span aria-hidden="true">↓</span></a>{% endif %}
