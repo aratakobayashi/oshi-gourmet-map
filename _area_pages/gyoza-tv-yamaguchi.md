@@ -7,6 +7,8 @@ area: "山口県"
 area_name: "山口"
 permalink: /groups/gyoza-tv/yamaguchi/
 shop_count: 4
+stay_kw: "山口"
+stay_hj: "%8ER%8C%FB"
 ids:
   - "gyoza_tv-73c6e63e-20260730"
   - "gyoza_tv-20ab4697-20260723"

@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/kanjani/kanagawa/
 shop_count: 4
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "kanjani-1cf1519f-20260528"
   - "kanjani-422effca-20260528"

@@ -7,6 +7,8 @@ area: "山形県"
 area_name: "山形"
 permalink: /groups/machichuka/yamagata/
 shop_count: 3
+stay_kw: "山形"
+stay_hj: "%8ER%8C%60"
 ids:
   - "machichuka-a0b09709-20260824"
   - "machichuka-13df9024-20260824"

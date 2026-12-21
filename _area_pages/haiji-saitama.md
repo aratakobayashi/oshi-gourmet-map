@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/haiji/saitama/
 shop_count: 10
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "haiji-da81df1e-20261001"
   - "haiji-98bad2ff-20260822"

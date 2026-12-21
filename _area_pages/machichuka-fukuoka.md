@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/machichuka/fukuoka/
 shop_count: 6
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "machichuka-0a6f05fb-20250714"
   - "machichuka-cd6f6a47-20250714"

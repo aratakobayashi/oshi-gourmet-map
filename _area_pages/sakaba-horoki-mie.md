@@ -7,6 +7,8 @@ area: "三重県"
 area_name: "三重"
 permalink: /groups/sakaba-horoki/mie/
 shop_count: 8
+stay_kw: "三重"
+stay_hj: "%8EO%8Fd"
 ids:
   - "sakaba_horoki-f5d14821-20091012"
   - "sakaba_horoki-064e3d0a-20250101"

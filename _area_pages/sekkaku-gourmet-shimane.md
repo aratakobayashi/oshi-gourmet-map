@@ -7,6 +7,8 @@ area: "島根県"
 area_name: "島根"
 permalink: /groups/sekkaku-gourmet/shimane/
 shop_count: 3
+stay_kw: "島根"
+stay_hj: "%93%87%8D%AA"
 ids:
   - "sekkaku_gourmet-da593d54-20260524"
   - "sekkaku_gourmet-b9f3697a-20260524"

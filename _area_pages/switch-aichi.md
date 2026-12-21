@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/switch/aichi/
 shop_count: 27
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "switch-25ceb49a-20260916"
   - "switch-54f29f12-20260905"

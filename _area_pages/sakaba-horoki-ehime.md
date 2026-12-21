@@ -7,6 +7,8 @@ area: "愛媛県"
 area_name: "愛媛"
 permalink: /groups/sakaba-horoki/ehime/
 shop_count: 3
+stay_kw: "愛媛"
+stay_hj: "%88%A4%95Q"
 ids:
   - "sakaba_horoki-f504e35e-20141231"
   - "sakaba_horoki-0654db0a-20141231"

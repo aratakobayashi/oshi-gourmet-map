@@ -7,6 +7,8 @@ area: "北区"
 area_name: "北区"
 permalink: /groups/burari/kita/
 shop_count: 6
+stay_kw: "東京都北区"
+stay_hj: "%93%8C%8B%9E%93s%96k%8B%E6"
 parent_url: /groups/burari/tokyo/
 ids:
   - "burari-7c5a91b0-20260523"

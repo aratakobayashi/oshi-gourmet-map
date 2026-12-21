@@ -7,6 +7,8 @@ area: "港区"
 area_name: "港区"
 permalink: /groups/shojikisanpo/minato/
 shop_count: 9
+stay_kw: "東京都港区"
+stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 ids:
   - "shojikisanpo-725bac19-20151205"
   - "shojikisanpo-2c67280e-20171111"

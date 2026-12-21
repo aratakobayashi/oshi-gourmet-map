@@ -7,6 +7,8 @@ area: "中央区"
 area_name: "中央区"
 permalink: /groups/shuichi/chuo/
 shop_count: 3
+stay_kw: "東京都中央区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%89%9B%8B%E6"
 parent_url: /groups/shuichi/tokyo/
 ids:
   - "shuichi-095b9f32-20260321"

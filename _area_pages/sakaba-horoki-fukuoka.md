@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/sakaba-horoki/fukuoka/
 shop_count: 4
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "sakaba_horoki-101eb4f1-20110228"
   - "sakaba_horoki-0ed6168a-20110328"

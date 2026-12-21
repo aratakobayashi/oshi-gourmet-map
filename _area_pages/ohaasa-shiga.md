@@ -7,6 +7,8 @@ area: "滋賀県"
 area_name: "滋賀"
 permalink: /groups/ohaasa/shiga/
 shop_count: 4
+stay_kw: "滋賀"
+stay_hj: "%8E%A0%89%EA"
 ids:
   - "ohaasa-2ba028eb-20220326"
   - "ohaasa-f7f4b461-20211030"

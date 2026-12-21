@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/kingprince/shizuoka/
 shop_count: 6
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "kingprince-f1628c30-"
   - "kingprince-ce21bf21-"

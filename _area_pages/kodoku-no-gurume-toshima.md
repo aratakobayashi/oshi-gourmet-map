@@ -7,6 +7,8 @@ area: "豊島区"
 area_name: "豊島区"
 permalink: /groups/kodoku-no-gurume/toshima/
 shop_count: 5
+stay_kw: "東京都豊島区"
+stay_hj: "%93%8C%8B%9E%93s%96L%93%87%8B%E6"
 parent_url: /groups/kodoku-no-gurume/tokyo/
 ids:
   - "kodoku_no_gurume-916014a2-"

@@ -7,6 +7,8 @@ area: "熊本県"
 area_name: "熊本"
 permalink: /groups/sakaba-horoki/kumamoto/
 shop_count: 6
+stay_kw: "熊本"
+stay_hj: "%8CF%96%7B"
 ids:
   - "sakaba_horoki-40242fff-20230828"
   - "sakaba_horoki-b0a3beea-20230821"

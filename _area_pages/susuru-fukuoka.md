@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/susuru/fukuoka/
 shop_count: 5
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "susuru-51aa3535-20260926"
   - "susuru-785524c7-20260926"

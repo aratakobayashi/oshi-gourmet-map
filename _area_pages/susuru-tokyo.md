@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/susuru/tokyo/
 shop_count: 153
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "susuru-16269e0d-20261012"
   - "susuru-a899741e-20261008"

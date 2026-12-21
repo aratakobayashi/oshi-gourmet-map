@@ -7,6 +7,8 @@ area: "荒川区"
 area_name: "荒川区"
 permalink: /groups/shojikisanpo/arakawa/
 shop_count: 3
+stay_kw: "東京都荒川区"
+stay_hj: "%93%8C%8B%9E%93s%8Dr%90%EC%8B%E6"
 ids:
   - "shojikisanpo-b51f2440-20170805"
   - "shojikisanpo-a2b08074-20170318"

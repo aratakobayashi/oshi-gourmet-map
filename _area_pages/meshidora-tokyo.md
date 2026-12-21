@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/meshidora/tokyo/
 shop_count: 3
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "meshidora-9e455ac0-20260920"
   - "meshidora-39014d80-20260201"

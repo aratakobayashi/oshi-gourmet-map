@@ -7,6 +7,8 @@ area: "渋谷区"
 area_name: "渋谷区"
 permalink: /groups/jinsei-saiko/shibuya/
 shop_count: 74
+stay_kw: "東京都渋谷区"
+stay_hj: "%93%8C%8B%9E%93s%8Fa%92J%8B%E6"
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-28965c5e-20260411"

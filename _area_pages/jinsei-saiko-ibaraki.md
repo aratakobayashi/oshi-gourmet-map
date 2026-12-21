@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/jinsei-saiko/ibaraki/
 shop_count: 3
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "jinsei_saiko-6ebe09d6-20240622"
   - "jinsei_saiko-7dc51f76-20210306"

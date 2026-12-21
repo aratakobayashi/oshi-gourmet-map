@@ -7,6 +7,8 @@ area: "板橋区"
 area_name: "板橋区"
 permalink: /groups/burari/itabashi/
 shop_count: 8
+stay_kw: "東京都板橋区"
+stay_hj: "%93%8C%8B%9E%93s%94%C2%8B%B4%8B%E6"
 parent_url: /groups/burari/tokyo/
 ids:
   - "burari-66af98d4-20250111"

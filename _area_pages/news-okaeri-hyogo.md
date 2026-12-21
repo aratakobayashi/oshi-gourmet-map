@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/news-okaeri/hyogo/
 shop_count: 4
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "news_okaeri-3bee61c4-20260910"
   - "news_okaeri-ff17d55b-20260924"

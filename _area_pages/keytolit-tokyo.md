@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/keytolit/tokyo/
 shop_count: 8
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "keytolit-53f25a60-20261004"
   - "keytolit-4d23a9a6-20260823"

@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/meshidora/gunma/
 shop_count: 4
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "meshidora-1ff01662-20260809"
   - "meshidora-de5f2082-20260510"

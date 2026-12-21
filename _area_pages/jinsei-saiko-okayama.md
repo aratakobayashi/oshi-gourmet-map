@@ -7,6 +7,8 @@ area: "岡山県"
 area_name: "岡山"
 permalink: /groups/jinsei-saiko/okayama/
 shop_count: 3
+stay_kw: "岡山"
+stay_hj: "%89%AA%8ER"
 ids:
   - "jinsei_saiko-02cd5b34-20240601"
   - "jinsei_saiko-deb4d356-20230805"

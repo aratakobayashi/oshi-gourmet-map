@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/shiyago/kyoto/
 shop_count: 8
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "shiyago-43ceab45-20251112"
   - "shiyago-086f9102-20251112"

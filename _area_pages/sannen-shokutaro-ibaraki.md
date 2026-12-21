@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/sannen-shokutaro/ibaraki/
 shop_count: 3
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "sannen_shokutaro-b7aebeeb-20230929"
   - "sannen_shokutaro-cf142f3f-20230906"

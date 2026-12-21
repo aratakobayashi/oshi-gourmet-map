@@ -7,6 +7,8 @@ area: "新潟県"
 area_name: "新潟"
 permalink: /groups/shiyago/niigata/
 shop_count: 7
+stay_kw: "新潟"
+stay_hj: "%90V%8A%83"
 ids:
   - "shiyago-5833a95d-20250101"
   - "shiyago-a51d2c20-20250101"

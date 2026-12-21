@@ -25,6 +25,7 @@ layout: default
       </div>
       <p class="stats"><b>{{ ids.size }}</b><span>軒</span></p>
     </div>
+    {%- if page.stay_kw %}<p class="pr-note pr-note--top">#アフィリエイト広告　本ページはプロモーションを含みます</p>{% endif %}
   </div>
 </div>
 
@@ -39,6 +40,9 @@ layout: default
       <a class="btn btn--ink btn--block" href="{{ '/shops/' | relative_url }}?g={{ page.group }}{{ mapq | replace: '&', '&amp;' }}&amp;view=map" data-maplink>{{ ids.size }}軒を地図で見る</a>
     </div>
   </section>
+
+  {%- assign _lead = glabel | append: "の聖地を何軒か回るなら、" | append: page.area_name | append: "の近くに泊まると移動が少なくて済みます。" %}
+  {% include area-stay.html lead=_lead %}
 
   {%- assign _fl = glabel | append: "の" | append: page.area %}
   <div style="--g:{{ gx.c }}">{% include page-facts.html key=_fk label=_fl %}</div>

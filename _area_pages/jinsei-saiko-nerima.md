@@ -7,6 +7,8 @@ area: "練馬区"
 area_name: "練馬区"
 permalink: /groups/jinsei-saiko/nerima/
 shop_count: 3
+stay_kw: "東京都練馬区"
+stay_hj: "%93%8C%8B%9E%93s%97%FB%94n%8B%E6"
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-d2709ef7-20221029"

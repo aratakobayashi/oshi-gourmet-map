@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /groups/kanjani/osaka/
 shop_count: 6
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "b51f102c"
   - "3607fb24"

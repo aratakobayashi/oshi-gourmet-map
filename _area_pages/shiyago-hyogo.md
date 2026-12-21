@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/shiyago/hyogo/
 shop_count: 17
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "shiyago-1bd5ab37-20260218"
   - "shiyago-c2079358-20260218"

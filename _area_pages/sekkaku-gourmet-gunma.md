@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/sekkaku-gourmet/gunma/
 shop_count: 4
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "sekkaku_gourmet-b460b41a-20261004"
   - "sekkaku_gourmet-2294f019-20260118"

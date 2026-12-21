@@ -7,6 +7,8 @@ area: "大田区"
 area_name: "大田区"
 permalink: /groups/jinsei-saiko/ota/
 shop_count: 4
+stay_kw: "東京都大田区"
+stay_hj: "%93%8C%8B%9E%93s%91%E5%93c%8B%E6"
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-e1065d43-20220528"

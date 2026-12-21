@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kingprince/tokyo/
 shop_count: 92
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kingprince-4b886539-20230316"
   - "kingprince-9dbc1c53-20230309"

@@ -7,6 +7,8 @@ area: "青森県"
 area_name: "青森"
 permalink: /groups/shiyago/aomori/
 shop_count: 22
+stay_kw: "青森"
+stay_hj: "%90%C2%90X"
 ids:
   - "shiyago-70c4e98b-20250409"
   - "shiyago-aa4ecc78-20250409"

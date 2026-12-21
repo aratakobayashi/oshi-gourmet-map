@@ -7,6 +7,8 @@ area: "石川県"
 area_name: "石川"
 permalink: /groups/shiyago/ishikawa/
 shop_count: 6
+stay_kw: "石川"
+stay_hj: "%90%CE%90%EC"
 ids:
   - "shiyago-4ef0226b-20241023"
   - "shiyago-8b32093a-20241023"

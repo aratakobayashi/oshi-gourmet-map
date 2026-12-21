@@ -7,6 +7,8 @@ area: "宮城県"
 area_name: "宮城"
 permalink: /groups/machichuka/miyagi/
 shop_count: 5
+stay_kw: "宮城"
+stay_hj: "%8B%7B%8F%E9"
 ids:
   - "machichuka-97eff0e0-20220531"
   - "machichuka-a3b1e817-20220531"

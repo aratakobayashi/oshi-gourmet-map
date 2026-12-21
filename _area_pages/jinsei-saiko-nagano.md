@@ -7,6 +7,8 @@ area: "長野県"
 area_name: "長野"
 permalink: /groups/jinsei-saiko/nagano/
 shop_count: 7
+stay_kw: "長野"
+stay_hj: "%92%B7%96%EC"
 ids:
   - "jinsei_saiko-4c15ac42-20250719"
   - "jinsei_saiko-2d1a5682-20231028"

@@ -7,6 +7,8 @@ area: "富山県"
 area_name: "富山"
 permalink: /groups/susuru/toyama/
 shop_count: 3
+stay_kw: "富山"
+stay_hj: "%95x%8ER"
 ids:
   - "susuru-0aa67982-20260412"
   - "susuru-0a8fede6-20260408"

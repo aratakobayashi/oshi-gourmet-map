@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/timelesz/saitama/
 shop_count: 3
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "timelesz-b3879ae3-20260724"
   - "timelesz-new-20250603"

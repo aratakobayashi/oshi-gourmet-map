@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/news/tokyo/
 shop_count: 132
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "gochi-7c089fb3-20260910"
   - "gochi-f7c507e7-20260813"

@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/shiyago/gunma/
 shop_count: 15
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "shiyago-6e925949-20260211"
   - "shiyago-f992a4ff-20260211"

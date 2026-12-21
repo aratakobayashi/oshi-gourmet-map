@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/shiori/hokkaido/
 shop_count: 3
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "shiori-7e520b41-20260406"
   - "shiori-97aca417-20260331"

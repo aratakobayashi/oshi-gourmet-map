@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/jinsei-saiko/chiba/
 shop_count: 12
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "jinsei_saiko-0792260a-20260808"
   - "jinsei_saiko-3c326671-20210612"

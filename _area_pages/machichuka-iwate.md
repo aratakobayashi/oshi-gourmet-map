@@ -7,6 +7,8 @@ area: "岩手県"
 area_name: "岩手"
 permalink: /groups/machichuka/iwate/
 shop_count: 5
+stay_kw: "岩手"
+stay_hj: "%8A%E2%8E%E8"
 ids:
   - "machichuka-ea0f7694-20250317"
   - "machichuka-be0a3e95-20250317"

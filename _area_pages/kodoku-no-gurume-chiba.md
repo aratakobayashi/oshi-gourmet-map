@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/kodoku-no-gurume/chiba/
 shop_count: 9
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "kodoku_no_gurume-83ea2596-"
   - "kodoku_no_gurume-97d9d218-"

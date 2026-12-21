@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/timelesz/tokyo/
 shop_count: 41
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "timelesz-cocochiyo_cafe-20251125"
   - "timelesz-57478bac-20250912"

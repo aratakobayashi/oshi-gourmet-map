@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/gyoza-tv/kanagawa/
 shop_count: 4
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "gyoza_tv-711588c4-20260829"
   - "gyoza_tv-5cc4b7ff-20260523"

@@ -7,6 +7,8 @@ area: "文京区"
 area_name: "文京区"
 permalink: /groups/yuyake-sakaba/bunkyo/
 shop_count: 8
+stay_kw: "東京都文京区"
+stay_hj: "%93%8C%8B%9E%93s%95%B6%8B%9E%8B%E6"
 ids:
   - "yuyake_sakaba-516ff770-"
   - "yuyake_sakaba-4b99cfa7-"

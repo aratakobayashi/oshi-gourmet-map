@@ -7,6 +7,8 @@ area: "長野県"
 area_name: "長野"
 permalink: /groups/timelesz/nagano/
 shop_count: 3
+stay_kw: "長野"
+stay_hj: "%92%B7%96%EC"
 ids:
   - "timelesz-466a6542-20260728"
   - "timelesz-6b864d4d-20260728"

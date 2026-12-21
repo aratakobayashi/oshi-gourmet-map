@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/shinoken/chiba/
 shop_count: 9
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "shinoken-475205bd-20250406"
   - "shinoken-9530ef3b-20250313"

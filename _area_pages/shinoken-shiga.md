@@ -7,6 +7,8 @@ area: "滋賀県"
 area_name: "滋賀"
 permalink: /groups/shinoken/shiga/
 shop_count: 5
+stay_kw: "滋賀"
+stay_hj: "%8E%A0%89%EA"
 ids:
   - "shinoken-0e42453e-20220816"
   - "shinoken-61ec464a-20220726"

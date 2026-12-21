@@ -7,6 +7,8 @@ area: "足立区"
 area_name: "足立区"
 permalink: /groups/shojikisanpo/adachi/
 shop_count: 5
+stay_kw: "東京都足立区"
+stay_hj: "%93%8C%8B%9E%93s%91%AB%97%A7%8B%E6"
 ids:
   - "shojikisanpo-76b09682-20180310"
   - "shojikisanpo-bc5d7128-20150523"

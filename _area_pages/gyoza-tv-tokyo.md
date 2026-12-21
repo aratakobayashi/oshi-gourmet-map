@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/gyoza-tv/tokyo/
 shop_count: 9
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "gyoza_tv-bda5032c-20261010"
   - "gyoza_tv-daf0fc5b-20260926"

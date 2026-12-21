@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/sakaba-horoki/hiroshima/
 shop_count: 10
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "sakaba_horoki-f254ffed-20221231"
   - "sakaba_horoki-79439b2d-20221231"

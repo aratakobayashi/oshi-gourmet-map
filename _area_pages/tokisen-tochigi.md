@@ -7,6 +7,8 @@ area: "栃木県"
 area_name: "栃木"
 permalink: /groups/tokisen/tochigi/
 shop_count: 7
+stay_kw: "栃木"
+stay_hj: "%93%C8%96%D8"
 ids:
   - "tokisen-2dcc3f2e-20260512"
   - "tokisen-fb6618c0-20260512"

@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/jinsei-saiko/shizuoka/
 shop_count: 6
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "jinsei_saiko-762e6529-20220618"
   - "jinsei_saiko-d4bf5e92-20230812"

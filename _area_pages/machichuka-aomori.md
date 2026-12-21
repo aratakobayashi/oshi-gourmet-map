@@ -7,6 +7,8 @@ area: "青森県"
 area_name: "青森"
 permalink: /groups/machichuka/aomori/
 shop_count: 7
+stay_kw: "青森"
+stay_hj: "%90%C2%90X"
 ids:
   - "machichuka-2f065835-20230731"
   - "machichuka-bc1856bf-20260406"

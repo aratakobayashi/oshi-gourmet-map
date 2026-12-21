@@ -7,6 +7,8 @@ area: "熊本県"
 area_name: "熊本"
 permalink: /groups/shiyago/kumamoto/
 shop_count: 16
+stay_kw: "熊本"
+stay_hj: "%8CF%96%7B"
 ids:
   - "shiyago-fb16db8d-20251001"
   - "shiyago-5f5fce33-20251001"

@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/gyoza-tv/chiba/
 shop_count: 5
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "gyoza_tv-f03f83fa-20261011"
   - "gyoza_tv-20dc8644-20260912"

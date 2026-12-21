@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/max-suzuki/yamanashi/
 shop_count: 6
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "max_suzuki-c0bd9f93-20260601"
   - "max_suzuki-99f4ac96-20260528"

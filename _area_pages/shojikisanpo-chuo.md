@@ -7,6 +7,8 @@ area: "中央区"
 area_name: "中央区"
 permalink: /groups/shojikisanpo/chuo/
 shop_count: 13
+stay_kw: "東京都中央区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%89%9B%8B%E6"
 ids:
   - "shojikisanpo-088eb4f8-20150620"
   - "shojikisanpo-1db63a99-20120922"

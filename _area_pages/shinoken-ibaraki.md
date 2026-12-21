@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/shinoken/ibaraki/
 shop_count: 3
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "shinoken-f88c5fea-20241213"
   - "shinoken-9bdaedfa-20241027"

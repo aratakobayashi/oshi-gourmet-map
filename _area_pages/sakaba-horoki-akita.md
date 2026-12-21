@@ -7,6 +7,8 @@ area: "秋田県"
 area_name: "秋田"
 permalink: /groups/sakaba-horoki/akita/
 shop_count: 4
+stay_kw: "秋田"
+stay_hj: "%8FH%93c"
 ids:
   - "sakaba_horoki-fb662d58-20220725"
   - "sakaba_horoki-1f1177ff-20220725"

@@ -7,6 +7,8 @@ area: "宮城県"
 area_name: "宮城"
 permalink: /groups/sakaba-horoki/miyagi/
 shop_count: 7
+stay_kw: "宮城"
+stay_hj: "%8B%7B%8F%E9"
 ids:
   - "sakaba_horoki-224a0d08-20170925"
   - "sakaba_horoki-d41d353a-20171009"

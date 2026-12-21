@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/burari/ibaraki/
 shop_count: 9
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "burari-b3f3151f-20250823"
   - "burari-4d5b9aaf-20240907"

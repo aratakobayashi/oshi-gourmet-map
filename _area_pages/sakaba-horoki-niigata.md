@@ -7,6 +7,8 @@ area: "新潟県"
 area_name: "新潟"
 permalink: /groups/sakaba-horoki/niigata/
 shop_count: 4
+stay_kw: "新潟"
+stay_hj: "%90V%8A%83"
 ids:
   - "sakaba_horoki-381dbb7f-20110725"
   - "sakaba_horoki-545176e9-20110725"

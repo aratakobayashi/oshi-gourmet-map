@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/shuichi/tokyo/
 shop_count: 50
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "shuichi-13e0f481-20260628"
   - "shuichi-bc4b4ef7-20260328"

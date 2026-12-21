@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/haiji/yamanashi/
 shop_count: 4
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "haiji-575c6d82-20260709"
   - "haiji-47d7cdd9-20260704"

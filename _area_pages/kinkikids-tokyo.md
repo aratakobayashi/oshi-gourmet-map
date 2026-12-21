@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kinkikids/tokyo/
 shop_count: 22
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kinkikids-d831c178-"
   - "42b487cd"

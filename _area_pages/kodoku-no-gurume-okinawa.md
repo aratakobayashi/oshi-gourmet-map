@@ -7,6 +7,8 @@ area: "沖縄県"
 area_name: "沖縄"
 permalink: /groups/kodoku-no-gurume/okinawa/
 shop_count: 3
+stay_kw: "沖縄"
+stay_hj: "%89%AB%93%EA"
 ids:
   - "kodoku_no_gurume-016be5ed-"
   - "kodoku_no_gurume-e9a9067f-"

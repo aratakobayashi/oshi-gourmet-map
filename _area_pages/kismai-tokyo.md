@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kismai/tokyo/
 shop_count: 12
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kismai-san_francisco_peaks-"
   - "burari-60f37f6e-20260221"

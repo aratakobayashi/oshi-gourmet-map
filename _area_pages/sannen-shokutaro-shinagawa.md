@@ -7,6 +7,8 @@ area: "品川区"
 area_name: "品川区"
 permalink: /groups/sannen-shokutaro/shinagawa/
 shop_count: 4
+stay_kw: "東京都品川区"
+stay_hj: "%93%8C%8B%9E%93s%95i%90%EC%8B%E6"
 parent_url: /groups/sannen-shokutaro/tokyo/
 ids:
   - "sannen_shokutaro-8647c0a0-20250710"

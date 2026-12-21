@@ -7,6 +7,8 @@ area: "杉並区"
 area_name: "杉並区"
 permalink: /groups/yuyake-sakaba/suginami/
 shop_count: 18
+stay_kw: "東京都杉並区"
+stay_hj: "%93%8C%8B%9E%93s%90%99%95%C0%8B%E6"
 ids:
   - "yuyake_sakaba-33477de9-"
   - "yuyake_sakaba-631830af-"

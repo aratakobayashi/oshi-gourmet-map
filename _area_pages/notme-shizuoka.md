@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/notme/shizuoka/
 shop_count: 4
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "notme-d25dc737-202411"
   - "notme-4e507645-202411"

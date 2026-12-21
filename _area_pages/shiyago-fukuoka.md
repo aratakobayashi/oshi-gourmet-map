@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/shiyago/fukuoka/
 shop_count: 53
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "shiyago-75295725-20260805"
   - "shiyago-1a552424-20260805"

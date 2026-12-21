@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/kismai/kanagawa/
 shop_count: 5
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "df6209b5"
   - "burari-d5c0564b-20220806"

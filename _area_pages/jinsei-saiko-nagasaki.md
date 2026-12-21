@@ -7,6 +7,8 @@ area: "長崎県"
 area_name: "長崎"
 permalink: /groups/jinsei-saiko/nagasaki/
 shop_count: 3
+stay_kw: "長崎"
+stay_hj: "%92%B7%8D%E8"
 ids:
   - "jinsei_saiko-db95c4e2-20231202"
   - "jinsei_saiko-0cf505c2-20240420"

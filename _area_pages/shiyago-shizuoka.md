@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/shiyago/shizuoka/
 shop_count: 11
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "shiyago-7c290346-20260121"
   - "shiyago-64a06bde-20260121"

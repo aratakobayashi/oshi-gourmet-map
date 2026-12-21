@@ -7,6 +7,8 @@ area: "新宿区"
 area_name: "新宿区"
 permalink: /groups/yuyake-sakaba/shinjuku/
 shop_count: 14
+stay_kw: "東京都新宿区"
+stay_hj: "%93%8C%8B%9E%93s%90V%8Fh%8B%E6"
 ids:
   - "yuyake_sakaba-aa36517a-"
   - "yuyake_sakaba-302ebbaa-"

@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/bishonen/tokyo/
 shop_count: 4
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "bishonen-86cf7fde-20240829"
   - "bishonen-4219454e-20240530"

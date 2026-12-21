@@ -7,6 +7,8 @@ area: "中野区"
 area_name: "中野区"
 permalink: /groups/sakaba-horoki/nakano/
 shop_count: 18
+stay_kw: "東京都中野区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%96%EC%8B%E6"
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-e7c5818e-20240603"

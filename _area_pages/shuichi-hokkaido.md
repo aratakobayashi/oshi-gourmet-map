@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/shuichi/hokkaido/
 shop_count: 4
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "shuichi-0a94f138-20250405"
   - "shuichi-c6d0a015-20250405"

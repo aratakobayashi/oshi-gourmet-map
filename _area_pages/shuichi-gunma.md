@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/shuichi/gunma/
 shop_count: 5
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "shuichi-546f180f-20250719"
   - "shuichi-40300cd7-20250719"

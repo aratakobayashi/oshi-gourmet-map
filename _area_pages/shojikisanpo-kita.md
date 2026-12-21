@@ -7,6 +7,8 @@ area: "北区"
 area_name: "北区"
 permalink: /groups/shojikisanpo/kita/
 shop_count: 4
+stay_kw: "東京都北区"
+stay_hj: "%93%8C%8B%9E%93s%96k%8B%E6"
 ids:
   - "shojikisanpo-261a0853-20170401"
   - "shojikisanpo-775c7548-20151114"

@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/gyoza-tv/ibaraki/
 shop_count: 9
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "gyoza_tv-15888449-20260919"
   - "gyoza_tv-75ee616c-20260829"

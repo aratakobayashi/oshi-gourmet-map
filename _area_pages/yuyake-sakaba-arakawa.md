@@ -7,6 +7,8 @@ area: "荒川区"
 area_name: "荒川区"
 permalink: /groups/yuyake-sakaba/arakawa/
 shop_count: 17
+stay_kw: "東京都荒川区"
+stay_hj: "%93%8C%8B%9E%93s%8Dr%90%EC%8B%E6"
 ids:
   - "yuyake_sakaba-f892758f-"
   - "yuyake_sakaba-e9fde152-"

@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/neajoy/aichi/
 shop_count: 3
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "neajoy-cf70ada8-202408"
   - "neajoy-la_maison_du_r-20240814"

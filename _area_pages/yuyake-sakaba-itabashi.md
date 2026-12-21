@@ -7,6 +7,8 @@ area: "板橋区"
 area_name: "板橋区"
 permalink: /groups/yuyake-sakaba/itabashi/
 shop_count: 9
+stay_kw: "東京都板橋区"
+stay_hj: "%93%8C%8B%9E%93s%94%C2%8B%B4%8B%E6"
 ids:
   - "yuyake_sakaba-63d4ac0e-"
   - "yuyake_sakaba-d08d4678-"

@@ -7,6 +7,8 @@ area: "品川区"
 area_name: "品川区"
 permalink: /groups/tokyo-cafe-ch/shinagawa/
 shop_count: 4
+stay_kw: "東京都品川区"
+stay_hj: "%93%8C%8B%9E%93s%95i%90%EC%8B%E6"
 ids:
   - "tokyo_cafe_ch-b41f9002-20250628"
   - "tokyo_cafe_ch-3e7dbf83-20231230"

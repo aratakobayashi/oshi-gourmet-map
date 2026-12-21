@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/agroup/fukuoka/
 shop_count: 3
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "agroup-27376a3b-20240907"
   - "agroup-337bd701-20240914"

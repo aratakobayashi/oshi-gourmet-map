@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/ohaasa/kyoto/
 shop_count: 10
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "ohaasa-76a6c6a7-20220702"
   - "ohaasa-8dbcfe38-20250210"

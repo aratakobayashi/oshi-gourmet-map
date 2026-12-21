@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/zip/hiroshima/
 shop_count: 3
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "zip-b20bde7e-20220912"
   - "zip-94fb4a87-20220912"

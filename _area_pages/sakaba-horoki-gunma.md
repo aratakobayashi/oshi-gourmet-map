@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/sakaba-horoki/gunma/
 shop_count: 3
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "sakaba_horoki-7b6dd302-20201231"
   - "sakaba_horoki-7446934d-20201231"

@@ -7,6 +7,8 @@ area: "文京区"
 area_name: "文京区"
 permalink: /groups/gochi/bunkyo/
 shop_count: 9
+stay_kw: "東京都文京区"
+stay_hj: "%93%8C%8B%9E%93s%95%B6%8B%9E%8B%E6"
 parent_url: /groups/gochi/tokyo/
 ids:
   - "gochi-84f0cf4f-20250403"

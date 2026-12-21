@@ -7,6 +7,8 @@ area: "大田区"
 area_name: "大田区"
 permalink: /groups/tokyo-cafe-ch/ota/
 shop_count: 10
+stay_kw: "東京都大田区"
+stay_hj: "%93%8C%8B%9E%93s%91%E5%93c%8B%E6"
 ids:
   - "tokyo_cafe_ch-80e2d5e4-20260418"
   - "tokyo_cafe_ch-124681db-20260418"

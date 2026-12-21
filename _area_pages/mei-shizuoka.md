@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/mei/shizuoka/
 shop_count: 8
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "mei-608ec9a2-20250405"
   - "mei-7902a33f-20250405"

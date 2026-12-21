@@ -7,6 +7,8 @@ area: "港区"
 area_name: "港区"
 permalink: /groups/nogizaka46/minato/
 shop_count: 7
+stay_kw: "東京都港区"
+stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 parent_url: /groups/nogizaka46/tokyo/
 ids:
   - "nogizaka46-14c97cb0-"

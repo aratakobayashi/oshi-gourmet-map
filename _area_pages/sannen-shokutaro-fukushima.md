@@ -7,6 +7,8 @@ area: "福島県"
 area_name: "福島"
 permalink: /groups/sannen-shokutaro/fukushima/
 shop_count: 4
+stay_kw: "福島"
+stay_hj: "%95%9F%93%87"
 ids:
   - "sannen_shokutaro-d743b936-20200219"
   - "sannen_shokutaro-881b363b-20200219"

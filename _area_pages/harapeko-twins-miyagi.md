@@ -7,6 +7,8 @@ area: "宮城県"
 area_name: "宮城"
 permalink: /groups/harapeko-twins/miyagi/
 shop_count: 3
+stay_kw: "宮城"
+stay_hj: "%8B%7B%8F%E9"
 ids:
   - "harapeko_twins-7d412f76-20260905"
   - "harapeko_twins-801845d2-20260830"

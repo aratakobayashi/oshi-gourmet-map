@@ -7,6 +7,8 @@ area: "高知県"
 area_name: "高知"
 permalink: /groups/kinkikids/kochi/
 shop_count: 4
+stay_kw: "高知"
+stay_hj: "%8D%82%92m"
 ids:
   - "kinkikids-184ba032-20220423"
   - "kinkikids-2076ec1f-20220423"

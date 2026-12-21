@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/smap/tokyo/
 shop_count: 4
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "smap-antichi_sapori-20230302"
   - "smap-jinnan_cafe-"

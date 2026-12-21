@@ -7,6 +7,8 @@ area: "岐阜県"
 area_name: "岐阜"
 permalink: /groups/sekkaku-gourmet/gifu/
 shop_count: 4
+stay_kw: "岐阜"
+stay_hj: "%8A%F2%95%8C"
 ids:
   - "sekkaku_gourmet-ebc23fe7-20260322"
   - "sekkaku_gourmet-f4e0afc7-20260201"

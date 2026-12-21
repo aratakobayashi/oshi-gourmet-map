@@ -7,6 +7,8 @@ area: "熊本県"
 area_name: "熊本"
 permalink: /groups/otonatabi/kumamoto/
 shop_count: 4
+stay_kw: "熊本"
+stay_hj: "%8CF%96%7B"
 ids:
   - "otonatabi-2ddbde58-20260711"
   - "otonatabi-c4748abe-20260711"

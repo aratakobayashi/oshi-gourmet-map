@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/sakaba-horoki/aichi/
 shop_count: 8
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "sakaba_horoki-c9d693b7-20180101"
   - "sakaba_horoki-c27892fc-20180101"

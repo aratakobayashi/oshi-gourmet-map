@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/sixtones/hokkaido/
 shop_count: 3
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "sixtones-c1965cb5-"
   - "sixtones-034732d2-20260121"

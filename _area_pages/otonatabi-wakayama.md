@@ -7,6 +7,8 @@ area: "和歌山県"
 area_name: "和歌山"
 permalink: /groups/otonatabi/wakayama/
 shop_count: 21
+stay_kw: "和歌山"
+stay_hj: "%98a%89%CC%8ER"
 ids:
   - "otonatabi-f5ad0706-20260509"
   - "otonatabi-95cf6800-20260509"

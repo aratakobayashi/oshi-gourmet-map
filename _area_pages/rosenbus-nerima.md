@@ -7,6 +7,8 @@ area: "練馬区"
 area_name: "練馬区"
 permalink: /groups/rosenbus/nerima/
 shop_count: 5
+stay_kw: "東京都練馬区"
+stay_hj: "%93%8C%8B%9E%93s%97%FB%94n%8B%E6"
 parent_url: /groups/rosenbus/tokyo/
 ids:
   - "rosenbus-9891bbad-20210613"

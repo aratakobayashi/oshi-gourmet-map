@@ -7,6 +7,8 @@ area: "千代田区"
 area_name: "千代田区"
 permalink: /groups/rosenbus/chiyoda/
 shop_count: 17
+stay_kw: "東京都千代田区"
+stay_hj: "%93%8C%8B%9E%93s%90%E7%91%E3%93c%8B%E6"
 parent_url: /groups/rosenbus/tokyo/
 ids:
   - "rosenbus-9f0de13f-20260823"

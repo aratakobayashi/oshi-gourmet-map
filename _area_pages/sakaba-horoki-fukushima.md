@@ -7,6 +7,8 @@ area: "福島県"
 area_name: "福島"
 permalink: /groups/sakaba-horoki/fukushima/
 shop_count: 5
+stay_kw: "福島"
+stay_hj: "%95%9F%93%87"
 ids:
   - "sakaba_horoki-c4a0ecb1-20080517"
   - "sakaba_horoki-d2f023b1-20080510"

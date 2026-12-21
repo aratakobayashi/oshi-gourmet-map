@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/sakaba-horoki/hyogo/
 shop_count: 5
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "sakaba_horoki-3a3e1fce-20241104"
   - "sakaba_horoki-0b2fa365-20241028"

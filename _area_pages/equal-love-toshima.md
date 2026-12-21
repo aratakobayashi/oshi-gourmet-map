@@ -7,6 +7,8 @@ area: "豊島区"
 area_name: "豊島区"
 permalink: /groups/equal-love/toshima/
 shop_count: 3
+stay_kw: "東京都豊島区"
+stay_hj: "%93%8C%8B%9E%93s%96L%93%87%8B%E6"
 parent_url: /groups/equal-love/tokyo/
 ids:
   - "equal_love-1296f01f-202603"

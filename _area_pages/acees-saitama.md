@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/acees/saitama/
 shop_count: 10
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "susuru-5dc99c64-20251215"
   - "shuichi-76e927d6-20260815"

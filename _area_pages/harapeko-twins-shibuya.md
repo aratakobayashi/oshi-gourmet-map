@@ -7,6 +7,8 @@ area: "渋谷区"
 area_name: "渋谷区"
 permalink: /groups/harapeko-twins/shibuya/
 shop_count: 17
+stay_kw: "東京都渋谷区"
+stay_hj: "%93%8C%8B%9E%93s%8Fa%92J%8B%E6"
 parent_url: /groups/harapeko-twins/tokyo/
 ids:
   - "harapeko_twins-50d3cfcc-20231027"

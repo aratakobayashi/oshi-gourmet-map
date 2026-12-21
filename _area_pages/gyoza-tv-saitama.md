@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/gyoza-tv/saitama/
 shop_count: 16
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "gyoza_tv-a3ef17b1-20261004"
   - "gyoza_tv-00d98892-20260913"

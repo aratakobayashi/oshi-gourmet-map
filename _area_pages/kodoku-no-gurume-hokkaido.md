@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/kodoku-no-gurume/hokkaido/
 shop_count: 7
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "kodoku_no_gurume-7623708d-"
   - "kodoku_no_gurume-5ea595b8-"

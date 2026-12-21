@@ -7,6 +7,8 @@ area: "板橋区"
 area_name: "板橋区"
 permalink: /groups/shojikisanpo/itabashi/
 shop_count: 4
+stay_kw: "東京都板橋区"
+stay_hj: "%93%8C%8B%9E%93s%94%C2%8B%B4%8B%E6"
 ids:
   - "shojikisanpo-e6c77022-20131130"
   - "shojikisanpo-4dba2f40-20131130"

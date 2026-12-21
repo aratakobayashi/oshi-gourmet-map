@@ -7,6 +7,8 @@ area: "豊島区"
 area_name: "豊島区"
 permalink: /groups/tokyo-cafe-ch/toshima/
 shop_count: 10
+stay_kw: "東京都豊島区"
+stay_hj: "%93%8C%8B%9E%93s%96L%93%87%8B%E6"
 ids:
   - "tokyo_cafe_ch-45af6f1b-20260306"
   - "tokyo_cafe_ch-90ed4811-20251011"

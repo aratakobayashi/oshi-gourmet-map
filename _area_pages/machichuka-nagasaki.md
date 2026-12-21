@@ -7,6 +7,8 @@ area: "長崎県"
 area_name: "長崎"
 permalink: /groups/machichuka/nagasaki/
 shop_count: 3
+stay_kw: "長崎"
+stay_hj: "%92%B7%8D%E8"
 ids:
   - "machichuka-903144f2-20250811"
   - "machichuka-2d9736cc-20250811"

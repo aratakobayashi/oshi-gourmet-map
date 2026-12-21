@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /groups/shinoken/osaka/
 shop_count: 51
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "shinoken-fce17493-20260823"
   - "shinoken-48e2398f-20260723"

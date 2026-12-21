@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/nogizaka46/tokyo/
 shop_count: 32
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "nogizaka46-4507fd1e-20260424"
   - "nogizaka46-d774a222-20260227"

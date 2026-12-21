@@ -7,6 +7,8 @@ area: "香川県"
 area_name: "香川"
 permalink: /groups/jinsei-saiko/kagawa/
 shop_count: 3
+stay_kw: "香川"
+stay_hj: "%8D%81%90%EC"
 ids:
   - "jinsei_saiko-e33f67af-20261003"
   - "jinsei_saiko-19e2143a-20240113"

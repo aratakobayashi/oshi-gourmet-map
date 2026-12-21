@@ -7,6 +7,8 @@ area: "渋谷区"
 area_name: "渋谷区"
 permalink: /groups/tokyo-cafe-ch/shibuya/
 shop_count: 38
+stay_kw: "東京都渋谷区"
+stay_hj: "%93%8C%8B%9E%93s%8Fa%92J%8B%E6"
 ids:
   - "tokyo_cafe_ch-5e16b080-20260731"
   - "tokyo_cafe_ch-6b975779-20260213"

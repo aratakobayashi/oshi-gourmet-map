@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/arashi/tokyo/
 shop_count: 169
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "arashi-f24dc1f5-20201024"
   - "arashi-adba3290-20200725"

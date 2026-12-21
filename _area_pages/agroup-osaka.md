@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /groups/agroup/osaka/
 shop_count: 11
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "agroup-07409cdd-20240611"
   - "agroup-1b551fbc-"

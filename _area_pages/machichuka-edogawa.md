@@ -7,6 +7,8 @@ area: "江戸川区"
 area_name: "江戸川区"
 permalink: /groups/machichuka/edogawa/
 shop_count: 24
+stay_kw: "東京都江戸川区"
+stay_hj: "%93%8C%8B%9E%93s%8D%5D%8C%CB%90%EC%8B%E6"
 parent_url: /groups/machichuka/tokyo/
 ids:
   - "machichuka-c94749e5-20211102"

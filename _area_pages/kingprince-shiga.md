@@ -7,6 +7,8 @@ area: "滋賀県"
 area_name: "滋賀"
 permalink: /groups/kingprince/shiga/
 shop_count: 5
+stay_kw: "滋賀"
+stay_hj: "%8E%A0%89%EA"
 ids:
   - "kingprince-6e95a860-"
   - "kingprince-ba0ed6c3-"

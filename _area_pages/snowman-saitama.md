@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/snowman/saitama/
 shop_count: 9
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "snowman-d1966575-20251119"
   - "snowman-692a804b-20250722"

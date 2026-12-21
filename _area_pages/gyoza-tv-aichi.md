@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/gyoza-tv/aichi/
 shop_count: 8
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "gyoza_tv-f44ecb4e-20260905"
   - "gyoza_tv-f367ab3d-20260726"

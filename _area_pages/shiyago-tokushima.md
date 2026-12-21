@@ -7,6 +7,8 @@ area: "徳島県"
 area_name: "徳島"
 permalink: /groups/shiyago/tokushima/
 shop_count: 10
+stay_kw: "徳島"
+stay_hj: "%93%BF%93%87"
 ids:
   - "shiyago-ca17f863-20250402"
   - "shiyago-d1ab2a1f-20250402"

@@ -7,6 +7,8 @@ area: "長崎県"
 area_name: "長崎"
 permalink: /groups/sakaba-horoki/nagasaki/
 shop_count: 3
+stay_kw: "長崎"
+stay_hj: "%92%B7%8D%E8"
 ids:
   - "sakaba_horoki-f3ec06a8-20131231"
   - "sakaba_horoki-1d559f1e-20131231"

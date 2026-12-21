@@ -7,6 +7,8 @@ area: "栃木県"
 area_name: "栃木"
 permalink: /groups/gyoza-tv/tochigi/
 shop_count: 4
+stay_kw: "栃木"
+stay_hj: "%93%C8%96%D8"
 ids:
   - "gyoza_tv-af808559-20260816"
   - "gyoza_tv-2a8027ad-20260711"

@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/rosenbus/saitama/
 shop_count: 25
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "rosenbus-2b669c2c-20260719"
   - "rosenbus-83fbc937-20260719"

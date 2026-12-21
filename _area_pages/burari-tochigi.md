@@ -7,6 +7,8 @@ area: "栃木県"
 area_name: "栃木"
 permalink: /groups/burari/tochigi/
 shop_count: 5
+stay_kw: "栃木"
+stay_hj: "%93%C8%96%D8"
 ids:
   - "burari-3d5b463f-20240511"
   - "burari-f42049d9-20200801"

@@ -7,6 +7,8 @@ area: "栃木県"
 area_name: "栃木"
 permalink: /groups/acees/tochigi/
 shop_count: 3
+stay_kw: "栃木"
+stay_hj: "%93%C8%96%D8"
 ids:
   - "acees-30be3973-20260206"
   - "acees-7aa3b6bb-20260206"

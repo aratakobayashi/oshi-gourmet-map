@@ -7,6 +7,8 @@ area: "渋谷区"
 area_name: "渋谷区"
 permalink: /groups/yuyake-sakaba/shibuya/
 shop_count: 19
+stay_kw: "東京都渋谷区"
+stay_hj: "%93%8C%8B%9E%93s%8Fa%92J%8B%E6"
 ids:
   - "yuyake_sakaba-cda41afa-"
   - "yuyake_sakaba-d5682305-"

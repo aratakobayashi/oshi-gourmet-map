@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/gochi/kanagawa/
 shop_count: 6
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "gochi-ce33ef73-20250410"
   - "gochi-31000f60-20240516"

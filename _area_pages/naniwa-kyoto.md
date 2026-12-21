@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/naniwa/kyoto/
 shop_count: 4
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "naniwa-0b93c922-20260718"
   - "naniwa-8eb472d8-20260718"

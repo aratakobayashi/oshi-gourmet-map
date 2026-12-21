@@ -7,6 +7,8 @@ area: "福井県"
 area_name: "福井"
 permalink: /groups/shiyago/fukui/
 shop_count: 8
+stay_kw: "福井"
+stay_hj: "%95%9F%88%E4"
 ids:
   - "shiyago-833b9194-20241002"
   - "shiyago-9019edcc-20241002"

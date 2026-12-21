@@ -7,6 +7,8 @@ area: "栃木県"
 area_name: "栃木"
 permalink: /groups/sekkaku-gourmet/tochigi/
 shop_count: 4
+stay_kw: "栃木"
+stay_hj: "%93%C8%96%D8"
 ids:
   - "sekkaku_gourmet-7358b10a-20260913"
   - "sekkaku_gourmet-9fe8e1e2-20260913"

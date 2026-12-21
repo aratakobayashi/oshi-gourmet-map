@@ -7,6 +7,8 @@ area: "奈良県"
 area_name: "奈良"
 permalink: /groups/otonatabi/nara/
 shop_count: 44
+stay_kw: "奈良"
+stay_hj: "%93%DE%97%C7"
 ids:
   - "otonatabi-092c67e8-20260822"
   - "otonatabi-b562d5fb-20260530"

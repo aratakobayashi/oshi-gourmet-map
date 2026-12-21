@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/shinoken/hyogo/
 shop_count: 6
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "shinoken-b91da141-20260629"
   - "shinoken-a44d0af4-20241020"

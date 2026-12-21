@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/otonatabi/kyoto/
 shop_count: 62
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "otonatabi-a78e51db-20260314"
   - "otonatabi-e277cfd3-20260117"

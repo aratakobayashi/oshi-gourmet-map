@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/machichuka/hyogo/
 shop_count: 5
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "machichuka-8a6008e0-20261207"
   - "machichuka-229656f3-20231016"

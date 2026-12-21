@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/ohaasa/hyogo/
 shop_count: 18
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "ohaasa-97f8c9e9-20240513"
   - "ohaasa-01eb7ed0-20220430"

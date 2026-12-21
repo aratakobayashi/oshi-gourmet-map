@@ -7,6 +7,8 @@ area: "奈良県"
 area_name: "奈良"
 permalink: /groups/jinsei-saiko/nara/
 shop_count: 7
+stay_kw: "奈良"
+stay_hj: "%93%DE%97%C7"
 ids:
   - "jinsei_saiko-a5ea7ee4-20250125"
   - "jinsei_saiko-400f6417-20241123"

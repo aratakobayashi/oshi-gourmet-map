@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/sixtones/saitama/
 shop_count: 3
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "sixtones-2dde5c37-20190621"
   - "sixtones-16042c85-20190607"

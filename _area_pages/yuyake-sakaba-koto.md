@@ -7,6 +7,8 @@ area: "江東区"
 area_name: "江東区"
 permalink: /groups/yuyake-sakaba/koto/
 shop_count: 30
+stay_kw: "東京都江東区"
+stay_hj: "%93%8C%8B%9E%93s%8D%5D%93%8C%8B%E6"
 ids:
   - "yuyake_sakaba-2b12d09b-"
   - "yuyake_sakaba-c4f22d57-"

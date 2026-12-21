@@ -7,6 +7,8 @@ area: "大田区"
 area_name: "大田区"
 permalink: /groups/machichuka/ota/
 shop_count: 32
+stay_kw: "東京都大田区"
+stay_hj: "%93%8C%8B%9E%93s%91%E5%93c%8B%E6"
 parent_url: /groups/machichuka/tokyo/
 ids:
   - "machichuka-3846d8af-20260119"

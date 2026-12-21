@@ -7,6 +7,8 @@ area: "沖縄県"
 area_name: "沖縄"
 permalink: /groups/rosenbus/okinawa/
 shop_count: 4
+stay_kw: "沖縄"
+stay_hj: "%89%AB%93%EA"
 ids:
   - "rosenbus-278e98ab-20260621"
   - "rosenbus-a63674b4-20260621"

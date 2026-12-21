@@ -7,6 +7,8 @@ area: "岩手県"
 area_name: "岩手"
 permalink: /groups/susuru/iwate/
 shop_count: 4
+stay_kw: "岩手"
+stay_hj: "%8A%E2%8E%E8"
 ids:
   - "susuru-edd11f09-20260805"
   - "susuru-235b125e-20260328"

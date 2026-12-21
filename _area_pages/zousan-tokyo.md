@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/zousan/tokyo/
 shop_count: 36
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "zousan-39056acb-20261009"
   - "zousan-51068923-20260930"

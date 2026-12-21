@@ -7,6 +7,8 @@ area: "港区"
 area_name: "港区"
 permalink: /groups/naniwa/minato/
 shop_count: 10
+stay_kw: "東京都港区"
+stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 parent_url: /groups/naniwa/tokyo/
 ids:
   - "naniwa-3692a4dc-20230818"

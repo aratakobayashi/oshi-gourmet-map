@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/ossampo/hyogo/
 shop_count: 3
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "ossampo-9fd5dac7-20251129"
   - "ossampo-38ee53ee-20251129"

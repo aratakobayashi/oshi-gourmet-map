@@ -7,6 +7,8 @@ area: "山形県"
 area_name: "山形"
 permalink: /groups/susuru/yamagata/
 shop_count: 9
+stay_kw: "山形"
+stay_hj: "%8ER%8C%60"
 ids:
   - "susuru-44833232-20260824"
   - "susuru-e83510ca-20260824"

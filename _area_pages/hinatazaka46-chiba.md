@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/hinatazaka46/chiba/
 shop_count: 3
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "hinatazaka46-039367a9-202004"
   - "hinatazaka46-e928610f-202004"

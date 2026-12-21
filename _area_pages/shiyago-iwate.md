@@ -7,6 +7,8 @@ area: "岩手県"
 area_name: "岩手"
 permalink: /groups/shiyago/iwate/
 shop_count: 7
+stay_kw: "岩手"
+stay_hj: "%8A%E2%8E%E8"
 ids:
   - "shiyago-c8812eac-20250625"
   - "shiyago-13315b73-20250625"

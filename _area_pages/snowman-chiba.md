@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/snowman/chiba/
 shop_count: 8
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "snowman-c213ff6f-20260331"
   - "meshidora-d78f4bad-20251102"

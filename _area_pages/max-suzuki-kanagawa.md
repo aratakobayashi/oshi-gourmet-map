@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/max-suzuki/kanagawa/
 shop_count: 19
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "max_suzuki-d05a2fa8-20261006"
   - "max_suzuki-2998f1aa-20261002"

@@ -7,6 +7,8 @@ area: "山口県"
 area_name: "山口"
 permalink: /groups/otonatabi/yamaguchi/
 shop_count: 15
+stay_kw: "山口"
+stay_hj: "%8ER%8C%FB"
 ids:
   - "otonatabi-ce7ea81f-20250927"
   - "otonatabi-2e41c3c1-20240720"

@@ -7,6 +7,8 @@ area: "新潟県"
 area_name: "新潟"
 permalink: /groups/jinsei-saiko/niigata/
 shop_count: 3
+stay_kw: "新潟"
+stay_hj: "%90V%8A%83"
 ids:
   - "jinsei_saiko-7bd9f81c-20251129"
   - "jinsei_saiko-9cf1d3e4-20250104"

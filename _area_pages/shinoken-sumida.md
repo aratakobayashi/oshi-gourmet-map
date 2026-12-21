@@ -7,6 +7,8 @@ area: "墨田区"
 area_name: "墨田区"
 permalink: /groups/shinoken/sumida/
 shop_count: 4
+stay_kw: "東京都墨田区"
+stay_hj: "%93%8C%8B%9E%93s%96n%93c%8B%E6"
 parent_url: /groups/shinoken/tokyo/
 ids:
   - "shinoken-39c86df1-20231001"

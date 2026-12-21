@@ -7,6 +7,8 @@ area: "新宿区"
 area_name: "新宿区"
 permalink: /groups/shojikisanpo/shinjuku/
 shop_count: 9
+stay_kw: "東京都新宿区"
+stay_hj: "%93%8C%8B%9E%93s%90V%8Fh%8B%E6"
 ids:
   - "shojikisanpo-74ff3b6d-20180421"
   - "shojikisanpo-a86fd5a0-20131005"

@@ -7,6 +7,8 @@ area: "山形県"
 area_name: "山形"
 permalink: /groups/jinsei-saiko/yamagata/
 shop_count: 3
+stay_kw: "山形"
+stay_hj: "%8ER%8C%60"
 ids:
   - "jinsei_saiko-269d742c-20261003"
   - "jinsei_saiko-64dad8fa-20250524"

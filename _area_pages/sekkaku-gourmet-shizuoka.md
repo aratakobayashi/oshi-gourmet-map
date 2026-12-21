@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/sekkaku-gourmet/shizuoka/
 shop_count: 12
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "sekkaku_gourmet-c54541ed-20260201"
   - "sekkaku_gourmet-cf4846ce-20251026"

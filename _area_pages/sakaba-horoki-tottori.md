@@ -7,6 +7,8 @@ area: "鳥取県"
 area_name: "鳥取"
 permalink: /groups/sakaba-horoki/tottori/
 shop_count: 3
+stay_kw: "鳥取"
+stay_hj: "%92%B9%8E%E6"
 ids:
   - "sakaba_horoki-c9d79439-20121231"
   - "sakaba_horoki-3a3101f8-20121231"

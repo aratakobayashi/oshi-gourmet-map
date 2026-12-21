@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/kanjani/saitama/
 shop_count: 5
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "kanjani-14b1e30a-20250206"
   - "kanjani-4dd77ecf-20241017"

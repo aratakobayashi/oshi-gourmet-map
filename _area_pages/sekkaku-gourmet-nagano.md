@@ -7,6 +7,8 @@ area: "長野県"
 area_name: "長野"
 permalink: /groups/sekkaku-gourmet/nagano/
 shop_count: 6
+stay_kw: "長野"
+stay_hj: "%92%B7%96%EC"
 ids:
   - "sekkaku_gourmet-79778cdd-20260426"
   - "sekkaku_gourmet-a4a451d8-20260426"

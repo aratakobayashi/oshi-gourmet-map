@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/zousan/aichi/
 shop_count: 12
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "zousan-d37268c7-20260915"
   - "zousan-645685e4-20260903"

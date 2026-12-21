@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/haiji/kanagawa/
 shop_count: 133
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "haiji-b6fe2e40-20261011"
   - "haiji-3e3076bc-20261010"

@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/zousan/gunma/
 shop_count: 22
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "zousan-27d82f2b-20261006"
   - "zousan-f5ec4bbc-20261003"

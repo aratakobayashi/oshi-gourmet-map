@@ -7,6 +7,8 @@ area: "江東区"
 area_name: "江東区"
 permalink: /groups/naniwa/koto/
 shop_count: 3
+stay_kw: "東京都江東区"
+stay_hj: "%93%8C%8B%9E%93s%8D%5D%93%8C%8B%E6"
 parent_url: /groups/naniwa/tokyo/
 ids:
   - "naniwa-monnaka_coffee-20230901"

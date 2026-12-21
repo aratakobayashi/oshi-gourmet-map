@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/zousan/ibaraki/
 shop_count: 3
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "zousan-5ab0ac93-20260927"
   - "zousan-12a7c774-20260602"

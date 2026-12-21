@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/west/aichi/
 shop_count: 7
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "west-9d4ae7ad-20241019"
   - "7956f3a0"

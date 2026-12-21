@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/burari/kanagawa/
 shop_count: 127
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "burari-3db88c9e-20260808"
   - "burari-4ac31dde-20260411"

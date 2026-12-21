@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/max-suzuki/shizuoka/
 shop_count: 3
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "max_suzuki-e35b3b0a-20260527"
   - "max_suzuki-a517a102-20260227"

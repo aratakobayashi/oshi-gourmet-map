@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/neajoy/kanagawa/
 shop_count: 4
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "neajoy-samoyed_cafe_al-202509"
   - "neajoy-0ccad40f-202408"

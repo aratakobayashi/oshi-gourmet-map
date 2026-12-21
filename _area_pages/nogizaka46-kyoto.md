@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/nogizaka46/kyoto/
 shop_count: 4
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "nogizaka46-13e87d2c-"
   - "nogizaka46-2dbd2fa5-"

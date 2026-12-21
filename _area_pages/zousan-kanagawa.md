@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/zousan/kanagawa/
 shop_count: 18
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "zousan-6ea1f153-20260921"
   - "zousan-0505b932-20260906"

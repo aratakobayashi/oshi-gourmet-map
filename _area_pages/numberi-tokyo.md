@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/numberi/tokyo/
 shop_count: 6
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "numberi-a9a5b0f5-"
   - "numberi-cb05c833-"

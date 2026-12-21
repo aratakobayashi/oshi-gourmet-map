@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/arashi/kanagawa/
 shop_count: 17
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "arashi-19d11591-20190928"
   - "arashi-2475aed7-20190518"

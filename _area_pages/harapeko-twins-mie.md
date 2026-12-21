@@ -7,6 +7,8 @@ area: "三重県"
 area_name: "三重"
 permalink: /groups/harapeko-twins/mie/
 shop_count: 14
+stay_kw: "三重"
+stay_hj: "%8EO%8Fd"
 ids:
   - "harapeko_twins-b8fe6e58-20241018"
   - "harapeko_twins-efbd572f-20240827"

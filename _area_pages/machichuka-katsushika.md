@@ -7,6 +7,8 @@ area: "葛飾区"
 area_name: "葛飾区"
 permalink: /groups/machichuka/katsushika/
 shop_count: 23
+stay_kw: "東京都葛飾区"
+stay_hj: "%93%8C%8B%9E%93s%8A%8B%8F%FC%8B%E6"
 parent_url: /groups/machichuka/tokyo/
 ids:
   - "machichuka-49cc4e55-20220712"

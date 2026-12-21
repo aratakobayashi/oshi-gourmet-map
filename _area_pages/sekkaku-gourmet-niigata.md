@@ -7,6 +7,8 @@ area: "新潟県"
 area_name: "新潟"
 permalink: /groups/sekkaku-gourmet/niigata/
 shop_count: 5
+stay_kw: "新潟"
+stay_hj: "%90V%8A%83"
 ids:
   - "sekkaku_gourmet-482d4ca3-20260322"
   - "sekkaku_gourmet-5a4f7f81-20260215"

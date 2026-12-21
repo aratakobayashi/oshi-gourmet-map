@@ -7,6 +7,8 @@ area: "目黒区"
 area_name: "目黒区"
 permalink: /groups/tokyo-cafe-ch/meguro/
 shop_count: 26
+stay_kw: "東京都目黒区"
+stay_hj: "%93%8C%8B%9E%93s%96%DA%8D%95%8B%E6"
 ids:
   - "tokyo_cafe_ch-2255d7c4-20260306"
   - "tokyo_cafe_ch-0d1a3c12-20251231"

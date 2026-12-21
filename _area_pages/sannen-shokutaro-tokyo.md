@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/sannen-shokutaro/tokyo/
 shop_count: 113
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "sannen_shokutaro-d00b135f-20260926"
   - "sannen_shokutaro-995d2495-20260913"

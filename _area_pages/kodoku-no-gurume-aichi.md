@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/kodoku-no-gurume/aichi/
 shop_count: 3
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "kodoku_no_gurume-980f8c82-"
   - "kodoku_no_gurume-d9f20c2f-"

@@ -162,6 +162,12 @@ def facts_area(label, key, area, kind, items, cards, ward_urls):
 HUB_MIN = 5  # エリアの入口ページ（全部の推し）を作る最少の店数
 
 
+def stay_kw_of(kind, a):
+    """「この近くに泊まる」の検索語。じゃらんは Shift_JIS。東京の区は「東京都港区」（「港」「北」だけだと全国の宿が出る・「大田」は島根県大田市が出るため。2026-12-20）。
+    都府県は「都府県」を外す（北海道はそのまま）"""
+    return '東京都' + a if kind == 'ward' else (a if a == '北海道' else re.sub(r'[都府県]$', '', a))
+
+
 def build_hubs(shops, gix, labels, cards, lk, asof_t, facts):
     """エリアの入口ページ（/area/<エリア>/）: そのエリアの全部の推しの店。_area_pages/area-<エリア>.md"""
     uniq = {s['id']: s for s in shops if s.get('id') in cards}.values()
@@ -237,7 +243,7 @@ def build_hubs(shops, gix, labels, cards, lk, asof_t, facts):
         slug = (WARD if kind == 'ward' else PREF)[a]
         # 「この近くに泊まる」の検索語。じゃらんは Shift_JIS。東京の区は「東京都港区」（「港」「北」だけだと全国の宿が出る・「大田」は島根県大田市が出るため。2026-12-20）
         # 都府県は「都府県」を外す（北海道はそのまま）
-        skw = '東京都' + a if kind == 'ward' else (a if a == '北海道' else re.sub(r'[都府県]$', '', a))
+        skw = stay_kw_of(kind, a)
         text = ('---\nlayout: area_hub\n'
                 f'title: {q_(title)}\n'
                 f'description: {q_(d[:180])}\n'
@@ -396,6 +402,8 @@ def main():
                     f'area_name: {q(aname)}\n'
                     f'permalink: {url_of(slug)}\n'
                     f'shop_count: {n}\n'
+                    f'stay_kw: {q_(stay_kw_of(kind, area))}\n'
+                    f'stay_hj: {q_(urllib.parse.quote(stay_kw_of(kind, area), encoding="cp932", errors="ignore"))}\n'
                     + (f'parent_url: {parent}\n' if parent else '')
                     + fm_list('ids', [s['id'] for s in sorted(items, key=lambda s: 1 if cards.get(s['id'], {}).get('a') else 0)])  # 写真のある店を先に（その中は新しい順）
                     + fm_list('siblings', sib)

@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/heysayjump/chiba/
 shop_count: 5
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "heysayjump-073e2610-20250701"
   - "heysayjump-d99dcd75-20230822"

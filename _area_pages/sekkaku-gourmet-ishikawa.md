@@ -7,6 +7,8 @@ area: "石川県"
 area_name: "石川"
 permalink: /groups/sekkaku-gourmet/ishikawa/
 shop_count: 5
+stay_kw: "石川"
+stay_hj: "%90%CE%90%EC"
 ids:
   - "sekkaku_gourmet-7297f645-20260322"
   - "sekkaku_gourmet-67ea5278-20260118"

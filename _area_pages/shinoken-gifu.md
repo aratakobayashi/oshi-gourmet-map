@@ -7,6 +7,8 @@ area: "岐阜県"
 area_name: "岐阜"
 permalink: /groups/shinoken/gifu/
 shop_count: 3
+stay_kw: "岐阜"
+stay_hj: "%8A%F2%95%8C"
 ids:
   - "shinoken-a1531aed-20260524"
   - "shinoken-3a1ebf01-20230420"

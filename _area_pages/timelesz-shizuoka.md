@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/timelesz/shizuoka/
 shop_count: 4
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "timelesz-858616e9-20250927"
   - "timelesz-1427d948-20250518"

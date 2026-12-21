@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/kodoku-no-gurume/gunma/
 shop_count: 6
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "kodoku_no_gurume-3351f1f8-"
   - "kodoku_no_gurume-6fea294b-"

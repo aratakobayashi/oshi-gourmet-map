@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/jinsei-saiko/kyoto/
 shop_count: 25
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "jinsei_saiko-9bac0fa7-20240504"
   - "jinsei_saiko-fcb754c2-20200905"

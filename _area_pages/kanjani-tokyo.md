@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kanjani/tokyo/
 shop_count: 13
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "gochi-5f99404d-20251211"
   - "kanjani-d056daab-20250717"

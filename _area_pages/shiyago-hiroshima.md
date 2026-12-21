@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/shiyago/hiroshima/
 shop_count: 5
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "shiyago-f3e5e5db-20260429"
   - "shiyago-d7c69321-20260429"

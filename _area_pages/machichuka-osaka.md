@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /groups/machichuka/osaka/
 shop_count: 16
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "machichuka-37473f74-20250310"
   - "machichuka-b0d045f2-20241021"

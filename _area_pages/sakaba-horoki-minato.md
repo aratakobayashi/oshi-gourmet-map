@@ -7,6 +7,8 @@ area: "港区"
 area_name: "港区"
 permalink: /groups/sakaba-horoki/minato/
 shop_count: 18
+stay_kw: "東京都港区"
+stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-ce2c6271-20101227"

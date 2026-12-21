@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/naniwa/shizuoka/
 shop_count: 15
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "heysayjump-ac0c535e-20260922"
   - "naniwa-7a9ca112-20241119"

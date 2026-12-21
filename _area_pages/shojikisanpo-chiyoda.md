@@ -7,6 +7,8 @@ area: "千代田区"
 area_name: "千代田区"
 permalink: /groups/shojikisanpo/chiyoda/
 shop_count: 8
+stay_kw: "東京都千代田区"
+stay_hj: "%93%8C%8B%9E%93s%90%E7%91%E3%93c%8B%E6"
 ids:
   - "shojikisanpo-864e3912-20170902"
   - "shojikisanpo-9cf55bce-20170902"

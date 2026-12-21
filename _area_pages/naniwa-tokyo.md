@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/naniwa/tokyo/
 shop_count: 88
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "burari-c8abfc31-20250927"
   - "naniwa-intellctuary-20250321"

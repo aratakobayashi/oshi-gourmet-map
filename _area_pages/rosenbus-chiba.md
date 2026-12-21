@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/rosenbus/chiba/
 shop_count: 14
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "rosenbus-92372ee9-20260517"
   - "rosenbus-36a14829-20260517"

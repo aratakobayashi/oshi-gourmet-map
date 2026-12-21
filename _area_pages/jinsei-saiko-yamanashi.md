@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/jinsei-saiko/yamanashi/
 shop_count: 4
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "jinsei_saiko-8af823ae-20230107"
   - "jinsei_saiko-43ac8c8a-20251018"

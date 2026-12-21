@@ -7,6 +7,8 @@ area: "長崎県"
 area_name: "長崎"
 permalink: /groups/otonatabi/nagasaki/
 shop_count: 6
+stay_kw: "長崎"
+stay_hj: "%92%B7%8D%E8"
 ids:
   - "otonatabi-513aec74-20260214"
   - "otonatabi-bffc496a-20260214"
