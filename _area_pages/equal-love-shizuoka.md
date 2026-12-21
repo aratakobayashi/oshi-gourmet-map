@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/equal-love/shizuoka/
 shop_count: 3
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "equal_love-246f9b6d-202509"
   - "equal_love-dc15f6aa-202508"

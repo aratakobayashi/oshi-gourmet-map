@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kodoku-no-gurume/tokyo/
 shop_count: 88
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "snowman-ryuho-kagurazaka"
   - "kodoku_no_gurume-fda4752d-"

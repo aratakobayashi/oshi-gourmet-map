@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/kamenashi/kyoto/
 shop_count: 3
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "kamenashi-17aff7bc-202405"
   - "kamenashi-223-202404"

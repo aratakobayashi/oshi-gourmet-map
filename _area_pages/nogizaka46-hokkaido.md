@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/nogizaka46/hokkaido/
 shop_count: 15
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "nogizaka46-85945206-"
   - "nogizaka46-24-"

@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/burari/gunma/
 shop_count: 5
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "burari-835af795-20240511"
   - "burari-6522ffe2-20201212"

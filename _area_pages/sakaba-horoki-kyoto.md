@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/sakaba-horoki/kyoto/
 shop_count: 14
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "sakaba_horoki-67608666-20151231"
   - "sakaba_horoki-adb3e7ac-20181231"

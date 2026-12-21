@@ -7,6 +7,8 @@ area: "台東区"
 area_name: "台東区"
 permalink: /groups/jinsei-saiko/taito/
 shop_count: 10
+stay_kw: "東京都台東区"
+stay_hj: "%93%8C%8B%9E%93s%91%E4%93%8C%8B%E6"
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-4e6b90a4-20230506"

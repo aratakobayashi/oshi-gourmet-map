@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/zousan/chiba/
 shop_count: 15
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "zousan-fb8f9db8-20260620"
   - "zousan-f2dd7431-20260521"

@@ -7,6 +7,8 @@ area: "鹿児島県"
 area_name: "鹿児島"
 permalink: /groups/sakaba-horoki/kagoshima/
 shop_count: 4
+stay_kw: "鹿児島"
+stay_hj: "%8E%AD%8E%99%93%87"
 ids:
   - "sakaba_horoki-e0ca53d1-20081025"
   - "sakaba_horoki-4ad86b55-20081018"

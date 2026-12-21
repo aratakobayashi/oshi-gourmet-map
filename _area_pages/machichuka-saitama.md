@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/machichuka/saitama/
 shop_count: 43
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "machichuka-e8c354ab-20261123"
   - "machichuka-ae06e5f4-20260316"

@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/sixtones/tokyo/
 shop_count: 63
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "sixtones-0b5ae958-20260925"
   - "sixtones-f292e213-"

@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/travisjapan/chiba/
 shop_count: 3
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "travisjapan-ab9e4b91-20251025"
   - "travisjapan-e75703c7-20251025"

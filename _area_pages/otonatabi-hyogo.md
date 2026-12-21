@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/otonatabi/hyogo/
 shop_count: 74
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "otonatabi-9396197c-20261003"
   - "otonatabi-d27a03e0-20261003"

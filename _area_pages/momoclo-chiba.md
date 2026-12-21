@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/momoclo/chiba/
 shop_count: 3
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "momoclo-e7906650-20220423"
   - "momoclo-9ba045cd-20220423"

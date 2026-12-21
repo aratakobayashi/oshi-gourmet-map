@@ -7,6 +7,8 @@ area: "中央区"
 area_name: "中央区"
 permalink: /groups/yuyake-sakaba/chuo/
 shop_count: 17
+stay_kw: "東京都中央区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%89%9B%8B%E6"
 ids:
   - "yuyake_sakaba-c6938ff6-"
   - "yuyake_sakaba-01d95e40-"

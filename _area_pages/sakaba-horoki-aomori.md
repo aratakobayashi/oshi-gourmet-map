@@ -7,6 +7,8 @@ area: "青森県"
 area_name: "青森"
 permalink: /groups/sakaba-horoki/aomori/
 shop_count: 9
+stay_kw: "青森"
+stay_hj: "%90%C2%90X"
 ids:
   - "sakaba_horoki-d104a312-20230417"
   - "sakaba_horoki-d2e2a88c-20230410"

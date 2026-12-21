@@ -7,6 +7,8 @@ area: "中央区"
 area_name: "中央区"
 permalink: /groups/burari/chuo/
 shop_count: 40
+stay_kw: "東京都中央区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%89%9B%8B%E6"
 parent_url: /groups/burari/tokyo/
 ids:
   - "burari-5528f42a-20260822"

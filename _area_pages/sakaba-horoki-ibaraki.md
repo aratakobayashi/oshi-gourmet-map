@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/sakaba-horoki/ibaraki/
 shop_count: 3
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "sakaba_horoki-0a06307b-20100315"
   - "sakaba_horoki-781cdc23-20100315"

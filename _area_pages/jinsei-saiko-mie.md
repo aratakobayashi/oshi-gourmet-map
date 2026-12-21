@@ -7,6 +7,8 @@ area: "三重県"
 area_name: "三重"
 permalink: /groups/jinsei-saiko/mie/
 shop_count: 4
+stay_kw: "三重"
+stay_hj: "%8EO%8Fd"
 ids:
   - "jinsei_saiko-80ca674c-20260718"
   - "jinsei_saiko-e188a97c-20260214"

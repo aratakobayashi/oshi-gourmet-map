@@ -7,6 +7,8 @@ area: "世田谷区"
 area_name: "世田谷区"
 permalink: /groups/yonino/setagaya/
 shop_count: 3
+stay_kw: "東京都世田谷区"
+stay_hj: "%93%8C%8B%9E%93s%90%A2%93c%92J%8B%E6"
 ids:
   - "yonino-spice-ramen-tenten"
   - "yonino-shokuji-dokoro-soushuya"

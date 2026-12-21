@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/rosenbus/shizuoka/
 shop_count: 11
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "rosenbus-44a9a02c-20261004"
   - "rosenbus-bc513be8-20240609"

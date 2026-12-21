@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/rosenbus/tokyo/
 shop_count: 251
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "rosenbus-ce6f085f-20260920"
   - "rosenbus-513947cb-20260913"

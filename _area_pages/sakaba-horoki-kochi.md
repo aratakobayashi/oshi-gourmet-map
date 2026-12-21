@@ -7,6 +7,8 @@ area: "高知県"
 area_name: "高知"
 permalink: /groups/sakaba-horoki/kochi/
 shop_count: 14
+stay_kw: "高知"
+stay_hj: "%8D%82%92m"
 ids:
   - "sakaba_horoki-522b9661-20141231"
   - "sakaba_horoki-9f6c243d-20211231"

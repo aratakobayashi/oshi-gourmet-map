@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/naniwa/aichi/
 shop_count: 4
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "naniwa-8c155b55-20251216"
   - "naniwa-b8643a5e-20251216"

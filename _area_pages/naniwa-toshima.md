@@ -7,6 +7,8 @@ area: "豊島区"
 area_name: "豊島区"
 permalink: /groups/naniwa/toshima/
 shop_count: 5
+stay_kw: "東京都豊島区"
+stay_hj: "%93%8C%8B%9E%93s%96L%93%87%8B%E6"
 parent_url: /groups/naniwa/tokyo/
 ids:
   - "naniwa-785ed299-20230623"

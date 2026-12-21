@@ -7,6 +7,8 @@ area: "宮城県"
 area_name: "宮城"
 permalink: /groups/shiyago/miyagi/
 shop_count: 3
+stay_kw: "宮城"
+stay_hj: "%8B%7B%8F%E9"
 ids:
   - "shiyago-c98e1853-20240821"
   - "shiyago-1201756a-20240821"

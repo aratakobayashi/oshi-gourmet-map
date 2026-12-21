@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/kingprince/saitama/
 shop_count: 4
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "kingprince-dd03f0e4-"
   - "kingprince-cb8b1705-"

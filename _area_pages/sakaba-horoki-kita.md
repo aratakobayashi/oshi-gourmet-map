@@ -7,6 +7,8 @@ area: "北区"
 area_name: "北区"
 permalink: /groups/sakaba-horoki/kita/
 shop_count: 28
+stay_kw: "東京都北区"
+stay_hj: "%93%8C%8B%9E%93s%96k%8B%E6"
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-1947e324-20211227"

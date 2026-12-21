@@ -7,6 +7,8 @@ area: "兵庫県"
 area_name: "兵庫"
 permalink: /groups/jinsei-saiko/hyogo/
 shop_count: 7
+stay_kw: "兵庫"
+stay_hj: "%95%BA%8C%C9"
 ids:
   - "jinsei_saiko-2f03b918-20240302"
   - "jinsei_saiko-567969bd-20261003"

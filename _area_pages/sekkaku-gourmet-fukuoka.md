@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/sekkaku-gourmet/fukuoka/
 shop_count: 7
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "sekkaku_gourmet-f327a7b7-20260322"
   - "sekkaku_gourmet-f945f1e0-20260510"

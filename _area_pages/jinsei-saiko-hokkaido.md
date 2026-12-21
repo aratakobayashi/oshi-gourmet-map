@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/jinsei-saiko/hokkaido/
 shop_count: 24
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "jinsei_saiko-27daed18-20240831"
   - "jinsei_saiko-05ed45aa-20240120"

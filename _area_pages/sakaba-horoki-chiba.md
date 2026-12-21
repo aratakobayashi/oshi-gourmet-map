@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/sakaba-horoki/chiba/
 shop_count: 58
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "sakaba_horoki-7e410303-20251103"
   - "sakaba_horoki-5e570de4-20230710"

@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/haiji/gunma/
 shop_count: 6
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "haiji-d00303f7-20260726"
   - "haiji-b21bd858-20260623"

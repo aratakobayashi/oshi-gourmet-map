@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/naniwa/kanagawa/
 shop_count: 8
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "nogizaka46-e4afd786-20260623"
   - "naniwa-548e02be-20240613"

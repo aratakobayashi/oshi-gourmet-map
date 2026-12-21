@@ -7,6 +7,8 @@ area: "目黒区"
 area_name: "目黒区"
 permalink: /groups/news/meguro/
 shop_count: 3
+stay_kw: "東京都目黒区"
+stay_hj: "%93%8C%8B%9E%93s%96%DA%8D%95%8B%E6"
 parent_url: /groups/news/tokyo/
 ids:
   - "gochi-6eccd2fe-20260416"

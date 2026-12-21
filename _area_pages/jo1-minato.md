@@ -7,6 +7,8 @@ area: "港区"
 area_name: "港区"
 permalink: /groups/jo1/minato/
 shop_count: 5
+stay_kw: "東京都港区"
+stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 parent_url: /groups/jo1/tokyo/
 ids:
   - "jo1-b64336cf-20230206"

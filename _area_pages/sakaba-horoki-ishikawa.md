@@ -7,6 +7,8 @@ area: "石川県"
 area_name: "石川"
 permalink: /groups/sakaba-horoki/ishikawa/
 shop_count: 6
+stay_kw: "石川"
+stay_hj: "%90%CE%90%EC"
 ids:
   - "sakaba_horoki-9019888c-20101225"
   - "sakaba_horoki-07e36eb9-20070309"

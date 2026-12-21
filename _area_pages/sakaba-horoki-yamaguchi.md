@@ -7,6 +7,8 @@ area: "山口県"
 area_name: "山口"
 permalink: /groups/sakaba-horoki/yamaguchi/
 shop_count: 6
+stay_kw: "山口"
+stay_hj: "%8ER%8C%FB"
 ids:
   - "sakaba_horoki-37b39d0b-20130715"
   - "sakaba_horoki-03ee3101-20221231"

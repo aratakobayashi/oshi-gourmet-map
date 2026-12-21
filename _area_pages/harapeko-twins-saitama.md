@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/harapeko-twins/saitama/
 shop_count: 8
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "harapeko_twins-893ead56-20240217"
   - "harapeko_twins-33faf0c6-20231124"

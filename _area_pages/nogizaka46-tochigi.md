@@ -7,6 +7,8 @@ area: "栃木県"
 area_name: "栃木"
 permalink: /groups/nogizaka46/tochigi/
 shop_count: 3
+stay_kw: "栃木"
+stay_hj: "%93%C8%96%D8"
 ids:
   - "nogizaka46-d20044af-"
   - "nogizaka46-a5ff58b9-"

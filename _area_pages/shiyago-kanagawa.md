@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/shiyago/kanagawa/
 shop_count: 8
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "shiyago-131c144a-20241120"
   - "shiyago-c13e64dd-20241120"

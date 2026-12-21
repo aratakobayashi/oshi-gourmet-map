@@ -7,6 +7,8 @@ area: "石川県"
 area_name: "石川"
 permalink: /groups/equal-love/ishikawa/
 shop_count: 5
+stay_kw: "石川"
+stay_hj: "%90%CE%90%EC"
 ids:
   - "equal_love-c803c552-202408"
   - "equal_love-0d7bdac2-202408"

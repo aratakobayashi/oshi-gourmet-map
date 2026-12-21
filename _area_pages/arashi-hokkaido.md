@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/arashi/hokkaido/
 shop_count: 3
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "arashi-393a0e25-20191123"
   - "arashi-ea11ce2e-20191123"

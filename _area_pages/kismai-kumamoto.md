@@ -7,6 +7,8 @@ area: "熊本県"
 area_name: "熊本"
 permalink: /groups/kismai/kumamoto/
 shop_count: 3
+stay_kw: "熊本"
+stay_hj: "%8CF%96%7B"
 ids:
   - "kismai-2f1d5b20-"
   - "kismai-4128bf30-"

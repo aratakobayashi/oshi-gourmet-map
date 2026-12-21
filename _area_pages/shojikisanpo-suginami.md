@@ -7,6 +7,8 @@ area: "杉並区"
 area_name: "杉並区"
 permalink: /groups/shojikisanpo/suginami/
 shop_count: 9
+stay_kw: "東京都杉並区"
+stay_hj: "%93%8C%8B%9E%93s%90%99%95%C0%8B%E6"
 ids:
   - "shojikisanpo-06f03e14-20161210"
   - "shojikisanpo-992fba25-20161210"

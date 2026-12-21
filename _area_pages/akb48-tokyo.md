@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/akb48/tokyo/
 shop_count: 13
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "akb48-faae3222-20260905"
   - "akb48-45baafff-20260312"

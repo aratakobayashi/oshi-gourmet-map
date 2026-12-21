@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/kanjani/hiroshima/
 shop_count: 3
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "kanjani-bf3918c9-20251120"
   - "kanjani-49eb841c-20250320"

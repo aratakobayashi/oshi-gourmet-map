@@ -7,6 +7,8 @@ area: "台東区"
 area_name: "台東区"
 permalink: /groups/yuyake-sakaba/taito/
 shop_count: 24
+stay_kw: "東京都台東区"
+stay_hj: "%93%8C%8B%9E%93s%91%E4%93%8C%8B%E6"
 ids:
   - "yuyake_sakaba-9a07ec73-"
   - "yuyake_sakaba-86a0f0cd-"

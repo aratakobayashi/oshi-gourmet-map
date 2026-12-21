@@ -7,6 +7,8 @@ area: "港区"
 area_name: "港区"
 permalink: /groups/tokyo-cafe-ch/minato/
 shop_count: 23
+stay_kw: "東京都港区"
+stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 ids:
   - "tokyo_cafe_ch-6ae46645-20260306"
   - "tokyo_cafe_ch-266ec1b4-20260213"

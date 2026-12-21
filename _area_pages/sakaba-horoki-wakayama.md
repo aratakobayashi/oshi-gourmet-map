@@ -7,6 +7,8 @@ area: "和歌山県"
 area_name: "和歌山"
 permalink: /groups/sakaba-horoki/wakayama/
 shop_count: 6
+stay_kw: "和歌山"
+stay_hj: "%98a%89%CC%8ER"
 ids:
   - "sakaba_horoki-0814bcca-20170102"
   - "sakaba_horoki-3462a7f3-20170102"

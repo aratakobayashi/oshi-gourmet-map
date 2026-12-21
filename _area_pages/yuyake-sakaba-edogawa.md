@@ -7,6 +7,8 @@ area: "江戸川区"
 area_name: "江戸川区"
 permalink: /groups/yuyake-sakaba/edogawa/
 shop_count: 17
+stay_kw: "東京都江戸川区"
+stay_hj: "%93%8C%8B%9E%93s%8D%5D%8C%CB%90%EC%8B%E6"
 ids:
   - "yuyake_sakaba-47995d27-"
   - "yuyake_sakaba-30208156-"

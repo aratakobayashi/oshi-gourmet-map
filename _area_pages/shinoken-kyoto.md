@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/shinoken/kyoto/
 shop_count: 24
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "shinoken-5740f389-20230613"
   - "shinoken-1e6efbc2-20221107"

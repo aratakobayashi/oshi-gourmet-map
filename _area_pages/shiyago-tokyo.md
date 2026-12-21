@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/shiyago/tokyo/
 shop_count: 8
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "shiyago-31756b76-20250827"
   - "shiyago-6868628e-20250827"

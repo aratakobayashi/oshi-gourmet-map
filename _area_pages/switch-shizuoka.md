@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/switch/shizuoka/
 shop_count: 3
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "switch-d0a7061d-20260806"
   - "switch-6fb292e6-20260806"

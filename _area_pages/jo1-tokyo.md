@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/jo1/tokyo/
 shop_count: 29
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "yonino-spice-ramen-tenten"
   - "jo1-6b49e3b4-20230406"

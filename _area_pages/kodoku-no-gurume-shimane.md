@@ -7,6 +7,8 @@ area: "島根県"
 area_name: "島根"
 permalink: /groups/kodoku-no-gurume/shimane/
 shop_count: 3
+stay_kw: "島根"
+stay_hj: "%93%87%8D%AA"
 ids:
   - "kodoku_no_gurume-04750cfb-"
   - "kodoku_no_gurume-84494dc4-"

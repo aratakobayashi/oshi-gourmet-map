@@ -7,6 +7,8 @@ area: "新潟県"
 area_name: "新潟"
 permalink: /groups/machichuka/niigata/
 shop_count: 5
+stay_kw: "新潟"
+stay_hj: "%90V%8A%83"
 ids:
   - "machichuka-a96730bb-20260216"
   - "machichuka-82082128-20260216"

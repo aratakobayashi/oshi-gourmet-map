@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/snowman/kyoto/
 shop_count: 3
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "snowman-ab957c1f-20250414"
   - "c3d99c41"

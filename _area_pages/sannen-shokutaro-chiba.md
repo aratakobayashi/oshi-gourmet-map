@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/sannen-shokutaro/chiba/
 shop_count: 13
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "sannen_shokutaro-8f68ea3d-20230716"
   - "sannen_shokutaro-4171edbc-20230601"

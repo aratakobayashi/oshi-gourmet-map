@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/jinsei-saiko/hiroshima/
 shop_count: 8
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "jinsei_saiko-072cf8fa-20260704"
   - "jinsei_saiko-f9430be5-20250920"

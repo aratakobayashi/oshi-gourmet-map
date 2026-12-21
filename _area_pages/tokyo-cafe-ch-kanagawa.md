@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/tokyo-cafe-ch/kanagawa/
 shop_count: 11
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "tokyo_cafe_ch-506268b0-20260731"
   - "tokyo_cafe_ch-484c0b67-20250319"

@@ -7,6 +7,8 @@ area: "北区"
 area_name: "北区"
 permalink: /groups/yuyake-sakaba/kita/
 shop_count: 19
+stay_kw: "東京都北区"
+stay_hj: "%93%8C%8B%9E%93s%96k%8B%E6"
 ids:
   - "yuyake_sakaba-c328e2bb-"
   - "yuyake_sakaba-1e060959-"

@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/snowman/shizuoka/
 shop_count: 6
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "d3ef8b91"
   - "9cefeacf"

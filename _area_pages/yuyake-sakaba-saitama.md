@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/yuyake-sakaba/saitama/
 shop_count: 4
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "yuyake_sakaba-9a2941f2-"
   - "yuyake_sakaba-c5fd1a2e-"

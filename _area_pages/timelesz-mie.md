@@ -7,6 +7,8 @@ area: "三重県"
 area_name: "三重"
 permalink: /groups/timelesz/mie/
 shop_count: 3
+stay_kw: "三重"
+stay_hj: "%8EO%8Fd"
 ids:
   - "timelesz-fadd6c91-20250927"
   - "timelesz-db83f579-"

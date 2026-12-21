@@ -7,6 +7,8 @@ area: "岩手県"
 area_name: "岩手"
 permalink: /groups/sakaba-horoki/iwate/
 shop_count: 6
+stay_kw: "岩手"
+stay_hj: "%8A%E2%8E%E8"
 ids:
   - "sakaba_horoki-14129b76-20191231"
   - "sakaba_horoki-2c32c09f-20191231"

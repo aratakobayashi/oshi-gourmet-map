@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/shinoken/yamanashi/
 shop_count: 3
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "shinoken-1a13592f-20241117"
   - "shinoken-0cfb74ec-20240919"

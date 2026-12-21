@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/snowman/aichi/
 shop_count: 7
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "snowman-1af405c2-20180627"
   - "84d28d77"

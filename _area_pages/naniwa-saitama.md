@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/naniwa/saitama/
 shop_count: 5
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "naniwa-7d95fedd-20260313"
   - "naniwa-ob-20251003"

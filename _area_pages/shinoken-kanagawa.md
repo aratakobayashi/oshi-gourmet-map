@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/shinoken/kanagawa/
 shop_count: 6
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "shinoken-53cf9115-20250330"
   - "shinoken-ebcc6022-20240606"

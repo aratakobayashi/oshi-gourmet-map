@@ -7,6 +7,8 @@ area: "鹿児島県"
 area_name: "鹿児島"
 permalink: /groups/machichuka/kagoshima/
 shop_count: 3
+stay_kw: "鹿児島"
+stay_hj: "%8E%AD%8E%99%93%87"
 ids:
   - "machichuka-d07ba636-20230103"
   - "machichuka-42853a23-20230103"

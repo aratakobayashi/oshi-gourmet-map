@@ -7,6 +7,8 @@ area: "豊島区"
 area_name: "豊島区"
 permalink: /groups/shojikisanpo/toshima/
 shop_count: 10
+stay_kw: "東京都豊島区"
+stay_hj: "%93%8C%8B%9E%93s%96L%93%87%8B%E6"
 ids:
   - "shojikisanpo-86026f9e-20150328"
   - "shojikisanpo-a7400269-20140607"

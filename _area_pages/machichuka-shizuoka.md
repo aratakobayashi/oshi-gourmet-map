@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/machichuka/shizuoka/
 shop_count: 15
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "machichuka-8731a32a-20230814"
   - "machichuka-689d450a-20230814"

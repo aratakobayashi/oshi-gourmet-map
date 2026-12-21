@@ -7,6 +7,8 @@ area: "奈良県"
 area_name: "奈良"
 permalink: /groups/agroup/nara/
 shop_count: 5
+stay_kw: "奈良"
+stay_hj: "%93%DE%97%C7"
 ids:
   - "agroup-db5f5b3f-20250621"
   - "agroup-57cc27b4-20250621"

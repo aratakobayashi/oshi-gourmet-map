@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/snowman/tokyo/
 shop_count: 64
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "snowman-welovedonut-20260513"
   - "snowman-09af6680-202605"

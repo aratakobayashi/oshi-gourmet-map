@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/heysayjump/saitama/
 shop_count: 19
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "heysayjump-50128187-20250729"
   - "heysayjump-fecce96b-20250729"

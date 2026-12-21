@@ -7,6 +7,8 @@ area: "青森県"
 area_name: "青森"
 permalink: /groups/susuru/aomori/
 shop_count: 8
+stay_kw: "青森"
+stay_hj: "%90%C2%90X"
 ids:
   - "susuru-c3aeb88a-20260612"
   - "susuru-913754ce-20260612"

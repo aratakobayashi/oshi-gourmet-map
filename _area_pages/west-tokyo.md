@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/west/tokyo/
 shop_count: 111
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "west-0982d8ce-20260803"
   - "west-8a20700c-20260803"

@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/agroup/hokkaido/
 shop_count: 5
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "agroup-dbc26720-20240331"
   - "agroup-9166e516-20240820"

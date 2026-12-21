@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/kingprince/chiba/
 shop_count: 6
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "kingprince-963-"
   - "kingprince-25bfcbb3-"

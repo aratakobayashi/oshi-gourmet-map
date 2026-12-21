@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/arashi/fukuoka/
 shop_count: 4
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "arashi-e95e8d9b-20190202"
   - "arashi-f44ce91d-20190914"

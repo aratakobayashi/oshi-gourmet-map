@@ -7,6 +7,8 @@ area: "台東区"
 area_name: "台東区"
 permalink: /groups/haiji/taito/
 shop_count: 4
+stay_kw: "東京都台東区"
+stay_hj: "%93%8C%8B%9E%93s%91%E4%93%8C%8B%E6"
 parent_url: /groups/haiji/tokyo/
 ids:
   - "haiji-994091a6-20260815"

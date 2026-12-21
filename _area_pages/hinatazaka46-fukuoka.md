@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/hinatazaka46/fukuoka/
 shop_count: 7
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "chotokkyu-e83f1210-20260807"
   - "hinatazaka46-ee4484ee-202411"

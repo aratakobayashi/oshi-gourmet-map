@@ -7,6 +7,8 @@ area: "奈良県"
 area_name: "奈良"
 permalink: /groups/sakaba-horoki/nara/
 shop_count: 6
+stay_kw: "奈良"
+stay_hj: "%93%DE%97%C7"
 ids:
   - "sakaba_horoki-897184ac-20161003"
   - "sakaba_horoki-aa22f205-20160926"

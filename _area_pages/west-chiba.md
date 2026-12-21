@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/west/chiba/
 shop_count: 5
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "west-51d4b3b5-20260618"
   - "west-963-"

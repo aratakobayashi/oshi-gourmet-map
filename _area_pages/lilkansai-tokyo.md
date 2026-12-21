@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/lilkansai/tokyo/
 shop_count: 6
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "lilkansai-8c0e0958-20240822"
   - "lilkansai-612e8f46-20240328"

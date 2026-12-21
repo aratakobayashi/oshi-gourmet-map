@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/notme/tokyo/
 shop_count: 10
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "notme-4bae4322-202505"
   - "notme-4ab42c47-202501"

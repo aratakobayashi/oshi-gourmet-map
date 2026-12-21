@@ -7,6 +7,8 @@ area: "秋田県"
 area_name: "秋田"
 permalink: /groups/shiyago/akita/
 shop_count: 6
+stay_kw: "秋田"
+stay_hj: "%8FH%93c"
 ids:
   - "shiyago-64b4e108-20240911"
   - "shiyago-f29d6251-20240911"

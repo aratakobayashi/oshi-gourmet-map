@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/meshidora/ibaraki/
 shop_count: 4
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "meshidora-41c53312-20251012"
   - "meshidora-3f207f9d-20241019"

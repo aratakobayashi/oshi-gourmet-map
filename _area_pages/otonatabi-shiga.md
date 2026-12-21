@@ -7,6 +7,8 @@ area: "滋賀県"
 area_name: "滋賀"
 permalink: /groups/otonatabi/shiga/
 shop_count: 39
+stay_kw: "滋賀"
+stay_hj: "%8E%A0%89%EA"
 ids:
   - "otonatabi-30652769-20250920"
   - "otonatabi-7e8c707b-20250906"

@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/news/chiba/
 shop_count: 7
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "gochi-e414d4a4-20230601"
   - "gochi-77c522cd-20251106"

@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/sakaba-horoki/yamanashi/
 shop_count: 3
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "sakaba_horoki-8a8ac7f2-20260330"
   - "sakaba_horoki-87c77b83-20160620"

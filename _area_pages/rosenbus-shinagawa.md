@@ -7,6 +7,8 @@ area: "品川区"
 area_name: "品川区"
 permalink: /groups/rosenbus/shinagawa/
 shop_count: 8
+stay_kw: "東京都品川区"
+stay_hj: "%93%8C%8B%9E%93s%95i%90%EC%8B%E6"
 parent_url: /groups/rosenbus/tokyo/
 ids:
   - "rosenbus-0a492d45-20251207"

@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/machichuka/ibaraki/
 shop_count: 6
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "machichuka-21972a3e-20231113"
   - "machichuka-9863e25e-20240902"

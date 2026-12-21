@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/shiyago/aichi/
 shop_count: 21
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "shiyago-a3027f3c-20260515"
   - "shiyago-9b20e687-20260515"

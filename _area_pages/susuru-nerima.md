@@ -7,6 +7,8 @@ area: "練馬区"
 area_name: "練馬区"
 permalink: /groups/susuru/nerima/
 shop_count: 7
+stay_kw: "東京都練馬区"
+stay_hj: "%93%8C%8B%9E%93s%97%FB%94n%8B%E6"
 parent_url: /groups/susuru/tokyo/
 ids:
   - "susuru-19290702-20260602"

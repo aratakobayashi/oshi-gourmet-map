@@ -7,6 +7,8 @@ area: "江東区"
 area_name: "江東区"
 permalink: /groups/hihijets/koto/
 shop_count: 6
+stay_kw: "東京都江東区"
+stay_hj: "%93%8C%8B%9E%93s%8D%5D%93%8C%8B%E6"
 parent_url: /groups/hihijets/tokyo/
 ids:
   - "hihijets-725b7744-20240623"

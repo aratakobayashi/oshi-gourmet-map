@@ -7,6 +7,8 @@ area: "杉並区"
 area_name: "杉並区"
 permalink: /groups/jinsei-saiko/suginami/
 shop_count: 7
+stay_kw: "東京都杉並区"
+stay_hj: "%93%8C%8B%9E%93s%90%99%95%C0%8B%E6"
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-a157c68b-20221217"

@@ -7,6 +7,8 @@ area: "沖縄県"
 area_name: "沖縄"
 permalink: /groups/sakaba-horoki/okinawa/
 shop_count: 14
+stay_kw: "沖縄"
+stay_hj: "%89%AB%93%EA"
 ids:
   - "sakaba_horoki-33346462-20260101"
   - "sakaba_horoki-04827778-20260101"

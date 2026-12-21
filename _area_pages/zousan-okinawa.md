@@ -7,6 +7,8 @@ area: "沖縄県"
 area_name: "沖縄"
 permalink: /groups/zousan/okinawa/
 shop_count: 3
+stay_kw: "沖縄"
+stay_hj: "%89%AB%93%EA"
 ids:
   - "zousan-645d2522-20260702"
   - "zousan-013496bf-20260629"

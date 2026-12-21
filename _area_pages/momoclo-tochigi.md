@@ -7,6 +7,8 @@ area: "栃木県"
 area_name: "栃木"
 permalink: /groups/momoclo/tochigi/
 shop_count: 4
+stay_kw: "栃木"
+stay_hj: "%93%C8%96%D8"
 ids:
   - "momoclo-6576439d-20230929"
   - "momoclo-cfdeda39-20230922"

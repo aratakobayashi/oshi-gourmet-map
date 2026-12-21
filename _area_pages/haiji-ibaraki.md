@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/haiji/ibaraki/
 shop_count: 5
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "haiji-e4dfea65-20260421"
   - "haiji-0b7654c7-20260411"

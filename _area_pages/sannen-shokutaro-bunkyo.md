@@ -7,6 +7,8 @@ area: "文京区"
 area_name: "文京区"
 permalink: /groups/sannen-shokutaro/bunkyo/
 shop_count: 4
+stay_kw: "東京都文京区"
+stay_hj: "%93%8C%8B%9E%93s%95%B6%8B%9E%8B%E6"
 parent_url: /groups/sannen-shokutaro/tokyo/
 ids:
   - "sannen_shokutaro-9b440b1e-20250611"

@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/shiori/kanagawa/
 shop_count: 7
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "shiori-cea7cf88-20251120"
   - "shiori-17ea769b-20250911"

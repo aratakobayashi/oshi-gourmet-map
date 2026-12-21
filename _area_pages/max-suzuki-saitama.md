@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/max-suzuki/saitama/
 shop_count: 14
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "max_suzuki-d07ea318-20260917"
   - "max_suzuki-e7d59a56-20260907"

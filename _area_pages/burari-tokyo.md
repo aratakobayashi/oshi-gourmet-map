@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/burari/tokyo/
 shop_count: 485
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "burari-0ed06b4b-20260926"
   - "burari-edf7e38b-20260829"

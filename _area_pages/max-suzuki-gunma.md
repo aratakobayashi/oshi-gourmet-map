@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/max-suzuki/gunma/
 shop_count: 11
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "max_suzuki-3f8b423d-20260928"
   - "max_suzuki-966822c6-20260926"

@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/equal-love/kanagawa/
 shop_count: 12
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "equal_love-27c61836-202601"
   - "equal_love-6e007468-202408"

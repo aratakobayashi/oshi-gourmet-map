@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kpop-straykids/tokyo/
 shop_count: 8
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kpop_straykids-b6809bca-"
   - "kpop_straykids-fe152020-"

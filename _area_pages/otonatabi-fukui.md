@@ -7,6 +7,8 @@ area: "福井県"
 area_name: "福井"
 permalink: /groups/otonatabi/fukui/
 shop_count: 5
+stay_kw: "福井"
+stay_hj: "%95%9F%88%E4"
 ids:
   - "otonatabi-e5d4b817-20250104"
   - "otonatabi-e32ee280-20250412"

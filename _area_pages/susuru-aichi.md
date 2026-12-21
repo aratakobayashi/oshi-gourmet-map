@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/susuru/aichi/
 shop_count: 12
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "susuru-18076371-20261009"
   - "susuru-38c85fb8-20261006"

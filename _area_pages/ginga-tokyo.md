@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/ginga/tokyo/
 shop_count: 8
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "ginga-okudo-202407"
   - "ginga-maru-202407"

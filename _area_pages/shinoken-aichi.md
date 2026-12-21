@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/shinoken/aichi/
 shop_count: 19
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "shinoken-eb5703f4-20260708"
   - "shinoken-c729560e-20240428"

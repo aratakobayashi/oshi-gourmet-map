@@ -7,6 +7,8 @@ area: "中野区"
 area_name: "中野区"
 permalink: /groups/burari/nakano/
 shop_count: 7
+stay_kw: "東京都中野区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%96%EC%8B%E6"
 parent_url: /groups/burari/tokyo/
 ids:
   - "burari-3a810611-20260905"

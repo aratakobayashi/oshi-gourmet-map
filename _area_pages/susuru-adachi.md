@@ -7,6 +7,8 @@ area: "足立区"
 area_name: "足立区"
 permalink: /groups/susuru/adachi/
 shop_count: 3
+stay_kw: "東京都足立区"
+stay_hj: "%93%8C%8B%9E%93s%91%AB%97%A7%8B%E6"
 parent_url: /groups/susuru/tokyo/
 ids:
   - "susuru-806f63b7-20260512"

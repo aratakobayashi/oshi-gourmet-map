@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/equal-love/hiroshima/
 shop_count: 9
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "equal_love-2c58e013-202509"
   - "equal_love-gebura-20250915"

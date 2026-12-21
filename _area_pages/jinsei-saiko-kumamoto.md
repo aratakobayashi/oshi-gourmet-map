@@ -7,6 +7,8 @@ area: "熊本県"
 area_name: "熊本"
 permalink: /groups/jinsei-saiko/kumamoto/
 shop_count: 5
+stay_kw: "熊本"
+stay_hj: "%8CF%96%7B"
 ids:
   - "jinsei_saiko-848df82c-20250719"
   - "jinsei_saiko-d5dd85f2-20250308"

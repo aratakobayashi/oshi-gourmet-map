@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/jinsei-saiko/kanagawa/
 shop_count: 40
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "jinsei_saiko-52c89030-20260620"
   - "jinsei_saiko-12df53ac-20251206"

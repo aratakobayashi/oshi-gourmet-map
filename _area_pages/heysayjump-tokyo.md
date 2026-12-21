@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/heysayjump/tokyo/
 shop_count: 57
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "heysayjump-95c77555-20260811"
   - "heysayjump-4fcab084-20260721"

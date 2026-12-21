@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/machichuka/hiroshima/
 shop_count: 4
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "machichuka-b8e08d20-20250224"
   - "machichuka-24ad99de-20250224"

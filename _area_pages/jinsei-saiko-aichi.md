@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/jinsei-saiko/aichi/
 shop_count: 13
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "jinsei_saiko-9a7d6bad-20260718"
   - "jinsei_saiko-2838b464-20240921"

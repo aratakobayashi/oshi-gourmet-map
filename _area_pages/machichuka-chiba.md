@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/machichuka/chiba/
 shop_count: 35
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "machichuka-e0941672-20251027"
   - "machichuka-721c0c58-20240205"

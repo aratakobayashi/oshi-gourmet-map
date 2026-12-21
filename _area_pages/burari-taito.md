@@ -7,6 +7,8 @@ area: "台東区"
 area_name: "台東区"
 permalink: /groups/burari/taito/
 shop_count: 36
+stay_kw: "東京都台東区"
+stay_hj: "%93%8C%8B%9E%93s%91%E4%93%8C%8B%E6"
 parent_url: /groups/burari/tokyo/
 ids:
   - "burari-c8abfc31-20250927"

@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/zip/tokyo/
 shop_count: 26
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "zip-dfc047d8-20240604"
   - "zip-56c43678-20240108"

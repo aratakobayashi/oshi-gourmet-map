@@ -7,6 +7,8 @@ area: "岡山県"
 area_name: "岡山"
 permalink: /groups/sakaba-horoki/okayama/
 shop_count: 5
+stay_kw: "岡山"
+stay_hj: "%89%AA%8ER"
 ids:
   - "sakaba_horoki-01ceafba-20221231"
   - "sakaba_horoki-eaf5b5eb-20221231"

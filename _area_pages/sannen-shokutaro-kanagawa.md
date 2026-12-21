@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/sannen-shokutaro/kanagawa/
 shop_count: 6
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "sannen_shokutaro-370bad4b-20230719"
   - "sannen_shokutaro-ff0d6274-20200725"

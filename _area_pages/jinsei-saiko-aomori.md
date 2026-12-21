@@ -7,6 +7,8 @@ area: "青森県"
 area_name: "青森"
 permalink: /groups/jinsei-saiko/aomori/
 shop_count: 3
+stay_kw: "青森"
+stay_hj: "%90%C2%90X"
 ids:
   - "jinsei_saiko-1e646874-20260704"
   - "jinsei_saiko-98ff367b-20230610"

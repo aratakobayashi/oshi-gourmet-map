@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/max-suzuki/ibaraki/
 shop_count: 6
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "max_suzuki-8a997ed3-20261008"
   - "max_suzuki-17a2f689-20260817"

@@ -7,6 +7,8 @@ area: "宮崎県"
 area_name: "宮崎"
 permalink: /groups/sakaba-horoki/miyazaki/
 shop_count: 6
+stay_kw: "宮崎"
+stay_hj: "%8B%7B%8D%E8"
 ids:
   - "sakaba_horoki-3a3cc80f-20181001"
   - "sakaba_horoki-3c6031a5-20180924"

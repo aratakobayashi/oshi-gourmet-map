@@ -7,6 +7,8 @@ area: "沖縄県"
 area_name: "沖縄"
 permalink: /groups/jinsei-saiko/okinawa/
 shop_count: 8
+stay_kw: "沖縄"
+stay_hj: "%89%AB%93%EA"
 ids:
   - "jinsei_saiko-a9c2ef28-20260725"
   - "jinsei_saiko-0d2857da-20240323"

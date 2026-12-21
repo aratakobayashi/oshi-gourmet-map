@@ -7,6 +7,8 @@ area: "渋谷区"
 area_name: "渋谷区"
 permalink: /groups/heysayjump/shibuya/
 shop_count: 8
+stay_kw: "東京都渋谷区"
+stay_hj: "%93%8C%8B%9E%93s%8Fa%92J%8B%E6"
 parent_url: /groups/heysayjump/tokyo/
 ids:
   - "heysayjump-2c7fa4f5-20151114"

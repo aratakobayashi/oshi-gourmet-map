@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/haiji/aichi/
 shop_count: 4
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "haiji-9995edaa-20260225"
   - "haiji-9dfc8220-20260222"

@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/machichuka/tokyo/
 shop_count: 418
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "machichuka-05025193-20260518"
   - "machichuka-c74e7675-20260322"

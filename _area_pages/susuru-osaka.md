@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /groups/susuru/osaka/
 shop_count: 8
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "susuru-1c29b8cd-20261011"
   - "susuru-4b7d1cc3-20261011"

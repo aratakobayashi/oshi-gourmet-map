@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kpop-andteam/tokyo/
 shop_count: 12
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kpop_andteam-686eb18c-20260313"
   - "kpop_andteam-c2a102c8-20250327"

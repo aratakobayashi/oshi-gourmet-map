@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/max-suzuki/chiba/
 shop_count: 14
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "max_suzuki-581c5447-20260807"
   - "max_suzuki-22af4f4c-20260729"

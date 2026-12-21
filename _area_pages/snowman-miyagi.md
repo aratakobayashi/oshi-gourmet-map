@@ -7,6 +7,8 @@ area: "宮城県"
 area_name: "宮城"
 permalink: /groups/snowman/miyagi/
 shop_count: 4
+stay_kw: "宮城"
+stay_hj: "%8B%7B%8F%E9"
 ids:
   - "419a2779"
   - "b6b705aa"

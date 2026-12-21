@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kamenashi/tokyo/
 shop_count: 26
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kamenashi-e2f413b9-20260822"
   - "kamenashi-b569fad1-20260815"

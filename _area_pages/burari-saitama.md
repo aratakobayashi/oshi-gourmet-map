@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/burari/saitama/
 shop_count: 52
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "burari-bd056b5e-20261114"
   - "burari-cd77887c-20260919"

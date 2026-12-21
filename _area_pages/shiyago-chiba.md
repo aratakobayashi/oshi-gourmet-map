@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/shiyago/chiba/
 shop_count: 10
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "shiyago-7b5696f3-20250307"
   - "shiyago-a885e4cb-20250307"

@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/sakaba-horoki/shizuoka/
 shop_count: 5
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "sakaba_horoki-425a74b8-20201231"
   - "sakaba_horoki-2005b105-20180101"

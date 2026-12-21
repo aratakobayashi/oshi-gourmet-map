@@ -7,6 +7,8 @@ area: "長野県"
 area_name: "長野"
 permalink: /groups/arashi/nagano/
 shop_count: 3
+stay_kw: "長野"
+stay_hj: "%92%B7%96%EC"
 ids:
   - "arashi-853a6f75-20191019"
   - "arashi-2483adfd-20190921"

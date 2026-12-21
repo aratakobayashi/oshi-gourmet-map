@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/sixtones/shizuoka/
 shop_count: 7
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "naniwa-a47465ac-202410"
   - "sixtones-horaibashi-chaya"

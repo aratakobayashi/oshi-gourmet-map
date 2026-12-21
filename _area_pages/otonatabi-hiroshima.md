@@ -7,6 +7,8 @@ area: "広島県"
 area_name: "広島"
 permalink: /groups/otonatabi/hiroshima/
 shop_count: 10
+stay_kw: "広島"
+stay_hj: "%8DL%93%87"
 ids:
   - "otonatabi-271215e9-20260523"
   - "otonatabi-83ac87d8-20260523"

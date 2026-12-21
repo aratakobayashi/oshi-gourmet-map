@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/equal-love/kyoto/
 shop_count: 4
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "equal_love-93d5e98f-202408"
   - "equal_love-b0d04596-202408"

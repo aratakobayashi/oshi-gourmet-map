@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/haiji/tokyo/
 shop_count: 116
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "haiji-da06731b-20261008"
   - "haiji-cd04c677-20261003"

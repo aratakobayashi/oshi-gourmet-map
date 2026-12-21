@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/harapeko-twins/aichi/
 shop_count: 8
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "harapeko_twins-327f1b21-20240322"
   - "harapeko_twins-4a240c40-20240322"

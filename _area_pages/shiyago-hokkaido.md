@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/shiyago/hokkaido/
 shop_count: 20
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "shiyago-e3d7bf93-20250806"
   - "shiyago-ab74380e-20250806"

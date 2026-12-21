@@ -7,6 +7,8 @@ area: "世田谷区"
 area_name: "世田谷区"
 permalink: /groups/shojikisanpo/setagaya/
 shop_count: 14
+stay_kw: "東京都世田谷区"
+stay_hj: "%93%8C%8B%9E%93s%90%A2%93c%92J%8B%E6"
 ids:
   - "shojikisanpo-6122fbb7-20171028"
   - "shojikisanpo-89d79a29-20161126"

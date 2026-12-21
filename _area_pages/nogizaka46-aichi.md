@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/nogizaka46/aichi/
 shop_count: 6
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "nogizaka46-6b31f43b-"
   - "nogizaka46-633aa5f2-20230817"

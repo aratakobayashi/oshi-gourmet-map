@@ -7,6 +7,8 @@ area: "福島県"
 area_name: "福島"
 permalink: /groups/west/fukushima/
 shop_count: 5
+stay_kw: "福島"
+stay_hj: "%95%9F%93%87"
 ids:
   - "80cda4d1"
   - "west-8baf167d-"

@@ -7,6 +7,8 @@ area: "荒川区"
 area_name: "荒川区"
 permalink: /groups/sakaba-horoki/arakawa/
 shop_count: 19
+stay_kw: "東京都荒川区"
+stay_hj: "%93%8C%8B%9E%93s%8Dr%90%EC%8B%E6"
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-5e8d6428-20240115"

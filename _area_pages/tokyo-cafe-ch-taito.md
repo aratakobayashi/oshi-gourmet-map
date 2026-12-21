@@ -7,6 +7,8 @@ area: "台東区"
 area_name: "台東区"
 permalink: /groups/tokyo-cafe-ch/taito/
 shop_count: 23
+stay_kw: "東京都台東区"
+stay_hj: "%93%8C%8B%9E%93s%91%E4%93%8C%8B%E6"
 ids:
   - "tokyo_cafe_ch-573a94b9-20260731"
   - "tokyo_cafe_ch-5de2f5dc-20260731"

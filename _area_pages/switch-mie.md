@@ -7,6 +7,8 @@ area: "三重県"
 area_name: "三重"
 permalink: /groups/switch/mie/
 shop_count: 10
+stay_kw: "三重"
+stay_hj: "%8EO%8Fd"
 ids:
   - "switch-f7a2d7d2-20260810"
   - "switch-00cae848-20260829"

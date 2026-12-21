@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/agroup/kyoto/
 shop_count: 4
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "agroup-15ecface-20260425"
   - "agroup-23c5bbd3-20260425"

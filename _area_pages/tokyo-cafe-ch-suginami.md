@@ -7,6 +7,8 @@ area: "杉並区"
 area_name: "杉並区"
 permalink: /groups/tokyo-cafe-ch/suginami/
 shop_count: 6
+stay_kw: "東京都杉並区"
+stay_hj: "%93%8C%8B%9E%93s%90%99%95%C0%8B%E6"
 ids:
   - "tokyo_cafe_ch-01f0b289-20260213"
   - "tokyo_cafe_ch-636c345c-20251011"

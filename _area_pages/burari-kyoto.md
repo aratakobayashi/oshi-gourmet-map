@@ -7,6 +7,8 @@ area: "京都府"
 area_name: "京都"
 permalink: /groups/burari/kyoto/
 shop_count: 11
+stay_kw: "京都"
+stay_hj: "%8B%9E%93s"
 ids:
   - "burari-64a719f8-20231223"
   - "burari-c3f5d270-20251227"

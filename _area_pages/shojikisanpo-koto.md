@@ -7,6 +7,8 @@ area: "江東区"
 area_name: "江東区"
 permalink: /groups/shojikisanpo/koto/
 shop_count: 11
+stay_kw: "東京都江東区"
+stay_hj: "%93%8C%8B%9E%93s%8D%5D%93%8C%8B%E6"
 ids:
   - "shojikisanpo-ed92e19b-20170415"
   - "shojikisanpo-fd1564f4-20120616"

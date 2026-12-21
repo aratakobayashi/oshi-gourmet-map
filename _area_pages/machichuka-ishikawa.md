@@ -7,6 +7,8 @@ area: "石川県"
 area_name: "石川"
 permalink: /groups/machichuka/ishikawa/
 shop_count: 6
+stay_kw: "石川"
+stay_hj: "%90%CE%90%EC"
 ids:
   - "machichuka-ff0c44c4-20250407"
   - "machichuka-78de388b-20250407"

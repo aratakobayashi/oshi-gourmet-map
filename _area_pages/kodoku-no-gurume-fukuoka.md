@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/kodoku-no-gurume/fukuoka/
 shop_count: 4
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "kodoku_no_gurume-e8e1b07c-"
   - "kodoku_no_gurume-afe6bc75-"

@@ -7,6 +7,8 @@ area: "香川県"
 area_name: "香川"
 permalink: /groups/sakaba-horoki/kagawa/
 shop_count: 3
+stay_kw: "香川"
+stay_hj: "%8D%81%90%EC"
 ids:
   - "sakaba_horoki-43eb219b-20141231"
   - "sakaba_horoki-288817aa-20141231"

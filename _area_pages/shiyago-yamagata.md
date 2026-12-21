@@ -7,6 +7,8 @@ area: "山形県"
 area_name: "山形"
 permalink: /groups/shiyago/yamagata/
 shop_count: 3
+stay_kw: "山形"
+stay_hj: "%8ER%8C%60"
 ids:
   - "shiyago-4ed4c30d-20240829"
   - "shiyago-250c04ef-20240829"

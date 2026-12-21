@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /groups/arashi/osaka/
 shop_count: 5
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "arashi-28689a1e-20190810"
   - "arashi-plug-20180908"

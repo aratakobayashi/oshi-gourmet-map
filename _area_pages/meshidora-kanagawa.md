@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/meshidora/kanagawa/
 shop_count: 6
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "meshidora-ca5a4b1e-20241214"
   - "meshidora-2cde405b-20241005"

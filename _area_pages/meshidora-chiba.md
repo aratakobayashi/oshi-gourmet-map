@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/meshidora/chiba/
 shop_count: 11
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "meshidora-37ebc592-20261018"
   - "meshidora-35c15543-20260621"

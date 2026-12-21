@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/sixtones/kanagawa/
 shop_count: 8
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "sixtones-enoshima-kaisaku"
   - "sixtones-ef401f76-"

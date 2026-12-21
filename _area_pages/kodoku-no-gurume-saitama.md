@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/kodoku-no-gurume/saitama/
 shop_count: 7
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "kodoku_no_gurume-sawa-"
   - "kodoku_no_gurume-2d40fc9e-"

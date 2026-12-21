@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/jinsei-saiko/saitama/
 shop_count: 9
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "jinsei_saiko-918f105b-20210717"
   - "jinsei_saiko-cddeff28-20240914"

@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/machichuka/yamanashi/
 shop_count: 4
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "machichuka-383baf8a-20251110"
   - "machichuka-73589643-20251110"

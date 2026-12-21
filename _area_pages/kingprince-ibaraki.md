@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/kingprince/ibaraki/
 shop_count: 4
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "kingprince-1da29986-"
   - "kingprince-71514552-"

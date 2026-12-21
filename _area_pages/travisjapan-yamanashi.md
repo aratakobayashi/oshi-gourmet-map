@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/travisjapan/yamanashi/
 shop_count: 3
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "travisjapan-75f9db77-20240610"
   - "kingprince-1953138f-"

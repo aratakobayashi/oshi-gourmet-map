@@ -7,6 +7,8 @@ area: "鳥取県"
 area_name: "鳥取"
 permalink: /groups/kodoku-no-gurume/tottori/
 shop_count: 4
+stay_kw: "鳥取"
+stay_hj: "%92%B9%8E%E6"
 ids:
   - "kodoku_no_gurume-f729085e-"
   - "kodoku_no_gurume-9f166978-"

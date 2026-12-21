@@ -7,6 +7,8 @@ area: "愛知県"
 area_name: "愛知"
 permalink: /groups/machichuka/aichi/
 shop_count: 13
+stay_kw: "愛知"
+stay_hj: "%88%A4%92m"
 ids:
   - "machichuka-cbd724c9-20261116"
   - "machichuka-7e426731-20230605"

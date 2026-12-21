@@ -7,6 +7,8 @@ area: "滋賀県"
 area_name: "滋賀"
 permalink: /groups/jinsei-saiko/shiga/
 shop_count: 3
+stay_kw: "滋賀"
+stay_hj: "%8E%A0%89%EA"
 ids:
   - "jinsei_saiko-f60ee6d7-20240302"
   - "jinsei_saiko-a2dffbea-20240302"

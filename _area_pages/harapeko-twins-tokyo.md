@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/harapeko-twins/tokyo/
 shop_count: 71
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "harapeko_twins-3b1e3db5-20240227"
   - "harapeko_twins-62f53cb8-20240202"

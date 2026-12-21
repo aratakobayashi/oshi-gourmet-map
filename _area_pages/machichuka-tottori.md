@@ -7,6 +7,8 @@ area: "鳥取県"
 area_name: "鳥取"
 permalink: /groups/machichuka/tottori/
 shop_count: 3
+stay_kw: "鳥取"
+stay_hj: "%92%B9%8E%E6"
 ids:
   - "machichuka-759b4954-20230103"
   - "machichuka-7180fe84-20230103"

@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/hkt48/tokyo/
 shop_count: 3
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "hkt48-c398fde9-20260816"
   - "hkt48-c90c4b0b-20260816"

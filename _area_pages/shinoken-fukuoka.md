@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/shinoken/fukuoka/
 shop_count: 3
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "shinoken-f50aa3f9-20231123"
   - "shinoken-ea821842-20220721"

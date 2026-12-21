@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/neajoy/tokyo/
 shop_count: 11
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "neajoy-6ad11682-202604"
   - "neajoy-9c15ea70-202510"

@@ -7,6 +7,8 @@ area: "中野区"
 area_name: "中野区"
 permalink: /groups/machichuka/nakano/
 shop_count: 9
+stay_kw: "東京都中野区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%96%EC%8B%E6"
 parent_url: /groups/machichuka/tokyo/
 ids:
   - "machichuka-05e87e8a-20260622"

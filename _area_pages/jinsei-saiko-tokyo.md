@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/jinsei-saiko/tokyo/
 shop_count: 404
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "jinsei_saiko-f77515b0-20260725"
   - "jinsei_saiko-196cffb6-20260718"

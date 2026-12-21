@@ -7,6 +7,8 @@ area: "豊島区"
 area_name: "豊島区"
 permalink: /groups/sakaba-horoki/toshima/
 shop_count: 36
+stay_kw: "東京都豊島区"
+stay_hj: "%93%8C%8B%9E%93s%96L%93%87%8B%E6"
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-4372c286-20260921"

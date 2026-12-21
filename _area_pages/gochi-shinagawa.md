@@ -7,6 +7,8 @@ area: "品川区"
 area_name: "品川区"
 permalink: /groups/gochi/shinagawa/
 shop_count: 3
+stay_kw: "東京都品川区"
+stay_hj: "%93%8C%8B%9E%93s%95i%90%EC%8B%E6"
 parent_url: /groups/gochi/tokyo/
 ids:
   - "gochi-3502ac9f-20250213"

@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/hkt48/fukuoka/
 shop_count: 15
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "hkt48-d295aa67-20260628"
   - "hkt48-0a1fb25f-20260327"

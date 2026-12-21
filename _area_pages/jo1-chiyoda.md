@@ -7,6 +7,8 @@ area: "千代田区"
 area_name: "千代田区"
 permalink: /groups/jo1/chiyoda/
 shop_count: 3
+stay_kw: "東京都千代田区"
+stay_hj: "%93%8C%8B%9E%93s%90%E7%91%E3%93c%8B%E6"
 parent_url: /groups/jo1/tokyo/
 ids:
   - "jo1-c18f7341-20250114"

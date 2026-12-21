@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/max-suzuki/tokyo/
 shop_count: 43
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "max_suzuki-44d83773-20261004"
   - "max_suzuki-a2452c0d-20260924"

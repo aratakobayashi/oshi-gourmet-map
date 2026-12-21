@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/sekkaku-gourmet/kanagawa/
 shop_count: 8
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "sekkaku_gourmet-09393e36-20260322"
   - "sekkaku_gourmet-0451e525-20260726"

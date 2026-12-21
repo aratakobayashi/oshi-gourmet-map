@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/naniwa/chiba/
 shop_count: 3
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "naniwa-ac7f4817-20251003"
   - "naniwa-2d6045c1-20251003"

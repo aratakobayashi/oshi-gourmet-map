@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/sakaba-horoki/tokyo/
 shop_count: 764
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "sakaba_horoki-2da8f977-20261123"
   - "sakaba_horoki-56509168-20261019"

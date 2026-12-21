@@ -7,6 +7,8 @@ area: "岐阜県"
 area_name: "岐阜"
 permalink: /groups/shiyago/gifu/
 shop_count: 8
+stay_kw: "岐阜"
+stay_hj: "%8A%F2%95%8C"
 ids:
   - "shiyago-65e968ce-20250918"
   - "shiyago-99450c46-20250918"

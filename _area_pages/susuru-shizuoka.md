@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/susuru/shizuoka/
 shop_count: 3
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "susuru-eb028297-20260826"
   - "susuru-5606bf6b-20251112"

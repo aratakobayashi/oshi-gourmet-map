@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/shinoken/saitama/
 shop_count: 15
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "shinoken-b2456daa-20260309"
   - "shinoken-13221b06-20251113"

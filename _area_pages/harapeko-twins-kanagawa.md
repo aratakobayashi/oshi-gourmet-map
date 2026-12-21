@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/harapeko-twins/kanagawa/
 shop_count: 7
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "harapeko_twins-3db5a519-20260728"
   - "harapeko_twins-04a990da-20260724"

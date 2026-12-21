@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/burari/shizuoka/
 shop_count: 8
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "burari-1b35f563-20250726"
   - "burari-e466882a-20250726"

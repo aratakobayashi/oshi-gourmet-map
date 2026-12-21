@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/travisjapan/tokyo/
 shop_count: 14
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "travisjapan-a737d496-20260607"
   - "travisjapan-af1ce5e1-20260603"

@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/chotokkyu/tokyo/
 shop_count: 9
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "chotokkyu-111cb65c-20261009"
   - "chotokkyu-0c30c1ac-20260508"

@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kpop-riize/tokyo/
 shop_count: 5
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kpop_riize-2b4bf673-"
   - "kpop_riize-0576e11a-"

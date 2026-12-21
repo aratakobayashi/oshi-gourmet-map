@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/travisjapan/kanagawa/
 shop_count: 3
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "travisjapan-c6b35fc4-"
   - "travisjapan-9e95e49e-"

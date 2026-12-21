@@ -7,6 +7,8 @@ area: "福岡県"
 area_name: "福岡"
 permalink: /groups/jinsei-saiko/fukuoka/
 shop_count: 29
+stay_kw: "福岡"
+stay_hj: "%95%9F%89%AA"
 ids:
   - "jinsei_saiko-04e35292-20210821"
   - "jinsei_saiko-cdf4c10e-20191102"

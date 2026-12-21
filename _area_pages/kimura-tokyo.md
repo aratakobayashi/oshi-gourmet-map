@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/kimura/tokyo/
 shop_count: 6
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "kimura-ab0388de-20240422"
   - "kimura-trufflebakery-20240417"

@@ -7,6 +7,8 @@ area: "宮城県"
 area_name: "宮城"
 permalink: /groups/burari/miyagi/
 shop_count: 3
+stay_kw: "宮城"
+stay_hj: "%8B%7B%8F%E9"
 ids:
   - "burari-394522ed-20260314"
   - "burari-8fc2e0bf-20260314"

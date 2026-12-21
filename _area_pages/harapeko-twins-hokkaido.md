@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/harapeko-twins/hokkaido/
 shop_count: 7
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "harapeko_twins-a613bbef-20190204"
   - "harapeko_twins-6d69f0b2-20190204"

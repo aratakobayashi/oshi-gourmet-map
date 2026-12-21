@@ -7,6 +7,8 @@ area: "群馬県"
 area_name: "群馬"
 permalink: /groups/susuru/gunma/
 shop_count: 9
+stay_kw: "群馬"
+stay_hj: "%8CQ%94n"
 ids:
   - "susuru-f68012dc-20261001"
   - "susuru-2bd824d4-20260928"

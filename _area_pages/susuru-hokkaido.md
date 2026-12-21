@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/susuru/hokkaido/
 shop_count: 5
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "susuru-10290aa0-20251121"
   - "susuru-f15ace11-20251121"

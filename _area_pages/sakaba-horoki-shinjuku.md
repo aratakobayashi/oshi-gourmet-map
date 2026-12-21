@@ -7,6 +7,8 @@ area: "新宿区"
 area_name: "新宿区"
 permalink: /groups/sakaba-horoki/shinjuku/
 shop_count: 44
+stay_kw: "東京都新宿区"
+stay_hj: "%93%8C%8B%9E%93s%90V%8Fh%8B%E6"
 parent_url: /groups/sakaba-horoki/tokyo/
 ids:
   - "sakaba_horoki-9effb2e6-20150406"

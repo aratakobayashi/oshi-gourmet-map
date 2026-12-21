@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/nogizaka46/kanagawa/
 shop_count: 14
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "nogizaka46-e4afd786-20260623"
   - "nogizaka46-umi_cafe-"

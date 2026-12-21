@@ -7,6 +7,8 @@ area: "大阪府"
 area_name: "大阪"
 permalink: /groups/hkt48/osaka/
 shop_count: 3
+stay_kw: "大阪"
+stay_hj: "%91%E5%8D%E3"
 ids:
   - "hkt48-be0b0153-20260623"
   - "hkt48-2b0f5637-20260623"

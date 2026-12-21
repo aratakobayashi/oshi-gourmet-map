@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/sakaba-horoki/hokkaido/
 shop_count: 14
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "sakaba_horoki-a1dce703-20260720"
   - "sakaba_horoki-aa7cb148-20260720"

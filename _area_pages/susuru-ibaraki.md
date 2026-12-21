@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/susuru/ibaraki/
 shop_count: 16
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "susuru-cb25596a-20260920"
   - "susuru-a046792c-20260623"

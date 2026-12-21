@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/sakurazaka46/hokkaido/
 shop_count: 7
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "sakurazaka46-df7ee2e7-20260122"
   - "sakurazaka46-a464129e-20251211"

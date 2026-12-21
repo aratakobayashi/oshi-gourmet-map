@@ -7,6 +7,8 @@ area: "中央区"
 area_name: "中央区"
 permalink: /groups/heysayjump/chuo/
 shop_count: 12
+stay_kw: "東京都中央区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%89%9B%8B%E6"
 parent_url: /groups/heysayjump/tokyo/
 ids:
   - "heysayjump-168350be-20221004"

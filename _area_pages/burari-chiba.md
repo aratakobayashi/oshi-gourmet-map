@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/burari/chiba/
 shop_count: 46
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "burari-d2fe91bc-20260502"
   - "burari-e8f0faf1-20241109"

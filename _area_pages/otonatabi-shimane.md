@@ -7,6 +7,8 @@ area: "島根県"
 area_name: "島根"
 permalink: /groups/otonatabi/shimane/
 shop_count: 10
+stay_kw: "島根"
+stay_hj: "%93%87%8D%AA"
 ids:
   - "otonatabi-2d9ac9f7-20260606"
   - "otonatabi-35f2c248-20250222"

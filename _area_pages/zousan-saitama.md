@@ -7,6 +7,8 @@ area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/zousan/saitama/
 shop_count: 17
+stay_kw: "埼玉"
+stay_hj: "%8D%E9%8B%CA"
 ids:
   - "zousan-94bfde23-20260924"
   - "zousan-92873ce1-20260828"

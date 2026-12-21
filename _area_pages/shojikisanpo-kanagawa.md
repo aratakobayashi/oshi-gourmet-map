@@ -7,6 +7,8 @@ area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/shojikisanpo/kanagawa/
 shop_count: 5
+stay_kw: "神奈川"
+stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "shojikisanpo-83f0e4b6-20150725"
   - "shojikisanpo-85eddc9c-20150725"

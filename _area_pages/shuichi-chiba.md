@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/shuichi/chiba/
 shop_count: 7
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "shuichi-16dcc4a7-20260314"
   - "shuichi-4ab31ce9-20251115"

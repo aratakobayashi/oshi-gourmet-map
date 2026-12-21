@@ -7,6 +7,8 @@ area: "北区"
 area_name: "北区"
 permalink: /groups/jinsei-saiko/kita/
 shop_count: 4
+stay_kw: "東京都北区"
+stay_hj: "%93%8C%8B%9E%93s%96k%8B%E6"
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-40af83f9-20260829"

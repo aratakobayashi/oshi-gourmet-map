@@ -7,6 +7,8 @@ area: "茨城県"
 area_name: "茨城"
 permalink: /groups/momoclo/ibaraki/
 shop_count: 5
+stay_kw: "茨城"
+stay_hj: "%88%EF%8F%E9"
 ids:
   - "momoclo-5c2397cd-20261015"
   - "momoclo-6988984a-20261001"

@@ -7,6 +7,8 @@ area: "北海道"
 area_name: "北海道"
 permalink: /groups/sekkaku-gourmet/hokkaido/
 shop_count: 11
+stay_kw: "北海道"
+stay_hj: "%96k%8AC%93%B9"
 ids:
   - "sekkaku_gourmet-160faa0c-20260208"
   - "sekkaku_gourmet-66846e9d-20260802"

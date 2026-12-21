@@ -7,6 +7,8 @@ area: "東京都"
 area_name: "東京"
 permalink: /groups/equal-love/tokyo/
 shop_count: 45
+stay_kw: "東京"
+stay_hj: "%93%8C%8B%9E"
 ids:
   - "equal_love-38e32469-202603"
   - "equal_love-1_deli_dish-20260320"

@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/haiji/chiba/
 shop_count: 11
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "haiji-1f307dcc-20261006"
   - "haiji-6ea82114-20260818"

@@ -7,6 +7,8 @@ area: "沖縄県"
 area_name: "沖縄"
 permalink: /groups/katappashi-kissa/okinawa/
 shop_count: 6
+stay_kw: "沖縄"
+stay_hj: "%89%AB%93%EA"
 ids:
   - "katappashi_kissa-08e5f865-20250208"
   - "katappashi_kissa-b4e0a0d3-20250201"

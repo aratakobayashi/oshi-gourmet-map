@@ -7,6 +7,8 @@ area: "中野区"
 area_name: "中野区"
 permalink: /groups/jinsei-saiko/nakano/
 shop_count: 10
+stay_kw: "東京都中野区"
+stay_hj: "%93%8C%8B%9E%93s%92%86%96%EC%8B%E6"
 parent_url: /groups/jinsei-saiko/tokyo/
 ids:
   - "jinsei_saiko-196cffb6-20260718"

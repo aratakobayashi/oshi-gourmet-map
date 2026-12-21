@@ -7,6 +7,8 @@ area: "千葉県"
 area_name: "千葉"
 permalink: /groups/susuru/chiba/
 shop_count: 49
+stay_kw: "千葉"
+stay_hj: "%90%E7%97t"
 ids:
   - "susuru-a35a7a9d-20261010"
   - "susuru-cee681ad-20261003"

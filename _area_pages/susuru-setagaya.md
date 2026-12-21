@@ -7,6 +7,8 @@ area: "世田谷区"
 area_name: "世田谷区"
 permalink: /groups/susuru/setagaya/
 shop_count: 5
+stay_kw: "東京都世田谷区"
+stay_hj: "%93%8C%8B%9E%93s%90%A2%93c%92J%8B%E6"
 parent_url: /groups/susuru/tokyo/
 ids:
   - "susuru-b8ff264e-20260914"

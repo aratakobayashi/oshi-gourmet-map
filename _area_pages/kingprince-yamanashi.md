@@ -7,6 +7,8 @@ area: "山梨県"
 area_name: "山梨"
 permalink: /groups/kingprince/yamanashi/
 shop_count: 6
+stay_kw: "山梨"
+stay_hj: "%8ER%97%9C"
 ids:
   - "kingprince-1953138f-"
   - "kingprince-5056bbfd-"

@@ -7,6 +7,8 @@ area: "石川県"
 area_name: "石川"
 permalink: /groups/otonatabi/ishikawa/
 shop_count: 4
+stay_kw: "石川"
+stay_hj: "%90%CE%90%EC"
 ids:
   - "otonatabi-5d8d1d0d-20251206"
   - "otonatabi-c4c7b64f-20250104"

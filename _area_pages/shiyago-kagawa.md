@@ -7,6 +7,8 @@ area: "香川県"
 area_name: "香川"
 permalink: /groups/shiyago/kagawa/
 shop_count: 4
+stay_kw: "香川"
+stay_hj: "%8D%81%90%EC"
 ids:
   - "shiyago-f05d2b22-20250319"
   - "shiyago-680adae2-20250319"

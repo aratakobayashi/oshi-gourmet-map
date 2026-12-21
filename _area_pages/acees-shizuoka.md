@@ -7,6 +7,8 @@ area: "静岡県"
 area_name: "静岡"
 permalink: /groups/acees/shizuoka/
 shop_count: 4
+stay_kw: "静岡"
+stay_hj: "%90%C3%89%AA"
 ids:
   - "acees-808431cf-20251225"
   - "acees-f2c228e2-20251225"
