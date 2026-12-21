@@ -1266,3 +1266,10 @@ a.badge { min-height: 32px; }
 @media (min-width: 720px) { .hnear__list { grid-template-columns: 1fr 1fr; } }
 .vhotels__no { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #b4452f; color: #fff; font-size: 12px; font-weight: 700; font-style: normal; } /* ホテルのページの地図の番号 */
 .pack__n { font-size: 13px; color: var(--ink-2); margin: 0 0 10px; }
+/* 紹介ページ: 長い章をたたむ（2026-12-21） */
+.pf-more { margin: var(--s-4) 0; }
+.pf-more > summary { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 46px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); font-size: 14px; font-weight: 700; color: var(--accent-ink); cursor: pointer; list-style: none; }
+.pf-more > summary::-webkit-details-marker { display: none; }
+.pf-more > summary::after { content: "＋"; font-weight: 400; }
+.pf-more[open] > summary { margin-bottom: var(--s-3); }
+.pf-more[open] > summary::after { content: "－"; }
