@@ -1,0 +1,7 @@
+{%- comment -%}
+  記事の冒頭の「この記事の要点」。3つまで見せ、残りは「ほか○件」で開く（2026-12-21。スマホで本文が始まるまでが長かったため）
+  使い方: {% include points.html items=page.summary %}
+{%- endcomment -%}
+{%- assign _pt = include.items -%}
+<div class="points"><b>この記事の要点</b><ul>{% for item in _pt limit: 3 %}<li>{{ item }}</li>{% endfor %}</ul>
+{%- if _pt.size > 3 %}<details class="points__more"><summary>ほか{{ _pt.size | minus: 3 }}件の要点を見る</summary><ul>{% for item in _pt offset: 3 %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}</div>

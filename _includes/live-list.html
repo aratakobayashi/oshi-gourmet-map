@@ -1,6 +1,6 @@
 {%- comment -%}
   これからの公演の参戦ガイド（_posts の article_type: live）の一覧。終わった公演（live_end が今日より前）は出さない。
-  使い方: {% include live-list.html venue="tokyo-dome" %} / group="snowman" / 引数なしで全部。title= で見出し、limit= で件数
+  使い方: {% include live-list.html venue="tokyo-dome" %} / group="snowman" / 引数なしで全部。title= で見出し、limit= で件数、fold= で最初の○件だけ見せて残りは「ほか○公演」で開く
 {%- endcomment -%}
 {%- assign _today = site.time | date: "%Y-%m-%d" -%}
 {%- assign _ls = site.posts | where: "article_type", "live" -%}
@@ -16,7 +16,7 @@
   {%- for p in _ls %}{% if p.live_end >= _today %}{% assign _li = _li | plus: 1 %}{% if include.limit and _li > include.limit %}{% break %}{% endif %}
     {%- assign _lx = site.data.group_ix[p.group] -%}{%- assign _lv = site.data.venues[p.venue_key] %}
     <li><a href="{{ p.url | relative_url }}" style="--g:{{ _lx.c | default: site.data.live_only_groups[p.group] }}"><span class="lives__d">{{ p.live_dates.first | date: "%-m/%-d" }}{% if p.live_dates.size > 2 %}〜{{ p.live_dates.last | date: "%-m/%-d" }}{% elsif p.live_dates.size == 2 %}・{{ p.live_dates.last | date: "%-m/%-d" }}{% endif %}</span><span class="lives__t"><b>{{ _lx.l | default: site.data.groups[p.group] }}</b> {{ p.events.first.venue_name | default: _lv.name }}</span><span class="lives__go" aria-hidden="true">›</span></a></li>
-  {%- endif %}{% endfor %}
-  </ul>
+  {%- endif %}{% if include.fold and _li == include.fold and _lc > include.fold %}</ul><details class="lives__more"><summary>ほか{{ _lc | minus: include.fold }}公演を見る</summary><ul>{% endif %}{% endfor %}
+  </ul>{% if include.fold and _lc > include.fold %}</details>{% endif %}
 </div>
 {%- endif %}
