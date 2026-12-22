@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400" font-family="sans-serif">
+<rect width="420" height="400" fill="#F7F3EC"/>
+<circle cx="210.0" cy="200.0" r="73.0" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>
+<text x="261.6" y="255.6" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">500m</text>
+<circle cx="210.0" cy="200.0" r="146.0" fill="none" stroke="#c9bfae" stroke-dasharray="4 4"/>
+<text x="313.2" y="307.2" font-size="12" text-anchor="middle" fill="#8a7f6e" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">1km</text>
+<rect x="147.3" y="133.9" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="153.3" y="161.9" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">千葉都市モノレール 市役所前駅</text>
+<rect x="280.4" y="125.9" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="286.4" y="138.9" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">京成千葉線 千葉中央駅</text>
+<rect x="77.2" y="138.9" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="83.2" y="136.9" font-size="12" text-anchor="middle" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">JR京葉線 千葉みなと駅</text>
+<rect x="237.4" y="59.8" width="12" height="12" rx="2" fill="#fff" stroke="#3d3428" stroke-width="2"/><text x="252.4" y="69.8" font-size="12" text-anchor="start" fill="#3d3428" stroke="#F7F3EC" stroke-width="3" paint-order="stroke">JR・京成 千葉駅</text>
+<circle cx="192.5" cy="217.3" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="192.5" y="221.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<circle cx="270.5" cy="144.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="270.5" y="148.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<circle cx="290.8" cy="164.5" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="290.8" y="169.0" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<circle cx="261.4" cy="120.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="261.4" y="124.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<circle cx="322.4" cy="170.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="322.4" y="175.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<circle cx="291.3" cy="129.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="291.3" y="133.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<circle cx="96.8" cy="190.9" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="96.8" y="195.4" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<circle cx="316.2" cy="144.9" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="316.2" y="149.4" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">8</text>
+<circle cx="282.4" cy="108.8" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="282.4" y="113.3" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">9</text>
+<circle cx="341.1" cy="198.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="341.1" y="202.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">10</text>
+<circle cx="83.4" cy="149.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="83.4" y="153.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">11</text>
+<circle cx="59.9" cy="144.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="59.9" y="148.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">12</text>
+<circle cx="85.9" cy="120.4" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="85.9" y="124.9" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">13</text>
+<circle cx="212.2" cy="40.7" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="212.2" y="45.2" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">14</text>
+<circle cx="270.1" cy="52.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="270.1" y="56.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">15</text>
+<path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
+<text x="210.0" y="230.0" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">ちばぎんアリーナ（千葉ポートアリーナ）</text>
+<text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
+<text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
+</svg>
