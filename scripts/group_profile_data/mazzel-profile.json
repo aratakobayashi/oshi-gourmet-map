@@ -1,0 +1,288 @@
+{
+ "slug": "mazzel-profile",
+ "group": "mazzel",
+ "color": "#9333ea",
+ "name": "MAZZEL",
+ "official_name": "MAZZEL",
+ "yomi": "マーゼル",
+ "nick": [],
+ "title": "MAZZEL（マーゼル）メンバー8人の名前・読み方・誕生日・出身｜BMSGの『MISSIONx2』から誕生",
+ "description": "MAZZEL（マーゼル）は、KAIRYU・NAOYA・RAN・SEITO・RYUKI・TAKUTO・HAYATO・EIKIの8人組。BMSGのオーディション番組『MISSIONx2』から生まれ、2023年5月17日にデビューしました。メンバーの読み方・誕生日・出身、初のアリーナツアーまでの歩みをまとめます。公式と大手報道で確かめた事実だけでまとめました。",
+ "summary": [
+  "メンバーは8人（KAIRYU・NAOYA・RAN・SEITO・RYUKI・TAKUTO・HAYATO・EIKI）。リーダーは最年長のTAKUTO（MAZZEL公式・THE FIRST TIMES）",
+  "SKY-HIが代表のBMSGのオーディション番組『MISSIONx2』から誕生。2023年5月17日に『Vivid』でデビューした、BE:FIRSTに続くBMSGの2組目のボーイズグループ（THE FIRST TIMES）",
+  "2026年6月に初の全国アリーナツアー（4都市11公演）を完走。秋から冬は全国20か所のファンミーティングツアーを回った（THE FIRST TIMES・MAZZEL公式）"
+ ],
+ "answer": "<b>MAZZEL（マーゼル）のメンバーは8人です。</b>KAIRYU（カイリュウ）、NAOYA（ナオヤ）、RAN（ラン）、SEITO（セイト）、RYUKI（リュウキ）、TAKUTO（タクト）、HAYATO（ハヤト）、EIKI（エイキ）。所属はSKY-HIが代表のBMSGで、2023年5月17日にシングル『Vivid』でデビューしました。",
+ "lead": [
+  "MAZZELは、BMSGのオーディションドキュメンタリー番組『MISSIONx2』から生まれました。BMSGの練習生だったKAIRYU・RAN・SEITOの3人に、オーディションを勝ち抜いた5人を加えた8人です。BMSGとユニバーサルミュージックの新しいレーベル「BE-U」の第1弾アーティストとしてデビューしました（<a href=\"https://www.thefirsttimes.jp/column/0000780237/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "グループ名は、幸福を意味する「Mazel」に、迷路の「Maze」と情熱の「Zeal」を合わせた言葉です。迷路から抜け出す出口に向けて情熱を燃やし、幸福をつかみとって人々に渡していくグループになるという意志が込められています（<a href=\"https://mazzel.tokyo/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。",
+  "ファンの呼び名は「MUZE（ミューズ）」。2026年6月7日の国立代々木競技場 第一体育館の追加公演で、初めての全国アリーナツアー（4都市11公演）を終えました（<a href=\"https://www.thefirsttimes.jp/report/0000823325/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。"
+ ],
+ "members_heading": "8人のメンバーの名前・読み方・誕生日・出身",
+ "members_note": "並び・生年月日・出身は<a href=\"https://mazzel.tokyo/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式のプロフィール</a>、読み方は<a href=\"https://www.thefirsttimes.jp/column/0000780237/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。メンバーカラーは、公式・大手報道で確かめられるものが見つからず、載せていません。",
+ "members": [
+  {
+   "name": "KAIRYU",
+   "yomi": "カイリュウ",
+   "birth": "2000-10-22",
+   "from": "兵庫県",
+   "color": "",
+   "note": "BMSGの練習生出身（THE FIRST TIMES）"
+  },
+  {
+   "name": "NAOYA",
+   "yomi": "ナオヤ",
+   "birth": "2003-04-28",
+   "from": "兵庫県",
+   "color": "",
+   "note": "日本テレビのドラマ『セラピーゲーム』（2025年10月期）でW主演（MAZZEL公式）"
+  },
+  {
+   "name": "RAN",
+   "yomi": "ラン",
+   "birth": "2002-08-23",
+   "from": "熊本県",
+   "color": "",
+   "note": "BMSGの練習生出身（THE FIRST TIMES）"
+  },
+  {
+   "name": "SEITO",
+   "yomi": "セイト",
+   "birth": "2001-12-26",
+   "from": "兵庫県",
+   "color": "",
+   "note": "BMSGの練習生出身（THE FIRST TIMES）"
+  },
+  {
+   "name": "RYUKI",
+   "yomi": "リュウキ",
+   "birth": "2004-10-04",
+   "from": "福岡県",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "TAKUTO",
+   "yomi": "タクト",
+   "birth": "1998-10-28",
+   "from": "東京都",
+   "color": "",
+   "note": "最年長でリーダー（THE FIRST TIMES）"
+  },
+  {
+   "name": "HAYATO",
+   "yomi": "ハヤト",
+   "birth": "2005-01-01",
+   "from": "東京都",
+   "color": "",
+   "note": "グループの最年少（THE FIRST TIMES）"
+  },
+  {
+   "name": "EIKI",
+   "yomi": "エイキ",
+   "birth": "2001-12-06",
+   "from": "愛知県",
+   "color": "",
+   "note": ""
+  }
+ ],
+ "former": [],
+ "card": {
+  "label": "BMSG",
+  "count": "8人",
+  "facts": [
+   [
+    "デビュー",
+    "2023年5月17日（『Vivid』）"
+   ],
+   [
+    "生まれた番組",
+    "BMSGのオーディション番組『MISSIONx2』"
+   ],
+   [
+    "事務所",
+    "BMSG（代表はSKY-HI）"
+   ],
+   [
+    "レーベル",
+    "BE-U（BMSGとユニバーサルミュージック）"
+   ],
+   [
+    "ファンの呼び名",
+    "MUZE（ミューズ）"
+   ],
+   [
+    "公式",
+    "<a href=\"https://mazzel.tokyo/\" target=\"_blank\" rel=\"noopener\">MAZZEL 公式サイト</a>"
+   ]
+  ]
+ },
+ "nums": [
+  {
+   "n": "11",
+   "u": "公演",
+   "t": "初の全国アリーナツアー「Shall we hit the Banquet?」（2026年・4都市）の公演数（THE FIRST TIMES）"
+  },
+  {
+   "n": "20",
+   "u": "か所",
+   "t": "2026年秋〜冬のファンミーティングツアー「Play at the MUZEUM Vol.2」で回った数（THE FIRST TIMES）"
+  },
+  {
+   "n": "44",
+   "u": "冠",
+   "t": "2025年の「Only You」が音楽チャートで得た1位の数（THE FIRST TIMES）"
+  }
+ ],
+ "history_heading": "『MISSIONx2』から初のアリーナツアーまでの歩み",
+ "history": [
+  [
+   "2023年3月",
+   "プレデビュー（<a href=\"https://www.thefirsttimes.jp/column/0000780237/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2023年5月",
+   "17日、デビューシングル『Vivid』でメジャーデビュー（<a href=\"https://www.thefirsttimes.jp/column/0000780237/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2024年",
+   "『第38回 日本ゴールドディスク大賞』ベスト5ニュー・アーティスト（邦楽）を受賞（<a href=\"https://www.thefirsttimes.jp/column/0000780237/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2025年11月",
+   "「Only You」を発表。NAOYAがW主演の日本テレビのドラマ『セラピーゲーム』のエンディングテーマ（<a href=\"https://mazzel.tokyo/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
+  ],
+  [
+   "2026年4月",
+   "8日、アルバム『Banquet』を発売（<a href=\"https://mazzel.tokyo/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
+  ],
+  [
+   "2026年6月",
+   "7日、国立代々木競技場 第一体育館の追加公演で初の全国アリーナツアー（4都市11公演）を完走。新曲「So Strawberry」を初披露（<a href=\"https://www.thefirsttimes.jp/report/0000823325/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2026年10〜12月",
+   "全国20か所のファンミーティングツアー「Play at the MUZEUM Vol.2」。最終公演は12月23日の熊本城ホール（<a href=\"https://mazzel.tokyo/tour/play_at_the_muzeum2/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
+  ],
+  [
+   "2026年12月",
+   "25日にテレビ朝日『ミュージックステーション SUPERLIVE 2026』、31日にTBS『CDTVライブ！ライブ！年越しカウントダウン Fes. 2026→2027』に出演予定（<a href=\"https://mazzel.tokyo/news/5790/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
+  ],
+  [
+   "2027年1月",
+   "13日、初のアリーナツアーの映像作品を発売予定（<a href=\"https://mazzel.tokyo/news/5794/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
+  ]
+ ],
+ "quotes": [
+  {
+   "text": "最高です！まじで俺たちのこと見つけてくれてありがとう！",
+   "who": "SEITO（初の全国アリーナツアー 代々木の追加公演）",
+   "src": "モデルプレス",
+   "url": "https://mdpr.jp/music/detail/4794295",
+   "date": "2026年6月"
+  },
+  {
+   "text": "そんな僕が今ここに立っていることがすごく信じられなくて。",
+   "who": "HAYATO（10年前に客席から代々木を見ていたことを振り返って）",
+   "src": "モデルプレス",
+   "url": "https://mdpr.jp/music/detail/4794295",
+   "date": "2026年6月"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oT_f2l3RScU",
+   "title": "Vivid",
+   "sub": "Music Video（デビュー曲）"
+  },
+  {
+   "id": "pVLkSsnde9U",
+   "title": "Only You",
+   "sub": "Music Video"
+  },
+  {
+   "id": "KmWhrWESKPU",
+   "title": "BANQUET BANG",
+   "sub": "Music Video"
+  },
+  {
+   "id": "76lNhpUKrEc",
+   "title": "So Strawberry",
+   "sub": "Music Video"
+  }
+ ],
+ "youtube": "https://www.youtube.com/@MAZZEL_official",
+ "live_html": "<b>MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-</b>：2026年10月から全国を回り、最終公演は12月23日（水）熊本城ホール メインホール（開場15:30・開演16:30）（<a href=\"https://mazzel.tokyo/tour/play_at_the_muzeum2/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。2027年は3月20日「D.U.N.K. Showcase in Ariake Arena 2027」、4月4日「CENTRAL27 Curated by THE FIRST TAKE」、5月1日「JAPAN JAM 2027」への出演が公式サイトに載っています（<a href=\"https://mazzel.tokyo/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。",
+ "food": [],
+ "faq": [
+  {
+   "q": "MAZZELの読み方は？",
+   "a": "「マーゼル」です（MAZZEL公式・THE FIRST TIMES）。"
+  },
+  {
+   "q": "MAZZELのメンバーは何人？",
+   "a": "8人です。KAIRYU・NAOYA・RAN・SEITO・RYUKI・TAKUTO・HAYATO・EIKIです（MAZZEL公式・2026年12月22日時点）。"
+  },
+  {
+   "q": "MAZZELのリーダーは？",
+   "a": "最年長のTAKUTOです（THE FIRST TIMES）。"
+  },
+  {
+   "q": "MAZZELのメンバーカラーは？",
+   "a": "公式サイトにメンバーカラーの案内はなく、大手報道でも確かめられませんでした（2026年12月22日時点）。"
+  },
+  {
+   "q": "MAZZELのデビューはいつ？",
+   "a": "2023年5月17日にデビューシングル『Vivid』でメジャーデビューしました。プレデビューは2023年3月です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "MAZZELの事務所は？",
+   "a": "SKY-HIが代表のBMSGです。BE:FIRSTに続くBMSGの2組目のボーイズグループです（THE FIRST TIMES）。"
+  },
+  {
+   "q": "グループ名の意味とファンの呼び名は？",
+   "a": "幸福の「Mazel」・迷路の「Maze」・情熱の「Zeal」を合わせた名前です（MAZZEL公式）。ファンの呼び名は「MUZE（ミューズ）」です（THE FIRST TIMES）。"
+  }
+ ],
+ "sources": [
+  {
+   "label": "MAZZEL公式（プロフィール・生年月日・出身・ディスコグラフィ・出演予定）",
+   "url": "https://mazzel.tokyo/"
+  },
+  {
+   "label": "MAZZEL公式（2nd Fan Meeting -Play at the MUZEUM Vol.2-）",
+   "url": "https://mazzel.tokyo/tour/play_at_the_muzeum2/"
+  },
+  {
+   "label": "MAZZEL公式（ミュージックステーション SUPERLIVE 2026）",
+   "url": "https://mazzel.tokyo/news/5790/"
+  },
+  {
+   "label": "MAZZEL公式（アリーナツアーの映像作品）",
+   "url": "https://mazzel.tokyo/news/5794/"
+  },
+  {
+   "label": "MAZZEL公式（「So Strawberry」配信・MV）",
+   "url": "https://mazzel.tokyo/news/5366/"
+  },
+  {
+   "label": "THE FIRST TIMES（MAZZEL（マーゼル）とは？・2026年3月20日）",
+   "url": "https://www.thefirsttimes.jp/column/0000780237/"
+  },
+  {
+   "label": "THE FIRST TIMES（初の全国アリーナツアー完走のライブレポート・2026年6月）",
+   "url": "https://www.thefirsttimes.jp/report/0000823325/"
+  },
+  {
+   "label": "モデルプレス（アリーナツアーの挨拶ほぼ全文・2026年6月）",
+   "url": "https://mdpr.jp/music/detail/4794295"
+  }
+ ],
+ "same_as": [
+  "https://mazzel.tokyo/",
+  "https://www.youtube.com/@MAZZEL_official"
+ ],
+ "checked_at": "2026-12-22",
+ "research_notes": "mazzel.tokyo・bmsg.tokyo は robots.txt で ClaudeBot を断っておらず（wp-admin だけ禁止）、mazzel.tokyo を読んだ。公式の読み方の表記はグループ名（マーゼル）だけで、メンバーのカタカナは THE FIRST TIMES（2026-03-20）とモデルプレスで一致。「Only You」の日付は公式のディスコグラフィが2025.11.03（配信）、THE FIRST TIMES は発売日2025年11月26日（CDの日付とみられる）で食い違うので、本文は「2025年11月」とだけ書いた。アリーナツアーの会場数は Real Sound が「5会場」、THE FIRST TIMES・モデルプレスは「4都市11公演」なので後者で書いた。メンバーカラーは見つからず。人数の変化の報道は見当たらない（公式プロフィールは8人）。食の発言は探しきれず food は空。"
+}

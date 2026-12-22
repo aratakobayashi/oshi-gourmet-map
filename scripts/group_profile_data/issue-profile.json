@@ -1,0 +1,267 @@
+{
+ "slug": "issue-profile",
+ "group": "issue",
+ "color": "#b91c1c",
+ "name": "IS:SUE",
+ "official_name": "IS:SUE",
+ "yomi": "イッシュ",
+ "nick": [],
+ "title": "IS:SUE（イッシュ）メンバー4人の名前・読み方・誕生日・出身｜日プ女子のファイナリストで結成",
+ "description": "IS:SUE（イッシュ）は、RIN（会田凛）・NANO（釼持菜乃）・YUUKI（田中優希）・RINO（坂口梨乃）の4人組。『PRODUCE 101 JAPAN THE GIRLS』のファイナリストで結成し、LAPONE GIRLSに所属。2024年6月19日にユニバーサルミュージックからデビューしました。メンバーの読み方・誕生日・出身、RINの活動再開、2度目の全国ツアーまでをまとめます。公式と大手報道で確かめた事実だけでまとめました。",
+ "summary": [
+  "メンバーはRIN・NANO・YUUKI・RINOの4人。『PRODUCE 101 JAPAN THE GIRLS』のファイナリストで、LAPONE GIRLSに所属（Real Sound）",
+  "2024年6月19日にシングル『1st IS:SUE』でデビュー。ファンの呼び名は「REBORN（リボン）」（Real Sound・THE FIRST TIMES）",
+  "静養していたRINが2026年2月8日に活動を再開。5月に1stアルバム『QUARTET』、11月4日に5thシングル『COMING SOON』を発売（モデルプレス・IS:SUE公式）"
+ ],
+ "answer": "<b>IS:SUE（イッシュ）のメンバーは4人です。</b>NANO（釼持菜乃・けんもつ なの）、YUUKI（田中優希・たなか ゆうき）、RINO（坂口梨乃・さかぐち りの）、RIN（会田凛・あいた りん）。リーダーはNANOです。所属はLAPONE GIRLSで、2024年6月19日にユニバーサルミュージックからデビューしました（<a href=\"https://mdpr.jp/interview/4353224\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://realsound.jp/2024/04/post-1643070.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。",
+ "lead": [
+  "IS:SUEは、オーディション番組『PRODUCE 101 JAPAN THE GIRLS』のファイナリスト4人で結成したグループです。4人は2024年3月にLAPONE GIRLSへの所属が決まりました（<a href=\"https://realsound.jp/2024/04/post-1643070.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。グループ名には「常に注目や話題性（ISSUE）を持って人々を魅了する、魅力的で“異種”な存在」という意味が込められています（<a href=\"https://is-sue.jp/feature/profile\" target=\"_blank\" rel=\"noopener\">IS:SUE公式</a>）。",
+  "2024年6月19日、デビューシングル『1st IS:SUE』でユニバーサルミュージックからデビュー（<a href=\"https://realsound.jp/2024/04/post-1643070.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。ファンの呼び名は「REBORN（リボン）」です（<a href=\"https://www.thefirsttimes.jp/?p=440924\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。最年少のRINは2024年10月から静養で活動を休み、2026年2月8日に再開しました（<a href=\"https://mdpr.jp/news/detail/4727047\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "2025年12月から国内6都市で初の全国ツアーを開き、2026年9月からは全国8会場を回る2度目のツアーを開催。11月4日に5thシングル「COMING SOON」を出しました（<a href=\"https://thetv.jp/news/detail/1457619/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）。"
+ ],
+ "members_heading": "4人のメンバーの名前・読み方・誕生日・出身",
+ "members_note": "生年月日と出身は<a href=\"https://is-sue.jp/feature/profile\" target=\"_blank\" rel=\"noopener\">IS:SUE公式サイト</a>の各メンバーのプロフィール（2026年12月22日に確認）、本名の読み方は<a href=\"https://mdpr.jp/interview/4353224\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>（2024年8月）より。活動名（RIN・NANO・YUUKI・RINO）と本名の組み合わせは<a href=\"https://realsound.jp/2024/04/post-1643070.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>より。メンバーカラーは公式・大手報道で見つかりませんでした。",
+ "members": [
+  {
+   "name": "NANO（釼持菜乃）",
+   "yomi": "けんもつ なの",
+   "birth": "2001-08-27",
+   "from": "新潟県",
+   "color": "",
+   "note": "リーダー（ザテレビジョン）。最年長"
+  },
+  {
+   "name": "YUUKI（田中優希）",
+   "yomi": "たなか ゆうき",
+   "birth": "2004-02-14",
+   "from": "神奈川県",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "RINO（坂口梨乃）",
+   "yomi": "さかぐち りの",
+   "birth": "2003-09-01",
+   "from": "神奈川県",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "RIN（会田凛）",
+   "yomi": "あいた りん",
+   "birth": "2006-02-08",
+   "from": "福島県",
+   "color": "",
+   "note": "最年少。2024年10月から静養で休み、20歳の誕生日の2026年2月8日に活動を再開（モデルプレス）"
+  }
+ ],
+ "former": [],
+ "card": {
+  "label": "LAPONE GIRLS",
+  "count": "4人",
+  "facts": [
+   [
+    "デビュー",
+    "2024年6月19日（シングル『1st IS:SUE』）"
+   ],
+   [
+    "事務所",
+    "LAPONE GIRLS（レーベルはユニバーサルミュージック）"
+   ],
+   [
+    "出身番組",
+    "『PRODUCE 101 JAPAN THE GIRLS』"
+   ],
+   [
+    "リーダー",
+    "NANO（釼持菜乃）"
+   ],
+   [
+    "ファンの呼び名",
+    "REBORN（リボン）"
+   ],
+   [
+    "公式",
+    "<a href=\"https://is-sue.jp/\" target=\"_blank\" rel=\"noopener\">IS:SUE OFFICIAL SITE</a>"
+   ]
+  ]
+ },
+ "nums": [
+  {
+   "n": "6",
+   "u": "都市",
+   "t": "2025年12月からの初の全国ツアー（ザテレビジョン）"
+  },
+  {
+   "n": "8",
+   "u": "会場",
+   "t": "2026年9月からの2度目の全国ツアー「2026 IS:SUE 2ND TOUR - THE EDITION」（ザテレビジョン）"
+  },
+  {
+   "n": "5",
+   "u": "枚目",
+   "t": "シングル「COMING SOON」（2026年11月4日発売。IS:SUE公式）"
+  }
+ ],
+ "history_heading": "デビューから2度目の全国ツアーまでの歩み",
+ "history": [
+  [
+   "2024年3月",
+   "4人のLAPONE GIRLSへの所属が決まる（<a href=\"https://realsound.jp/2024/04/post-1643070.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ],
+  [
+   "2024年4月",
+   "25日、グループ名IS:SUEと、ユニバーサルミュージックからのデビューを発表（<a href=\"https://realsound.jp/2024/04/post-1643070.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ],
+  [
+   "2024年6月",
+   "19日、シングル『1st IS:SUE』でデビュー。リード曲は「CONNECT」（<a href=\"https://www.thefirsttimes.jp/?p=440924\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2024年10月",
+   "RINが静養のため活動を休む（<a href=\"https://mdpr.jp/news/detail/4727047\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2025年12月",
+   "国内6都市で初の全国ツアー（<a href=\"https://thetv.jp/news/detail/1457619/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）"
+  ],
+  [
+   "2026年2月",
+   "8日、RINが20歳の誕生日に活動を再開（<a href=\"https://mdpr.jp/news/detail/4727047\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2026年5月",
+   "20日、1stアルバム『QUARTET』発売（<a href=\"https://is-sue.jp/news/detail/648\" target=\"_blank\" rel=\"noopener\">IS:SUE公式</a>）"
+  ],
+  [
+   "2026年9月",
+   "26日、千葉・森のホール21から2度目の全国ツアー「2026 IS:SUE 2ND TOUR - THE EDITION」。新曲「New Look」を初披露（<a href=\"https://thetv.jp/news/detail/1443885/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）"
+  ],
+  [
+   "2026年11月",
+   "4日、5thシングル「COMING SOON」発売（<a href=\"https://is-sue.jp/news/detail/869\" target=\"_blank\" rel=\"noopener\">IS:SUE公式</a>）。13日・14日にベトナムの音楽賞の舞台で初めてパフォーマンス（<a href=\"https://thetv.jp/news/detail/1457619/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）"
+  ]
+ ],
+ "quotes": [
+  {
+   "text": "みんなが『今日、IS:SUEに会えて良かった』『幸せだった』って思ってもらえたら、それが一番だなと思います",
+   "who": "NANO（2度目の全国ツアーの初日）",
+   "src": "ザテレビジョン",
+   "url": "https://thetv.jp/news/detail/1443885/",
+   "date": "2026年9月"
+  },
+  {
+   "text": "皆さんの顔を見ることができて、すごい幸せです。忘れられない1日にしましょう",
+   "who": "YUUKI（デビューショーケース）",
+   "src": "THE FIRST TIMES",
+   "url": "https://www.thefirsttimes.jp/?p=440924",
+   "date": "2024年6月"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OTKY-xljazo",
+   "title": "CONNECT",
+   "sub": "Official MV（IS:SUE公式チャンネル）"
+  },
+  {
+   "id": "RkC-XfuwCsM",
+   "title": "Quartet",
+   "sub": "Official MV（IS:SUE公式チャンネル）"
+  },
+  {
+   "id": "4vLAFe-TTks",
+   "title": "New Look",
+   "sub": "Official MV（IS:SUE公式チャンネル）"
+  }
+ ],
+ "youtube": "https://www.youtube.com/@issue_is_coming",
+ "live_html": "<b>COUNTDOWN JAPAN 26/27</b>（幕張メッセ）に12月27日出演（<a href=\"https://is-sue.jp/news/detail/942\" target=\"_blank\" rel=\"noopener\">IS:SUE公式</a>）。12月31日（木）TBS『CDTVライブ！ライブ！年越しカウントダウンFes. 2026→2027』に出演（<a href=\"https://is-sue.jp/news/detail/1016\" target=\"_blank\" rel=\"noopener\">IS:SUE公式</a>）。<b>LAPOSTA 2027</b>にも出演し、ファンクラブ先行の受付が12月14日から行われました（<a href=\"https://is-sue.jp/news/detail/1010\" target=\"_blank\" rel=\"noopener\">IS:SUE公式</a>）。",
+ "food": [],
+ "faq": [
+  {
+   "q": "IS:SUEの読み方は？",
+   "a": "「イッシュ」です（Real Sound）。"
+  },
+  {
+   "q": "IS:SUEのメンバーは何人？",
+   "a": "4人です。RIN（会田凛）、NANO（釼持菜乃）、YUUKI（田中優希）、RINO（坂口梨乃）です（Real Sound）。"
+  },
+  {
+   "q": "IS:SUEのリーダーは？",
+   "a": "NANO（釼持菜乃）です（ザテレビジョン）。"
+  },
+  {
+   "q": "IS:SUEのデビューはいつ？",
+   "a": "2024年6月19日に、シングル『1st IS:SUE』でユニバーサルミュージックからデビューしました（Real Sound）。"
+  },
+  {
+   "q": "IS:SUEの事務所は？",
+   "a": "LAPONE GIRLSです。メンバーは『PRODUCE 101 JAPAN THE GIRLS』のファイナリストです（Real Sound）。"
+  },
+  {
+   "q": "IS:SUEのファンの呼び名は？",
+   "a": "「REBORN（リボン）」です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "RIN（会田凛）は活動している？",
+   "a": "2024年10月から静養で活動を休んでいましたが、20歳の誕生日の2026年2月8日に活動を再開しました（モデルプレス）。"
+  }
+ ],
+ "sources": [
+  {
+   "label": "IS:SUE公式（プロフィール・各メンバーの生年月日と出身・2026年12月22日確認）",
+   "url": "https://is-sue.jp/feature/profile"
+  },
+  {
+   "label": "IS:SUE公式（5TH SINGLE『COMING SOON』発売決定）",
+   "url": "https://is-sue.jp/news/detail/869"
+  },
+  {
+   "label": "IS:SUE公式（1ST ALBUM『QUARTET』発売決定）",
+   "url": "https://is-sue.jp/news/detail/648"
+  },
+  {
+   "label": "IS:SUE公式（CDTVライブ！ライブ！年越しカウントダウンFes. 出演・2026年12月21日）",
+   "url": "https://is-sue.jp/news/detail/1016"
+  },
+  {
+   "label": "IS:SUE公式（COUNTDOWN JAPAN 26/27）",
+   "url": "https://is-sue.jp/news/detail/942"
+  },
+  {
+   "label": "IS:SUE公式（LAPOSTA 2027 ファンクラブ先行・2026年12月14日）",
+   "url": "https://is-sue.jp/news/detail/1010"
+  },
+  {
+   "label": "Real Sound（ユニバーサルミュージックからデビュー発表・2024年4月）",
+   "url": "https://realsound.jp/2024/04/post-1643070.html"
+  },
+  {
+   "label": "モデルプレス（関コレ出演とインタビュー・メンバーの読み方・2024年8月）",
+   "url": "https://mdpr.jp/interview/4353224"
+  },
+  {
+   "label": "THE FIRST TIMES（デビューショーケース・2024年6月）",
+   "url": "https://www.thefirsttimes.jp/?p=440924"
+  },
+  {
+   "label": "モデルプレス（RIN 活動再開・2026年）",
+   "url": "https://mdpr.jp/news/detail/4727047"
+  },
+  {
+   "label": "ザテレビジョン（2度目の全国ツアー初日・2026年9月）",
+   "url": "https://thetv.jp/news/detail/1443885/"
+  },
+  {
+   "label": "ザテレビジョン（ベトナムで初パフォーマンス・2026年11月）",
+   "url": "https://thetv.jp/news/detail/1457619/"
+  }
+ ],
+ "same_as": [
+  "https://is-sue.jp/",
+  "https://www.youtube.com/@issue_is_coming"
+ ],
+ "checked_at": "2026-12-22",
+ "research_notes": "公式サイト is-sue.jp は robots.txt が全許可で読める（プロフィールは誕生日・出身・身長だけで本名の読みはない）。本名の読みはモデルプレス（会田＝あいた、釼持＝けんもつ）。検索結果の要約に「あいだ」「けんもち」の表記もあったが、出典にしたモデルプレスの本文は「あいた」「けんもつ」。メンバーカラーは見つからなかったので title に入れていない。RIN の休止開始は「2024年10月から」（モデルプレス）。食の発言は探していない。オリコンは読んでいない。グループの色 #b91c1c はデビュー時のキービジュアルのスカーレットにちなんだ仮の色（指示がなかったため）。"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "tokisen-profile",
+ "skip": true,
+ "research_notes": "超ときめき♡宣伝部は「2027年の春頃をもって活動を終了する」と公式サイトで発表している（モデルプレス https://mdpr.jp/news/detail/4807440 が公式の発表を引用。2026年3月29日に杏ジュリアが卒業し5人体制）。最後のワンマンライブは2027年4月24日・25日の横浜スタジアム『行くぜ！超ときめき♡宣伝部 at 横浜スタジアム』（THE FIRST TIMES https://www.thefirsttimes.jp/news/0000932576/）。決まり（解散・活動終了が決まっているグループは作らない）に従い紹介ページのデータは作らない。公式サイト toki-sen.com は robots.txt が 403 で読んでいない。メンバー5人・メンバーカラー・生年月日は scripts/first_live_data/tokisen.json（THE FIRST TIMES）にある。"
+}

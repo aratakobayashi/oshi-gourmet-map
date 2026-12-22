@@ -1927,5 +1927,219 @@
    "トラビス・ジャパン"
   ],
   "color": "#0d9488"
+ },
+ "kyururin-profile": {
+  "label": "グループ紹介",
+  "title": "きゅるりんってしてみて",
+  "sub": "メンバー4人・読み方・歩み",
+  "chips": [],
+  "color": "#f472b6"
+ },
+ "genjibu-profile": {
+  "label": "グループ紹介",
+  "title": "原因は自分にある。",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "げんいんはじぶんにある"
+  ],
+  "color": "#6366f1"
+ },
+ "takanenonadeshiko-profile": {
+  "label": "グループ紹介",
+  "title": "高嶺のなでしこ",
+  "sub": "メンバー8人・読み方・歩み",
+  "chips": [
+   "たかねのなでしこ"
+  ],
+  "color": "#db2777"
+ },
+ "onenonly-profile": {
+  "label": "グループ紹介",
+  "title": "ONE N' ONLY",
+  "sub": "メンバー5人・読み方・歩み",
+  "chips": [
+   "ワンエンオンリー"
+  ],
+  "color": "#f59e0b"
+ },
+ "morestar-profile": {
+  "label": "グループ紹介",
+  "title": "MORE STAR",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "モアスター"
+  ],
+  "color": "#a855f7"
+ },
+ "beyooooonds-profile": {
+  "label": "グループ紹介",
+  "title": "BEYOOOOONDS",
+  "sub": "メンバー11人・読み方・歩み",
+  "chips": [
+   "ビヨーンズ"
+  ],
+  "color": "#f97316"
+ },
+ "tsubaki-profile": {
+  "label": "グループ紹介",
+  "title": "つばきファクトリー",
+  "sub": "メンバー10人・読み方・歩み",
+  "chips": [
+   "つばきファクトリー"
+  ],
+  "color": "#be123c"
+ },
+ "stu48-profile": {
+  "label": "グループ紹介",
+  "title": "STU48",
+  "sub": "メンバー43人・読み方・歩み",
+  "chips": [
+   "エスティーユー フォーティエイト"
+  ],
+  "color": "#0ea5e9"
+ },
+ "iginari-profile": {
+  "label": "グループ紹介",
+  "title": "いぎなり東北産",
+  "sub": "メンバー9人・読み方・歩み",
+  "chips": [
+   "いぎなりとうほくさん"
+  ],
+  "color": "#dc2626"
+ },
+ "issue-profile": {
+  "label": "グループ紹介",
+  "title": "IS:SUE",
+  "sub": "メンバー4人・読み方・歩み",
+  "chips": [
+   "イッシュ"
+  ],
+  "color": "#b91c1c"
+ },
+ "akb48-profile": {
+  "label": "グループ紹介",
+  "title": "AKB48",
+  "sub": "メンバー49人・読み方・歩み",
+  "chips": [
+   "エーケービーフォーティーエイト"
+  ],
+  "color": "#f43f5e"
+ },
+ "nmb48-profile": {
+  "label": "グループ紹介",
+  "title": "NMB48",
+  "sub": "メンバー43人・読み方・歩み",
+  "chips": [
+   "エヌエムビーフォーティーエイト"
+  ],
+  "color": "#f59e0b"
+ },
+ "notme-profile": {
+  "label": "グループ紹介",
+  "title": "≠ME",
+  "sub": "メンバー14人・読み方・歩み",
+  "chips": [
+   "ノットイコールミー"
+  ],
+  "color": "#0d9488"
+ },
+ "neajoy-profile": {
+  "label": "グループ紹介",
+  "title": "≒JOY",
+  "sub": "メンバー12人・読み方・歩み",
+  "chips": [
+   "ニアリーイコールジョイ"
+  ],
+  "color": "#d946ef"
+ },
+ "kpop-seventeen-profile": {
+  "label": "グループ紹介",
+  "title": "SEVENTEEN",
+  "sub": "メンバー13人・読み方・歩み",
+  "chips": [
+   "セブンティーン"
+  ],
+  "color": "#0ea5e9"
+ },
+ "kpop-twice-profile": {
+  "label": "グループ紹介",
+  "title": "TWICE",
+  "sub": "メンバー9人・読み方・歩み",
+  "chips": [
+   "トゥワイス"
+  ],
+  "color": "#ec4899"
+ },
+ "kpop-lesserafim-profile": {
+  "label": "グループ紹介",
+  "title": "LE SSERAFIM",
+  "sub": "メンバー5人・読み方・歩み",
+  "chips": [
+   "ルセラフィム"
+  ],
+  "color": "#b45309"
+ },
+ "kpop-andteam-profile": {
+  "label": "グループ紹介",
+  "title": "&TEAM",
+  "sub": "メンバー9人・読み方・歩み",
+  "chips": [
+   "エンティーム"
+  ],
+  "color": "#334155"
+ },
+ "niziu-profile": {
+  "label": "グループ紹介",
+  "title": "NiziU",
+  "sub": "メンバー9人・読み方・歩み",
+  "chips": [
+   "ニジュー"
+  ],
+  "color": "#a855f7"
+ },
+ "kismai-profile": {
+  "label": "グループ紹介",
+  "title": "Kis-My-Ft2",
+  "sub": "メンバー6人・読み方・歩み",
+  "chips": [
+   "キスマイフットツー"
+  ],
+  "color": "#1e40af"
+ },
+ "momoclo-profile": {
+  "label": "グループ紹介",
+  "title": "ももいろクローバーZ",
+  "sub": "メンバー4人・読み方・歩み",
+  "chips": [
+   "ももいろクローバーゼット"
+  ],
+  "color": "#ec4899"
+ },
+ "imp-profile": {
+  "label": "グループ紹介",
+  "title": "IMP.",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "アイエムピー"
+  ],
+  "color": "#0ea5e9"
+ },
+ "mazzel-profile": {
+  "label": "グループ紹介",
+  "title": "MAZZEL",
+  "sub": "メンバー8人・読み方・歩み",
+  "chips": [
+   "マーゼル"
+  ],
+  "color": "#9333ea"
+ },
+ "mei-profile": {
+  "label": "グループ紹介",
+  "title": "ME:I",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "ミーアイ"
+  ],
+  "color": "#f43f5e"
  }
 }
