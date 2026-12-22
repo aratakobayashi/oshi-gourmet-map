@@ -74,6 +74,19 @@ def posts_by(kind):
     return res
 
 
+def member_guides():
+    """メンバー個人の紹介ページ（scripts/profile_data/<slug>.json の member と _guides/<slug>.html）→ {名前: URL}"""
+    res = {}
+    for p in sorted(glob.glob(os.path.join(ROOT, 'scripts', 'profile_data', '*.json'))):
+        slug = os.path.basename(p)[:-5]
+        if not os.path.exists(os.path.join(ROOT, '_guides', f'{slug}.html')):
+            continue
+        d = json.load(open(p, encoding='utf-8'))
+        if d.get('member'):
+            res[norm(d['member'])] = f'/guide/{slug}/'
+    return res
+
+
 def guides_for(group):
     """はじめてのライブ・ライブまとめのガイド（group が同じもの）"""
     res = {}
@@ -123,6 +136,7 @@ def build(slug):
     date = old.get('date') or d.get('checked_at')
     ix = load('_data/group_ix.json').get(g, {})
     gl = guides_for(g)
+    mem_guides = member_guides()
     mem_posts = {norm(fm.get('member')): url for fm, url in posts_by('member') if fm.get('group') == g}
     matome = [url for fm, url in posts_by('matome') if fm.get('group') == g]
     mine, live = shops_of(g)
@@ -172,7 +186,9 @@ def build(slug):
             pm = mem_posts.get(norm(m['name']))
             more = f' <a href="{pm}">{esc(m["name"])}が行ったお店</a>' if pm else ''
             yomi = f'（{esc(m["yomi"])}）' if m.get('yomi') else ''
-            b.append(f'  <li><span class="k">{esc(k)}</span><div><b>{esc(m["name"])}{yomi}</b><span>{line}{more}</span></div></li>')
+            mg = mem_guides.get(norm(m['name']))
+            nm = f'<a href="{mg}">{esc(m["name"])}</a>' if mg else esc(m['name'])
+            b.append(f'  <li><span class="k">{esc(k)}</span><div><b>{nm}{yomi}</b><span>{line}{more}</span></div></li>')
         b.append('</ul>')
     if d.get('former'):
         b.append('<p>これまでのメンバー：' + '／'.join(f'{esc(x["name"])}（{esc(x["note"])}）' for x in d['former']) + '</p>')
