@@ -1,0 +1,245 @@
+{
+ "slug": "kpop-ive-profile",
+ "group": "kpop_ive",
+ "color": "#be123c",
+ "name": "IVE",
+ "official_name": "IVE",
+ "yomi": "アイヴ",
+ "nick": [],
+ "title": "IVE（アイヴ）メンバー6人の名前・読み方・誕生日｜日本人メンバーのレイと2度目の東京ドーム",
+ "description": "IVE（アイヴ）のメンバーは、YUJIN・GAEUL・REI・WONYOUNG・LIZ・LEESEOの6人。STARSHIPエンターテインメント所属で、2021年12月1日に韓国、2022年10月19日に日本でデビュー。読み方・誕生日・日本人メンバーのREI・2026年の日本ドーム公演まで、公式と大手報道で確かめた事実だけでまとめました。",
+ "summary": [
+  "IVEは6人組。2021年12月1日に1stシングル「ELEVEN」で韓国デビューした（THE FIRST TIMES）",
+  "日本デビューは2022年10月19日のJAPAN 1st single『ELEVEN -Japanese ver.-』（THE FIRST TIMES）",
+  "REIは日本国籍のメンバーで、ラップとボーカルを担当（モデルプレス）",
+  "2026年4月に京セラドーム大阪、6月24日に約2年ぶり2度目の東京ドーム。日本3公演で約12万7000人（ザテレビジョン）"
+ ],
+ "answer": "<b>IVE（アイヴ）のメンバーは6人です。</b>YUJIN（ユジン）・GAEUL（ガウル）・REI（レイ）・WONYOUNG（ウォニョン）・LIZ（リズ）・LEESEO（イソ）。STARSHIPエンターテインメント所属で、2021年12月1日に韓国で、2022年10月19日に日本でデビューしました（<a href=\"https://www.thefirsttimes.jp/column/0000627029/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+ "lead": [
+  "IVEは、韓国のSTARSHIPエンターテインメントから2021年12月1日に1stシングル「ELEVEN」でデビューした6人組です。グループ名は「I HAVE =IVE」で、自分たちが持っているものを自信をもって見せるという意味が込められています。ファンの呼び名は「DIVE（ダイブ）」です（<a href=\"https://www.thefirsttimes.jp/column/0000627029/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "REIは日本国籍のメンバーで、ラップとボーカルを担当しています（<a href=\"https://mdpr.jp/k-enta/detail/2855072\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。日本では2022年10月19日にJAPAN 1st single『ELEVEN -Japanese ver.-』でデビューしました（<a href=\"https://www.thefirsttimes.jp/column/0000627029/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "ワールドツアー『IVE WORLD TOUR 'SHOW WHAT I AM'』の日本公演として、2026年4月18日・19日に京セラドーム大阪、6月24日に約2年ぶり2度目の東京ドームで公演を行い、日本の3公演で約12万7000人が集まりました（<a href=\"https://thetv.jp/news/detail/1407799/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）。"
+ ],
+ "members_heading": "6人のメンバーの名前・読み方・誕生日",
+ "members_note": "読み・生年月日・担当は<a href=\"https://www.thefirsttimes.jp/column/0000627029/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES（2025年6月）</a>より。REIの国籍は<a href=\"https://mdpr.jp/k-enta/detail/2855072\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>より。日本公式サイト（ive-official.jp）は読めなかったため、公式での確認はしていません。<b>メンバーカラーと出身地は、大手報道では確かめられませんでした。</b>",
+ "members": [
+  {
+   "name": "YUJIN",
+   "yomi": "ユジン",
+   "birth": "2003-09-01",
+   "from": "",
+   "color": "",
+   "note": "リーダー・ボーカル"
+  },
+  {
+   "name": "GAEUL",
+   "yomi": "ガウル",
+   "birth": "2002-09-24",
+   "from": "",
+   "color": "",
+   "note": "ラップ。最年長"
+  },
+  {
+   "name": "REI",
+   "yomi": "レイ",
+   "birth": "2004-02-03",
+   "from": "",
+   "color": "",
+   "note": "ラップ・ボーカル。日本国籍（モデルプレス）"
+  },
+  {
+   "name": "WONYOUNG",
+   "yomi": "ウォニョン",
+   "birth": "2004-08-31",
+   "from": "",
+   "color": "",
+   "note": "ボーカル"
+  },
+  {
+   "name": "LIZ",
+   "yomi": "リズ",
+   "birth": "2004-11-21",
+   "from": "",
+   "color": "",
+   "note": "ボーカル"
+  },
+  {
+   "name": "LEESEO",
+   "yomi": "イソ",
+   "birth": "2007-02-21",
+   "from": "",
+   "color": "",
+   "note": "ボーカル。最年少"
+  }
+ ],
+ "former": [],
+ "card": {
+  "label": "STARSHIPエンターテインメント",
+  "count": "6人",
+  "facts": [
+   [
+    "韓国デビュー",
+    "2021年12月1日（1stシングル「ELEVEN」）"
+   ],
+   [
+    "日本デビュー",
+    "2022年10月19日（JAPAN 1st single『ELEVEN -Japanese ver.-』）"
+   ],
+   [
+    "事務所",
+    "STARSHIPエンターテインメント"
+   ],
+   [
+    "名前の意味",
+    "I HAVE =IVE"
+   ],
+   [
+    "ファンの呼び名",
+    "DIVE（ダイブ）"
+   ],
+   [
+    "公式",
+    "<a href=\"https://ive-official.jp/\" target=\"_blank\" rel=\"noopener\">ive-official.jp</a>・<a href=\"https://www.youtube.com/@IVEstarship\" target=\"_blank\" rel=\"noopener\">YouTube</a>"
+   ]
+  ]
+ },
+ "nums": [
+  {
+   "n": "約12.7",
+   "u": "万人",
+   "t": "2026年の日本3公演（京セラドーム大阪2日・東京ドーム1日）の動員（ザテレビジョン）"
+  },
+  {
+   "n": "約7.9",
+   "u": "万人",
+   "t": "2026年4月の京セラドーム大阪2日間（ザテレビジョン）"
+  },
+  {
+   "n": "27",
+   "u": "曲",
+   "t": "2026年6月24日の東京ドーム公演の曲数（モデルプレス）"
+  }
+ ],
+ "history_heading": "デビューから2度目の東京ドームまでの歩み",
+ "history": [
+  [
+   "2021年11月",
+   "STARSHIPの新グループIVEのメンバーとしてREIのビジュアルが公開される（<a href=\"https://mdpr.jp/k-enta/detail/2855072\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2021年12月",
+   "1日、1stシングル「ELEVEN」で韓国デビュー（<a href=\"https://www.thefirsttimes.jp/column/0000627029/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2022年10月",
+   "19日、JAPAN 1st single『ELEVEN -Japanese ver.-』で日本デビュー（<a href=\"https://www.thefirsttimes.jp/column/0000627029/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2025年10月",
+   "下旬、韓国・KSPO DOMEでワールドツアー『SHOW WHAT I AM』が始まる（<a href=\"https://thetv.jp/news/detail/1407799/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）"
+  ],
+  [
+   "2026年4月",
+   "18日・19日、京セラドーム大阪で2日間約7万9000人（<a href=\"https://thetv.jp/news/detail/1407799/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）"
+  ],
+  [
+   "2026年6月",
+   "24日、約2年ぶり2度目の東京ドーム。全27曲（<a href=\"https://thetv.jp/news/detail/1407799/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>・<a href=\"https://mdpr.jp/k-enta/detail/4804314\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ]
+ ],
+ "quotes": [
+  {
+   "text": "こんばんは、IVEです！東京ドーム帰ってきたぞ～",
+   "who": "IVE（東京ドーム公演の始まりに）",
+   "src": "モデルプレス",
+   "url": "https://mdpr.jp/k-enta/detail/4804314",
+   "date": "2026年6月"
+  },
+  {
+   "text": "本当にありがとうございます、とても幸せな時間でした",
+   "who": "IVE（東京ドーム公演のアンコールで）",
+   "src": "モデルプレス",
+   "url": "https://mdpr.jp/k-enta/detail/4804314",
+   "date": "2026年6月"
+  }
+ ],
+ "videos": [
+  {
+   "id": "--FmExEAsM8",
+   "title": "ELEVEN",
+   "sub": "MV（STARSHIP）"
+  },
+  {
+   "id": "Y8JFxS1HlDo",
+   "title": "LOVE DIVE",
+   "sub": "MV（STARSHIP）"
+  },
+  {
+   "id": "F0B7HDiY-10",
+   "title": "After LIKE",
+   "sub": "MV（STARSHIP）"
+  },
+  {
+   "id": "B1ShLiq3EVc",
+   "title": "XOXZ",
+   "sub": "MV（STARSHIP）"
+  }
+ ],
+ "youtube": "https://www.youtube.com/@IVEstarship",
+ "live_html": "",
+ "food": [],
+ "faq": [
+  {
+   "q": "IVEの読み方は？",
+   "a": "「アイヴ」です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "IVEのメンバーは何人？",
+   "a": "6人です。YUJIN・GAEUL・REI・WONYOUNG・LIZ・LEESEO（THE FIRST TIMES）。"
+  },
+  {
+   "q": "日本人メンバーは？",
+   "a": "REI（レイ）です。日本国籍で、ラップとボーカルを担当しています（モデルプレス）。"
+  },
+  {
+   "q": "リーダーは？",
+   "a": "YUJIN（ユジン）です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "IVEのデビューはいつ？",
+   "a": "韓国デビューは2021年12月1日の「ELEVEN」、日本デビューは2022年10月19日の『ELEVEN -Japanese ver.-』です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "グループ名の意味は？",
+   "a": "「I HAVE =IVE」です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "ファンの呼び名は？",
+   "a": "「DIVE（ダイブ）」です（THE FIRST TIMES）。"
+  }
+ ],
+ "sources": [
+  {
+   "label": "THE FIRST TIMES（IVE解説・メンバーの生年月日・2025年6月）",
+   "url": "https://www.thefirsttimes.jp/column/0000627029/"
+  },
+  {
+   "label": "モデルプレス（REIのビジュアル公開・2021年11月）",
+   "url": "https://mdpr.jp/k-enta/detail/2855072"
+  },
+  {
+   "label": "ザテレビジョン（2度目の東京ドーム・日本3公演・2026年6月）",
+   "url": "https://thetv.jp/news/detail/1407799/"
+  },
+  {
+   "label": "モデルプレス（東京ドーム公演・2026年6月）",
+   "url": "https://mdpr.jp/k-enta/detail/4804314"
+  }
+ ],
+ "same_as": [
+  "https://ive-official.jp/",
+  "https://www.youtube.com/@IVEstarship"
+ ],
+ "checked_at": "2026-12-22",
+ "research_notes": "日本公式サイト ive-official.jp は robots.txt の取得で 403 を返したので読んでいない（URLは THE FIRST TIMES の記事にあるもの）。メンバーの事実は THE FIRST TIMES の解説記事（2025年6月）だけ。REIの出身地（市町村）は大手報道で確かめていない（モデルプレスは「日本国籍」）。日本公演の動員は ザテレビジョン・モデルプレス 12万7000人、THE FIRST TIMES 約13万人と食い違う（検索結果。ザテレビジョンの数字を使った）。モデルプレスの記事は東京ドームを4万8000人と書く一方、本文に「約4万千人」の誤記がある。MVは STARSHIP のチャンネル（oEmbedで確認）。2027年の日本公演の発表は見つからなかった。food は見つからず空。"
+}

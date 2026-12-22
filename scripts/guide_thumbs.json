@@ -2141,5 +2141,158 @@
    "ミーアイ"
   ],
   "color": "#f43f5e"
+ },
+ "news-profile": {
+  "label": "グループ紹介",
+  "title": "NEWS",
+  "sub": "メンバー3人・読み方・歩み",
+  "chips": [
+   "ニュース"
+  ],
+  "color": "#0891b2"
+ },
+ "kinkikids-profile": {
+  "label": "グループ紹介",
+  "title": "DOMOTO",
+  "sub": "メンバー2人・読み方・歩み",
+  "chips": [
+   "ドウモト",
+   "旧 KinKi Kids"
+  ],
+  "color": "#6d28d9"
+ },
+ "kanjani-profile": {
+  "label": "グループ紹介",
+  "title": "SUPER EIGHT",
+  "sub": "メンバー5人・読み方・歩み",
+  "chips": [
+   "スーパーエイト",
+   "旧 関ジャニ∞"
+  ],
+  "color": "#d97706"
+ },
+ "hkt48-profile": {
+  "label": "グループ紹介",
+  "title": "HKT48",
+  "sub": "メンバー・読み方・歩み",
+  "chips": [
+   "エイチケーティーフォーティーエイト"
+  ],
+  "color": "#111827"
+ },
+ "ske48-profile": {
+  "label": "グループ紹介",
+  "title": "SKE48",
+  "sub": "メンバー54人・読み方・歩み",
+  "chips": [
+   "エスケーイーフォーティーエイト"
+  ],
+  "color": "#eab308"
+ },
+ "bokuao-profile": {
+  "label": "グループ紹介",
+  "title": "僕が見たかった青空",
+  "sub": "メンバー21人・読み方・歩み",
+  "chips": [
+   "ぼくがみたかったあおぞら"
+  ],
+  "color": "#38bdf8"
+ },
+ "daice-profile": {
+  "label": "グループ紹介",
+  "title": "Da-iCE",
+  "sub": "メンバー5人・読み方・歩み",
+  "chips": [
+   "ダイス"
+  ],
+  "color": "#2563eb"
+ },
+ "kpop-bts-profile": {
+  "label": "グループ紹介",
+  "title": "BTS",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "ビーティーエス"
+  ],
+  "color": "#6d28d9"
+ },
+ "kpop-enhypen-profile": {
+  "label": "グループ紹介",
+  "title": "ENHYPEN",
+  "sub": "メンバー6人・読み方・歩み",
+  "chips": [
+   "エンハイプン"
+  ],
+  "color": "#7c3aed"
+ },
+ "kpop-blackpink-profile": {
+  "label": "グループ紹介",
+  "title": "BLACKPINK",
+  "sub": "メンバー4人・読み方・歩み",
+  "chips": [
+   "ブラックピンク"
+  ],
+  "color": "#be185d"
+ },
+ "kpop-riize-profile": {
+  "label": "グループ紹介",
+  "title": "RIIZE",
+  "sub": "メンバー6人・読み方・歩み",
+  "chips": [
+   "ライズ"
+  ],
+  "color": "#ef4444"
+ },
+ "kpop-ive-profile": {
+  "label": "グループ紹介",
+  "title": "IVE",
+  "sub": "メンバー6人・読み方・歩み",
+  "chips": [
+   "アイヴ"
+  ],
+  "color": "#be123c"
+ },
+ "kpop-aespa-profile": {
+  "label": "グループ紹介",
+  "title": "aespa",
+  "sub": "メンバー4人・読み方・歩み",
+  "chips": [
+   "エスパ"
+  ],
+  "color": "#0f766e"
+ },
+ "morningmusume-profile": {
+  "label": "グループ紹介",
+  "title": "モーニング娘。'26",
+  "sub": "メンバー10人・読み方・歩み",
+  "chips": [
+   "モーニングムスメ トゥーシックス"
+  ],
+  "color": "#db2777"
+ },
+ "angerme-profile": {
+  "label": "グループ紹介",
+  "title": "アンジュルム",
+  "sub": "メンバー11人・読み方・歩み",
+  "chips": [],
+  "color": "#7c3aed"
+ },
+ "juicejuice-profile": {
+  "label": "グループ紹介",
+  "title": "Juice=Juice",
+  "sub": "メンバー11人・読み方・歩み",
+  "chips": [
+   "ジュースジュース"
+  ],
+  "color": "#ea580c"
+ },
+ "ebichu-profile": {
+  "label": "グループ紹介",
+  "title": "私立恵比寿中学",
+  "sub": "メンバー8人・読み方・歩み",
+  "chips": [
+   "しりつえびすちゅうがく"
+  ],
+  "color": "#ea580c"
  }
 }

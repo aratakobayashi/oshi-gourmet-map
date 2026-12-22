@@ -1,0 +1,6 @@
+{
+ "slug": "hihijets-profile",
+ "group": "hihijets",
+ "skip": true,
+ "research_notes": "HiHi Jetsは2025年2月16日のSTARTO ENTERTAINMENTのジュニアの再編で、美 少年・7 MEN 侍とともにグループとしての活動を終えた（新しいグループ ACEes・KEY TO LIT・B&ZAI に分かれた）ので、紹介ページは作らない。デイリースポーツ（2025年2月16日「異例 STARTO ENTERTAINMENT実績3組を“解体”大シャッフル ジュニア変革16日から活動開始」https://www.daily.co.jp/gossip/man_in_the_news/2025/02/16/0018657932.shtml）に、3組を再編して3組の新グループを作ったこと、3組とも前の年から脱退者が出て人数が減っていたことが書かれている（本文にはメンバーごとの行き先は無い）。行き先はサイト内の確かめ済みデータ（scripts/profile_data の key-to-lit-profile・acees-profile・bandzai-profile・各メンバー）で、猪狩蒼弥・井上瑞稀→KEY TO LIT、作間龍斗→ACEes、橋本涼→B&ZAI。髙橋優斗は2024年に退所（今回は出典を読んでいない）。報道は「事実上の解散」「解体」という言い方で、公式の「解散」という言葉は確かめていない（starto.jp は読まない決まり）。HiHi Jetsの店のページ・グループページはそのまま（新しいグループの紹介ページから時代の店として参照されている）。"
+}

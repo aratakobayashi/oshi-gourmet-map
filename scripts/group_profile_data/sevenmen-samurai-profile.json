@@ -1,0 +1,6 @@
+{
+ "slug": "sevenmen-samurai-profile",
+ "group": "sevenmen_samurai",
+ "skip": true,
+ "research_notes": "7 MEN 侍は2025年2月16日のSTARTOのジュニア再編で、美 少年・HiHi Jets とともに「解体」され、メンバーは ACEes・KEY TO LIT・B&ZAI に移った（デイリースポーツ 2025-02-16 https://www.daily.co.jp/gossip/man_in_the_news/2025/02/16/0018657932.shtml ）。移った先: 中村嶺亜・佐々木大光 → KEY TO LIT、矢花黎・今野大輝・菅田琳寧・本髙克樹 → B&ZAI（このリポジトリの scripts/profile_data/key-to-lit-profile.json・bandzai-profile.json と各メンバーのページで確認済みの事実）。グループとしての活動は終わっているので紹介ページは作らない。必要なら /groups/sevenmen_samurai/ から B&ZAI・KEY TO LIT の紹介ページ（/guide/bandzai-profile/ ほか）へ案内するのがよい。oricon.co.jp・natalie.mu は読んでいない。"
+}
