@@ -1,0 +1,292 @@
+{
+ "slug": "agroup-profile",
+ "group": "agroup",
+ "color": "#ea580c",
+ "name": "Aぇ! group",
+ "official_name": "Aぇ! group",
+ "yomi": "えぇぐるーぷ",
+ "nick": [],
+ "title": "Aぇ! group（えぇぐるーぷ）メンバー4人の名前・読み方・メンバーカラー・誕生日｜2026年紅白初出場",
+ "description": "Aぇ! group（えぇぐるーぷ）は、末澤誠也・正門良規・小島健・佐野晶哉の4人組。STARTO ENTERTAINMENT所属で、2024年5月15日に「《A》BEGINNING」でCDデビューしました。2025年11月20日に草間リチャード敬太が脱退して4人になった経緯、メンバーカラーと誕生日、紅白初出場までの歩みをまとめています。公式と大手報道で確かめた事実だけでまとめました。",
+ "summary": [
+  "Aぇ! groupは関西出身の4人組。リーダーは多数決で決まった小島健。歌とダンスに加えてバンドの演奏もする（THE FIRST TIMES）",
+  "2019年2月18日に結成を発表し、2024年5月15日に「《A》BEGINNING」でCDデビュー（THE FIRST TIMES）",
+  "2025年11月20日に草間リチャード敬太が脱退して4人に（モデルプレス）。メンバーカラーは 末澤＝赤・正門＝青・小島＝紫・佐野＝緑（デイリースポーツ）",
+  "2026年12月31日の第77回NHK紅白歌合戦に初出場し「でこぼこライフ」を歌う。2027年2月からアリーナツアー（モデルプレス）"
+ ],
+ "answer": "<b>Aぇ! group（えぇぐるーぷ）のメンバーは4人です。</b>末澤誠也（すえざわ せいや）・正門良規（まさかど よしのり）・小島健（こじま けん）・佐野晶哉（さの まさや）。STARTO ENTERTAINMENT所属で、2024年5月15日に「《A》BEGINNING」でCDデビューしました（<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。2025年11月20日に草間リチャード敬太が脱退し、4人で活動しています（<a href=\"https://mdpr.jp/news/detail/4683230\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+ "lead": [
+  "Aぇ! groupは、2019年2月18日に結成が発表された関西発のグループです。名前には「いいグループ」という思いが込められています。歌とダンスだけでなく、ギターの正門良規、キーボードの小島健、ドラムの佐野晶哉、ボーカルの末澤誠也でバンドの演奏もします（<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。2024年3月16日の京セラドーム大阪でデビューを発表し、5月15日に「《A》BEGINNING」でCDデビューしました（同）。",
+  "メンバーの変化もありました。2023年末に福本大晴が事務所との契約を解除して脱退し、2025年11月20日付で草間リチャード敬太がグループを脱退しました（<a href=\"https://mdpr.jp/news/detail/4683230\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。事務所は「これから4人のメンバーとなります」と発表しています（同）。",
+  "4人で初めてのアリーナツアー「LIVE TOUR 2026 Runway」は全国8都市30公演で約32万人を動員する予定で、末澤誠也が演出と衣装を担当しました（<a href=\"https://www.daily.co.jp/gossip/2026/07/05/0020553389.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ</a>）。2026年の大みそかには紅白歌合戦に初めて出場します（<a href=\"https://mdpr.jp/music/detail/4875494\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。"
+ ],
+ "members_heading": "4人のメンバーの名前・読み方・メンバーカラー・誕生日",
+ "members_note": "読み・生年月日・出身地・メンバーカラーは<a href=\"https://www.daily.co.jp/gossip/2026/07/05/0020553389.shtml\" target=\"_blank\" rel=\"noopener\">デイリースポーツ（2026年7月5日）</a>と<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES（2025年2月）</a>より。担当の楽器とリーダーは THE FIRST TIMES。",
+ "members": [
+  {
+   "name": "末澤誠也",
+   "yomi": "すえざわ せいや",
+   "birth": "1994-08-24",
+   "from": "兵庫県",
+   "color": "赤",
+   "note": "メインボーカル。ライブの衣装も担当"
+  },
+  {
+   "name": "正門良規",
+   "yomi": "まさかど よしのり",
+   "birth": "1996-11-28",
+   "from": "大阪府",
+   "color": "青",
+   "note": "ギター"
+  },
+  {
+   "name": "小島健",
+   "yomi": "こじま けん",
+   "birth": "1999-06-25",
+   "from": "大阪府",
+   "color": "紫",
+   "note": "リーダー。キーボード・作詞"
+  },
+  {
+   "name": "佐野晶哉",
+   "yomi": "さの まさや",
+   "birth": "2002-03-13",
+   "from": "兵庫県",
+   "color": "緑",
+   "note": "ドラム。最年少"
+  }
+ ],
+ "former": [
+  {
+   "name": "草間リチャード敬太",
+   "note": "2025年11月20日付で脱退（モデルプレス）。メンバーカラーは黄だった（THE FIRST TIMES）"
+  },
+  {
+   "name": "福本大晴",
+   "note": "2023年末に脱退（モデルプレス）"
+  }
+ ],
+ "card": {
+  "label": "STARTO ENTERTAINMENT",
+  "count": "4人",
+  "facts": [
+   [
+    "結成",
+    "2019年2月18日に発表"
+   ],
+   [
+    "CDデビュー",
+    "2024年5月15日「《A》BEGINNING」"
+   ],
+   [
+    "4人での活動",
+    "2025年11月20日から"
+   ],
+   [
+    "公式",
+    "<a href=\"https://www.youtube.com/@Aegroup_official\" target=\"_blank\" rel=\"noopener\">公式YouTube</a>"
+   ]
+  ]
+ },
+ "nums": [
+  {
+   "n": "約32",
+   "u": "万人",
+   "t": "4人で初めてのアリーナツアー「Runway」8都市30公演の動員予定（2026年。デイリースポーツ）"
+  },
+  {
+   "n": "39",
+   "u": "公演",
+   "t": "2027年のアリーナツアー「ENJOYN」（全国9都市。モデルプレス）"
+  },
+  {
+   "n": "初",
+   "u": "出場",
+   "t": "第77回NHK紅白歌合戦（2026年。モデルプレス）"
+  }
+ ],
+ "history_heading": "結成からCDデビュー、紅白初出場までの歩み",
+ "history": [
+  [
+   "2019年2月18日",
+   "Aぇ! groupの結成を発表（<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2023年春",
+   "グループ初の全国ツアー「Aッ!!!!!!と驚き全国ツアー2023」（<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2023年末",
+   "福本大晴が脱退（<a href=\"https://mdpr.jp/news/detail/4683230\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2024年3月16日",
+   "京セラドーム大阪でCDデビューを発表（<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2024年5月15日",
+   "「《A》BEGINNING」でCDデビュー（<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2025年2月",
+   "1stアルバム『D.N.A』（<a href=\"https://www.thefirsttimes.jp/column/0000574750/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2025年11月20日",
+   "草間リチャード敬太が脱退し、4人に（<a href=\"https://mdpr.jp/news/detail/4683230\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2026年2月25日",
+   "2ndアルバム『Runway』。3月から4人で初めてのアリーナツアー（<a href=\"https://realsound.jp/2025/12/post-2255063.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ],
+  [
+   "2026年6月",
+   "主演映画「おそ松さん 人類クズ化計画!!!!!?」が公開。主題歌「でこぼこライフ」を6月17日に発売（<a href=\"https://realsound.jp/2026/04/post-2358393.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ],
+  [
+   "2026年11月4日",
+   "グループで初めてバンド曲を表題にした5thシングル『Emotion』（<a href=\"https://realsound.jp/2026/08/post-2500128.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ],
+  [
+   "2026年12月31日",
+   "第77回NHK紅白歌合戦に初出場し「でこぼこライフ」を歌う（<a href=\"https://mdpr.jp/music/detail/4896306\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2027年2月",
+   "17日に3rdアルバム『ENJOYN』、26日の愛知からアリーナツアー（<a href=\"https://mdpr.jp/music/detail/4897808\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ]
+ ],
+ "quotes": [
+  {
+   "text": "まずはドーム、立ちましょう",
+   "who": "末澤誠也・LIVE TOUR 2026 Runway 横浜アリーナ公演",
+   "src": "デイリースポーツ",
+   "url": "https://www.daily.co.jp/gossip/2026/07/05/0020553389.shtml",
+   "date": "2026年7月"
+  },
+  {
+   "text": "リセットじゃなくてリスタートだというところに重きを置いてました",
+   "who": "正門良規・4人で初めてのアリーナツアーについて",
+   "src": "デイリースポーツ",
+   "url": "https://www.daily.co.jp/gossip/2026/07/05/0020553389.shtml",
+   "date": "2026年7月"
+  },
+  {
+   "text": "いつか紅白の大トリを務めるまでのストーリーの1日目が始まりました",
+   "who": "佐野晶哉・紅白の出場歌手発表の会見",
+   "src": "ザテレビジョン",
+   "url": "https://thetv.jp/news/detail/1457373/",
+   "date": "2026年11月"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aIXcSB9fSyo",
+   "title": "《A》BEGINNING",
+   "sub": "Official Music Video（デビュー曲）"
+  },
+  {
+   "id": "jizhd_1iTBI",
+   "title": "Gotta Be",
+   "sub": "Official Music Video"
+  },
+  {
+   "id": "KdWujurUvHQ",
+   "title": "Hello",
+   "sub": "Official Music Video"
+  },
+  {
+   "id": "weKd5OIudvs",
+   "title": "Again",
+   "sub": "MV Teaser #1（『Runway』リード曲）"
+  }
+ ],
+ "youtube": "https://www.youtube.com/@Aegroup_official",
+ "live_html": "3rdアルバム『ENJOYN』を引っさげた全国アリーナツアー「Aぇ! group LIVE TOUR 2027 ENJOYN」が、2027年2月26日の愛知公演から全国9都市39公演で開かれます（<a href=\"https://mdpr.jp/music/detail/4897808\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+ "food": [],
+ "faq": [
+  {
+   "q": "Aぇ! groupの読み方は？",
+   "a": "「えぇぐるーぷ」です（THE FIRST TIMES）。表記は「Aぇ! group」で、「!」のあとに半角スペースが入ります（モデルプレス・Real Sound）。"
+  },
+  {
+   "q": "Aぇ! groupのメンバーは何人？",
+   "a": "2025年11月20日から4人です。末澤誠也・正門良規・小島健・佐野晶哉（モデルプレス）。"
+  },
+  {
+   "q": "Aぇ! groupのメンバーカラーは？",
+   "a": "末澤誠也が赤、正門良規が青、小島健が紫、佐野晶哉が緑です（デイリースポーツ）。"
+  },
+  {
+   "q": "草間リチャード敬太はいつ脱退した？",
+   "a": "2025年11月20日付で脱退しました。事務所との契約は続いています（モデルプレス）。"
+  },
+  {
+   "q": "Aぇ! groupのデビューはいつ？",
+   "a": "2024年5月15日、シングル「《A》BEGINNING」でCDデビューしました。結成の発表は2019年2月18日です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "Aぇ! groupのリーダーは？",
+   "a": "小島健です。多数決で決まりました（THE FIRST TIMES）。"
+  },
+  {
+   "q": "Aぇ! groupは紅白に出る？",
+   "a": "2026年12月31日の第77回NHK紅白歌合戦に初出場し、「でこぼこライフ」を歌います（モデルプレス）。"
+  }
+ ],
+ "sources": [
+  {
+   "label": "THE FIRST TIMES（グループとメンバーのプロフィール 2025年2月26日）",
+   "url": "https://www.thefirsttimes.jp/column/0000574750/"
+  },
+  {
+   "label": "モデルプレス（草間リチャード敬太の脱退の発表 2025年11月20日）",
+   "url": "https://mdpr.jp/news/detail/4683230"
+  },
+  {
+   "label": "デイリースポーツ（LIVE TOUR 2026 Runway 横浜アリーナ・メンバーのプロフィール 2026年7月5日）",
+   "url": "https://www.daily.co.jp/gossip/2026/07/05/0020553389.shtml"
+  },
+  {
+   "label": "ザテレビジョン（Runway 横浜アリーナのライブリポート）",
+   "url": "https://thetv.jp/news/detail/1423929/"
+  },
+  {
+   "label": "Real Sound（2ndアルバム『Runway』とアリーナツアー）",
+   "url": "https://realsound.jp/2025/12/post-2255063.html"
+  },
+  {
+   "label": "Real Sound（4thシングル『でこぼこライフ』）",
+   "url": "https://realsound.jp/2026/04/post-2358393.html"
+  },
+  {
+   "label": "Real Sound（5thシングル『Emotion』）",
+   "url": "https://realsound.jp/2026/08/post-2500128.html"
+  },
+  {
+   "label": "モデルプレス（第77回NHK紅白歌合戦の出場歌手 2026年11月13日）",
+   "url": "https://mdpr.jp/music/detail/4875494"
+  },
+  {
+   "label": "モデルプレス（第77回NHK紅白歌合戦の曲目）",
+   "url": "https://mdpr.jp/music/detail/4896306"
+  },
+  {
+   "label": "ザテレビジョン（紅白の出場歌手発表の会見 2026年11月13日）",
+   "url": "https://thetv.jp/news/detail/1457373/"
+  },
+  {
+   "label": "モデルプレス（3rdアルバム『ENJOYN』とツアー2027 2026年12月21日）",
+   "url": "https://mdpr.jp/music/detail/4897808"
+  },
+  {
+   "label": "THE FIRST TIMES（カウントダウンコンサート2026-2027 出演者）",
+   "url": "https://www.thefirsttimes.jp/news/0000929813/"
+  }
+ ],
+ "same_as": [
+  "https://www.youtube.com/@Aegroup_official"
+ ],
+ "checked_at": "2026-12-22",
+ "research_notes": "表記: モデルプレス・Real Sound・ザテレビジョン・THE FIRST TIMES のHTMLは「Aぇ! group」（A＋ぇ＋半角!＋半角スペース＋group、文字コードで確認）。デイリースポーツは新聞の書式で全角「Ａぇ！ｇｒｏｕｐ」と書く。THE FIRST TIMES 記事中にも1か所「Aぇ！group」（全角）があり揺れているが、多数は半角。所属の事務所名はモデルプレス（脱退の記事で「所属するSTARTO ENTERTAINMENT」）。starto.jp・universal-music.co.jp は読んでいない。ファンの呼び名は報道で見つからなかったので書いていない。食の発言も見つけられず food は空（公式YouTubeに「被っちゃダメよグルメ」企画の動画 WXBhPBd6YBI があるが中身は確かめていない）。草間の逮捕・活動休止の日付（2025-10-04）もモデルプレス。sakigake.jp の記事（4人でご飯など）はオリコン配信の可能性があり使っていない。"
+}
