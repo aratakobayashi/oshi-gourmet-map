@@ -1,0 +1,25 @@
+{%- comment -%}
+  PCの右の欄（.artg__s）に、記事・ガイドのグループの次のライブと会場の近くのホテルへの入口（2026-12-21。PCでは右の欄が空いていたため）。
+  スマホでは出さない（本文の上の next-live.html と重なるため）。データは _data/group_lives.json
+{%- endcomment -%}
+{%- assign _sl_d = site.data.group_lives[include.group] -%}
+{%- if _sl_d %}
+{%- assign _sl_today = site.time | date: "%Y-%m-%d" -%}
+{%- assign _sl_nx = nil -%}{%- for _x in _sl_d.l %}{% if _x[0] >= _sl_today %}{% assign _sl_nx = _x %}{% break %}{% endif %}{% endfor -%}
+{%- if _sl_nx %}{% assign _sl_vk = _sl_nx[2] %}{% assign _sl_v = site.data.venues[_sl_vk] %}{% assign _sl_g = site.data.group_ix[include.group].l | default: site.data.groups[include.group] %}
+<div class="side-live">
+  <p class="side-live__h">🎤 {{ _sl_g }}の次のライブ</p>
+  {%- if page.url != _sl_nx[1] %}
+  <a class="side-live__go" href="{{ _sl_nx[1] | relative_url }}"><small>{{ _sl_nx[3] | date: "%Y年%-m月%-d日" }}{% if _sl_nx[4] != _sl_nx[3] %}〜{{ _sl_nx[4] | date: "%-m月%-d日" }}{% endif %}</small><b>{{ _sl_v.name }}公演 参戦ガイド</b></a>
+  {%- else %}
+  <p class="side-live__go"><small>{{ _sl_nx[3] | date: "%Y年%-m月%-d日" }}{% if _sl_nx[4] != _sl_nx[3] %}〜{{ _sl_nx[4] | date: "%-m月%-d日" }}{% endif %}</small><b>{{ _sl_v.name }}</b></p>
+  {%- endif %}
+  {% include hotels-link.html key=_sl_vk %}
+</div>
+{%- elsif _sl_d.lv and page.url != _sl_d.lv[0] %}{% assign _sl_g = site.data.group_ix[include.group].l | default: site.data.groups[include.group] %}
+<div class="side-live">
+  <p class="side-live__h">🎤 {{ _sl_g }}のライブ</p>
+  <a class="side-live__go" href="{{ _sl_d.lv[0] | relative_url }}"><small>これまでの会場・セトリ・次の公演</small><b>{{ _sl_d.lv[1] }}</b></a>
+</div>
+{%- endif %}
+{%- endif %}
