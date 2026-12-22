@@ -1,0 +1,43 @@
+{
+ "slug": "buddiis-pia-arena-mm-2027-06",
+ "group": "buddiis",
+ "tour": "BUDDiiS vol.13 Hall Tour - WiiSH -",
+ "official_url": "https://ebidan.jp/news/detail/21139252",
+ "checked_at": "2026-12-22",
+ "sources": [
+  {
+   "label": "EBiDAN公式（BUDDiiS vol.13 Hall Tour - WiiSH -：日程・開場・開演・会員先行）",
+   "url": "https://ebidan.jp/news/detail/21139252"
+  },
+  {
+   "label": "EBiDAN公式（WiiSH の本人確認書類）",
+   "url": "https://ebidan.jp/news/detail/21138291"
+  },
+  {
+   "label": "クランクイン！（WiiSH の発表・2026年12月21日）",
+   "url": "https://www.crank-in.net/news/196594/1"
+  }
+ ],
+ "venue_key": "pia-arena-mm",
+ "venue_official": "ぴあアリーナMM",
+ "pref": "神奈川県",
+ "dates": [
+  "2027-06-26"
+ ],
+ "times": {
+  "2027-06-26": "開場14:00／開演15:00"
+ },
+ "note": "WiiSH の最終公演",
+ "tickets": [
+  {
+   "name": "BUDDiiSLAND会員先行（抽選）",
+   "start": "2026-12-21T23:00",
+   "end": "2027-01-06T23:59",
+   "who": "BUDDiiSLAND会員（申込の代表者が会員。同行者は会員でなくてもよい）",
+   "what": "1会員1公演につき4枚まで。当落の発表・入金は2027年1月15日14:00〜1月18日23:59",
+   "url": "https://ebidan.jp/news/detail/21139252"
+  }
+ ],
+ "tickets_note": "チケットは電子チケット（EBiDAN OFFICIAL APP）で、複数枚のときは入場までに1人1枚ずつ分配が必要です。入場のときに申込者と同行者の全員の本人確認書類（原本）が要ります（高校生は氏名入りの学生証と3か月以内の住民票、中学生以下は3か月以内の住民票）。3歳以上はチケットが必要です。座席の交換・移動はできず、着席指定席は公演中ずっと座って見ます。",
+ "public_note": "カメラ・スマートフォンなどでの撮影・録音・録画は禁止です。飲酒しての入場・酒類の持ち込みはできず、荷物の預かりもありません。開場・開演の時刻は変わることがあります。"
+}

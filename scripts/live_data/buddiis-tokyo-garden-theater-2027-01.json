@@ -1,0 +1,36 @@
+{
+ "slug": "buddiis-tokyo-garden-theater-2027-01",
+ "group": "buddiis",
+ "tour": "BUDDiiS vol.12 Hall Tour - LiMiT -",
+ "official_url": "https://sogotokyo.com/live_information/detail/2945",
+ "checked_at": "2026-12-22",
+ "sources": [
+  {
+   "label": "SOGO TOKYO（主催：LiMiT 東京ガーデンシアター公演の日程・開場・開演・注意事項）",
+   "url": "https://sogotokyo.com/live_information/detail/2945"
+  },
+  {
+   "label": "EBiDAN公式（BUDDiiSのアーティスト紹介）",
+   "url": "https://ebidan.jp/feature/artist"
+  },
+  {
+   "label": "THE FIRST TIMES（幕張イベントホール公演レポート・LiMiTの発表）",
+   "url": "https://www.thefirsttimes.jp/report/0000823391/"
+  }
+ ],
+ "venue_key": "tokyo-garden-theater",
+ "venue_official": "東京ガーデンシアター",
+ "pref": "東京都",
+ "dates": [
+  "2027-01-16",
+  "2027-01-17"
+ ],
+ "times": {
+  "2027-01-16": "開場17:00／開演18:00（終演20:30予定）",
+  "2027-01-17": "開場14:00／開演15:00（終演17:30予定）"
+ },
+ "note": "LiMiT のツアーファイナル。東名阪のうち会場ガイドがあるのは東京だけ",
+ "tickets": [],
+ "tickets_note": "LiMiT のチケットの受付（プレイガイド先行・一般発売）は、主催のページでは申込ページを見るよう案内されています。小学生以上はチケットが必要で、未就学児は大人1人につき1人まで膝の上なら無料です。購入時に登録した全員の本人確認書類（原本）を持っていきます。チケットの譲渡・転売はできません。",
+ "public_note": "LiMiT のツアーファイナルで、BUDDiiS が単独で東京ガーデンシアターに立つのは初めてです。小学生以上はチケットが必要で、未就学児は大人1人につき1人まで膝の上なら無料です。購入時に登録した全員の本人確認書類（原本）を持っていきます。チケットの譲渡・転売はできません。会場内での撮影・録音・録画、飲酒しての入場・酒類の持ち込みはできず、荷物の預かりもありません。開場・開演の時刻は変わることがあります。"
+}
