@@ -41,7 +41,7 @@ AKA = {'equal_love': 'イコラブ', 'numberi': 'ナンバーアイ', 'befirst':
        'sixtones': 'ストーンズ', 'travisjapan': 'トラジャ', 'hihijets': 'ハイハイ',
        'kanjani': 'エイト', 'momoclo': 'ももクロ', 'ebichu': 'エビ中',
        'tokisen': '超とき宣', 'fruitszipper': 'ふるっぱー', 'bokuao': 'ぼくあお',
-       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー', 'kpop_nctwish': 'エヌシーティーウィッシュ', 'kpop_ateez': 'エイティーズ', 'kpop_zb1': 'ゼベワン', 'kpop_boynextdoor': 'ボネクド', 'candytune': 'きゃんちゅー', 'cutiestreet': 'きゅーすと', 'ilife': 'アイライフ', 'kpop_taeyeon': 'テヨン', 'kpop_bts': 'バンタン', 'kpop_babymonster': 'ベビモン', 'acees': 'エイシーズ', 'imp': 'インプ'}
+       'kpop_straykids': 'スキズ', 'kpop_seventeen': 'セブチ', 'kpop_lesserafim': 'ルセラ', 'kpop_andteam': 'エンティーム', 'kpop_txt': 'TXT', 'niziu': 'ニジュー', 'kpop_nctwish': 'エヌシーティーウィッシュ', 'kpop_ateez': 'エイティーズ', 'kpop_zb1': 'ゼベワン', 'kpop_boynextdoor': 'ボネクド', 'candytune': 'きゃんちゅー', 'cutiestreet': 'きゅーすと', 'ilife': 'アイライフ', 'kpop_taeyeon': 'テヨン', 'kpop_bts': 'バンタン', 'kpop_babymonster': 'ベビモン', 'acees': 'エイシーズ', 'imp': 'インプ', 'sweetsteady': 'すいすて', 'ryugujo': 'リュウグウジョウ', 'buddiis': 'バディーズ', 'psychicfever': 'サイキックフィーバー'}
 
 
 def J(p):
@@ -137,7 +137,7 @@ def tickets_html(tk, note='', today=None):
 
     def jp(x):
         d = datetime.datetime.fromisoformat(x)
-        return f'{d.month}月{d.day}日（{wd[d.weekday()]}）{d.strftime("%H:%M")}'
+        return f'{d.month}月{d.day}日（{wd[d.weekday()]}）' + (d.strftime("%H:%M") if 'T' in x else '')   # 時刻が未発表なら日付だけ
     rows, done = [], []
     for t in tk:
         s, e = t.get('start') or '', t.get('end') or ''

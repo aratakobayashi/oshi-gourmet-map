@@ -1643,5 +1643,49 @@
    "初ライブ35公演"
   ],
   "color": "#0f766e"
+ },
+ "sweetsteady-profile": {
+  "label": "グループ紹介",
+  "title": "SWEET STEADY",
+  "sub": "メンバー7人・メンバーカラー・歩み",
+  "chips": [
+   "KAWAII LAB.",
+   "すいすて",
+   "2027年3月 日本武道館"
+  ],
+  "color": "#e8609a"
+ },
+ "ryugujo-profile": {
+  "label": "グループ紹介",
+  "title": "龍宮城",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "スターダスト",
+   "リュウグウジョウ",
+   "2027年2月 京王アリーナ"
+  ],
+  "color": "#0e7490"
+ },
+ "buddiis-profile": {
+  "label": "グループ紹介",
+  "title": "BUDDiiS",
+  "sub": "メンバー8人・読み方・歩み",
+  "chips": [
+   "EBiDAN",
+   "バディーズ",
+   "2027年 ホールツアー"
+  ],
+  "color": "#4f46e5"
+ },
+ "psychicfever-profile": {
+  "label": "グループ紹介",
+  "title": "PSYCHIC FEVER",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "LDH・EXILE TRIBE",
+   "サイキックフィーバー",
+   "2027年9月 日本武道館"
+  ],
+  "color": "#ea580c"
  }
 }

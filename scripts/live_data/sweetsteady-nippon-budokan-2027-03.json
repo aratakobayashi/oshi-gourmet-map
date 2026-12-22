@@ -1,0 +1,84 @@
+{
+ "slug": "sweetsteady-nippon-budokan-2027-03",
+ "group": "sweetsteady",
+ "tour": "SWEET STEADY 3rd ANNIVERSARY LIVE",
+ "official_url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan",
+ "checked_at": "2026-12-22",
+ "sources": [
+  {
+   "label": "SWEET STEADY公式（3rd ANNIVERSARY LIVE 日本武道館：日程・開場・開演・受付・注意事項）",
+   "url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan"
+  },
+  {
+   "label": "SWEET STEADY公式（ライブ情報）",
+   "url": "https://sweetsteady.asobisystem.com/live_information/detail/47184"
+  },
+  {
+   "label": "Real Sound（デビュー3周年で初の日本武道館公演・2026年8月24日）",
+   "url": "https://realsound.jp/2026/08/post-2500114.html"
+  }
+ ],
+ "venue_key": "nippon-budokan",
+ "venue_official": "日本武道館",
+ "pref": "東京都",
+ "dates": [
+  "2027-03-04"
+ ],
+ "times": {
+  "2027-03-04": "開場17:00／開演18:30"
+ },
+ "note": "初の日本武道館。デビュー3周年の単独公演。同じ時期の生誕ライブ・KAWAII LAB.の合同公演は入れていない",
+ "tickets": [
+  {
+   "name": "SWEET STEADY FC会員先行",
+   "start": "2026-08-23T20:00",
+   "end": "2026-09-13T23:59",
+   "who": "応募者・同行者ともに SWEET STEADY OFFICIAL FANCLUB 月会費コース会員",
+   "what": "一般指定席（1申込2枚まで）",
+   "url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan"
+  },
+  {
+   "name": "SWEET STEADY FC2次先行",
+   "start": "2026-09-20T12:00",
+   "end": "2026-10-05T23:59",
+   "who": "応募者・同行者ともに SWEET STEADY OFFICIAL FANCLUB 月会費コース会員",
+   "what": "一般指定席（1申込2枚まで）",
+   "url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan"
+  },
+  {
+   "name": "KAWAII LAB. FC先行",
+   "start": "2026-10-16T12:00",
+   "end": "2026-10-26T23:59",
+   "who": "応募者・同行者ともに KAWAII LAB. OFFICIAL FANCLUB 有料会員",
+   "what": "一般指定席（1申込2枚まで）",
+   "url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan"
+  },
+  {
+   "name": "いち早プレリザーブ（チケットぴあ）",
+   "start": "2026-11-07T12:00",
+   "end": "2026-11-12T23:59",
+   "who": "チケットぴあで申し込める人",
+   "what": "一般指定席（1申込2枚まで・電子チケット）",
+   "url": "https://w.pia.jp/t/sweetsteady-3rdanniversary/"
+  },
+  {
+   "name": "プレリザーブ（チケットぴあ）",
+   "start": "2026-12-12T18:00",
+   "end": "2026-12-21T23:59",
+   "who": "チケットぴあで申し込める人",
+   "what": "一般指定席（1申込2枚まで・電子チケット）",
+   "url": "https://w.pia.jp/t/sweetsteady-3rdanniversary/"
+  },
+  {
+   "name": "一般発売",
+   "start": "",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan",
+   "note": "2026年12月22日時点で公式ページに一般発売の案内はありません"
+  }
+ ],
+ "tickets_note": "券種は一般指定席で、1申込2枚まで、電子チケットです。アップグレード座席・VIPアップグレード券の受付は「後日案内」とされています。FC先行で買った人は、公演日までファンクラブの会員を続ける必要があります。入場のときに本人確認があり、購入者本人と同伴者の両方に有効期限内の本人確認書類（原本）が要ります。6歳以上は有料です。",
+ "public_note": "特典会はありません（公式）。客席での録音・撮影、アルコールの持ち込み・飲酒しての入場、笛・口笛、タイミングを外したコールや必要以上に大きな声のコール、過度なジャンプは禁止です。会場周辺での座り込み・長時間の滞留もできません。開場・開演の時刻は変わることがあります。"
+}

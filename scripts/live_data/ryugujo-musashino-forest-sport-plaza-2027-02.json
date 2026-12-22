@@ -1,0 +1,45 @@
+{
+ "slug": "ryugujo-musashino-forest-sport-plaza-2027-02",
+ "group": "ryugujo",
+ "tour": "龍宮城 ARENA LIVE 2027 -EDGE-",
+ "official_url": "https://ryugujo-official.com/2027arenalive/",
+ "checked_at": "2026-12-22",
+ "sources": [
+  {
+   "label": "龍宮城公式（ARENA LIVE 2027 -EDGE- 特設：日程・開場・開演・チケット・注意事項）",
+   "url": "https://ryugujo-official.com/2027arenalive/"
+  },
+  {
+   "label": "THE FIRST TIMES（EP『MOTTO』・京王アリーナTOKYO公演の決定・2026年5月26日）",
+   "url": "https://www.thefirsttimes.jp/news/0000816902/"
+  },
+  {
+   "label": "Real Sound（EP『EDGE』・公演タイトル決定・2026年11月29日）",
+   "url": "https://realsound.jp/2026/11/post-2598338.html"
+  }
+ ],
+ "venue_key": "musashino-forest-sport-plaza",
+ "venue_official": "京王アリーナ TOKYO",
+ "pref": "東京都",
+ "dates": [
+  "2027-02-20",
+  "2027-02-21"
+ ],
+ "times": {
+  "2027-02-20": "開場16:00／開演17:00",
+  "2027-02-21": "開場15:00／開演16:00"
+ },
+ "note": "2027年の単独公演はこの2日だけ（2026-12-22確認）。それ以前のFC先行などの受付は公式ページに残っていない",
+ "tickets": [
+  {
+   "name": "注釈付き指定席チケット先行",
+   "start": "2026-11-06T18:00",
+   "end": "2026-11-30T23:59",
+   "who": "ローソンチケットで申し込める人",
+   "what": "注釈付き指定席・注釈付きスペシャルグッズ付き指定席（ステージ演出の一部・出演者・ステージ後方が見えにくい席）",
+   "url": "https://ryugujo-official.com/2027arenalive/"
+  }
+ ],
+ "tickets_note": "公式ページでは、指定席とスペシャルグッズ付き指定席は SOLD OUT と表示されています（2026年12月22日時点）。チケットはローソンチケットのローチケ電子チケット（スマートフォンだけ）で、発券は各公演の5日前12:00からです。",
+ "public_note": "撮影・録音・録画はできません。龍宮城の公式商品以外の光や音が出るグッズは使えず、応援ボード・うちわなどの持ち込みも遠慮するよう案内されています。出演者へのプレゼント・花は受け取っていません。会場の内外での座り込みや、泥酔・酒気帯びでの入場もできません。グッズは事前通販（2026年12月10日〜17日）と会場での販売が予定されています。開場・開演の時刻は変わることがあります。"
+}

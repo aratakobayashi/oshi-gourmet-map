@@ -1,0 +1,102 @@
+{
+ "slug": "psychicfever-nippon-budokan-2027-09",
+ "group": "psychicfever",
+ "tour": "PSYCHIC FEVER 5th ANNIVERSARY LIVE 2027 \"MAVERICK\" in 日本武道館",
+ "official_url": "https://www.ldh-liveschedule.jp/sys/tour/48195/",
+ "checked_at": "2026-12-22",
+ "sources": [
+  {
+   "label": "LDH LIVE SCHEDULE（公演ページ：日程・開場・開演・チケットの受付・注意事項）",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/"
+  },
+  {
+   "label": "Billboard JAPAN（初の日本武道館公演を発表・2026年12月21日）",
+   "url": "https://www.billboard-japan.com/d_news/detail/168658"
+  },
+  {
+   "label": "TOKYO HEADLINE（日本武道館公演の発表とメンバーのコメント）",
+   "url": "https://www.tokyoheadline.com/885549/"
+  }
+ ],
+ "venue_key": "nippon-budokan",
+ "venue_official": "日本武道館",
+ "pref": "東京都",
+ "dates": [
+  "2027-09-23"
+ ],
+ "times": {
+  "2027-09-23": "開場16:00／開演17:00"
+ },
+ "note": "デビュー5周年・グループ初の武道館。47都道府県ツアー MAVERICK（ライブハウス）は会場ガイドのある会場がないので入れていない",
+ "tickets": [
+  {
+   "name": "PSYCHIC FEVER OFFICIAL FAN CLUB 先行抽選予約",
+   "start": "2027-02-08T15:00",
+   "end": "2027-02-14T23:00",
+   "who": "申込み期間内にファンクラブサイトにログイン可能な会員",
+   "what": "全席指定（各公演4枚まで）。この先行で全席指定に当選した人だけ、のちにプレミアムチケット抽選に申込める",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/"
+  },
+  {
+   "name": "PSYCHIC FEVER GLOBAL OFFICIAL FAN CLUB 先行抽選予約",
+   "start": "2027-02-08T15:00",
+   "end": "2027-02-14T23:00",
+   "who": "申込み期間内にファンクラブサイトにログイン可能な会員",
+   "what": "全席指定（各公演4枚まで）",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/"
+  },
+  {
+   "name": "EXILE TRIBE FC 先行抽選予約",
+   "start": "2027-02-17T15:00",
+   "end": "2027-02-21T23:00",
+   "who": "EXILE TRIBE の各オフィシャルファンクラブ（EXILE・三代目JSB・劇団EXILE・GENERATIONS・THE RAMPAGE・FANTASTICS・BALLISTIK BOYZ・PSYCHIC FEVER・LIL LEAGUE・KID PHENOMENON・THE JET BOY BANGERZ・WOLF HOWL HARMONY）の会員。EXILE TRIBE FAMILY ID での申込みで、複数入会でも1会員分のみ",
+   "what": "全席指定（各公演4枚まで）。プレミアムチケットの対象外",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/"
+  },
+  {
+   "name": "ローソンチケット先行",
+   "start": "2027-02-24T15:00",
+   "end": "2027-02-28T23:00",
+   "who": "ローソンチケットで申し込める人",
+   "what": "各公演4枚まで",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/"
+  },
+  {
+   "name": "ticketbook先行",
+   "start": "2027-02-24T15:00",
+   "end": "2027-02-28T23:00",
+   "who": "ticketbookで申し込める人",
+   "what": "各公演4枚まで",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/"
+  },
+  {
+   "name": "一般先行",
+   "start": "2027-03-11",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/",
+   "note": "時刻・期間は公式ページに記載なし"
+  },
+  {
+   "name": "プレミアムチケット抽選受付",
+   "start": "2027-06-28T15:00",
+   "end": "2027-07-04T23:00",
+   "who": "PSYCHIC FEVER OFFICIAL FAN CLUB／GLOBAL OFFICIAL FAN CLUB 先行抽選予約で［全席指定］に当選した人（ticketbookマイページから）",
+   "what": "プレミアムチケット［アップグレードのみ］／［オリジナルグッズ付き］。特典: アリーナ席保証・専用入場レーン。購入した公演・枚数でのみ申込み可。リセール対象外",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/",
+   "note": "落選時は当選済みの全席指定で観覧。オリジナルグッズは当日の専用入場レーンでの受け渡しのみ"
+  },
+  {
+   "name": "一般発売",
+   "start": "2027-06-19",
+   "end": "",
+   "who": "",
+   "what": "",
+   "url": "https://www.ldh-liveschedule.jp/sys/tour/48195/",
+   "note": "時刻は公式ページに記載なし"
+  }
+ ],
+ "tickets_note": "券種は全席指定・プレミアムチケット・プレミアムチケット（オリジナルグッズ付き）です。各公演4枚まで。6歳以上は有料で、5歳以下は入れません（託児所なし）。先行で申し込みが多かった公演は、そのあとの先行・一般発売の対象から外れることがあります。",
+ "public_note": "グループ初の日本武道館公演で、デビュー5周年の記念公演です。着席指定席が入ることがあります。車椅子で行く人は、チケットを買ったあと公演の1週間前までに問い合わせ先（キョードー東京）へ連絡します。購入前にLDHの公式サイトの注意事項を確かめるよう案内されています。開場・開演の時刻は変わることがあります。"
+}
