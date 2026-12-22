@@ -1,0 +1,354 @@
+{
+ "slug": "kpop-seventeen-profile",
+ "group": "kpop_seventeen",
+ "color": "#0ea5e9",
+ "name": "SEVENTEEN",
+ "official_name": "SEVENTEEN",
+ "yomi": "せぶんてぃーん",
+ "nick": [
+  "セブチ"
+ ],
+ "title": "SEVENTEEN（セブンティーン）メンバー13人の名前・読み方・誕生日｜3つのチームと兵役中のメンバー",
+ "description": "SEVENTEEN（セブンティーン）のメンバーは、S.COUPS・JEONGHAN・JOSHUA・JUN・HOSHI・WONWOO・WOOZI・THE 8・MINGYU・DK・SEUNGKWAN・VERNON・DINOの13人。PLEDIS Entertainment所属で、2015年に韓国、2018年5月30日に日本でデビュー。読み方・誕生日・チーム・兵役の状況まで、公式と大手報道で確かめた事実だけでまとめました。",
+ "summary": [
+  "SEVENTEENは13人組。2015年5月26日にミニアルバム「17 CARAT」で韓国デビューした（公式サイト）",
+  "VOCAL TEAM・HIPHOP TEAM・PERFORMANCE TEAMの3つのチームに分かれ、曲づくりから振り付けまでメンバー自らが関わる（公式サイト）",
+  "日本デビューは2018年5月30日。JAPAN 1ST MINI ALBUM「WE MAKE YOU」（モデルプレス・THE FIRST TIMES）",
+  "2026年12月時点で、WONWOO・WOOZI・HOSHI・VERNON・DK・MINGYUらが兵役中。JEONGHANは2026年6月に兵役を終えた（モデルプレス）"
+ ],
+ "answer": "<b>SEVENTEEN（セブンティーン）のメンバーは13人です。</b>S.COUPS（エスクプス）・JEONGHAN（ジョンハン）・JOSHUA（ジョシュア）・JUN（ジュン）・HOSHI（ホシ）・WONWOO（ウォヌ）・WOOZI（ウジ）・THE 8（ディエイト）・MINGYU（ミンギュ）・DK（ドギョム）・SEUNGKWAN（スングァン）・VERNON（バーノン）・DINO（ディノ）。HYBE傘下のPLEDIS Entertainment所属で、2015年5月26日に韓国で、2018年5月30日に日本でデビューしました（<a href=\"https://www.seventeen-17.jp/pages/profile\" target=\"_blank\" rel=\"noopener\">公式サイト</a>・<a href=\"https://mdpr.jp/k-enta/detail/1748600\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+ "lead": [
+  "SEVENTEENは、13人のメンバーが3つのチームに分かれて活動するグループです。グループ名には「13人のメンバー＋3つのユニット＋1つのチーム＝17」という意味が込められています。VOCAL TEAM・HIPHOP TEAM・PERFORMANCE TEAMで構成され、曲づくりから振り付けまでメンバー自らが関わっています（<a href=\"https://www.seventeen-17.jp/pages/profile\" target=\"_blank\" rel=\"noopener\">公式サイト</a>）。",
+  "デビュー前の2012年に始まったネット番組『SEVENTEEN TV』で、今の13人が選ばれていきました。ファンの呼び名は「CARAT（カラット）」です（<a href=\"https://www.thefirsttimes.jp/column/0000449129/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "2025年秋から、メンバーが順に韓国の兵役に就いています。2026年5月の東京ドームと京セラドーム大阪のファンミーティングは9人で行われ、東京ドームの2日間で約10万人が集まりました（<a href=\"https://mdpr.jp/k-enta/detail/4782947\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。"
+ ],
+ "members_heading": "13人のメンバーの名前・読み方・誕生日・チーム",
+ "members_note": "名前の読み・生年月日・チームは<a href=\"https://www.seventeen-17.jp/pages/profile\" target=\"_blank\" rel=\"noopener\">SEVENTEEN Japan公式サイトのプロフィール</a>より。兵役の状況は<a href=\"https://mdpr.jp/k-enta/detail/4827164\" target=\"_blank\" rel=\"noopener\">モデルプレス（2026年8月）</a>・<a href=\"https://mdpr.jp/k-enta/detail/4865825\" target=\"_blank\" rel=\"noopener\">モデルプレス（2026年10月）</a>より（2026年12月22日時点で新しい発表は確かめていません）。<b>メンバーカラーと出身地は、公式サイトと大手報道では確かめられませんでした。</b>",
+ "members": [
+  {
+   "name": "S.COUPS",
+   "yomi": "えすくぷす",
+   "birth": "1995-08-08",
+   "from": "",
+   "color": "",
+   "note": "統括リーダー・HIPHOP TEAMリーダー"
+  },
+  {
+   "name": "JEONGHAN",
+   "yomi": "じょんはん",
+   "birth": "1995-10-04",
+   "from": "",
+   "color": "",
+   "note": "VOCAL TEAM。2026年6月25日に兵役（社会服務要員）を終えた（モデルプレス）"
+  },
+  {
+   "name": "JOSHUA",
+   "yomi": "じょしゅあ",
+   "birth": "1995-12-30",
+   "from": "",
+   "color": "",
+   "note": "VOCAL TEAM"
+  },
+  {
+   "name": "JUN",
+   "yomi": "じゅん",
+   "birth": "1996-06-10",
+   "from": "",
+   "color": "",
+   "note": "PERFORMANCE TEAM"
+  },
+  {
+   "name": "HOSHI",
+   "yomi": "ほし",
+   "birth": "1996-06-15",
+   "from": "",
+   "color": "",
+   "note": "PERFORMANCE TEAMリーダー。2025年9月16日から兵役中（モデルプレス）"
+  },
+  {
+   "name": "WONWOO",
+   "yomi": "うぉぬ",
+   "birth": "1996-07-17",
+   "from": "",
+   "color": "",
+   "note": "HIPHOP TEAM。2025年4月3日から兵役中（モデルプレス）"
+  },
+  {
+   "name": "WOOZI",
+   "yomi": "うじ",
+   "birth": "1996-11-22",
+   "from": "",
+   "color": "",
+   "note": "VOCAL TEAMリーダー。2025年9月15日から兵役中（モデルプレス）"
+  },
+  {
+   "name": "THE 8",
+   "yomi": "でぃえいと",
+   "birth": "1997-11-07",
+   "from": "",
+   "color": "",
+   "note": "PERFORMANCE TEAM"
+  },
+  {
+   "name": "MINGYU",
+   "yomi": "みんぎゅ",
+   "birth": "1997-04-06",
+   "from": "",
+   "color": "",
+   "note": "HIPHOP TEAM。2026年9月10日から兵役（代替服務）（モデルプレス）"
+  },
+  {
+   "name": "DK",
+   "yomi": "どぎょむ",
+   "birth": "1997-02-18",
+   "from": "",
+   "color": "",
+   "note": "VOCAL TEAM。2026年9月8日に陸軍の現役兵として入隊（モデルプレス）"
+  },
+  {
+   "name": "SEUNGKWAN",
+   "yomi": "すんぐぁん",
+   "birth": "1998-01-16",
+   "from": "",
+   "color": "",
+   "note": "VOCAL TEAM。2026年10月26日から陸軍の軍楽兵として入隊予定と発表（モデルプレス）"
+  },
+  {
+   "name": "VERNON",
+   "yomi": "ばーのん",
+   "birth": "1998-02-18",
+   "from": "",
+   "color": "",
+   "note": "HIPHOP TEAM。2026年8月20日から兵役（モデルプレス）"
+  },
+  {
+   "name": "DINO",
+   "yomi": "でぃの",
+   "birth": "1999-02-11",
+   "from": "",
+   "color": "",
+   "note": "PERFORMANCE TEAM。2026年10月26日から陸軍の軍楽兵として入隊予定と発表（モデルプレス）"
+  }
+ ],
+ "former": [],
+ "card": {
+  "label": "PLEDIS Entertainment（HYBE）",
+  "count": "13人",
+  "facts": [
+   [
+    "韓国デビュー",
+    "2015年5月26日（ミニアルバム「17 CARAT」）"
+   ],
+   [
+    "日本デビュー",
+    "2018年5月30日（JAPAN 1ST MINI ALBUM「WE MAKE YOU」）"
+   ],
+   [
+    "事務所",
+    "PLEDIS Entertainment（HYBE傘下）"
+   ],
+   [
+    "チーム",
+    "VOCAL TEAM・HIPHOP TEAM・PERFORMANCE TEAM"
+   ],
+   [
+    "ファンの呼び名",
+    "CARAT（カラット）"
+   ],
+   [
+    "公式",
+    "<a href=\"https://www.seventeen-17.jp/\" target=\"_blank\" rel=\"noopener\">seventeen-17.jp</a>・<a href=\"https://www.youtube.com/c/SEVENTEENJapanofficialYoutube/\" target=\"_blank\" rel=\"noopener\">YouTube（日本）</a>"
+   ]
+  ]
+ },
+ "nums": [
+  {
+   "n": "約42",
+   "u": "万人",
+   "t": "2025年のワールドツアー日本公演（4都市10公演）の動員（THE FIRST TIMES）"
+  },
+  {
+   "n": "約10",
+   "u": "万人",
+   "t": "2026年5月の東京ドームのファンミーティング2日間（モデルプレス）"
+  },
+  {
+   "n": "6.2",
+   "u": "万人",
+   "t": "2026年11月のJEONGHAN×JOSHUAのベルーナドーム2日間（Real Sound）"
+  }
+ ],
+ "history_heading": "『SEVENTEEN TV』から兵役の時期までの歩み",
+ "history": [
+  [
+   "2012年",
+   "ネット番組『SEVENTEEN TV』が始まり、今の13人が選ばれていく（<a href=\"https://www.thefirsttimes.jp/column/0000449129/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2015年5月",
+   "26日、ミニアルバム「17 CARAT」で韓国デビュー（<a href=\"https://www.seventeen-17.jp/pages/profile\" target=\"_blank\" rel=\"noopener\">公式サイト</a>）"
+  ],
+  [
+   "2018年5月",
+   "30日、JAPAN 1ST MINI ALBUM「WE MAKE YOU」で日本デビュー（<a href=\"https://mdpr.jp/k-enta/detail/1748600\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://www.thefirsttimes.jp/column/0000449129/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2025年12月",
+   "ワールドツアー日本公演（愛知・大阪・東京・福岡の10公演）を終える。約42万人（<a href=\"https://www.thefirsttimes.jp/report/0000739137/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2026年5月",
+   "東京ドーム・京セラドーム大阪でファンミーティング「YAKUSOKU」。兵役中の4人を除く9人で（<a href=\"https://mdpr.jp/k-enta/detail/4782947\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2026年6月",
+   "25日、JEONGHANが兵役を終える（<a href=\"https://mdpr.jp/k-enta/detail/4827164\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2026年8月〜10月",
+   "VERNON（8月20日）・DK（9月8日）・MINGYU（9月10日）が兵役に。SEUNGKWANとDINOは10月26日に入隊予定と発表（<a href=\"https://mdpr.jp/k-enta/detail/4827164\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2026年11月",
+   "JEONGHANとJOSHUAのユニットJxJが、ベルーナドームで初の単独日本公演。2日間で6万2000人（<a href=\"https://realsound.jp/2026/11/post-2592964.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ]
+ ],
+ "quotes": [
+  {
+   "text": "CARATがよそ見をしないようにメンバーの分まで一生懸命活動するS.COUPSになりたいと思います",
+   "who": "S.COUPS（東京ドームのファンミーティングで）",
+   "src": "モデルプレス",
+   "url": "https://mdpr.jp/k-enta/detail/4782947",
+   "date": "2026年5月"
+  },
+  {
+   "text": "僕にとってもかけがえのない大切な時間になりました。",
+   "who": "JEONGHAN（JxJのベルーナドーム公演で）",
+   "src": "モデルプレス",
+   "url": "https://mdpr.jp/k-enta/detail/4881458",
+   "date": "2026年11月"
+  },
+  {
+   "text": "SEVENTEENとCARAT永遠に一緒に行こう！",
+   "who": "DK（東京ドームのファンミーティングで）",
+   "src": "モデルプレス",
+   "url": "https://mdpr.jp/k-enta/detail/4782947",
+   "date": "2026年5月"
+  }
+ ],
+ "videos": [
+  {
+   "id": "z8NMUz-dfdA",
+   "title": "消費期限",
+   "sub": "Official MV（HYBE LABELS）"
+  },
+  {
+   "id": "pS57UX6s-xw",
+   "title": "THUNDER",
+   "sub": "Official MV（HYBE LABELS）"
+  }
+ ],
+ "youtube": "https://www.youtube.com/c/SEVENTEENJapanofficialYoutube/",
+ "live_html": "JEONGHANとJOSHUAのユニット<b>JxJ</b>の『JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN』追加公演が、2027年1月13日・14日に神奈川・Kアリーナ横浜で行われます（<a href=\"https://realsound.jp/2026/11/post-2592964.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。チケットの一般発売は2026年12月26日13:00からと案内されています（<a href=\"https://www.seventeen-17.jp/posts/information/iqjvhi\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。",
+ "food": [
+  {
+   "who": "MINGYU",
+   "html": "2025年12月の東京ドーム公演で、京セラドーム大阪公演の翌日から東京に3日間いたと話し、「蕎麦とラーメンと焼き肉ととんかつと…」と食べた物を挙げた（<a href=\"https://mdpr.jp/k-enta/detail/4695193\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  },
+  {
+   "who": "MINGYU",
+   "html": "2026年5月のインタビューで、東京の有名なお寿司屋さんで「おまかせコース」を食べ、「本当に美味しくて幸せでした」と話した（店名は書かれていない。<a href=\"https://mdpr.jp/interview/detail/4785168\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  }
+ ],
+ "faq": [
+  {
+   "q": "SEVENTEENの読み方は？",
+   "a": "「セブンティーン」です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "SEVENTEENのメンバーは何人？",
+   "a": "13人です。S.COUPS・JEONGHAN・JOSHUA・JUN・HOSHI・WONWOO・WOOZI・THE 8・MINGYU・DK・SEUNGKWAN・VERNON・DINO（公式サイト）。"
+  },
+  {
+   "q": "グループ名の意味は？",
+   "a": "「13人のメンバー＋3つのユニット＋1つのチーム＝17」という意味です（公式サイト）。"
+  },
+  {
+   "q": "リーダーは？",
+   "a": "統括リーダーはS.COUPSです。VOCAL TEAMのリーダーはWOOZI、HIPHOP TEAMはS.COUPS、PERFORMANCE TEAMはHOSHIです（公式サイト）。"
+  },
+  {
+   "q": "SEVENTEENの日本デビューはいつ？",
+   "a": "2018年5月30日です。JAPAN 1ST MINI ALBUM「WE MAKE YOU」を出しました（モデルプレス・THE FIRST TIMES）。"
+  },
+  {
+   "q": "兵役中のメンバーは？",
+   "a": "2026年8月の発表では、WONWOO（2025年4月から）・WOOZI・HOSHI（2025年9月から）が兵役中で、VERNON（8月20日）・DK（9月8日）・MINGYU（9月10日）が兵役に就き、SEUNGKWANとDINOは10月26日に入隊予定です。JEONGHANは2026年6月25日に兵役を終えました（モデルプレス）。"
+  },
+  {
+   "q": "ファンの呼び名は？",
+   "a": "「CARAT（カラット）」です（THE FIRST TIMES）。"
+  }
+ ],
+ "sources": [
+  {
+   "label": "SEVENTEEN Japan公式サイト（プロフィール・生年月日・チーム）",
+   "url": "https://www.seventeen-17.jp/pages/profile"
+  },
+  {
+   "label": "SEVENTEEN Japan公式サイト（お知らせ）",
+   "url": "https://www.seventeen-17.jp/posts/information"
+  },
+  {
+   "label": "SEVENTEEN Japan公式サイト（JxJ追加公演の一般発売）",
+   "url": "https://www.seventeen-17.jp/posts/information/iqjvhi"
+  },
+  {
+   "label": "THE FIRST TIMES（SEVENTEEN解説・2024年7月）",
+   "url": "https://www.thefirsttimes.jp/column/0000449129/"
+  },
+  {
+   "label": "モデルプレス（日本デビューの発表・2018年2月）",
+   "url": "https://mdpr.jp/k-enta/detail/1748600"
+  },
+  {
+   "label": "モデルプレス（兵役の状況・2026年8月）",
+   "url": "https://mdpr.jp/k-enta/detail/4827164"
+  },
+  {
+   "label": "モデルプレス（SEUNGKWAN・DINOの入隊・2026年10月）",
+   "url": "https://mdpr.jp/k-enta/detail/4865825"
+  },
+  {
+   "label": "モデルプレス（東京ドームのファンミーティング・2026年5月）",
+   "url": "https://mdpr.jp/k-enta/detail/4782947"
+  },
+  {
+   "label": "THE FIRST TIMES（ワールドツアー日本公演・2025年12月）",
+   "url": "https://www.thefirsttimes.jp/report/0000739137/"
+  },
+  {
+   "label": "Real Sound（JxJの追加公演・2026年11月）",
+   "url": "https://realsound.jp/2026/11/post-2592964.html"
+  },
+  {
+   "label": "モデルプレス（JxJのベルーナドーム公演・2026年11月）",
+   "url": "https://mdpr.jp/k-enta/detail/4881458"
+  },
+  {
+   "label": "モデルプレス（MINGYUの東京滞在・2025年12月）",
+   "url": "https://mdpr.jp/k-enta/detail/4695193"
+  },
+  {
+   "label": "モデルプレス（MINGYUのインタビュー・2026年5月）",
+   "url": "https://mdpr.jp/interview/detail/4785168"
+  }
+ ],
+ "same_as": [
+  "https://www.seventeen-17.jp/",
+  "https://www.youtube.com/c/SEVENTEENJapanofficialYoutube/",
+  "https://www.youtube.com/user/pledis17"
+ ],
+ "checked_at": "2026-12-22",
+ "research_notes": "seventeen-17.jp は robots.txt が404（制限なし）で読める。プロフィールページに名前の読み・生年月日・チームがある（出身・メンバーカラーはない）。呼び名「セブチ」はモデルプレスの記事タイトル（冠番組「セブチの休日」・「セブチ公式キャラ」）で使われている。兵役の状況は2026年8月10日のモデルプレス（Weverseの発表）が基準。SEUNGKWAN・DINOは10月27日の記事でも「入隊する予定」の書き方。WONWOOの兵役がいつ終わるかは確かめていない。JUNは中国での活動と並行と報じられるが、詳しく確かめていない。2025年の日本公演の会場は福岡（みずほPayPayドーム福岡 12月20日・21日）のみ記事で確認。公式YouTube動画はHYBE LABELSのチャンネル（公式サイトに埋め込み）。公式サイトに応援方法のページ（/posts/call）がある。2026年12月14日に Ryosuke Yamada & JEONGHAN「Afterglow」配信（公式のお知らせ。山田涼介はHey! Say! JUMP）。ユニットはJxJ（JEONGHAN・JOSHUA）・CxM（S.COUPS・MINGYU）・DxS・BSSなど（公式のディスコグラフィ）。hochi.news は ClaudeBot を断っているので読んでいない。"
+}

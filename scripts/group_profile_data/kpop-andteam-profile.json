@@ -1,0 +1,295 @@
+{
+ "slug": "kpop-andteam-profile",
+ "group": "kpop_andteam",
+ "color": "#334155",
+ "name": "&TEAM",
+ "official_name": "&TEAM",
+ "yomi": "えんてぃーむ",
+ "nick": [],
+ "title": "&TEAM（エンティーム）メンバー9人の名前・読み方・誕生日・出身｜HYBEの日本発グループ、初ドームから全国ツアーへ",
+ "description": "&TEAM（エンティーム）のメンバーは、EJ・FUMA・K・NICHOLAS・YUMA・JO・HARUA・TAKI・MAKIの9人。オーディション「&AUDITION - The Howling -」から生まれ、2022年12月7日に日本デビュー。読み方・誕生日・出身、初のドーム公演とアリーナツアーまで、公式と大手報道で確かめた事実だけでまとめました。",
+ "summary": [
+  "&TEAMは、オーディション番組「&AUDITION - The Howling -」から生まれた9人組。HYBE LABELS JAPAN（今のYX LABELS）のはじめてのグローバルグループ（THE FIRST TIMES）",
+  "日本デビューは2022年12月7日のDebut EP『First Howling : ME』。2025年10月に韓国1st Mini Album『Back to Life』で韓国でもデビューした（THE FIRST TIMES・モデルプレス）",
+  "2025年に紅白歌合戦に初出場し、日本レコード大賞の特別国際音楽賞を受けた（モデルプレス）",
+  "2026年9月にベルーナドームで初の単独ドーム公演。10月からグループ最大の18都市41公演のツアー（THE FIRST TIMES）"
+ ],
+ "answer": "<b>&TEAM（エンティーム）のメンバーは9人です。</b>EJ（ウィジュ）・FUMA（フウマ）・K（ケイ）・NICHOLAS（ニコラス）・YUMA（ユウマ）・JO（ジョウ）・HARUA（ハルア）・TAKI（タキ）・MAKI（マキ）。HYBEの日本のレーベル所属で、2022年12月7日に日本でデビューしました（<a href=\"https://www.andteam-official.jp/profile\" target=\"_blank\" rel=\"noopener\">公式サイト</a>・<a href=\"https://www.thefirsttimes.jp/column/0000354421/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://mdpr.jp/news/detail/4704182\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+ "lead": [
+  "&TEAMは、オーディション番組「&AUDITION - The Howling -」から生まれたグループです。グループ名には、それぞれの個性を持つ9人がひとつのチームとなり、多様な世界を結びつけるという思いが込められています（<a href=\"https://www.thefirsttimes.jp/column/0000354421/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "ファンの呼び名は「LUNÉ（ルネ）」で、「Light Up New Energy」から来ています（<a href=\"https://www.thefirsttimes.jp/column/0000354421/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。メンバーは日本出身が中心で、リーダーのEJは韓国、NICHOLASは台湾の出身です（<a href=\"https://mdpr.jp/news/detail/4704182\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>・<a href=\"https://mdpr.jp/k-enta/detail/2945385\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "2026年9月5日・6日のベルーナドーム公演が初の単独ドーム公演で、その場で18都市41公演という、グループで最も大きなツアー「Mark on You」が発表されました（<a href=\"https://www.thefirsttimes.jp/report/0000877294/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。ツアーは10月にオーディションのファイナルの会場だった東京ガーデンシアターで始まりました（<a href=\"https://www.thefirsttimes.jp/report/0000900886/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。"
+ ],
+ "members_heading": "9人のメンバーの名前・読み方・誕生日・出身",
+ "members_note": "並びは<a href=\"https://www.andteam-official.jp/profile\" target=\"_blank\" rel=\"noopener\">公式プロフィール</a>の順。読みは<a href=\"https://mdpr.jp/news/detail/4704182\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>、生年月日は<a href=\"https://www.thefirsttimes.jp/column/0000354421/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES（解説）</a>と<a href=\"https://www.thefirsttimes.jp/news/0000917287/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES（2026年11月）</a>、出身は<a href=\"https://www.thefirsttimes.jp/news/0000917287/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>（FUMA・HARUA）・<a href=\"https://mdpr.jp/k-enta/detail/2945385\" target=\"_blank\" rel=\"noopener\">モデルプレス（2022年1月）</a>（K・TAKI・NICHOLAS・EJ）より。YUMA・JO・MAKIの出身は見つかりませんでした。<b>メンバーカラーは、公式サイトと大手報道では確かめられませんでした。</b>",
+ "members": [
+  {
+   "name": "EJ",
+   "yomi": "うぃじゅ",
+   "birth": "2002-09-07",
+   "from": "韓国",
+   "color": "",
+   "note": "リーダー。メンバーでただ1人の韓国出身"
+  },
+  {
+   "name": "FUMA",
+   "yomi": "ふうま",
+   "birth": "1998-06-29",
+   "from": "静岡県",
+   "color": "",
+   "note": "サブリーダー"
+  },
+  {
+   "name": "K",
+   "yomi": "けい",
+   "birth": "1997-10-21",
+   "from": "日本",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "NICHOLAS",
+   "yomi": "にこらす",
+   "birth": "2002-07-09",
+   "from": "台湾",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "YUMA",
+   "yomi": "ゆうま",
+   "birth": "2004-02-07",
+   "from": "",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "JO",
+   "yomi": "じょう",
+   "birth": "2004-07-08",
+   "from": "",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "HARUA",
+   "yomi": "はるあ",
+   "birth": "2005-05-01",
+   "from": "長野県",
+   "color": "",
+   "note": ""
+  },
+  {
+   "name": "TAKI",
+   "yomi": "たき",
+   "birth": "2005-05-04",
+   "from": "日本",
+   "color": "",
+   "note": "ムードメーカー"
+  },
+  {
+   "name": "MAKI",
+   "yomi": "まき",
+   "birth": "2006-02-17",
+   "from": "",
+   "color": "",
+   "note": "いちばん年下。日本とドイツにルーツがある"
+  }
+ ],
+ "former": [],
+ "card": {
+  "label": "YX LABELS（HYBE）",
+  "count": "9人",
+  "facts": [
+   [
+    "結成",
+    "オーディション「&AUDITION - The Howling -」"
+   ],
+   [
+    "日本デビュー",
+    "2022年12月7日（Debut EP『First Howling : ME』）"
+   ],
+   [
+    "韓国デビュー",
+    "2025年10月（KR 1st Mini Album『Back to Life』）"
+   ],
+   [
+    "事務所",
+    "YX LABELS（旧 HYBE LABELS JAPAN。公式サイトの表記）"
+   ],
+   [
+    "ファンの呼び名",
+    "LUNÉ（ルネ）"
+   ],
+   [
+    "公式",
+    "<a href=\"https://www.andteam-official.jp/\" target=\"_blank\" rel=\"noopener\">andteam-official.jp</a>・<a href=\"https://www.youtube.com/@andTEAM_official\" target=\"_blank\" rel=\"noopener\">YouTube</a>"
+   ]
+  ]
+ },
+ "nums": [
+  {
+   "n": "41",
+   "u": "公演",
+   "t": "ツアー「Mark on You」の公演数（18都市。THE FIRST TIMES）"
+  },
+  {
+   "n": "29",
+   "u": "曲",
+   "t": "2026年9月のベルーナドーム公演の曲数（ダブルアンコールを含む。THE FIRST TIMES）"
+  }
+ ],
+ "history_heading": "オーディションから初ドーム・全国ツアーまでの歩み",
+ "history": [
+  [
+   "2022年",
+   "オーディション番組「&AUDITION - The Howling -」でメンバーが決まる（<a href=\"https://www.thefirsttimes.jp/column/0000354421/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2022年12月",
+   "7日、Debut EP『First Howling : ME』で日本デビュー（<a href=\"https://www.thefirsttimes.jp/column/0000354421/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2025年10月",
+   "KR 1st Mini Album『Back to Life』で韓国デビュー（<a href=\"https://mdpr.jp/news/detail/4704182\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2025年12月",
+   "第67回日本レコード大賞で特別国際音楽賞、第76回紅白歌合戦に初出場（<a href=\"https://mdpr.jp/news/detail/4704182\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2026年9月",
+   "5日・6日、ベルーナドームで初の単独ドーム公演。18都市41公演のツアーを発表（<a href=\"https://www.thefirsttimes.jp/report/0000877294/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2026年10月",
+   "15日、ツアー「Mark on You」が東京ガーデンシアターで開幕（<a href=\"https://www.thefirsttimes.jp/report/0000900886/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2027年2月〜3月",
+   "アリーナ公演。GLION ARENA KOBE・IGアリーナ・ぴあアリーナMM・あなぶきアリーナ香川・マリンメッセ福岡 B館・セキスイハイムスーパーアリーナ（<a href=\"https://www.hybejapan-concert.com/statics/andteam_mark_on_you\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>）"
+  ]
+ ],
+ "quotes": [
+  {
+   "text": "今年が『コンサートの年』になると言っていた約束をやっと発表できてうれしいです",
+   "who": "MAKI（ベルーナドーム公演で）",
+   "src": "THE FIRST TIMES",
+   "url": "https://www.thefirsttimes.jp/report/0000877294/",
+   "date": "2026年9月"
+  },
+  {
+   "text": "僕たちが会いにいきます！",
+   "who": "K（ベルーナドーム公演で）",
+   "src": "THE FIRST TIMES",
+   "url": "https://www.thefirsttimes.jp/report/0000877294/",
+   "date": "2026年9月"
+  },
+  {
+   "text": "まさか自分が舞台に立つ側になるとは夢のようです",
+   "who": "HARUA（ベルーナドーム公演で）",
+   "src": "THE FIRST TIMES",
+   "url": "https://www.thefirsttimes.jp/report/0000877294/",
+   "date": "2026年9月"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8hU6P7MmRyk",
+   "title": "We on Fire",
+   "sub": "Official MV（HYBE LABELS）"
+  },
+  {
+   "id": "R9h2h6Fs0cY",
+   "title": "러브장（Love Jang）",
+   "sub": "Performance Video"
+  },
+  {
+   "id": "2TgntLCHojQ",
+   "title": "One Night Carnival",
+   "sub": "ステージ映像（ベルーナドーム「縁DAY」）"
+  },
+  {
+   "id": "E2Jq7OqCZw0",
+   "title": "Mark on Me",
+   "sub": "公式の応援方法"
+  }
+ ],
+ "youtube": "https://www.youtube.com/@andTEAM_official",
+ "live_html": "『2026-2027 &TEAM CONCERT TOUR 'Mark on You'』のアリーナ公演は、GLION ARENA KOBE（2027年2月3日・4日）・IGアリーナ（2月6日・7日）・ぴあアリーナMM（2月13日・14日）・あなぶきアリーナ香川（2月27日・28日）・マリンメッセ福岡 B館（3月20日〜22日）・セキスイハイムスーパーアリーナ（3月26日・27日）です（<a href=\"https://www.hybejapan-concert.com/statics/andteam_mark_on_you\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>）。チケットはローソン・ミニストップで発券する紙のチケットです（<a href=\"https://www.andteam-official.jp/news/e81e078a06d6\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。",
+ "food": [],
+ "faq": [
+  {
+   "q": "&TEAMの読み方は？",
+   "a": "「エンティーム」です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "&TEAMのメンバーは何人？",
+   "a": "9人です。EJ（ウィジュ）・FUMA（フウマ）・K（ケイ）・NICHOLAS（ニコラス）・YUMA（ユウマ）・JO（ジョウ）・HARUA（ハルア）・TAKI（タキ）・MAKI（マキ）（公式サイト・モデルプレス）。"
+  },
+  {
+   "q": "リーダーは？",
+   "a": "EJです。サブリーダーはFUMAです（モデルプレス）。"
+  },
+  {
+   "q": "&TEAMは日本のグループ？",
+   "a": "HYBEが日本で作ったグループで、HYBE LABELS JAPANのはじめてのグローバルグループです（THE FIRST TIMES）。2022年に日本でデビューし、2025年10月に韓国でもデビューしました（モデルプレス）。"
+  },
+  {
+   "q": "&TEAMのデビューはいつ？",
+   "a": "2022年12月7日です。Debut EP『First Howling : ME』を出しました（THE FIRST TIMES）。"
+  },
+  {
+   "q": "ファンの呼び名は？",
+   "a": "「LUNÉ（ルネ）」です。「Light Up New Energy」から来ています（THE FIRST TIMES）。"
+  },
+  {
+   "q": "紅白に出た？",
+   "a": "2025年の第76回NHK紅白歌合戦に初出場しました（モデルプレス）。"
+  }
+ ],
+ "sources": [
+  {
+   "label": "&TEAM公式サイト（プロフィール）",
+   "url": "https://www.andteam-official.jp/profile"
+  },
+  {
+   "label": "THE FIRST TIMES（&TEAMの解説・メンバーの生年月日）",
+   "url": "https://www.thefirsttimes.jp/column/0000354421/"
+  },
+  {
+   "label": "THE FIRST TIMES（FUMA・JO・HARUA・MAKIのプロフィール・2026年11月）",
+   "url": "https://www.thefirsttimes.jp/news/0000917287/"
+  },
+  {
+   "label": "モデルプレス（&TEAM入門・9人のプロフィール）",
+   "url": "https://mdpr.jp/news/detail/4704182"
+  },
+  {
+   "label": "モデルプレス（K・TAKI・NICHOLAS・EJの出身・2022年1月）",
+   "url": "https://mdpr.jp/k-enta/detail/2945385"
+  },
+  {
+   "label": "THE FIRST TIMES（ベルーナドーム公演・2026年9月）",
+   "url": "https://www.thefirsttimes.jp/report/0000877294/"
+  },
+  {
+   "label": "THE FIRST TIMES（ツアー「Mark on You」の初日・2026年10月）",
+   "url": "https://www.thefirsttimes.jp/report/0000900886/"
+  },
+  {
+   "label": "HYBE JAPAN（Mark on You 公演ページ）",
+   "url": "https://www.hybejapan-concert.com/statics/andteam_mark_on_you"
+  },
+  {
+   "label": "&TEAM公式（チケットの発券）",
+   "url": "https://www.andteam-official.jp/news/e81e078a06d6"
+  }
+ ],
+ "same_as": [
+  "https://www.andteam-official.jp/",
+  "https://www.youtube.com/@andTEAM_official"
+ ],
+ "checked_at": "2026-12-22",
+ "research_notes": "andteam-official.jp は robots.txt が404（制限なし）。公式プロフィールは名前の並びだけ。公式サイトのフッターは「© YX LABELS」。HYBE LABELS JAPAN が2025年2月14日にYX LABELSへ改名したことは海外報道（Soompi・Korea Times）で見たが、日本の大手報道では確かめていない（カードは公式サイトの表記として書いた）。JOの読みはモデルプレス・THE FIRST TIMES（2026年11月）で「ジョウ」、THE FIRST TIMESの解説コラムは「ジョー」で食い違い。新しいほうの「ジョウ」にした。MAKIの「日本とドイツのルーツ」はモデルプレス。K・TAKIの出身は「日本」（モデルプレス 2022年1月）で都道府県は不明。ファンの呼び名LUNÉは first_live_data がオリコンを出典にしていたが、オリコンは読まずTHE FIRST TIMESで確認。2025年11月にTAKIやEJ・K・JOが体調不良でイベントを欠席した報道（モデルプレス）はあるが、2026年の活動休止の報道は見つからなかった。モデルプレス入門記事（4704182）の日付は確かめていない（紅白2025・レコ大2025の記述から2025年12月ごろ）。食の発言は調べていない。"
+}
