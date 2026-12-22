@@ -1,0 +1,279 @@
+{
+ "slug": "daice-profile",
+ "group": "daice",
+ "color": "#2563eb",
+ "name": "Da-iCE",
+ "official_name": "Da-iCE",
+ "yomi": "ダイス",
+ "nick": [],
+ "title": "Da-iCE（ダイス）メンバー5人の名前・読み方・誕生日｜4オクターブのツインボーカル、初のドーム公演へ",
+ "description": "Da-iCE（ダイス）は、ボーカルの大野雄大・花村想太と、パフォーマーの工藤大輝・岩岡徹・和田颯の5人組。2011年1月17日結成、2014年1月15日にメジャーデビューし、今はavex traxに所属。5人の名前・読み方・誕生日・出身と、日本レコード大賞からはじめてのドーム公演までの歩みをまとめます。公式と大手報道で確かめた事実だけでまとめました。",
+ "summary": [
+  "メンバーはボーカルの大野雄大・花村想太、パフォーマーの工藤大輝・岩岡徹・和田颯の5人。2011年1月17日結成、2014年1月15日メジャーデビュー（Da-iCE公式）",
+  "2020年の「CITRUS」で2021年の第63回日本レコード大賞。2024年に「I wonder」でNHK紅白歌合戦に初出場（Da-iCE公式）",
+  "はじめての単独ドーム公演は2027年2月4日の東京ドームと、2月13日・14日の京セラドーム大阪（Da-iCE公式）"
+ ],
+ "answer": "<b>Da-iCE（ダイス）のメンバーは5人です。</b>ボーカルの大野雄大（おおの ゆうだい）・花村想太（はなむら そうた）と、パフォーマーの工藤大輝（くどう たいき）・岩岡徹（いわおか とおる）・和田颯（わだ はやて）。2011年1月17日に結成し、2014年1月15日にユニバーサルシグマからメジャーデビュー、2020年8月からavex traxに所属しています（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式プロフィール</a>）。",
+ "lead": [
+  "Da-iCEは、4オクターブのツインボーカルが特徴の5人組です。名前は「DANCE」とサイコロの「DICE」を合わせた言葉で、メンバー5人（5面）にファンを加えた6面で「Da-iCE」になる、という意味があります。渋谷の小さなクラブで活動を始め、年間100本以上のライブをしていました（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）。",
+  "2020年11月の「CITRUS」は2021年の第63回日本レコード大賞を受け、2024年の「I wonder」でNHK紅白歌合戦に初出場しました（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）。「CITRUS」は2026年12月7日付のオリコン週間ストリーミングランキングで国内の累積再生数5億回を超えています（<a href=\"https://www.thefirsttimes.jp/news/0000929856/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "2026年4月26日、アリーナツアー「TERMiNaL」のファイナルで、はじめての単独ドーム公演が発表されました（<a href=\"https://www.thefirsttimes.jp/report/0000802070/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。秋の7年ぶりのホールツアーは12月15日の札幌文化芸術劇場 hitaruで全22公演を終え、2027年1月15日のデビュー記念日にベストアルバム『Da-iCE BEST2』を出します（<a href=\"https://www.thefirsttimes.jp/report/0000938822/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。"
+ ],
+ "members_heading": "5人のメンバーの名前・読み方・誕生日・出身",
+ "members_note": "メンバーと担当（ボーカル・パフォーマー）、並びは<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式プロフィール</a>。読み方・誕生日・出身地は<a href=\"https://thetv.jp/person/2000001841/\" target=\"_blank\" rel=\"noopener\">ザテレビジョンの人物ページ</a>（各メンバーのページ。2026年12月22日確認）。<b>メンバーカラー</b>は、公式サイトに案内がなく、大手報道でも見つかりませんでした。",
+ "members": [
+  {
+   "name": "工藤大輝",
+   "yomi": "くどう たいき",
+   "birth": "1987-06-28",
+   "from": "北海道",
+   "color": "",
+   "note": "パフォーマー。リーダー（ザテレビジョン）"
+  },
+  {
+   "name": "岩岡徹",
+   "yomi": "いわおか とおる",
+   "birth": "1987-06-06",
+   "from": "千葉県",
+   "color": "",
+   "note": "パフォーマー"
+  },
+  {
+   "name": "大野雄大",
+   "yomi": "おおの ゆうだい",
+   "birth": "1989-04-01",
+   "from": "愛知県",
+   "color": "",
+   "note": "ボーカル"
+  },
+  {
+   "name": "花村想太",
+   "yomi": "はなむら そうた",
+   "birth": "1990-08-15",
+   "from": "兵庫県",
+   "color": "",
+   "note": "ボーカル"
+  },
+  {
+   "name": "和田颯",
+   "yomi": "わだ はやて",
+   "birth": "1994-02-03",
+   "from": "群馬県",
+   "color": "",
+   "note": "パフォーマー"
+  }
+ ],
+ "card": {
+  "label": "avex trax",
+  "count": "5人",
+  "facts": [
+   [
+    "結成",
+    "2011年1月17日"
+   ],
+   [
+    "メジャーデビュー",
+    "2014年1月15日（ユニバーサルシグマ）"
+   ],
+   [
+    "レーベル",
+    "avex trax（2020年8月から）"
+   ],
+   [
+    "ファンの呼び名",
+    "6面（モデルプレス）"
+   ],
+   [
+    "公式",
+    "<a href=\"https://da-ice.jp/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式サイト</a>"
+   ]
+  ]
+ },
+ "nums": [
+  {
+   "n": "5",
+   "u": "億回",
+   "t": "「CITRUS」の国内累積再生数（2026年12月7日付 オリコン週間ストリーミングランキング。THE FIRST TIMES）"
+  },
+  {
+   "n": "22",
+   "u": "公演",
+   "t": "7年ぶりのホールツアー「DAY HALL PHASE 2026」（2026年12月15日に完走。THE FIRST TIMES）"
+  },
+  {
+   "n": "3",
+   "u": "公演",
+   "t": "はじめての単独ドーム公演（東京ドーム1・京セラドーム大阪2。Da-iCE公式）"
+  }
+ ],
+ "history_heading": "渋谷のクラブからドーム公演までの歩み",
+ "history": [
+  [
+   "2011年1月",
+   "17日、5人で結成。渋谷の小さなクラブで活動を始める（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）"
+  ],
+  [
+   "2014年1月",
+   "15日、ユニバーサルシグマからメジャーデビュー（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）"
+  ],
+  [
+   "2017年1月",
+   "日本武道館公演（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）"
+  ],
+  [
+   "2020年8月",
+   "avex traxへ移籍。移籍第1弾シングル『DREAMIN' ON』はTVアニメ「ONE PIECE」の主題歌（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）"
+  ],
+  [
+   "2021年",
+   "2020年11月の「CITRUS」で第63回日本レコード大賞（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）"
+  ],
+  [
+   "2024年",
+   "「I wonder」で第66回日本レコード大賞 優秀作品賞。NHK紅白歌合戦に初出場（<a href=\"https://da-ice.jp/profile/\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）"
+  ],
+  [
+   "2025年11月",
+   "アリーナツアー「EntranCE」のファイナル。さいたまスーパーアリーナに約2万人（<a href=\"https://mdpr.jp/music/detail/4678733\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
+  ],
+  [
+   "2026年4月",
+   "26日、アリーナツアー「TERMiNaL」のファイナルで、はじめての単独ドーム公演を発表（<a href=\"https://www.thefirsttimes.jp/report/0000802070/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2026年12月",
+   "15日、7年ぶりのホールツアー全22公演を札幌で完走（<a href=\"https://www.thefirsttimes.jp/report/0000938822/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。「CITRUS」が国内累積再生数5億回を超える（<a href=\"https://www.thefirsttimes.jp/news/0000929856/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ],
+  [
+   "2027年1月",
+   "15日、ベストアルバム『Da-iCE BEST2』を発売予定（<a href=\"https://www.thefirsttimes.jp/report/0000938822/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）"
+  ]
+ ],
+ "quotes": [
+  {
+   "text": "過去最大の覚悟を僕たちは決めました。この覚悟を受け取りに来てくれたらうれしいです",
+   "who": "和田颯（「TERMiNaL」ファイナル・ドーム公演の発表）",
+   "src": "THE FIRST TIMES",
+   "url": "https://www.thefirsttimes.jp/report/0000802070/",
+   "date": "2026年4月"
+  },
+  {
+   "text": "もっともっと広い景色を皆さんと見たい",
+   "who": "大野雄大（「TERMiNaL」ファイナル）",
+   "src": "THE FIRST TIMES",
+   "url": "https://www.thefirsttimes.jp/report/0000802070/",
+   "date": "2026年4月"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jqTdsxWc7p4",
+   "title": "CITRUS",
+   "sub": "Da-iCE DAY 2025 DAY1"
+  },
+  {
+   "id": "3YwwPX8gxZ0",
+   "title": "スターマイン",
+   "sub": "Live Video"
+  },
+  {
+   "id": "n8bdqN7SBSY",
+   "title": "TERMINAL",
+   "sub": "ARENA TOUR 2026 -TERMiNaL-"
+  },
+  {
+   "id": "BUgHJkSH454",
+   "title": "ノンフィクションズ",
+   "sub": "ARENA TOUR 2025 -EntranCE-"
+  }
+ ],
+ "youtube": "https://www.youtube.com/@Da_iCE_Official",
+ "live_html": "<b>Da-iCE DAY DOME PHASE 2027</b>（はじめての単独ドーム公演）：2027年2月4日 東京ドーム（開場16:00・開演18:00）、2月13日 京セラドーム大阪（開場15:00・開演17:00）、2月14日 京セラドーム大阪（開場13:00・開演15:00）（<a href=\"https://da-ice.jp/schedule/tour.php?id=1003011\" target=\"_blank\" rel=\"noopener\">Da-iCE公式</a>）。",
+ "food": [],
+ "faq": [
+  {
+   "q": "Da-iCEの読み方は？",
+   "a": "「ダイス」です。「DANCE」とサイコロの「DICE」を合わせた言葉です（Da-iCE公式）。"
+  },
+  {
+   "q": "Da-iCEのメンバーは何人？",
+   "a": "5人です。ボーカルの大野雄大・花村想太と、パフォーマーの工藤大輝・岩岡徹・和田颯です（Da-iCE公式）。"
+  },
+  {
+   "q": "Da-iCEのデビューはいつ？",
+   "a": "2011年1月17日に結成し、2014年1月15日にユニバーサルシグマからメジャーデビューしました（Da-iCE公式）。"
+  },
+  {
+   "q": "Da-iCEの所属レーベルは？",
+   "a": "2020年8月からavex traxです（Da-iCE公式）。"
+  },
+  {
+   "q": "Da-iCEのファンの呼び名は？",
+   "a": "「6面」です。5人（5面）にファンを加えた6面で「Da-iCE」になる、という意味があります（Da-iCE公式・モデルプレス）。"
+  },
+  {
+   "q": "Da-iCEにメンバーカラーはある？",
+   "a": "公式サイトにメンバーカラーの案内はなく、大手報道でも見つかりませんでした。"
+  },
+  {
+   "q": "Da-iCEのドーム公演はいつ？",
+   "a": "はじめての単独ドーム公演は、2027年2月4日の東京ドームと、2月13日・14日の京セラドーム大阪です（Da-iCE公式）。"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Da-iCE公式（プロフィール。2026年12月22日確認）",
+   "url": "https://da-ice.jp/profile/"
+  },
+  {
+   "label": "Da-iCE公式（DAY DOME PHASE 2027）",
+   "url": "https://da-ice.jp/schedule/tour.php?id=1003011"
+  },
+  {
+   "label": "ザテレビジョン（工藤大輝の人物ページ）",
+   "url": "https://thetv.jp/person/2000015446/"
+  },
+  {
+   "label": "ザテレビジョン（岩岡徹の人物ページ）",
+   "url": "https://thetv.jp/person/2000015447/"
+  },
+  {
+   "label": "ザテレビジョン（大野雄大の人物ページ）",
+   "url": "https://thetv.jp/person/2000015448/"
+  },
+  {
+   "label": "ザテレビジョン（花村想太の人物ページ）",
+   "url": "https://thetv.jp/person/2000015449/"
+  },
+  {
+   "label": "ザテレビジョン（和田颯の人物ページ）",
+   "url": "https://thetv.jp/person/2000015450/"
+  },
+  {
+   "label": "THE FIRST TIMES（ARENA TOUR 2026 -TERMiNaL- ファイナル。2026年4月）",
+   "url": "https://www.thefirsttimes.jp/report/0000802070/"
+  },
+  {
+   "label": "THE FIRST TIMES（DAY HALL PHASE 2026 完走。2026年12月）",
+   "url": "https://www.thefirsttimes.jp/report/0000938822/"
+  },
+  {
+   "label": "THE FIRST TIMES（「CITRUS」国内累積再生数5億回。2026年12月2日）",
+   "url": "https://www.thefirsttimes.jp/news/0000929856/"
+  },
+  {
+   "label": "モデルプレス（ARENA TOUR 2025 -EntranCE- ファイナル）",
+   "url": "https://mdpr.jp/music/detail/4678733"
+  },
+  {
+   "label": "Da-iCE 公式YouTubeチャンネル",
+   "url": "https://www.youtube.com/@Da_iCE_Official"
+  }
+ ],
+ "same_as": [
+  "https://da-ice.jp/",
+  "https://www.youtube.com/@Da_iCE_Official"
+ ],
+ "checked_at": "2026-12-22",
+ "research_notes": "da-ice.jp は robots.txt で Crawl-delay 30。今回はプロフィールを1回だけ読んだ（ドーム公演の時刻はこのリポジトリの first_live_data/daice.json の確認済みの事実を使用）。生年月日・出身地・読みはザテレビジョンの人物ページ（5人分、3秒以上あけて読んだ）。工藤大輝をリーダーとするのはザテレビジョン（公式プロフィールには書かれていない）。メンバーカラーは見つからなかった。food は報道で確かめた食の発言が見つからず空。THE FIRST TIMES の5億回の記事は公開日（12月2日）と集計の付け（12月7日付）がずれて見えるが、オリコンの週間ランキングは翌週の日付で付けるのが通常なので記事のまま「12月7日付」とした。videos は oEmbed で @Da_iCE_Official の動画と確認（MV ではなくライブ映像）。"
+}
