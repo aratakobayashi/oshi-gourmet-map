@@ -1687,5 +1687,245 @@
    "2027年9月 日本武道館"
   ],
   "color": "#ea580c"
+ },
+ "agroup-profile": {
+  "label": "グループ紹介",
+  "title": "Aぇ! group",
+  "sub": "メンバー4人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "えぇぐるーぷ"
+  ],
+  "color": "#ea580c"
+ },
+ "befirst-profile": {
+  "label": "グループ紹介",
+  "title": "BE:FIRST",
+  "sub": "メンバー6人・読み方・歩み",
+  "chips": [
+   "BMSG",
+   "ビーファースト"
+  ],
+  "color": "#111827"
+ },
+ "candytune-profile": {
+  "label": "グループ紹介",
+  "title": "CANDY TUNE",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "アソビシステム（KAWAII LAB.）",
+   "キャンディーチューン"
+  ],
+  "color": "#ec4899"
+ },
+ "chotokkyu-profile": {
+  "label": "グループ紹介",
+  "title": "超特急",
+  "sub": "メンバー9人・読み方・歩み",
+  "chips": [
+   "スターダストプロモーション",
+   "ちょうとっきゅう"
+  ],
+  "color": "#1d4ed8"
+ },
+ "cutiestreet-profile": {
+  "label": "グループ紹介",
+  "title": "CUTIE STREET",
+  "sub": "メンバー8人・読み方・歩み",
+  "chips": [
+   "アソビシステム（KAWAII LAB.）",
+   "キューティストリート"
+  ],
+  "color": "#f472b6"
+ },
+ "equal-love-profile": {
+  "label": "グループ紹介",
+  "title": "=LOVE",
+  "sub": "メンバー10人・読み方・歩み",
+  "chips": [
+   "代々木アニメーション学院",
+   "イコールラブ"
+  ],
+  "color": "#f43f5e"
+ },
+ "fruitszipper-profile": {
+  "label": "グループ紹介",
+  "title": "FRUITS ZIPPER",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "アソビシステム（KAWAII LAB.）",
+   "フルーツジッパー"
+  ],
+  "color": "#f472b6"
+ },
+ "hana-profile": {
+  "label": "グループ紹介",
+  "title": "HANA",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "BMSG（B-BRAVE）",
+   "ハナ"
+  ],
+  "color": "#c026d3"
+ },
+ "heysayjump-profile": {
+  "label": "グループ紹介",
+  "title": "Hey! Say! JUMP",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "ヘイセイジャンプ"
+  ],
+  "color": "#ef4444"
+ },
+ "hinatazaka46-profile": {
+  "label": "グループ紹介",
+  "title": "日向坂46",
+  "sub": "メンバー・期生・キャプテン・歩み",
+  "chips": [
+   "坂道シリーズ",
+   "ひなたざかフォーティーシックス"
+  ],
+  "color": "#f59e0b"
+ },
+ "ini-profile": {
+  "label": "グループ紹介",
+  "title": "INI",
+  "sub": "メンバー11人・読み方・歩み",
+  "chips": [
+   "LAPONE ENTERTAINMENT",
+   "あいえぬあい"
+  ],
+  "color": "#dc2626"
+ },
+ "jo1-profile": {
+  "label": "グループ紹介",
+  "title": "JO1",
+  "sub": "メンバー9人・読み方・歩み",
+  "chips": [
+   "LAPONE ENTERTAINMENT",
+   "じぇいおーわん"
+  ],
+  "color": "#2563eb"
+ },
+ "jsb3-profile": {
+  "label": "グループ紹介",
+  "title": "三代目 J SOUL BROTHERS",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "LDH JAPAN",
+   "さんだいめ じぇい そうる ぶらざーず"
+  ],
+  "color": "#1e3a8a"
+ },
+ "kingprince-profile": {
+  "label": "グループ紹介",
+  "title": "King & Prince",
+  "sub": "メンバー2人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "キングアンドプリンス"
+  ],
+  "color": "#f472b6"
+ },
+ "kpop-straykids-profile": {
+  "label": "グループ紹介",
+  "title": "Stray Kids",
+  "sub": "メンバー8人・読み方・歩み",
+  "chips": [
+   "JYPエンターテインメント",
+   "すとれいきっず"
+  ],
+  "color": "#1e293b"
+ },
+ "milk-profile": {
+  "label": "グループ紹介",
+  "title": "M!LK",
+  "sub": "メンバー5人・読み方・歩み",
+  "chips": [
+   "スターダストプロモーション",
+   "ミルク"
+  ],
+  "color": "#16a34a"
+ },
+ "naniwa-profile": {
+  "label": "グループ紹介",
+  "title": "なにわ男子",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "なにわだんし"
+  ],
+  "color": "#f97316"
+ },
+ "nogizaka46-profile": {
+  "label": "グループ紹介",
+  "title": "乃木坂46",
+  "sub": "メンバー・期生・キャプテン・歩み",
+  "chips": [
+   "坂道シリーズ",
+   "のぎざかフォーティーシックス"
+  ],
+  "color": "#0ea5e9"
+ },
+ "numberi-profile": {
+  "label": "グループ紹介",
+  "title": "Number_i",
+  "sub": "メンバー3人・読み方・歩み",
+  "chips": [
+   "TOBE",
+   "ナンバーアイ"
+  ],
+  "color": "#111827"
+ },
+ "rampage-profile": {
+  "label": "グループ紹介",
+  "title": "THE RAMPAGE",
+  "sub": "メンバー16人・読み方・歩み",
+  "chips": [
+   "LDH JAPAN",
+   "ランペ"
+  ],
+  "color": "#b91c1c"
+ },
+ "sakurazaka46-profile": {
+  "label": "グループ紹介",
+  "title": "櫻坂46",
+  "sub": "メンバー・期生・キャプテン・歩み",
+  "chips": [
+   "坂道シリーズ",
+   "さくらざかフォーティーシックス"
+  ],
+  "color": "#e11d48"
+ },
+ "sixtones-profile": {
+  "label": "グループ紹介",
+  "title": "SixTONES",
+  "sub": "メンバー6人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "ストーンズ"
+  ],
+  "color": "#7c3aed"
+ },
+ "snowman-profile": {
+  "label": "グループ紹介",
+  "title": "Snow Man",
+  "sub": "メンバー9人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "スノーマン"
+  ],
+  "color": "#3b82f6"
+ },
+ "travisjapan-profile": {
+  "label": "グループ紹介",
+  "title": "Travis Japan",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "トラビス・ジャパン"
+  ],
+  "color": "#0d9488"
  }
 }
