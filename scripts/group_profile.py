@@ -82,8 +82,9 @@ def member_guides():
         if not os.path.exists(os.path.join(ROOT, '_guides', f'{slug}.html')):
             continue
         d = json.load(open(p, encoding='utf-8'))
-        if d.get('member'):
-            res[norm(d['member'])] = f'/guide/{slug}/'
+        for n in [d.get('member')] + (d.get('aliases') or []):
+            if n:
+                res[norm(n).lower()] = f'/guide/{slug}/'
     return res
 
 
@@ -186,7 +187,7 @@ def build(slug):
             pm = mem_posts.get(norm(m['name']))
             more = f' <a href="{pm}">{esc(m["name"])}が行ったお店</a>' if pm else ''
             yomi = f'（{esc(m["yomi"])}）' if m.get('yomi') else ''
-            mg = mem_guides.get(norm(m['name']))
+            mg = mem_guides.get(norm(m['name']).lower())
             nm = f'<a href="{mg}">{esc(m["name"])}</a>' if mg else esc(m['name'])
             b.append(f'  <li><span class="k">{esc(k)}</span><div><b>{nm}{yomi}</b><span>{line}{more}</span></div></li>')
         b.append('</ul>')
