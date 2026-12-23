@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 406" width="420" height="406" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<rect width="420" height="406" rx="18" fill="#F7F3EC"/>
+<text x="20" y="42" font-size="20" font-weight="800" fill="#241F1A" font-family="'Hiragino Mincho ProN','Noto Serif CJK JP','Noto Serif JP',serif">高見文寧が訪れたお店のジャンル</text>
+<text x="20" y="64" font-size="12" fill="#6B6258">推しグルメ巡礼MAPに登録されているお店10軒</text><text x="20" y="80" font-size="12" fill="#6B6258">（2026年12月23日時点）を数えました</text>
+<text x="20" y="126" font-size="15" font-weight="700" fill="#241F1A">スイーツ</text>
+<rect x="100" y="108" width="220" height="26" rx="8" fill="#db2777"/>
+<text x="328" y="127" font-size="16" font-weight="800" fill="#db2777">3軒</text>
+<text x="20" y="170" font-size="15" font-weight="700" fill="#241F1A">和食</text>
+<rect x="100" y="152" width="220" height="26" rx="8" fill="#15803d"/>
+<text x="328" y="171" font-size="16" font-weight="800" fill="#15803d">3軒</text>
+<text x="20" y="214" font-size="15" font-weight="700" fill="#241F1A">食事</text>
+<rect x="100" y="196" width="146" height="26" rx="8" fill="#2563eb"/>
+<text x="254" y="215" font-size="16" font-weight="800" fill="#2563eb">2軒</text>
+<text x="20" y="258" font-size="15" font-weight="700" fill="#241F1A">その他</text>
+<rect x="100" y="240" width="73" height="26" rx="8" fill="#64748b"/>
+<text x="181" y="259" font-size="16" font-weight="800" fill="#64748b">1軒</text>
+<text x="20" y="302" font-size="15" font-weight="700" fill="#241F1A">ラーメン</text>
+<rect x="100" y="284" width="73" height="26" rx="8" fill="#ca8a04"/>
+<text x="181" y="303" font-size="16" font-weight="800" fill="#ca8a04">1軒</text>
+<text x="20" y="338" font-size="14" font-weight="700" fill="#6B6258">訪れた場所</text>
+<rect x="20" y="352" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="34" y="370" font-size="14" fill="#241F1A">静岡</text><text x="190" y="370" font-size="14" font-weight="800" text-anchor="end" fill="#ca8a04">8軒</text>
+<rect x="216" y="352" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="230" y="370" font-size="14" fill="#241F1A">東京</text><text x="386" y="370" font-size="14" font-weight="800" text-anchor="end" fill="#ca8a04">2軒</text>
+</svg>

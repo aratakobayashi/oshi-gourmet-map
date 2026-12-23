@@ -93301,13 +93301,9 @@
     "lng": 130.408249,
     "source_video_title": "【福岡編完結✨】ライブ前夜の食事会🍲2組に別れて行動したのでお土産交換もしました!!😆",
     "visited_date": "2026-08-07",
-    "members": [
-      "金村美玖",
-      "渡辺莉奈"
-    ],
+    "members": [],
     "groups": [
-      "chotokkyu",
-      "hinatazaka46"
+      "chotokkyu"
     ],
     "group": "chotokkyu",
     "description": "超特急の公式YouTube「超チューバー」の福岡編（2026年8月）で、ライブ前夜の食事会に使われた博多の水炊き店。",
@@ -93317,7 +93313,7 @@
     "source_video_url": "https://www.youtube.com/watch?v=3Dx9th9KGfo",
     "visit_kind": "youtube",
     "program": "超チューバー（超特急公式YouTube）",
-    "qa_note": "タイトルは「2組に別れて行動」。概要欄の撮影協力で店は確認。出ているメンバーは概要欄・タイトルから確かめられず空のまま（動画で要確認）。"
+    "qa_note": "タイトルは「2組に別れて行動」。概要欄の撮影協力で店は確認。出ているメンバーは概要欄・タイトルから確かめられず空のまま（動画で要確認）。 日向坂46の2人が members に入っていたが出典がなく、超特急の動画なので外した（2026-12-23）。"
   },
   {
     "id": "chotokkyu-78a57703-20260410",

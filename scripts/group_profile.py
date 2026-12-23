@@ -191,6 +191,19 @@ def build(slug):
             nm = f'<a href="{mg}">{esc(m["name"])}</a>' if mg else esc(m['name'])
             b.append(f'  <li><span class="k">{esc(k)}</span><div><b>{nm}{yomi}</b><span>{line}{more}</span></div></li>')
         b.append('</ul>')
+    if not mem:
+        # メンバー表がないグループ（坂道など）でも、個人の紹介ページがあれば並べる
+        own = []
+        for gp in sorted(glob.glob(os.path.join(ROOT, '_guides', '*.html'))):
+            gs = os.path.basename(gp)[:-5]
+            if not os.path.exists(os.path.join(ROOT, 'scripts', 'profile_data', f'{gs}.json')):
+                continue
+            gt = open(gp, encoding='utf-8').read(3000)
+            if re.search(rf'^group: *["\']?{re.escape(g)}["\']?\s*$', gt, re.M):
+                pd = json.load(open(os.path.join(ROOT, 'scripts', 'profile_data', f'{gs}.json'), encoding='utf-8'))
+                own.append((pd.get('member') or gs, f'/guide/{gs}/'))
+        if own:
+            b.append('<p>メンバー個人の紹介ページ：' + '・'.join(f'<a href="{u}">{esc(n)}</a>' for n, u in own) + '</p>')
     if d.get('former'):
         b.append('<p>これまでのメンバー：' + '／'.join(f'{esc(x["name"])}（{esc(x["note"])}）' for x in d['former']) + '</p>')
 
