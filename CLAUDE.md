@@ -277,6 +277,8 @@ heysayjump:        '#ef4444'  // レッド
 - 同じ店のページ（2026-12-18 公開）: 同じ店名・住所で別のページがある店（約150店・330ページ）は、ほとんどが別の推し・番組・回の記録なので消さない。build_site_data.py が _data/same_place.json（店ID → [[ほかの回の店ID, 「グループ名・年.月」]]）を作り、店のページに「この店に来たほかの推し・番組」（#place。計測の place は place）。同じ放送の重複（ヒルナンデス！の関ジャニ∞側2件）は1つにまとめ、groups に kanjani を足して古いURLは転送。店のページの題名は generate_shop_pages.py が _data/groups.json の表示名で作る（古い対応表のままで約8,800ページが店名だけだった）。テレビ番組（group_class の t: tv）は「『番組』に出てきた「店」（市区町村）」
 - 次の候補: Search Console でエリアのページの表示・順位を見て、題名の言葉（「渋谷 ロケ地」「渋谷区 聖地巡礼」など）を合わせる
 
+- 紹介ページへの内部リンクとPR表記（2026-12-24）: グループ・一覧・お店のページから紹介ページへのリンクが0本だったため、build_site_data.py が _data/profile_ix.json（g＝グループ→紹介ページとメンバー・p＝「主グループ|名前」→メンバーのページ・x＝お店の記録がないグループの紹介ページ）を作り、`_includes/know-group.html group=…`（「○○を知る」）を group / area / list / post / guide のレイアウトに、店のページのメンバー名をリンクにした。カナ・英字だけの名前（V・K など）は店のグループと本人のグループが同じときだけ。紹介ページを足したら build_site_data.py を実行。公演の日の空室ボタン（stay-dates）の箱だけがあるページで上部のPR表記が抜けていた（102ページ）ので、guide / post / shop / group は箱を先に capture し、中に class="sdates があれば必ず上部にPR表記を出す（広告の箱を足すときも同じ形で）
+
 ## 特集記事（/articles/）の新しい型（2026-10 全42本）
 - お手本 `_posts/2026-04-01-yonino-gourmet-matome-2025-2026.md`。本文はHTMLで `.pf` に包み、ひと目でわかるカード・数字で見る・年表図／ジャンルと場所の図（`python scripts/post_figures.py <slug> --color '<色>' --title '<…の年表>'`。assets/img/posts/<slug>/）・テーマ別の .pf-works（回・動画タイトル・注文したもの）＋inline-shop-grid・公式動画・エリアで巡る・地図への .pf-cta
 - 事実の土台は店舗データと公式（YouTube oEmbed・TMDB・番組公式）。data/shops.json の description の評判（行列・名店・ミシュランなど）は書き写さない

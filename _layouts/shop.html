@@ -44,6 +44,9 @@ body_class: has-sticky
   {%- if c.hk -%}{%- assign has_promo = true -%}{%- endif -%}
   {%- for l in s.affiliate_links -%}{%- if l.url contains 'restaurant.ikyu.com' -%}{%- assign has_promo = true -%}{%- endif -%}{%- endfor -%}
 {%- endif -%}
+{%- comment -%} 次のライブの箱の中に宿の広告（公演の日の空室ボタン）があるときもPR表記を出す（2026-12-24） {%- endcomment -%}
+{%- assign _svk = c.vv[0] -%}{%- capture _nlive %}{% unless s.closed %}{% include next-live.html group=s.group skip=_svk %}{% endunless %}{% endcapture -%}
+{%- if _nlive contains 'class="sdates' -%}{%- assign has_promo = true -%}{%- endif -%}
 
 {%- comment -%}
   ルート・Googleマップは「店名＋住所」で案内する（座標が地域の中心になっている店があり、座標だと別の場所へ案内されるため）。
@@ -106,7 +109,7 @@ body_class: has-sticky
         {%- if s.nearest_station %}<div><dt>最寄駅</dt><dd>{{ s.nearest_station }}</dd></div>{% endif %}
         {%- if s.address %}<div><dt>住所</dt><dd>{{ s.address }}</dd></div>{% endif %}
         {%- if s.visited_date %}<div><dt>{% if is_drama %}放送{% else %}訪問{% endif %}</dt><dd>{{ s.visited_date | date: "%Y年%-m月%-d日" }}</dd></div>{% endif %}
-        {%- if s.members %}<div><dt>{% if s.group == 'kodoku_no_gurume' %}登場人物{% else %}メンバー{% endif %}</dt><dd>{{ s.members | join: '・' }}</dd></div>{% endif %}
+        {%- if s.members %}<div><dt>{% if s.group == 'kodoku_no_gurume' %}登場人物{% else %}メンバー{% endif %}</dt><dd>{% for _m in s.members %}{% capture _pk %}{{ s.group }}|{{ _m }}{% endcapture %}{% assign _pu = site.data.profile_ix.p[_pk] %}{% unless forloop.first %}・{% endunless %}{% if _pu %}<a href="{{ _pu | relative_url }}">{{ _m }}</a>{% else %}{{ _m }}{% endif %}{% endfor %}</dd></div>{% endif %}
       </dl>
       {%- if c.vv %}
       <p class="venue-chip"><span aria-hidden="true">🎤</span> {{ c.vv[1] }}から直線で約{% if c.vv[2] < 1000 %}{{ c.vv[2] }}m{% else %}{{ c.vv[2] | divided_by: 100 | divided_by: 10.0 }}km{% endif %}のお店</p>
@@ -166,7 +169,7 @@ body_class: has-sticky
         {%- if gi %}<p class="more-wrap"><a class="link-more" href="{{ gi.u | relative_url }}">{{ glabel }}が行ったお店をすべて見る（{{ gi.n }}軒）→</a></p>{% endif %}
       </section>
       {%- endif %}
-      {%- assign _svk = c.vv[0] %}{% unless s.closed %}{% include next-live.html group=s.group skip=_svk %}{% endunless %}
+      {{- _nlive }}
     </div>
 
     {%- if has_go %}
@@ -250,6 +253,7 @@ body_class: has-sticky
         <p class="meta">関連</p>
         <ul class="shop__rel">
           {%- if gi %}<li><a href="{{ gi.u | relative_url }}">{{ glabel }}が行ったお店（{{ gi.n }}軒）→</a></li>{% endif %}
+          {%- assign _gpu = site.data.profile_ix.g[s.group].u %}{% if _gpu %}<li><a href="{{ _gpu | relative_url }}">{{ glabel }}の紹介（メンバー・歩み）→</a></li>{% endif %}
           {%- capture _lk %}{{ s.group }}|{{ s.genre }}{% endcapture %}{% assign lp = site.data.list_ix[_lk] %}
           {%- if lp %}<li><a href="{{ lp.u | relative_url }}">{{ glabel }}が行った{{ genre.label | default: s.genre }}（{{ lp.n }}軒）→</a></li>{% endif %}
           {%- capture _ak %}{{ s.group }}@{{ s.city }}{% endcapture %}{% assign _al = site.data.area_lk[_ak] %}

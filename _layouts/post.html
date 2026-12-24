@@ -37,6 +37,8 @@ layout: default
       {%- if page.stay_area -%}{%- if site.affiliate.rakuten.id != '' or site.affiliate.valuecommerce.linkswitch_pid != '' -%}{%- assign _promo = true -%}{%- endif -%}{%- endif -%}
       {%- comment %}メンバー別記事の CD・円盤の箱（本文にまだ箱がないとき）{% endcomment -%}
       {%- assign _album = false -%}{%- if page.article_type == 'member' and page.group and site.data.group_album[page.group] -%}{%- unless content contains 'class="buybox' -%}{%- assign _album = true -%}{%- assign _promo = true -%}{%- endunless -%}{%- endif -%}
+      {%- capture _nlive %}{% if page.group and page.article_type == 'matome' or page.group and page.article_type == 'member' %}{% include next-live.html group=page.group %}{% endif %}{% endcapture -%}
+      {%- if _nlive contains 'class="sdates' -%}{%- assign _promo = true -%}{%- endif -%}
       {%- if _promo %}<p class="pr-note pr-note--top">#アフィリエイト広告　本ページはプロモーションを含みます</p>{% endif %}
 
       {%- if page.summary %}
@@ -45,7 +47,7 @@ layout: default
       {%- if gx and gx.n > n_shops and n_shops > 0 %}
       <a class="livecount" href="{{ gx.u | relative_url }}"><span>{{ glabel }}が訪れたお店は現在<b>{{ gx.n }}軒</b>。この記事ではそのうち{{ n_shops }}軒を紹介しています。</span><span class="livecount__go">すべて見る →</span></a>
       {%- endif %}
-      {%- if page.group and page.article_type == 'matome' or page.group and page.article_type == 'member' %}{% include next-live.html group=page.group %}{% endif %}
+      {{- _nlive }}
       {%- capture _notes %}
       <p class="notice">掲載情報は{{ page.last_modified_at | default: page.date | date: "%Y年%-m月" }}時点のものです。閉店・移転していることがあるので、行く前にお店の最新情報を確かめてください。</p>
       {%- if page.checked_at and page.sources %}
@@ -78,6 +80,8 @@ layout: default
         {%- endfor %}
       </section>
       {%- endif %}
+
+      {%- if page.group %}{% include know-group.html group=page.group %}{% endif %}
 
       {%- assign rel_key = "p:" | append: page.slug %}
       {%- assign rel = site.data.article_rel[rel_key] %}

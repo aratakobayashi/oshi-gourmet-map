@@ -35,13 +35,16 @@ layout: default
       {%- if venue and vn and site.affiliate.valuecommerce.linkswitch_pid != '' -%}{%- assign _promo = true -%}{%- endif -%}
       {%- comment %}紹介ページの CD・円盤の箱（本文にまだ箱がないとき）{% endcomment -%}
       {%- assign _album = false -%}{%- if page.guide_category == 'profile' and page.group and site.data.group_album[page.group] -%}{%- unless content contains 'class="buybox' -%}{%- assign _album = true -%}{%- assign _promo = true -%}{%- endunless -%}{%- endif -%}
+      {%- comment %}次のライブの箱を先に作り、中に宿の広告（公演の日の空室ボタン）があるときは必ず上部にPR表記を出す（2026-12-24）{% endcomment -%}
+      {%- capture _nlive %}{% if page.guide_category == 'profile' and page.group %}{% include next-live.html group=page.group %}{% endif %}{% endcapture -%}
+      {%- if _nlive contains 'class="sdates' -%}{%- assign _promo = true -%}{%- endif -%}
       {%- if _promo %}<p class="pr-note pr-note--top">#アフィリエイト広告　本ページはプロモーションを含みます</p>{% endif %}
       {%- comment %}紹介ページで本文の最初に答えの箱（.pf-answer）があるときは、要点が同じ中身なので上に出さない（2026-12-21）{% endcomment -%}
       {%- assign _pts = page.summary -%}{%- if page.guide_category == 'profile' and content contains 'class="pf-answer' -%}{%- assign _pts = nil -%}{%- endif -%}
       {%- if _pts %}
       {% include points.html items=_pts %}
       {%- endif %}
-      {%- if page.guide_category == 'profile' and page.group %}{% include next-live.html group=page.group %}{% endif %}
+      {{- _nlive }}
       {%- if page.guide_category == 'venue' %}{% include venue-stay.html compact=true %}{% include venue-hotels.html key=page.slug limit=3 top=true %}{% include hotels-link.html key=page.slug %}{% include live-list.html venue=page.slug title="この会場でこれからある公演" fold=4 %}{% endif %}
       {%- capture _notes %}
       {%- if page.checked_at %}
@@ -80,6 +83,16 @@ layout: default
         {%- for item in page.faq %}
         <details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>
         {%- endfor %}
+      </section>
+      {%- endif %}
+
+      {%- if page.group %}{% include know-group.html group=page.group %}{% endif %}
+      {%- comment %}お店の記録がまだないグループの紹介ページどうし（グループページがなく、ほかからのリンクが少ないため）{% endcomment -%}
+      {%- assign _isx = false %}{% if page.guide_category == 'profile' %}{% for _x in site.data.profile_ix.x %}{% if _x[1] == page.url %}{% assign _isx = true %}{% break %}{% endif %}{% endfor %}{% endif %}
+      {%- if _isx %}
+      <section class="section">
+        <h2 class="h2" style="margin-bottom:12px">ほかのグループの紹介</h2>
+        <div class="chips">{% for _x in site.data.profile_ix.x %}{% unless _x[1] == page.url %}<a class="chip" href="{{ _x[1] | relative_url }}">{{ _x[0] }}</a>{% endunless %}{% endfor %}</div>
       </section>
       {%- endif %}
 

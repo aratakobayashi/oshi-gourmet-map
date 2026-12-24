@@ -247,6 +247,7 @@ body.has-sticky { padding-bottom: calc(var(--nav-h) + var(--safe-b) + 66px); }
 .facts dt { color: var(--ink-2); }
 .facts dd { margin: 0; }
 .facts > div { display: contents; }
+.facts dd a { display: inline-block; padding: 3px 0; line-height: 1.5; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
 @media (min-width: 1024px) {
   .facts--row { grid-template-columns: repeat(4, 1fr); padding: 0; gap: 0; }
   .facts--row > div { display: block; padding: var(--s-3) var(--s-4); border-left: 1px solid var(--line); }
@@ -1320,3 +1321,5 @@ a.badge { min-height: 40px; }
   a.side-live__go b::after { content: " ›"; color: var(--accent-ink); }
   .side-live .hotels-cta { margin: 0; }
 }
+/* ○○を知る（紹介ページへの入口。_includes/know-group.html。2026-12-24） */
+.know .know__g { background: var(--ink); border-color: var(--ink); color: #fff; height: auto; min-height: 40px; white-space: normal; }

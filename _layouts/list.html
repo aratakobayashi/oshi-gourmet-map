@@ -39,6 +39,7 @@ layout: default
   {%- assign _fk = page.group | append: "|" | append: page.genre %}{% assign _fl = glabel | append: "の" | append: genre.label %}
   <div style="--g:{{ gx.c | default: page.group_color }}">{% include page-facts.html key=_fk label=_fl %}</div>
 
+  {% include know-group.html group=page.group %}
   {%- assign siblings = site.list_pages | where: "group", page.group | sort: "shop_count" | reverse %}
   {%- if siblings.size > 1 %}
   <section class="section">

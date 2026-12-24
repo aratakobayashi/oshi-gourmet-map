@@ -41,4 +41,10 @@ description: SixTONES・Snow Man・乃木坂46・よにのちゃんねる・孤�
     <div class="gcovers">{% for g in _other %}{% include gcover.html g=g %}{% endfor %}</div>
   </section>
   {%- endif %}
+  {%- if site.data.profile_ix.x.size > 0 %}
+  <section class="section">
+    <h2 class="h2" style="margin-bottom:12px">お店の記録はまだないグループの紹介</h2>
+    <div class="chips">{% for _x in site.data.profile_ix.x %}<a class="chip" href="{{ _x[1] | relative_url }}">{{ _x[0] }}</a>{% endfor %}</div>
+  </section>
+  {%- endif %}
 </div>

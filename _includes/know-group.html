@@ -1,0 +1,19 @@
+{%- comment -%}
+  「○○を知る」: グループの紹介ページとメンバー個人の紹介ページへの入口（2026-12-24。グループ・一覧・エリア・記事から紹介ページへのリンクがなかったため）
+  データは _data/profile_ix.json（build_site_data.py。g[グループ]＝{u: グループの紹介ページ, m: [[名前, URL], …]}）
+  使い方: {% include know-group.html group=page.group %}。紹介ページがないグループは何も出さない。いま開いているページへのリンクは出さない
+{%- endcomment -%}
+{%- assign _kg = site.data.profile_ix.g[include.group] -%}
+{%- if _kg -%}
+{%- assign _kl = site.data.group_ix[include.group].l | default: site.data.groups[include.group] -%}
+{%- capture _kc -%}
+{%- if _kg.u and _kg.u != page.url %}<a class="chip know__g" href="{{ _kg.u | relative_url }}">{{ _kl }}の紹介（メンバー・歩み）</a>{% endif -%}
+{%- for _km in _kg.m %}{% unless _km[1] == page.url %}<a class="chip" href="{{ _km[1] | relative_url }}">{{ _km[0] }}</a>{% endunless %}{% endfor -%}
+{%- endcapture -%}
+{%- if _kc != '' %}
+<section class="section know">
+  <h2 class="h2" style="margin-bottom:12px">{{ _kl }}を知る</h2>
+  <div class="chips">{{ _kc }}</div>
+</section>
+{%- endif -%}
+{%- endif -%}

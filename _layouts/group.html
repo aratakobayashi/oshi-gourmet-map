@@ -6,6 +6,10 @@ layout: default
 {%- assign gd = site.data.group_detail[key] -%}
 {%- assign gcolor = gm.color | default: page.group_color -%}
 {%- assign count = gm.count | default: page.shop_count -%}
+{%- comment -%} 次の公演の会場の近くのホテルへの入口（宿の予約につなぐ。2026-12-05）。宿の広告があるときは上部にPR表記（2026-12-24） {%- endcomment -%}
+{%- assign _gtoday = site.time | date: "%Y-%m-%d" -%}{%- assign _gnx = nil -%}
+{%- assign _gnls = site.posts | where: "article_type", "live" | where: "group", key | sort: "live_end" -%}{%- for p in _gnls -%}{%- if p.live_end >= _gtoday -%}{%- assign _gnx = p -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{%- capture _gstay %}{% if _gnx %}{% include hotels-link.html key=_gnx.venue_key %}{% assign _gnvk = _gnx.venue_key %}{% include stay-dates.html key=_gnvk group=key compact=true %}{% endif %}{% endcapture -%}
 {%- assign shops_url = '/shops/?g=' | append: key | relative_url -%}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"推しから探す","item":"{{ site.url }}/groups/"},{"@type":"ListItem","position":3,"name":{{ page.group_label | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
 
@@ -23,6 +27,7 @@ layout: default
       </div>
       <p class="stats"><b>{{ count }}</b><span>軒</span> <b>{{ gm.prefs }}</b><span>都道府県</span>{% if gm.members.size > 0 %} <b>{{ gm.members.size }}</b><span>人</span>{% endif %}</p>
     </div>
+    {%- if _gstay contains 'class="sdates' %}<p class="pr-note pr-note--top">#アフィリエイト広告　本ページはプロモーションを含みます</p>{% endif %}
     {%- if gd.strip.size > 0 %}
     <div class="gstrip" aria-hidden="true">{% for im in gd.strip %}<img src="{{ im }}" alt="" width="320" height="180" decoding="async"{% if forloop.index > 2 %} loading="lazy"{% endif %}>{% endfor %}</div>
     {%- endif %}
@@ -39,10 +44,7 @@ layout: default
   </a>
 </div>
 {%- endif %}
-{%- comment -%} 次の公演の会場の近くのホテルへの入口（宿の予約につなぐ。2026-12-05） {%- endcomment -%}
-{%- assign _gtoday = site.time | date: "%Y-%m-%d" %}{% assign _gnx = nil %}
-{%- assign _gnls = site.posts | where: "article_type", "live" | where: "group", key | sort: "live_end" %}{% for p in _gnls %}{% if p.live_end >= _gtoday %}{% assign _gnx = p %}{% break %}{% endif %}{% endfor %}
-<div class="wrap">{% include live-list.html group=key title="これからの公演の参戦ガイド" %}{% if _gnx %}{% include hotels-link.html key=_gnx.venue_key %}{% assign _gnvk = _gnx.venue_key %}{% include stay-dates.html key=_gnvk group=key compact=true %}{% endif %}</div>
+<div class="wrap">{% include live-list.html group=key title="これからの公演の参戦ガイド" %}{{ _gstay }}</div>
 {%- comment -%} ライブに行く人の入口: はじめてのライブ（_guides・firstlive）とツアーまとめ（_posts・tourhub。終わっていないもの） {%- endcomment -%}
 {%- assign _fl = site.guides | where: "group", key | where: "guide_category", "firstlive" | first %}
 {%- assign _lv = site.guides | where: "group", key | where: "guide_category", "lives" | first %}
@@ -115,6 +117,8 @@ layout: default
       </section>
 
       <div style="--g:{{ gcolor }}">{% include page-facts.html key=key label=page.group_label %}</div>
+
+      {% include know-group.html group=key %}
 
       {%- comment -%} 特集・まとめ: まとめ記事 → メンバー別 → ツアーまとめ → ほか → 参戦ガイドの順に4本まで（ジャンル別の一覧は上の「よく行くジャンル」から行ける） {%- endcomment -%}
       {%- assign _gp = site.posts | where: "group", key %}
