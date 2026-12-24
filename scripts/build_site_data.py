@@ -217,7 +217,11 @@ def build_group_album():
             out[g] = dict(v, q=v.get('q') or (f"{v['n']} {v['t']}" if v.get('t') else v['n']))
     for v in out.values():
         # 作品名の検索は CD（g=002）に絞る（絞らないとライブの映像が先に出ることがある）
-        v['u'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v.pop('q')) + ('&g=002' if v.get('t') else '')
+        # g＝分類で絞る（002 CD・003 DVD）（グループ名だけだと関係のない本・雑誌が混ざる HANA など）。o＝改名前の名前（もう1つのボタンで探す）
+        gc = v.pop('g', '') or ('002' if v.get('t') else '')
+        v['u'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v.pop('q')) + (f'&g={gc}' if gc else '')
+        if v.get('o'):
+            v['ou'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v['o'])
     return out
 
 
