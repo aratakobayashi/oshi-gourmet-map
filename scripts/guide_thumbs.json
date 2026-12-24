@@ -2294,5 +2294,15 @@
    "しりつえびすちゅうがく"
   ],
   "color": "#ea580c"
+ },
+ "timelesz-profile": {
+  "label": "グループ紹介",
+  "title": "timelesz",
+  "sub": "メンバー7人・読み方・歩み",
+  "chips": [
+   "STARTO ENTERTAINMENT",
+   "タイムレス"
+  ],
+  "color": "#1d4ed8"
  }
 }
