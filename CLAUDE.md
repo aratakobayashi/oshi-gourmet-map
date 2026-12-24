@@ -279,6 +279,8 @@ heysayjump:        '#ef4444'  // レッド
 
 - 紹介ページへの内部リンクとPR表記（2026-12-24）: グループ・一覧・お店のページから紹介ページへのリンクが0本だったため、build_site_data.py が _data/profile_ix.json（g＝グループ→紹介ページとメンバー・p＝「主グループ|名前」→メンバーのページ・x＝お店の記録がないグループの紹介ページ）を作り、`_includes/know-group.html group=…`（「○○を知る」）を group / area / list / post / guide のレイアウトに、店のページのメンバー名をリンクにした。カナ・英字だけの名前（V・K など）は店のグループと本人のグループが同じときだけ。紹介ページを足したら build_site_data.py を実行。公演の日の空室ボタン（stay-dates）の箱だけがあるページで上部のPR表記が抜けていた（102ページ）ので、guide / post / shop / group は箱を先に capture し、中に class="sdates があれば必ず上部にPR表記を出す（広告の箱を足すときも同じ形で）
 
+- 紹介ページのCDの箱を広げた（2026-12-24）: 広告が1つもない紹介ページ103本のうち、楽天ブックスで本人たちの作品が出るグループを scripts/album_extra.json に足した（g＝CD/DVDに絞る・o＝改名前の名前のボタン・front matter の album_key＝グループと違う名前で探すページ）。新しいグループの紹介ページを作ったら、ここに足せるか確かめる。グループが同じメンバー別記事・参戦ガイド・ツアーまとめにも出る
+
 ## 特集記事（/articles/）の新しい型（2026-10 全42本）
 - お手本 `_posts/2026-04-01-yonino-gourmet-matome-2025-2026.md`。本文はHTMLで `.pf` に包み、ひと目でわかるカード・数字で見る・年表図／ジャンルと場所の図（`python scripts/post_figures.py <slug> --color '<色>' --title '<…の年表>'`。assets/img/posts/<slug>/）・テーマ別の .pf-works（回・動画タイトル・注文したもの）＋inline-shop-grid・公式動画・エリアで巡る・地図への .pf-cta
 - 事実の土台は店舗データと公式（YouTube oEmbed・TMDB・番組公式）。data/shops.json の description の評判（行列・名店・ミシュランなど）は書き写さない

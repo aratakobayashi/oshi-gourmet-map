@@ -34,7 +34,7 @@ layout: default
       {%- assign _promo = page.pr -%}
       {%- if venue and vn and site.affiliate.valuecommerce.linkswitch_pid != '' -%}{%- assign _promo = true -%}{%- endif -%}
       {%- comment %}紹介ページの CD・円盤の箱（本文にまだ箱がないとき）{% endcomment -%}
-      {%- assign _album = false -%}{%- if page.guide_category == 'profile' and page.group and site.data.group_album[page.group] -%}{%- unless content contains 'class="buybox' -%}{%- assign _album = true -%}{%- assign _promo = true -%}{%- endunless -%}{%- endif -%}
+      {%- assign _album = false -%}{%- assign _ak = page.album_key | default: page.group -%}{%- if page.guide_category == 'profile' and _ak and site.data.group_album[_ak] -%}{%- unless content contains 'class="buybox' -%}{%- assign _album = true -%}{%- assign _promo = true -%}{%- endunless -%}{%- endif -%}
       {%- comment %}次のライブの箱を先に作り、中に宿の広告（公演の日の空室ボタン）があるときは必ず上部にPR表記を出す（2026-12-24）{% endcomment -%}
       {%- capture _nlive %}{% if page.guide_category == 'profile' and page.group %}{% include next-live.html group=page.group %}{% endif %}{% endcapture -%}
       {%- if _nlive contains 'class="sdates' -%}{%- assign _promo = true -%}{%- endif -%}
@@ -56,7 +56,7 @@ layout: default
       {%- endif %}
       {%- endcapture %}
       {% include toc.html html=content %}
-      <div class="prose">{{ content }}{%- if _album %}{% include album-buy.html group=page.group %}{% endif %}</div>
+      <div class="prose">{{ content }}{%- if _album %}{% include album-buy.html group=_ak %}{% endif %}</div>
       {%- assign _nt = _notes | strip %}{% if _nt != '' %}<div class="art__notes">{{ _notes }}</div>{% endif %}
       {%- if page.guide_category == 'hotels' %}{% include hotels-near.html key=_vk name=venue.name %}{% endif %}
     </article>
