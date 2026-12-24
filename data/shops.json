@@ -36606,7 +36606,7 @@
     "address": "東京都新宿区西新宿７丁目１−７−１０１３",
     "lat": 35.6955705,
     "lng": 139.6977013,
-    "youtube_id": "",
+    "youtube_id": "LYPZR1JwgBI",
     "source_video_title": "RIIZE",
     "source_url": "https://oshito.online/news/14860.html",
     "visited_date": "",
@@ -36632,7 +36632,8 @@
     "ordered_items": [],
     "visit_kind": "youtube",
     "program": "RIIZE公式YouTube「RIIZE IN TOKYO EP.2」",
-    "qa_note": "出典はファンまとめ（oshito.online）。動画はoEmbedで確認。membersはoshitoの記載（元データはソヒのみ）。"
+    "qa_note": "出典はファンまとめ（oshito.online）。動画はoEmbedで確認。membersはoshitoの記載（元データはソヒのみ）。",
+    "source_video_url": "https://www.youtube.com/watch?v=LYPZR1JwgBI"
   },
   {
     "id": "kpop_riize-63290a18-",
@@ -75538,13 +75539,10 @@
       "井上瑞稀",
       "橋本涼",
       "猪狩蒼弥",
-      "作間龍斗",
-      "佐藤新",
-      "基俊介"
+      "作間龍斗"
     ],
     "groups": [
-      "hihijets",
-      "imp"
+      "hihijets"
     ],
     "group": "hihijets",
     "description": "HiHi JetsがジュニアCHANNELの「【豊洲でバイキング】５キロ食べまSHOW」（2024年6月）などのロケで5人で訪れた豊洲の温浴施設。館内のバイキングで食事をした。",
@@ -75557,7 +75555,7 @@
     ],
     "visit_kind": "youtube",
     "program": "ジュニアCHANNEL（HiHi Jets）",
-    "qa_note": "飲食店ではなく温浴施設（館内のバイキングで食べた回）。ファンブログでは同じ施設の回が2024年6月9日・16日・23日の3本。"
+    "qa_note": "飲食店ではなく温浴施設（館内のバイキングで食べた回）。ファンブログでは同じ施設の回が2024年6月9日・16日・23日の3本。 佐藤新・基俊介は2024年6月にはTOBEのIMP.でHiHi Jetsにいないので members と groups の imp を外した（2026-12-24）。"
   },
   {
     "id": "hihijets-72c09717-20241027",
