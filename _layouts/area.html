@@ -47,6 +47,8 @@ layout: default
   {%- assign _fl = glabel | append: "の" | append: page.area %}
   <div style="--g:{{ gx.c }}">{% include page-facts.html key=_fk label=_fl %}</div>
 
+  {% include know-group.html group=page.group %}
+
   {%- if page.siblings.size > 0 %}
   <section class="section">
     <h2 class="h2" style="margin-bottom:12px">{{ glabel }}のほかのエリア</h2>

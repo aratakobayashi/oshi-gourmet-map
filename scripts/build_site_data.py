@@ -154,6 +154,50 @@ def build_group_lives():
     return out
 
 
+def build_profile_ix(shops, group_pages):
+    """紹介ページへのリンクの対応表（_includes/know-group.html と店のページのメンバー名）。
+    g＝グループ → {u: グループの紹介ページ, m: [[メンバー, URL], …]}・p＝「主グループ|店のデータの名前」→ メンバーの紹介ページ。
+    x＝お店の記録がまだなくグループページもないグループの紹介ページ [[名前, URL], …]（/groups/ と、その紹介ページどうしのリンク）。
+    カナ・英字だけの名前（V・K・リサ など）は同名の別人がいるので、店のグループと本人のグループが同じときだけつなぐ"""
+    import glob as _g
+    norm = lambda n: re.sub(r'\s', '', str(n or '')).lower().replace('髙', '高').replace('﨑', '崎')
+    kanji = lambda n: len(n) >= 3 and re.search(r'[一-龥]', n)
+    out, people, noshop = {}, {}, []
+    labels = json.load(open(os.path.join(ROOT, '_data', 'groups.json'), encoding='utf-8'))
+    for f in sorted(_g.glob(os.path.join(ROOT, '_guides', '*.html'))):
+        fm = front_matter(f)
+        g, slug = fm.get('group'), os.path.basename(f)[:-5]
+        if fm.get('guide_category') != 'profile':
+            continue
+        url = f'/guide/{jekyll_slug(slug)}/'
+        if slug.endswith('-profile') and g not in group_pages:
+            noshop.append([labels.get(g) or re.split('[（｜のメ]', str(fm.get('title', '')))[0], url])
+        if not g:
+            continue
+        pd = os.path.join(ROOT, 'scripts', 'profile_data', slug + '.json')
+        d = json.load(open(pd, encoding='utf-8')) if os.path.exists(pd) else {}
+        if slug.endswith('-profile'):
+            out.setdefault(g, {})['u'] = url
+        elif d.get('member'):
+            out.setdefault(g, {}).setdefault('m', []).append([d['member'], url])
+            for n in [d['member']] + (d.get('aliases') or []):
+                people.setdefault(norm(n), []).append((g, url))
+    pairs, clash = {}, set()
+    for s in shops:
+        gs = set(s.get('groups') or []) | {s.get('group')}
+        for m in s.get('members') or []:
+            n = norm(m)
+            hit = {u for g, u in people.get(n, []) if g in gs} or ({u for _, u in people.get(n, [])} if kanji(n) else set())
+            if len(hit) != 1:
+                continue
+            k, u = f"{s.get('group')}|{m}", hit.pop()
+            if pairs.setdefault(k, u) != u:
+                clash.add(k)
+    for k in clash:
+        pairs.pop(k)
+    return {'g': out, 'p': pairs, 'x': noshop}
+
+
 def build_group_album():
     """グループごとの CD・円盤の箱（_includes/album-buy.html）のデータ。scripts/first_live_data の album（予習するならこのアルバム）と
     scripts/album_extra.json から。t＝作品名（空ならグループ名の検索）・u＝楽天ブックスの検索URL"""
@@ -657,6 +701,7 @@ def main():
     dump('group_lives.json', build_group_lives())
     dump('venue_dates.json', build_venue_dates())
     dump('venue_nos.json', build_venue_nos())
+    dump('profile_ix.json', build_profile_ix(shops, {g['id'] for g in meta}))
     dump('group_album.json', build_group_album())
     dump('venue_neighbors.json', build_venue_neighbors())
 
