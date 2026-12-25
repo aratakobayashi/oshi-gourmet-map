@@ -239,7 +239,8 @@ def build(slug):
     if d.get('videos'):
         b.append('\n<h2>はじめて見るならこの動画</h2>')
         yt = f'（{link(d["youtube"], "公式チャンネル")}）' if d.get('youtube') else ''
-        b.append(f'<p>{esc(name)}の公式YouTubeの動画です{yt}。タップすると再生します。</p>\n<div class="pf-videos">')
+        # videos_text: グループの公式チャンネルがまだないとき（前のグループの動画など）の説明
+        b.append(f'<p>{d.get("videos_text") or f"{esc(name)}の公式YouTubeの動画です{yt}。タップすると再生します。"}</p>\n<div class="pf-videos">')
         for v in d['videos']:
             t = esc(v['title'])
             b.append(f'  <figure><button type="button" class="yt" data-yt="{esc(v["id"])}" aria-label="{t}を再生"><img src="https://i.ytimg.com/vi_webp/{esc(v["id"])}/hqdefault.webp" alt="{esc(name)} {t}（公式YouTube）のサムネイル" width="480" height="360" loading="lazy" decoding="async"><span class="play"></span></button><figcaption><b>{t}</b>{esc(v.get("sub", ""))}</figcaption></figure>')
@@ -282,6 +283,11 @@ def build(slug):
         for url in matome:
             b.append(f'  <li><a href="{url}">{esc(name)}の聖地巡礼・ロケ地まとめ</a></li>')
         b.append('</ul>')
+    elif d.get('food_shops'):
+        # まだグループとしてのお店がなく、メンバーが前のグループで訪れたお店を案内するとき {html, ids, cta, url}
+        fs = d['food_shops']
+        b.append(f'<p>{fs["html"]}</p>\n{{% include inline-shop-grid.html ids="{fs["ids"]}" %}}')
+        b.append(f'<div class="pf-cta">\n  <p>{esc(fs["cta"])}</p>\n  <span>行きたいお店を保存して、聖地巡礼の計画に。</span>\n  <a class="btn" href="{esc(fs["url"])}">地図でお店を見る</a>\n</div>')
     else:
         b.append(f'<p>このサイトには、{esc(name)}が訪れたお店はまだ載っていません。確かな出典のあるお店が見つかったら追加します。</p>')
 
