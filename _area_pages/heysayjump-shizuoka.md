@@ -21,7 +21,7 @@ ids:
 siblings:
   - ["東京", "/groups/heysayjump/tokyo/", 57]
   - ["埼玉", "/groups/heysayjump/saitama/", 19]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 8]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
   - ["千葉", "/groups/heysayjump/chiba/", 5]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
   - ["渋谷区", "/groups/heysayjump/shibuya/", 8]

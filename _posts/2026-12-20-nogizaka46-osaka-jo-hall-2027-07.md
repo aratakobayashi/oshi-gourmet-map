@@ -174,7 +174,7 @@ thumbnail: /assets/img/posts/nogizaka46-osaka-jo-hall-2027-07/thumb.webp
 
   <li class="wr">{% include wr-open.html id="nogizaka46-fecce5b1-20221119" %}<span class="wr__k">2022.11</span><b class="wr__name">くれおーるJUNK</b><span class="wr__t">「【舞いあがれ！収録前日】山下美月の大阪くいだおれ旅！【vlog】」／山下美月／たこ焼き（アーリオオーリオソース）・たこ焼き（トリュフ塩）（大阪市 中央区道頓堀・会場から約3.5km）</span>{% include wr-close.html id="nogizaka46-fecce5b1-20221119" %}</li>
 
-  <li class="wr">{% include wr-open.html id="nogizaka46-b9eb6135-" %}<span class="wr__k"></span><b class="wr__name">げん気</b><span class="wr__t">『乃木坂46時間TV（第2回）』／松村沙友理・佐々木琴子・寺田蘭世／広島焼き（松村）・チーズオムレツ（佐々木）（大阪市 北区芝田・会場から約3.6km）</span>{% include wr-close.html id="nogizaka46-b9eb6135-" %}</li>
+  <li class="wr">{% include wr-open.html id="nogizaka46-b9eb6135-" %}<span class="wr__k"></span><b class="wr__name">げん気</b><span class="wr__t">『乃木坂46時間TV（第2回）』／松村沙友理・佐々木琴子・寺田蘭世／広島焼き（松村）・チーズオムレツ（佐々木）（大阪市 北区芝田・会場から約3.6km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：エジプト焼き（寺田）</span></span>{% include wr-close.html id="nogizaka46-b9eb6135-" %}</li>
 
   <li class="wr">{% include wr-open.html id="nogizaka46-c2f19e48-202308" %}<span class="wr__k">2023.8</span><b class="wr__name">オステリアレーブ</b><span class="wr__t">「大阪でのライブ前日に美味しいご飯食べに行ってみた！【イタリアン・たこ焼き】」／賀喜遥香・中村麗乃・池田瑛紗／リゾット（大阪市 北区中之島・会場から約3.7km）</span>{% include wr-close.html id="nogizaka46-c2f19e48-202308" %}</li>
 

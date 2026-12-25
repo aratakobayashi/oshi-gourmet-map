@@ -17,11 +17,11 @@ ids:
   - "timelesz-cafe_marly-20250425"
 siblings:
   - ["台東区", "/groups/timelesz/taito/", 8]
-  - ["港区", "/groups/timelesz/minato/", 7]
+  - ["港区", "/groups/timelesz/minato/", 8]
   - ["千代田区", "/groups/timelesz/chiyoda/", 5]
   - ["新宿区", "/groups/timelesz/shinjuku/", 4]
   - ["中央区", "/groups/timelesz/chuo/", 3]
-  - ["東京", "/groups/timelesz/tokyo/", 41]
+  - ["東京", "/groups/timelesz/tokyo/", 42]
   - ["静岡", "/groups/timelesz/shizuoka/", 4]
   - ["三重", "/groups/timelesz/mie/", 3]
   - ["埼玉", "/groups/timelesz/saitama/", 3]
@@ -36,7 +36,7 @@ others:
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["kingprince", "/groups/kingprince/shibuya/", 13]
-  - ["west", "/groups/west/shibuya/", 13]
-  - ["machichuka", "/groups/machichuka/shibuya/", 13]
   - ["gochi", "/groups/gochi/shibuya/", 13]
+  - ["news", "/groups/news/shibuya/", 13]
+  - ["west", "/groups/west/shibuya/", 13]
 ---

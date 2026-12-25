@@ -50,8 +50,8 @@ siblings:
   - ["愛知", "/groups/tokyo-cafe-ch/aichi/", 3]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/minato/", 84]
-  - ["gochi", "/groups/gochi/minato/", 37]
-  - ["news", "/groups/news/minato/", 37]
+  - ["gochi", "/groups/gochi/minato/", 40]
+  - ["news", "/groups/news/minato/", 40]
   - ["burari", "/groups/burari/minato/", 34]
   - ["arashi", "/groups/arashi/minato/", 24]
   - ["rosenbus", "/groups/rosenbus/minato/", 21]

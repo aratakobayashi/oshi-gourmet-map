@@ -25,17 +25,18 @@ ids:
   - "gochi-6ef3f07b-20210128"
   - "gochi-4ef2570c-20200625"
 siblings:
-  - ["港区", "/groups/news/minato/", 37]
-  - ["千代田区", "/groups/news/chiyoda/", 25]
+  - ["港区", "/groups/news/minato/", 40]
+  - ["千代田区", "/groups/news/chiyoda/", 27]
   - ["中央区", "/groups/news/chuo/", 19]
   - ["新宿区", "/groups/news/shinjuku/", 11]
   - ["文京区", "/groups/news/bunkyo/", 9]
   - ["豊島区", "/groups/news/toshima/", 7]
+  - ["品川区", "/groups/news/shinagawa/", 4]
   - ["目黒区", "/groups/news/meguro/", 3]
-  - ["品川区", "/groups/news/shinagawa/", 3]
-  - ["東京", "/groups/news/tokyo/", 132]
+  - ["墨田区", "/groups/news/sumida/", 3]
+  - ["東京", "/groups/news/tokyo/", 139]
+  - ["神奈川", "/groups/news/kanagawa/", 8]
   - ["千葉", "/groups/news/chiba/", 7]
-  - ["神奈川", "/groups/news/kanagawa/", 6]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/shibuya/", 74]
   - ["burari", "/groups/burari/shibuya/", 46]
@@ -46,7 +47,7 @@ others:
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["kingprince", "/groups/kingprince/shibuya/", 13]
+  - ["gochi", "/groups/gochi/shibuya/", 13]
   - ["west", "/groups/west/shibuya/", 13]
   - ["machichuka", "/groups/machichuka/shibuya/", 13]
-  - ["gochi", "/groups/gochi/shibuya/", 13]
 ---

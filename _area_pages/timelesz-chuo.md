@@ -16,11 +16,11 @@ ids:
   - "timelesz-6c0597af-20250902"
 siblings:
   - ["台東区", "/groups/timelesz/taito/", 8]
-  - ["港区", "/groups/timelesz/minato/", 7]
+  - ["港区", "/groups/timelesz/minato/", 8]
   - ["千代田区", "/groups/timelesz/chiyoda/", 5]
   - ["新宿区", "/groups/timelesz/shinjuku/", 4]
   - ["渋谷区", "/groups/timelesz/shibuya/", 4]
-  - ["東京", "/groups/timelesz/tokyo/", 41]
+  - ["東京", "/groups/timelesz/tokyo/", 42]
   - ["静岡", "/groups/timelesz/shizuoka/", 4]
   - ["三重", "/groups/timelesz/mie/", 3]
   - ["埼玉", "/groups/timelesz/saitama/", 3]

@@ -185,7 +185,7 @@ thumbnail: /assets/img/posts/momoclo-pia-arena-mm-2027-03/thumb.webp
 
   <li class="wr">{% include wr-open.html id="rosenbus-3f42bc7d-20250330" %}<span class="wr__k">2025.3</span><b class="wr__name">chano-ma横浜</b><span class="wr__t">徳光和夫・田中律子・高城れに・佐々木彩夏（横浜市 中区新港・会場から約1.4km）</span>{% include wr-close.html id="rosenbus-3f42bc7d-20250330" %}</li>
 
-  <li class="wr">{% include wr-open.html id="momoclo-6c4a6438-20250330" %}<span class="wr__k">2025.3</span><b class="wr__name">食彩和牛 しげ吉 横浜元町店</b><span class="wr__t">『路線バスで寄り道の旅』／高城れに・佐々木彩夏／上カルビ・幻タン塩（横浜市 中区石川町・会場から約2.4km）</span>{% include wr-close.html id="momoclo-6c4a6438-20250330" %}</li>
+  <li class="wr">{% include wr-open.html id="momoclo-6c4a6438-20250330" %}<span class="wr__k">2025.3</span><b class="wr__name">食彩和牛 しげ吉 横浜元町店</b><span class="wr__t">『路線バスで寄り道の旅』／高城れに・佐々木彩夏／上カルビ・幻タン塩（横浜市 中区石川町・会場から約2.4km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：幻三品盛</span></span>{% include wr-close.html id="momoclo-6c4a6438-20250330" %}</li>
 
   <li class="wr">{% include wr-open.html id="burari-da166f2d-20240127" %}<span class="wr__k">2024.1</span><b class="wr__name">Bell flower</b><span class="wr__t">高城れに（横浜市 南区吉野町・会場から約2.6km）</span>{% include wr-close.html id="burari-da166f2d-20240127" %}</li>
 

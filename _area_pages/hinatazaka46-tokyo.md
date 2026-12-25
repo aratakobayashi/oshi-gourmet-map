@@ -18,7 +18,7 @@ ids:
   - "hinatazaka46-kuro-"
   - "hinatazaka46-597b4460-"
 siblings:
-  - ["福岡", "/groups/hinatazaka46/fukuoka/", 7]
+  - ["福岡", "/groups/hinatazaka46/fukuoka/", 6]
   - ["千葉", "/groups/hinatazaka46/chiba/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
@@ -28,8 +28,8 @@ others:
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]
   - ["susuru", "/groups/susuru/tokyo/", 153]
-  - ["gochi", "/groups/gochi/tokyo/", 132]
-  - ["news", "/groups/news/tokyo/", 132]
+  - ["gochi", "/groups/gochi/tokyo/", 139]
+  - ["news", "/groups/news/tokyo/", 139]
   - ["haiji", "/groups/haiji/tokyo/", 116]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
   - ["west", "/groups/west/tokyo/", 111]

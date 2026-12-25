@@ -190,7 +190,7 @@ thumbnail: /assets/img/posts/acees-yokohama-arena-2027-03/thumb.webp
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="acees-46fc1979-20251211" %}<span class="wr__k">2025.12</span><b class="wr__name">石窯パン工房TAKU</b><span class="wr__t">『ヒルナンデス！』／深田竜生／湯河原みかんあんぱん・クイニーアマン（足柄下郡 湯河原町中央・会場から約61.5km）</span>{% include wr-close.html id="acees-46fc1979-20251211" %}</li>
+  <li class="wr">{% include wr-open.html id="acees-46fc1979-20251211" %}<span class="wr__k">2025.12</span><b class="wr__name">石窯パン工房TAKU</b><span class="wr__t">『ヒルナンデス！』／深田竜生／湯河原みかんあんぱん・クイニーアマン（足柄下郡 湯河原町中央・会場から約61.5km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：豆乳パン</span></span>{% include wr-close.html id="acees-46fc1979-20251211" %}</li>
 
 </ul>
 

@@ -20,12 +20,12 @@ ids:
   - "timelesz-56bdf348-"
   - "timelesz-74fca107-20250501"
 siblings:
-  - ["港区", "/groups/timelesz/minato/", 7]
+  - ["港区", "/groups/timelesz/minato/", 8]
   - ["千代田区", "/groups/timelesz/chiyoda/", 5]
   - ["新宿区", "/groups/timelesz/shinjuku/", 4]
   - ["渋谷区", "/groups/timelesz/shibuya/", 4]
   - ["中央区", "/groups/timelesz/chuo/", 3]
-  - ["東京", "/groups/timelesz/tokyo/", 41]
+  - ["東京", "/groups/timelesz/tokyo/", 42]
   - ["静岡", "/groups/timelesz/shizuoka/", 4]
   - ["三重", "/groups/timelesz/mie/", 3]
   - ["埼玉", "/groups/timelesz/saitama/", 3]

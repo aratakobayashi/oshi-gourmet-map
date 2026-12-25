@@ -33,5 +33,5 @@ others:
   - ["susuru", "/groups/susuru/koto/", 5]
   - ["yonino", "/groups/yonino/koto/", 4]
   - ["naniwa", "/groups/naniwa/koto/", 3]
-  - ["imp", "/groups/imp/koto/", 3]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/koto/", 3]
 ---

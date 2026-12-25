@@ -1,15 +1,18 @@
 ---
-title: "NEWSの東京（港区・千代田区）の聖地巡礼・ロケ地グルメ132軒【2026年12月】"
-description: "【2026年12月時点】NEWSが東京都で訪れたお店132軒の聖地巡礼・ロケ地まとめ。港区・千代田区など、食事85軒・中華25軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "NEWSの東京（港区・千代田区）の聖地巡礼・ロケ地グルメ139軒【2026年12月】"
+description: "【2026年12月時点】NEWSが東京都で訪れたお店139軒の聖地巡礼・ロケ地まとめ。港区・千代田区など、食事90軒・中華26軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: news
 area_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /groups/news/tokyo/
-shop_count: 132
+shop_count: 139
 stay_kw: "東京"
 stay_hj: "%93%8C%8B%9E"
 ids:
+  - "gochi-2640f6ca-20261224"
+  - "gochi-7739318b-20261203"
+  - "gochi-73c88b93-20261022"
   - "gochi-7c089fb3-20260910"
   - "gochi-f7c507e7-20260813"
   - "gochi-33d171e6-20260521"
@@ -56,6 +59,7 @@ ids:
   - "gochi-2c3bb373-20200611"
   - "gochi-37146a33-20200305"
   - "gochi-e799f2ee-20200217"
+  - "gochi-1b45375f-20261112"
   - "gochi-c64ad1e0-20261001"
   - "gochi-ca64513d-20260903"
   - "gochi-8308c3c9-20260820"
@@ -71,6 +75,7 @@ ids:
   - "gochi-1ebe04e5-20251226"
   - "gochi-37d5067e-20251120"
   - "gochi-02c355d9-20251023"
+  - "gochi-a7186cca-20251009"
   - "gochi-dc0112b0-20250925"
   - "gochi-2e7a2919-20250807"
   - "gochi-2ecdceb6-20250619"
@@ -89,9 +94,11 @@ ids:
   - "gochi-ff55f46c-20240815"
   - "gochi-6926ffc6-20240718"
   - "gochi-b0dc1bdd-20240620"
+  - "gochi-b96c7a70-20240606"
   - "gochi-1e43312b-20240404"
   - "gochi-09a1d46c-20240314"
   - "gochi-68018173-20240215"
+  - "snowman-de82a28d-20260124"
   - "gochi-55435f22-20240125"
   - "gochi-a1b2ff95-20240104"
   - "gochi-f7f10c1b-20231214"
@@ -143,17 +150,18 @@ ids:
   - "gochi-eea94aa6-20200402"
   - "gochi-956a660a-20200220"
 siblings:
+  - ["神奈川", "/groups/news/kanagawa/", 8]
   - ["千葉", "/groups/news/chiba/", 7]
-  - ["神奈川", "/groups/news/kanagawa/", 6]
-  - ["港区", "/groups/news/minato/", 37]
-  - ["千代田区", "/groups/news/chiyoda/", 25]
+  - ["港区", "/groups/news/minato/", 40]
+  - ["千代田区", "/groups/news/chiyoda/", 27]
   - ["中央区", "/groups/news/chuo/", 19]
   - ["渋谷区", "/groups/news/shibuya/", 13]
   - ["新宿区", "/groups/news/shinjuku/", 11]
   - ["文京区", "/groups/news/bunkyo/", 9]
   - ["豊島区", "/groups/news/toshima/", 7]
+  - ["品川区", "/groups/news/shinagawa/", 4]
   - ["目黒区", "/groups/news/meguro/", 3]
-  - ["品川区", "/groups/news/shinagawa/", 3]
+  - ["墨田区", "/groups/news/sumida/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
   - ["burari", "/groups/burari/tokyo/", 485]
@@ -162,7 +170,7 @@ others:
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]
   - ["susuru", "/groups/susuru/tokyo/", 153]
-  - ["gochi", "/groups/gochi/tokyo/", 132]
+  - ["gochi", "/groups/gochi/tokyo/", 139]
   - ["haiji", "/groups/haiji/tokyo/", 116]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
   - ["west", "/groups/west/tokyo/", 111]

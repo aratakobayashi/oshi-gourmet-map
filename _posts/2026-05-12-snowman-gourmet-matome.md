@@ -374,7 +374,7 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="snowman-tooth_tooth_tokyo-20260123" %}<span class="wr__k">2024.8</span><b class="wr__name">TOOTH TOOTH TOKYO</b><span class="wr__t">トークィーンズ／岩本照が事前インタビューを受けたレストラン（恵比寿）</span>{% include wr-close.html id="snowman-tooth_tooth_tokyo-20260123" %}</li>
   <li class="wr">{% include wr-open.html id="snowman-kihachi-20250128" %}<span class="wr__k">2025.1</span><b class="wr__name">KIHACHI 青山本店</b><span class="wr__t">トークィーンズのデート企画／宮舘涼太が事前取材をしたカフェレストラン（外苑前）</span>{% include wr-close.html id="snowman-kihachi-20250128" %}</li>
   <li class="wr">{% include wr-open.html id="snowman-de82a28d-20260124" %}<span class="wr__k">2024.2</span><b class="wr__name">日比谷パレス</b><span class="wr__t">ぐるぐるナインティナイン ゴチになります／渡辺翔太の出演回の舞台になったレストラン（日比谷公園）</span>{% include wr-close.html id="snowman-de82a28d-20260124" %}</li>
-  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">ゴチになります／阿部亮平・佐久間大介の出演回の舞台になったギリシャ料理店。公式YouTube【ギリシャ料理を食べよう！】（2026年7月）でも深澤辰哉・ラウール・阿部亮平・佐久間大介が訪れた（銀座）</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">ゴチになります／阿部亮平・佐久間大介の出演回の舞台になったギリシャ料理店。公式YouTube【ギリシャ料理を食べよう！】（2026年7月）でも深澤辰哉・ラウール・阿部亮平・佐久間大介が訪れた（銀座）※銀座店は2026年10月31日で営業終了</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
 </ul>
 
 <h3>メシドラ</h3>

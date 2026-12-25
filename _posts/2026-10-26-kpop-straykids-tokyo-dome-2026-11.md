@@ -192,7 +192,7 @@ thumbnail: /assets/img/posts/kpop-straykids-tokyo-dome-2026-11/thumb.webp
 
   <li class="wr">{% include wr-open.html id="kpop_straykids-fe152020-" %}<span class="wr__k"></span><b class="wr__name">オールシーズンズコーヒー</b><span class="wr__t">「SKZ VLOG「Lee Know &amp; Felix : 냥냥 Vlog」」／リノ／クラシックプリン（新宿区 新宿・会場から約4.9km）</span>{% include wr-close.html id="kpop_straykids-fe152020-" %}</li>
 
-  <li class="wr">{% include wr-open.html id="kpop_straykids-df0b482a-" %}<span class="wr__k"></span><b class="wr__name">やきとり 大ちゃん</b><span class="wr__t">「SKZ VLOG「Felix : Sunshine Vlog 6」」／フィリックス／つくね・やきとり皮（中央区 月島・会場から約5.5km）</span>{% include wr-close.html id="kpop_straykids-df0b482a-" %}</li>
+  <li class="wr">{% include wr-open.html id="kpop_straykids-df0b482a-" %}<span class="wr__k"></span><b class="wr__name">やきとり 大ちゃん</b><span class="wr__t">「SKZ VLOG「Felix : Sunshine Vlog 6」」／フィリックス／つくね・やきとり皮（中央区 月島・会場から約5.5km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：オレンジジュース・トマトスライス</span></span>{% include wr-close.html id="kpop_straykids-df0b482a-" %}</li>
 
   <li class="wr">{% include wr-open.html id="kpop_straykids-b6809bca-" %}<span class="wr__k"></span><b class="wr__name">さくら亭</b><span class="wr__t">『Stray Kidsの東京ミッションツアー』／チャンビン・ヒョンジン・スンミン・アイエン／さくら焼き（渋谷区 神宮前・会場から約5.7km）</span>{% include wr-close.html id="kpop_straykids-b6809bca-" %}</li>
 

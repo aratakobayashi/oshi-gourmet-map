@@ -28,8 +28,8 @@ siblings:
   - ["目黒区", "/groups/heysayjump/meguro/", 3]
   - ["東京", "/groups/heysayjump/tokyo/", 57]
   - ["埼玉", "/groups/heysayjump/saitama/", 19]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 8]
   - ["千葉", "/groups/heysayjump/chiba/", 5]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/shibuya/", 74]
@@ -41,7 +41,7 @@ others:
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["kingprince", "/groups/kingprince/shibuya/", 13]
-  - ["west", "/groups/west/shibuya/", 13]
-  - ["machichuka", "/groups/machichuka/shibuya/", 13]
   - ["gochi", "/groups/gochi/shibuya/", 13]
+  - ["news", "/groups/news/shibuya/", 13]
+  - ["west", "/groups/west/shibuya/", 13]
 ---

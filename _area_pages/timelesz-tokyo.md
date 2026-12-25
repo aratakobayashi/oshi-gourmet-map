@@ -1,12 +1,12 @@
 ---
-title: "timeleszの東京（台東区・港区）の聖地巡礼・ロケ地グルメ41軒【2026年12月】"
-description: "【2026年12月時点】timeleszが東京都で訪れたお店41軒の聖地巡礼・ロケ地まとめ。台東区・港区など、中華10軒・カフェ8軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "timeleszの東京（港区・台東区）の聖地巡礼・ロケ地グルメ42軒【2026年12月】"
+description: "【2026年12月時点】timeleszが東京都で訪れたお店42軒の聖地巡礼・ロケ地まとめ。港区・台東区など、中華10軒・カフェ8軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: timelesz
 area_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /groups/timelesz/tokyo/
-shop_count: 41
+shop_count: 42
 stay_kw: "東京"
 stay_hj: "%93%8C%8B%9E"
 ids:
@@ -50,6 +50,7 @@ ids:
   - "timelesz-cafe_marly-20250425"
   - "timelesz-e8f00d91-20240919"
   - "timelesz-974821d6-20240919"
+  - "gochi-b96c7a70-20240606"
   - "timelesz-b536a232-20240526"
 siblings:
   - ["静岡", "/groups/timelesz/shizuoka/", 4]
@@ -57,7 +58,7 @@ siblings:
   - ["埼玉", "/groups/timelesz/saitama/", 3]
   - ["長野", "/groups/timelesz/nagano/", 3]
   - ["台東区", "/groups/timelesz/taito/", 8]
-  - ["港区", "/groups/timelesz/minato/", 7]
+  - ["港区", "/groups/timelesz/minato/", 8]
   - ["千代田区", "/groups/timelesz/chiyoda/", 5]
   - ["新宿区", "/groups/timelesz/shinjuku/", 4]
   - ["渋谷区", "/groups/timelesz/shibuya/", 4]
@@ -70,8 +71,8 @@ others:
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]
   - ["susuru", "/groups/susuru/tokyo/", 153]
-  - ["gochi", "/groups/gochi/tokyo/", 132]
-  - ["news", "/groups/news/tokyo/", 132]
+  - ["gochi", "/groups/gochi/tokyo/", 139]
+  - ["news", "/groups/news/tokyo/", 139]
   - ["haiji", "/groups/haiji/tokyo/", 116]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
   - ["west", "/groups/west/tokyo/", 111]

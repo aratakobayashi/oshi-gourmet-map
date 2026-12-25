@@ -15,7 +15,7 @@ ids:
   - "hinatazaka46-8054cbca-202004"
 siblings:
   - ["東京", "/groups/hinatazaka46/tokyo/", 7]
-  - ["福岡", "/groups/hinatazaka46/fukuoka/", 7]
+  - ["福岡", "/groups/hinatazaka46/fukuoka/", 6]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiba/", 58]
   - ["susuru", "/groups/susuru/chiba/", 49]

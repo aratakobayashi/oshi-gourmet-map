@@ -77,8 +77,8 @@ siblings:
   - ["山梨", "/groups/burari/yamanashi/", 3]
 others:
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/chiyoda/", 35]
-  - ["gochi", "/groups/gochi/chiyoda/", 25]
-  - ["news", "/groups/news/chiyoda/", 25]
+  - ["gochi", "/groups/gochi/chiyoda/", 27]
+  - ["news", "/groups/news/chiyoda/", 27]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiyoda/", 20]
   - ["arashi", "/groups/arashi/chiyoda/", 18]
   - ["rosenbus", "/groups/rosenbus/chiyoda/", 17]

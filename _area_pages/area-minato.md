@@ -1,16 +1,17 @@
 ---
 layout: area_hub
-title: "港区の聖地巡礼・ロケ地グルメ485軒【2026年12月】｜62組の推し・番組"
-description: "【2026年12月時点】港区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店485軒の聖地巡礼まとめ。多いのは人生最高レストラン・ぐるナイ ゴチになります・NEWSなど。推し・駅・ジャンルで地図から探せます。"
+title: "港区の聖地巡礼・ロケ地グルメ488軒【2026年12月】｜62組の推し・番組"
+description: "【2026年12月時点】港区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店488軒の聖地巡礼まとめ。多いのは人生最高レストラン・ぐるナイ ゴチになります・NEWSなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "港区"
 area_name: "港区"
 permalink: /area/minato/
-shop_count: 485
+shop_count: 488
 stay_kw: "東京都港区"
 stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "gochi-2640f6ca-20261224"
   - "burari-d6f4698a-20261003"
   - "gochi-7c089fb3-20260910"
   - "jinsei_saiko-265016a6-20260905"
@@ -34,11 +35,10 @@ ids:
   - "gochi-2fed6030-20260528"
   - "agroup-kan-"
   - "susuru-a1927c09-20260516"
-  - "shiori-d8cd9382-20260514"
 groups:
   - ["jinsei_saiko", "/groups/jinsei-saiko/minato/", 84]
-  - ["gochi", "/groups/gochi/minato/", 37]
-  - ["news", "/groups/news/minato/", 37]
+  - ["gochi", "/groups/gochi/minato/", 40]
+  - ["news", "/groups/news/minato/", 40]
   - ["burari", "/groups/burari/minato/", 34]
   - ["arashi", "/groups/arashi/minato/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/minato/", 23]
@@ -53,8 +53,8 @@ groups:
   - ["snowman", "/groups/snowman/minato/", 10]
   - ["naniwa", "/groups/naniwa/minato/", 10]
   - ["shojikisanpo", "/groups/shojikisanpo/minato/", 9]
+  - ["timelesz", "/groups/timelesz/minato/", 8]
   - ["machichuka", "/groups/machichuka/minato/", 8]
-  - ["timelesz", "/groups/timelesz/minato/", 7]
   - ["kpop_andteam", "/groups/kpop-andteam/minato/", 7]
   - ["heysayjump", "/groups/heysayjump/minato/", 7]
   - ["ini", "/groups/ini/minato/", 7]

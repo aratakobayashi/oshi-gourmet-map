@@ -95,8 +95,8 @@ siblings:
 others:
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/chiyoda/", 35]
   - ["burari", "/groups/burari/chiyoda/", 30]
-  - ["gochi", "/groups/gochi/chiyoda/", 25]
-  - ["news", "/groups/news/chiyoda/", 25]
+  - ["gochi", "/groups/gochi/chiyoda/", 27]
+  - ["news", "/groups/news/chiyoda/", 27]
   - ["arashi", "/groups/arashi/chiyoda/", 18]
   - ["rosenbus", "/groups/rosenbus/chiyoda/", 17]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chiyoda/", 15]

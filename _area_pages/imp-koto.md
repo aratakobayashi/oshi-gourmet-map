@@ -1,16 +1,15 @@
 ---
-title: "IMP.の江東区の聖地巡礼・ロケ地グルメ3軒【2026年12月】"
-description: "【2026年12月時点】IMP.が江東区で訪れたお店3軒の聖地巡礼・ロケ地まとめ。食事2軒・和食1軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "IMP.の江東区の聖地巡礼・ロケ地グルメ2軒【2026年12月】"
+description: "【2026年12月時点】IMP.が江東区で訪れたお店2軒の聖地巡礼・ロケ地まとめ。食事2軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: imp
 area_kind: ward
 area: "江東区"
 area_name: "江東区"
 permalink: /groups/imp/koto/
-shop_count: 3
+shop_count: 2
 stay_kw: "東京都江東区"
 stay_hj: "%93%8C%8B%9E%93s%8D%5D%93%8C%8B%E6"
 ids:
-  - "hihijets-725b7744-20240623"
   - "imp-30ab3d94-20240613"
   - "imp-8a10db93-20240613"
 siblings: []
