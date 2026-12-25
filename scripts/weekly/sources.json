@@ -47,6 +47,13 @@
    "lookback_days": 14
   },
   {
+   "id": "gurunai",
+   "adapter": "gurunai",
+   "name": "ぐるナイ ゴチになります（日本テレビ articles.js。放送後の記事の店名・住所と結果の順位。STARTO の出演者はそのグループにも）",
+   "enabled": true,
+   "lookback_days": 21
+  },
+  {
    "id": "hirunan",
    "adapter": "hirunan",
    "name": "ヒルナンデス!（日本テレビ articles.js。STARTO のメンバーが出たロケのコーナーの店をホットペッパーAPIで1軒に決める）",
