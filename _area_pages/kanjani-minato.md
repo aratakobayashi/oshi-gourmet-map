@@ -15,13 +15,16 @@ ids:
   - "kanjani-fead8425-20230914"
   - "naniwa-3692a4dc-20230818"
 siblings:
-  - ["千代田区", "/groups/kanjani/chiyoda/", 3]
+  - ["中央区", "/groups/kanjani/chuo/", 6]
+  - ["千代田区", "/groups/kanjani/chiyoda/", 5]
   - ["台東区", "/groups/kanjani/taito/", 3]
-  - ["東京", "/groups/kanjani/tokyo/", 13]
+  - ["東京", "/groups/kanjani/tokyo/", 20]
+  - ["神奈川", "/groups/kanjani/kanagawa/", 11]
   - ["大阪", "/groups/kanjani/osaka/", 6]
   - ["埼玉", "/groups/kanjani/saitama/", 5]
-  - ["神奈川", "/groups/kanjani/kanagawa/", 4]
   - ["広島", "/groups/kanjani/hiroshima/", 3]
+  - ["熊本", "/groups/kanjani/kumamoto/", 3]
+  - ["山梨", "/groups/kanjani/yamanashi/", 3]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/minato/", 84]
   - ["gochi", "/groups/gochi/minato/", 40]

@@ -31,9 +31,11 @@ siblings:
 others:
   - ["kingprince", "/groups/kingprince/yamanashi/", 6]
   - ["max_suzuki", "/groups/max-suzuki/yamanashi/", 6]
+  - ["acees", "/groups/acees/yamanashi/", 4]
   - ["machichuka", "/groups/machichuka/yamanashi/", 4]
   - ["jinsei_saiko", "/groups/jinsei-saiko/yamanashi/", 4]
   - ["haiji", "/groups/haiji/yamanashi/", 4]
+  - ["kanjani", "/groups/kanjani/yamanashi/", 3]
   - ["travisjapan", "/groups/travisjapan/yamanashi/", 3]
   - ["kismai", "/groups/kismai/yamanashi/", 3]
   - ["sakaba_horoki", "/groups/sakaba-horoki/yamanashi/", 3]

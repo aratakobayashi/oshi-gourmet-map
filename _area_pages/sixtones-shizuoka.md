@@ -20,6 +20,7 @@ ids:
 siblings:
   - ["東京", "/groups/sixtones/tokyo/", 63]
   - ["神奈川", "/groups/sixtones/kanagawa/", 8]
+  - ["群馬", "/groups/sixtones/gunma/", 7]
   - ["大阪", "/groups/sixtones/osaka/", 6]
   - ["埼玉", "/groups/sixtones/saitama/", 3]
   - ["北海道", "/groups/sixtones/hokkaido/", 3]
@@ -31,7 +32,7 @@ siblings:
   - ["世田谷区", "/groups/sixtones/setagaya/", 4]
   - ["品川区", "/groups/sixtones/shinagawa/", 4]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

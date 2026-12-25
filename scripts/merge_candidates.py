@@ -32,7 +32,7 @@ def nums(a): return re.findall(r'\d+', kan2(first(a)))
 def base(a):
     # 比べやすい形: 郡の名前・大字・字を除き、数字より前（町名まで）だけ
     s = kan2(first(a))
-    s = re.sub(r'(?<=[都道府県])[^都道府県市区町村]{1,6}郡', '', s)
+    s = re.sub(r'(?<=[都道府県])(?:[南北]都留|[^都道府県市区町村]{1,6})郡', '', s)
     s = s.replace('大字', '').replace('ヶ', 'ケ').replace('ゝ', 'ス')
     s = re.sub(r'(?<=[市区町村])字', '', s)
     return re.split(r'\d', s)[0].rstrip('丁目番地号の第')

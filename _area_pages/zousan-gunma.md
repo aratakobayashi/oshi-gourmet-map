@@ -55,6 +55,7 @@ others:
   - ["max_suzuki", "/groups/max-suzuki/gunma/", 11]
   - ["shinoken", "/groups/shinoken/gunma/", 11]
   - ["susuru", "/groups/susuru/gunma/", 9]
+  - ["sixtones", "/groups/sixtones/gunma/", 7]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/gunma/", 6]
   - ["haiji", "/groups/haiji/gunma/", 6]
   - ["burari", "/groups/burari/gunma/", 5]

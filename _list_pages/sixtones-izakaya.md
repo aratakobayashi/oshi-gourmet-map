@@ -1,6 +1,6 @@
 ---
-title: "SixTONESの居酒屋聖地巡礼｜行った居酒屋4軒【2026年12月】"
-description: "【2026年12月時点】SixTONESが実際に訪れた居酒屋4軒をまとめました。多いのは東京都2軒・愛知県1軒・群馬県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
+title: "SixTONESの居酒屋聖地巡礼｜行った居酒屋5軒【2026年12月】"
+description: "【2026年12月時点】SixTONESが実際に訪れた居酒屋5軒をまとめました。多いのは東京都2軒・群馬県2軒・愛知県1軒。出てきた動画・番組つきで、聖地巡礼・ロケ地めぐりの参考に。"
 group: sixtones
 genre: izakaya
 group_label: "SixTONES"
@@ -14,7 +14,7 @@ related_genres:
   - sixtones-washoku
   - sixtones-cafe
 related_groups:
-  - shiori-izakaya
-  - equal-love-izakaya
-  - kodoku-no-gurume-izakaya
+  - sakaba-horoki-izakaya
+  - yuyake-sakaba-izakaya
+  - shiyago-izakaya
 ---

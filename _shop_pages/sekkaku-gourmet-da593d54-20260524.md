@@ -18,8 +18,10 @@ lat: 35.398037
 lng: 132.679855
 members:
   - "日村勇紀"
+  - "横山裕"
 groups:
   - "sekkaku_gourmet"
+  - "kanjani"
 ordered_items:
   - "焼きそば(並)"
   - "かつ丼(並)"

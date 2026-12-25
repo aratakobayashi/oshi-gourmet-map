@@ -19,6 +19,8 @@ lat: 35.690441
 lng: 139.704712
 members:
   - "東京カフェちゃんねる"
+  - "有岡大貴"
 groups:
   - "tokyo_cafe_ch"
+  - "heysayjump"
 ---

@@ -1,17 +1,22 @@
 ---
 layout: area_hub
-title: "新宿区の聖地巡礼・ロケ地グルメ431軒【2026年12月】｜59組の推し・番組"
-description: "【2026年12月時点】新宿区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店431軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・吉田類の酒場放浪記・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
+title: "新宿区の聖地巡礼・ロケ地グルメ436軒【2026年12月】｜59組の推し・番組"
+description: "【2026年12月時点】新宿区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店436軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・吉田類の酒場放浪記・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "新宿区"
 area_name: "新宿区"
 permalink: /area/shinjuku/
-shop_count: 431
+shop_count: 436
 stay_kw: "東京都新宿区"
 stay_hj: "%93%8C%8B%9E%93s%90V%8Fh%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "burari-ec9f65d1-20261219"
+  - "heysayjump-326423f7-20261201"
+  - "heysayjump-f5d7cff3-20261201"
+  - "heysayjump-cd19d148-20261201"
+  - "heysayjump-0b9c4323-20261201"
+  - "heysayjump-6acb8659-20261006"
   - "sannen_shokutaro-d00b135f-20260926"
   - "burari-0ed06b4b-20260926"
   - "max_suzuki-a2452c0d-20260924"
@@ -30,11 +35,6 @@ ids:
   - "west-0982d8ce-20260803"
   - "west-8a20700c-20260803"
   - "tokyo_cafe_ch-1ca9606f-20260731"
-  - "susuru-97a828ee-20260726"
-  - "burari-777f9eeb-20260711"
-  - "gochi-33d171e6-20260521"
-  - "susuru-8aea7bb7-20260516"
-  - "snowman-welovedonut-20260513"
 groups:
   - ["burari", "/groups/burari/shinjuku/", 45]
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinjuku/", 44]
@@ -43,6 +43,7 @@ groups:
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]
   - ["machichuka", "/groups/machichuka/shinjuku/", 19]
   - ["west", "/groups/west/shinjuku/", 17]
+  - ["heysayjump", "/groups/heysayjump/shinjuku/", 14]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shinjuku/", 14]
   - ["susuru", "/groups/susuru/shinjuku/", 12]
   - ["yonino", "/groups/yonino/shinjuku/", 12]
@@ -56,7 +57,6 @@ groups:
   - ["shojikisanpo", "/groups/shojikisanpo/shinjuku/", 9]
   - ["snowman", "/groups/snowman/shinjuku/", 8]
   - ["sixtones", "/groups/sixtones/shinjuku/", 8]
-  - ["heysayjump", "/groups/heysayjump/shinjuku/", 8]
   - ["ini", "/groups/ini/shinjuku/", 7]
   - ["haiji", "/groups/haiji/shinjuku/", 5]
   - ["equal_love", "/groups/equal-love/shinjuku/", 5]

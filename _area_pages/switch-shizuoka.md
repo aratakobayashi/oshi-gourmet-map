@@ -18,7 +18,7 @@ siblings:
   - ["三重", "/groups/switch/mie/", 10]
   - ["岐阜", "/groups/switch/gifu/", 3]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

@@ -19,19 +19,20 @@ ids:
   - "heysayjump-1ad96303-"
   - "heysayjump-33e9989a-"
 siblings:
-  - ["東京", "/groups/heysayjump/tokyo/", 57]
-  - ["埼玉", "/groups/heysayjump/saitama/", 19]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
-  - ["千葉", "/groups/heysayjump/chiba/", 5]
+  - ["東京", "/groups/heysayjump/tokyo/", 79]
+  - ["埼玉", "/groups/heysayjump/saitama/", 21]
+  - ["千葉", "/groups/heysayjump/chiba/", 11]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 11]
+  - ["渋谷区", "/groups/heysayjump/shibuya/", 18]
+  - ["新宿区", "/groups/heysayjump/shinjuku/", 14]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
-  - ["渋谷区", "/groups/heysayjump/shibuya/", 8]
-  - ["新宿区", "/groups/heysayjump/shinjuku/", 8]
   - ["港区", "/groups/heysayjump/minato/", 7]
+  - ["品川区", "/groups/heysayjump/shinagawa/", 7]
   - ["台東区", "/groups/heysayjump/taito/", 6]
   - ["豊島区", "/groups/heysayjump/toshima/", 4]
   - ["目黒区", "/groups/heysayjump/meguro/", 3]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

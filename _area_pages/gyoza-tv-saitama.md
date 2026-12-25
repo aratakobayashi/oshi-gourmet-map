@@ -41,11 +41,11 @@ others:
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]
-  - ["heysayjump", "/groups/heysayjump/saitama/", 19]
+  - ["heysayjump", "/groups/heysayjump/saitama/", 21]
   - ["zousan", "/groups/zousan/saitama/", 17]
   - ["shinoken", "/groups/shinoken/saitama/", 15]
   - ["max_suzuki", "/groups/max-suzuki/saitama/", 14]
   - ["acees", "/groups/acees/saitama/", 10]
   - ["haiji", "/groups/haiji/saitama/", 10]
-  - ["snowman", "/groups/snowman/saitama/", 9]
+  - ["meshidora", "/groups/meshidora/saitama/", 10]
 ---

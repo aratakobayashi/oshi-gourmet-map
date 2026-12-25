@@ -1,19 +1,28 @@
 ---
 layout: area_hub
-title: "中央区の聖地巡礼・ロケ地グルメ337軒【2026年12月】｜56組の推し・番組"
-description: "【2026年12月時点】中央区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店337軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・人生最高レストラン・吉田類の酒場放浪記など。推し・駅・ジャンルで地図から探せます。"
+title: "中央区の聖地巡礼・ロケ地グルメ346軒【2026年12月】｜56組の推し・番組"
+description: "【2026年12月時点】中央区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店346軒の聖地巡礼まとめ。多いのはぶらり途中下車の旅・人生最高レストラン・吉田類の酒場放浪記など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "中央区"
 area_name: "中央区"
 permalink: /area/chuo/
-shop_count: 337
+shop_count: 346
 stay_kw: "東京都中央区"
 stay_hj: "%93%8C%8B%9E%93s%92%86%89%9B%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "burari-d300fb1d-20261212"
   - "burari-86c3dfbc-20261121"
+  - "mazzel-d6d4bac0-20261110"
+  - "mazzel-9e8d5692-20261110"
+  - "mazzel-5fe4c5ae-20261110"
+  - "mazzel-ef987001-20261110"
+  - "mazzel-449be185-20261110"
+  - "kanjani-071d80d1-20261029"
+  - "kanjani-4d0eece2-20261029"
+  - "kanjani-b897f6cb-20261029"
   - "burari-b15838c8-20261010"
+  - "kanjani-3aa830cc-20261008"
   - "gochi-c64ad1e0-20261001"
   - "tokyo_cafe_ch-328185a1-20260918"
   - "susuru-2516b435-20260917"
@@ -26,15 +35,6 @@ ids:
   - "tokyo_cafe_ch-e52c74ae-20260731"
   - "timelesz-b1cf986a-20260724"
   - "west-23d5edb9-20260713"
-  - "momoclo-3553298e-20260704"
-  - "shuichi-c2333ade-20260628"
-  - "jinsei_saiko-f9758a9f-20260627"
-  - "haiji-d12eb431-20260610"
-  - "west-960ca128-20260608"
-  - "jinsei_saiko-001b8ed3-20260606"
-  - "kamenashi-be0b36e8-20260530"
-  - "jinsei_saiko-7505a859-20260523"
-  - "jinsei_saiko-121f9f16-20260516"
 groups:
   - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]
@@ -50,9 +50,11 @@ groups:
   - ["machichuka", "/groups/machichuka/chuo/", 11]
   - ["west", "/groups/west/chuo/", 9]
   - ["kingprince", "/groups/kingprince/chuo/", 9]
+  - ["mazzel", "/groups/mazzel/chuo/", 8]
   - ["kinkikids", "/groups/kinkikids/chuo/", 8]
   - ["naniwa", "/groups/naniwa/chuo/", 7]
   - ["sixtones", "/groups/sixtones/chuo/", 7]
+  - ["kanjani", "/groups/kanjani/chuo/", 6]
   - ["kamenashi", "/groups/kamenashi/chuo/", 6]
   - ["snowman", "/groups/snowman/chuo/", 6]
   - ["jo1", "/groups/jo1/chuo/", 6]
@@ -76,12 +78,10 @@ groups:
   - ["numberi", "/shops/?g=numberi&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 2]
   - ["kpop_straykids", "/shops/?g=kpop_straykids&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 2]
   - ["zousan", "/shops/?g=zousan&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
-  - ["mazzel", "/shops/?g=mazzel&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
   - ["angerme", "/shops/?g=angerme&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
   - ["shiori", "/shops/?g=shiori&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
   - ["ginga", "/shops/?g=ginga&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
   - ["kimura", "/shops/?g=kimura&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
-  - ["kanjani", "/shops/?g=kanjani&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
   - ["zip", "/shops/?g=zip&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
   - ["ini", "/shops/?g=ini&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]
   - ["kpop_andteam", "/shops/?g=kpop_andteam&city=%E4%B8%AD%E5%A4%AE%E5%8C%BA", 1]

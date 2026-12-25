@@ -9,6 +9,7 @@ shop_count: 5
 thumbnail_url: "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg"
 related_genres:
   - acees-cafe
+  - acees-washoku
 related_groups:
   - rosenbus-sweets
   - burari-sweets

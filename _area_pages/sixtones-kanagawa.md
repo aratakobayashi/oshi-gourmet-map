@@ -20,6 +20,7 @@ ids:
   - "sixtones-coffee-"
 siblings:
   - ["東京", "/groups/sixtones/tokyo/", 63]
+  - ["群馬", "/groups/sixtones/gunma/", 7]
   - ["静岡", "/groups/sixtones/shizuoka/", 7]
   - ["大阪", "/groups/sixtones/osaka/", 6]
   - ["埼玉", "/groups/sixtones/saitama/", 3]

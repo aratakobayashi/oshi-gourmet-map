@@ -24108,10 +24108,12 @@
     "source_video_title": "【外飲みキモチエ〜】穴場はしご酒スポットで四軒はしご酒！in新宿・代々木",
     "visited_date": "2025-04-25",
     "members": [
-      "しおり"
+      "しおり",
+      "有岡大貴"
     ],
     "groups": [
-      "shiori"
+      "shiori",
+      "heysayjump"
     ],
     "group": "shiori",
     "nearest_station": "代々木駅 徒歩2分",
@@ -24123,7 +24125,8 @@
     "tmdb_id": null,
     "tmdb_type": "",
     "source_video_channel": "しおりのなんとなく日常",
-    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/22/38/P044192238/P044192238_238.jpg"
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/22/38/P044192238/P044192238_238.jpg",
+    "qa_note": "heysayjump: ヒルナンデス！（2026-10-27）有岡大貴"
   },
   {
     "id": "shiori-b838be7c-20250425",
@@ -40160,10 +40163,12 @@
     "source_url": "https://www.chiicrane-life.fun/mezamashi-2025-10-17",
     "visited_date": "2025-10-17",
     "members": [
-      "長尾謙杜"
+      "長尾謙杜",
+      "有岡大貴"
     ],
     "groups": [
-      "naniwa"
+      "naniwa",
+      "heysayjump"
     ],
     "group": "naniwa",
     "nearest_station": "",
@@ -40182,7 +40187,7 @@
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/i00tr0ePSrCmpfQsHBybHtgOTz4.jpg",
     "visit_kind": "guest_tv",
     "program": "なにわ男子のどっち派！？（めざましテレビ）",
-    "qa_note": "chiicrane-life.fun/mezamashi-2025-10-17 で確認"
+    "qa_note": "chiicrane-life.fun/mezamashi-2025-10-17 で確認 / heysayjump: ヒルナンデス！（2026-10-13）有岡大貴"
   },
   {
     "id": "naniwa-bf5833e4-20251017",
@@ -69136,10 +69141,12 @@
       "髙地優吾",
       "田中樹",
       "松村北斗",
-      "森本慎太郎"
+      "森本慎太郎",
+      "村上信五"
     ],
     "groups": [
-      "sixtones"
+      "sixtones",
+      "kanjani"
     ],
     "group": "sixtones",
     "description": "SixTONESの公式YouTube「MV撮影の合間に…カメラ回してみた!!」（2023年3月）で、髙地優吾・田中樹・松村北斗・森本慎太郎がチャーシューメロンパンなどを食べた横浜中華街の飲茶店。",
@@ -69150,7 +69157,8 @@
       "エッグタルト"
     ],
     "visit_kind": "youtube",
-    "program": "ストチューブ（SixTONES公式YouTube）"
+    "program": "ストチューブ（SixTONES公式YouTube）",
+    "qa_note": "kanjani: ヒルナンデス！（2026-10-09）村上信五"
   },
   {
     "id": "sixtones-f05aec86-20230407",
@@ -73839,10 +73847,12 @@
     "source_video_title": "バナナマンのせっかくグルメ!! 島根県出雲市で絶品グルメ探し!（2026年5月24日 TBS）",
     "visited_date": "2026-05-24",
     "members": [
-      "日村勇紀"
+      "日村勇紀",
+      "横山裕"
     ],
     "groups": [
-      "sekkaku_gourmet"
+      "sekkaku_gourmet",
+      "kanjani"
     ],
     "group": "sekkaku_gourmet",
     "description": "日村勇紀が『バナナマンのせっかくグルメ!!』で訪れたお店。",
@@ -73854,7 +73864,8 @@
     "ordered_items": [
       "焼きそば(並)",
       "かつ丼(並)"
-    ]
+    ],
+    "qa_note": "kanjani: ヒルナンデス！（2026-11-30）横山裕"
   },
   {
     "id": "sekkaku_gourmet-b9f3697a-20260524",
@@ -137487,10 +137498,12 @@
     "source_video_title": "ぶらり途中下車の旅 都営大江戸線の旅 旅人：綱 啓永（2025-04-26 日本テレビ）",
     "visited_date": "2025-04-26",
     "members": [
-      "綱 啓永"
+      "綱 啓永",
+      "有岡大貴"
     ],
     "groups": [
-      "burari"
+      "burari",
+      "heysayjump"
     ],
     "group": "burari",
     "description": "綱 啓永が『ぶらり途中下車の旅』で訪れたお店。",
@@ -137500,7 +137513,8 @@
     "tmdb_id": 57952,
     "tmdb_type": "tv",
     "hotpepper_url": "https://www.hotpepper.jp/strJ004469106/",
-    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/77/51/P048357751/P048357751_238.jpg"
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/77/51/P048357751/P048357751_238.jpg",
+    "qa_note": "heysayjump: ヒルナンデス！（2026-10-27）有岡大貴"
   },
   {
     "id": "burari-982a0d6e-20250419",
@@ -139403,10 +139417,12 @@
     "source_video_title": "ぶらり途中下車の旅 銀座線の旅 旅人：須賀健太（2024-07-27 日本テレビ）",
     "visited_date": "2024-07-27",
     "members": [
-      "須賀健太"
+      "須賀健太",
+      "横山裕"
     ],
     "groups": [
-      "burari"
+      "burari",
+      "kanjani"
     ],
     "group": "burari",
     "description": "須賀健太が『ぶらり途中下車の旅』で訪れたお店。",
@@ -139414,7 +139430,8 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "qa_note": "kanjani: ヒルナンデス！（2026-10-08）横山裕"
   },
   {
     "id": "burari-430b646c-20240727",
@@ -140913,10 +140930,13 @@
     "source_video_title": "ぶらり途中下車の旅 日比谷線の旅 旅人：田山涼成（2024-01-20 日本テレビ）",
     "visited_date": "2024-01-20",
     "members": [
-      "田山涼成"
+      "田山涼成",
+      "NAOYA",
+      "RAN"
     ],
     "groups": [
-      "burari"
+      "burari",
+      "mazzel"
     ],
     "group": "burari",
     "description": "田山涼成が『ぶらり途中下車の旅』で訪れたお店。",
@@ -140924,7 +140944,8 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/3Ys7RAWxcpV7rLBghqq7nsklyop.jpg",
     "tmdb_id": 57952,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "qa_note": "mazzel: ヒルナンデス！（2026-11-10）NAOYA・RAN"
   },
   {
     "id": "burari-37ec0416-20240120",
@@ -168214,10 +168235,13 @@
     "source_video_title": "人生最高レストラン #200 ごちそう様 ビートたけしさん（2021-03-20 TBS）",
     "visited_date": "2021-03-20",
     "members": [
-      "ビートたけし"
+      "ビートたけし",
+      "NAOYA",
+      "RAN"
     ],
     "groups": [
-      "jinsei_saiko"
+      "jinsei_saiko",
+      "mazzel"
     ],
     "group": "jinsei_saiko",
     "description": "ビートたけしが『人生最高レストラン』で紹介したお店。",
@@ -168227,7 +168251,8 @@
     "tmdb_id": 112042,
     "tmdb_type": "tv",
     "hotpepper_url": "https://www.hotpepper.jp/strJ000242792/",
-    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/33/39/P029113339/P029113339_238.jpg"
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/33/39/P029113339/P029113339_238.jpg",
+    "qa_note": "mazzel: ヒルナンデス！（2026-11-10）NAOYA・RAN"
   },
   {
     "id": "jinsei_saiko-6b3d4461-20210320",
@@ -216604,10 +216629,12 @@
       "コロッケ",
       "島津亜矢",
       "藤あや子",
-      "天翔天音"
+      "天翔天音",
+      "八乙女光"
     ],
     "groups": [
-      "rosenbus"
+      "rosenbus",
+      "heysayjump"
     ],
     "group": "rosenbus",
     "description": "徳光和夫・田中律子・高田純次・コロッケ・島津亜矢・藤あや子・天翔天音が『路線バスで寄り道の旅』で訪れたお店。",
@@ -216615,7 +216642,8 @@
     "source_type": "tv",
     "thumbnail_url": "https://image.tmdb.org/t/p/w500/uMscnwyuhZNV4AmoWnru9HzNkwG.jpg",
     "tmdb_id": 202628,
-    "tmdb_type": "tv"
+    "tmdb_type": "tv",
+    "qa_note": "heysayjump: ヒルナンデス！（2026-12-01）八乙女光"
   },
   {
     "id": "rosenbus-78353a09-20231229",
@@ -248754,10 +248782,12 @@
     "source_video_title": "【デカ盛り】巨大パフェ3.5kg！【大食い】",
     "visited_date": "2018-01-29",
     "members": [
-      "はらぺこツインズ"
+      "はらぺこツインズ",
+      "有岡大貴"
     ],
     "groups": [
-      "harapeko_twins"
+      "harapeko_twins",
+      "heysayjump"
     ],
     "group": "harapeko_twins",
     "description": "はらぺこツインズがYouTubeの動画で訪れたお店。",
@@ -248766,7 +248796,8 @@
     "youtube_id": "ZkvqmRKrjJI",
     "source_video_url": "https://www.youtube.com/watch?v=ZkvqmRKrjJI",
     "hotpepper_url": "https://www.hotpepper.jp/strJ001230515/",
-    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/46/39/P034834639/P034834639_238.jpg"
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/46/39/P034834639/P034834639_238.jpg",
+    "qa_note": "heysayjump: ヒルナンデス！（2026-11-24）有岡大貴"
   },
   {
     "id": "sannen_shokutaro-d00b135f-20260926",
@@ -273876,17 +273907,20 @@
     "source_video_title": "【東京】至高のフレンチトースト巡り７選［保存版］French toast tour (with English subtitles)",
     "visited_date": "2024-11-15",
     "members": [
-      "東京カフェちゃんねる"
+      "東京カフェちゃんねる",
+      "有岡大貴"
     ],
     "groups": [
-      "tokyo_cafe_ch"
+      "tokyo_cafe_ch",
+      "heysayjump"
     ],
     "group": "tokyo_cafe_ch",
     "description": "東京カフェちゃんねるがYouTubeの動画で訪れたお店。",
     "source_url": "https://www.youtube.com/watch?v=7xy4Ofe_Cjw",
     "source_type": "youtube",
     "youtube_id": "7xy4Ofe_Cjw",
-    "source_video_url": "https://www.youtube.com/watch?v=7xy4Ofe_Cjw"
+    "source_video_url": "https://www.youtube.com/watch?v=7xy4Ofe_Cjw",
+    "qa_note": "heysayjump: ヒルナンデス！（2026-10-06）有岡大貴"
   },
   {
     "id": "tokyo_cafe_ch-8f895a36-20241012",
@@ -302185,5 +302219,2745 @@
     "tmdb_type": "tv",
     "visit_kind": "guest_tv",
     "program": "ぐるぐるナインティナイン ゴチになります"
+  },
+  {
+    "id": "heysayjump-60ad9ca3-20261222",
+    "name": "鯛塩そば灯花 三井アウトレットパーク木更津店",
+    "genre": "ramen",
+    "prefecture": "千葉県",
+    "city": "木更津市",
+    "address": "千葉県木更津市金田東3-1-1  三井アウトレットパーク木更津",
+    "lat": 35.435112,
+    "lng": 139.934372,
+    "source_video_title": "ランキング旅 三井アウトレットパーク木更津（2026-12-22 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-22",
+    "members": [
+      "有岡大貴",
+      "いとうあさこ",
+      "長田庄平",
+      "ディーン・フジオカ"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキング旅 三井アウトレットパーク木更津」（2026年12月22日放送）で訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081zzkem2f9kdlpq1is.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/77/79/P037047779/P037047779_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001262430/",
+    "location_unverified": true
+  },
+  {
+    "id": "heysayjump-b3ade0b2-20261222",
+    "name": "仙臺たんや利久 三井アウトレットパーク木更津店",
+    "genre": "washoku",
+    "prefecture": "千葉県",
+    "city": "木更津市",
+    "address": "千葉県木更津市金田東3-1-1 三井アウトレットパーク木更津 1F フードコート",
+    "lat": 35.435112,
+    "lng": 139.934372,
+    "source_video_title": "ランキング旅 三井アウトレットパーク木更津（2026-12-22 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-22",
+    "members": [
+      "有岡大貴",
+      "いとうあさこ",
+      "長田庄平",
+      "ディーン・フジオカ"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキング旅 三井アウトレットパーク木更津」（2026年12月22日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081zzkem2f9kdlpq1is.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "location_unverified": true
+  },
+  {
+    "id": "heysayjump-9196fe21-20261222",
+    "name": "日本橋天丼 金子半之助 三井アウトレットパーク木更津店",
+    "genre": "washoku",
+    "prefecture": "千葉県",
+    "city": "木更津市",
+    "address": "千葉県木更津市金田東3-1-1 三井アウトレットパーク木更津 1F フードコート",
+    "lat": 35.435112,
+    "lng": 139.934372,
+    "source_video_title": "ランキング旅 三井アウトレットパーク木更津（2026-12-22 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-22",
+    "members": [
+      "有岡大貴",
+      "いとうあさこ",
+      "長田庄平",
+      "ディーン・フジオカ"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキング旅 三井アウトレットパーク木更津」（2026年12月22日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081zzkem2f9kdlpq1is.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "location_unverified": true
+  },
+  {
+    "id": "heysayjump-903c469b-20261222",
+    "name": "松戸富田製麺 三井アウトレットパーク木更津店",
+    "genre": "ramen",
+    "prefecture": "千葉県",
+    "city": "木更津市",
+    "address": "千葉県木更津市金田東3-1-1 三井アウトレットパーク木更津 1F フードコート",
+    "lat": 35.435112,
+    "lng": 139.934372,
+    "source_video_title": "ランキング旅 三井アウトレットパーク木更津（2026-12-22 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-22",
+    "members": [
+      "有岡大貴",
+      "いとうあさこ",
+      "長田庄平",
+      "ディーン・フジオカ"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキング旅 三井アウトレットパーク木更津」（2026年12月22日放送）で訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081zzkem2f9kdlpq1is.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "location_unverified": true
+  },
+  {
+    "id": "heysayjump-6710a217-20261222",
+    "name": "京都宇治 茶想もりた園 三井アウトレットパーク木更津店",
+    "genre": "cafe",
+    "prefecture": "千葉県",
+    "city": "木更津市",
+    "address": "千葉県木更津市金田東3-1-1 三井アウトレットパーク木更津 ノースゾーン1F",
+    "lat": 35.435112,
+    "lng": 139.934372,
+    "source_video_title": "ランキング旅 三井アウトレットパーク木更津（2026-12-22 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-22",
+    "members": [
+      "有岡大貴",
+      "いとうあさこ",
+      "長田庄平",
+      "ディーン・フジオカ"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキング旅 三井アウトレットパーク木更津」（2026年12月22日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081zzkem2f9kdlpq1is.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "location_unverified": true
+  },
+  {
+    "id": "naniwa-83789ab5-20261210",
+    "name": "伊豆鮮魚商まるたか",
+    "genre": "washoku",
+    "prefecture": "静岡県",
+    "city": "伊東市",
+    "address": "静岡県伊東市湯川1-16-6",
+    "lat": 34.973553,
+    "lng": 139.092773,
+    "source_video_title": "予算ギリギリに収めろ！宿代込み2万5千円の旅（2026-12-10 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-10",
+    "members": [
+      "藤原丈一郎",
+      "南明奈",
+      "きしたかの"
+    ],
+    "groups": [
+      "naniwa"
+    ],
+    "group": "naniwa",
+    "description": "なにわ男子の藤原丈一郎が『ヒルナンデス！』の「予算ギリギリに収めろ！宿代込み2万5千円の旅」（2026年12月10日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/308172rkh3a0m7b84pf2.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-6aa319c8-20261201",
+    "name": "蕎麦膳 はやま",
+    "genre": "washoku",
+    "prefecture": "神奈川県",
+    "city": "川崎市川崎区",
+    "address": "神奈川県川崎市川崎区大師町5-4",
+    "lat": 35.534275,
+    "lng": 139.73085,
+    "source_video_title": "全世代くちコミコンプリート旅 in 川崎大師（2026-12-01 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-01",
+    "members": [
+      "八乙女光",
+      "佐藤栞里",
+      "松尾駿",
+      "かなで"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの八乙女光が『ヒルナンデス！』の「全世代くちコミコンプリート旅 in 川崎大師」（2026年12月1日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081pfdxbg570bbhcxft.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/24/86/P041472486/P041472486_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000206934/"
+  },
+  {
+    "id": "heysayjump-326423f7-20261201",
+    "name": "江戸名代亜門 神楽坂店",
+    "genre": "washoku",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "東京都新宿区神楽坂3-1-11 かくれんぼ横丁会館2F",
+    "lat": 35.701813,
+    "lng": 139.74086,
+    "source_video_title": "100年愛され名店探し in 神楽坂（2026-12-01 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-01",
+    "members": [
+      "有岡大貴",
+      "佐藤栞里",
+      "照英"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「100年愛され名店探し in 神楽坂」（2026年12月1日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081pfdxbg570bbhcxft.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/54/00/P045735400/P045735400_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003941302/"
+  },
+  {
+    "id": "heysayjump-f5d7cff3-20261201",
+    "name": "CANAL CAFE",
+    "genre": "cafe",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "東京都新宿区神楽坂1‐9",
+    "lat": 35.700066,
+    "lng": 139.742065,
+    "source_video_title": "100年愛され名店探し in 神楽坂（2026-12-01 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-01",
+    "members": [
+      "有岡大貴",
+      "佐藤栞里",
+      "照英"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「100年愛され名店探し in 神楽坂」（2026年12月1日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081pfdxbg570bbhcxft.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/91/25/P012739125/P012739125_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000103433/"
+  },
+  {
+    "id": "kanjani-a218ea3f-20261130",
+    "name": "献上そば羽根屋 本店",
+    "genre": "washoku",
+    "prefecture": "島根県",
+    "city": "出雲市",
+    "address": "島根県出雲市今市町549",
+    "lat": 35.364746,
+    "lng": 132.760712,
+    "source_video_title": "ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！（2026-11-30 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-30",
+    "members": [
+      "横山裕",
+      "南原清隆",
+      "吉村崇",
+      "小峠英二",
+      "北斗晶"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！」（2026年11月30日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081ogwla79k28esh88e.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-17c2ad68-20261130",
+    "name": "馬料理専門 天國 本店",
+    "genre": "washoku",
+    "prefecture": "熊本県",
+    "city": "熊本市西区",
+    "address": "熊本県熊本市西区二本木2-13-12 2F",
+    "lat": 32.784447,
+    "lng": 130.691467,
+    "source_video_title": "ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！（2026-11-30 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-30",
+    "members": [
+      "横山裕",
+      "南原清隆",
+      "吉村崇",
+      "小峠英二",
+      "北斗晶"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！」（2026年11月30日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081ogwla79k28esh88e.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-8f6b1fd0-20261130",
+    "name": "紅蘭亭 下通店",
+    "genre": "chuka",
+    "prefecture": "熊本県",
+    "city": "熊本市中央区",
+    "address": "熊本県熊本市中央区安政町5-26 3F、4F、5F",
+    "lat": 32.801727,
+    "lng": 130.708939,
+    "source_video_title": "ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！（2026-11-30 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-30",
+    "members": [
+      "横山裕",
+      "南原清隆",
+      "吉村崇",
+      "小峠英二",
+      "北斗晶"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！」（2026年11月30日放送）で訪れた中華のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081ogwla79k28esh88e.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/26/13/P017222613/P017222613_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000113452/"
+  },
+  {
+    "id": "kanjani-6444d5fd-20261130",
+    "name": "熊本ラーメン 黒亭 本店",
+    "genre": "ramen",
+    "prefecture": "熊本県",
+    "city": "熊本市西区",
+    "address": "熊本県熊本市西区二本木2丁目1-23",
+    "lat": 32.786118,
+    "lng": 130.691666,
+    "source_video_title": "ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！（2026-11-30 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-30",
+    "members": [
+      "横山裕",
+      "南原清隆",
+      "吉村崇",
+      "小峠英二",
+      "北斗晶"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ヒルナンデス放送4000回記念！プライベートジェットで日本縦断！」（2026年11月30日放送）で訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081ogwla79k28esh88e.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "acees-6bc1a9cc-20261126",
+    "name": "富士山パンケーキ",
+    "genre": "cafe",
+    "prefecture": "山梨県",
+    "city": "南都留郡富士河口湖町",
+    "address": "山梨県南都留郡富士河口湖町船津6832 THE NOBORISAKA HOTEL新館1F",
+    "lat": 35.489403,
+    "lng": 138.762314,
+    "source_video_title": "予算ギリギリに収めろ！宿代込み2万5千円の旅（2026-11-26 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-26",
+    "members": [
+      "浮所飛貴",
+      "横山裕",
+      "羽野晶紀"
+    ],
+    "groups": [
+      "acees",
+      "kanjani"
+    ],
+    "group": "acees",
+    "description": "ACEesの浮所飛貴・SUPER EIGHTの横山裕が『ヒルナンデス！』の「予算ギリギリに収めろ！宿代込み2万5千円の旅」（2026年11月26日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/30818wix030k7nuckjak.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "acees-bf4910b2-20261112",
+    "name": "もみじ亭",
+    "genre": "washoku",
+    "prefecture": "山梨県",
+    "city": "南都留郡富士河口湖町",
+    "address": "山梨県南都留郡富士河口湖町河口3067-1",
+    "lat": 35.52557,
+    "lng": 138.763504,
+    "source_video_title": "予算ギリギリに収めろ！宿代込み2万5千円の旅（2026-11-12 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-12",
+    "members": [
+      "浮所飛貴",
+      "横山裕",
+      "羽野晶紀"
+    ],
+    "groups": [
+      "acees",
+      "kanjani"
+    ],
+    "group": "acees",
+    "description": "ACEesの浮所飛貴・SUPER EIGHTの横山裕が『ヒルナンデス！』の「予算ギリギリに収めろ！宿代込み2万5千円の旅」（2026年11月12日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081bo3rg59336whisar.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/57/69/P020035769/P020035769_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000354790/"
+  },
+  {
+    "id": "acees-ee915d52-20261112",
+    "name": "むす河口湖",
+    "genre": "washoku",
+    "prefecture": "山梨県",
+    "city": "南都留郡富士河口湖町",
+    "address": "山梨県南都留郡富士河口湖町河口字湖辺2868-1",
+    "lat": 35.543289,
+    "lng": 138.779053,
+    "source_video_title": "予算ギリギリに収めろ！宿代込み2万5千円の旅（2026-11-12 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-12",
+    "members": [
+      "浮所飛貴",
+      "横山裕",
+      "羽野晶紀"
+    ],
+    "groups": [
+      "acees",
+      "kanjani"
+    ],
+    "group": "acees",
+    "description": "ACEesの浮所飛貴・SUPER EIGHTの横山裕が『ヒルナンデス！』の「予算ギリギリに収めろ！宿代込み2万5千円の旅」（2026年11月12日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081bo3rg59336whisar.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "location_unverified": true
+  },
+  {
+    "id": "heysayjump-a76c8101-20261124",
+    "name": "パティスリィ ドゥ・ボン・クーフゥ 武蔵小山本店",
+    "genre": "sweets",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "東京都品川区小山3-11-2 1F",
+    "lat": 35.619904,
+    "lng": 139.706375,
+    "source_video_title": "ランキングツアーin武蔵小山商店街パルム（2026-11-24 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-24",
+    "members": [
+      "有岡大貴",
+      "長田庄平",
+      "いとうあさこ",
+      "細木かおり"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキングツアーin武蔵小山商店街パルム」（2026年11月24日放送）で訪れたスイーツのお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081l835xai4j35z2zoe.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-a927a50c-20261124",
+    "name": "ラ トリプレッタ",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "東京都品川区小山3-13-12",
+    "lat": 35.620224,
+    "lng": 139.70549,
+    "source_video_title": "ランキングツアーin武蔵小山商店街パルム（2026-11-24 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-24",
+    "members": [
+      "有岡大貴",
+      "長田庄平",
+      "いとうあさこ",
+      "細木かおり"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキングツアーin武蔵小山商店街パルム」（2026年11月24日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081l835xai4j35z2zoe.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-f005c2ec-20261124",
+    "name": "ちいさなフライパン",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "東京都品川区小山3-22-15",
+    "lat": 35.61858,
+    "lng": 139.705673,
+    "source_video_title": "ランキングツアーin武蔵小山商店街パルム（2026-11-24 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-24",
+    "members": [
+      "有岡大貴",
+      "長田庄平",
+      "いとうあさこ",
+      "細木かおり"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキングツアーin武蔵小山商店街パルム」（2026年11月24日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081l835xai4j35z2zoe.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-941c643e-20261124",
+    "name": "天ぷらまきの 武蔵小山店",
+    "genre": "washoku",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "東京都品川区荏原3-8-5",
+    "lat": 35.617859,
+    "lng": 139.706497,
+    "source_video_title": "ランキングツアーin武蔵小山商店街パルム（2026-11-24 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-24",
+    "members": [
+      "有岡大貴",
+      "長田庄平",
+      "いとうあさこ",
+      "細木かおり"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキングツアーin武蔵小山商店街パルム」（2026年11月24日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081l835xai4j35z2zoe.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-6796c106-20261124",
+    "name": "うなぎ亭 智",
+    "genre": "washoku",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "東京都品川区小山3-26-3 ハイツ武蔵小山1階2号",
+    "lat": 35.619579,
+    "lng": 139.703842,
+    "source_video_title": "ランキングツアーin武蔵小山商店街パルム（2026-11-24 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-24",
+    "members": [
+      "有岡大貴",
+      "長田庄平",
+      "いとうあさこ",
+      "細木かおり"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキングツアーin武蔵小山商店街パルム」（2026年11月24日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081l835xai4j35z2zoe.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-73fc7623-20261119",
+    "name": "STATION RESTAURANT THE CENTRAL",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "千代田区",
+    "address": "東京都千代田区丸の内1-9-1 JR東京駅改札内B1 グランスタ東京 スクエア ゼロエリア",
+    "lat": 35.681252,
+    "lng": 139.767242,
+    "source_video_title": "ゆのちゃんのはじめて旅（2026-11-19 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-19",
+    "members": [
+      "横山裕",
+      "磯山さやか",
+      "永尾柚乃"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ゆのちゃんのはじめて旅」（2026年11月19日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/30810rux2nexy5q5pbz7.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "mazzel-d6d4bac0-20261110",
+    "name": "Bacha Coffee 銀座",
+    "genre": "cafe",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区銀座5-6-6",
+    "lat": 35.671085,
+    "lng": 139.764084,
+    "source_video_title": "全世代くちコミコンプリート旅 in 東銀座（2026-11-10 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-10",
+    "members": [
+      "NAOYA",
+      "RAN",
+      "佐藤栞里",
+      "松尾駿"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのNAOYA・RANが『ヒルナンデス！』の「全世代くちコミコンプリート旅 in 東銀座」（2026年11月10日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vpdho2s2qs2a1qso.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "mazzel-9e8d5692-20261110",
+    "name": "銀座 四代目 髙橋屋",
+    "genre": "washoku",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区銀座4-12-1 VORT銀座イーストIIビル4F",
+    "lat": 35.6702,
+    "lng": 139.768005,
+    "source_video_title": "全世代くちコミコンプリート旅 in 東銀座（2026-11-10 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-10",
+    "members": [
+      "NAOYA",
+      "RAN",
+      "佐藤栞里",
+      "松尾駿"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのNAOYA・RANが『ヒルナンデス！』の「全世代くちコミコンプリート旅 in 東銀座」（2026年11月10日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vpdho2s2qs2a1qso.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "mazzel-5fe4c5ae-20261110",
+    "name": "銀座羊屋 はなれ",
+    "genre": "yakiniku",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区銀座3-8-8太朗坊ビル1F",
+    "lat": 35.671371,
+    "lng": 139.767349,
+    "source_video_title": "全世代くちコミコンプリート旅 in 東銀座（2026-11-10 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-10",
+    "members": [
+      "NAOYA",
+      "RAN",
+      "佐藤栞里",
+      "松尾駿"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのNAOYA・RANが『ヒルナンデス！』の「全世代くちコミコンプリート旅 in 東銀座」（2026年11月10日放送）で訪れた焼肉・肉料理のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vpdho2s2qs2a1qso.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/51/71/P035285171/P035285171_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001262498/"
+  },
+  {
+    "id": "mazzel-ef987001-20261110",
+    "name": "銀座 鮨処 まる伊 総本店",
+    "genre": "washoku",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区銀座3-8-15 銀座中央ビル1F",
+    "lat": 35.671829,
+    "lng": 139.767471,
+    "source_video_title": "全世代くちコミコンプリート旅 in 東銀座（2026-11-10 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-10",
+    "members": [
+      "NAOYA",
+      "RAN",
+      "佐藤栞里",
+      "松尾駿"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのNAOYA・RANが『ヒルナンデス！』の「全世代くちコミコンプリート旅 in 東銀座」（2026年11月10日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vpdho2s2qs2a1qso.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "mazzel-449be185-20261110",
+    "name": "パリのワイン食堂",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区銀座3-13-11銀座芦澤ビル1F",
+    "lat": 35.670033,
+    "lng": 139.768875,
+    "source_video_title": "全世代くちコミコンプリート旅 in 東銀座（2026-11-10 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-10",
+    "members": [
+      "NAOYA",
+      "RAN",
+      "佐藤栞里",
+      "松尾駿"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのNAOYA・RANが『ヒルナンデス！』の「全世代くちコミコンプリート旅 in 東銀座」（2026年11月10日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vpdho2s2qs2a1qso.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/55/28/P020885528/P020885528_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000961514/"
+  },
+  {
+    "id": "heysayjump-bfb18292-20261110",
+    "name": "鉄板焼 THE 七海",
+    "genre": "shokuji",
+    "prefecture": "千葉県",
+    "city": "千葉市美浜区",
+    "address": "千葉県千葉市美浜区ひび野2-3 アパホテル&リゾート東京ベイ幕張 49F",
+    "lat": 35.644096,
+    "lng": 140.037445,
+    "source_video_title": "気になるウワサ調査（2026-11-10 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-10",
+    "members": [
+      "八乙女光",
+      "作間龍斗",
+      "いとうあさこ"
+    ],
+    "groups": [
+      "heysayjump",
+      "acees"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの八乙女光・ACEesの作間龍斗が『ヒルナンデス！』の「気になるウワサ調査」（2026年11月10日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vpdho2s2qs2a1qso.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "chotokkyu-6ca150c8-20261111",
+    "name": "開華楼 横浜博覧館本店",
+    "genre": "chuka",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区山下町145 横浜博覧館1F",
+    "lat": 35.442642,
+    "lng": 139.644714,
+    "source_video_title": "横浜の良いとこ全部のせ！はとバス日帰りツアー！（2026-11-11 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-11",
+    "members": [
+      "ユーキ",
+      "シューヤ",
+      "鬼越トマホーク",
+      "安田美沙子"
+    ],
+    "groups": [
+      "chotokkyu"
+    ],
+    "group": "chotokkyu",
+    "description": "超特急のユーキ・シューヤが『ヒルナンデス！』の「横浜の良いとこ全部のせ！はとバス日帰りツアー！」（2026年11月11日放送）で訪れた中華のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081c2ffrlslphzwyi3e.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "chotokkyu-3857ad0f-20261111",
+    "name": "横濱たちばな亭 横浜赤レンガ倉庫店",
+    "genre": "shokuji",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区新港1-1-2 横浜赤レンガ倉庫2号館1F",
+    "lat": 35.451965,
+    "lng": 139.643311,
+    "source_video_title": "横浜の良いとこ全部のせ！はとバス日帰りツアー！（2026-11-11 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-11",
+    "members": [
+      "ユーキ",
+      "シューヤ",
+      "鬼越トマホーク",
+      "安田美沙子"
+    ],
+    "groups": [
+      "chotokkyu"
+    ],
+    "group": "chotokkyu",
+    "description": "超特急のユーキ・シューヤが『ヒルナンデス！』の「横浜の良いとこ全部のせ！はとバス日帰りツアー！」（2026年11月11日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081c2ffrlslphzwyi3e.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "chotokkyu-439dbecd-20261014",
+    "name": "福満園 本店",
+    "genre": "chuka",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区山下町200 トキワビル1F 中華街",
+    "lat": 35.442959,
+    "lng": 139.643326,
+    "source_video_title": "横浜の良いとこ全部のせ！はとバス日帰りツアー！（2026-10-14 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-14",
+    "members": [
+      "ユーキ",
+      "シューヤ",
+      "鬼越トマホーク",
+      "安田美沙子"
+    ],
+    "groups": [
+      "chotokkyu"
+    ],
+    "group": "chotokkyu",
+    "description": "超特急のユーキ・シューヤが『ヒルナンデス！』の「横浜の良いとこ全部のせ！はとバス日帰りツアー！」（2026年10月14日放送）で訪れた中華のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vqy92adf8nze3p89.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/16/26/P023481626/P023481626_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000214868/"
+  },
+  {
+    "id": "chotokkyu-e46281fe-20261014",
+    "name": "Neo Nice Burger 横浜ハンマーヘッド店",
+    "genre": "shokuji",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区新港2-14-1 横浜ハンマーヘッド1F",
+    "lat": 35.455051,
+    "lng": 139.63855,
+    "source_video_title": "横浜の良いとこ全部のせ！はとバス日帰りツアー！（2026-10-14 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-14",
+    "members": [
+      "ユーキ",
+      "シューヤ",
+      "鬼越トマホーク",
+      "安田美沙子"
+    ],
+    "groups": [
+      "chotokkyu"
+    ],
+    "group": "chotokkyu",
+    "description": "超特急のユーキ・シューヤが『ヒルナンデス！』の「横浜の良いとこ全部のせ！はとバス日帰りツアー！」（2026年10月14日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081vqy92adf8nze3p89.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "location_unverified": true
+  },
+  {
+    "id": "sixtones-6aec06a8-20261102",
+    "name": "いけや",
+    "genre": "washoku",
+    "prefecture": "群馬県",
+    "city": "渋川市",
+    "address": "群馬県渋川市伊香保町伊香保378-1",
+    "lat": 36.501846,
+    "lng": 138.92453,
+    "source_video_title": "伊香保温泉で女将が教える女将3ツ星グルメ！（2026-11-02 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-02",
+    "members": [
+      "髙地優吾",
+      "柳沢慎吾",
+      "江上敬子",
+      "近藤くみこ"
+    ],
+    "groups": [
+      "sixtones"
+    ],
+    "group": "sixtones",
+    "description": "SixTONESの髙地優吾が『ヒルナンデス！』の「伊香保温泉で女将が教える女将3ツ星グルメ！」（2026年11月2日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081tist3gpcw81ji4iy.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "sixtones-fdac5df6-20261102",
+    "name": "いなり寿司専門店CON",
+    "genre": "washoku",
+    "prefecture": "群馬県",
+    "city": "渋川市",
+    "address": "群馬県渋川市伊香保町伊香保58",
+    "lat": 36.49728,
+    "lng": 138.91803,
+    "source_video_title": "伊香保温泉で女将が教える女将3ツ星グルメ！（2026-11-02 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-02",
+    "members": [
+      "髙地優吾",
+      "柳沢慎吾",
+      "江上敬子",
+      "近藤くみこ"
+    ],
+    "groups": [
+      "sixtones"
+    ],
+    "group": "sixtones",
+    "description": "SixTONESの髙地優吾が『ヒルナンデス！』の「伊香保温泉で女将が教える女将3ツ星グルメ！」（2026年11月2日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081tist3gpcw81ji4iy.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "sixtones-4eab7669-20261005",
+    "name": "花山うどん 伊香保石段店",
+    "genre": "washoku",
+    "prefecture": "群馬県",
+    "city": "渋川市",
+    "address": "群馬県渋川市伊香保町伊香保20",
+    "lat": 36.496731,
+    "lng": 138.916885,
+    "source_video_title": "伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！（2026-10-05 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-05",
+    "members": [
+      "髙地優吾",
+      "柳沢慎吾",
+      "江上敬子",
+      "近藤くみこ"
+    ],
+    "groups": [
+      "sixtones"
+    ],
+    "group": "sixtones",
+    "description": "SixTONESの髙地優吾が『ヒルナンデス！』の「伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！」（2026年10月5日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081npvx0mr2p61hnwfx.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "sixtones-1929dc74-20261005",
+    "name": "SARA'S terrace Arraiya",
+    "genre": "cafe",
+    "prefecture": "群馬県",
+    "city": "渋川市",
+    "address": "群馬県渋川市伊香保町伊香保20",
+    "lat": 36.496731,
+    "lng": 138.916885,
+    "source_video_title": "伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！（2026-10-05 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-05",
+    "members": [
+      "髙地優吾",
+      "柳沢慎吾",
+      "江上敬子",
+      "近藤くみこ"
+    ],
+    "groups": [
+      "sixtones"
+    ],
+    "group": "sixtones",
+    "description": "SixTONESの髙地優吾が『ヒルナンデス！』の「伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！」（2026年10月5日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081npvx0mr2p61hnwfx.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "sixtones-c6c9c70f-20261005",
+    "name": "炭焼き酒場 ぶんきち",
+    "genre": "izakaya",
+    "prefecture": "群馬県",
+    "city": "渋川市",
+    "address": "群馬県渋川市伊香保町伊香保509-3",
+    "lat": 36.511028,
+    "lng": 138.933334,
+    "source_video_title": "伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！（2026-10-05 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-05",
+    "members": [
+      "髙地優吾",
+      "柳沢慎吾",
+      "江上敬子",
+      "近藤くみこ"
+    ],
+    "groups": [
+      "sixtones"
+    ],
+    "group": "sixtones",
+    "description": "SixTONESの髙地優吾が『ヒルナンデス！』の「伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！」（2026年10月5日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081npvx0mr2p61hnwfx.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-071d80d1-20261029",
+    "name": "MATCHAMON TOFROM YAESU店",
+    "genre": "cafe",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区八重洲1-6-1 TOFROM YAESU TOWER 1F",
+    "lat": 35.681679,
+    "lng": 139.770248,
+    "source_video_title": "ゆのちゃんのはじめて旅（2026-10-29 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-29",
+    "members": [
+      "横山裕",
+      "磯山さやか",
+      "永尾柚乃"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ゆのちゃんのはじめて旅」（2026年10月29日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081s3of16oj00w4h9qs.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-4d0eece2-20261029",
+    "name": "六幹",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区八重洲1-6-1 TOFROM YAESU TOWER",
+    "lat": 35.681679,
+    "lng": 139.770248,
+    "source_video_title": "ゆのちゃんのはじめて旅（2026-10-29 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-29",
+    "members": [
+      "横山裕",
+      "磯山さやか",
+      "永尾柚乃"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ゆのちゃんのはじめて旅」（2026年10月29日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081s3of16oj00w4h9qs.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/93/58/P051439358/P051439358_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004718004/"
+  },
+  {
+    "id": "kanjani-b897f6cb-20261029",
+    "name": "日本橋やぶ久 八重洲店",
+    "genre": "washoku",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区八重洲1-6-1 TOFROM YAESU TOWER 2F",
+    "lat": 35.681679,
+    "lng": 139.770248,
+    "source_video_title": "ゆのちゃんのはじめて旅（2026-10-29 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-29",
+    "members": [
+      "横山裕",
+      "磯山さやか",
+      "永尾柚乃"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ゆのちゃんのはじめて旅」（2026年10月29日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081s3of16oj00w4h9qs.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-3f9953ca-20261029",
+    "name": "イノダコーヒ 東京大丸支店",
+    "genre": "cafe",
+    "prefecture": "東京都",
+    "city": "千代田区",
+    "address": "東京都千代田区丸の内1-9-1 大丸東京店8F",
+    "lat": 35.681252,
+    "lng": 139.767242,
+    "source_video_title": "ゆのちゃんのはじめて旅（2026-10-29 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-29",
+    "members": [
+      "横山裕",
+      "磯山さやか",
+      "永尾柚乃"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ゆのちゃんのはじめて旅」（2026年10月29日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081s3of16oj00w4h9qs.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-29a2a1f4-20261027",
+    "name": "ヴィレッジヴァンガードダイナー イオンレイクタウン店",
+    "genre": "shokuji",
+    "prefecture": "埼玉県",
+    "city": "越谷市",
+    "address": "埼玉県越谷市レイクタウン3-1-1 イオンレイクタウンMORI1階",
+    "lat": 35.882484,
+    "lng": 139.828323,
+    "source_video_title": "ランキングツアー inイオンレイクタウン（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "八乙女光",
+      "大谷映美里",
+      "長田庄平"
+    ],
+    "groups": [
+      "heysayjump",
+      "equal_love"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの八乙女光・=LOVEの大谷映美里が『ヒルナンデス！』の「ランキングツアー inイオンレイクタウン」（2026年10月27日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/77/49/P051107749/P051107749_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000787115/"
+  },
+  {
+    "id": "heysayjump-260fcdc2-20261027",
+    "name": "㐂久好 イオンレイクタウンmori店",
+    "genre": "washoku",
+    "prefecture": "埼玉県",
+    "city": "越谷市",
+    "address": "埼玉県越谷市レイクタウン3-1-1 イオンレイクタウンmori",
+    "lat": 35.882484,
+    "lng": 139.828323,
+    "source_video_title": "ランキングツアー inイオンレイクタウン（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "八乙女光",
+      "大谷映美里",
+      "長田庄平"
+    ],
+    "groups": [
+      "heysayjump",
+      "equal_love"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの八乙女光・=LOVEの大谷映美里が『ヒルナンデス！』の「ランキングツアー inイオンレイクタウン」（2026年10月27日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-51510b83-20261027",
+    "name": "BENE REGALO 代々木店",
+    "genre": "sweets",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "東京都渋谷区代々木1-16-1 グラースAMADA 1F",
+    "lat": 35.681068,
+    "lng": 139.700241,
+    "source_video_title": "山手線沿線を徒歩で一周！新名物探し旅（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "有岡大貴",
+      "石原良純",
+      "チョコレートプラネット"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「山手線沿線を徒歩で一周！新名物探し旅」（2026年10月27日放送）で訪れたスイーツのお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-93e4bf77-20261027",
+    "name": "だしージョ酒場 nico",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "東京都渋谷区千駄ヶ谷4-29-12 北参道ダイヤモンドパレス1F",
+    "lat": 35.681152,
+    "lng": 139.703934,
+    "source_video_title": "山手線沿線を徒歩で一周！新名物探し旅（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "有岡大貴",
+      "石原良純",
+      "チョコレートプラネット"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「山手線沿線を徒歩で一周！新名物探し旅」（2026年10月27日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-82cc012f-20261027",
+    "name": "ごちそうスープパスタ 代々木店",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "東京都渋谷区代々木1-33-3",
+    "lat": 35.682766,
+    "lng": 139.702148,
+    "source_video_title": "山手線沿線を徒歩で一周！新名物探し旅（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "有岡大貴",
+      "石原良純",
+      "チョコレートプラネット"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「山手線沿線を徒歩で一周！新名物探し旅」（2026年10月27日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-b1f857c6-20261027",
+    "name": "貝焼酒場 カイフォルニア",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "東京都渋谷区千駄ヶ谷5-20-10 ほぼ新宿のれん街",
+    "lat": 35.682964,
+    "lng": 139.703049,
+    "source_video_title": "山手線沿線を徒歩で一周！新名物探し旅（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "有岡大貴",
+      "石原良純",
+      "チョコレートプラネット"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「山手線沿線を徒歩で一周！新名物探し旅」（2026年10月27日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/92/45/P034879245/P034879245_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001234230/"
+  },
+  {
+    "id": "heysayjump-c0fd139e-20261027",
+    "name": "ホースミート 冨士乃馬",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "東京都渋谷区千駄ヶ谷5-20-10 ほぼ新宿のれん街 倉庫別館",
+    "lat": 35.682964,
+    "lng": 139.703049,
+    "source_video_title": "山手線沿線を徒歩で一周！新名物探し旅（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "有岡大貴",
+      "石原良純",
+      "チョコレートプラネット"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「山手線沿線を徒歩で一周！新名物探し旅」（2026年10月27日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-4ab72658-20261027",
+    "name": "MISO18ヶ月",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "東京都渋谷区代々木1-13-4代々木ブラウンビル1F",
+    "lat": 35.681759,
+    "lng": 139.699951,
+    "source_video_title": "山手線沿線を徒歩で一周！新名物探し旅（2026-10-27 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-27",
+    "members": [
+      "有岡大貴",
+      "石原良純",
+      "チョコレートプラネット"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「山手線沿線を徒歩で一周！新名物探し旅」（2026年10月27日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081z8kacqtsppgk6ws9.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/46/84/P029464684/P029464684_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001128590/"
+  },
+  {
+    "id": "heysayjump-171621ed-20261013",
+    "name": "コロンバン原宿サロン",
+    "genre": "cafe",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "東京都渋谷区神宮前6-34-14 原宿表参道ビル1F",
+    "lat": 35.66824,
+    "lng": 139.703995,
+    "source_video_title": "山手線沿線を徒歩で一周！新名物探し旅（2026-10-13 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-13",
+    "members": [
+      "有岡大貴",
+      "チョコレートプラネット",
+      "石原良純"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「山手線沿線を徒歩で一周！新名物探し旅」（2026年10月13日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/30813z7zeyaw48ic534w.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-5603625c-20261009",
+    "name": "CRAFT.",
+    "genre": "cafe",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区本町6丁目50-1 BankPark YOKOHAMA 1F",
+    "lat": 35.450195,
+    "lng": 139.634903,
+    "source_video_title": "「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅（2026-10-09 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-09",
+    "members": [
+      "村上信五",
+      "久本雅美",
+      "羽鳥慎一"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの村上信五が『ヒルナンデス！』の「「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅」（2026年10月9日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081edzr46xbp52rnkey.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-0fa2b640-20261009",
+    "name": "重慶飯店 本館",
+    "genre": "chuka",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区山下町77番地 ローズホテル1階 中華街",
+    "lat": 35.444237,
+    "lng": 139.646881,
+    "source_video_title": "「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅（2026-10-09 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-09",
+    "members": [
+      "村上信五",
+      "久本雅美",
+      "羽鳥慎一"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの村上信五が『ヒルナンデス！』の「「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅」（2026年10月9日放送）で訪れた中華のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081edzr46xbp52rnkey.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/70/72/P035257072/P035257072_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000739541/"
+  },
+  {
+    "id": "kanjani-1cc7efbc-20261009",
+    "name": "麺処 にぼし香 BASEGATE横浜関内店",
+    "genre": "ramen",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区港町1丁目1番1 BASEGATE横浜関内 ザ ライブ 1F",
+    "lat": 35.443687,
+    "lng": 139.636856,
+    "source_video_title": "「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅（2026-10-09 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-09",
+    "members": [
+      "村上信五",
+      "久本雅美",
+      "羽鳥慎一"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの村上信五が『ヒルナンデス！』の「「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅」（2026年10月9日放送）で訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081edzr46xbp52rnkey.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-c2cc9e24-20261009",
+    "name": "まぐろ問屋 二代目マル城 キッチン",
+    "genre": "shokuji",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区港町1丁目1番1 BASEGATE横浜関内 ザ ライブ 1F",
+    "lat": 35.443687,
+    "lng": 139.636856,
+    "source_video_title": "「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅（2026-10-09 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-09",
+    "members": [
+      "村上信五",
+      "久本雅美",
+      "羽鳥慎一"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの村上信五が『ヒルナンデス！』の「「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅」（2026年10月9日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081edzr46xbp52rnkey.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-f105fe8e-20261009",
+    "name": "鳥料理 梅や BASEGATE横浜関内店",
+    "genre": "izakaya",
+    "prefecture": "神奈川県",
+    "city": "横浜市中区",
+    "address": "神奈川県横浜市中区港町1丁目1番1 BASEGATE横浜関内 スタジアム横バル街(スタジアムサイドテラス側)1F",
+    "lat": 35.443687,
+    "lng": 139.636856,
+    "source_video_title": "「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅（2026-10-09 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-09",
+    "members": [
+      "村上信五",
+      "久本雅美",
+      "羽鳥慎一"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの村上信五が『ヒルナンデス！』の「「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅」（2026年10月9日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081edzr46xbp52rnkey.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-5a421fee-20261009",
+    "name": "日本酒 魚料理 横浜酒槽",
+    "genre": "washoku",
+    "prefecture": "神奈川県",
+    "city": "横浜市西区",
+    "address": "神奈川県横浜市西区北幸2丁目6-5 GEMS横浜 5F",
+    "lat": 35.466705,
+    "lng": 139.616776,
+    "source_video_title": "「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅（2026-10-09 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-09",
+    "members": [
+      "村上信五",
+      "久本雅美",
+      "羽鳥慎一"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの村上信五が『ヒルナンデス！』の「「笑い」と「情報」の撮れ高 二刀流！台本なしんご旅」（2026年10月9日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081edzr46xbp52rnkey.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "kanjani-3aa830cc-20261008",
+    "name": "新世界グリル梵 銀座店",
+    "genre": "shokuji",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "東京都中央区銀座7-14-1 荏原実業ビル1F",
+    "lat": 35.667736,
+    "lng": 139.765259,
+    "source_video_title": "ゆのちゃんのはじめて旅（2026-10-08 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-08",
+    "members": [
+      "横山裕",
+      "榊原郁恵",
+      "永尾柚乃"
+    ],
+    "groups": [
+      "kanjani"
+    ],
+    "group": "kanjani",
+    "description": "SUPER EIGHTの横山裕が『ヒルナンデス！』の「ゆのちゃんのはじめて旅」（2026年10月8日放送）で訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081p3jjuiejaxjeuctk.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "heysayjump-6acb8659-20261006",
+    "name": "御苑茶屋 ZUZU 新宿御苑前店",
+    "genre": "cafe",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "東京都新宿区新宿1-1-1 ワコー御苑ビル 102",
+    "lat": 35.687462,
+    "lng": 139.713593,
+    "source_video_title": "ランキングツアー in新宿（2026-10-06 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-06",
+    "members": [
+      "有岡大貴",
+      "長田庄平",
+      "水美舞斗",
+      "山吹ひばり"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「ランキングツアー in新宿」（2026年10月6日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081q5o3h8omlxp22nri.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/71/83/P051637183/P051637183_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004723036/"
+  },
+  {
+    "id": "mazzel-88eff7ad-20261028",
+    "name": "米本珈琲 清澄白河 FLAG SHIP店",
+    "genre": "cafe",
+    "prefecture": "東京都",
+    "city": "江東区",
+    "address": "東京都江東区白河2丁目14-7",
+    "lat": 35.682446,
+    "lng": 139.802475,
+    "source_video_title": "オープン1年未満の店を探せ（2026-10-28 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-28",
+    "members": [
+      "KAIRYU",
+      "ヤーレンズ",
+      "松下由樹"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのKAIRYUが『ヒルナンデス！』の「オープン1年未満の店を探せ」（2026年10月28日放送）で訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081lb1m1wicrxiotmpi.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "mazzel-478bcf19-20261028",
+    "name": "花ナ々ナ",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "江東区",
+    "address": "東京都江東区富岡1-14-5",
+    "lat": 35.672318,
+    "lng": 139.797943,
+    "source_video_title": "オープン1年未満の店を探せ（2026-10-28 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-10-28",
+    "members": [
+      "KAIRYU",
+      "ヤーレンズ",
+      "松下由樹"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのKAIRYUが『ヒルナンデス！』の「オープン1年未満の店を探せ」（2026年10月28日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081lb1m1wicrxiotmpi.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/54/83/P049985483/P049985483_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004591700/"
+  },
+  {
+    "id": "mazzel-c35c9952-20261125",
+    "name": "海鮮市場 八芳",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "東京都台東区上野4-7-8 アメ横センタービル2F",
+    "lat": 35.709705,
+    "lng": 139.774414,
+    "source_video_title": "オープン1年未満の店を探せ（2026-11-25 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-25",
+    "members": [
+      "KAIRYU",
+      "ヤーレンズ",
+      "松下由樹"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのKAIRYUが『ヒルナンデス！』の「オープン1年未満の店を探せ」（2026年11月25日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081clhvon5czife3997.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/20/12/P052242012/P052242012_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ004591768/"
+  },
+  {
+    "id": "mazzel-92b24cdd-20261125",
+    "name": "どやちゃんぽん",
+    "genre": "ramen",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "東京都台東区東上野1-14-12 中央ビル1階",
+    "lat": 35.708073,
+    "lng": 139.777039,
+    "source_video_title": "オープン1年未満の店を探せ（2026-11-25 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-25",
+    "members": [
+      "KAIRYU",
+      "ヤーレンズ",
+      "松下由樹"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのKAIRYUが『ヒルナンデス！』の「オープン1年未満の店を探せ」（2026年11月25日放送）で訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081clhvon5czife3997.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/52/35/P051365235/P051365235_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003433032/"
+  },
+  {
+    "id": "mazzel-c3b47edf-20261125",
+    "name": "SNOW SALT",
+    "genre": "sweets",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "東京都台東区東上野2-13-2 SNOW SALT BUILDING",
+    "lat": 35.709297,
+    "lng": 139.778,
+    "source_video_title": "オープン1年未満の店を探せ（2026-11-25 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-11-25",
+    "members": [
+      "KAIRYU",
+      "ヤーレンズ",
+      "松下由樹"
+    ],
+    "groups": [
+      "mazzel"
+    ],
+    "group": "mazzel",
+    "description": "MAZZELのKAIRYUが『ヒルナンデス！』の「オープン1年未満の店を探せ」（2026年11月25日放送）で訪れたスイーツのお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081clhvon5czife3997.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "niziu-344b6f03-20261223",
+    "name": "魚塚",
+    "genre": "washoku",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "東京都台東区上野4-7-8 アメ横センタービル1F",
+    "lat": 35.709705,
+    "lng": 139.774414,
+    "source_video_title": "イッチマン 第7話（2026-12-23 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-23",
+    "members": [
+      "MAKO",
+      "NINA",
+      "吉村崇",
+      "井森美幸",
+      "田中卓志"
+    ],
+    "groups": [
+      "niziu"
+    ],
+    "group": "niziu",
+    "description": "NiziUのMAKO・NINAが『ヒルナンデス！』の「イッチマン 第7話」（2026年12月23日放送）で訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081lxfea7tqvccgvhvt.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
+  },
+  {
+    "id": "niziu-bef3390f-20261223",
+    "name": "アメ横酒場 山賊海賊",
+    "genre": "izakaya",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "東京都台東区上野4-7-8 1F 54・55",
+    "lat": 35.709705,
+    "lng": 139.774414,
+    "source_video_title": "イッチマン 第7話（2026-12-23 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-23",
+    "members": [
+      "MAKO",
+      "NINA",
+      "吉村崇",
+      "井森美幸",
+      "田中卓志"
+    ],
+    "groups": [
+      "niziu"
+    ],
+    "group": "niziu",
+    "description": "NiziUのMAKO・NINAが『ヒルナンデス！』の「イッチマン 第7話」（2026年12月23日放送）で訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081lxfea7tqvccgvhvt.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/85/71/P048668571/P048668571_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ003498584/"
+  },
+  {
+    "id": "meshidora-b46401f0-20261004",
+    "name": "S☆Garage Coffee",
+    "genre": "cafe",
+    "prefecture": "茨城県",
+    "city": "稲敷郡河内町",
+    "address": "茨城県稲敷郡河内町長竿4641",
+    "lat": 35.876816,
+    "lng": 140.295456,
+    "source_video_title": "福士蒼汰と行く茨城県稲敷市の旅（2026-10-04 日本テレビ『メシドラ』）",
+    "visited_date": "2026-10-04",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "福士蒼汰"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の稲敷市の回（2026年10月4日放送）で、兼近大樹・満島真之介・福士蒼汰が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/37231834pru0c5vjvmgt.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-e27c2da4-20261004",
+    "name": "ステーキハウス テキサス",
+    "genre": "shokuji",
+    "prefecture": "茨城県",
+    "city": "稲敷市",
+    "address": "茨城県稲敷市犬塚1627-1",
+    "lat": 35.973019,
+    "lng": 140.29306,
+    "source_video_title": "福士蒼汰と行く茨城県稲敷市の旅（2026-10-04 日本テレビ『メシドラ』）",
+    "visited_date": "2026-10-04",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "福士蒼汰"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の稲敷市の回（2026年10月4日放送）で、兼近大樹・満島真之介・福士蒼汰が訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/37231834pru0c5vjvmgt.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-713f840e-20261011",
+    "name": "HASABA COFFEE ROASTERS 新所沢店",
+    "genre": "cafe",
+    "prefecture": "埼玉県",
+    "city": "所沢市",
+    "address": "埼玉県所沢市松葉町16-14",
+    "lat": 35.807735,
+    "lng": 139.457367,
+    "source_video_title": "桐谷健太と行く埼玉県所沢市の旅（2026-10-11 日本テレビ『メシドラ』）",
+    "visited_date": "2026-10-11",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "桐谷健太"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の所沢市の回（2026年10月11日放送）で、兼近大樹・満島真之介・桐谷健太が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723lndqjcgoa0z5xl1b.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-dc8c111d-20261018",
+    "name": "いこいの店 喫茶Rio",
+    "genre": "cafe",
+    "prefecture": "千葉県",
+    "city": "八千代市",
+    "address": "千葉県八千代市八千代台南1-1-10",
+    "lat": 35.700203,
+    "lng": 140.089584,
+    "source_video_title": "生田斗真と行く千葉県八千代市の旅（2026-10-18 日本テレビ『メシドラ』）",
+    "visited_date": "2026-10-18",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "生田斗真"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の八千代市の回（2026年10月18日放送）で、兼近大樹・満島真之介・生田斗真が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723j49rkgx3uawhkdnt.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-26cb2417-20261018",
+    "name": "さわ田茶家",
+    "genre": "washoku",
+    "prefecture": "千葉県",
+    "city": "八千代市",
+    "address": "千葉県八千代市萱田町595",
+    "lat": 35.721539,
+    "lng": 140.101151,
+    "source_video_title": "生田斗真と行く千葉県八千代市の旅（2026-10-18 日本テレビ『メシドラ』）",
+    "visited_date": "2026-10-18",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "生田斗真"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の八千代市の回（2026年10月18日放送）で、兼近大樹・満島真之介・生田斗真が訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723j49rkgx3uawhkdnt.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-244c977a-20261018",
+    "name": "やちよスパイス食堂",
+    "genre": "shokuji",
+    "prefecture": "千葉県",
+    "city": "八千代市",
+    "address": "千葉県八千代市大和田新田63-1 飯田第三ビル101",
+    "lat": 35.721458,
+    "lng": 140.07338,
+    "source_video_title": "生田斗真と行く千葉県八千代市の旅（2026-10-18 日本テレビ『メシドラ』）",
+    "visited_date": "2026-10-18",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "生田斗真"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の八千代市の回（2026年10月18日放送）で、兼近大樹・満島真之介・生田斗真が訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723j49rkgx3uawhkdnt.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-31eaa2e4-20261101",
+    "name": "JAZZ&DINING BAR Fellows",
+    "genre": "izakaya",
+    "prefecture": "栃木県",
+    "city": "小山市",
+    "address": "栃木県小山市駅南町4-27-1",
+    "lat": 36.300713,
+    "lng": 139.80899,
+    "source_video_title": "浜野謙太、曽野舜太(M！LK)と行く栃木県小山市の旅（2026-11-01 日本テレビ『メシドラ』）",
+    "visited_date": "2026-11-01",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "浜野謙太",
+      "曽野舜太"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の小山市の回（2026年11月1日放送）で、兼近大樹・満島真之介・浜野謙太・曽野舜太が訪れた居酒屋。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723uzuiukmikd2yx0et.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-86521009-20261101",
+    "name": "ログガーデン ヴェルデ",
+    "genre": "shokuji",
+    "prefecture": "栃木県",
+    "city": "小山市",
+    "address": "栃木県小山市城山町3-9-22",
+    "lat": 36.31596,
+    "lng": 139.806122,
+    "source_video_title": "浜野謙太、曽野舜太(M！LK)と行く栃木県小山市の旅（2026-11-01 日本テレビ『メシドラ』）",
+    "visited_date": "2026-11-01",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "浜野謙太",
+      "曽野舜太"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の小山市の回（2026年11月1日放送）で、兼近大樹・満島真之介・浜野謙太・曽野舜太が訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723uzuiukmikd2yx0et.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-ca09154d-20261108",
+    "name": "青竹手打ち佐野ラーメン さちや",
+    "genre": "ramen",
+    "prefecture": "栃木県",
+    "city": "佐野市",
+    "address": "栃木県佐野市免鳥町772-4",
+    "lat": 36.308365,
+    "lng": 139.547333,
+    "source_video_title": "道枝駿佑(なにわ男子)、藤木直人と行く栃木県佐野市の旅（2026-11-08 日本テレビ『メシドラ』）",
+    "visited_date": "2026-11-08",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "道枝駿佑",
+      "藤木直人"
+    ],
+    "groups": [
+      "meshidora",
+      "naniwa"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の佐野市の回（2026年11月8日放送）で、兼近大樹・満島真之介・道枝駿佑・藤木直人が訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723h2et0pfoc169pjb1.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-262d5403-20261108",
+    "name": "411 COFFEE LAB.",
+    "genre": "cafe",
+    "prefecture": "栃木県",
+    "city": "佐野市",
+    "address": "栃木県佐野市石塚町411-1",
+    "lat": 36.352222,
+    "lng": 139.55806,
+    "source_video_title": "道枝駿佑(なにわ男子)、藤木直人と行く栃木県佐野市の旅（2026-11-08 日本テレビ『メシドラ』）",
+    "visited_date": "2026-11-08",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "道枝駿佑",
+      "藤木直人"
+    ],
+    "groups": [
+      "meshidora",
+      "naniwa"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の佐野市の回（2026年11月8日放送）で、兼近大樹・満島真之介・道枝駿佑・藤木直人が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723h2et0pfoc169pjb1.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ",
+    "location_unverified": true
+  },
+  {
+    "id": "meshidora-1e4dab36-20261115",
+    "name": "博士ラーメン&博士タイレストラン",
+    "genre": "ramen",
+    "prefecture": "千葉県",
+    "city": "鎌ケ谷市",
+    "address": "千葉県鎌ケ谷市道野辺本町1-15-12",
+    "lat": 35.764839,
+    "lng": 139.998474,
+    "source_video_title": "ディーン・フジオカと行く千葉県鎌ケ谷市の旅（2026-11-15 日本テレビ『メシドラ』）",
+    "visited_date": "2026-11-15",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "ディーン・フジオカ"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の鎌ケ谷市の回（2026年11月15日放送）で、兼近大樹・満島真之介・ディーン・フジオカが訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723x8lzz2mcbtafsozm.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-c0b0564b-20261115",
+    "name": "イデカフェ 鎌ケ谷本店",
+    "genre": "cafe",
+    "prefecture": "千葉県",
+    "city": "鎌ケ谷市",
+    "address": "千葉県鎌ケ谷市初富862-24",
+    "lat": 35.777863,
+    "lng": 140.012299,
+    "source_video_title": "ディーン・フジオカと行く千葉県鎌ケ谷市の旅（2026-11-15 日本テレビ『メシドラ』）",
+    "visited_date": "2026-11-15",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "ディーン・フジオカ"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の鎌ケ谷市の回（2026年11月15日放送）で、兼近大樹・満島真之介・ディーン・フジオカが訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723x8lzz2mcbtafsozm.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-48da47a5-20261206",
+    "name": "SUNROOM UTOPIA COFFEE",
+    "genre": "cafe",
+    "prefecture": "神奈川県",
+    "city": "足柄上郡大井町",
+    "address": "神奈川県足柄上郡大井町金子1851-1",
+    "lat": 35.328846,
+    "lng": 139.156799,
+    "source_video_title": "山崎育三郎と行く神奈川県足柄上郡大井町の旅（2026-12-06 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-06",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "山崎育三郎"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大井町の回（2026年12月6日放送）で、兼近大樹・満島真之介・山崎育三郎が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723pskt1ajqg85bngq3.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-e00c5b0b-20261206",
+    "name": "ラーメン 春",
+    "genre": "ramen",
+    "prefecture": "神奈川県",
+    "city": "足柄上郡大井町",
+    "address": "神奈川県足柄上郡大井町上大井36",
+    "lat": 35.323315,
+    "lng": 139.155426,
+    "source_video_title": "山崎育三郎と行く神奈川県足柄上郡大井町の旅（2026-12-06 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-06",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "山崎育三郎"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大井町の回（2026年12月6日放送）で、兼近大樹・満島真之介・山崎育三郎が訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723pskt1ajqg85bngq3.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-07628adb-20261206",
+    "name": "淡麗醤油らぁ麺 鶏松",
+    "genre": "ramen",
+    "prefecture": "神奈川県",
+    "city": "足柄上郡大井町",
+    "address": "神奈川県足柄上郡大井町金子258-1",
+    "lat": 35.336311,
+    "lng": 139.150726,
+    "source_video_title": "山崎育三郎と行く神奈川県足柄上郡大井町の旅（2026-12-06 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-06",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "山崎育三郎"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大井町の回（2026年12月6日放送）で、兼近大樹・満島真之介・山崎育三郎が訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723pskt1ajqg85bngq3.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-4e33c0c1-20261206",
+    "name": "函館ラーメン 照和",
+    "genre": "ramen",
+    "prefecture": "神奈川県",
+    "city": "足柄上郡大井町",
+    "address": "神奈川県足柄上郡大井町金子182-3 藤沢荘",
+    "lat": 35.336235,
+    "lng": 139.151855,
+    "source_video_title": "山崎育三郎と行く神奈川県足柄上郡大井町の旅（2026-12-06 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-06",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "山崎育三郎"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大井町の回（2026年12月6日放送）で、兼近大樹・満島真之介・山崎育三郎が訪れた麺のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723pskt1ajqg85bngq3.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-f198a785-20261213",
+    "name": "森のレストランMonomi",
+    "genre": "shokuji",
+    "prefecture": "茨城県",
+    "city": "笠間市",
+    "address": "茨城県笠間市笠間2517-1 ホテル イオ アルフェラッツ内1F",
+    "lat": 36.376518,
+    "lng": 140.258881,
+    "source_video_title": "上地雄輔と行く茨城県笠間市の旅（2026-12-13 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-13",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "上地雄輔"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の笠間市の回（2026年12月13日放送）で、兼近大樹・満島真之介・上地雄輔が訪れたお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723e76dff9ns2qwkj7n.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-3f08138d-20261218",
+    "name": "Sunny Cafe",
+    "genre": "cafe",
+    "prefecture": "沖縄県",
+    "city": "石垣市",
+    "address": "沖縄県石垣市新川2462-13",
+    "lat": 24.372059,
+    "lng": 124.115646,
+    "source_video_title": "香取慎吾と石垣島のグルメ&景色を満喫！（2026-12-18 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-18",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "香取慎吾"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の石垣島の回（2026年12月18日放送）で、兼近大樹・満島真之介・香取慎吾が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723ydr01ygi2e8czy74.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-29f412e9-20261218",
+    "name": "石垣牛焼肉&カフェ LENTO 真栄里店",
+    "genre": "yakiniku",
+    "prefecture": "沖縄県",
+    "city": "石垣市",
+    "address": "沖縄県石垣市真栄里375-5",
+    "lat": 24.383537,
+    "lng": 124.198051,
+    "source_video_title": "香取慎吾と石垣島のグルメ&景色を満喫！（2026-12-18 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-18",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "香取慎吾"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の石垣島の回（2026年12月18日放送）で、兼近大樹・満島真之介・香取慎吾が訪れた焼肉・肉料理のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723ydr01ygi2e8czy74.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ",
+    "location_unverified": true
+  },
+  {
+    "id": "meshidora-b145190c-20261218",
+    "name": "蕎麦食彩 さいとう",
+    "genre": "washoku",
+    "prefecture": "埼玉県",
+    "city": "川越市",
+    "address": "埼玉県川越市南台2-2-50",
+    "lat": 35.889977,
+    "lng": 139.450195,
+    "source_video_title": "藤原竜也と川越市で白熱のボードゲーム対決！（2026-12-18 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-18",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "藤原竜也"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の川越市の回（2026年12月18日放送）で、兼近大樹・満島真之介・藤原竜也が訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/3723ydr01ygi2e8czy74.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-f48aaf3e-20261220",
+    "name": "おしゃ楽",
+    "genre": "cafe",
+    "prefecture": "千葉県",
+    "city": "大網白里市",
+    "address": "千葉県大網白里市南今泉4875-1",
+    "lat": 35.484478,
+    "lng": 140.419037,
+    "source_video_title": "谷原章介と行く千葉県大網白里市の旅（2026-12-20 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-20",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "谷原章介"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大網白里市の回（2026年12月20日放送）で、兼近大樹・満島真之介・谷原章介が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/37232zn2gc1kb2bgcmmw.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-addff667-20261220",
+    "name": "古民家食堂 もちづき",
+    "genre": "washoku",
+    "prefecture": "千葉県",
+    "city": "大網白里市",
+    "address": "千葉県大網白里市北今泉3696-36",
+    "lat": 35.491787,
+    "lng": 140.42305,
+    "source_video_title": "谷原章介と行く千葉県大網白里市の旅（2026-12-20 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-20",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "谷原章介"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大網白里市の回（2026年12月20日放送）で、兼近大樹・満島真之介・谷原章介が訪れた和食のお店。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/37232zn2gc1kb2bgcmmw.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/73/64/P038777364/P038777364_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ001284314/"
+  },
+  {
+    "id": "meshidora-ebb1ed56-20261220",
+    "name": "Rusty Cafe & Bar",
+    "genre": "cafe",
+    "prefecture": "千葉県",
+    "city": "大網白里市",
+    "address": "千葉県大網白里市南今泉4881-125",
+    "lat": 35.4842,
+    "lng": 140.418732,
+    "source_video_title": "谷原章介と行く千葉県大網白里市の旅（2026-12-20 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-20",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "谷原章介"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大網白里市の回（2026年12月20日放送）で、兼近大樹・満島真之介・谷原章介が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/37232zn2gc1kb2bgcmmw.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "meshidora-84f7a263-20261220",
+    "name": "The Rising Sun Coffee 大網店",
+    "genre": "cafe",
+    "prefecture": "千葉県",
+    "city": "大網白里市",
+    "address": "千葉県大網白里市駒込179-10",
+    "lat": 35.518372,
+    "lng": 140.321671,
+    "source_video_title": "谷原章介と行く千葉県大網白里市の旅（2026-12-20 日本テレビ『メシドラ』）",
+    "visited_date": "2026-12-20",
+    "members": [
+      "兼近大樹",
+      "満島真之介",
+      "谷原章介"
+    ],
+    "groups": [
+      "meshidora"
+    ],
+    "group": "meshidora",
+    "description": "『メシドラ』の大網白里市の回（2026年12月20日放送）で、兼近大樹・満島真之介・谷原章介が訪れたカフェ。",
+    "source_url": "https://www.ntv.co.jp/meshidora/articles/37232zn2gc1kb2bgcmmw.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/yp4RMis8H8sHsR6VcpAm6rRinc1.jpg",
+    "tmdb_id": 254708,
+    "tmdb_type": "tv",
+    "visit_kind": "own_tv",
+    "program": "メシドラ"
+  },
+  {
+    "id": "heysayjump-cd19d148-20261201",
+    "name": "神楽坂 龍公亭",
+    "genre": "chuka",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "東京都新宿区神楽坂3-5",
+    "lat": 35.700768,
+    "lng": 139.740417,
+    "source_video_title": "100年愛され名店探し in 神楽坂（2026-12-01 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-01",
+    "members": [
+      "有岡大貴",
+      "佐藤栞里",
+      "照英"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「100年愛され名店探し in 神楽坂」（2026年12月1日放送）で訪れた中華のお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081pfdxbg570bbhcxft.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！",
+    "hotpepper_photo": "https://imgfp.hotp.jp/IMGH/89/99/P021008999/P021008999_238.jpg",
+    "hotpepper_url": "https://www.hotpepper.jp/strJ000033124/"
+  },
+  {
+    "id": "heysayjump-0b9c4323-20261201",
+    "name": "紀の善",
+    "genre": "sweets",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "東京都新宿区神楽坂2-12 さわやビル1F",
+    "lat": 35.701283,
+    "lng": 139.742004,
+    "source_video_title": "100年愛され名店探し in 神楽坂（2026-12-01 日本テレビ『ヒルナンデス！』）",
+    "visited_date": "2026-12-01",
+    "members": [
+      "有岡大貴",
+      "佐藤栞里",
+      "照英"
+    ],
+    "groups": [
+      "heysayjump"
+    ],
+    "group": "heysayjump",
+    "description": "Hey! Say! JUMPの有岡大貴が『ヒルナンデス！』の「100年愛され名店探し in 神楽坂」（2026年12月1日放送）で訪れたスイーツのお店。",
+    "source_url": "https://www.ntv.co.jp/hirunan/articles/3081pfdxbg570bbhcxft.html",
+    "source_type": "tv",
+    "thumbnail_url": "https://image.tmdb.org/t/p/w500/fCpO35eK37moODH9ENbKU2jZhyO.jpg",
+    "tmdb_id": 45931,
+    "tmdb_type": "tv",
+    "visit_kind": "guest_tv",
+    "program": "ヒルナンデス！"
   }
 ]

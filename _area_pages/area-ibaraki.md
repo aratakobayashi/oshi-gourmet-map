@@ -1,17 +1,20 @@
 ---
 layout: area_hub
-title: "茨城の聖地巡礼・ロケ地グルメ90軒【2026年12月】｜23組の推し・番組"
-description: "【2026年12月時点】茨城県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店90軒の聖地巡礼まとめ。多いのはSUSURU TV.・Gyoza Quest 毎日餃子TV・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
+title: "茨城の聖地巡礼・ロケ地グルメ93軒【2026年12月】｜23組の推し・番組"
+description: "【2026年12月時点】茨城県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店93軒の聖地巡礼まとめ。多いのはSUSURU TV.・Gyoza Quest 毎日餃子TV・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "茨城県"
 area_name: "茨城"
 permalink: /area/ibaraki/
-shop_count: 90
+shop_count: 93
 stay_kw: "茨城"
 stay_hj: "%88%EF%8F%E9"
 ids:
+  - "meshidora-f198a785-20261213"
   - "momoclo-5c2397cd-20261015"
   - "max_suzuki-8a997ed3-20261008"
+  - "meshidora-b46401f0-20261004"
+  - "meshidora-e27c2da4-20261004"
   - "momoclo-6988984a-20261001"
   - "momoclo-37c8e83e-20261001"
   - "momoclo-cbd9d9d1-20261001"
@@ -31,18 +34,15 @@ ids:
   - "susuru-0bad9565-20260605"
   - "zousan-12a7c774-20260602"
   - "gyoza_tv-c1f4f675-20260531"
-  - "max_suzuki-098489af-20260506"
-  - "haiji-e4dfea65-20260421"
-  - "gyoza_tv-eb8487ef-20260419"
 groups:
   - ["susuru", "/groups/susuru/ibaraki/", 16]
   - ["gyoza_tv", "/groups/gyoza-tv/ibaraki/", 9]
   - ["burari", "/groups/burari/ibaraki/", 9]
+  - ["meshidora", "/groups/meshidora/ibaraki/", 7]
   - ["max_suzuki", "/groups/max-suzuki/ibaraki/", 6]
   - ["machichuka", "/groups/machichuka/ibaraki/", 6]
   - ["momoclo", "/groups/momoclo/ibaraki/", 5]
   - ["haiji", "/groups/haiji/ibaraki/", 5]
-  - ["meshidora", "/groups/meshidora/ibaraki/", 4]
   - ["kingprince", "/groups/kingprince/ibaraki/", 4]
   - ["zousan", "/groups/zousan/ibaraki/", 3]
   - ["shinoken", "/groups/shinoken/ibaraki/", 3]

@@ -53,7 +53,7 @@ siblings:
   - ["江戸川区", "/groups/susuru/edogawa/", 4]
   - ["足立区", "/groups/susuru/adachi/", 3]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

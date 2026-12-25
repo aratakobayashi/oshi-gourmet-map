@@ -32,6 +32,7 @@ jobs:
     timeout-minutes: 60
     outputs:
       added: ${{ steps.run.outputs.added }}
+      failed: ${{ steps.run.outputs.failed }}
       sha: ${{ steps.commit.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
@@ -76,6 +77,18 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "main に commit しました: $(git rev-parse --short HEAD)" >> "$GITHUB_STEP_SUMMARY"
+
+  # 読めなかった情報源があれば、この job だけ赤くして知らせる（店の追加・公開は止めない）
+  check:
+    needs: update
+    if: needs.update.outputs.failed != ''
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::読めなかった情報源: $FAILED（Summary の「失敗」を見てください）"
+          exit 1
+        env:
+          FAILED: ${{ needs.update.outputs.failed }}
 
   build:
     needs: update

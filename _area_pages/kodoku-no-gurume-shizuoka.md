@@ -43,7 +43,7 @@ siblings:
   - ["港区", "/groups/kodoku-no-gurume/minato/", 3]
   - ["千代田区", "/groups/kodoku-no-gurume/chiyoda/", 3]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

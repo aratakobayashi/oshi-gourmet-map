@@ -28,6 +28,7 @@ siblings:
   - ["広島", "/groups/equal-love/hiroshima/", 9]
   - ["石川", "/groups/equal-love/ishikawa/", 5]
   - ["京都", "/groups/equal-love/kyoto/", 4]
+  - ["埼玉", "/groups/equal-love/saitama/", 3]
   - ["沖縄", "/groups/equal-love/okinawa/", 3]
   - ["静岡", "/groups/equal-love/shizuoka/", 3]
 others:
@@ -40,7 +41,7 @@ others:
   - ["shojikisanpo", "/groups/shojikisanpo/taito/", 13]
   - ["jinsei_saiko", "/groups/jinsei-saiko/taito/", 10]
   - ["west", "/groups/west/taito/", 9]
+  - ["mazzel", "/groups/mazzel/taito/", 9]
   - ["timelesz", "/groups/timelesz/taito/", 8]
   - ["arashi", "/groups/arashi/taito/", 7]
-  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/taito/", 6]
 ---

@@ -15,13 +15,16 @@ ids:
   - "kanjani-d9345c56-20230629"
   - "kanjani-8536d203-"
 siblings:
+  - ["中央区", "/groups/kanjani/chuo/", 6]
+  - ["千代田区", "/groups/kanjani/chiyoda/", 5]
   - ["港区", "/groups/kanjani/minato/", 3]
-  - ["千代田区", "/groups/kanjani/chiyoda/", 3]
-  - ["東京", "/groups/kanjani/tokyo/", 13]
+  - ["東京", "/groups/kanjani/tokyo/", 20]
+  - ["神奈川", "/groups/kanjani/kanagawa/", 11]
   - ["大阪", "/groups/kanjani/osaka/", 6]
   - ["埼玉", "/groups/kanjani/saitama/", 5]
-  - ["神奈川", "/groups/kanjani/kanagawa/", 4]
   - ["広島", "/groups/kanjani/hiroshima/", 3]
+  - ["熊本", "/groups/kanjani/kumamoto/", 3]
+  - ["山梨", "/groups/kanjani/yamanashi/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/taito/", 43]
   - ["burari", "/groups/burari/taito/", 36]
@@ -32,7 +35,7 @@ others:
   - ["shojikisanpo", "/groups/shojikisanpo/taito/", 13]
   - ["jinsei_saiko", "/groups/jinsei-saiko/taito/", 10]
   - ["west", "/groups/west/taito/", 9]
+  - ["mazzel", "/groups/mazzel/taito/", 9]
   - ["timelesz", "/groups/timelesz/taito/", 8]
   - ["arashi", "/groups/arashi/taito/", 7]
-  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/taito/", 6]
 ---

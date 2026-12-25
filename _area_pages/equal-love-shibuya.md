@@ -32,6 +32,7 @@ siblings:
   - ["広島", "/groups/equal-love/hiroshima/", 9]
   - ["石川", "/groups/equal-love/ishikawa/", 5]
   - ["京都", "/groups/equal-love/kyoto/", 4]
+  - ["埼玉", "/groups/equal-love/saitama/", 3]
   - ["沖縄", "/groups/equal-love/okinawa/", 3]
   - ["静岡", "/groups/equal-love/shizuoka/", 3]
 others:
@@ -42,9 +43,9 @@ others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/shibuya/", 20]
   - ["rosenbus", "/groups/rosenbus/shibuya/", 20]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
+  - ["heysayjump", "/groups/heysayjump/shibuya/", 18]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["kingprince", "/groups/kingprince/shibuya/", 13]
   - ["gochi", "/groups/gochi/shibuya/", 13]
   - ["news", "/groups/news/shibuya/", 13]
-  - ["west", "/groups/west/shibuya/", 13]
 ---

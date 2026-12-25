@@ -67,5 +67,6 @@ others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/kumamoto/", 5]
   - ["otonatabi", "/groups/otonatabi/kumamoto/", 4]
   - ["zousan", "/groups/zousan/kumamoto/", 4]
+  - ["kanjani", "/groups/kanjani/kumamoto/", 3]
   - ["kismai", "/groups/kismai/kumamoto/", 3]
 ---

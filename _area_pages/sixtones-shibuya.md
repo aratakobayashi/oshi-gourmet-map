@@ -27,6 +27,7 @@ siblings:
   - ["品川区", "/groups/sixtones/shinagawa/", 4]
   - ["東京", "/groups/sixtones/tokyo/", 63]
   - ["神奈川", "/groups/sixtones/kanagawa/", 8]
+  - ["群馬", "/groups/sixtones/gunma/", 7]
   - ["静岡", "/groups/sixtones/shizuoka/", 7]
   - ["大阪", "/groups/sixtones/osaka/", 6]
   - ["埼玉", "/groups/sixtones/saitama/", 3]
@@ -39,9 +40,9 @@ others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/shibuya/", 20]
   - ["rosenbus", "/groups/rosenbus/shibuya/", 20]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
+  - ["heysayjump", "/groups/heysayjump/shibuya/", 18]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["kingprince", "/groups/kingprince/shibuya/", 13]
   - ["gochi", "/groups/gochi/shibuya/", 13]
   - ["news", "/groups/news/shibuya/", 13]
-  - ["west", "/groups/west/shibuya/", 13]
 ---

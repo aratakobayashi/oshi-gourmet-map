@@ -1,17 +1,19 @@
 ---
 layout: area_hub
-title: "千代田区の聖地巡礼・ロケ地グルメ321軒【2026年12月】｜44組の推し・番組"
-description: "【2026年12月時点】千代田区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店321軒の聖地巡礼まとめ。多いのは東京カフェちゃんねる・ぶらり途中下車の旅・ぐるナイ ゴチになりますなど。推し・駅・ジャンルで地図から探せます。"
+title: "千代田区の聖地巡礼・ロケ地グルメ323軒【2026年12月】｜44組の推し・番組"
+description: "【2026年12月時点】千代田区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店323軒の聖地巡礼まとめ。多いのは東京カフェちゃんねる・ぶらり途中下車の旅・ぐるナイ ゴチになりますなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "千代田区"
 area_name: "千代田区"
 permalink: /area/chiyoda/
-shop_count: 321
+shop_count: 323
 stay_kw: "東京都千代田区"
 stay_hj: "%93%8C%8B%9E%93s%90%E7%91%E3%93c%8B%E6"
 parent_url: /area/tokyo/
 ids:
   - "gochi-7739318b-20261203"
+  - "kanjani-73fc7623-20261119"
+  - "kanjani-3f9953ca-20261029"
   - "mazzel-ea0ef2c5-20261020"
   - "susuru-16269e0d-20261012"
   - "shuichi-e6ac2aa0-20261010"
@@ -33,8 +35,6 @@ ids:
   - "jinsei_saiko-83b34b23-20260704"
   - "susuru-4bc2e772-20260629"
   - "gochi-07b5b947-20260618"
-  - "travisjapan-a737d496-20260607"
-  - "max_suzuki-6fecc702-20260516"
 groups:
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/chiyoda/", 35]
   - ["burari", "/groups/burari/chiyoda/", 30]
@@ -55,6 +55,7 @@ groups:
   - ["shojikisanpo", "/groups/shojikisanpo/chiyoda/", 8]
   - ["yonino", "/groups/yonino/chiyoda/", 7]
   - ["west", "/groups/west/chiyoda/", 6]
+  - ["kanjani", "/groups/kanjani/chiyoda/", 5]
   - ["akb48", "/groups/akb48/chiyoda/", 5]
   - ["max_suzuki", "/groups/max-suzuki/chiyoda/", 5]
   - ["timelesz", "/groups/timelesz/chiyoda/", 5]
@@ -63,7 +64,6 @@ groups:
   - ["kinkikids", "/groups/kinkikids/chiyoda/", 4]
   - ["neajoy", "/groups/neajoy/chiyoda/", 3]
   - ["jo1", "/groups/jo1/chiyoda/", 3]
-  - ["kanjani", "/groups/kanjani/chiyoda/", 3]
   - ["shinoken", "/groups/shinoken/chiyoda/", 3]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/chiyoda/", 3]
   - ["keytolit", "/shops/?g=keytolit&city=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA", 2]

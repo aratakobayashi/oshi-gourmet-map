@@ -1,16 +1,21 @@
 ---
 layout: area_hub
-title: "品川区の聖地巡礼・ロケ地グルメ189軒【2026年12月】｜32組の推し・番組"
-description: "【2026年12月時点】品川区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店189軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・町中華で飲ろうぜ・人生最高レストランなど。推し・駅・ジャンルで地図から探せます。"
+title: "品川区の聖地巡礼・ロケ地グルメ194軒【2026年12月】｜32組の推し・番組"
+description: "【2026年12月時点】品川区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店194軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・町中華で飲ろうぜ・人生最高レストランなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "品川区"
 area_name: "品川区"
 permalink: /area/shinagawa/
-shop_count: 189
+shop_count: 194
 stay_kw: "東京都品川区"
 stay_hj: "%93%8C%8B%9E%93s%95i%90%EC%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "heysayjump-a76c8101-20261124"
+  - "heysayjump-a927a50c-20261124"
+  - "heysayjump-f005c2ec-20261124"
+  - "heysayjump-941c643e-20261124"
+  - "heysayjump-6796c106-20261124"
   - "gochi-1b45375f-20261112"
   - "sakaba_horoki-56509168-20261019"
   - "haiji-da06731b-20261008"
@@ -30,11 +35,6 @@ ids:
   - "rosenbus-f18c60af-20260208"
   - "burari-1708e3e8-20260124"
   - "jinsei_saiko-37277aaa-20260117"
-  - "susuru-baf5f3cb-20260114"
-  - "susuru-460d1e5c-20260107"
-  - "susuru-faa908cd-20251220"
-  - "rosenbus-0a492d45-20251207"
-  - "rosenbus-f2c26924-20251207"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinagawa/", 28]
   - ["machichuka", "/groups/machichuka/shinagawa/", 17]
@@ -44,6 +44,7 @@ groups:
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shinagawa/", 12]
   - ["kingprince", "/groups/kingprince/shinagawa/", 11]
   - ["rosenbus", "/groups/rosenbus/shinagawa/", 8]
+  - ["heysayjump", "/groups/heysayjump/shinagawa/", 7]
   - ["niziu", "/groups/niziu/shinagawa/", 6]
   - ["susuru", "/groups/susuru/shinagawa/", 5]
   - ["harapeko_twins", "/groups/harapeko-twins/shinagawa/", 5]
@@ -60,7 +61,6 @@ groups:
   - ["kamenashi", "/groups/kamenashi/shinagawa/", 3]
   - ["zousan", "/shops/?g=zousan&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 2]
   - ["agroup", "/shops/?g=agroup&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 1]
-  - ["heysayjump", "/shops/?g=heysayjump&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 1]
   - ["gyoza_tv", "/shops/?g=gyoza_tv&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 1]
   - ["sakurazaka46", "/shops/?g=sakurazaka46&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 1]
   - ["shiori", "/shops/?g=shiori&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 1]

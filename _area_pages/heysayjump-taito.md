@@ -18,17 +18,18 @@ ids:
   - "heysayjump-12cfc17a-20231017"
   - "heysayjump-cafe-"
 siblings:
+  - ["渋谷区", "/groups/heysayjump/shibuya/", 18]
+  - ["新宿区", "/groups/heysayjump/shinjuku/", 14]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
-  - ["渋谷区", "/groups/heysayjump/shibuya/", 8]
-  - ["新宿区", "/groups/heysayjump/shinjuku/", 8]
   - ["港区", "/groups/heysayjump/minato/", 7]
+  - ["品川区", "/groups/heysayjump/shinagawa/", 7]
   - ["豊島区", "/groups/heysayjump/toshima/", 4]
   - ["目黒区", "/groups/heysayjump/meguro/", 3]
-  - ["東京", "/groups/heysayjump/tokyo/", 57]
-  - ["埼玉", "/groups/heysayjump/saitama/", 19]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
+  - ["東京", "/groups/heysayjump/tokyo/", 79]
+  - ["埼玉", "/groups/heysayjump/saitama/", 21]
+  - ["千葉", "/groups/heysayjump/chiba/", 11]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 11]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["千葉", "/groups/heysayjump/chiba/", 5]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/taito/", 43]
   - ["burari", "/groups/burari/taito/", 36]
@@ -39,7 +40,7 @@ others:
   - ["shojikisanpo", "/groups/shojikisanpo/taito/", 13]
   - ["jinsei_saiko", "/groups/jinsei-saiko/taito/", 10]
   - ["west", "/groups/west/taito/", 9]
+  - ["mazzel", "/groups/mazzel/taito/", 9]
   - ["timelesz", "/groups/timelesz/taito/", 8]
   - ["arashi", "/groups/arashi/taito/", 7]
-  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/taito/", 6]
 ---

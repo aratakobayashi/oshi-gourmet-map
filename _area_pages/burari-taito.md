@@ -90,8 +90,8 @@ others:
   - ["shojikisanpo", "/groups/shojikisanpo/taito/", 13]
   - ["jinsei_saiko", "/groups/jinsei-saiko/taito/", 10]
   - ["west", "/groups/west/taito/", 9]
+  - ["mazzel", "/groups/mazzel/taito/", 9]
   - ["timelesz", "/groups/timelesz/taito/", 8]
   - ["arashi", "/groups/arashi/taito/", 7]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/taito/", 6]
-  - ["heysayjump", "/groups/heysayjump/taito/", 6]
 ---

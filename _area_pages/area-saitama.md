@@ -1,21 +1,25 @@
 ---
 layout: area_hub
-title: "埼玉の聖地巡礼・ロケ地グルメ406軒【2026年12月】｜40組の推し・番組"
-description: "【2026年12月時点】埼玉県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店406軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "埼玉の聖地巡礼・ロケ地グルメ410軒【2026年12月】｜40組の推し・番組"
+description: "【2026年12月時点】埼玉県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店410軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "埼玉県"
 area_name: "埼玉"
 permalink: /area/saitama/
-shop_count: 406
+shop_count: 410
 stay_kw: "埼玉"
 stay_hj: "%8D%E9%8B%CA"
 ids:
+  - "meshidora-b145190c-20261218"
   - "machichuka-828fec27-20261123"
   - "machichuka-ee60bebe-20261123"
   - "machichuka-94002321-20261123"
   - "machichuka-e8c354ab-20261123"
   - "sakaba_horoki-a1207992-20261116"
   - "burari-bd056b5e-20261114"
+  - "heysayjump-29a2a1f4-20261027"
+  - "heysayjump-260fcdc2-20261027"
+  - "meshidora-713f840e-20261011"
   - "gyoza_tv-a3ef17b1-20261004"
   - "haiji-da81df1e-20261001"
   - "burari-9863b64c-20260926"
@@ -30,27 +34,23 @@ ids:
   - "max_suzuki-e7d59a56-20260907"
   - "gyoza_tv-df1b393c-20260906"
   - "gyoza_tv-34675519-20260903"
-  - "zousan-92873ce1-20260828"
-  - "gyoza_tv-020a0ad7-20260827"
-  - "gyoza_tv-025c0681-20260823"
-  - "max_suzuki-a6deaadb-20260822"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]
-  - ["heysayjump", "/groups/heysayjump/saitama/", 19]
+  - ["heysayjump", "/groups/heysayjump/saitama/", 21]
   - ["zousan", "/groups/zousan/saitama/", 17]
   - ["gyoza_tv", "/groups/gyoza-tv/saitama/", 16]
   - ["shinoken", "/groups/shinoken/saitama/", 15]
   - ["max_suzuki", "/groups/max-suzuki/saitama/", 14]
+  - ["meshidora", "/groups/meshidora/saitama/", 10]
   - ["haiji", "/groups/haiji/saitama/", 10]
   - ["acees", "/groups/acees/saitama/", 10]
   - ["snowman", "/groups/snowman/saitama/", 9]
   - ["bishonen", "/groups/bishonen/saitama/", 9]
   - ["jinsei_saiko", "/groups/jinsei-saiko/saitama/", 9]
-  - ["meshidora", "/groups/meshidora/saitama/", 8]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/saitama/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/saitama/", 8]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/saitama/", 7]
@@ -58,6 +58,7 @@ groups:
   - ["kanjani", "/groups/kanjani/saitama/", 5]
   - ["kingprince", "/groups/kingprince/saitama/", 4]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/saitama/", 4]
+  - ["equal_love", "/groups/equal-love/saitama/", 3]
   - ["timelesz", "/groups/timelesz/saitama/", 3]
   - ["sixtones", "/groups/sixtones/saitama/", 3]
   - ["west", "/groups/west/saitama/", 3]
@@ -67,7 +68,6 @@ groups:
   - ["news", "/shops/?g=news&pref=%E5%9F%BC%E7%8E%89%E7%9C%8C", 2]
   - ["kinkikids", "/shops/?g=kinkikids&pref=%E5%9F%BC%E7%8E%89%E7%9C%8C", 2]
   - ["nogizaka46", "/shops/?g=nogizaka46&pref=%E5%9F%BC%E7%8E%89%E7%9C%8C", 2]
-  - ["equal_love", "/shops/?g=equal_love&pref=%E5%9F%BC%E7%8E%89%E7%9C%8C", 1]
   - ["kimura", "/shops/?g=kimura&pref=%E5%9F%BC%E7%8E%89%E7%9C%8C", 1]
   - ["lilkansai", "/shops/?g=lilkansai&pref=%E5%9F%BC%E7%8E%89%E7%9C%8C", 1]
   - ["hinatazaka46", "/shops/?g=hinatazaka46&pref=%E5%9F%BC%E7%8E%89%E7%9C%8C", 1]

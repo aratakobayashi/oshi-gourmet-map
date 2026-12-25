@@ -84,10 +84,10 @@ others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/shinjuku/", 32]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]
   - ["west", "/groups/west/shinjuku/", 17]
+  - ["heysayjump", "/groups/heysayjump/shinjuku/", 14]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shinjuku/", 14]
   - ["yonino", "/groups/yonino/shinjuku/", 12]
   - ["arashi", "/groups/arashi/shinjuku/", 12]
   - ["susuru", "/groups/susuru/shinjuku/", 12]
   - ["gochi", "/groups/gochi/shinjuku/", 11]
-  - ["news", "/groups/news/shinjuku/", 11]
 ---

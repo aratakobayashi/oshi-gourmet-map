@@ -24,6 +24,7 @@ siblings:
   - ["世田谷区", "/groups/sixtones/setagaya/", 4]
   - ["東京", "/groups/sixtones/tokyo/", 63]
   - ["神奈川", "/groups/sixtones/kanagawa/", 8]
+  - ["群馬", "/groups/sixtones/gunma/", 7]
   - ["静岡", "/groups/sixtones/shizuoka/", 7]
   - ["大阪", "/groups/sixtones/osaka/", 6]
   - ["埼玉", "/groups/sixtones/saitama/", 3]
@@ -37,8 +38,8 @@ others:
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shinagawa/", 12]
   - ["kingprince", "/groups/kingprince/shinagawa/", 11]
   - ["rosenbus", "/groups/rosenbus/shinagawa/", 8]
+  - ["heysayjump", "/groups/heysayjump/shinagawa/", 7]
   - ["niziu", "/groups/niziu/shinagawa/", 6]
   - ["arashi", "/groups/arashi/shinagawa/", 5]
   - ["susuru", "/groups/susuru/shinagawa/", 5]
-  - ["harapeko_twins", "/groups/harapeko-twins/shinagawa/", 5]
 ---

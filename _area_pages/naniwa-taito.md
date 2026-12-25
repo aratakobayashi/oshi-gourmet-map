@@ -29,12 +29,13 @@ siblings:
   - ["世田谷区", "/groups/naniwa/setagaya/", 4]
   - ["江東区", "/groups/naniwa/koto/", 3]
   - ["東京", "/groups/naniwa/tokyo/", 88]
-  - ["静岡", "/groups/naniwa/shizuoka/", 15]
+  - ["静岡", "/groups/naniwa/shizuoka/", 16]
   - ["大阪", "/groups/naniwa/osaka/", 10]
   - ["神奈川", "/groups/naniwa/kanagawa/", 8]
   - ["埼玉", "/groups/naniwa/saitama/", 5]
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
+  - ["栃木", "/groups/naniwa/tochigi/", 3]
   - ["千葉", "/groups/naniwa/chiba/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/taito/", 43]
@@ -46,7 +47,7 @@ others:
   - ["shojikisanpo", "/groups/shojikisanpo/taito/", 13]
   - ["jinsei_saiko", "/groups/jinsei-saiko/taito/", 10]
   - ["west", "/groups/west/taito/", 9]
+  - ["mazzel", "/groups/mazzel/taito/", 9]
   - ["timelesz", "/groups/timelesz/taito/", 8]
   - ["arashi", "/groups/arashi/taito/", 7]
-  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/taito/", 6]
 ---

@@ -32,6 +32,7 @@ siblings:
   - ["品川区", "/groups/sixtones/shinagawa/", 4]
   - ["東京", "/groups/sixtones/tokyo/", 63]
   - ["神奈川", "/groups/sixtones/kanagawa/", 8]
+  - ["群馬", "/groups/sixtones/gunma/", 7]
   - ["静岡", "/groups/sixtones/shizuoka/", 7]
   - ["大阪", "/groups/sixtones/osaka/", 6]
   - ["埼玉", "/groups/sixtones/saitama/", 3]

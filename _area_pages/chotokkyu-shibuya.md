@@ -16,7 +16,7 @@ ids:
   - "chotokkyu-ee0ba1e9-20220916"
 siblings:
   - ["東京", "/groups/chotokkyu/tokyo/", 9]
-  - ["神奈川", "/groups/chotokkyu/kanagawa/", 3]
+  - ["神奈川", "/groups/chotokkyu/kanagawa/", 7]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/shibuya/", 74]
   - ["burari", "/groups/burari/shibuya/", 46]
@@ -25,9 +25,9 @@ others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/shibuya/", 20]
   - ["rosenbus", "/groups/rosenbus/shibuya/", 20]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
+  - ["heysayjump", "/groups/heysayjump/shibuya/", 18]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["kingprince", "/groups/kingprince/shibuya/", 13]
   - ["gochi", "/groups/gochi/shibuya/", 13]
   - ["news", "/groups/news/shibuya/", 13]
-  - ["west", "/groups/west/shibuya/", 13]
 ---

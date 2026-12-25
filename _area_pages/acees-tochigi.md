@@ -16,17 +16,18 @@ ids:
 siblings:
   - ["埼玉", "/groups/acees/saitama/", 10]
   - ["静岡", "/groups/acees/shizuoka/", 4]
+  - ["山梨", "/groups/acees/yamanashi/", 4]
 others:
   - ["susuru", "/groups/susuru/tochigi/", 12]
   - ["tokisen", "/groups/tokisen/tochigi/", 7]
   - ["max_suzuki", "/groups/max-suzuki/tochigi/", 7]
   - ["burari", "/groups/burari/tochigi/", 5]
+  - ["meshidora", "/groups/meshidora/tochigi/", 5]
   - ["jo1", "/groups/jo1/tochigi/", 4]
   - ["snowman", "/groups/snowman/tochigi/", 4]
   - ["momoclo", "/groups/momoclo/tochigi/", 4]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/tochigi/", 4]
   - ["gyoza_tv", "/groups/gyoza-tv/tochigi/", 4]
+  - ["naniwa", "/groups/naniwa/tochigi/", 3]
   - ["nogizaka46", "/groups/nogizaka46/tochigi/", 3]
-  - ["machichuka", "/groups/machichuka/tochigi/", 3]
-  - ["zousan", "/groups/zousan/tochigi/", 3]
 ---

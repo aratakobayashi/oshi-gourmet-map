@@ -9,6 +9,7 @@ shop_count: 5
 youtube_id: ZsD20TlnazM
 related_genres:
   - chotokkyu-cafe
+  - chotokkyu-shokuji
 related_groups:
   - jinsei-saiko-washoku
   - otonatabi-washoku
