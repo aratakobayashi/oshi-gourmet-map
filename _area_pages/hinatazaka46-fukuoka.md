@@ -1,16 +1,15 @@
 ---
-title: "日向坂46の福岡の聖地巡礼・ロケ地グルメ7軒【2026年12月】"
-description: "【2026年12月時点】日向坂46が福岡県で訪れたお店7軒の聖地巡礼・ロケ地まとめ。和食2軒・ラーメン2軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "日向坂46の福岡の聖地巡礼・ロケ地グルメ6軒【2026年12月】"
+description: "【2026年12月時点】日向坂46が福岡県で訪れたお店6軒の聖地巡礼・ロケ地まとめ。ラーメン2軒・スイーツ1軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: hinatazaka46
 area_kind: pref
 area: "福岡県"
 area_name: "福岡"
 permalink: /groups/hinatazaka46/fukuoka/
-shop_count: 7
+shop_count: 6
 stay_kw: "福岡"
 stay_hj: "%95%9F%89%AA"
 ids:
-  - "chotokkyu-e83f1210-20260807"
   - "hinatazaka46-ee4484ee-202411"
   - "hinatazaka46-d157351b-202408"
   - "hinatazaka46-8bd7f7e3-202408"

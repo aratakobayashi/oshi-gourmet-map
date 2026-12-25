@@ -238,7 +238,7 @@ summary:
 
   <li class="wr">{% include wr-open.html id="90284534" %}<span class="wr__k">2025.11</span><b class="wr__name">テッパン ル オムス</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／佐久間大介／所沢牛2種食べ比べ（イチボ・シンシン）・河越米のガーリックライス（川越市 幸町）</span>{% include wr-close.html id="90284534" %}</li>
 
-  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／佐久間大介・深澤辰哉・ラウール・阿部亮平（中央区 銀座）</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／佐久間大介・深澤辰哉・ラウール・阿部亮平（中央区 銀座）※銀座店は2026年10月31日で営業終了</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
 
   <li class="wr">{% include wr-open.html id="f0f80d7c" %}<span class="wr__k"></span><b class="wr__name">シンラガーデン 本店</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／佐久間大介／カルビ・上タン塩・ライス（川越市）</span><span class="wr__more"><span class="wr__oi">頼んだ物：黒毛和牛肉寿司(3貫)</span></span>{% include wr-close.html id="f0f80d7c" %}</li>
 

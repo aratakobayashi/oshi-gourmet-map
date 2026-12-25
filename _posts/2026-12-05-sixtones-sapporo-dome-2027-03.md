@@ -167,7 +167,7 @@ thumbnail: /assets/img/posts/sixtones-sapporo-dome-2027-03/thumb.webp
 
   <li class="wr">{% include wr-open.html id="sixtones-034732d2-20260121" %}<span class="wr__k">2026.1</span><b class="wr__name">どんぐり 大通店</b><span class="wr__t">『イチモニ！（HTB）』／ジェシー（札幌市 中央区大通西・会場から約6.6km）</span>{% include wr-close.html id="sixtones-034732d2-20260121" %}</li>
 
-  <li class="wr">{% include wr-open.html id="sixtones-c1965cb5-" %}<span class="wr__k">2026.5</span><b class="wr__name">平塚ジンギスカン すすきの店</b><span class="wr__t">「SixTONES【緊急でカメラ回してます 笑】アリーナツアー打ち上げin札幌」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（樹・北斗）・ジンジャーエール（大我）（札幌市 中央区南四条西・会場から約7.3km）</span>{% include wr-close.html id="sixtones-c1965cb5-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-c1965cb5-" %}<span class="wr__k">2026.5</span><b class="wr__name">平塚ジンギスカン すすきの店</b><span class="wr__t">「SixTONES【緊急でカメラ回してます 笑】アリーナツアー打ち上げin札幌」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（樹・北斗）・ジンジャーエール（大我）（札幌市 中央区南四条西・会場から約7.3km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：コーン茶（髙地）・生ビール（ジェシー・慎太郎）・上ラム</span></span>{% include wr-close.html id="sixtones-c1965cb5-" %}</li>
 
   <li class="wr">{% include wr-open.html id="sixtones-7a5f2495-20250807" %}<span class="wr__k">2025.8</span><b class="wr__name">らーめん とめ治</b><span class="wr__t">『ワイルドトリッパー!!（Prime Video）第10話』／髙地優吾（札幌市 北区北・会場から約9.1km）</span>{% include wr-close.html id="sixtones-7a5f2495-20250807" %}</li>
 

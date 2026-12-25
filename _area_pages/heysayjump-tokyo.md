@@ -69,8 +69,8 @@ ids:
   - "heysayjump-b6634ea5-"
 siblings:
   - ["埼玉", "/groups/heysayjump/saitama/", 19]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 8]
   - ["千葉", "/groups/heysayjump/chiba/", 5]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
   - ["渋谷区", "/groups/heysayjump/shibuya/", 8]
@@ -87,8 +87,8 @@ others:
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]
   - ["susuru", "/groups/susuru/tokyo/", 153]
-  - ["gochi", "/groups/gochi/tokyo/", 132]
-  - ["news", "/groups/news/tokyo/", 132]
+  - ["gochi", "/groups/gochi/tokyo/", 139]
+  - ["news", "/groups/news/tokyo/", 139]
   - ["haiji", "/groups/haiji/tokyo/", 116]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
   - ["west", "/groups/west/tokyo/", 111]

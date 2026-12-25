@@ -18,17 +18,18 @@ ids:
   - "gochi-dea560ed-20221006"
   - "gochi-9d3792c3-20220728"
 siblings:
-  - ["東京", "/groups/gochi/tokyo/", 132]
-  - ["神奈川", "/groups/gochi/kanagawa/", 6]
-  - ["港区", "/groups/gochi/minato/", 37]
-  - ["千代田区", "/groups/gochi/chiyoda/", 25]
+  - ["東京", "/groups/gochi/tokyo/", 139]
+  - ["神奈川", "/groups/gochi/kanagawa/", 8]
+  - ["港区", "/groups/gochi/minato/", 40]
+  - ["千代田区", "/groups/gochi/chiyoda/", 27]
   - ["中央区", "/groups/gochi/chuo/", 19]
   - ["渋谷区", "/groups/gochi/shibuya/", 13]
   - ["新宿区", "/groups/gochi/shinjuku/", 11]
   - ["文京区", "/groups/gochi/bunkyo/", 9]
   - ["豊島区", "/groups/gochi/toshima/", 7]
+  - ["品川区", "/groups/gochi/shinagawa/", 4]
   - ["目黒区", "/groups/gochi/meguro/", 3]
-  - ["品川区", "/groups/gochi/shinagawa/", 3]
+  - ["墨田区", "/groups/gochi/sumida/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiba/", 58]
   - ["susuru", "/groups/susuru/chiba/", 49]

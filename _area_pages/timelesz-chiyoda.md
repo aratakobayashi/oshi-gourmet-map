@@ -18,11 +18,11 @@ ids:
   - "timelesz-183396ac-20250622"
 siblings:
   - ["台東区", "/groups/timelesz/taito/", 8]
-  - ["港区", "/groups/timelesz/minato/", 7]
+  - ["港区", "/groups/timelesz/minato/", 8]
   - ["新宿区", "/groups/timelesz/shinjuku/", 4]
   - ["渋谷区", "/groups/timelesz/shibuya/", 4]
   - ["中央区", "/groups/timelesz/chuo/", 3]
-  - ["東京", "/groups/timelesz/tokyo/", 41]
+  - ["東京", "/groups/timelesz/tokyo/", 42]
   - ["静岡", "/groups/timelesz/shizuoka/", 4]
   - ["三重", "/groups/timelesz/mie/", 3]
   - ["埼玉", "/groups/timelesz/saitama/", 3]
@@ -30,8 +30,8 @@ siblings:
 others:
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/chiyoda/", 35]
   - ["burari", "/groups/burari/chiyoda/", 30]
-  - ["gochi", "/groups/gochi/chiyoda/", 25]
-  - ["news", "/groups/news/chiyoda/", 25]
+  - ["gochi", "/groups/gochi/chiyoda/", 27]
+  - ["news", "/groups/news/chiyoda/", 27]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiyoda/", 20]
   - ["arashi", "/groups/arashi/chiyoda/", 18]
   - ["rosenbus", "/groups/rosenbus/chiyoda/", 17]

@@ -5,7 +5,7 @@ group: snowman
 genre: shokuji
 group_label: "Snow Man"
 slug_id: snowman-shokuji
-shop_count: 60
+shop_count: 59
 group_color: "#3b82f6"
 group_bio: "Snow ManはSTARTO ENTERTAINMENTの9人組男性アイドルグループ。メンバーが各地の名店を訪れる動画・番組が多い。"
 youtube_id: q9xC9ARZrR4

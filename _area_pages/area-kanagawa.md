@@ -1,12 +1,12 @@
 ---
 layout: area_hub
-title: "神奈川の聖地巡礼・ロケ地グルメ955軒【2026年12月】｜52組の推し・番組"
-description: "【2026年12月時点】神奈川県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店955軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・はいじぃ迷作劇場・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
+title: "神奈川の聖地巡礼・ロケ地グルメ957軒【2026年12月】｜53組の推し・番組"
+description: "【2026年12月時点】神奈川県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店957軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・はいじぃ迷作劇場・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "神奈川県"
 area_name: "神奈川"
 permalink: /area/kanagawa/
-shop_count: 955
+shop_count: 957
 stay_kw: "神奈川"
 stay_hj: "%90_%93%DE%90%EC"
 ids:
@@ -53,17 +53,17 @@ groups:
   - ["equal_love", "/groups/equal-love/kanagawa/", 12]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/kanagawa/", 11]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/kanagawa/", 11]
+  - ["heysayjump", "/groups/heysayjump/kanagawa/", 9]
   - ["jo1", "/groups/jo1/kanagawa/", 9]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/kanagawa/", 8]
   - ["naniwa", "/groups/naniwa/kanagawa/", 8]
-  - ["heysayjump", "/groups/heysayjump/kanagawa/", 8]
+  - ["gochi", "/groups/gochi/kanagawa/", 8]
+  - ["news", "/groups/news/kanagawa/", 8]
   - ["snowman", "/groups/snowman/kanagawa/", 8]
   - ["sixtones", "/groups/sixtones/kanagawa/", 8]
   - ["shiyago", "/groups/shiyago/kanagawa/", 8]
   - ["harapeko_twins", "/groups/harapeko-twins/kanagawa/", 7]
   - ["shiori", "/groups/shiori/kanagawa/", 7]
-  - ["gochi", "/groups/gochi/kanagawa/", 6]
-  - ["news", "/groups/news/kanagawa/", 6]
   - ["shinoken", "/groups/shinoken/kanagawa/", 6]
   - ["meshidora", "/groups/meshidora/kanagawa/", 6]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/kanagawa/", 6]
@@ -84,6 +84,7 @@ groups:
   - ["zip", "/shops/?g=zip&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 2]
   - ["kpop_riize", "/shops/?g=kpop_riize&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 2]
   - ["acees", "/shops/?g=acees&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 1]
+  - ["kinkikids", "/shops/?g=kinkikids&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 1]
   - ["kamenashi", "/shops/?g=kamenashi&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 1]
   - ["sakurazaka46", "/shops/?g=sakurazaka46&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 1]
   - ["notme", "/shops/?g=notme&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 1]

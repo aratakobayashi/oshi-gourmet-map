@@ -24,8 +24,8 @@ siblings:
   - ["目黒区", "/groups/heysayjump/meguro/", 3]
   - ["東京", "/groups/heysayjump/tokyo/", 57]
   - ["埼玉", "/groups/heysayjump/saitama/", 19]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 8]
   - ["千葉", "/groups/heysayjump/chiba/", 5]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/toshima/", 36]

@@ -253,7 +253,7 @@ summary:
 
   <li class="wr">{% include wr-open.html id="snowman-f88f8345-20250729" %}<span class="wr__k">2025.7</span><b class="wr__name">くら寿司 グローバル旗艦店 原宿</b><span class="wr__t">『ZIP!』／阿部亮平（渋谷区 神宮前）</span>{% include wr-close.html id="snowman-f88f8345-20250729" %}</li>
 
-  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／阿部亮平・深澤辰哉・ラウール・佐久間大介（中央区 銀座）</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／阿部亮平・深澤辰哉・ラウール・佐久間大介（中央区 銀座）※銀座店は2026年10月31日で営業終了</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
 
   <li class="wr">{% include wr-open.html id="snowman-4f130689-20240717" %}<span class="wr__k">2024.7</span><b class="wr__name">Rスリランカ</b><span class="wr__t">『ZIP!』／阿部亮平（港区 三田）</span>{% include wr-close.html id="snowman-4f130689-20240717" %}</li>
 

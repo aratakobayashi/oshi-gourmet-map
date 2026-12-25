@@ -244,7 +244,7 @@ summary:
 
   <li class="wr">{% include wr-open.html id="snowman-692a804b-20250722" %}<span class="wr__k">2025.7</span><b class="wr__name">がってん寿司 大宮南中野店</b><span class="wr__t">『帰れマンデー見っけ隊!!』／深澤辰哉・岩本照・向井康二・タカアンドトシ・新川優愛（さいたま市 見沼区南中野）</span>{% include wr-close.html id="snowman-692a804b-20250722" %}</li>
 
-  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／深澤辰哉・ラウール・阿部亮平・佐久間大介（中央区 銀座）</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
+  <li class="wr">{% include wr-open.html id="snowman-the_apollo-20250709" %}<span class="wr__k">2025.7</span><b class="wr__name">THE APOLLO</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／深澤辰哉・ラウール・阿部亮平・佐久間大介（中央区 銀座）※銀座店は2026年10月31日で営業終了</span>{% include wr-close.html id="snowman-the_apollo-20250709" %}</li>
 
   <li class="wr">{% include wr-open.html id="snowman-2b4ef35a-20260129" %}<span class="wr__k">2022.7</span><b class="wr__name">歩味</b><span class="wr__t">『バナナマンのせっかくグルメ!!』／深澤辰哉・ラウール／ニンニクラーメン（米子市 夜見町）</span>{% include wr-close.html id="snowman-2b4ef35a-20260129" %}</li>
 

@@ -31,17 +31,18 @@ ids:
   - "gochi-685ae584-20201225"
   - "gochi-afb79b0e-20200618"
 siblings:
-  - ["港区", "/groups/news/minato/", 37]
-  - ["千代田区", "/groups/news/chiyoda/", 25]
+  - ["港区", "/groups/news/minato/", 40]
+  - ["千代田区", "/groups/news/chiyoda/", 27]
   - ["渋谷区", "/groups/news/shibuya/", 13]
   - ["新宿区", "/groups/news/shinjuku/", 11]
   - ["文京区", "/groups/news/bunkyo/", 9]
   - ["豊島区", "/groups/news/toshima/", 7]
+  - ["品川区", "/groups/news/shinagawa/", 4]
   - ["目黒区", "/groups/news/meguro/", 3]
-  - ["品川区", "/groups/news/shinagawa/", 3]
-  - ["東京", "/groups/news/tokyo/", 132]
+  - ["墨田区", "/groups/news/sumida/", 3]
+  - ["東京", "/groups/news/tokyo/", 139]
+  - ["神奈川", "/groups/news/kanagawa/", 8]
   - ["千葉", "/groups/news/chiba/", 7]
-  - ["神奈川", "/groups/news/kanagawa/", 6]
 others:
   - ["burari", "/groups/burari/chuo/", 40]
   - ["jinsei_saiko", "/groups/jinsei-saiko/chuo/", 28]

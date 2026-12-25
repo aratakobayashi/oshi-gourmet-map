@@ -15,17 +15,18 @@ ids:
   - "gochi-508f737a-20250123"
   - "gochi-63a1da06-20221124"
 siblings:
-  - ["港区", "/groups/gochi/minato/", 37]
-  - ["千代田区", "/groups/gochi/chiyoda/", 25]
+  - ["港区", "/groups/gochi/minato/", 40]
+  - ["千代田区", "/groups/gochi/chiyoda/", 27]
   - ["中央区", "/groups/gochi/chuo/", 19]
   - ["渋谷区", "/groups/gochi/shibuya/", 13]
   - ["新宿区", "/groups/gochi/shinjuku/", 11]
   - ["文京区", "/groups/gochi/bunkyo/", 9]
   - ["豊島区", "/groups/gochi/toshima/", 7]
-  - ["品川区", "/groups/gochi/shinagawa/", 3]
-  - ["東京", "/groups/gochi/tokyo/", 132]
+  - ["品川区", "/groups/gochi/shinagawa/", 4]
+  - ["墨田区", "/groups/gochi/sumida/", 3]
+  - ["東京", "/groups/gochi/tokyo/", 139]
+  - ["神奈川", "/groups/gochi/kanagawa/", 8]
   - ["千葉", "/groups/gochi/chiba/", 7]
-  - ["神奈川", "/groups/gochi/kanagawa/", 6]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/meguro/", 29]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/meguro/", 26]

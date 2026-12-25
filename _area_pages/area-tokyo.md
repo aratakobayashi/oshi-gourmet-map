@@ -1,25 +1,29 @@
 ---
 layout: area_hub
-title: "東京の聖地巡礼・ロケ地グルメ5342軒【2026年12月】｜86組の推し・番組"
-description: "【2026年12月時点】東京都にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店5342軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "東京の聖地巡礼・ロケ地グルメ5348軒【2026年12月】｜86組の推し・番組"
+description: "【2026年12月時点】東京都にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店5348軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /area/tokyo/
-shop_count: 5342
+shop_count: 5348
 stay_kw: "東京"
 stay_hj: "%93%8C%8B%9E"
 ids:
+  - "gochi-2640f6ca-20261224"
   - "burari-3f927e44-20261219"
   - "burari-ec9f65d1-20261219"
   - "burari-d300fb1d-20261212"
   - "machichuka-b0c5f773-20261207"
+  - "gochi-7739318b-20261203"
   - "sakaba_horoki-dd72a5cb-20261130"
   - "sakaba_horoki-2da8f977-20261123"
   - "burari-86c3dfbc-20261121"
+  - "gochi-1b45375f-20261112"
   - "sakaba_horoki-40c631f5-20261109"
   - "burari-3847dbff-20261107"
   - "sakaba_horoki-504bb59f-20261026"
+  - "gochi-73c88b93-20261022"
   - "mazzel-4ced3d29-20261020"
   - "mazzel-f46dfc8d-20261020"
   - "mazzel-8c0a8369-20261020"
@@ -30,10 +34,6 @@ ids:
   - "sakaba_horoki-56509168-20261019"
   - "susuru-16269e0d-20261012"
   - "gyoza_tv-bda5032c-20261010"
-  - "burari-b15838c8-20261010"
-  - "burari-1940e76e-20261010"
-  - "shuichi-401255ee-20261010"
-  - "shuichi-e6ac2aa0-20261010"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
   - ["burari", "/groups/burari/tokyo/", 485]
@@ -45,8 +45,8 @@ groups:
   - ["shojikisanpo", "/shops/?g=shojikisanpo&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 198]
   - ["arashi", "/groups/arashi/tokyo/", 169]
   - ["susuru", "/groups/susuru/tokyo/", 153]
-  - ["gochi", "/groups/gochi/tokyo/", 132]
-  - ["news", "/groups/news/tokyo/", 132]
+  - ["gochi", "/groups/gochi/tokyo/", 139]
+  - ["news", "/groups/news/tokyo/", 139]
   - ["haiji", "/groups/haiji/tokyo/", 116]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
   - ["west", "/groups/west/tokyo/", 111]
@@ -62,7 +62,7 @@ groups:
   - ["shuichi", "/groups/shuichi/tokyo/", 50]
   - ["equal_love", "/groups/equal-love/tokyo/", 45]
   - ["max_suzuki", "/groups/max-suzuki/tokyo/", 43]
-  - ["timelesz", "/groups/timelesz/tokyo/", 41]
+  - ["timelesz", "/groups/timelesz/tokyo/", 42]
   - ["zousan", "/groups/zousan/tokyo/", 36]
   - ["shiori", "/groups/shiori/tokyo/", 35]
   - ["nogizaka46", "/groups/nogizaka46/tokyo/", 32]
@@ -104,13 +104,13 @@ groups:
   - ["kpop_newjeans", "/shops/?g=kpop_newjeans&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 5]
   - ["bokuao", "/shops/?g=bokuao&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 4]
   - ["bishonen", "/groups/bishonen/tokyo/", 4]
-  - ["imp", "/shops/?g=imp&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 4]
   - ["sevenmen_samurai", "/shops/?g=sevenmen_samurai&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 4]
   - ["smap", "/groups/smap/tokyo/", 4]
   - ["kpop_aespa", "/shops/?g=kpop_aespa&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 4]
   - ["meshidora", "/groups/meshidora/tokyo/", 3]
   - ["hkt48", "/groups/hkt48/tokyo/", 3]
   - ["juicejuice", "/shops/?g=juicejuice&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 3]
+  - ["imp", "/shops/?g=imp&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 3]
   - ["kpop_twice", "/shops/?g=kpop_twice&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 3]
   - ["mei", "/shops/?g=mei&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 2]
   - ["tokisen", "/shops/?g=tokisen&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 2]
@@ -123,19 +123,19 @@ groups:
   - ["morningmusume", "/shops/?g=morningmusume&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 1]
 subs:
   - ["渋谷区", "/area/shibuya/", 510]
-  - ["港区", "/area/minato/", 485]
+  - ["港区", "/area/minato/", 488]
   - ["新宿区", "/area/shinjuku/", 431]
   - ["中央区", "/area/chuo/", 337]
-  - ["千代田区", "/area/chiyoda/", 320]
+  - ["千代田区", "/area/chiyoda/", 321]
   - ["世田谷区", "/area/setagaya/", 319]
   - ["台東区", "/area/taito/", 314]
   - ["目黒区", "/area/meguro/", 229]
   - ["豊島区", "/area/toshima/", 202]
-  - ["品川区", "/area/shinagawa/", 188]
+  - ["品川区", "/area/shinagawa/", 189]
   - ["杉並区", "/area/suginami/", 181]
   - ["江東区", "/area/koto/", 176]
   - ["大田区", "/area/ota/", 164]
-  - ["墨田区", "/area/sumida/", 126]
+  - ["墨田区", "/area/sumida/", 127]
   - ["葛飾区", "/area/katsushika/", 125]
   - ["足立区", "/area/adachi/", 123]
   - ["文京区", "/area/bunkyo/", 101]

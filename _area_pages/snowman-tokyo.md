@@ -60,11 +60,11 @@ ids:
   - "567a45e0"
   - "snowman-flat-20260506"
   - "c3404362"
-  - "snowman-de82a28d-20260124"
   - "snowman-factory-20251209"
   - "snowman-f88f8345-20250729"
   - "snowman-kihachi-20250128"
   - "snowman-4f130689-20240717"
+  - "snowman-de82a28d-20260124"
   - "snowman-panda-restaurant-shibuya"
   - "1f63e708"
   - "87007b77"
@@ -99,8 +99,8 @@ others:
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]
   - ["susuru", "/groups/susuru/tokyo/", 153]
-  - ["gochi", "/groups/gochi/tokyo/", 132]
-  - ["news", "/groups/news/tokyo/", 132]
+  - ["gochi", "/groups/gochi/tokyo/", 139]
+  - ["news", "/groups/news/tokyo/", 139]
   - ["haiji", "/groups/haiji/tokyo/", 116]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/tokyo/", 113]
   - ["west", "/groups/west/tokyo/", 111]

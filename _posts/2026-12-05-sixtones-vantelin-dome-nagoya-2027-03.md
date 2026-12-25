@@ -165,9 +165,9 @@ thumbnail: /assets/img/posts/sixtones-vantelin-dome-nagoya-2027-03/thumb.webp
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="sixtones-kurumi-shineimachi" %}<span class="wr__k">2024.4</span><b class="wr__name">くるみ</b><span class="wr__t">「SixTONES【ドーム公演の裏側話しちゃいます】波乱の打ち上げ...ありのまま…」／ジェシー・京本大我・松村北斗・髙地優吾ほか／ビール・もずく酢（名古屋市 中区新栄・会場から約2.9km）</span>{% include wr-close.html id="sixtones-kurumi-shineimachi" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-kurumi-shineimachi" %}<span class="wr__k">2024.4</span><b class="wr__name">くるみ</b><span class="wr__t">「SixTONES【ドーム公演の裏側話しちゃいます】波乱の打ち上げ...ありのまま…」／ジェシー・京本大我・松村北斗・髙地優吾ほか／ビール・もずく酢（名古屋市 中区新栄・会場から約2.9km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：山芋千切・トマトスライス・えのきホイル焼き</span></span>{% include wr-close.html id="sixtones-kurumi-shineimachi" %}</li>
 
-  <li class="wr">{% include wr-open.html id="sixtones-e6599dc3-" %}<span class="wr__k">2025.4</span><b class="wr__name">牛追道中 （ウシオイドウチュウ）</b><span class="wr__t">「SixTONES【撮れたてほやほや🎵】YOUNG OLD５大ドームツアー打上げ！」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（北斗）・ジンジャーエール辛口（髙地）（名古屋市 東区泉・会場から約5.1km）</span>{% include wr-close.html id="sixtones-e6599dc3-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-e6599dc3-" %}<span class="wr__k">2025.4</span><b class="wr__name">牛追道中 （ウシオイドウチュウ）</b><span class="wr__t">「SixTONES【撮れたてほやほや🎵】YOUNG OLD５大ドームツアー打上げ！」／ジェシー・京本大我・松村北斗・髙地優吾ほか／コーラ（北斗）・ジンジャーエール辛口（髙地）（名古屋市 東区泉・会場から約5.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：ノンアルビール（樹・ウーロン茶（大我）・生ビール（ジェシー・慎太郎）</span></span>{% include wr-close.html id="sixtones-e6599dc3-" %}</li>
 
 </ul>
 

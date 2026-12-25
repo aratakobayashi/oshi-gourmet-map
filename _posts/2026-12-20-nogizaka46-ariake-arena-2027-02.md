@@ -197,7 +197,7 @@ thumbnail: /assets/img/posts/nogizaka46-ariake-arena-2027-02/thumb.webp
 
   <li class="wr">{% include wr-open.html id="nogizaka46-2344747e-20240630" %}<span class="wr__k">2024.6</span><b class="wr__name">桃太楼</b><span class="wr__t">「【くぼっち飯】久保が気になっていた清澄白河の町中華に行ってみた！」／久保史緒里（江東区 三好・会場から約4.1km）</span>{% include wr-close.html id="nogizaka46-2344747e-20240630" %}</li>
 
-  <li class="wr">{% include wr-open.html id="nogizaka46-14c97cb0-" %}<span class="wr__k"></span><b class="wr__name">カレーは飲み物。ニュー新橋ビル店</b><span class="wr__t">「乃木坂どこへ」／遠藤さくら・賀喜遥香・柴田柚菜／黒い肉カレー(小)・コーンマヨ（港区 新橋・会場から約4.1km）</span>{% include wr-close.html id="nogizaka46-14c97cb0-" %}</li>
+  <li class="wr">{% include wr-open.html id="nogizaka46-14c97cb0-" %}<span class="wr__k"></span><b class="wr__name">カレーは飲み物。ニュー新橋ビル店</b><span class="wr__t">「乃木坂どこへ」／遠藤さくら・賀喜遥香・柴田柚菜／黒い肉カレー(小)・コーンマヨ（港区 新橋・会場から約4.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：福神漬け・フライドオニオン・味玉</span></span>{% include wr-close.html id="nogizaka46-14c97cb0-" %}</li>
 
   <li class="wr">{% include wr-open.html id="nogizaka46-73fa40bf-" %}<span class="wr__k"></span><b class="wr__name">豚大学 新橋校舎</b><span class="wr__t">「乃木坂どこへ」／掛橋沙耶香・金川紗耶・矢久保美緒（港区 新橋・会場から約4.1km）</span>{% include wr-close.html id="nogizaka46-73fa40bf-" %}</li>
 

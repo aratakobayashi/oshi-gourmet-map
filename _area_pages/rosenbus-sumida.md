@@ -50,7 +50,8 @@ others:
   - ["burari", "/groups/burari/sumida/", 5]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/sumida/", 4]
   - ["shinoken", "/groups/shinoken/sumida/", 4]
+  - ["gochi", "/groups/gochi/sumida/", 3]
+  - ["news", "/groups/news/sumida/", 3]
   - ["arashi", "/groups/arashi/sumida/", 3]
   - ["west", "/groups/west/sumida/", 3]
-  - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/sumida/", 3]
 ---

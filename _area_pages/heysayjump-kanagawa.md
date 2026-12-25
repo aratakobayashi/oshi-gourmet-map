@@ -1,12 +1,12 @@
 ---
-title: "Hey! Say! JUMPの神奈川（箱根・相模原）の聖地巡礼・ロケ地グルメ8軒【2026年12月】"
-description: "【2026年12月時点】Hey! Say! JUMPが神奈川県で訪れたお店8軒の聖地巡礼・ロケ地まとめ。箱根・相模原など、カフェ3軒・居酒屋3軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "Hey! Say! JUMPの神奈川（箱根・相模原）の聖地巡礼・ロケ地グルメ9軒【2026年12月】"
+description: "【2026年12月時点】Hey! Say! JUMPが神奈川県で訪れたお店9軒の聖地巡礼・ロケ地まとめ。箱根・相模原など、カフェ4軒・居酒屋3軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: heysayjump
 area_kind: pref
 area: "神奈川県"
 area_name: "神奈川"
 permalink: /groups/heysayjump/kanagawa/
-shop_count: 8
+shop_count: 9
 stay_kw: "神奈川"
 stay_hj: "%90_%93%DE%90%EC"
 ids:
@@ -15,6 +15,7 @@ ids:
   - "heysayjump-b2dd3339-20230530"
   - "heysayjump-2b9d20c7-20230530"
   - "heysayjump-adcc5795-20221122"
+  - "gochi-3523861c-20250918"
   - "heysayjump-ca6f693e-20161026"
   - "heysayjump-8456dd80-"
   - "heysayjump-e3968f82-"

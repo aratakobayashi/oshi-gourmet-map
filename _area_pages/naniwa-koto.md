@@ -45,5 +45,5 @@ others:
   - ["susuru", "/groups/susuru/koto/", 5]
   - ["yonino", "/groups/yonino/koto/", 4]
   - ["travisjapan", "/groups/travisjapan/koto/", 3]
-  - ["imp", "/groups/imp/koto/", 3]
+  - ["jinsei_saiko", "/groups/jinsei-saiko/koto/", 3]
 ---

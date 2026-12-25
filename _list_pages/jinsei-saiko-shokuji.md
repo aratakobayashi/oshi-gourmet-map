@@ -14,5 +14,5 @@ related_genres:
 related_groups:
   - burari-shokuji
   - haiji-shokuji
-  - shinoken-shokuji
+  - gochi-shokuji
 ---

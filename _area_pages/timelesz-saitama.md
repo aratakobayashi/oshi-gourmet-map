@@ -14,12 +14,12 @@ ids:
   - "timelesz-new-20250603"
   - "timelesz-e6304bf1-20250603"
 siblings:
-  - ["東京", "/groups/timelesz/tokyo/", 41]
+  - ["東京", "/groups/timelesz/tokyo/", 42]
   - ["静岡", "/groups/timelesz/shizuoka/", 4]
   - ["三重", "/groups/timelesz/mie/", 3]
   - ["長野", "/groups/timelesz/nagano/", 3]
   - ["台東区", "/groups/timelesz/taito/", 8]
-  - ["港区", "/groups/timelesz/minato/", 7]
+  - ["港区", "/groups/timelesz/minato/", 8]
   - ["千代田区", "/groups/timelesz/chiyoda/", 5]
   - ["新宿区", "/groups/timelesz/shinjuku/", 4]
   - ["渋谷区", "/groups/timelesz/shibuya/", 4]

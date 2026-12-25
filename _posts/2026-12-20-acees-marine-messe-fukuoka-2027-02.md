@@ -158,7 +158,7 @@ thumbnail: /assets/img/posts/acees-marine-messe-fukuoka-2027-02/thumb.webp
 
   <li class="wr">{% include wr-open.html id="acees-1e1e48b4-20250830" %}<span class="wr__k">2025.8</span><b class="wr__name">博多中洲 旬菜万葉</b><span class="wr__t">「ACEes【福岡旅FINAL】究極のもつ鍋or極上の水炊き…どっち⁉️」／浮所飛貴・那須雄登・作間龍斗・深田竜生ほか／イカの活き造り・もつ鍋（福岡市 博多区中洲・会場から約1.5km）</span>{% include wr-close.html id="acees-1e1e48b4-20250830" %}</li>
 
-  <li class="wr">{% include wr-open.html id="acees-37b3b7e7-20250726" %}<span class="wr__k">2025.7</span><b class="wr__name">博多水炊きと焼き鳥 ことぷろ 博多本店</b><span class="wr__t">「ACEes【超美味🍜水炊きのラーメン】チーズ明太子ご飯をリゾットに！」／浮所飛貴・那須雄登・作間龍斗・深田竜生ほか／水炊きのラーメン・チーズ明太リゾット（福岡市 中央区大名・会場から約2.4km）</span>{% include wr-close.html id="acees-37b3b7e7-20250726" %}</li>
+  <li class="wr">{% include wr-open.html id="acees-37b3b7e7-20250726" %}<span class="wr__k">2025.7</span><b class="wr__name">博多水炊きと焼き鳥 ことぷろ 博多本店</b><span class="wr__t">「ACEes【超美味🍜水炊きのラーメン】チーズ明太子ご飯をリゾットに！」／浮所飛貴・那須雄登・作間龍斗・深田竜生ほか／水炊きのラーメン・チーズ明太リゾット（福岡市 中央区大名・会場から約2.4km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：鶏ご飯</span></span>{% include wr-close.html id="acees-37b3b7e7-20250726" %}</li>
 
 </ul>
 

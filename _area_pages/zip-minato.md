@@ -21,8 +21,8 @@ siblings:
   - ["広島", "/groups/zip/hiroshima/", 3]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/minato/", 84]
-  - ["gochi", "/groups/gochi/minato/", 37]
-  - ["news", "/groups/news/minato/", 37]
+  - ["gochi", "/groups/gochi/minato/", 40]
+  - ["news", "/groups/news/minato/", 40]
   - ["burari", "/groups/burari/minato/", 34]
   - ["arashi", "/groups/arashi/minato/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/minato/", 23]

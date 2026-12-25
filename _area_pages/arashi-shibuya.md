@@ -67,8 +67,8 @@ others:
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["kingprince", "/groups/kingprince/shibuya/", 13]
-  - ["west", "/groups/west/shibuya/", 13]
-  - ["machichuka", "/groups/machichuka/shibuya/", 13]
   - ["gochi", "/groups/gochi/shibuya/", 13]
   - ["news", "/groups/news/shibuya/", 13]
+  - ["west", "/groups/west/shibuya/", 13]
+  - ["machichuka", "/groups/machichuka/shibuya/", 13]
 ---

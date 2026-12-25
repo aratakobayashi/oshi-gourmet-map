@@ -26,4 +26,5 @@ members:
   - "佐久間大介"
 groups:
   - "snowman"
+closed: true
 ---

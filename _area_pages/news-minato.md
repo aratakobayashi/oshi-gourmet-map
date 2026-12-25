@@ -1,16 +1,17 @@
 ---
-title: "NEWSの港区の聖地巡礼・ロケ地グルメ37軒【2026年12月】"
-description: "【2026年12月時点】NEWSが港区で訪れたお店37軒の聖地巡礼・ロケ地まとめ。食事28軒・中華5軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "NEWSの港区の聖地巡礼・ロケ地グルメ40軒【2026年12月】"
+description: "【2026年12月時点】NEWSが港区で訪れたお店40軒の聖地巡礼・ロケ地まとめ。食事30軒・中華6軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: news
 area_kind: ward
 area: "港区"
 area_name: "港区"
 permalink: /groups/news/minato/
-shop_count: 37
+shop_count: 40
 stay_kw: "東京都港区"
 stay_hj: "%93%8C%8B%9E%93s%8D%60%8B%E6"
 parent_url: /groups/news/tokyo/
 ids:
+  - "gochi-2640f6ca-20261224"
   - "gochi-7c089fb3-20260910"
   - "gochi-00098c9c-20260226"
   - "gochi-5f99404d-20251211"
@@ -31,11 +32,13 @@ ids:
   - "gochi-0dfe1ddf-20260730"
   - "gochi-d2de885a-20260709"
   - "gochi-2fed6030-20260528"
+  - "gochi-a7186cca-20251009"
   - "gochi-dc0112b0-20250925"
   - "gochi-2e7a2919-20250807"
   - "gochi-e0c588e6-20241212"
   - "gochi-914408fb-20240926"
   - "gochi-6926ffc6-20240718"
+  - "gochi-b96c7a70-20240606"
   - "gochi-09a1d46c-20240314"
   - "gochi-b6f91530-20230706"
   - "gochi-024c4d36-20230608"
@@ -49,20 +52,21 @@ ids:
   - "gochi-10aec551-20200416"
   - "gochi-956a660a-20200220"
 siblings:
-  - ["千代田区", "/groups/news/chiyoda/", 25]
+  - ["千代田区", "/groups/news/chiyoda/", 27]
   - ["中央区", "/groups/news/chuo/", 19]
   - ["渋谷区", "/groups/news/shibuya/", 13]
   - ["新宿区", "/groups/news/shinjuku/", 11]
   - ["文京区", "/groups/news/bunkyo/", 9]
   - ["豊島区", "/groups/news/toshima/", 7]
+  - ["品川区", "/groups/news/shinagawa/", 4]
   - ["目黒区", "/groups/news/meguro/", 3]
-  - ["品川区", "/groups/news/shinagawa/", 3]
-  - ["東京", "/groups/news/tokyo/", 132]
+  - ["墨田区", "/groups/news/sumida/", 3]
+  - ["東京", "/groups/news/tokyo/", 139]
+  - ["神奈川", "/groups/news/kanagawa/", 8]
   - ["千葉", "/groups/news/chiba/", 7]
-  - ["神奈川", "/groups/news/kanagawa/", 6]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/minato/", 84]
-  - ["gochi", "/groups/gochi/minato/", 37]
+  - ["gochi", "/groups/gochi/minato/", 40]
   - ["burari", "/groups/burari/minato/", 34]
   - ["arashi", "/groups/arashi/minato/", 24]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/minato/", 23]

@@ -1,6 +1,6 @@
 ---
 title: "Snow Manの千代田区（神保町）の聖地巡礼・ロケ地グルメ4軒【2026年12月】"
-description: "【2026年12月時点】Snow Manが千代田区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。神保町駅・霞ヶ関駅の近くなど、食事4軒ほか。出てきた動画・番組つきで地図から探せます。"
+description: "【2026年12月時点】Snow Manが千代田区で訪れたお店4軒の聖地巡礼・ロケ地まとめ。神保町駅・溜池山王駅の近くなど、食事4軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: snowman
 area_kind: ward
 area: "千代田区"
@@ -35,8 +35,8 @@ siblings:
 others:
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/chiyoda/", 35]
   - ["burari", "/groups/burari/chiyoda/", 30]
-  - ["gochi", "/groups/gochi/chiyoda/", 25]
-  - ["news", "/groups/news/chiyoda/", 25]
+  - ["gochi", "/groups/gochi/chiyoda/", 27]
+  - ["news", "/groups/news/chiyoda/", 27]
   - ["sakaba_horoki", "/groups/sakaba-horoki/chiyoda/", 20]
   - ["arashi", "/groups/arashi/chiyoda/", 18]
   - ["rosenbus", "/groups/rosenbus/chiyoda/", 17]

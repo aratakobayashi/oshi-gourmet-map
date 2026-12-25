@@ -252,13 +252,13 @@ summary:
 
 <ul class="wrs">
 
-  <li class="wr">{% include wr-open.html id="snowman-de82a28d-20260124" %}<span class="wr__k">2026.1</span><b class="wr__name">日比谷パレス</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／渡辺翔太（千代田区 日比谷公園）</span>{% include wr-close.html id="snowman-de82a28d-20260124" %}</li>
-
   <li class="wr">{% include wr-open.html id="snowman-factory-20251209" %}<span class="wr__k">2025.12</span><b class="wr__name">factory 渋谷</b><span class="wr__t">『トークィーンズ』／渡辺翔太（渋谷区 渋谷）</span>{% include wr-close.html id="snowman-factory-20251209" %}</li>
 
   <li class="wr">{% include wr-open.html id="snowman-8b324f1b-20250517" %}<span class="wr__k">2025.5</span><b class="wr__name">cafe2345</b><span class="wr__t">『メシドラ 〜兼近＆真之介のグルメドライブ〜』／渡辺翔太・兼近大樹・満島真之介（三郷市 早稲田）</span>{% include wr-close.html id="snowman-8b324f1b-20250517" %}</li>
 
   <li class="wr">{% include wr-open.html id="snowman-d82827ef-20250213" %}<span class="wr__k">2025.2</span><b class="wr__name">横浜大飯店</b><span class="wr__t">『ウワサのお客さま』／渡辺翔太・宮舘涼太／食べ放題・海老・イカ・帆立の塩炒め・酢豚（横浜市 中区山下町）</span><span class="wr__more"><span class="wr__oi">頼んだ物：ジャージャー麺・海老のマヨネーズ・小籠包</span></span>{% include wr-close.html id="snowman-d82827ef-20250213" %}</li>
+
+  <li class="wr">{% include wr-open.html id="snowman-de82a28d-20260124" %}<span class="wr__k">2024.2</span><b class="wr__name">日比谷パレス</b><span class="wr__t">『ぐるぐるナインティナイン ゴチになります』／渡辺翔太（千代田区 日比谷公園）</span>{% include wr-close.html id="snowman-de82a28d-20260124" %}</li>
 
 </ul>
 

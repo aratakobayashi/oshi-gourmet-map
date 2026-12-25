@@ -1,16 +1,17 @@
 ---
 layout: area_hub
-title: "品川区の聖地巡礼・ロケ地グルメ188軒【2026年12月】｜32組の推し・番組"
-description: "【2026年12月時点】品川区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店188軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・町中華で飲ろうぜ・人生最高レストランなど。推し・駅・ジャンルで地図から探せます。"
+title: "品川区の聖地巡礼・ロケ地グルメ189軒【2026年12月】｜32組の推し・番組"
+description: "【2026年12月時点】品川区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店189軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・町中華で飲ろうぜ・人生最高レストランなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "品川区"
 area_name: "品川区"
 permalink: /area/shinagawa/
-shop_count: 188
+shop_count: 189
 stay_kw: "東京都品川区"
 stay_hj: "%93%8C%8B%9E%93s%95i%90%EC%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "gochi-1b45375f-20261112"
   - "sakaba_horoki-56509168-20261019"
   - "haiji-da06731b-20261008"
   - "susuru-e79bbd39-20260903"
@@ -34,7 +35,6 @@ ids:
   - "susuru-faa908cd-20251220"
   - "rosenbus-0a492d45-20251207"
   - "rosenbus-f2c26924-20251207"
-  - "rosenbus-bb0aa632-20251207"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/shinagawa/", 28]
   - ["machichuka", "/groups/machichuka/shinagawa/", 17]
@@ -48,6 +48,8 @@ groups:
   - ["susuru", "/groups/susuru/shinagawa/", 5]
   - ["harapeko_twins", "/groups/harapeko-twins/shinagawa/", 5]
   - ["arashi", "/groups/arashi/shinagawa/", 5]
+  - ["gochi", "/groups/gochi/shinagawa/", 4]
+  - ["news", "/groups/news/shinagawa/", 4]
   - ["haiji", "/groups/haiji/shinagawa/", 4]
   - ["sixtones", "/groups/sixtones/shinagawa/", 4]
   - ["naniwa", "/groups/naniwa/shinagawa/", 4]
@@ -55,8 +57,6 @@ groups:
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/shinagawa/", 4]
   - ["west", "/groups/west/shinagawa/", 4]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/shinagawa/", 4]
-  - ["gochi", "/groups/gochi/shinagawa/", 3]
-  - ["news", "/groups/news/shinagawa/", 3]
   - ["kamenashi", "/groups/kamenashi/shinagawa/", 3]
   - ["zousan", "/shops/?g=zousan&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 2]
   - ["agroup", "/shops/?g=agroup&city=%E5%93%81%E5%B7%9D%E5%8C%BA", 1]

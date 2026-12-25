@@ -283,6 +283,7 @@ heysayjump:        '#ef4444'  // レッド
 
 - timelesz のグループ紹介ページ（2026-12-24。/guide/timelesz-profile/）: メンバー7人の個人ページをまとめる。次のツアーが発表されたら scripts/group_profile_data/timelesz-profile.json の live_html・faq と、/guide/timelesz-arena-tour-guide/ を直す。カウントダウンコンサートの出演見送り・紅白の出場歌手に名前がないことはページに書いていない
 
+- ゴチの店（2026-12-25）: 番組公式の https://www.ntv.co.jp/gurunai/articles.js に全回の【店名】【住所】と結果（出演者）がある。最終戦（2026-12-24・カフェ カリフォルニア）まで足した。前の取り込みでは、同じ店がほかのグループにあった回（日比谷パレス・揚州飯店など）と10月以降が抜けていた。グループは gochi と news（増田貴久は2020-02〜2026-12-24 のレギュラー。次の「ゴチ28」からは news を付けない）＋ゲストのアイドルのグループ。NEWS のまとめの行は `python scripts/program_matome_rows.py news-gourmet-matome news --prefix 'ぐるぐるナインティナイン '`。THE APOLLO 銀座は2026-10-31 で営業終了（公式）
 - kstyle.com・mantan-web.jp・article.auone.jp は robots.txt で ClaudeBot を断っているので読まない（2026-12-25 確認）
 - 元WEST. の7人と TWiiNE（2026-12-24〜）: WEST. は2026-09-30 で活動終了、7人とも事務所に残った。個人の紹介ページ（/guide/shigeoka-daiki/・kiriyama-akito・nakama-junta・kamiyama-tomohiro・fujii-ryusei・hamada-takahiro・kotaki-nozomu。group は west、色は「WEST. でのメンバーカラー」と過去の形）。藤井流星と小瀧望は 2026-12-24 に新ユニット TWiiNE（ツイン）を結成＝group twiine（live_only_groups.json）。紹介ページ /guide/twiine-profile/（group_profile.py に videos_text・food_shops を足した: 公式チャンネルやグループの店がまだないとき用）と、横浜アリーナ「ViViD」（2027-03-30・31）の参戦ガイド。開場・開演の時刻、チケット、公式YouTubeが出たら twiine-profile.json と scripts/live_data/twiine-yokohama-arena-2027-03.json を直す
 

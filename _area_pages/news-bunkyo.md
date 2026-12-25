@@ -21,17 +21,18 @@ ids:
   - "gochi-7b0a435f-20221103"
   - "gochi-f3b59f32-20220414"
 siblings:
-  - ["港区", "/groups/news/minato/", 37]
-  - ["千代田区", "/groups/news/chiyoda/", 25]
+  - ["港区", "/groups/news/minato/", 40]
+  - ["千代田区", "/groups/news/chiyoda/", 27]
   - ["中央区", "/groups/news/chuo/", 19]
   - ["渋谷区", "/groups/news/shibuya/", 13]
   - ["新宿区", "/groups/news/shinjuku/", 11]
   - ["豊島区", "/groups/news/toshima/", 7]
+  - ["品川区", "/groups/news/shinagawa/", 4]
   - ["目黒区", "/groups/news/meguro/", 3]
-  - ["品川区", "/groups/news/shinagawa/", 3]
-  - ["東京", "/groups/news/tokyo/", 132]
+  - ["墨田区", "/groups/news/sumida/", 3]
+  - ["東京", "/groups/news/tokyo/", 139]
+  - ["神奈川", "/groups/news/kanagawa/", 8]
   - ["千葉", "/groups/news/chiba/", 7]
-  - ["神奈川", "/groups/news/kanagawa/", 6]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/bunkyo/", 21]
   - ["burari", "/groups/burari/bunkyo/", 13]

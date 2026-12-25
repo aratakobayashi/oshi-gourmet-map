@@ -31,8 +31,8 @@ ids:
   - "heysayjump-eea6c892-20181110"
 siblings:
   - ["東京", "/groups/heysayjump/tokyo/", 57]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 8]
   - ["千葉", "/groups/heysayjump/chiba/", 5]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
   - ["渋谷区", "/groups/heysayjump/shibuya/", 8]
