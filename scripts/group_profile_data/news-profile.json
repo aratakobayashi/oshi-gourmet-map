@@ -145,6 +145,10 @@
   [
    "2026年10月",
    "ツアー「NEWS LIVE TOUR 2026 /// KMK」。6日に横浜アリーナ公演（<a href=\"https://realsound.jp/2026/10/post-2547681.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ],
+  [
+   "2026年12月",
+   "24日放送の『ぐるぐるナインティナイン』「ゴチになります！27」最終戦で、増田貴久が2020年からのレギュラーを卒業（<a href=\"https://mdpr.jp/news/detail/4899917\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）"
   ]
  ],
  "quotes": [
@@ -212,6 +216,10 @@
   {
    "q": "NEWSの所属事務所は？",
    "a": "STARTO ENTERTAINMENTです（Real Sound）。"
+  },
+  {
+   "q": "増田貴久はゴチをいつ卒業した？",
+   "a": "2026年12月24日放送の「ゴチになります！27」の最終戦です。2020年の「ゴチ21」から7年間レギュラーでした。最終戦は2位でしたが、年間の自腹総額で6位になり、ルーレットで決まった2人のクビに入りました（モデルプレス）。"
   }
  ],
  "sources": [
@@ -262,11 +270,15 @@
   {
    "label": "公式YouTube（にゅうちゅうぶ | NEWS official）",
    "url": "https://www.youtube.com/@NEWS0915_official"
+  },
+  {
+   "label": "モデルプレス（増田貴久のゴチ卒業・2026年12月24日）",
+   "url": "https://mdpr.jp/news/detail/4899917"
   }
  ],
  "same_as": [
   "https://www.youtube.com/@NEWS0915_official"
  ],
- "checked_at": "2026-12-22",
+ "checked_at": "2026-12-25",
  "research_notes": "starto.jp は読まない決まりなので大手報道とザテレビジョンの人物ページで確かめた。メンバーカラーは2018年の Real Sound が最新の一覧で、2022年に小山が「1人2色」案を話した（モデルプレス）。検索結果の要約に『メンバーカラーが1人2色ありましてすべて6色使ってもらいました』という小山の発言があったが、元記事と日付を確かめられなかったので書いていない。デイリーの変遷は結成を「2003年9月」、Real Sound（2026-10）は「9月15日に結成23周年」。ザテレビジョンの増田のページに Hey! Say! JUMP の衣装も手がけたとある。アルバム『KMK』の発売日は確かめた記事に無いので書いていない。2026年12月時点で脱退・休止の報道は見つからなかった（12月15日配信の Netflix『朝のSTARTO』に3人で出演と検索の要約にあるが本文は未確認）。videos は oEmbed で確認: EqLr66C1oII・p54QVpFPIjk は にゅうちゅうぶ | NEWS official（@NEWS0915_official）、GUzdjDwRTgk は Storm Labels Official。出身は書いていない（スタスケに増田は東京都とあるが大手報道の本文で確かめていない）。"
 }
