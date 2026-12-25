@@ -68,6 +68,8 @@ def init_state():
                                      default=today())},
         'meshidora': {'last_date': max((s.get('visited_date') or '' for s in shops if '/meshidora/articles/' in (s.get('source_url') or '')),
                                        default=today())},
+        'gurunai': {'last_date': max((s.get('visited_date') or '' for s in shops if '/gurunai/articles/' in (s.get('source_url') or '')),
+                                     default=today())},
         'youtube': {},
     }
     src = load(SOURCES, {'sources': []})
