@@ -94,7 +94,8 @@ GENRE_COLORS = {'chuka': '#dc2626', 'yakiniku': '#9a3412', 'washoku': '#15803d',
 
 def food(d, shops, genres):
     """訪れたお店のジャンルの帯グラフ＋場所の一覧"""
-    mine = [s for s in shops if d['member'] in (s.get('members') or [])]
+    # スタジオに料理が出ただけの店と閉店は「訪れたお店」に数えない
+    mine = [s for s in shops if d['member'] in (s.get('members') or []) and not s.get('studio_only') and not s.get('closed')]
     cnt = collections.Counter(s.get('genre', 'others') for s in mine)
     pref = collections.Counter((s.get('prefecture') or '').replace('都', '').replace('府', '').replace('県', '') for s in mine if s.get('prefecture'))
     W = 420
@@ -130,7 +131,7 @@ def food(d, shops, genres):
 def thumb_html(d, n):
     c = d['color']
     t = d['thumb']
-    chips = ''.join(f'<span>{esc(x)}</span>' for x in t['chips'] + ([f'訪れたお店{n}軒'] if n else []))
+    chips = ''.join(f'<span>{esc(x)}</span>' for x in t['chips'] + ([f'訪れたお店{n}軒'] if n >= 3 else []))
     # ペンライトの光（客席）
     import random
     rnd = random.Random(7)

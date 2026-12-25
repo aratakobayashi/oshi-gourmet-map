@@ -221,7 +221,7 @@ def build_group_album():
         gc = v.pop('g', '') or ('002' if v.get('t') else '')
         v['u'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v.pop('q')) + (f'&g={gc}' if gc else '')
         if v.get('o'):
-            v['ou'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v['o'])
+            v['ou'] = 'https://books.rakuten.co.jp/search?sitem=' + urllib.parse.quote(v['o']) + (f"&g={v.pop('og')}" if v.get('og') else '')
     return out
 
 

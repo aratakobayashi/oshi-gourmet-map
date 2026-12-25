@@ -788,7 +788,9 @@ a.badge { min-height: 32px; }
 .pf-card__name { font-family: var(--serif); font-weight: 800; font-size: 34px; line-height: 1.2; margin: 4px 0 2px; letter-spacing: .04em; }
 .pf-card__yomi { font-size: 13px; opacity: .9; }
 .pf-card__color { position: absolute; right: 18px; top: 18px; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; background: rgba(255,255,255,.16); padding: 4px 10px 4px 6px; border-radius: var(--r-pill); }
-.pf-card__color i { width: 16px; height: 16px; border-radius: 50%; background: var(--pc); box-shadow: 0 0 0 2px #fff; }
+/* スマホでは右上に重ねず、名前の下に置く（長い色の名前がグループ名に重なるため） */
+@media (max-width: 639px) { .pf-card__head { display: flex; flex-direction: column; align-items: flex-start; } .pf-card__color { position: static; order: 9; margin-top: 10px; } }
+.pf-card__color i { flex: none; width: 16px; height: 16px; border-radius: 50%; background: var(--pc); box-shadow: 0 0 0 2px #fff; }
 .pf-card__facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); }
 .pf-card__facts div { background: var(--surface); padding: 12px 14px; }
 .pf-card__facts dt { font-size: 12px; color: var(--ink-3); letter-spacing: .06em; }

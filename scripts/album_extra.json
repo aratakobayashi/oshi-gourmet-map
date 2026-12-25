@@ -1,5 +1,5 @@
 {
-  "_note": "CD・円盤の箱（_includes/album-buy.html）のうち、scripts/first_live_data に album がないグループ。t が空なら「<名前>のCD・Blu-ray・DVDを探す」（楽天ブックスの検索）。g＝楽天ブックスの分類で絞る（002＝CD・003＝DVD/Blu-ray。名前だけだと関係のない本や雑誌が混ざるとき。label に「CD」など）。o＝改名前・前のグループの名前（2つめのボタン）。kattun・ninomiya・ko1keyz は紹介ページの front matter の album_key から使う。楽天ブックスで本人たちの作品が出ることを確かめてから足す（2026-12-24 に確かめて入れなかった: MORE STAR＝0件、B&ZAI・ACEes＝別の作品が並ぶ、少年忍者＝雑誌だけ）",
+  "_note": "CD・円盤の箱（_includes/album-buy.html）のうち、scripts/first_live_data に album がないグループ。t が空なら「<名前>のCD・Blu-ray・DVDを探す」（楽天ブックスの検索）。g＝楽天ブックスの分類で絞る（002＝CD・003＝DVD/Blu-ray。名前だけだと関係のない本や雑誌が混ざるとき。label に「CD」など）。og＝o のボタンの分類。o＝改名前・前のグループの名前（2つめのボタン）。kattun・ninomiya・ko1keyz は紹介ページの front matter の album_key から使う。楽天ブックスで本人たちの作品が出ることを確かめてから足す（2026-12-24 に確かめて入れなかった: MORE STAR＝0件、B&ZAI・ACEes＝別の作品が並ぶ、少年忍者＝雑誌だけ）",
   "keytolit": {"n": "KEY TO LIT", "t": "KEY TERUYA2 ～キテルヤツ～", "label": "デビューシングル", "q": "KEY TO LIT KEY TERUYA2"},
   "timelesz": {"n": "timelesz", "t": ""},
   "west": {"n": "WEST.", "t": ""},
@@ -39,6 +39,13 @@
   "issue": {"n": "IS:SUE", "t": "", "g": "002", "label": "CD"},
   "kpop_seventeen": {"n": "SEVENTEEN", "t": "", "g": "002", "label": "CD"},
   "ko1keyz": {"n": "KO1KEYZ", "t": "", "g": "002", "label": "CD"},
+  "arashi": {"n": "嵐", "t": "", "g": "002", "label": "CD"},
+  "aiba": {"n": "相葉雅紀", "t": "", "g": "003", "label": "出演作のBlu-ray・DVD", "o": "嵐", "og": "002"},
+  "sakurai": {"n": "櫻井翔", "t": "", "g": "003", "label": "出演作のBlu-ray・DVD", "o": "嵐", "og": "002"},
+  "matsujun": {"n": "松本潤", "t": "", "g": "003", "label": "出演作のBlu-ray・DVD", "o": "嵐", "og": "002"},
+  "ohno": {"n": "大野智", "t": "", "g": "003", "label": "出演作のBlu-ray・DVD", "o": "嵐", "og": "002"},
+  "kpop_alphadriveone": {"n": "ALPHA DRIVE ONE", "t": "", "g": "002", "label": "CD"},
+  "kpop_babydontcry": {"n": "Baby DONT Cry", "t": "DAYBREAK / Replay", "g": "002", "label": "日本デビュー作", "q": "Baby DONT Cry DAYBREAK"},
   "ninomiya": {"n": "二宮和也", "t": "", "g": "003", "label": "Blu-ray・DVD"},
   "kattun": {"n": "KAT-TUN", "t": ""}
 }
