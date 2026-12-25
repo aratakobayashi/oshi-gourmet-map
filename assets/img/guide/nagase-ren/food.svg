@@ -1,55 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 742" width="420" height="742" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
-<rect width="420" height="742" rx="18" fill="#F7F3EC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 654" width="420" height="654" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<rect width="420" height="654" rx="18" fill="#F7F3EC"/>
 <text x="20" y="42" font-size="20" font-weight="800" fill="#241F1A" font-family="'Hiragino Mincho ProN','Noto Serif CJK JP','Noto Serif JP',serif">永瀬廉が訪れたお店のジャンル</text>
-<text x="20" y="64" font-size="12" fill="#6B6258">推しグルメ巡礼MAPに登録されているお店66軒</text><text x="20" y="80" font-size="12" fill="#6B6258">（2026年12月22日時点）を数えました</text>
+<text x="20" y="64" font-size="12" fill="#6B6258">推しグルメ巡礼MAPに登録されているお店49軒</text><text x="20" y="80" font-size="12" fill="#6B6258">（2026年12月22日時点）を数えました</text>
 <text x="20" y="126" font-size="15" font-weight="700" fill="#241F1A">その他</text>
 <rect x="100" y="108" width="220" height="26" rx="8" fill="#64748b"/>
-<text x="328" y="127" font-size="16" font-weight="800" fill="#64748b">35軒</text>
+<text x="328" y="127" font-size="16" font-weight="800" fill="#64748b">32軒</text>
 <text x="20" y="170" font-size="15" font-weight="700" fill="#241F1A">食事</text>
-<rect x="100" y="152" width="75" height="26" rx="8" fill="#2563eb"/>
-<text x="183" y="171" font-size="16" font-weight="800" fill="#2563eb">12軒</text>
+<rect x="100" y="152" width="34" height="26" rx="8" fill="#2563eb"/>
+<text x="142" y="171" font-size="16" font-weight="800" fill="#2563eb">5軒</text>
 <text x="20" y="214" font-size="15" font-weight="700" fill="#241F1A">和食</text>
-<rect x="100" y="196" width="37" height="26" rx="8" fill="#15803d"/>
-<text x="145" y="215" font-size="16" font-weight="800" fill="#15803d">6軒</text>
+<rect x="100" y="196" width="27" height="26" rx="8" fill="#15803d"/>
+<text x="135" y="215" font-size="16" font-weight="800" fill="#15803d">4軒</text>
 <text x="20" y="258" font-size="15" font-weight="700" fill="#241F1A">ラーメン</text>
-<rect x="100" y="240" width="18" height="26" rx="8" fill="#ca8a04"/>
-<text x="126" y="259" font-size="16" font-weight="800" fill="#ca8a04">3軒</text>
+<rect x="100" y="240" width="20" height="26" rx="8" fill="#ca8a04"/>
+<text x="128" y="259" font-size="16" font-weight="800" fill="#ca8a04">3軒</text>
 <text x="20" y="302" font-size="15" font-weight="700" fill="#241F1A">カフェ</text>
-<rect x="100" y="284" width="18" height="26" rx="8" fill="#0891b2"/>
-<text x="126" y="303" font-size="16" font-weight="800" fill="#0891b2">3軒</text>
-<text x="20" y="346" font-size="15" font-weight="700" fill="#241F1A">居酒屋</text>
-<rect x="100" y="328" width="12" height="26" rx="8" fill="#7c3aed"/>
-<text x="120" y="347" font-size="16" font-weight="800" fill="#7c3aed">2軒</text>
-<text x="20" y="390" font-size="15" font-weight="700" fill="#241F1A">スイーツ</text>
-<rect x="100" y="372" width="12" height="26" rx="8" fill="#db2777"/>
-<text x="120" y="391" font-size="16" font-weight="800" fill="#db2777">2軒</text>
-<text x="20" y="434" font-size="15" font-weight="700" fill="#241F1A">中華</text>
-<rect x="100" y="416" width="12" height="26" rx="8" fill="#dc2626"/>
-<text x="120" y="435" font-size="16" font-weight="800" fill="#dc2626">2軒</text>
-<text x="20" y="478" font-size="15" font-weight="700" fill="#241F1A">焼肉</text>
-<rect x="100" y="460" width="6" height="26" rx="8" fill="#9a3412"/>
-<text x="114" y="479" font-size="16" font-weight="800" fill="#9a3412">1軒</text>
-<text x="20" y="514" font-size="14" font-weight="700" fill="#6B6258">訪れた場所</text>
-<rect x="20" y="528" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="34" y="546" font-size="14" fill="#241F1A">東京</text><text x="190" y="546" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">40軒</text>
-<rect x="216" y="528" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="230" y="546" font-size="14" fill="#241F1A">滋賀</text><text x="386" y="546" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">5軒</text>
-<rect x="20" y="560" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="34" y="578" font-size="14" fill="#241F1A">神奈川</text><text x="190" y="578" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">4軒</text>
-<rect x="216" y="560" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="230" y="578" font-size="14" fill="#241F1A">大阪</text><text x="386" y="578" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
-<rect x="20" y="592" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="34" y="610" font-size="14" fill="#241F1A">山梨</text><text x="190" y="610" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
-<rect x="216" y="592" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="230" y="610" font-size="14" fill="#241F1A">静岡</text><text x="386" y="610" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
-<rect x="20" y="624" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="34" y="642" font-size="14" fill="#241F1A">千葉</text><text x="190" y="642" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
-<rect x="216" y="624" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="230" y="642" font-size="14" fill="#241F1A">群馬</text><text x="386" y="642" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">2軒</text>
-<rect x="20" y="656" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="34" y="674" font-size="14" fill="#241F1A">新潟</text><text x="190" y="674" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">1軒</text>
-<rect x="216" y="656" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="230" y="674" font-size="14" fill="#241F1A">長野</text><text x="386" y="674" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">1軒</text>
-<rect x="20" y="688" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
-<text x="34" y="706" font-size="14" fill="#241F1A">埼玉</text><text x="190" y="706" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">1軒</text>
+<rect x="100" y="284" width="20" height="26" rx="8" fill="#0891b2"/>
+<text x="128" y="303" font-size="16" font-weight="800" fill="#0891b2">3軒</text>
+<text x="20" y="346" font-size="15" font-weight="700" fill="#241F1A">焼肉</text>
+<rect x="100" y="328" width="6" height="26" rx="8" fill="#9a3412"/>
+<text x="114" y="347" font-size="16" font-weight="800" fill="#9a3412">1軒</text>
+<text x="20" y="390" font-size="15" font-weight="700" fill="#241F1A">居酒屋</text>
+<rect x="100" y="372" width="6" height="26" rx="8" fill="#7c3aed"/>
+<text x="114" y="391" font-size="16" font-weight="800" fill="#7c3aed">1軒</text>
+<text x="20" y="426" font-size="14" font-weight="700" fill="#6B6258">訪れた場所</text>
+<rect x="20" y="440" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="34" y="458" font-size="14" fill="#241F1A">東京</text><text x="190" y="458" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">24軒</text>
+<rect x="216" y="440" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="230" y="458" font-size="14" fill="#241F1A">滋賀</text><text x="386" y="458" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">5軒</text>
+<rect x="20" y="472" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="34" y="490" font-size="14" fill="#241F1A">神奈川</text><text x="190" y="490" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
+<rect x="216" y="472" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="230" y="490" font-size="14" fill="#241F1A">大阪</text><text x="386" y="490" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
+<rect x="20" y="504" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="34" y="522" font-size="14" fill="#241F1A">山梨</text><text x="190" y="522" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
+<rect x="216" y="504" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="230" y="522" font-size="14" fill="#241F1A">静岡</text><text x="386" y="522" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
+<rect x="20" y="536" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="34" y="554" font-size="14" fill="#241F1A">千葉</text><text x="190" y="554" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">3軒</text>
+<rect x="216" y="536" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="230" y="554" font-size="14" fill="#241F1A">群馬</text><text x="386" y="554" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">2軒</text>
+<rect x="20" y="568" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="34" y="586" font-size="14" fill="#241F1A">新潟</text><text x="190" y="586" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">1軒</text>
+<rect x="216" y="568" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="230" y="586" font-size="14" fill="#241F1A">長野</text><text x="386" y="586" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">1軒</text>
+<rect x="20" y="600" width="184" height="26" rx="13" fill="#fff" stroke="#E2D9CC"/>
+<text x="34" y="618" font-size="14" fill="#241F1A">埼玉</text><text x="190" y="618" font-size="14" font-weight="800" text-anchor="end" fill="#1f2937">1軒</text>
 </svg>

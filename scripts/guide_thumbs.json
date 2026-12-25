@@ -2315,5 +2315,27 @@
     "横浜アリーナ"
   ],
   "color": "#6d28d9"
-}
+},
+ "kpop-alphadriveone-profile": {
+  "label": "グループ紹介",
+  "title": "ALPHA DRIVE ONE",
+  "sub": "メンバー8人・誕生日・歩み",
+  "chips": [
+   "2027年1月 日本デビュー",
+   "BOYS II PLANET発",
+   "好きな日本の食べ物"
+  ],
+  "color": "#4338ca"
+ },
+ "kpop-babydontcry-profile": {
+  "label": "グループ紹介",
+  "title": "Baby DONT Cry",
+  "sub": "メンバー4人・出身・歩み",
+  "chips": [
+   "2027年1月 日本デビュー",
+   "PSYの事務所",
+   "日本人メンバー2人"
+  ],
+  "color": "#db2777"
+ }
 }
