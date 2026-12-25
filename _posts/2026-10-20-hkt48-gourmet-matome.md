@@ -76,8 +76,8 @@ courses:
   - hkt48-1474c5aa-20230629
   labels:
   - 焼肉 BAKUFU 春吉
-  - 旧福岡県公会堂貴賓館 カフェ
-  - パスタとピザの店 らるきい
+  - "旧福岡県公会堂貴賓館のカフェ"
+  - "らるきい"
   legs:
   - ''
   - ''
@@ -124,7 +124,11 @@ summary:
 
 <!-- stops:1 -->
 <ol class="stops">
+  <li><a href="/shops/hkt48-d295aa67-20260628/"><b>焼肉 BAKUFU 春吉</b><span>福岡県福岡市中央区春吉／メンバー5人</span></a><small>次のお店まで直線で約0.3km</small></li>
+  <li><a href="/shops/hkt48-5dae18d8-20250613/"><b>旧福岡県公会堂貴賓館のカフェ</b><span>福岡県福岡市中央区西中洲／栗原紗英・梁瀬鈴雅</span></a><small>次のお店まで直線で約2.7km</small></li>
+  <li><a href="/shops/hkt48-1474c5aa-20230629/"><b>らるきい</b><span>福岡県福岡市中央区荒戸／運上弘菜・松本羽麗</span></a></li>
 </ol>
+<p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
 
 {% include stay-inline.html %}

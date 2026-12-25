@@ -238,7 +238,7 @@ stay_inline: true
 <h2 id="src1">{% include chico.html kind="tv" %}冠番組「King &amp; Princeる。」で行ったお店</h2>
 <p>日本テレビの『King &amp; Princeる。』のロケで、メンバーが訪れたお店です。どれも5人が在籍していたころの放送です。道の駅の3軒は、料理に使う食材を選んだり買ったりしたロケです。</p>
 <ul class="wrs">
-  <li class="wr">{% include wr-open.html id="kingprince-fb2b6baa-20220807" %}<span class="wr__k">2023.1.1</span><b class="wr__name">大久手 山本屋（名古屋市）</b><span class="wr__t">元旦SP／岸優太・神宮寺勇太（当時のメンバー）が訪れた味噌煮込みうどんの店。岸優太が自分で店に電話して撮影の許可を取ったと紹介されました</span>{% include wr-close.html id="kingprince-fb2b6baa-20220807" %}</li>
+  <li class="wr">{% include wr-open.html id="kingprince-fb2b6baa-20220807" ym="2023.01" %}<span class="wr__k">2023.1.1</span><b class="wr__name">大久手 山本屋（名古屋市）</b><span class="wr__t">元旦SP／岸優太・神宮寺勇太（当時のメンバー）が訪れた味噌煮込みうどんの店。岸優太が自分で店に電話して撮影の許可を取ったと紹介されました</span>{% include wr-close.html id="kingprince-fb2b6baa-20220807" %}</li>
   <li class="wr">{% include wr-open.html id="kingprince-1da29986-" %}<span class="wr__k">2023.2.25</span><b class="wr__name">道の駅常陸大宮～かわプラザ～（茨城県常陸大宮市）</b><span class="wr__t">道の駅3品クッキング／平野紫耀・岸優太・神宮寺勇太（当時のメンバー）が料理用の特産品を選んだ道の駅</span>{% include wr-close.html id="kingprince-1da29986-" %}</li>
   <li class="wr">{% include wr-open.html id="kingprince-ce21bf21-" %}<span class="wr__k">2023.4.15</span><b class="wr__name">道の駅 伊豆ゲートウェイ函南（静岡県函南町）</b><span class="wr__t">道の駅3品クッキング／平野紫耀・岸優太・神宮寺勇太（当時のメンバー）が食材を選んだ道の駅</span>{% include wr-close.html id="kingprince-ce21bf21-" %}</li>
   <li class="wr">{% include wr-open.html id="kingprince-041fc524-" %}<span class="wr__k">2023.5.20</span><b class="wr__name">道の駅ながおか花火館（新潟県長岡市）</b><span class="wr__t">ゴールデン2時間SPの新潟旅／神宮寺勇太（当時のメンバー）・永瀬廉・髙橋海人がピザ作りの食材を買った道の駅</span>{% include wr-close.html id="kingprince-041fc524-" %}</li>
@@ -393,7 +393,7 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="kingprince-7a6fcc4c-" %}<span class="wr__k">2026.3.19</span><b class="wr__name">フクモリ（東神田）</b><span class="wr__t">モニタリング／永瀬廉がハンバーグ定食を食べた定食カフェ</span><span class="wr__more"><span class="wr__seat">席：奥から3つ目のテーブルのソファ側</span></span>{% include wr-close.html id="kingprince-7a6fcc4c-" %}</li>
   <li class="wr">{% include wr-open.html id="kingprince-trattoria_issei-" %}<span class="wr__k">2026.3.19</span><b class="wr__name">TRATTORIA ISSEI（内神田）</b><span class="wr__t">モニタリング／ダイアン津田へのドッキリの舞台になったイタリア料理店</span>{% include wr-close.html id="kingprince-trattoria_issei-" %}</li>
   <li class="wr">{% include wr-open.html id="kingprince-76d19a8c-20240306" %}<span class="wr__k">2026.3.21</span><b class="wr__name">金龍ラーメン 御堂筋店（大阪・難波）</b><span class="wr__t">アナザースカイ（日本テレビ）／永瀬廉が松竹座の近くで訪れたラーメン店</span>{% include wr-close.html id="kingprince-76d19a8c-20240306" %}</li>
-  <li class="wr">{% include wr-open.html id="kingprince-419e4ff8-20240306" %}<span class="wr__k">2026.3.21</span><b class="wr__name">お好み焼き とも（大阪府八尾市）</b><span class="wr__t">アナザースカイ／番組で紹介された、八尾の友人の実家のお好み焼き店</span>{% include wr-close.html id="kingprince-419e4ff8-20240306" %}</li>
+  <li class="wr">{% include wr-open.html id="kingprince-419e4ff8-20240306" ym="2026.03" %}<span class="wr__k">2026.3.21</span><b class="wr__name">お好み焼き とも（大阪府八尾市）</b><span class="wr__t">アナザースカイ／番組で紹介された、八尾の友人の実家のお好み焼き店</span>{% include wr-close.html id="kingprince-419e4ff8-20240306" %}</li>
 </ul>
 
 <h2 id="src4">{% include chico.html kind="other" %}アルバムの映像・SNSに出てきたお店</h2>

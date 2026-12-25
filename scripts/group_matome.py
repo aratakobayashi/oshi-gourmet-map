@@ -9,6 +9,7 @@ group_matome.py
 使い方: python scripts/group_matome.py <group> [slug]   → そのあと build_pages.sh（enrich_rows などは build_pages.sh が実行）
 """
 import collections
+import datetime
 import json
 import math
 import os
@@ -20,7 +21,7 @@ import urllib.parse
 import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TODAY = '2026-10-20'
+TODAY = datetime.date.today().isoformat()
 KINDS = [('youtube', 'yt', '公式YouTube'), ('own_tv', 'tv', '冠番組'), ('guest_tv', 'guest', '出演した番組'),
          ('drama', 'drama', '出演したドラマのロケ地'), ('other', 'other', 'そのほかの出典')]
 
@@ -89,6 +90,32 @@ def row_text(s, own):
     return '／'.join(bits) + f'（{place(s)}）'
 
 
+def roster(g):
+    """そのグループのメンバーの名前（紹介ページのデータとヒルナンデス！の期間表。どちらにもなければ空）"""
+    names = set()
+    p = os.path.join(ROOT, 'scripts/group_profile_data', f'{g.replace("_", "-")}-profile.json')
+    if os.path.exists(p):
+        d = json.load(open(p, encoding='utf-8'))
+        for m in (d.get('members') or []) + (d.get('former') or []):
+            if isinstance(m, dict) and m.get('name'):
+                names.update([m['name']] + (m.get('aliases') or []))
+    src = open(os.path.join(ROOT, 'scripts/weekly/hirunan.py'), encoding='utf-8').read()
+    for ms in re.findall(r"^\s+\('" + re.escape(g) + r"', '([^']+)'", src, re.M):
+        names.update(ms.split())
+    return names
+
+
+def old_post(slug):
+    """前に作った記事（公開日・はじめての3軒・表紙の写真を引き継ぐ）"""
+    d = os.path.join(ROOT, '_posts')
+    f = next((x for x in os.listdir(d) if x[11:-3] == slug), None)
+    if not f:
+        return None, [], []
+    text = open(os.path.join(d, f), encoding='utf-8').read()
+    fm = yaml.safe_load(text.split('---', 2)[1])
+    return f[:10], re.findall(r'pick\.html id="([^"]+)"', text), [x for x in str(fm.get('cover_ids') or '').split(',') if x]
+
+
 def main():
     g = sys.argv[1]
     slug = sys.argv[2] if len(sys.argv) > 2 else f'{g.replace("_", "")}-gourmet-matome'
@@ -100,6 +127,10 @@ def main():
     gname = {x['key']: x['label'] for x in genres} if isinstance(genres, list) else {k: v.get('label', k) for k, v in genres.items()}
     mine = [s for s in S if g in (s.get('groups') or [s.get('group')]) and not s.get('closed') and s['id'] in cards]
     own = collections.Counter(m for s in mine if s.get('group') == g for m in (s.get('members') or []) if m)
+    # 店の members には共演者も入っているので、メンバーの一覧があるグループはその名前だけを数える
+    names = roster(g)
+    if names:
+        own = collections.Counter({m: n for m, n in own.items() if m in names})
     bykind = collections.defaultdict(list)
     for s in mine:
         bykind[kind_of(s)].append(s)
@@ -138,7 +169,11 @@ def main():
     def pick_score(s):
         return (kind_of(s) in ('youtube', 'own_tv', 'guest_tv'), has_photo(s), bool(items_of(s)), bool([m for m in (s.get('members') or []) if m in own]), s.get('visited_date') or '')
     picks = sorted(visited, key=pick_score, reverse=True)[:3]
-    cover = [s['id'] for s in picks if has_photo(s)]
+    first_date, old_picks, old_cover = old_post(slug)
+    vis = {s['id']: s for s in visited}
+    if len(old_picks) == 3 and all(i in vis for i in old_picks):
+        picks = [vis[i] for i in old_picks]
+    cover = old_cover if len(old_cover) >= 3 and all(i in vis for i in old_cover) else [s['id'] for s in picks if has_photo(s)]
     if len(cover) < 3:
         cover += [s['id'] for s in visited if s['id'] not in cover and has_photo(s)][:3 - len(cover)]
     vid = next((s['youtube_id'] for s in picks + visited if s.get('youtube_id')), '')
@@ -181,7 +216,7 @@ def main():
     faq.append({'q': f'{gl}のお店をまとめて地図で見られますか？',
                 'a': f'「お店を探す」で{gl}を選ぶと、この記事の{len(visited)}軒を地図で見られます。'})
 
-    fm = {'layout': 'post', 'title': title, 'date': TODAY, 'last_modified_at': TODAY, 'checked_at': TODAY, 'description': desc,
+    fm = {'layout': 'post', 'title': title, 'date': first_date or TODAY, 'last_modified_at': TODAY, 'checked_at': TODAY, 'description': desc,
           'group': g, 'genre': 'まとめ', 'article_type': 'matome', 'prefecture': top_pref[0] if top_pref else None,
           'tags': [gl] + [p for p, _ in progs.most_common(4)] + [m for m, _ in own.most_common(6)] + ['聖地巡礼', 'ロケ地', 'グルメ', 'まとめ'] + ([area_word] if area_word else []),
           'shop_ids': ids, 'faq': faq, 'pr': True}
@@ -192,7 +227,7 @@ def main():
         fm.update(techo=True, cover_ids=','.join(cover[:3]), cover_title=f'{gl} 聖地巡礼帳', cover_sub=f'{src}で行った{len(visited)}軒')
     if course:
         ci, cs = course
-        fm['courses'] = [{'title': f'{ci}の{len(cs)}軒を歩く', 'stops': [s['id'] for s in cs], 'labels': [s['name'][:14] for s in cs], 'legs': ['', '']}]
+        fm['courses'] = [{'title': f'{ci}の{len(cs)}軒を歩く', 'stops': [s['id'] for s in cs], 'labels': [re.sub(r'[（(].*', '', s['name']).strip()[:16] for s in cs], 'legs': ['', '']}]
         # 東京の区は「東京都中央区」に（「中央区」「港区」だけだと札幌・大阪などの宿も出るため。2026-12-20）
         fm['stay_area'] = '東京都' + ci if cs[0].get('prefecture') == '東京都' and re.fullmatch(r'.{1,4}区', ci) else ci
         fm['stay_note'] = f'{ci}の{len(cs)}軒を歩くコースは、{cs[0]["name"]}から始めます。遠征で来るなら、{ci}の近くに泊まると朝から回りやすくなります。'
@@ -270,7 +305,7 @@ def main():
     b.append(f'<p><a href="{{{{ site.data.group_ix.{g}.u }}}}">{gl}のお店一覧（グループのページ）</a>もどうぞ。</p>')
     b.append('<p class="note">お店の情報は、各お店の出典（番組・YouTube・番組公式サイト・ファンのロケ地ブログ）をもとにしています。頼んだ物は出典に書かれている物だけで、番組の紹介メニューや推測は入れていません。営業日・営業時間は各お店の公式情報で確かめてください。</p>')
     b.append('</div>')
-    out = os.path.join(ROOT, '_posts', f'{TODAY}-{slug}.md')
+    out = os.path.join(ROOT, '_posts', f'{first_date or TODAY}-{slug}.md')
     open(out, 'w', encoding='utf-8').write('---\n' + fm_txt + '---\n' + '\n\n'.join(b) + '\n')
     print(out, len(visited), '軒')
     subprocess.run([sys.executable, os.path.join(ROOT, 'scripts/post_figures.py'), slug, '--color', color, '--only-genre'], check=True)

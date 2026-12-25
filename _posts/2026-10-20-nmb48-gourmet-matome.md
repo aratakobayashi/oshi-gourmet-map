@@ -144,7 +144,7 @@ courses:
   labels:
   - ネオなんば だもん。
   - 串カツ食堂 ホタル なんば店
-  - BELLA BOCCA なん
+  - "BELLA BOCCA なんば店"
   legs:
   - ''
   - ''
@@ -191,7 +191,11 @@ summary:
 
 <!-- stops:1 -->
 <ol class="stops">
+  <li><a href="/shops/nmb48-e076a0a0-20250903/"><b>ネオなんば だもん。</b><span>大阪府大阪市中央区難波千日前／塩月希依音</span></a><small>次のお店まで直線で約0.2km</small></li>
+  <li><a href="/shops/nmb48-8aa8a77b-20260716/"><b>串カツ食堂 ホタル なんば店</b><span>大阪府大阪市中央区難波千日前／西島梨央</span></a><small>次のお店まで直線で約0.2km</small></li>
+  <li><a href="/shops/nmb48-3229b181-20260731/"><b>BELLA BOCCA なんば店</b><span>大阪府大阪市中央区難波千日前／赤松昊</span></a></li>
 </ol>
+<p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
 
 {% include stay-inline.html %}

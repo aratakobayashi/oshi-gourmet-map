@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 2026" width="420" height="2026" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
-<rect width="420" height="2026" rx="18" fill="#F7F3EC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 2434" width="420" height="2434" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<rect width="420" height="2434" rx="18" fill="#F7F3EC"/>
 <text x="20" y="42" font-size="21" font-weight="800" fill="#241F1A" font-family="'Hiragino Mincho ProN','Noto Serif CJK JP','Noto Serif JP',serif">超特急の聖地 年表</text>
-<text x="20" y="64" font-size="12" fill="#6B6258">動画が公開された順（推しグルメ巡礼MAPのデータより）</text>
-<line x1="86" y1="88" x2="86" y2="2000" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>
+<text x="20" y="64" font-size="12" fill="#6B6258">日付の古い順（YouTubeは公開日、テレビは放送日）</text>
+<line x1="86" y1="88" x2="86" y2="2408" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>
 <text x="70" y="112" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
 <text x="70" y="129" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
 <circle cx="86" cy="107" r="7" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
@@ -135,4 +135,32 @@
 <text x="118" y="1930" font-size="16" font-weight="800" fill="#241F1A">兜 中目黒店</text>
 <text x="118" y="1952" font-size="12.5" fill="#1d4ed8">【ウソがバレたら奢り決定🤩】真っ直ぐア</text>
 <text x="118" y="1970" font-size="12.5" fill="#1d4ed8">ロハはどこまで信じる!?アロハチキンレ</text>
+<text x="70" y="2032" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="2049" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="2027" r="7" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="104" y="2008" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2032" font-size="16" font-weight="800" fill="#241F1A">福満園 本店</text>
+<text x="118" y="2054" font-size="12.5" fill="#1d4ed8">ヒルナンデス！ 横浜のはとバス日帰りツ</text>
+<text x="118" y="2072" font-size="12.5" fill="#1d4ed8">アー</text>
+<text x="70" y="2134" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="2151" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="2129" r="7" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="104" y="2110" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2134" font-size="16" font-weight="800" fill="#241F1A">Neo Nice Burger 横浜ハンマー…</text>
+<text x="118" y="2156" font-size="12.5" fill="#1d4ed8">ヒルナンデス！ 横浜のはとバス日帰りツ</text>
+<text x="118" y="2174" font-size="12.5" fill="#1d4ed8">アー</text>
+<text x="70" y="2236" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="2253" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="2231" r="7" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="104" y="2212" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2236" font-size="16" font-weight="800" fill="#241F1A">開華楼 横浜博覧館本店</text>
+<text x="118" y="2258" font-size="12.5" fill="#1d4ed8">ヒルナンデス！ 横浜のはとバス日帰りツ</text>
+<text x="118" y="2276" font-size="12.5" fill="#1d4ed8">アー</text>
+<text x="70" y="2338" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="2355" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="2333" r="7" fill="#fff" stroke="#1d4ed8" stroke-width="4"/>
+<rect x="104" y="2314" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2338" font-size="16" font-weight="800" fill="#241F1A">横濱たちばな亭 横浜赤レンガ倉…</text>
+<text x="118" y="2360" font-size="12.5" fill="#1d4ed8">ヒルナンデス！ 横浜のはとバス日帰りツ</text>
+<text x="118" y="2378" font-size="12.5" fill="#1d4ed8">アー</text>
 </svg>

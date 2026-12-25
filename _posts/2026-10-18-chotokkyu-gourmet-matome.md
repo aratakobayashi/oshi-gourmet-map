@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "超特急の聖地巡礼・ロケ地まとめ｜超チューバーのビジレポ・旅の回で行った東京のご飯ほか19軒"
+title: "超特急の聖地巡礼・ロケ地まとめ｜超チューバーのビジレポ・旅の回で行った東京のご飯ほか23軒"
 date: 2026-10-18
-last_modified_at: 2026-10-18
-checked_at: 2026-10-18
-description: "超特急の聖地巡礼・ロケ地19軒のまとめ。公式YouTube「超チューバー」の「超特急ビジレポ」で訪れた恵比寿・南麻布・中目黒のカフェやかき氷のお店、くら寿司や焼肉のゲーム企画、伊東・横浜中華街・福岡・徳島などの旅の回のお店を、回のタイトルと出たメンバーつきで紹介します。"
+last_modified_at: 2026-12-25
+checked_at: 2026-12-25
+description: "超特急の聖地巡礼・ロケ地23軒のまとめ。公式YouTube「超チューバー」の「超特急ビジレポ」で訪れた恵比寿・南麻布・中目黒のカフェやかき氷のお店、くら寿司や焼肉のゲーム企画、伊東・横浜中華街・福岡・徳島などの旅の回、ユーキとシューヤが出た『ヒルナンデス！』の横浜のお店を、回のタイトルと出たメンバーつきで紹介します。"
 group: chotokkyu
 genre: まとめ
 article_type: matome
@@ -14,9 +14,11 @@ thumbnail_video_id: zpgfSd8b0Ko
 sources:
   - label: "超特急 公式YouTubeチャンネル「超チューバー」"
     url: "https://www.youtube.com/@cho-tuber"
+  - label: "日本テレビ『ヒルナンデス！』公式サイト"
+    url: "https://www.ntv.co.jp/hirunan/"
 summary:
-  - "超特急の聖地19軒。すべて公式YouTube「超チューバー」の回で、概要欄の撮影協力などでお店を確かめたものです"
-  - "東京が9軒（渋谷区・目黒区・港区・世田谷区）。ほかに神奈川県3軒、静岡県・福岡県が2軒ずつ、大阪府・大分県・徳島県が1軒ずつ"
+  - "超特急の聖地23軒。公式YouTube「超チューバー」の回が19軒、日本テレビ『ヒルナンデス！』の横浜のはとバス日帰りツアーが4軒です"
+  - "東京が9軒（渋谷区・目黒区・港区・世田谷区）。ほかに神奈川県7軒、静岡県・福岡県が2軒ずつ、大阪府・大分県・徳島県が1軒ずつ"
   - "「超特急ビジレポ」などのカフェ・かき氷の回、ゲーム企画の回、旅と遠征の回に分けて載せています"
   - "お店ごとに回のタイトル・出たメンバー・頼んだものを載せ、地図でまとめて巡れる"
 shop_ids:
@@ -39,9 +41,13 @@ shop_ids:
   - chotokkyu-78a57703-20260410
   - chotokkyu-e83f1210-20260807
   - chotokkyu-4b334226-20260925
+  - chotokkyu-439dbecd-20261014
+  - chotokkyu-e46281fe-20261014
+  - chotokkyu-6ca150c8-20261111
+  - chotokkyu-3857ad0f-20261111
 faq:
   - q: "超特急が行ったお店はどこですか？"
-    a: "公式YouTube「超チューバー」の「超特急ビジレポ」では、Factory & Labo 神乃珈琲、Fleur Universelle × Les Grands Arbres、ダカフェ 恵比寿店、Reg-On Diner に行っています。ほかに、かき氷の雪うさぎと和kitchen かんな、ゲーム企画のくら寿司 原宿店、大阪のオムライスの北極星 心斎橋本店、旅の回の横浜大飯店や博多のお店などがあります。"
+    a: "公式YouTube「超チューバー」の「超特急ビジレポ」では、Factory & Labo 神乃珈琲、Fleur Universelle × Les Grands Arbres、ダカフェ 恵比寿店、Reg-On Diner に行っています。ほかに、かき氷の雪うさぎと和kitchen かんな、ゲーム企画のくら寿司 原宿店、大阪のオムライスの北極星 心斎橋本店、旅の回の横浜大飯店や博多のお店などがあります。『ヒルナンデス！』の「はとバス日帰りツアー」（2026年10・11月）では、ユーキとシューヤが横浜の福満園 本店・Neo Nice Burger・開華楼・横濱たちばな亭を訪れました。"
   - q: "東京で超特急の聖地を巡るならどこがいいですか？"
     a: "東京の9軒は渋谷区・目黒区・港区・世田谷区にあります。渋谷区東のReg-On Diner、恵比寿南のダカフェ 恵比寿店、南麻布のFleur Universelle × Les Grands Arbres は、どれも「超特急ビジレポ」の回のお店で、直線で1〜2kmほどの間にあります。"
   - q: "超特急ビジレポのお店はどこですか？"
@@ -51,12 +57,12 @@ faq:
   - q: "旅や遠征の回ではどこに行きましたか？"
     a: "初めてのメンバー旅行「超旅」（2023年4月）で厚木のCafe Restaurant BENGAL、伊東旅第2弾（2025年8月）で伊豆浜焼本舗とcafe TATI、冬旅企画第4弾（2026年3月）で横浜大飯店、リョウガ密着in福岡（2026年4月）で博多かんべえ 春吉天神邸、福岡編（2026年8月）で博多味処 水たき いろは、ユーキの徳島旅（2026年9月）で徳島 甲羅本店が登場します。"
   - q: "超特急のお店をまとめて地図で見られますか？"
-    a: "「お店を探す」で超特急を選ぶと、この記事の19軒を含め超特急のお店を地図で見られます。"
+    a: "「お店を探す」で超特急を選ぶと、この記事の23軒を含め超特急のお店を地図で見られます。"
 pr: true
 techo: true
 cover_ids: "chotokkyu-b7af9e44-20230818,chotokkyu-ee0ba1e9-20220916,chotokkyu-a4121ca1-20230217"
 cover_title: "超特急 聖地巡礼帳"
-cover_sub: "超チューバーの19軒"
+cover_sub: "超チューバー・番組の23軒"
 courses:
   - title: "渋谷区東から恵比寿・南麻布へ：ビジレポの3軒"
     stops: [chotokkyu-b7af9e44-20230818, chotokkyu-ee0ba1e9-20220916, chotokkyu-ed3e3827-20220819]
@@ -70,16 +76,16 @@ stay_inline: true
 
 <p><strong>カイ・リョウガ・タクヤ・ユーキ・タカシ・シューヤ・マサヒロ・アロハ・ハル</strong>の9人の超特急。公式YouTubeチャンネル「超チューバー」には、メンバーが行きたいお店を訪ねる「超特急ビジレポ」、かき氷やカフェの回、くら寿司や焼肉でのゲーム企画、メンバー旅行や遠征先での食事の回があります。</p>
 
-<p>この記事のお店は、どれも超チューバーの回で、概要欄の撮影協力などからお店を確かめたものです。出たメンバーは、概要欄やタイトルで確かめられた名前だけを書いています。この記事では<strong>19軒</strong>を、回の種類ごとに分けてまとめました。</p>
+<p>超チューバーのお店は、概要欄の撮影協力などから確かめたものです。ほかに、ユーキとシューヤが出演した日本テレビ『ヒルナンデス！』の横浜のお店も載せています。出たメンバーは、概要欄やタイトルで確かめられた名前だけを書いています。この記事では<strong>23軒</strong>を、回の種類ごとに分けてまとめました。</p>
 
 <div class="cnav">
 <p class="cnav__h">出典で選ぶ</p>
-<div class="cnav__list"><a href="#src1">{% include chico.html kind="yt" %}<span>公式YouTube「超チューバー」<small>19軒</small></span></a></div>
+<div class="cnav__list"><a href="#src1">{% include chico.html kind="yt" %}<span>公式YouTube「超チューバー」<small>19軒</small></span></a><a href="#src2">{% include chico.html kind="guest" %}<span>出演した番組<small>4軒</small></span></a></div>
 </div>
 {% include matome-members.html group="chotokkyu" %}
 
 <h2>はじめての3軒：編集部が選ぶならここから</h2>
-<p>19軒のなかから、東京にあって、どのメンバーが行ったかが分かる回のお店を3つ選びました。</p>
+<p>23軒のなかから、東京にあって、どのメンバーが行ったかが分かる回のお店を3つ選びました。</p>
 <div class="picks">
 {% include pick.html id="chotokkyu-fc156cfc-20230728" no="其の一" why="ユーキの企画「かき氷食べたい！【雪うさぎ】」（2023年7月）の回。ユーキがマサヒロを連れて訪れ、かき氷を食べています。お店は世田谷区の駒沢（桜新町）です。" %}
 {% include pick.html id="chotokkyu-b7af9e44-20230818" no="其の二" why="「超特急ビジレポ」の「2人っきりデート」（2023年8月）の回。タカシがアロハを連れて訪れたダイナーです。お店は渋谷区東です。" %}
@@ -97,7 +103,7 @@ stay_inline: true
 <p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
 
-<div class="pf-quote"><p>超チューバーの19軒は、2022〜2023年は「超特急ビジレポ」やかき氷の回など、東京のカフェと甘いもののお店が中心です。2023年には大阪・厚木・三浦の回もあり、2025年からは伊東・別府・横浜中華街・福岡・徳島と、旅や仕事で訪れた先のお店が増えます。</p><footer>— 推しグルメ巡礼MAP 編集部</footer></div>
+<div class="pf-quote"><p>超チューバーの19軒は、2022〜2023年は「超特急ビジレポ」やかき氷の回など、東京のカフェと甘いもののお店が中心です。2023年には大阪・厚木・三浦の回もあり、2025年からは伊東・別府・横浜中華街・福岡・徳島と、旅や仕事で訪れた先のお店が増えます。2026年10・11月には『ヒルナンデス！』の横浜の4軒が加わりました。</p><footer>— 推しグルメ巡礼MAP 編集部</footer></div>
 
 {% include stay-inline.html %}
 
@@ -140,14 +146,24 @@ stay_inline: true
 
 <p class="note">動画のタイトルは公式チャンネルのものです（絵文字と記号の一部、末尾の「_超特急」「【超特急】」は省きました）。店名の上の日付は動画の公開年月です。「タカシ・アロハ」などは、概要欄やタイトルで確かめられたその回のメンバーです。</p>
 
+<h2 id="src2">{% include chico.html kind="guest" %}出演した番組で行ったお店</h2>
+<h3>『ヒルナンデス！』横浜のはとバス日帰りツアー（2026年10〜11月）</h3>
+<p>日本テレビ『ヒルナンデス！』の10月14日と11月11日の放送で、ユーキとシューヤが鬼越トマホーク・安田美沙子と横浜をめぐりました。</p>
+<ul class="wrs">
+  <li class="wr">{% include wr-open.html id="chotokkyu-439dbecd-20261014" %}<span class="wr__k">2026.10</span><b class="wr__name">福満園 本店</b><span class="wr__t">横浜の良いとこ全部のせ！はとバス日帰りツアー！（10月14日）／ユーキ・シューヤ（横浜市中区 山下町）</span>{% include wr-close.html id="chotokkyu-439dbecd-20261014" %}</li>
+  <li class="wr">{% include wr-open.html id="chotokkyu-e46281fe-20261014" %}<span class="wr__k">2026.10</span><b class="wr__name">Neo Nice Burger 横浜ハンマーヘッド店</b><span class="wr__t">横浜の良いとこ全部のせ！はとバス日帰りツアー！（10月14日）／ユーキ・シューヤ（横浜市中区 新港）</span>{% include wr-close.html id="chotokkyu-e46281fe-20261014" %}</li>
+  <li class="wr">{% include wr-open.html id="chotokkyu-6ca150c8-20261111" %}<span class="wr__k">2026.11</span><b class="wr__name">開華楼 横浜博覧館本店</b><span class="wr__t">横浜の良いとこ全部のせ！はとバス日帰りツアー！（11月11日）／ユーキ・シューヤ（横浜市中区 山下町）</span>{% include wr-close.html id="chotokkyu-6ca150c8-20261111" %}</li>
+  <li class="wr">{% include wr-open.html id="chotokkyu-3857ad0f-20261111" %}<span class="wr__k">2026.11</span><b class="wr__name">横濱たちばな亭 横浜赤レンガ倉庫店</b><span class="wr__t">横浜の良いとこ全部のせ！はとバス日帰りツアー！（11月11日）／ユーキ・シューヤ（横浜市中区 新港）</span>{% include wr-close.html id="chotokkyu-3857ad0f-20261111" %}</li>
+</ul>
+
 <h2>超特急の聖地 年表</h2>
-<p>超チューバーのお店を、動画の公開日の古い順に並べました。</p>
-<div class="faq"><details><summary>年表をひらく（19軒・公開日の古い順）</summary>
-<figure class="fig"><img src="/assets/img/posts/chotokkyu-gourmet-matome/timeline.svg" alt="超特急の聖地 年表：2022年 超特急ビジレポ第1弾のFactory &amp; Labo 神乃珈琲、第2弾のFleur Universelle × Les Grands Arbres、第3弾のダカフェ 恵比寿店。2023年 大阪の北極星 心斎橋本店、超旅のCafe Restaurant BENGAL、かき氷の雪うさぎ、2人っきりデートのReg-On Diner、Vlogの BEACHEND CAFE。2024年 NGワードゲームのくら寿司 原宿店、和kitchen かんな。2025年 伊東旅第2弾の伊豆浜焼本舗とcafe TATI。2026年 別府のCAFE SHU、冬旅企画の横浜大飯店、リョウガ密着in福岡の博多かんべえ、サシ飯パロディ版の焼肉 にくだらけ、福岡編の水たき いろは、ユーキの徳島旅の徳島 甲羅本店、アロハチキンレースの兜 中目黒店" width="420" height="2026" loading="lazy" decoding="async"></figure>
+<p>お店を日付の古い順に並べました（YouTubeは動画の公開日、テレビは放送日です）。</p>
+<div class="faq"><details><summary>年表をひらく（23軒・日付の古い順）</summary>
+<figure class="fig"><img src="/assets/img/posts/chotokkyu-gourmet-matome/timeline.svg" alt="超特急の聖地 年表：2022年 超特急ビジレポ第1弾のFactory &amp; Labo 神乃珈琲、第2弾のFleur Universelle × Les Grands Arbres、第3弾のダカフェ 恵比寿店。2023年 大阪の北極星 心斎橋本店、超旅のCafe Restaurant BENGAL、かき氷の雪うさぎ、2人っきりデートのReg-On Diner、Vlogの BEACHEND CAFE。2024年 NGワードゲームのくら寿司 原宿店、和kitchen かんな。2025年 伊東旅第2弾の伊豆浜焼本舗とcafe TATI。2026年 別府のCAFE SHU、冬旅企画の横浜大飯店、リョウガ密着in福岡の博多かんべえ、サシ飯パロディ版の焼肉 にくだらけ、福岡編の水たき いろは、ユーキの徳島旅の徳島 甲羅本店、アロハチキンレースの兜 中目黒店、ヒルナンデス！の横浜はとバスツアーの福満園 本店・Neo Nice Burger・開華楼・横濱たちばな亭" width="420" height="2434" loading="lazy" decoding="async"></figure>
 </details></div>
 
 <h2>ジャンルと場所</h2>
-<figure class="fig"><img src="/assets/img/posts/chotokkyu-gourmet-matome/genre.svg" alt="お店のジャンルと場所：カフェ6軒、和食5軒、食事3軒、スイーツ2軒、焼肉2軒、中華1軒。東京都9軒（渋谷区3軒、目黒区2軒、港区2軒、世田谷区2軒）、神奈川県3軒、静岡県2軒、福岡県2軒、大阪府・大分県・徳島県が1軒ずつ" width="420" height="642" loading="lazy" decoding="async"><figcaption>この記事の19軒を数えました（ジャンルは推しグルメ巡礼MAPの分類）</figcaption></figure>
+<figure class="fig"><img src="/assets/img/posts/chotokkyu-gourmet-matome/genre.svg" alt="お店のジャンルと場所（23軒）：カフェ6軒、食事5軒、和食5軒、中華3軒、スイーツ2軒、焼肉2軒。東京都9軒、神奈川県7軒、静岡県2軒、福岡県2軒、大阪府1軒、大分県1軒、徳島県1軒。東京では渋谷区3軒、目黒区2軒、港区2軒、世田谷区2軒" width="420" height="642" loading="lazy" decoding="async"><figcaption>この記事の23軒を数えました（ジャンルは推しグルメ巡礼MAPの分類）</figcaption></figure>
 
 <h2>はじめて見るならこの4本</h2>
 <p>超特急の公式YouTubeチャンネルから、企画の違う4本を選びました（タップすると再生します）。</p>
@@ -159,14 +175,14 @@ stay_inline: true
 </div>
 
 <h2>エリアで巡るなら</h2>
-<figure class="fig"><img src="/assets/img/posts/chotokkyu-gourmet-matome/wards.svg" alt="お店の場所の図。東京23区は1区＝1マスの地図で、渋谷区3軒、目黒区2軒、港区2軒、世田谷区2軒など。23区の外は神奈川県3軒、そのほかの道府県7軒" width="420" height="570" loading="lazy" decoding="async"><figcaption>この記事のお店を区・地域ごとに数えた図。東京23区は1区＝1マス（位置はおおよそ）</figcaption></figure>
+<figure class="fig"><img src="/assets/img/posts/chotokkyu-gourmet-matome/wards.svg" alt="お店の場所の図。東京23区は1区＝1マスの地図で、渋谷区3軒、目黒区2軒、港区2軒、世田谷区2軒など。23区の外は神奈川県7軒、そのほかの道府県7軒" width="420" height="570" loading="lazy" decoding="async"><figcaption>この記事のお店を区・地域ごとに数えた図。東京23区は1区＝1マス（位置はおおよそ）</figcaption></figure>
 <p>行く前に各お店の公式情報で営業日を確かめてください。</p>
 <ul>
   <li><strong>渋谷・恵比寿・原宿</strong>：Reg-On Diner（渋谷区東1丁目）、ダカフェ 恵比寿店（恵比寿南3丁目）、くら寿司 原宿店（神宮前4丁目）。</li>
   <li><strong>中目黒・目黒</strong>：兜 中目黒店（上目黒3丁目）と、ビジレポ第1弾のFactory &amp; Labo 神乃珈琲（目黒区中央町）。</li>
   <li><strong>南麻布・西麻布</strong>：ビジレポ第2弾のFleur Universelle × Les Grands Arbres（南麻布5丁目）と、焼肉 にくだらけ（西麻布1丁目）。</li>
   <li><strong>世田谷</strong>：かき氷の雪うさぎ（駒沢3丁目）と和kitchen かんな（下馬2丁目）。</li>
-  <li><strong>神奈川</strong>：横浜中華街の横浜大飯店、三浦海岸のBEACHEND CAFE、厚木・七沢のCafe Restaurant BENGAL。</li>
+  <li><strong>神奈川</strong>：横浜中華街の横浜大飯店・福満園 本店・開華楼 横浜博覧館本店、新港のNeo Nice Burger 横浜ハンマーヘッド店・横濱たちばな亭 横浜赤レンガ倉庫店、三浦海岸のBEACHEND CAFE、厚木・七沢のCafe Restaurant BENGAL。</li>
   <li><strong>伊東（静岡）</strong>：道の駅伊東マリンタウンの伊豆浜焼本舗と、渚町のcafe TATI。どちらも伊東旅第2弾の回です。</li>
   <li><strong>福岡</strong>：博多かんべえ 春吉天神邸（中央区春吉）と博多味処 水たき いろは 博多本店（博多区上川端町）。</li>
   <li><strong>大阪・別府・徳島</strong>：北極星 心斎橋本店（西心斎橋）、CAFE SHU（MURE Beppu）、徳島 甲羅本店。</li>
@@ -174,11 +190,11 @@ stay_inline: true
 
 <div class="pf-cta">
   <p>超特急のお店を、地図でぜんぶ見る</p>
-  <span>この記事の19軒のほかにも、超特急のお店を地図で探せます。行きたいお店は保存して、巡礼の計画に。</span>
+  <span>この記事の23軒のほかにも、超特急のお店を地図で探せます。行きたいお店は保存して、巡礼の計画に。</span>
   <a class="btn" href="/shops/?g=chotokkyu&amp;view=map">地図で超特急のお店を見る</a>
 </div>
 <p><a href="{{ site.data.group_ix.chotokkyu.u }}">超特急のお店一覧（グループのページ）</a>もどうぞ。</p>
 
-<p class="note">日付とタイトルは、超特急の公式YouTubeチャンネル「超チューバー」の公開日と動画タイトルです。お店は各回の概要欄（撮影協力・店名と住所）で確かめています。2026年10月18日時点の情報です。</p>
+<p class="note">日付とタイトルは、超特急の公式YouTubeチャンネル「超チューバー」の公開日と動画タイトルです。お店は各回の概要欄（撮影協力・店名と住所）で確かめています。『ヒルナンデス！』は番組公式サイトの放送日とお店です。2026年12月25日時点の情報です。</p>
 
 </div>

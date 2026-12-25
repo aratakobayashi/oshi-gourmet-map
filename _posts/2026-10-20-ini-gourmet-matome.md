@@ -78,8 +78,8 @@ courses:
   - ini-0c73d80f-20250726
   labels:
   - 絵本の国のアリス
-  - 回転わんこそば くるくるわん
-  - '寿司・しゃぶしゃぶ ゆず庵 '
+  - "くるくるわんこ"
+  - "ゆず庵 新宿西口大ガード店"
   legs:
   - ''
   - ''
@@ -127,8 +127,8 @@ summary:
 <!-- stops:1 -->
 <ol class="stops">
   <li><a href="/shops/ini-b78b4d07-20231025/"><b>絵本の国のアリス</b><span>新宿区歌舞伎町／佐野雄大・尾崎匠海・後藤威尊</span></a><small>次のお店まで直線で約0.2km</small></li>
-  <li><a href="/shops/sixtones-b64075df-20230916/"><b>回転わんこそば くるくるわん</b><span>新宿区歌舞伎町／池﨑理人・髙塚大夢</span></a><small>次のお店まで直線で約0.2km</small></li>
-  <li><a href="/shops/ini-0c73d80f-20250726/"><b>寿司・しゃぶしゃぶ ゆず庵 </b><span>新宿区西新宿／後藤威尊・佐野雄大・松田迅</span></a></li>
+  <li><a href="/shops/sixtones-b64075df-20230916/"><b>くるくるわんこ</b><span>新宿区歌舞伎町／池﨑理人・髙塚大夢</span></a><small>次のお店まで直線で約0.2km</small></li>
+  <li><a href="/shops/ini-0c73d80f-20250726/"><b>ゆず庵 新宿西口大ガード店</b><span>新宿区西新宿／後藤威尊・佐野雄大・松田迅</span></a></li>
 </ol>
 <p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
