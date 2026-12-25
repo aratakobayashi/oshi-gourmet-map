@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 9850" width="420" height="9850" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
-<rect width="420" height="9850" rx="18" fill="#F7F3EC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 11644" width="420" height="11644" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<rect width="420" height="11644" rx="18" fill="#F7F3EC"/>
 <text x="20" y="42" font-size="21" font-weight="800" fill="#241F1A" font-family="'Hiragino Mincho ProN','Noto Serif CJK JP','Noto Serif JP',serif">なにわ男子の聖地 年表</text>
-<text x="20" y="64" font-size="12" fill="#6B6258">動画が公開された順（推しグルメ巡礼MAPのデータより）</text>
-<line x1="86" y1="88" x2="86" y2="9824" stroke="#f97316" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>
+<text x="20" y="64" font-size="12" fill="#6B6258">日付の古い順（テレビは放送日、YouTubeは公開日）</text>
+<line x1="86" y1="88" x2="86" y2="11618" stroke="#f97316" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>
 <text x="70" y="112" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2021</text>
 <text x="70" y="129" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
 <circle cx="86" cy="107" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
@@ -91,604 +91,729 @@
 <text x="118" y="1286" font-size="12.5" fill="#f97316">銀座におしゃれ系ラーメン店が増えている</text>
 <text x="118" y="1304" font-size="12.5" fill="#f97316">のなんでやねん！を解明</text>
 <text x="70" y="1366" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="1383" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<text x="70" y="1383" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
 <circle cx="86" cy="1361" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="1342" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1366" font-size="16" font-weight="800" fill="#241F1A">大衆食堂スタンド そのだ</text>
-<text x="118" y="1388" font-size="12.5" fill="#f97316">大衆食堂が若者に人気なのなんでやねん！</text>
-<text x="118" y="1406" font-size="12.5" fill="#f97316">を解明</text>
+<text x="118" y="1366" font-size="16" font-weight="800" fill="#241F1A">熱海おさかな・大食堂</text>
+<text x="118" y="1388" font-size="12.5" fill="#f97316">なにわ男子のなんでやねん！ (2022-01-</text>
+<text x="118" y="1406" font-size="12.5" fill="#f97316">14)</text>
 <text x="70" y="1468" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="1485" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<text x="70" y="1485" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
 <circle cx="86" cy="1463" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="1444" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1468" font-size="16" font-weight="800" fill="#241F1A">大衆食堂 ゆしまホール</text>
-<text x="118" y="1490" font-size="12.5" fill="#f97316">大衆食堂が若者に人気なのなんでやねん！</text>
-<text x="118" y="1508" font-size="12.5" fill="#f97316">を解明</text>
+<text x="118" y="1468" font-size="16" font-weight="800" fill="#241F1A">熱海ミルチーズ</text>
+<text x="118" y="1490" font-size="12.5" fill="#f97316">なにわ男子のなんでやねん！ (2022-01-</text>
+<text x="118" y="1508" font-size="12.5" fill="#f97316">14)</text>
 <text x="70" y="1570" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
 <text x="70" y="1587" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
 <circle cx="86" cy="1565" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="1546" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1570" font-size="16" font-weight="800" fill="#241F1A">KAMERA</text>
-<text x="118" y="1592" font-size="12.5" fill="#f97316">シューマイの存在感が増しているのなんで</text>
-<text x="118" y="1610" font-size="12.5" fill="#f97316">やねん！を解明</text>
+<text x="118" y="1570" font-size="16" font-weight="800" fill="#241F1A">大衆食堂スタンド そのだ</text>
+<text x="118" y="1592" font-size="12.5" fill="#f97316">大衆食堂が若者に人気なのなんでやねん！</text>
+<text x="118" y="1610" font-size="12.5" fill="#f97316">を解明</text>
 <text x="70" y="1672" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="1689" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<text x="70" y="1689" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
 <circle cx="86" cy="1667" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="1648" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1672" font-size="16" font-weight="800" fill="#241F1A">東京ギョーザ スタンド ウーロン</text>
-<text x="118" y="1694" font-size="12.5" fill="#f97316">駅ナカに話題のグルメが集まっているのな</text>
-<text x="118" y="1712" font-size="12.5" fill="#f97316">んでやねん！を解明</text>
+<text x="118" y="1672" font-size="16" font-weight="800" fill="#241F1A">大衆食堂 ゆしまホール</text>
+<text x="118" y="1694" font-size="12.5" fill="#f97316">大衆食堂が若者に人気なのなんでやねん！</text>
+<text x="118" y="1712" font-size="12.5" fill="#f97316">を解明</text>
 <text x="70" y="1774" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="1791" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<text x="70" y="1791" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
 <circle cx="86" cy="1769" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="1750" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1774" font-size="16" font-weight="800" fill="#241F1A">鳥藤　とりそばスタンド</text>
-<text x="118" y="1796" font-size="12.5" fill="#f97316">駅ナカに話題のグルメが集まっているのな</text>
-<text x="118" y="1814" font-size="12.5" fill="#f97316">んでやねん！を解明</text>
+<text x="118" y="1774" font-size="16" font-weight="800" fill="#241F1A">KAMERA</text>
+<text x="118" y="1796" font-size="12.5" fill="#f97316">シューマイの存在感が増しているのなんで</text>
+<text x="118" y="1814" font-size="12.5" fill="#f97316">やねん！を解明</text>
 <text x="70" y="1876" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="1893" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<text x="70" y="1893" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
 <circle cx="86" cy="1871" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="1852" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1876" font-size="16" font-weight="800" fill="#241F1A">立ち寿司横丁</text>
-<text x="118" y="1898" font-size="12.5" fill="#f97316">立ち食い寿司店が増えているのなんでやね</text>
-<text x="118" y="1916" font-size="12.5" fill="#f97316">ん！を解明</text>
+<text x="118" y="1876" font-size="16" font-weight="800" fill="#241F1A">東京ギョーザ スタンド ウーロン</text>
+<text x="118" y="1898" font-size="12.5" fill="#f97316">駅ナカに話題のグルメが集まっているのな</text>
+<text x="118" y="1916" font-size="12.5" fill="#f97316">んでやねん！を解明</text>
 <text x="70" y="1978" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="1995" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<text x="70" y="1995" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
 <circle cx="86" cy="1973" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="1954" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1978" font-size="16" font-weight="800" fill="#241F1A">食と祭りの殿堂 浅草横丁</text>
-<text x="118" y="2000" font-size="12.5" fill="#f97316">エンタメレストランが増えているのなんで</text>
-<text x="118" y="2018" font-size="12.5" fill="#f97316">やねん！を解明</text>
+<text x="118" y="1978" font-size="16" font-weight="800" fill="#241F1A">鳥藤　とりそばスタンド</text>
+<text x="118" y="2000" font-size="12.5" fill="#f97316">駅ナカに話題のグルメが集まっているのな</text>
+<text x="118" y="2018" font-size="12.5" fill="#f97316">んでやねん！を解明</text>
 <text x="70" y="2080" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
 <text x="70" y="2097" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
 <circle cx="86" cy="2075" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="2056" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2080" font-size="16" font-weight="800" fill="#241F1A">アクアリウムレストラン Nautil…</text>
-<text x="118" y="2102" font-size="12.5" fill="#f97316">エンタメレストランが増えているのなんで</text>
-<text x="118" y="2120" font-size="12.5" fill="#f97316">やねん！を解明</text>
+<text x="118" y="2080" font-size="16" font-weight="800" fill="#241F1A">立ち寿司横丁</text>
+<text x="118" y="2102" font-size="12.5" fill="#f97316">立ち食い寿司店が増えているのなんでやね</text>
+<text x="118" y="2120" font-size="12.5" fill="#f97316">ん！を解明</text>
 <text x="70" y="2182" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
 <text x="70" y="2199" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
 <circle cx="86" cy="2177" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="2158" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2182" font-size="16" font-weight="800" fill="#241F1A">回転わんこそば・くるくるわんこ</text>
+<text x="118" y="2182" font-size="16" font-weight="800" fill="#241F1A">食と祭りの殿堂 浅草横丁</text>
 <text x="118" y="2204" font-size="12.5" fill="#f97316">エンタメレストランが増えているのなんで</text>
 <text x="118" y="2222" font-size="12.5" fill="#f97316">やねん！を解明</text>
-<text x="70" y="2284" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2301" font-size="12" text-anchor="end" fill="#6B6258">2月</text>
+<text x="70" y="2284" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
+<text x="70" y="2301" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
 <circle cx="86" cy="2279" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
 <rect x="104" y="2260" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2284" font-size="16" font-weight="800" fill="#241F1A">牡蠣と魚</text>
-<text x="118" y="2306" font-size="12.5" fill="#f97316">無料で食べ放題できるのなんでやねん！を</text>
-<text x="118" y="2324" font-size="12.5" fill="#f97316">解明</text>
-<text x="70" y="2386" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2403" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<text x="118" y="2284" font-size="16" font-weight="800" fill="#241F1A">アクアリウムレストラン Nautil…</text>
+<text x="118" y="2306" font-size="12.5" fill="#f97316">エンタメレストランが増えているのなんで</text>
+<text x="118" y="2324" font-size="12.5" fill="#f97316">やねん！を解明</text>
+<text x="70" y="2386" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
+<text x="70" y="2403" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
 <circle cx="86" cy="2381" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2362" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2386" font-size="16" font-weight="800" fill="#241F1A">銀座朝食ラボ</text>
-<text x="118" y="2408" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-05-05)</text>
-<text x="70" y="2470" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2487" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="2465" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2446" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2470" font-size="16" font-weight="800" fill="#241F1A">ふわり</text>
-<text x="118" y="2492" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-02)</text>
-<text x="70" y="2554" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2571" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="2549" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2530" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2554" font-size="16" font-weight="800" fill="#241F1A">西荻３時</text>
-<text x="118" y="2576" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-02)</text>
-<text x="70" y="2638" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2655" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="2633" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2614" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2638" font-size="16" font-weight="800" fill="#241F1A">ジョリッティカフェ</text>
-<text x="118" y="2660" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-02)</text>
-<text x="70" y="2722" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2739" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="2717" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2698" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2722" font-size="16" font-weight="800" fill="#241F1A">cafe capyba</text>
-<text x="118" y="2744" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-23)</text>
-<text x="70" y="2806" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2823" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="2801" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2782" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2806" font-size="16" font-weight="800" fill="#241F1A">あうるぱーく フクロウカフェ</text>
-<text x="118" y="2828" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-23)</text>
-<text x="70" y="2890" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2907" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="2885" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2866" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2890" font-size="16" font-weight="800" fill="#241F1A">ソレイユの丘手ぶらバーベキュー</text>
-<text x="118" y="2912" font-size="12.5" fill="#f97316">福くんの今行きたい 1日乗車券の旅（202</text>
-<text x="118" y="2930" font-size="12.5" fill="#f97316">3-07-20 日本テレビ『ヒルナンデス！』</text>
-<text x="70" y="2992" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3009" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="2987" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="2968" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2992" font-size="16" font-weight="800" fill="#241F1A">TLC cafe&amp;dining ティーエルシ…</text>
-<text x="118" y="3014" font-size="12.5" fill="#f97316">福くんの今行きたい 1日乗車券の旅（202</text>
-<text x="118" y="3032" font-size="12.5" fill="#f97316">3-07-20 日本テレビ『ヒルナンデス！』</text>
+<rect x="104" y="2362" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2386" font-size="16" font-weight="800" fill="#241F1A">回転わんこそば・くるくるわんこ</text>
+<text x="118" y="2408" font-size="12.5" fill="#f97316">エンタメレストランが増えているのなんで</text>
+<text x="118" y="2426" font-size="12.5" fill="#f97316">やねん！を解明</text>
+<text x="70" y="2488" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2505" font-size="12" text-anchor="end" fill="#6B6258">2月</text>
+<circle cx="86" cy="2483" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="2464" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2488" font-size="16" font-weight="800" fill="#241F1A">牡蠣と魚</text>
+<text x="118" y="2510" font-size="12.5" fill="#f97316">無料で食べ放題できるのなんでやねん！を</text>
+<text x="118" y="2528" font-size="12.5" fill="#f97316">解明</text>
+<text x="70" y="2590" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2607" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="2585" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="2566" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2590" font-size="16" font-weight="800" fill="#241F1A">銀座朝食ラボ</text>
+<text x="118" y="2612" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-05-05)</text>
+<text x="70" y="2674" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2691" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="2669" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="2650" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2674" font-size="16" font-weight="800" fill="#241F1A">ふわり</text>
+<text x="118" y="2696" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-02)</text>
+<text x="70" y="2758" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2775" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="2753" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="2734" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2758" font-size="16" font-weight="800" fill="#241F1A">西荻３時</text>
+<text x="118" y="2780" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-02)</text>
+<text x="70" y="2842" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2859" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="2837" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="2818" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2842" font-size="16" font-weight="800" fill="#241F1A">ジョリッティカフェ</text>
+<text x="118" y="2864" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-02)</text>
+<text x="70" y="2926" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2943" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="2921" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="2902" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2926" font-size="16" font-weight="800" fill="#241F1A">cafe capyba</text>
+<text x="118" y="2948" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-23)</text>
+<text x="70" y="3010" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3027" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="3005" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="2986" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3010" font-size="16" font-weight="800" fill="#241F1A">あうるぱーく フクロウカフェ</text>
+<text x="118" y="3032" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-06-23)</text>
 <text x="70" y="3094" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
 <text x="70" y="3111" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
 <circle cx="86" cy="3089" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3070" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3094" font-size="16" font-weight="800" fill="#241F1A">ゴールデンタイガー</text>
-<text x="118" y="3116" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-07-21)</text>
-<text x="70" y="3178" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3195" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="3173" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3154" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3178" font-size="16" font-weight="800" fill="#241F1A">はるちゃんラーメン</text>
-<text x="118" y="3200" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-07-21)</text>
-<text x="70" y="3262" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3279" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="3257" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3238" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3262" font-size="16" font-weight="800" fill="#241F1A">大山生煎店</text>
-<text x="118" y="3284" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
-<text x="70" y="3346" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3363" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="3341" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3322" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3346" font-size="16" font-weight="800" fill="#241F1A">和風回鍋肉専門店だしや。</text>
-<text x="118" y="3368" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
-<text x="70" y="3430" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3447" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="3425" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3406" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3430" font-size="16" font-weight="800" fill="#241F1A">みそめぼれ</text>
-<text x="118" y="3452" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
-<text x="70" y="3514" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3531" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="3509" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3490" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3514" font-size="16" font-weight="800" fill="#241F1A">スシロー 五反田店</text>
-<text x="118" y="3536" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
-<text x="70" y="3598" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3615" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
-<circle cx="86" cy="3593" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3574" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3598" font-size="16" font-weight="800" fill="#241F1A">MONNAKA COFFEE</text>
-<text x="118" y="3620" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-09-01)</text>
-<text x="70" y="3682" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3699" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
-<circle cx="86" cy="3677" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3658" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3682" font-size="16" font-weight="800" fill="#241F1A">Merci life organics 練馬店</text>
-<text x="118" y="3704" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-09-01)</text>
-<text x="70" y="3766" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3783" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
-<circle cx="86" cy="3761" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3742" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3766" font-size="16" font-weight="800" fill="#241F1A">ジュウニブン ベーカリー 三軒…</text>
-<text x="118" y="3788" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-09-01)</text>
-<text x="70" y="3850" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3867" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="3845" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3826" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3850" font-size="16" font-weight="800" fill="#241F1A">花重谷中茶屋</text>
-<text x="118" y="3872" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
-<text x="70" y="3934" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="3951" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="3929" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3910" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3934" font-size="16" font-weight="800" fill="#241F1A">annorum</text>
-<text x="118" y="3956" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
-<text x="70" y="4018" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="4035" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="4013" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="3994" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4018" font-size="16" font-weight="800" fill="#241F1A">TERA CAFE SHIEN -ZOJOJI-</text>
-<text x="118" y="4040" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
-<text x="70" y="4102" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="4119" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="4097" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4078" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4102" font-size="16" font-weight="800" fill="#241F1A">カフェテラス普賢寺</text>
-<text x="118" y="4124" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
-<text x="70" y="4186" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="4203" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="4181" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4162" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4186" font-size="16" font-weight="800" fill="#241F1A">デニーズ 竹の塚店</text>
-<text x="118" y="4208" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-27)</text>
-<text x="70" y="4270" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="4287" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="4265" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4246" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4270" font-size="16" font-weight="800" fill="#241F1A">21時にアイス 駒沢店</text>
-<text x="118" y="4292" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
-<text x="70" y="4354" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="4371" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="4349" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4330" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4354" font-size="16" font-weight="800" fill="#241F1A">米農園 田町店</text>
-<text x="118" y="4376" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
-<text x="70" y="4438" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="4455" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="4433" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4414" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4438" font-size="16" font-weight="800" fill="#241F1A">KAKIGORI CAFE&amp;BAR yelo</text>
-<text x="118" y="4460" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
-<text x="70" y="4522" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="4539" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="4517" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4498" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4522" font-size="16" font-weight="800" fill="#241F1A">戸越屋 渋谷道玄坂店</text>
-<text x="118" y="4544" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
-<text x="70" y="4606" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="4623" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="4601" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4582" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4606" font-size="16" font-weight="800" fill="#241F1A">lattencos</text>
-<text x="118" y="4628" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-05)</text>
-<text x="70" y="4690" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="4707" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="4685" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4666" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4690" font-size="16" font-weight="800" fill="#241F1A">OH BHAIYA！</text>
-<text x="118" y="4712" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-05)</text>
-<text x="70" y="4774" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="4791" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="4769" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4750" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4774" font-size="16" font-weight="800" fill="#241F1A">ザ・リビング</text>
-<text x="118" y="4796" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-26)</text>
-<text x="70" y="4858" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="4875" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="4853" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4834" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4858" font-size="16" font-weight="800" fill="#241F1A">ABC FARM</text>
-<text x="118" y="4880" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-26)</text>
-<text x="70" y="4942" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="4959" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="4937" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="4918" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="4942" font-size="16" font-weight="800" fill="#241F1A">毛呂山バリアフリー苺の里</text>
-<text x="118" y="4964" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-26)</text>
-<text x="70" y="5026" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5043" font-size="12" text-anchor="end" fill="#6B6258">2月</text>
-<circle cx="86" cy="5021" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5002" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5026" font-size="16" font-weight="800" fill="#241F1A">肉オムライス専門店 肉とたまご</text>
-<text x="118" y="5048" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-02-09)</text>
-<text x="70" y="5110" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5127" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="5105" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5086" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5110" font-size="16" font-weight="800" fill="#241F1A">FLIPPER'S 自由が丘店</text>
-<text x="118" y="5132" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-03-21 </text>
-<text x="118" y="5150" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
-<text x="70" y="5212" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5229" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="5207" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5188" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5212" font-size="16" font-weight="800" fill="#241F1A">道の駅 しょうなん</text>
-<text x="118" y="5234" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-03-22)</text>
-<text x="70" y="5296" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5313" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
-<circle cx="86" cy="5291" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5272" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5296" font-size="16" font-weight="800" fill="#241F1A">チーズ谷</text>
-<text x="118" y="5318" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-04-18 </text>
-<text x="118" y="5336" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
-<text x="70" y="5398" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5415" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
-<circle cx="86" cy="5393" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5374" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5398" font-size="16" font-weight="800" fill="#241F1A">潮風キッチン</text>
-<text x="118" y="5420" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-05-17)</text>
-<text x="70" y="5482" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5499" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
-<circle cx="86" cy="5477" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5458" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5482" font-size="16" font-weight="800" fill="#241F1A">EVVIVA!</text>
-<text x="118" y="5504" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-05-17)</text>
-<text x="70" y="5566" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5583" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
-<circle cx="86" cy="5561" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5542" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5566" font-size="16" font-weight="800" fill="#241F1A">KOSUGI GRILL MARKET</text>
-<text x="118" y="5588" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-05-17)</text>
-<text x="70" y="5650" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5667" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="5645" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5626" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5650" font-size="16" font-weight="800" fill="#241F1A">MM MARKET&amp;CAFE みなとみらい店</text>
-<text x="118" y="5672" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-06-13 </text>
-<text x="118" y="5690" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
-<text x="70" y="5752" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5769" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="5747" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5728" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5752" font-size="16" font-weight="800" fill="#241F1A">胖鴨 まるまるかも</text>
-<text x="118" y="5774" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-06-13 </text>
-<text x="118" y="5792" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
+<rect x="104" y="3070" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3094" font-size="16" font-weight="800" fill="#241F1A">ソレイユの丘手ぶらバーベキュー</text>
+<text x="118" y="3116" font-size="12.5" fill="#f97316">福くんの今行きたい 1日乗車券の旅（202</text>
+<text x="118" y="3134" font-size="12.5" fill="#f97316">3-07-20 日本テレビ『ヒルナンデス！』</text>
+<text x="70" y="3196" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3213" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="3191" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3172" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3196" font-size="16" font-weight="800" fill="#241F1A">TLC cafe&amp;dining ティーエルシ…</text>
+<text x="118" y="3218" font-size="12.5" fill="#f97316">福くんの今行きたい 1日乗車券の旅（202</text>
+<text x="118" y="3236" font-size="12.5" fill="#f97316">3-07-20 日本テレビ『ヒルナンデス！』</text>
+<text x="70" y="3298" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3315" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="3293" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3274" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3298" font-size="16" font-weight="800" fill="#241F1A">ゴールデンタイガー</text>
+<text x="118" y="3320" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-07-21)</text>
+<text x="70" y="3382" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3399" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="3377" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3358" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3382" font-size="16" font-weight="800" fill="#241F1A">はるちゃんラーメン</text>
+<text x="118" y="3404" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-07-21)</text>
+<text x="70" y="3466" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3483" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="3461" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3442" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3466" font-size="16" font-weight="800" fill="#241F1A">大山生煎店</text>
+<text x="118" y="3488" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
+<text x="70" y="3550" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3567" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="3545" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3526" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3550" font-size="16" font-weight="800" fill="#241F1A">和風回鍋肉専門店だしや。</text>
+<text x="118" y="3572" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
+<text x="70" y="3634" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3651" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="3629" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3610" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3634" font-size="16" font-weight="800" fill="#241F1A">みそめぼれ</text>
+<text x="118" y="3656" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
+<text x="70" y="3718" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3735" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="3713" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3694" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3718" font-size="16" font-weight="800" fill="#241F1A">スシロー 五反田店</text>
+<text x="118" y="3740" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-08-18)</text>
+<text x="70" y="3802" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3819" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="3797" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3778" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3802" font-size="16" font-weight="800" fill="#241F1A">MONNAKA COFFEE</text>
+<text x="118" y="3824" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-09-01)</text>
+<text x="70" y="3886" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3903" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="3881" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3862" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3886" font-size="16" font-weight="800" fill="#241F1A">Merci life organics 練馬店</text>
+<text x="118" y="3908" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-09-01)</text>
+<text x="70" y="3970" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="3987" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="3965" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="3946" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3970" font-size="16" font-weight="800" fill="#241F1A">ジュウニブン ベーカリー 三軒…</text>
+<text x="118" y="3992" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-09-01)</text>
+<text x="70" y="4054" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4071" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4049" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4030" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4054" font-size="16" font-weight="800" fill="#241F1A">花重谷中茶屋</text>
+<text x="118" y="4076" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
+<text x="70" y="4138" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4155" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4133" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4114" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4138" font-size="16" font-weight="800" fill="#241F1A">annorum</text>
+<text x="118" y="4160" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
+<text x="70" y="4222" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4239" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4217" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4198" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4222" font-size="16" font-weight="800" fill="#241F1A">TERA CAFE SHIEN -ZOJOJI-</text>
+<text x="118" y="4244" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
+<text x="70" y="4306" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4323" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4301" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4282" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4306" font-size="16" font-weight="800" fill="#241F1A">カフェテラス普賢寺</text>
+<text x="118" y="4328" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-20)</text>
+<text x="70" y="4390" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4407" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4385" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4366" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4390" font-size="16" font-weight="800" fill="#241F1A">デニーズ 竹の塚店</text>
+<text x="118" y="4412" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-10-27)</text>
+<text x="70" y="4474" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4491" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="4469" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4450" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4474" font-size="16" font-weight="800" fill="#241F1A">21時にアイス 駒沢店</text>
+<text x="118" y="4496" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
+<text x="70" y="4558" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4575" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="4553" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4534" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4558" font-size="16" font-weight="800" fill="#241F1A">米農園 田町店</text>
+<text x="118" y="4580" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
+<text x="70" y="4642" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4659" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="4637" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4618" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4642" font-size="16" font-weight="800" fill="#241F1A">KAKIGORI CAFE&amp;BAR yelo</text>
+<text x="118" y="4664" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
+<text x="70" y="4726" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="4743" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="4721" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4702" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4726" font-size="16" font-weight="800" fill="#241F1A">戸越屋 渋谷道玄坂店</text>
+<text x="118" y="4748" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2023-11-03)</text>
+<text x="70" y="4810" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="4827" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="4805" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4786" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4810" font-size="16" font-weight="800" fill="#241F1A">lattencos</text>
+<text x="118" y="4832" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-05)</text>
+<text x="70" y="4894" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="4911" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="4889" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4870" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4894" font-size="16" font-weight="800" fill="#241F1A">OH BHAIYA！</text>
+<text x="118" y="4916" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-05)</text>
+<text x="70" y="4978" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="4995" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="4973" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="4954" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4978" font-size="16" font-weight="800" fill="#241F1A">ザ・リビング</text>
+<text x="118" y="5000" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-26)</text>
+<text x="70" y="5062" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5079" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="5057" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5038" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5062" font-size="16" font-weight="800" fill="#241F1A">ABC FARM</text>
+<text x="118" y="5084" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-26)</text>
+<text x="70" y="5146" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5163" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="5141" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5122" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5146" font-size="16" font-weight="800" fill="#241F1A">毛呂山バリアフリー苺の里</text>
+<text x="118" y="5168" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-01-26)</text>
+<text x="70" y="5230" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5247" font-size="12" text-anchor="end" fill="#6B6258">2月</text>
+<circle cx="86" cy="5225" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5206" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5230" font-size="16" font-weight="800" fill="#241F1A">肉オムライス専門店 肉とたまご</text>
+<text x="118" y="5252" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-02-09)</text>
+<text x="70" y="5314" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5331" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="5309" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5290" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5314" font-size="16" font-weight="800" fill="#241F1A">FLIPPER'S 自由が丘店</text>
+<text x="118" y="5336" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-03-21 </text>
+<text x="118" y="5354" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
+<text x="70" y="5416" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5433" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="5411" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5392" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5416" font-size="16" font-weight="800" fill="#241F1A">道の駅 しょうなん</text>
+<text x="118" y="5438" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-03-22)</text>
+<text x="70" y="5500" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5517" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<circle cx="86" cy="5495" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5476" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5500" font-size="16" font-weight="800" fill="#241F1A">チーズ谷</text>
+<text x="118" y="5522" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-04-18 </text>
+<text x="118" y="5540" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
+<text x="70" y="5602" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5619" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="5597" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5578" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5602" font-size="16" font-weight="800" fill="#241F1A">潮風キッチン</text>
+<text x="118" y="5624" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-05-17)</text>
+<text x="70" y="5686" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5703" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="5681" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5662" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5686" font-size="16" font-weight="800" fill="#241F1A">EVVIVA!</text>
+<text x="118" y="5708" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-05-17)</text>
+<text x="70" y="5770" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5787" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="5765" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5746" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5770" font-size="16" font-weight="800" fill="#241F1A">KOSUGI GRILL MARKET</text>
+<text x="118" y="5792" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-05-17)</text>
 <text x="70" y="5854" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5871" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<text x="70" y="5871" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
 <circle cx="86" cy="5849" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5830" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5854" font-size="16" font-weight="800" fill="#241F1A">CHABAKKA TEA PARKS チャバッ…</text>
-<text x="118" y="5876" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-09-05 </text>
-<text x="118" y="5894" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
-<text x="70" y="5956" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="5973" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="5951" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="5932" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="5956" font-size="16" font-weight="800" fill="#241F1A">石松餃子 本店</text>
-<text x="118" y="5978" font-size="12.5" fill="#f97316">なにわ男子【2024夏の静岡旅~02~】浜松</text>
-<text x="118" y="5996" font-size="12.5" fill="#f97316">餃子はサイコーなんだけど…🥟</text>
-<text x="70" y="6058" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="6075" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
-<circle cx="86" cy="6053" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6034" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6058" font-size="16" font-weight="800" fill="#241F1A">CoCo壱番屋 中目黒山手通店</text>
-<text x="118" y="6080" font-size="12.5" fill="#f97316">なにわ男子【ココイチで被っちゃダメよカ</text>
-<text x="118" y="6098" font-size="12.5" fill="#f97316">レー】絶対に食べなきゃいけない戦いがそ</text>
-<text x="70" y="6160" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6177" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="6155" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6136" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6160" font-size="16" font-weight="800" fill="#241F1A">COINS 原宿本店　スリコオニギリ</text>
-<text x="118" y="6182" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
-<text x="70" y="6244" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6261" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<rect x="104" y="5830" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5854" font-size="16" font-weight="800" fill="#241F1A">ホテルニューアカオ Restauran…</text>
+<text x="118" y="5876" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-05-24)</text>
+<text x="70" y="5938" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="5955" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="5933" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="5914" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="5938" font-size="16" font-weight="800" fill="#241F1A">MM MARKET&amp;CAFE みなとみらい店</text>
+<text x="118" y="5960" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-06-13 </text>
+<text x="118" y="5978" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
+<text x="70" y="6040" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="6057" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="6035" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6016" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6040" font-size="16" font-weight="800" fill="#241F1A">胖鴨 まるまるかも</text>
+<text x="118" y="6062" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-06-13 </text>
+<text x="118" y="6080" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
+<text x="70" y="6142" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="6159" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="6137" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6118" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6142" font-size="16" font-weight="800" fill="#241F1A">CHABAKKA TEA PARKS チャバッ…</text>
+<text x="118" y="6164" font-size="12.5" fill="#f97316">今行きたい1日乗車券の旅（2024-09-05 </text>
+<text x="118" y="6182" font-size="12.5" fill="#f97316">日本テレビ『ヒルナンデス！』）</text>
+<text x="70" y="6244" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="6261" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
 <circle cx="86" cy="6239" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6220" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6244" font-size="16" font-weight="800" fill="#241F1A">麦のトリコ 元住吉店</text>
-<text x="118" y="6266" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
-<text x="70" y="6328" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6345" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="6323" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6304" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6328" font-size="16" font-weight="800" fill="#241F1A">魚と野菜と土鍋ごはん吉今</text>
-<text x="118" y="6350" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
-<text x="70" y="6412" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6429" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="6407" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6388" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6412" font-size="16" font-weight="800" fill="#241F1A">二八蕎麦 六本木 蕎香</text>
-<text x="118" y="6434" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
-<text x="70" y="6496" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6513" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="6491" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6472" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6496" font-size="16" font-weight="800" fill="#241F1A">intellctuary</text>
-<text x="118" y="6518" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
-<text x="70" y="6580" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6597" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="6575" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6556" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6580" font-size="16" font-weight="800" fill="#241F1A">囍鵲亭</text>
-<text x="118" y="6602" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
-<text x="70" y="6664" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6681" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="6659" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6640" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6664" font-size="16" font-weight="800" fill="#241F1A">串カツ田中 神田店</text>
-<text x="118" y="6686" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
-<text x="70" y="6748" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6765" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="6743" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6724" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6748" font-size="16" font-weight="800" fill="#241F1A">AJILLO アヒージョ専門店 神田…</text>
-<text x="118" y="6770" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
-<text x="70" y="6832" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6849" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
-<circle cx="86" cy="6827" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6808" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6832" font-size="16" font-weight="800" fill="#241F1A">nib(ニブ)</text>
-<text x="118" y="6854" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
-<text x="70" y="6916" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="6933" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
-<circle cx="86" cy="6911" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6892" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="6916" font-size="16" font-weight="800" fill="#241F1A">Glace L’etoile</text>
-<text x="118" y="6938" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
-<text x="70" y="7000" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7017" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
-<circle cx="86" cy="6995" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="6976" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7000" font-size="16" font-weight="800" fill="#241F1A">PARK STORE</text>
-<text x="118" y="7022" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
-<text x="70" y="7084" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7101" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
-<circle cx="86" cy="7079" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7060" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7084" font-size="16" font-weight="800" fill="#241F1A">THE COOKIE 594</text>
-<text x="118" y="7106" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
-<text x="70" y="7168" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7185" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
-<circle cx="86" cy="7163" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7144" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7168" font-size="16" font-weight="800" fill="#241F1A">バーミヤン 三鷹駅南口店</text>
-<text x="118" y="7190" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-05-16)</text>
-<text x="70" y="7252" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7269" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
-<circle cx="86" cy="7247" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7228" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7252" font-size="16" font-weight="800" fill="#241F1A">ジョナサン 三鷹井口店</text>
-<text x="118" y="7274" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-05-16)</text>
-<text x="70" y="7336" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7353" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="7331" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7312" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7336" font-size="16" font-weight="800" fill="#241F1A">PIZZERIA IL VICOLO</text>
-<text x="118" y="7358" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
-<text x="70" y="7420" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7437" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="7415" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7396" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7420" font-size="16" font-weight="800" fill="#241F1A">RahmenEddie</text>
-<text x="118" y="7442" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
-<text x="70" y="7504" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7521" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="7499" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7480" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7504" font-size="16" font-weight="800" fill="#241F1A">ツバサコーヒー</text>
-<text x="118" y="7526" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
-<text x="70" y="7588" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7605" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="7583" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7564" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7588" font-size="16" font-weight="800" fill="#241F1A">Surabi 蒸し焼きおやつ 吉祥寺店</text>
-<text x="118" y="7610" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
-<text x="70" y="7672" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7689" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="7667" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7648" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7672" font-size="16" font-weight="800" fill="#241F1A">STREET CHURROS 下北沢店</text>
-<text x="118" y="7694" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
-<text x="70" y="7756" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7773" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="7751" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7732" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7756" font-size="16" font-weight="800" fill="#241F1A">すしめん処大京 酒々井店</text>
-<text x="118" y="7778" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-03)</text>
-<text x="70" y="7840" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7857" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="7835" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7816" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7840" font-size="16" font-weight="800" fill="#241F1A">珈琲屋OB ログ八潮店</text>
-<text x="118" y="7862" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-03)</text>
-<text x="70" y="7924" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="7941" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="7919" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7900" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="7924" font-size="16" font-weight="800" fill="#241F1A">グランキッチン ナリタヤ 八街店</text>
-<text x="118" y="7946" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-03)</text>
-<text x="70" y="8008" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8025" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="8003" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="7984" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8008" font-size="16" font-weight="800" fill="#241F1A">CheeseTable 池袋店</text>
-<text x="118" y="8030" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
-<text x="70" y="8092" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8109" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="8087" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8068" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8092" font-size="16" font-weight="800" fill="#241F1A">ハンバーグとはんばーぐ</text>
-<text x="118" y="8114" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
-<text x="70" y="8176" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8193" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="8171" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8152" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8176" font-size="16" font-weight="800" fill="#241F1A">中華そば 児ノ木ちごのき</text>
-<text x="118" y="8198" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
-<text x="70" y="8260" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8277" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="8255" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8236" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8260" font-size="16" font-weight="800" fill="#241F1A">東京背脂黒醤油ラーメン 伍福軒…</text>
-<text x="118" y="8282" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
-<text x="70" y="8344" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8361" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="8339" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8320" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8344" font-size="16" font-weight="800" fill="#241F1A">和スイーツ専門店 日光もなか</text>
-<text x="118" y="8366" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-11-07)</text>
-<text x="70" y="8428" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8445" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
-<circle cx="86" cy="8423" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8404" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8428" font-size="16" font-weight="800" fill="#241F1A">THE MATCHA TOKYO HARAJUKU</text>
-<text x="118" y="8450" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-12-12)</text>
-<text x="70" y="8512" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8529" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
-<circle cx="86" cy="8507" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8488" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8512" font-size="16" font-weight="800" fill="#241F1A">道の駅 伊豆月ヶ瀬</text>
-<text x="118" y="8534" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-12-19)</text>
-<text x="70" y="8596" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="8613" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
-<circle cx="86" cy="8591" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8572" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8596" font-size="16" font-weight="800" fill="#241F1A">Bakery＆Table Sweets 伊豆</text>
-<text x="118" y="8618" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-12-19)</text>
-<text x="70" y="8680" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="8697" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="8675" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8656" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8680" font-size="16" font-weight="800" fill="#241F1A">Neo Nice Burger表参道</text>
-<text x="118" y="8702" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
-<text x="70" y="8764" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="8781" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="8759" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8740" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8764" font-size="16" font-weight="800" fill="#241F1A">松太郎 新宿小滝橋通り店</text>
-<text x="118" y="8786" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
-<text x="70" y="8848" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="8865" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="8843" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8824" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8848" font-size="16" font-weight="800" fill="#241F1A">八芳園洋菓子店</text>
-<text x="118" y="8870" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
-<text x="70" y="8932" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="8949" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="8927" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8908" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="8932" font-size="16" font-weight="800" fill="#241F1A">おひつごはん四六時中 板橋店</text>
-<text x="118" y="8954" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
-<text x="70" y="9016" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9033" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9011" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="8992" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9016" font-size="16" font-weight="800" fill="#241F1A">goddog</text>
-<text x="118" y="9038" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
-<text x="70" y="9100" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9117" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9095" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9076" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9100" font-size="16" font-weight="800" fill="#241F1A">getti 中目黒</text>
-<text x="118" y="9122" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
-<text x="70" y="9184" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9201" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9179" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9160" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9184" font-size="16" font-weight="800" fill="#241F1A">YGYGヨギヨギ</text>
-<text x="118" y="9206" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
-<text x="70" y="9268" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9285" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9263" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9244" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9268" font-size="16" font-weight="800" fill="#241F1A">蜂蜜と米</text>
-<text x="118" y="9290" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
-<text x="70" y="9352" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9369" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9347" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9328" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9352" font-size="16" font-weight="800" fill="#241F1A">いちごBonBonBERRY ATAMI HOU…</text>
-<text x="118" y="9374" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
-<text x="70" y="9436" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9453" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9431" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9412" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9436" font-size="16" font-weight="800" fill="#241F1A">桜たいやき 田舎本舗</text>
-<text x="118" y="9458" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
-<text x="70" y="9520" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9537" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9515" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9496" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9520" font-size="16" font-weight="800" fill="#241F1A">大二郎の小籠包</text>
-<text x="118" y="9542" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
-<text x="70" y="9604" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9621" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9599" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9580" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9604" font-size="16" font-weight="800" fill="#241F1A">ウミノメグミ</text>
-<text x="118" y="9626" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
-<text x="70" y="9688" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9705" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9683" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9664" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9688" font-size="16" font-weight="800" fill="#241F1A">Himono Dining かまなり</text>
-<text x="118" y="9710" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
-<text x="70" y="9772" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="9789" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="9767" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
-<rect x="104" y="9748" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="9772" font-size="16" font-weight="800" fill="#241F1A">熱海おさかな食堂炙り家</text>
-<text x="118" y="9794" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
+<rect x="104" y="6220" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6244" font-size="16" font-weight="800" fill="#241F1A">石松餃子 本店</text>
+<text x="118" y="6266" font-size="12.5" fill="#f97316">なにわ男子【2024夏の静岡旅~02~】浜松</text>
+<text x="118" y="6284" font-size="12.5" fill="#f97316">餃子はサイコーなんだけど…🥟</text>
+<text x="70" y="6346" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="6363" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="6341" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6322" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6346" font-size="16" font-weight="800" fill="#241F1A">サル食堂 バルチカ03店</text>
+<text x="118" y="6368" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-10-11)</text>
+<text x="70" y="6430" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="6447" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="6425" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6406" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6430" font-size="16" font-weight="800" fill="#241F1A">屋台CHU華 ジャスミン</text>
+<text x="118" y="6452" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2024-10-11)</text>
+<text x="70" y="6514" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="6531" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="6509" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6490" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6514" font-size="16" font-weight="800" fill="#241F1A">駿河の味処 富士屋</text>
+<text x="118" y="6536" font-size="12.5" fill="#f97316">なにわ男子【2024夏の静岡旅~10~】ラス</text>
+<text x="118" y="6554" font-size="12.5" fill="#f97316">トはうなぎ料理で少数派グルメ</text>
+<text x="70" y="6616" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="6633" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="6611" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6592" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6616" font-size="16" font-weight="800" fill="#241F1A">CoCo壱番屋 中目黒山手通店</text>
+<text x="118" y="6638" font-size="12.5" fill="#f97316">なにわ男子【ココイチで被っちゃダメよカ</text>
+<text x="118" y="6656" font-size="12.5" fill="#f97316">レー】絶対に食べなきゃいけない戦いがそ</text>
+<text x="70" y="6718" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="6735" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="6713" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6694" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6718" font-size="16" font-weight="800" fill="#241F1A">展望レトロ喫茶 桃山館</text>
+<text x="118" y="6740" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-01-17)</text>
+<text x="70" y="6802" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="6819" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="6797" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6778" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6802" font-size="16" font-weight="800" fill="#241F1A">COINS 原宿本店　スリコオニギリ</text>
+<text x="118" y="6824" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
+<text x="70" y="6886" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="6903" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="6881" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6862" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6886" font-size="16" font-weight="800" fill="#241F1A">麦のトリコ 元住吉店</text>
+<text x="118" y="6908" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
+<text x="70" y="6970" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="6987" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="6965" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="6946" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="6970" font-size="16" font-weight="800" fill="#241F1A">魚と野菜と土鍋ごはん吉今</text>
+<text x="118" y="6992" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
+<text x="70" y="7054" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7071" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="7049" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7030" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7054" font-size="16" font-weight="800" fill="#241F1A">二八蕎麦 六本木 蕎香</text>
+<text x="118" y="7076" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-14)</text>
+<text x="70" y="7138" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7155" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="7133" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7114" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7138" font-size="16" font-weight="800" fill="#241F1A">intellctuary</text>
+<text x="118" y="7160" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
+<text x="70" y="7222" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7239" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="7217" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7198" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7222" font-size="16" font-weight="800" fill="#241F1A">囍鵲亭</text>
+<text x="118" y="7244" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
+<text x="70" y="7306" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7323" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="7301" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7282" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7306" font-size="16" font-weight="800" fill="#241F1A">串カツ田中 神田店</text>
+<text x="118" y="7328" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
+<text x="70" y="7390" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7407" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="7385" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7366" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7390" font-size="16" font-weight="800" fill="#241F1A">AJILLO アヒージョ専門店 神田…</text>
+<text x="118" y="7412" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-03-21)</text>
+<text x="70" y="7474" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7491" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<circle cx="86" cy="7469" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7450" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7474" font-size="16" font-weight="800" fill="#241F1A">nib(ニブ)</text>
+<text x="118" y="7496" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
+<text x="70" y="7558" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7575" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<circle cx="86" cy="7553" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7534" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7558" font-size="16" font-weight="800" fill="#241F1A">Glace L’etoile</text>
+<text x="118" y="7580" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
+<text x="70" y="7642" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7659" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<circle cx="86" cy="7637" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7618" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7642" font-size="16" font-weight="800" fill="#241F1A">PARK STORE</text>
+<text x="118" y="7664" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
+<text x="70" y="7726" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7743" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<circle cx="86" cy="7721" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7702" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7726" font-size="16" font-weight="800" fill="#241F1A">THE COOKIE 594</text>
+<text x="118" y="7748" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-04-11)</text>
+<text x="70" y="7810" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7827" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="7805" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7786" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7810" font-size="16" font-weight="800" fill="#241F1A">バーミヤン 三鷹駅南口店</text>
+<text x="118" y="7832" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-05-16)</text>
+<text x="70" y="7894" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7911" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="7889" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7870" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7894" font-size="16" font-weight="800" fill="#241F1A">ジョナサン 三鷹井口店</text>
+<text x="118" y="7916" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-05-16)</text>
+<text x="70" y="7978" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="7995" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="7973" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="7954" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="7978" font-size="16" font-weight="800" fill="#241F1A">PIZZERIA IL VICOLO</text>
+<text x="118" y="8000" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
+<text x="70" y="8062" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8079" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="8057" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8038" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8062" font-size="16" font-weight="800" fill="#241F1A">RahmenEddie</text>
+<text x="118" y="8084" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
+<text x="70" y="8146" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8163" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="8141" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8122" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8146" font-size="16" font-weight="800" fill="#241F1A">ツバサコーヒー</text>
+<text x="118" y="8168" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
+<text x="70" y="8230" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8247" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="8225" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8206" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8230" font-size="16" font-weight="800" fill="#241F1A">Surabi 蒸し焼きおやつ 吉祥寺店</text>
+<text x="118" y="8252" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
+<text x="70" y="8314" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8331" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="8309" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8290" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8314" font-size="16" font-weight="800" fill="#241F1A">STREET CHURROS 下北沢店</text>
+<text x="118" y="8336" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-07-11)</text>
+<text x="70" y="8398" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8415" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="8393" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8374" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8398" font-size="16" font-weight="800" fill="#241F1A">すしめん処大京 酒々井店</text>
+<text x="118" y="8420" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-03)</text>
+<text x="70" y="8482" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8499" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="8477" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8458" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8482" font-size="16" font-weight="800" fill="#241F1A">珈琲屋OB ログ八潮店</text>
+<text x="118" y="8504" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-03)</text>
+<text x="70" y="8566" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8583" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="8561" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8542" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8566" font-size="16" font-weight="800" fill="#241F1A">グランキッチン ナリタヤ 八街店</text>
+<text x="118" y="8588" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-03)</text>
+<text x="70" y="8650" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8667" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="8645" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8626" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8650" font-size="16" font-weight="800" fill="#241F1A">CheeseTable 池袋店</text>
+<text x="118" y="8672" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
+<text x="70" y="8734" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8751" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="8729" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8710" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8734" font-size="16" font-weight="800" fill="#241F1A">ハンバーグとはんばーぐ</text>
+<text x="118" y="8756" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
+<text x="70" y="8818" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8835" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="8813" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8794" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8818" font-size="16" font-weight="800" fill="#241F1A">中華そば 児ノ木ちごのき</text>
+<text x="118" y="8840" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
+<text x="70" y="8902" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="8919" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="8897" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8878" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8902" font-size="16" font-weight="800" fill="#241F1A">東京背脂黒醤油ラーメン 伍福軒…</text>
+<text x="118" y="8924" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-10-17)</text>
+<text x="70" y="8986" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9003" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="8981" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="8962" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="8986" font-size="16" font-weight="800" fill="#241F1A">和スイーツ専門店 日光もなか</text>
+<text x="118" y="9008" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-11-07)</text>
+<text x="70" y="9070" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9087" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="9065" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9046" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9070" font-size="16" font-weight="800" fill="#241F1A">THE MATCHA TOKYO HARAJUKU</text>
+<text x="118" y="9092" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-12-12)</text>
+<text x="70" y="9154" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9171" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="9149" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9130" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9154" font-size="16" font-weight="800" fill="#241F1A">道の駅 伊豆月ヶ瀬</text>
+<text x="118" y="9176" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-12-19)</text>
+<text x="70" y="9238" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9255" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="9233" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9214" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9238" font-size="16" font-weight="800" fill="#241F1A">Bakery＆Table Sweets 伊豆</text>
+<text x="118" y="9260" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2025-12-19)</text>
+<text x="70" y="9322" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9339" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="9317" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9298" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9322" font-size="16" font-weight="800" fill="#241F1A">わだ泉 本店</text>
+<text x="118" y="9344" font-size="12.5" fill="#f97316">なにわ男子【名古屋メシ】迷言だらけの食</text>
+<text x="118" y="9362" font-size="12.5" fill="#f97316">リポ対決</text>
+<text x="70" y="9424" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9441" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="9419" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9400" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9424" font-size="16" font-weight="800" fill="#241F1A">Waffle Khan 名古屋大須店</text>
+<text x="118" y="9446" font-size="12.5" fill="#f97316">なにわ男子【名古屋メシ】迷言だらけの食</text>
+<text x="118" y="9464" font-size="12.5" fill="#f97316">リポ対決</text>
+<text x="70" y="9526" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9543" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="9521" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9502" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9526" font-size="16" font-weight="800" fill="#241F1A">ぴよりんshop アトリエ店</text>
+<text x="118" y="9548" font-size="12.5" fill="#f97316">なにわ男子【名古屋メシ】迷言だらけの食</text>
+<text x="118" y="9566" font-size="12.5" fill="#f97316">リポ対決</text>
+<text x="70" y="9628" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="9645" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="9623" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9604" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9628" font-size="16" font-weight="800" fill="#241F1A">味噌とんちゃん屋 栄ホルモン</text>
+<text x="118" y="9650" font-size="12.5" fill="#f97316">なにわ男子【名古屋メシ】迷言だらけの食</text>
+<text x="118" y="9668" font-size="12.5" fill="#f97316">リポ対決</text>
+<text x="70" y="9730" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="9747" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="9725" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9706" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9730" font-size="16" font-weight="800" fill="#241F1A">Neo Nice Burger表参道</text>
+<text x="118" y="9752" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
+<text x="70" y="9814" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="9831" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="9809" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9790" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9814" font-size="16" font-weight="800" fill="#241F1A">松太郎 新宿小滝橋通り店</text>
+<text x="118" y="9836" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
+<text x="70" y="9898" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="9915" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="9893" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9874" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9898" font-size="16" font-weight="800" fill="#241F1A">八芳園洋菓子店</text>
+<text x="118" y="9920" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
+<text x="70" y="9982" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="9999" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="9977" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="9958" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="9982" font-size="16" font-weight="800" fill="#241F1A">おひつごはん四六時中 板橋店</text>
+<text x="118" y="10004" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-01-23)</text>
+<text x="70" y="10066" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10083" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10061" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10042" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10066" font-size="16" font-weight="800" fill="#241F1A">goddog</text>
+<text x="118" y="10088" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
+<text x="70" y="10150" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10167" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10145" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10126" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10150" font-size="16" font-weight="800" fill="#241F1A">getti 中目黒</text>
+<text x="118" y="10172" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
+<text x="70" y="10234" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10251" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10229" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10210" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10234" font-size="16" font-weight="800" fill="#241F1A">YGYGヨギヨギ</text>
+<text x="118" y="10256" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
+<text x="70" y="10318" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10335" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10313" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10294" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10318" font-size="16" font-weight="800" fill="#241F1A">蜂蜜と米</text>
+<text x="118" y="10340" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-13)</text>
+<text x="70" y="10402" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10419" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10397" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10378" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10402" font-size="16" font-weight="800" fill="#241F1A">いちごBonBonBERRY ATAMI HOU…</text>
+<text x="118" y="10424" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
+<text x="70" y="10486" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10503" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10481" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10462" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10486" font-size="16" font-weight="800" fill="#241F1A">桜たいやき 田舎本舗</text>
+<text x="118" y="10508" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
+<text x="70" y="10570" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10587" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10565" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10546" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10570" font-size="16" font-weight="800" fill="#241F1A">大二郎の小籠包</text>
+<text x="118" y="10592" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
+<text x="70" y="10654" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10671" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10649" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10630" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10654" font-size="16" font-weight="800" fill="#241F1A">ウミノメグミ</text>
+<text x="118" y="10676" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
+<text x="70" y="10738" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10755" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10733" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10714" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10738" font-size="16" font-weight="800" fill="#241F1A">Himono Dining かまなり</text>
+<text x="118" y="10760" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
+<text x="70" y="10822" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10839" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="10817" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10798" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10822" font-size="16" font-weight="800" fill="#241F1A">熱海おさかな食堂炙り家</text>
+<text x="118" y="10844" font-size="12.5" fill="#f97316">なにわ男子のどっち派 (2026-03-27)</text>
+<text x="70" y="10906" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="10923" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="10901" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10882" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="10906" font-size="16" font-weight="800" fill="#241F1A">昆北 なにわ食いしんぼ横丁店</text>
+<text x="118" y="10928" font-size="12.5" fill="#f97316">なにわ男子のそれええやん！ (2026-05-</text>
+<text x="118" y="10946" font-size="12.5" fill="#f97316">22)</text>
+<text x="70" y="11008" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="11025" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="11003" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="10984" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="11008" font-size="16" font-weight="800" fill="#241F1A">TEA ROOM KIKI 紅茶＆スコーン…</text>
+<text x="118" y="11030" font-size="12.5" fill="#f97316">土曜はナニする「ぷらっとりっぷ」 (202</text>
+<text x="118" y="11048" font-size="12.5" fill="#f97316">6-06-06)</text>
+<text x="70" y="11110" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="11127" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="11105" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="11086" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="11110" font-size="16" font-weight="800" fill="#241F1A">湯どうふ 竹むら</text>
+<text x="118" y="11132" font-size="12.5" fill="#f97316">土曜はナニする「ぷらっとりっぷ」 (202</text>
+<text x="118" y="11150" font-size="12.5" fill="#f97316">6-06-06)</text>
+<text x="70" y="11212" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="11229" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="11207" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="11188" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="11212" font-size="16" font-weight="800" fill="#241F1A">SASAYAIORI+ 太秦映画村</text>
+<text x="118" y="11234" font-size="12.5" fill="#f97316">なにわ男子の逆転男子 (2026-07-18)</text>
+<text x="70" y="11296" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="11313" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="11291" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="11272" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="11296" font-size="16" font-weight="800" fill="#241F1A">朱色まぐろ 太秦映画村店</text>
+<text x="118" y="11318" font-size="12.5" fill="#f97316">なにわ男子の逆転男子 (2026-07-18)</text>
+<text x="70" y="11380" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="11397" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="11375" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="11356" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="11380" font-size="16" font-weight="800" fill="#241F1A">青竹手打ち佐野ラーメン さちや</text>
+<text x="118" y="11402" font-size="12.5" fill="#f97316">メシドラ 佐野の旅 (2026-11-08)</text>
+<text x="70" y="11464" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="11481" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="11459" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="11440" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="11464" font-size="16" font-weight="800" fill="#241F1A">411 COFFEE LAB.</text>
+<text x="118" y="11486" font-size="12.5" fill="#f97316">メシドラ 佐野の旅 (2026-11-08)</text>
+<text x="70" y="11548" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="11565" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="11543" r="7" fill="#fff" stroke="#f97316" stroke-width="4"/>
+<rect x="104" y="11524" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="11548" font-size="16" font-weight="800" fill="#241F1A">伊豆鮮魚商まるたか</text>
+<text x="118" y="11570" font-size="12.5" fill="#f97316">ヒルナンデス！ 2万5千円の旅 (2026-12</text>
+<text x="118" y="11588" font-size="12.5" fill="#f97316">-10)</text>
 </svg>

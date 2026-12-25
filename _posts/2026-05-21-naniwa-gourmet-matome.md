@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "なにわ男子の聖地巡礼・ロケ地まとめ｜めざまし『どっち派』『なんでやねん』・公式YouTubeで行った東京のご飯ほか121軒"
+title: "なにわ男子の聖地巡礼・ロケ地まとめ｜めざまし『どっち派』『なんでやねん』・公式YouTubeで行った東京のご飯ほか140軒"
 date: 2026-05-21
-last_modified_at: 2026-10-13
-checked_at: 2026-10-13
-description: "なにわ男子の聖地巡礼・ロケ地まとめ。めざましテレビのコーナー「なにわ男子のどっち派！？」「なにわ男子のなんでやねん！」、公式YouTube、『笑ってコラえて！』『ヒルナンデス！』に出てきた121軒を、コーナーごと・メンバーやテーマごとに、放送日・食べたもの・東京のエリア別の巡り方と一緒にまとめました。"
+last_modified_at: 2026-12-25
+checked_at: 2026-12-25
+description: "なにわ男子の聖地巡礼・ロケ地まとめ。めざましテレビのコーナー「なにわ男子のどっち派！？」「なにわ男子のなんでやねん！」、公式YouTube、『笑ってコラえて！』『ヒルナンデス！』『メシドラ』などに出てきた140軒を、コーナーごと・メンバーやテーマごとに、放送日・食べたもの・東京のエリア別の巡り方と一緒にまとめました。"
 group: naniwa
 genre: まとめ
 article_type: matome
@@ -12,9 +12,9 @@ prefecture: 東京都
 tags: [なにわ男子, 聖地巡礼, ロケ地, めざましテレビ, なにわ男子のどっち派, なにわ男子のなんでやねん, 西畑大吾, 大西流星, 道枝駿佑, 高橋恭平, 長尾謙杜, 藤原丈一郎, 大橋和也, グルメ, まとめ, 東京]
 thumbnail_video_id: wvv-EUPN6_8
 summary:
-  - "なにわ男子のメンバーがロケで訪れたお店を中心に、コーナーで取り上げたお店まで121軒"
-  - "めざましテレビ「なにわ男子のどっち派！？」83軒・「なにわ男子のなんでやねん！」23軒、公式YouTube 2軒、『笑ってコラえて！』6軒、『ヒルナンデス！』7軒"
-  - "87軒が東京都（港区・新宿区10軒ずつ、渋谷区・千代田区8軒ずつ）。熱海・伊豆・横浜・横須賀・大阪・埼玉・千葉・日光にも"
+  - "なにわ男子のメンバーがロケで訪れたお店を中心に、コーナーで取り上げたお店まで140軒"
+  - "めざましテレビ「なにわ男子のどっち派！？」87軒・「なにわ男子のなんでやねん！」25軒、公式YouTube 7軒、『ヒルナンデス！』8軒、『笑ってコラえて！』6軒、『メシドラ』『逆転男子』など7軒"
+  - "87軒が東京都（港区10軒、新宿区9軒、渋谷区・千代田区8軒ずつ）。熱海・伊豆・大阪・横浜・名古屋・京都・佐野・埼玉・千葉にも"
   - "放送日・出たメンバー・食べたものを載せ、東京は駅や街ごとに巡れるようにまとめました"
 sources:
   - label: "なにわ男子 公式YouTubeチャンネル（動画のタイトル）"
@@ -149,24 +149,43 @@ shop_ids:
   - naniwa-739d194f-20240321
   - naniwa-373d44d2-20230720
   - naniwa-4ee22f0b-20230720
+  - naniwa-7a9ca112-20241119
+  - naniwa-8c155b55-20251216
+  - naniwa-b8643a5e-20251216
+  - naniwa-830725ce-20251216
+  - naniwa-b3736cd5-20251216
+  - naniwa-6e94e8ce-20240524
+  - naniwa-5cac8d79-20241011
+  - naniwa-d8d9bf1a-20241011
+  - heysayjump-ac0c535e-20260922
+  - naniwa-0a8d3514-20220114
+  - naniwa-b4071bf9-20220114
+  - naniwa-0b93c922-20260718
+  - naniwa-8eb472d8-20260718
+  - naniwa-f952337a-20260522
+  - meshidora-ca09154d-20261108
+  - meshidora-262d5403-20261108
+  - naniwa-11271fcc-20260606
+  - naniwa-850336c2-20260606
+  - naniwa-83789ab5-20261210
 faq:
   - q: "なにわ男子が行ったお店はどこで探せますか？"
-    a: "この記事では、めざましテレビのコーナー「なにわ男子のどっち派！？」（83軒）と「なにわ男子のなんでやねん！」（23軒）、なにわ男子の公式YouTube（2軒）、『笑ってコラえて！』の朝までハシゴの旅（6軒）、日本テレビ『ヒルナンデス！』（7軒）に出てきた121軒を、放送日・出たメンバー・食べたものと一緒に載せています。メンバーがロケで訪れたお店が中心ですが、なんでやねん！にはメンバーが店に行ったか確かめきれていないお店もあり、本文にそのことを書いています。"
+    a: "この記事では、めざましテレビのコーナー「なにわ男子のどっち派！？」（87軒）と「なにわ男子のなんでやねん！」（25軒）、なにわ男子の公式YouTube（7軒）、『笑ってコラえて！』の朝までハシゴの旅（6軒）、日本テレビ『ヒルナンデス！』（8軒）、『メシドラ』『土曜はナニする！？』『逆転男子』などに出てきた140軒を、放送日・出たメンバー・食べたものと一緒に載せています。メンバーがロケで訪れたお店が中心ですが、なんでやねん！にはメンバーが店に行ったか確かめきれていないお店もあり、本文にそのことを書いています。"
   - q: "「なにわ男子のどっち派！？」ではどんなお店に行っていますか？"
-    a: "2023年5月から2026年3月までの放送で、メンバーがひとりずつロケに出ています。大橋和也18軒、長尾謙杜16軒、西畑大吾13軒、大西流星12軒、道枝駿佑12軒、藤原丈一郎8軒、高橋恭平4軒。谷中や府中の古民家・お寺のカフェ（西畑）、熱海駅まわりの6軒（道枝）、かき氷やスイーツのコース（大橋）、パンやハンバーグ（長尾）などがあります。"
+    a: "2023年5月から2026年3月までの放送で、メンバーがひとりずつロケに出ています。大橋和也18軒、長尾謙杜16軒、西畑大吾14軒、大西流星14軒、道枝駿佑12軒、藤原丈一郎8軒、高橋恭平5軒。谷中や府中の古民家・お寺のカフェ（西畑）、熱海駅まわりの6軒（道枝）、かき氷やスイーツのコース（大橋）、パンやハンバーグ（長尾）などがあります。"
   - q: "「なにわ男子のなんでやねん！」のお店はどこですか？"
-    a: "2020年10月から2023年2月までの放送の23軒で、すべて東京都です。チキンバーガー（長尾謙杜）、銀座のラーメン（高橋恭平）、池袋の中華（西畑大吾）、大衆食堂や駅ナカ・立ち食い寿司（藤原丈一郎）、エンタメレストラン（高橋恭平）などのテーマがあります。"
+    a: "2020年10月から2023年2月までの放送の25軒で、23軒が東京都、2軒が熱海です。チキンバーガー（長尾謙杜）、銀座のラーメン（高橋恭平）、池袋の中華（西畑大吾）、大衆食堂や駅ナカ・立ち食い寿司（藤原丈一郎）、エンタメレストラン（高橋恭平）などのテーマがあります。"
   - q: "公式YouTubeに出てきたお店はどこですか？"
-    a: "「ココイチで被っちゃダメよカレー」のCoCo壱番屋 中目黒山手通店、「2024夏の静岡旅~02~」の石松餃子 本店（浜松）の2軒です。"
+    a: "「ココイチで被っちゃダメよカレー」のCoCo壱番屋 中目黒山手通店、「2024夏の静岡旅~02~」の石松餃子 本店（浜松）、「2024夏の静岡旅~10~」の駿河の味処 富士屋（静岡市）、「名古屋メシ」の回のわだ泉 本店・Waffle Khan 名古屋大須店・ぴよりんshop アトリエ店・味噌とんちゃん屋 栄ホルモンの7軒です。"
   - q: "東京で巡りやすいのはどこですか？"
-    a: "この記事の121軒のうち87軒が東京都です。銀座・有楽町・新橋に7軒、渋谷・原宿・恵比寿に7軒、新宿・新大久保まわりに10軒、六本木・芝・高輪・青山に9軒、東京駅・神田・秋葉原まわりに8軒あります。谷中・浅草・上野や、吉祥寺・三鷹・西荻窪にもまとまっています。"
+    a: "この記事の140軒のうち87軒が東京都です。銀座・有楽町・新橋に7軒、渋谷・原宿・恵比寿に7軒、新宿・新大久保まわりに10軒、六本木・芝・高輪・青山に9軒、東京駅・神田・秋葉原まわりに8軒あります。谷中・浅草・上野や、吉祥寺・三鷹・西荻窪にもまとまっています。"
   - q: "なにわ男子のお店をまとめて地図で見られますか？"
     a: "「お店を探す」でなにわ男子を選ぶと、この記事のお店を地図で見られます。行きたいお店を保存して、巡礼の計画に使えます。"
 pr: true
 techo: true
 cover_ids: "naniwa-coco-202412,naniwa-9d3720a8-,naniwa-kamera-20220422"
 cover_title: "なにわ男子 聖地巡礼帳"
-cover_sub: "めざまし・公式YouTubeの121軒"
+cover_sub: "めざまし・公式YouTubeの140軒"
 courses:
   - title: "銀座から東京駅へ：めざましの4軒"
     stops: [naniwa-376379fa-20230505, naniwa-9d3720a8-, naniwa-1d6e8883-20230602, naniwa-a9a20a89-20220520]
@@ -181,16 +200,16 @@ stay_inline: true
 
 <p><strong>西畑大吾・大西流星・道枝駿佑・高橋恭平・長尾謙杜・藤原丈一郎・大橋和也</strong>の7人のなにわ男子。お店がいちばん多く出てくるのは、フジテレビ「めざましテレビ」のコーナーです。2020年から2023年の「なにわ男子のなんでやねん！」、2023年からの「なにわ男子のどっち派！？」で、メンバーがひとりずつ東京や近くの街のお店をロケで訪れています。</p>
 
-<p>公式YouTubeでは、7人がCoCo壱番屋で注文を被らないように選ぶ回や、2024年夏の静岡旅の浜松餃子の回、ほかに『笑ってコラえて！』で西畑大吾が大阪・福島をハシゴした回、『ヒルナンデス！』の「今行きたい1日乗車券の旅」で藤原丈一郎・大橋和也・大西流星が訪れたお店もあります。この記事では<strong>121軒</strong>を、出典ごとに分けてまとめました。</p>
+<p>公式YouTubeでは、7人がCoCo壱番屋で注文を被らないように選ぶ回や、2024年夏の静岡旅の浜松餃子とうなぎの回、2025年12月の名古屋メシの回、ほかに『笑ってコラえて！』で西畑大吾が大阪・福島をハシゴした回、『ヒルナンデス！』の「今行きたい1日乗車券の旅」で藤原丈一郎・大橋和也・大西流星が訪れたお店、道枝駿佑が『メシドラ』で訪れた佐野のお店もあります。この記事では<strong>140軒</strong>を、出典ごとに分けてまとめました。</p>
 
 <div class="cnav">
 <p class="cnav__h">出典で選ぶ</p>
-<div class="cnav__list"><a href="#src1">{% include chico.html kind="yt" %}<span>公式YouTube「なにわ男子」<small>2軒</small></span></a><a href="#src2">{% include chico.html kind="other" %}<span>めざましテレビ「なにわ男子のどっち派！？」<small>83軒</small></span></a><a href="#src3">{% include chico.html kind="other" %}<span>めざましテレビ「なにわ男子のなんでやねん！」<small>23軒</small></span></a><a href="#src4">{% include chico.html kind="guest" %}<span>出演した番組<small>13軒</small></span></a></div>
+<div class="cnav__list"><a href="#src1">{% include chico.html kind="yt" %}<span>公式YouTube「なにわ男子」<small>7軒</small></span></a><a href="#src2">{% include chico.html kind="other" %}<span>めざましテレビ「なにわ男子のどっち派！？」<small>87軒</small></span></a><a href="#src3">{% include chico.html kind="other" %}<span>めざましテレビ「なにわ男子のなんでやねん！」<small>25軒</small></span></a><a href="#src5">{% include chico.html kind="tv" %}<span>「それええやん！」『逆転男子』<small>3軒</small></span></a><a href="#src4">{% include chico.html kind="guest" %}<span>出演した番組<small>18軒</small></span></a></div>
 </div>
 {% include matome-members.html group="naniwa" %}
 
 <h2>はじめての3軒：編集部が選ぶならここから</h2>
-<p>121軒のなかから、東京で行きやすく、メンバーがロケで訪れたお店を、公式YouTube・「どっち派！？」・「なんでやねん！」から1軒ずつ選びました。</p>
+<p>140軒のなかから、東京で行きやすく、メンバーがロケで訪れたお店を、公式YouTube・「どっち派！？」・「なんでやねん！」から1軒ずつ選びました。</p>
 <div class="picks">
 {% include pick.html id="naniwa-coco-202412" no="其の一" why="公式YouTube「ココイチで被っちゃダメよカレー」（2024年12月）の回。7人が注文を被らないように選び、納豆カレー（道枝）、The海老スープカレー（高橋）、カキフライカレー（大橋）などを頼んでいます。お店は東京の中目黒です。" %}
 {% include pick.html id="naniwa-9d3720a8-" no="其の二" why="めざましテレビ「なにわ男子のどっち派！？」（2024年10月18日放送）で、藤原丈一郎がタマゴサンドを食べた喫茶店。お店は東京の銀座4丁目です。" %}
@@ -218,6 +237,11 @@ stay_inline: true
 <ul class="wrs">
   <li class="wr">{% include wr-open.html id="naniwa-a47465ac-202410" %}<span class="wr__k">2024.10</span><b class="wr__name">石松餃子 本店（浜松市浜名区）</b><span class="wr__t">なにわ男子【2024夏の静岡旅~02~】浜松餃子はサイコーなんだけど…／ヤキヤキ餃子、水餃子、てりたま餃子、揚げ餃子（おろしポン酢）、炒飯、中華そば、三ヶ日みかんじゅーす ほか</span><span class="wr__more"><span class="wr__oi">頼んだ物：炒飯×2・豚の角煮・キムチ</span></span>{% include wr-close.html id="naniwa-a47465ac-202410" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-coco-202412" %}<span class="wr__k">2024.12</span><b class="wr__name">CoCo壱番屋 中目黒山手通店</b><span class="wr__t">なにわ男子【ココイチで被っちゃダメよカレー】絶対に食べなきゃいけない戦いがそこにはある／7人</span><span class="wr__more"><span class="wr__oi">頼んだ物：パリパリチキンカレー（西畑大吾）・2辛（西畑大吾）・とろ～り甘くなるソース（西畑大吾）</span></span>{% include wr-close.html id="naniwa-coco-202412" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-7a9ca112-20241119" %}<span class="wr__k">2024.11</span><b class="wr__name">駿河の味処 富士屋（静岡市清水区）</b><span class="wr__t">なにわ男子【2024夏の静岡旅~10~】ラストはうなぎ料理で少数派グルメ／西畑大吾・藤原丈一郎・長尾謙杜</span><span class="wr__more"><span class="wr__oi">頼んだ物：和風鴨サラダ（西畑）・桜海老かき揚げ（藤原・西畑）・うな重（藤原・長尾）</span></span>{% include wr-close.html id="naniwa-7a9ca112-20241119" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-8c155b55-20251216" %}<span class="wr__k">2025.12</span><b class="wr__name">わだ泉 本店（名古屋市守山区）</b><span class="wr__t">なにわ男子【名古屋メシ】迷言だらけの食リポ対決／西畑大吾・大橋和也・道枝駿佑</span><span class="wr__more"><span class="wr__oi">頼んだ物：醤油カツ丼（ミニ手打ちうどん・だし汁・漬物付き）・味噌煮込みうどん</span></span>{% include wr-close.html id="naniwa-8c155b55-20251216" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-b8643a5e-20251216" %}<span class="wr__k">2025.12</span><b class="wr__name">Waffle Khan 名古屋大須店</b><span class="wr__t">なにわ男子【名古屋メシ】迷言だらけの食リポ対決／藤原丈一郎・大西流星・長尾謙杜</span><span class="wr__more"><span class="wr__oi">頼んだ物：ヌテラストロベリー（藤原）・チョコフォンダン（大西）・ベーコンチーズ（長尾）</span></span>{% include wr-close.html id="naniwa-b8643a5e-20251216" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-830725ce-20251216" %}<span class="wr__k">2025.12</span><b class="wr__name">ぴよりんshop アトリエ店（春日井市）</b><span class="wr__t">なにわ男子【名古屋メシ】迷言だらけの食リポ対決／藤原丈一郎・大西流星・長尾謙杜</span><span class="wr__more"><span class="wr__oi">頼んだ物：ぴよりん・ももぴよりん（アトリエ店限定）・いちごぴよりん</span></span>{% include wr-close.html id="naniwa-830725ce-20251216" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-b3736cd5-20251216" %}<span class="wr__k">2025.12</span><b class="wr__name">味噌とんちゃん屋 栄ホルモン（名古屋市中区）</b><span class="wr__t">なにわ男子【名古屋メシ】迷言だらけの食リポ対決／西畑大吾</span>{% include wr-close.html id="naniwa-b3736cd5-20251216" %}</li>
 </ul>
 
 <h3>ココイチの回：7人の「被っちゃダメよ」</h3>
@@ -235,7 +259,7 @@ stay_inline: true
 <h2 id="src2">{% include chico.html kind="other" %}めざましテレビ「なにわ男子のどっち派！？」で行ったお店</h2>
 <p>2023年から続くコーナーで、メンバーがひとりずつロケに出ます。メンバーごとに、放送日の順に並べました。「店の前でロケ」「取材だけ」など、食べていないお店はそう書いています。</p>
 
-<h3>西畑大吾：古民家とお寺のカフェ、生パスタ・そば・土鍋ごはん、ピザやチュロス（13軒）</h3>
+<h3>西畑大吾：古民家とお寺のカフェ、生パスタ・そば・土鍋ごはん、ピザやチュロス、熱海のパフェ（14軒）</h3>
 <ul class="wrs">
   <li class="wr">{% include wr-open.html id="naniwa-76bc3877-20231020" %}<span class="wr__k">2023.10.20</span><b class="wr__name">花重谷中茶屋（谷中）</b><span class="wr__t">古民家カフェ／フレンチトースト</span><span class="wr__more"><span class="wr__oi">頼んだ物：花重フレンチトースト</span></span>{% include wr-close.html id="naniwa-76bc3877-20231020" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-annorum-20231020" %}<span class="wr__k">2023.10.20</span><b class="wr__name">annorum（浅草）</b><span class="wr__t">古民家カフェ</span>{% include wr-close.html id="naniwa-annorum-20231020" %}</li>
@@ -250,9 +274,10 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="naniwa-967fc4f7-20250711" %}<span class="wr__k">2025.7.11</span><b class="wr__name">ツバサコーヒー（新宿御苑前）</b><span class="wr__t">はさみプリン（マンゴーチェダーチーズプリンロール）</span>{% include wr-close.html id="naniwa-967fc4f7-20250711" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-surabi-20250711" %}<span class="wr__k">2025.7.11</span><b class="wr__name">Surabi 蒸し焼きおやつ 吉祥寺店</b><span class="wr__t">インドネシアの伝統菓子スラビ／トラディショナル スラビ ソロ</span>{% include wr-close.html id="naniwa-surabi-20250711" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-street_churros-20250711" %}<span class="wr__k">2025.7.11</span><b class="wr__name">STREET CHURROS 下北沢店</b><span class="wr__t">オリジナルチュロス</span>{% include wr-close.html id="naniwa-street_churros-20250711" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-6e94e8ce-20240524" %}<span class="wr__k">2024.5.24</span><b class="wr__name">ホテルニューアカオ Restaurant＆Sweets 花の妖精（熱海市）</b><span class="wr__t">バラのパフェ</span>{% include wr-close.html id="naniwa-6e94e8ce-20240524" %}</li>
 </ul>
 
-<h3>大西流星：夜のシメ、大阪・新世界、自分で作る料理、ファミレスのコラボ（12軒）</h3>
+<h3>大西流星：夜のシメ、大阪の梅田と新世界、自分で作る料理、ファミレスのコラボ（14軒）</h3>
 <ul class="wrs">
   <li class="wr">{% include wr-open.html id="naniwa-21-20231103" %}<span class="wr__k">2023.11.3</span><b class="wr__name">21時にアイス 駒沢店</b><span class="wr__t">夜のシメのアイスの店／店の前でロケ（食べてはいません）</span>{% include wr-close.html id="naniwa-21-20231103" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-51fb8923-20231103" %}<span class="wr__k">2023.11.3</span><b class="wr__name">米農園 田町店</b><span class="wr__t">おにぎり専門店／シメのおにぎり</span><span class="wr__more"><span class="wr__oi">頼んだ物：刻みわさびツナマヨ・鮭マヨ柚子胡椒・野沢菜わさび昆布</span></span>{% include wr-close.html id="naniwa-51fb8923-20231103" %}</li>
@@ -266,6 +291,8 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="naniwa-22238bdc-20250516" %}<span class="wr__k">2025.5.16</span><b class="wr__name">バーミヤン 三鷹駅南口店</b><span class="wr__t">台湾の名店とのコラボメニュー／海老の甘酢台北炒め</span><span class="wr__more"><span class="wr__oi">頼んだ物：鶏肉のカシューナッツ炒め・海老の甘酢(あま〜ず)台北炒め</span></span>{% include wr-close.html id="naniwa-22238bdc-20250516" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-76a10e70-20250516" %}<span class="wr__k">2025.5.16</span><b class="wr__name">ジョナサン 三鷹井口店</b><span class="wr__t">稲庭うどんの名店とのコラボうどん／ジェノベーゼ風サラダうどん</span><span class="wr__more"><span class="wr__oi">頼んだ物：豚なんこつの葱つけ麺と野菜かき揚げ・大葉と梅香る・ジェノベーゼ風サラダうどん</span></span>{% include wr-close.html id="naniwa-76a10e70-20250516" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-13c35ea0-20251107" %}<span class="wr__k">2025.11.7</span><b class="wr__name">和スイーツ専門店 日光もなか（栃木県日光市）</b><span class="wr__t">フルーツ大福もなか</span>{% include wr-close.html id="naniwa-13c35ea0-20251107" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-5cac8d79-20241011" %}<span class="wr__k">2024.10.11</span><b class="wr__name">サル食堂 バルチカ03店（大阪・梅田）</b><span class="wr__t">名物トンテキ定食</span>{% include wr-close.html id="naniwa-5cac8d79-20241011" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-d8d9bf1a-20241011" %}<span class="wr__k">2024.10.11</span><b class="wr__name">屋台CHU華 ジャスミン（大阪・新世界）</b><span class="wr__t">チャーシューホットサンド</span>{% include wr-close.html id="naniwa-d8d9bf1a-20241011" %}</li>
 </ul>
 
 <h3>道枝駿佑：動物カフェ、ラーメン、伊豆と熱海（12軒）</h3>
@@ -284,12 +311,13 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="naniwa-a9c8b77b-20260327" %}<span class="wr__k">2026.3.27</span><b class="wr__name">熱海おさかな食堂炙り家</b><span class="wr__t">熱海／炙りてっぺん丼</span>{% include wr-close.html id="naniwa-a9c8b77b-20260327" %}</li>
 </ul>
 
-<h3>高橋恭平：ファミレスのコース、いちご（4軒）</h3>
+<h3>高橋恭平：ファミレスのコース、いちご、熱海の喫茶（5軒）</h3>
 <ul class="wrs">
   <li class="wr">{% include wr-open.html id="naniwa-6dbb8956-20231027" %}<span class="wr__k">2023.10.27</span><b class="wr__name">デニーズ 竹の塚店（足立区）</b><span class="wr__t">パスタのコース</span><span class="wr__more"><span class="wr__oi">頼んだ物：スパゲッティ 海老のマリナーラ シェフのおすすめ 3品セット</span></span>{% include wr-close.html id="naniwa-6dbb8956-20231027" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-14f81629-20240126" %}<span class="wr__k">2024.1.26</span><b class="wr__name">ザ・リビング（大田区）</b><span class="wr__t">イチゴ100個を使った特大パフェ</span><span class="wr__more"><span class="wr__oi">頼んだ物：座ったままでいちご狩り</span></span>{% include wr-close.html id="naniwa-14f81629-20240126" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-abc_farm-20240126" %}<span class="wr__k">2024.1.26</span><b class="wr__name">ABC FARM（昭島市）</b><span class="wr__t">いちご狩り</span>{% include wr-close.html id="naniwa-abc_farm-20240126" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-ee9eceb7-20240126" %}<span class="wr__k">2024.1.26</span><b class="wr__name">毛呂山バリアフリー苺の里（埼玉県毛呂山町）</b><span class="wr__t">いちご狩りとジャム作り</span>{% include wr-close.html id="naniwa-ee9eceb7-20240126" %}</li>
+  <li class="wr">{% include wr-open.html id="heysayjump-ac0c535e-20260922" ym="2025.01" %}<span class="wr__k">2025.1.17</span><b class="wr__name">展望レトロ喫茶 桃山館（熱海市）</b><span class="wr__t">熱海市 桃山町の喫茶</span>{% include wr-close.html id="heysayjump-ac0c535e-20260922" %}</li>
 </ul>
 
 <h3>長尾謙杜：パン、韓国・インドのスイーツ、ハンバーグ、ヨーグルト（16軒）</h3>
@@ -390,6 +418,20 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="naniwa-3953b460-20220210" %}<span class="wr__k">2023.2.10</span><b class="wr__name">牡蠣と魚（幡ケ谷）</b><span class="wr__t">「無料で食べ放題できるのなんでやねん！を解明」で取り上げた生がき食べ放題の店（道枝駿佑の回とされますが、店に行ったかは確かめきれていません。ファンブログでは閉業とあります）</span>{% include wr-close.html id="naniwa-3953b460-20220210" %}</li>
 </ul>
 
+<h3>熱海（2軒）</h3>
+<ul class="wrs">
+  <li class="wr">{% include wr-open.html id="naniwa-0a8d3514-20220114" %}<span class="wr__k">2022.1.14</span><b class="wr__name">熱海おさかな・大食堂</b><span class="wr__t">西畑大吾／トロまぐろ炙り定食（熱海市 田原本町）</span>{% include wr-close.html id="naniwa-0a8d3514-20220114" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-b4071bf9-20220114" %}<span class="wr__k">2022.1.14</span><b class="wr__name">熱海ミルチーズ</b><span class="wr__t">西畑大吾・藤原丈一郎とACEesの深田竜生（当時はジュニア）／飲んでミルチーズミルク（西畑）、バスクチーズケーキ（藤原）（熱海市 田原本町）</span>{% include wr-close.html id="naniwa-b4071bf9-20220114" %}</li>
+</ul>
+
+<h2 id="src5">{% include chico.html kind="tv" %}「それええやん！」『逆転男子』で行ったお店</h2>
+<p>めざましテレビの新しいコーナー「なにわ男子のそれええやん！」と、テレビ朝日の冠番組『なにわ男子の逆転男子』のお店です。</p>
+<ul class="wrs">
+  <li class="wr">{% include wr-open.html id="naniwa-0b93c922-20260718" %}<span class="wr__k">2026.7.18</span><b class="wr__name">SASAYAIORI+ 太秦映画村</b><span class="wr__t">『なにわ男子の逆転男子』／長尾謙杜／白玉ぜんざい（京都市右京区 太秦）</span>{% include wr-close.html id="naniwa-0b93c922-20260718" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-8eb472d8-20260718" %}<span class="wr__k">2026.7.18</span><b class="wr__name">朱色まぐろ 太秦映画村店</b><span class="wr__t">『なにわ男子の逆転男子』／藤原丈一郎／まぐろのパフェ（京都市右京区 太秦）</span>{% include wr-close.html id="naniwa-8eb472d8-20260718" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-f952337a-20260522" %}<span class="wr__k">2026.5.22</span><b class="wr__name">昆北 なにわ食いしんぼ横丁店</b><span class="wr__t">「なにわ男子のそれええやん！」／長尾謙杜／大阪茶漬け（大阪市港区 天保山）</span>{% include wr-close.html id="naniwa-f952337a-20260522" %}</li>
+</ul>
+
 <h2 id="src4">{% include chico.html kind="guest" %}出演した番組で行ったお店</h2>
 <h3>『笑ってコラえて！』朝までハシゴの旅（西畑大吾）</h3>
 <p>2024年8月28日放送の日本テレビ『1億人の大質問!?笑ってコラえて!』の「朝までハシゴの旅」大阪・福島編で、西畑大吾が永瀬廉（King &amp; Prince）・正門良規（Aぇ! group）とハシゴしたお店です（ロケは7月26日。確認に使った資料より）。</p>
@@ -403,25 +445,40 @@ stay_inline: true
 </ul>
 
 <h3>『ヒルナンデス！』（藤原丈一郎・大橋和也・大西流星）</h3>
-<p>日本テレビ『ヒルナンデス！』の「今行きたい1日乗車券の旅」の回で、メンバーが訪れたお店です（放送の新しい順）。</p>
+<p>日本テレビ『ヒルナンデス！』の「今行きたい1日乗車券の旅」と「宿代込み2万5千円の旅」の回で、メンバーが訪れたお店です（放送の新しい順）。</p>
 <ul class="wrs">
+  <li class="wr">{% include wr-open.html id="naniwa-83789ab5-20261210" %}<span class="wr__k">2026.12</span><b class="wr__name">伊豆鮮魚商まるたか</b><span class="wr__t">予算ギリギリに収めろ！宿代込み2万5千円の旅（2026年12月10日放送）／藤原丈一郎（静岡県伊東市 湯川）</span>{% include wr-close.html id="naniwa-83789ab5-20261210" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-9dadf389-20240905" %}<span class="wr__k">2024.9</span><b class="wr__name">CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店</b><span class="wr__t">今行きたい1日乗車券の旅（2024年9月5日放送）／藤原丈一郎（熱海市 銀座町）</span>{% include wr-close.html id="naniwa-9dadf389-20240905" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-548e02be-20240613" %}<span class="wr__k">2024.6</span><b class="wr__name">MM MARKET&CAFE みなとみらい店</b><span class="wr__t">今行きたい1日乗車券の旅（2024年6月13日放送）／大橋和也（横浜市西区 みなとみらい）</span>{% include wr-close.html id="naniwa-548e02be-20240613" %}</li>
-  <li class="wr">{% include wr-open.html id="nogizaka46-e4afd786-20260623" %}<span class="wr__k">2024.6</span><b class="wr__name">胖鴨 まるまるかも</b><span class="wr__t">今行きたい1日乗車券の旅（2024年6月13日放送）／大橋和也（横浜市中区 山下町）</span>{% include wr-close.html id="nogizaka46-e4afd786-20260623" %}</li>
-  <li class="wr">{% include wr-open.html id="burari-c8abfc31-20250927" %}<span class="wr__k">2024.4</span><b class="wr__name">チーズ谷</b><span class="wr__t">今行きたい1日乗車券の旅（2024年4月18日放送）／大西流星（台東区 下谷）</span>{% include wr-close.html id="burari-c8abfc31-20250927" %}</li>
+  <li class="wr">{% include wr-open.html id="nogizaka46-e4afd786-20260623" ym="2024.06" %}<span class="wr__k">2024.6</span><b class="wr__name">胖鴨 まるまるかも</b><span class="wr__t">今行きたい1日乗車券の旅（2024年6月13日放送）／大橋和也（横浜市中区 山下町）</span>{% include wr-close.html id="nogizaka46-e4afd786-20260623" %}</li>
+  <li class="wr">{% include wr-open.html id="burari-c8abfc31-20250927" ym="2024.04" %}<span class="wr__k">2024.4</span><b class="wr__name">チーズ谷</b><span class="wr__t">今行きたい1日乗車券の旅（2024年4月18日放送）／大西流星（台東区 下谷）</span>{% include wr-close.html id="burari-c8abfc31-20250927" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-739d194f-20240321" %}<span class="wr__k">2024.3</span><b class="wr__name">FLIPPER'S 自由が丘店</b><span class="wr__t">今行きたい1日乗車券の旅（2024年3月21日放送）／藤原丈一郎（目黒区 自由が丘）</span>{% include wr-close.html id="naniwa-739d194f-20240321" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-373d44d2-20230720" %}<span class="wr__k">2023.7</span><b class="wr__name">ソレイユの丘手ぶらバーベキュー</b><span class="wr__t">福くんの今行きたい 1日乗車券の旅（2023年7月20日放送）／藤原丈一郎（横須賀市 長井）</span>{% include wr-close.html id="naniwa-373d44d2-20230720" %}</li>
   <li class="wr">{% include wr-open.html id="naniwa-4ee22f0b-20230720" %}<span class="wr__k">2023.7</span><b class="wr__name">TLC cafe&amp;dining ティーエルシーカフェアンドダイニング</b><span class="wr__t">福くんの今行きたい 1日乗車券の旅（2023年7月20日放送）／藤原丈一郎（横須賀市 若松町）</span>{% include wr-close.html id="naniwa-4ee22f0b-20230720" %}</li>
 </ul>
 
+<h3>『メシドラ』（道枝駿佑）</h3>
+<p>日本テレビ『メシドラ』の佐野の回に、道枝駿佑が藤木直人とゲストで出ています。</p>
+<ul class="wrs">
+  <li class="wr">{% include wr-open.html id="meshidora-ca09154d-20261108" %}<span class="wr__k">2026.11</span><b class="wr__name">青竹手打ち佐野ラーメン さちや</b><span class="wr__t">「道枝駿佑、藤木直人と行く栃木県佐野市の旅」（11月8日放送）／道枝駿佑（栃木県佐野市 免鳥町）</span>{% include wr-close.html id="meshidora-ca09154d-20261108" %}</li>
+  <li class="wr">{% include wr-open.html id="meshidora-262d5403-20261108" %}<span class="wr__k">2026.11</span><b class="wr__name">411 COFFEE LAB.</b><span class="wr__t">「道枝駿佑、藤木直人と行く栃木県佐野市の旅」（11月8日放送）／道枝駿佑（栃木県佐野市 石塚町）</span>{% include wr-close.html id="meshidora-262d5403-20261108" %}</li>
+</ul>
+
+<h3>『土曜はナニする！？』（高橋恭平）</h3>
+<p>カンテレ『土曜はナニする！？』の「ぷらっとりっぷ」で、高橋恭平が京都・嵐山を訪れた回です。</p>
+<ul class="wrs">
+  <li class="wr">{% include wr-open.html id="naniwa-11271fcc-20260606" %}<span class="wr__k">2026.6</span><b class="wr__name">TEA ROOM KIKI 紅茶＆スコーン専門店 京都・嵐山本店</b><span class="wr__t">「ぷらっとりっぷ」（6月6日放送）／高橋恭平／紅茶（エンジェルジャスミン）・宇治抹茶のソフトクリーム（京都市右京区 嵯峨天龍寺）</span>{% include wr-close.html id="naniwa-11271fcc-20260606" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-850336c2-20260606" %}<span class="wr__k">2026.6</span><b class="wr__name">湯どうふ 竹むら</b><span class="wr__t">「ぷらっとりっぷ」（6月6日放送）／高橋恭平／コース料理「紅葉」（京都市右京区 嵯峨天龍寺）</span>{% include wr-close.html id="naniwa-850336c2-20260606" %}</li>
+</ul>
+
 <h2>なにわ男子の聖地 年表</h2>
 <p>日付のわかるお店を古い順に並べました（テレビは放送日、YouTubeは公開日です）。</p>
-<div class="faq"><details><summary>年表をひらく（110軒・日付の古い順）</summary>
-<figure class="fig"><img src="/assets/img/posts/naniwa-gourmet-matome/timeline.svg" alt="なにわ男子の聖地 年表（110軒）。2021年 PSTの冷やしPizza、TruffleBAKERYとLe BRESSO、焼肉の回、池袋の中華の回、チキンバーガーの回、銀座のラーメンの回。2022年 大衆食堂、シューマイ（KAMERA）、駅ナカ、立ち食い寿司、エンタメレストランの回。2023年2月 牡蠣と魚。2023年7月 ヒルナンデス！の1日乗車券の旅（横須賀の2軒）。2023年5月から どっち派！？：銀座朝食ラボ、かき氷とジェラート、動物カフェ、ラーメン、立ち食い・半個室のお店、パン、古民家とお寺のカフェ、デニーズ、夜のシメ。2024年 新大久保と西葛西のスイーツ、いちご、オムライス、道の駅しょうなん、ヒルナンデス！の1日乗車券の旅（3月 自由が丘、4月 下谷、6月 横浜の2軒、9月 熱海）、フードコート、公式YouTubeの静岡旅（石松餃子）、ココイチの回。2025年 神田・朝霞の回、スイーツのコース、ファミレスのコラボ、ピザやチュロス、千葉・埼玉の回、池袋のハンバーグとラーメン、日光もなか、抹茶、伊豆。2026年1月 ハンバーガーとラーメン、3月 ヨーグルトの回と熱海の6軒" width="420" height="9850" loading="lazy" decoding="async"><figcaption>テレビの回は放送日の順です。日付の記録がない11軒（2024年10月の「どっち派！？」の5軒と、2024年8月放送の『笑ってコラえて！』の6軒）は年表に入れていません（放送日は本文に載せています）</figcaption></figure>
+<div class="faq"><details><summary>年表をひらく（129軒・日付の古い順）</summary>
+<figure class="fig"><img src="/assets/img/posts/naniwa-gourmet-matome/timeline.svg" alt="なにわ男子の聖地 年表（129軒）。2021年 PSTの冷やしPizza、TruffleBAKERYとLe BRESSO、焼肉の回、池袋の中華の回、チキンバーガーの回、銀座のラーメンの回。2022年 大衆食堂、シューマイ（KAMERA）、駅ナカ、立ち食い寿司、エンタメレストランの回。2023年2月 牡蠣と魚。2023年7月 ヒルナンデス！の1日乗車券の旅（横須賀の2軒）。2023年5月から どっち派！？：銀座朝食ラボ、かき氷とジェラート、動物カフェ、ラーメン、立ち食い・半個室のお店、パン、古民家とお寺のカフェ、デニーズ、夜のシメ。2024年 新大久保と西葛西のスイーツ、いちご、オムライス、道の駅しょうなん、ヒルナンデス！の1日乗車券の旅（3月 自由が丘、4月 下谷、6月 横浜の2軒、9月 熱海）、フードコート、公式YouTubeの静岡旅（石松餃子）、ココイチの回。2025年 神田・朝霞の回、スイーツのコース、ファミレスのコラボ、ピザやチュロス、千葉・埼玉の回、池袋のハンバーグとラーメン、日光もなか、抹茶、伊豆。2026年1月 ハンバーガーとラーメン、3月 ヨーグルトの回と熱海の6軒、5月 それええやん！の大阪茶漬け、6月 京都・嵐山、7月 逆転男子の太秦、11月 メシドラの佐野、12月 ヒルナンデス！の伊東。このほか2024年の大阪・梅田と新世界、2025年12月の名古屋メシなど" width="420" height="11644" loading="lazy" decoding="async"><figcaption>テレビの回は放送日の順です。日付の記録がない11軒（2024年10月の「どっち派！？」の5軒と、2024年8月放送の『笑ってコラえて！』の6軒）は年表に入れていません（放送日は本文に載せています）</figcaption></figure>
 </details></div>
 
 <h2>ジャンルと場所</h2>
-<figure class="fig"><img src="/assets/img/posts/naniwa-gourmet-matome/genre.svg" alt="お店のジャンルと場所：カフェ34軒、食事31軒、スイーツ15軒、ラーメン10軒、焼肉10軒、居酒屋7軒、中華6軒、和食5軒、その他3軒。場所は港区・新宿区10軒ずつ、渋谷区・千代田区8軒ずつ、大阪府大阪市・熱海市・中央区7軒ずつ、台東区6軒、目黒区・豊島区5軒ずつなど" width="420" height="806" loading="lazy" decoding="async"><figcaption>この記事の121軒を数えました（ジャンルはこのサイトの分類）</figcaption></figure>
+<figure class="fig"><img src="/assets/img/posts/naniwa-gourmet-matome/genre.svg" alt="お店のジャンルと場所（140軒）：カフェ38軒、食事33軒、スイーツ19軒、ラーメン11軒、焼肉11軒、和食10軒、中華7軒、居酒屋7軒、その他4軒。東京都87軒、静岡県16軒、大阪府10軒、神奈川県8軒、埼玉県5軒、愛知県4軒、京都府4軒、栃木県3軒、千葉県3軒。東京では港区10軒、新宿区9軒、渋谷区8軒、千代田区8軒、中央区7軒" width="420" height="806" loading="lazy" decoding="async"><figcaption>この記事の140軒を数えました（ジャンルはこのサイトの分類）</figcaption></figure>
 
 <h2>はじめて見るならこの2本</h2>
 <p>なにわ男子の公式YouTubeから、お店が登場する2本です（タップすると再生します）。</p>
@@ -431,7 +488,7 @@ stay_inline: true
 </div>
 
 <h2>エリアで巡るなら：まずは東京（87軒）</h2>
-<figure class="fig"><img src="/assets/img/posts/naniwa-gourmet-matome/wards.svg" alt="お店の場所の図。東京23区は1区＝1マスの地図で、港区10軒、新宿区10軒、渋谷区8軒、千代田区8軒、中央区7軒など。23区の外は東京の市部・島8軒、神奈川県8軒、埼玉県5軒、千葉県3軒、そのほかの道府県18軒" width="420" height="666" loading="lazy" decoding="async"><figcaption>この記事のお店を区・地域ごとに数えた図。東京23区は1区＝1マス（位置はおおよそ）</figcaption></figure>
+<figure class="fig"><img src="/assets/img/posts/naniwa-gourmet-matome/wards.svg" alt="お店の場所の図。東京23区は1区＝1マスの地図で、港区10軒、新宿区9軒、渋谷区8軒、千代田区8軒、中央区7軒など。23区の外は東京の市部・島9軒、神奈川県8軒、埼玉県5軒、千葉県3軒、そのほかの道府県37軒" width="420" height="666" loading="lazy" decoding="async"><figcaption>この記事のお店を区・地域ごとに数えた図。東京23区は1区＝1マス（位置はおおよそ）</figcaption></figure>
 <p>行く前に各お店の公式情報で営業日を確かめてください。</p>
 <ul>
   <li><strong>銀座・有楽町・新橋（7軒）</strong>：喫茶 アメリカン（銀座駅 徒歩1分）・銀座朝食ラボ（東銀座駅 徒歩6分）・むぎとオリーブ（銀座駅 徒歩1分）・銀座 創龍（銀座6丁目）・ウミノイロ（移転の情報あり）・ジョリッティカフェ（有楽町マルイ）・はるちゃんラーメン（新橋駅 徒歩2分）。</li>
@@ -447,14 +504,16 @@ stay_inline: true
   <li><strong>吉祥寺・三鷹・西荻窪（5軒）</strong>：吉祥寺のSurabi（吉祥寺駅 徒歩13分）、三鷹のCafe Ichifuji（三鷹駅 徒歩13分）・バーミヤン 三鷹駅南口店・ジョナサン 三鷹井口店、西荻３時（西荻窪駅 徒歩4分）。</li>
   <li><strong>そのほかの東京（12軒）</strong>：足立区の東京華山椒・デニーズ 竹の塚店、墨田区のcafe capyba（東向島駅 徒歩1分）、江戸川区のOH BHAIYA！（西葛西駅 徒歩5分）、練馬区のMerci life organics、板橋区のおひつごはん四六時中（イオン板橋）、大田区のザ・リビング、府中市のカフェテラス普賢寺（多磨駅 徒歩11分）、昭島市のABC FARM、町田市の焼肉Meat it、渋谷区幡ケ谷の牡蠣と魚（閉業の情報あり）、立ち寿司横丁（放送の店は吉祥寺ハーモニカ横丁）。</li>
 </ul>
-<h3>東京の外（34軒）</h3>
+<h3>東京の外（53軒）</h3>
 <ul>
-  <li><strong>静岡県（10軒）</strong>：熱海駅前の田原本町にいちごBonBonBERRY・桜たいやき 田舎本舗・ウミノメグミ（どれも熱海駅 徒歩1分）、銀座町にHimono Dining かまなり・熱海おさかな食堂炙り家・大二郎の小籠包・CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店（『ヒルナンデス！』）。伊豆の道の駅 伊豆月ヶ瀬・Bakery＆Table Sweets 伊豆（伊豆熱川駅 徒歩8分）。公式YouTubeの石松餃子 本店（浜松市）。</li>
-  <li><strong>大阪府（7軒）</strong>：『笑ってコラえて！』の6軒は大阪市福島区の福島1〜8丁目（福島駅・新福島駅のまわり）。浪速区の新世界市場（通天閣のふもと）。</li>
+  <li><strong>静岡県（16軒）</strong>：熱海駅前の田原本町にいちごBonBonBERRY・桜たいやき 田舎本舗・ウミノメグミ（どれも熱海駅 徒歩1分）、銀座町にHimono Dining かまなり・熱海おさかな食堂炙り家・大二郎の小籠包・CHABAKKA TEA PARKS チャバッカ ティー パークス 熱海店（『ヒルナンデス！』）。伊豆の道の駅 伊豆月ヶ瀬・Bakery＆Table Sweets 伊豆（伊豆熱川駅 徒歩8分）。公式YouTubeの石松餃子 本店（浜松市）と駿河の味処 富士屋（静岡市清水区）。熱海には「なんでやねん！」の熱海おさかな・大食堂と熱海ミルチーズ（田原本町）、「どっち派！？」のホテルニューアカオの花の妖精・展望レトロ喫茶 桃山館も。伊東には『ヒルナンデス！』の伊豆鮮魚商まるたか。</li>
+  <li><strong>大阪府（10軒）</strong>：『笑ってコラえて！』の6軒は大阪市福島区の福島1〜8丁目（福島駅・新福島駅のまわり）。浪速区の新世界市場（通天閣のふもと）と、その中の屋台CHU華 ジャスミン。梅田のサル食堂 バルチカ03店、天保山の昆北 なにわ食いしんぼ横丁店。</li>
+  <li><strong>愛知県（4軒）</strong>：公式YouTubeの名古屋メシの回のわだ泉 本店（守山区）・Waffle Khan 名古屋大須店・味噌とんちゃん屋 栄ホルモン（中区）・ぴよりんshop アトリエ店（春日井市）。</li>
+  <li><strong>京都府（4軒）</strong>：嵐山のTEA ROOM KIKIと湯どうふ 竹むら、太秦映画村のSASAYAIORI+と朱色まぐろ。</li>
   <li><strong>埼玉県（5軒）</strong>：蜂蜜と米（本川越駅 徒歩9分）、囍鵲亭（朝霞市）、ゴールデンタイガー（熊谷市）、珈琲屋OB ログ八潮店（八潮市）、毛呂山バリアフリー苺の里（毛呂山町）。</li>
   <li><strong>神奈川県（8軒）</strong>：KOSUGI GRILL MARKET（武蔵小杉駅 徒歩4分）・麦のトリコ 元住吉店（元住吉駅 徒歩2分）、潮風キッチン（辻堂駅 徒歩5分）、EVVIVA!（海老名駅 徒歩3分）。『ヒルナンデス！』の横浜のMM MARKET&amp;CAFE みなとみらい店（みなとみらい6丁目）・胖鴨 まるまるかも（中華街の山下町）、横須賀市のソレイユの丘手ぶらバーベキュー（長井海の手公園ソレイユの丘の中）・TLC cafe&amp;dining ティーエルシーカフェアンドダイニング（若松町）。</li>
   <li><strong>千葉県（3軒）</strong>：道の駅 しょうなん（柏市）、すしめん処大京 酒々井店（酒々井町）、グランキッチン ナリタヤ 八街店（八街市）。</li>
-  <li><strong>栃木県（1軒）</strong>：和スイーツ専門店 日光もなか（日光市）。</li>
+  <li><strong>栃木県（3軒）</strong>：和スイーツ専門店 日光もなか（日光市）、『メシドラ』の青竹手打ち佐野ラーメン さちや・411 COFFEE LAB.（佐野市）。</li>
 </ul>
 
 <div class="pf-cta">
@@ -464,6 +523,6 @@ stay_inline: true
 </div>
 <p><a href="{{ site.data.group_ix.naniwa.u }}">なにわ男子のお店一覧（グループのページ）</a>もどうぞ。</p>
 
-<p class="note">YouTubeの動画タイトルは<a href="https://www.youtube.com/channel/UCDtVdj7sm41Ysg3XSiSUH3w" target="_blank" rel="noopener">なにわ男子 公式YouTubeチャンネル</a>より。めざましテレビ・『笑ってコラえて！』の放送日・出たメンバー・食べたものは推しグルメ巡礼MAPのデータと、確認に使ったファンブログ（<a href="https://chiicrane-life.fun/" target="_blank" rel="noopener">chiicrane-life.fun</a>ほか）より載せています。番組の公式情報は<a href="https://www.fujitv.co.jp/meza/" target="_blank" rel="noopener">めざましテレビ</a>・<a href="https://www.ntv.co.jp/warakora/" target="_blank" rel="noopener">笑ってコラえて！</a>の公式サイトをご覧ください（2026年10月13日確認）。</p>
+<p class="note">YouTubeの動画タイトルは<a href="https://www.youtube.com/channel/UCDtVdj7sm41Ysg3XSiSUH3w" target="_blank" rel="noopener">なにわ男子 公式YouTubeチャンネル</a>より。めざましテレビ・『笑ってコラえて！』の放送日・出たメンバー・食べたものは推しグルメ巡礼MAPのデータと、確認に使ったファンブログ（<a href="https://chiicrane-life.fun/" target="_blank" rel="noopener">chiicrane-life.fun</a>ほか）より載せています。番組の公式情報は<a href="https://www.fujitv.co.jp/meza/" target="_blank" rel="noopener">めざましテレビ</a>・<a href="https://www.ntv.co.jp/warakora/" target="_blank" rel="noopener">笑ってコラえて！</a>の公式サイトをご覧ください（2026年12月25日確認）。</p>
 
 </div>

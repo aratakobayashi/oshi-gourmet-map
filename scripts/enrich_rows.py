@@ -5,6 +5,7 @@ enrich_rows.py
 - スタジオに料理が出ただけの店（studio_only）には足さない
 - ほかのグループが主の店の品・席は、その店に行った回が別のことがあるので足さない（記事の group と店の group が同じとき、
   または group のない記事で店が1グループだけのときだけ）
+- 行の年月がお店のデータと違うとき（ほかのグループの回など）は、写真の判子を行の年月にする（wr-open.html の ym）
 - 足した部分は <span class="wr__more">…</span>。実行するたびに作り直す（何度実行しても同じ）
 使い方: python scripts/enrich_rows.py [記事のslug ...]（省略すると全記事）
 """
@@ -49,6 +50,16 @@ def more(shop, row_text):
     return f'<span class="wr__more">{"".join(parts)}</span>' if parts else ''
 
 
+OPEN = re.compile(r'(\{% include wr-open\.html id="([^"]+)")(?: ym="[^"]*")?( %\}<span class="wr__k">(\d{4})\.(\d{1,2})(?!\d))')
+
+
+def stamp(m, shops):
+    """行の年月がお店のデータの日付と違うとき、写真の判子を行の年月にする"""
+    d = (shops.get(m.group(2)) or {}).get('visited_date') or ''
+    ym = f'{m.group(4)}.{int(m.group(5)):02d}'
+    return m.group(1) + (f' ym="{ym}"' if d and d[:7].replace('-', '.') != ym else '') + m.group(3)
+
+
 def main():
     shops = {s['id']: s for s in json.load(open(os.path.join(ROOT, 'data/shops.json'), encoding='utf-8'))}
     slugs = sys.argv[1:]
@@ -76,7 +87,7 @@ def main():
                 n += 1
             return head + add + close
 
-        t2 = ROW.sub(rep, t)
+        t2 = OPEN.sub(lambda m: stamp(m, shops), ROW.sub(rep, t))
         if t2 != t:
             open(p, 'w', encoding='utf-8').write(t2)
         if n:

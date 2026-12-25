@@ -127,7 +127,7 @@ stay_inline: true
 <ul class="wrs">
   <li class="wr">{% include wr-open.html id="keytolit-a7465e43-20260823" %}<span class="wr__k">2026.8</span><b class="wr__name">カサデサラサ</b><span class="wr__t">【誕生日おめでとう】大昇が食べたいご飯全部ご馳走します／5人／メキシコ料理（渋谷区 道玄坂）</span>{% include wr-close.html id="keytolit-a7465e43-20260823" %}</li>
   <li class="wr">{% include wr-open.html id="keytolit-4d23a9a6-20260823" %}<span class="wr__k">2026.8</span><b class="wr__name">NAPOLIMANIA</b><span class="wr__t">【誕生日おめでとう】大昇が食べたいご飯全部ご馳走します／5人／ナポリピッツァ（渋谷区 渋谷2丁目）</span>{% include wr-close.html id="keytolit-4d23a9a6-20260823" %}</li>
-  <li class="wr">{% include wr-open.html id="kattun-e483a667-" %}<span class="wr__k">2026.8</span><b class="wr__name">廻転鮨 銀座おのでら 本店</b><span class="wr__t">【誕生日おめでとう】大昇が食べたいご飯全部ご馳走します／5人／回転寿司（渋谷区 神宮前 表参道）</span>{% include wr-close.html id="kattun-e483a667-" %}</li>
+  <li class="wr">{% include wr-open.html id="kattun-e483a667-" ym="2026.08" %}<span class="wr__k">2026.8</span><b class="wr__name">廻転鮨 銀座おのでら 本店</b><span class="wr__t">【誕生日おめでとう】大昇が食べたいご飯全部ご馳走します／5人／回転寿司（渋谷区 神宮前 表参道）</span>{% include wr-close.html id="kattun-e483a667-" %}</li>
   <li class="wr">{% include wr-open.html id="keytolit-023a67b5-20260823" %}<span class="wr__k">2026.8</span><b class="wr__name">Caldo Nakameguro</b><span class="wr__t">【誕生日おめでとう】大昇が食べたいご飯全部ご馳走します／5人／スペイン料理（目黒区 上目黒 中目黒）</span>{% include wr-close.html id="keytolit-023a67b5-20260823" %}</li>
 </ul>
 

@@ -81,8 +81,8 @@ courses:
   - travisjapan-af1ce5e1-20260603
   labels:
   - 焼肉MUGEN 赤坂見附店
-  - 'MERCER BRUNCH '
-  - 入鹿TOKYO 六本木
+  - "MERCER BRUNCH ROPPONGI"
+  - "入鹿TOKYO 六本木"
   legs:
   - ''
   - ''
@@ -129,7 +129,11 @@ summary:
 
 <!-- stops:1 -->
 <ol class="stops">
+  <li><a href="/shops/travisjapan-mugen/"><b>焼肉MUGEN 赤坂見附店</b><span>港区赤坂／松田元太</span></a><small>次のお店まで直線で約1.2km</small></li>
+  <li><a href="/shops/travisjapan-mercer-brunch-roppon/"><b>MERCER BRUNCH ROPPONGI</b><span>港区六本木／松田元太・松倉海斗</span></a><small>次のお店まで直線で約0.2km</small></li>
+  <li><a href="/shops/travisjapan-af1ce5e1-20260603/"><b>入鹿TOKYO 六本木</b><span>港区六本木／松倉海斗</span></a></li>
 </ol>
+<p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
 
 {% include stay-inline.html %}

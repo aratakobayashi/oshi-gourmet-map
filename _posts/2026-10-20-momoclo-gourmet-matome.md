@@ -100,8 +100,8 @@ courses:
   - kinkikids-tsukiji_fish_burger-
   - momoclo-10458fa3-20200506
   labels:
-  - 'かき氷専門店 Bar na '
-  - '築地 魚政 Tsukiji '
+  - "Bar na つきそめ"
+  - "築地 魚政"
   - Parlor Vinefru
   legs:
   - ''
@@ -149,8 +149,8 @@ summary:
 
 <!-- stops:1 -->
 <ol class="stops">
-  <li><a href="/shops/momoclo-48c1f00e-20220622/"><b>かき氷専門店 Bar na </b><span>中央区銀座／玉井詩織</span></a><small>次のお店まで直線で約0.9km</small></li>
-  <li><a href="/shops/kinkikids-tsukiji-fish-burger/"><b>築地 魚政 Tsukiji </b><span>中央区築地／佐々木彩夏・玉井詩織・高城れに</span></a><small>次のお店まで直線で約0.8km</small></li>
+  <li><a href="/shops/momoclo-48c1f00e-20220622/"><b>Bar na つきそめ</b><span>中央区銀座／玉井詩織</span></a><small>次のお店まで直線で約0.9km</small></li>
+  <li><a href="/shops/kinkikids-tsukiji-fish-burger/"><b>築地 魚政</b><span>中央区築地／佐々木彩夏・玉井詩織・高城れに</span></a><small>次のお店まで直線で約0.8km</small></li>
   <li><a href="/shops/momoclo-10458fa3-20200506/"><b>Parlor Vinefru</b><span>中央区銀座／佐々木彩夏・玉井詩織</span></a></li>
 </ol>
 <p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>

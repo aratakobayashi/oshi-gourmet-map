@@ -78,7 +78,7 @@ cover_sub: "VS魂・行列・キンプる。の8軒"
 <h2 id="src1">{% include chico.html kind="tv" %}King & Prince時代の冠番組『King & Princeる。』で行ったお店</h2>
 <p>3人がKing & Princeのメンバーだったころの冠番組です。</p>
 <ul class="wrs">
-  <li class="wr">{% include wr-open.html id="kingprince-fb2b6baa-20220807" %}<span class="wr__k">2023.1</span><b class="wr__name">大久手 山本屋</b><span class="wr__t">『King & Princeる。』元旦SP（2023年1月1日放送）／岸優太・神宮寺勇太。岸優太が自分でお店に電話して撮影の許可を取ったと番組で紹介された、味噌煮込みうどんのお店（名古屋市千種区 大久手町）</span>{% include wr-close.html id="kingprince-fb2b6baa-20220807" %}</li>
+  <li class="wr">{% include wr-open.html id="kingprince-fb2b6baa-20220807" ym="2023.01" %}<span class="wr__k">2023.1</span><b class="wr__name">大久手 山本屋</b><span class="wr__t">『King & Princeる。』元旦SP（2023年1月1日放送）／岸優太・神宮寺勇太。岸優太が自分でお店に電話して撮影の許可を取ったと番組で紹介された、味噌煮込みうどんのお店（名古屋市千種区 大久手町）</span>{% include wr-close.html id="kingprince-fb2b6baa-20220807" %}</li>
 </ul>
 
 <h2 id="src2">{% include chico.html kind="guest" %}出演した番組で行ったお店（King & Prince脱退後・Number_i結成前）</h2>

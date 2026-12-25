@@ -95,7 +95,7 @@ courses:
   - jo1-dcb75c87-20241011
   labels:
   - 稲村ヶ崎温泉 Ninai
-  - cafe recette 鎌
+  - "cafe recette 鎌倉"
   - 鎌倉おうどん 玉うさぎ
   legs:
   - ''
@@ -143,7 +143,11 @@ summary:
 
 <!-- stops:1 -->
 <ol class="stops">
+  <li><a href="/shops/jo1-ce7f9122-20241011/"><b>稲村ヶ崎温泉 Ninai</b><span>神奈川県鎌倉市稲村ガ崎／河野純喜・佐藤景瑚</span></a><small>次のお店まで直線で約1.1km</small></li>
+  <li><a href="/shops/jo1-f99b288f-20241011/"><b>cafe recette 鎌倉</b><span>神奈川県鎌倉市坂ノ下／河野純喜・佐藤景瑚</span></a><small>次のお店まで直線で約0.4km</small></li>
+  <li><a href="/shops/jo1-dcb75c87-20241011/"><b>鎌倉おうどん 玉うさぎ</b><span>神奈川県鎌倉市長谷／河野純喜・佐藤景瑚</span></a></li>
 </ol>
+<p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
 
 {% include stay-inline.html %}

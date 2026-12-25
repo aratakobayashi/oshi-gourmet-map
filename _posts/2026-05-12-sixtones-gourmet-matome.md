@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "SixTONESの聖地巡礼・ロケ地まとめ｜ストチューブ・冠番組で行った東京のご飯ほか98軒"
+title: "SixTONESの聖地巡礼・ロケ地まとめ｜ストチューブ・冠番組で行った東京のご飯ほか110軒"
 date: 2026-05-12
-last_modified_at: 2026-10-13
-checked_at: 2026-10-13
-description: "SixTONESの聖地巡礼・ロケ地98軒のまとめ。公式YouTube「ストチューブ」の大食い・忘年会・朝メシ・旅の回、冠番組『6SixTONES』『ストP』、出演番組のロケ、松村北斗・森本慎太郎のドラマのロケ地、スタジオに料理が出ただけのお店まで、出典ごとに分けて紹介します。"
+last_modified_at: 2026-12-25
+checked_at: 2026-12-25
+description: "SixTONESの聖地巡礼・ロケ地110軒のまとめ。公式YouTube「ストチューブ」の大食い・忘年会・朝メシ・旅の回、冠番組『6SixTONES』『ストP』、出演番組のロケ、松村北斗・森本慎太郎のドラマのロケ地、スタジオに料理が出ただけのお店まで、出典ごとに分けて紹介します。"
 group: sixtones
 genre: まとめ
 article_type: matome
@@ -21,9 +21,9 @@ sources:
   - label: "確認に使った資料：kosodate-and.net（番組・ドラマのロケ地）"
     url: "https://kosodate-and.net/"
 summary:
-  - "SixTONESの聖地98軒。公式YouTube「ストチューブ」49軒、ほかのYouTubeチャンネル3軒、冠番組8軒、出演番組12軒、ドラマのロケ地17軒など"
+  - "SixTONESの聖地110軒。公式YouTube「ストチューブ」49軒、ほかのYouTubeチャンネル3軒、冠番組8軒、出演番組24軒、ドラマのロケ地17軒など"
   - "メンバーが行ったお店と、ドラマの撮影に使われたお店、スタジオに料理が出ただけのお店を分けて載せています"
-  - "東京が63軒（港区・新宿区・渋谷区・墨田区・中央区など）。ほかに横浜・熱海・名古屋・秩父・伊香保など13道府県とシンガポール"
+  - "東京が63軒（港区・新宿区・渋谷区・墨田区・中央区など）。ほかに横浜・熱海・伊香保・大阪・名古屋・秩父・札幌など13道府県とシンガポール"
   - "お店ごとに回のタイトル・出たメンバー・注文したものを載せ、地図でまとめて巡れる"
 shop_ids:
   - sixtones-kamonka-kinshicho
@@ -124,9 +124,21 @@ shop_ids:
   - sixtones-37abdfe3-20230304
   - gochi-84f0cf4f-20250403
   - gochi-68018173-20240215
+  - sixtones-f5615971-20221205
+  - sixtones-d0a476d5-20221205
+  - sixtones-f8152996-20221205
+  - naniwa-a47465ac-202410
+  - sixtones-7a5f2495-20250807
+  - ossampo-bef4d6a5-20251220
+  - sixtones-034732d2-20260121
+  - sixtones-6aec06a8-20261102
+  - sixtones-fdac5df6-20261102
+  - sixtones-4eab7669-20261005
+  - sixtones-1929dc74-20261005
+  - sixtones-c6c9c70f-20261005
 faq:
   - q: "SixTONESが行ったお店はどこですか？"
-    a: "公式YouTube「ストチューブ」では、大食い企画の鳥元 新宿西口店・GINZA 過門香 錦糸町駅前プラザビル店・回転わんこそば くるくるわんこ、忘年会の鼎泰豊 東京ソラマチ店・月島名物もんじゃ だるま ソラマチ店、朝メシのキッチンABC 西池袋店・一蘭 原宿店などに行っています。冠番組『6SixTONES』では熱海の商店街や麻布台ヒルズのお店でロケをしています。"
+    a: "公式YouTube「ストチューブ」では、大食い企画の鳥元 新宿西口店・GINZA 過門香 錦糸町駅前プラザビル店・回転わんこそば くるくるわんこ、忘年会の鼎泰豊 東京ソラマチ店・月島名物もんじゃ だるま ソラマチ店、朝メシのキッチンABC 西池袋店・一蘭 原宿店などに行っています。冠番組『6SixTONES』では熱海の商店街や麻布台ヒルズのお店でロケをしています。髙地優吾は『ヒルナンデス！』（2026年10・11月）で、伊香保温泉のお店を訪れました。"
   - q: "東京でSixTONESの聖地を巡るならどこがいいですか？"
     a: "東京ソラマチ（押上）には忘年会の2軒といちご大福のストロベリーマニアが、新宿には鳥元 新宿西口店・くるくるわんこ・breath cafeが、築地には「帰ってきたアポなし旅」の朝メシの回のお店がまとまっています。両国・錦糸町、原宿・渋谷、麻布台・西麻布にも複数のお店があります。"
   - q: "ストチューブの大食い企画のお店はどこですか？"
@@ -136,12 +148,12 @@ faq:
   - q: "冠番組『6SixTONES』ではどこに行きましたか？"
     a: "2026年1月の熱海の回で、大泉洋と網元丸福・桜井商店・CODA ROSSAに、2026年4月の回で、二宮和也と麻布台ヒルズの麺尊 RAGE と希須林 麻布台に行っています。"
   - q: "SixTONESのお店をまとめて地図で見られますか？"
-    a: "「お店を探す」でSixTONESを選ぶと、この記事の98軒を含めSixTONESのお店を地図で見られます。"
+    a: "「お店を探す」でSixTONESを選ぶと、この記事の110軒を含めSixTONESのお店を地図で見られます。"
 pr: true
 techo: true
 cover_ids: "sixtones-428441dc-20250124,sixtones-dintaifung-soramachi,sixtones-kamonka-kinshicho"
 cover_title: "SixTONES 聖地巡礼帳"
-cover_sub: "ストチューブ・冠番組・ドラマの98軒"
+cover_sub: "ストチューブ・冠番組・ドラマの110軒"
 courses:
   - title: "押上から両国へ：忘年会と大食いの東側"
     stops: [sixtones-dintaifung-soramachi, sixtones-kamonka-kinshicho, sixtones-honjo-kaeru-honpo, sixtones-fe00963e-20201127]
@@ -155,16 +167,16 @@ stay_inline: true
 
 <p><strong>ジェシー・京本大我・松村北斗・髙地優吾・森本慎太郎・田中樹</strong>の6人のSixTONES。公式YouTubeチャンネル（ストチューブ）では、小籠包やわんこそばに挑む大食い企画、6人だけの忘年会やツアーの打ち上げ、行き先を決めない「アポなし旅」、東京の街での朝メシまで、6人で食べる回がたくさんあります。</p>
 
-<p>ほかにも、冠番組『6SixTONES』『SixTONESの今日からプロデューサーズ！』のロケ、メンバーが出演した番組のロケ、松村北斗・森本慎太郎が出演したドラマの撮影に使われたお店があります。この記事では<strong>98軒</strong>を、出典ごとに分けてまとめました。</p>
+<p>ほかにも、冠番組『6SixTONES』『SixTONESの今日からプロデューサーズ！』のロケ、メンバーが出演した番組のロケ、松村北斗・森本慎太郎が出演したドラマの撮影に使われたお店があります。この記事では<strong>110軒</strong>を、出典ごとに分けてまとめました。</p>
 
 <div class="cnav">
 <p class="cnav__h">出典で選ぶ</p>
-<div class="cnav__list"><a href="#src1">{% include chico.html kind="yt" %}<span>公式YouTube「ストチューブ」<small>49軒</small></span></a><a href="#src2">{% include chico.html kind="yt" %}<span>ほかのYouTubeチャンネル<small>3軒</small></span></a><a href="#src3">{% include chico.html kind="tv" %}<span>冠番組『6SixTONES』<small>5軒</small></span></a><a href="#src4">{% include chico.html kind="tv" %}<span>冠番組『SixTONESの今日からプロデューサーズ！』<small>3軒</small></span></a><a href="#src5">{% include chico.html kind="guest" %}<span>出演した番組<small>12軒</small></span></a><a href="#src6">{% include chico.html kind="drama" %}<span>メンバーが出演したドラマのロケ地<small>17軒</small></span></a><a href="#src7">{% include chico.html kind="other" %}<span>雑誌の撮影・ラジオで話したお店ほか<small>3軒</small></span></a><a href="#src8">{% include chico.html kind="studio" %}<span>スタジオに料理が登場したお店<small>6軒</small></span></a></div>
+<div class="cnav__list"><a href="#src1">{% include chico.html kind="yt" %}<span>公式YouTube「ストチューブ」<small>49軒</small></span></a><a href="#src2">{% include chico.html kind="yt" %}<span>ほかのYouTubeチャンネル<small>3軒</small></span></a><a href="#src3">{% include chico.html kind="tv" %}<span>冠番組『6SixTONES』<small>5軒</small></span></a><a href="#src4">{% include chico.html kind="tv" %}<span>冠番組『SixTONESの今日からプロデューサーズ！』<small>3軒</small></span></a><a href="#src5">{% include chico.html kind="guest" %}<span>出演した番組<small>24軒</small></span></a><a href="#src6">{% include chico.html kind="drama" %}<span>メンバーが出演したドラマのロケ地<small>17軒</small></span></a><a href="#src7">{% include chico.html kind="other" %}<span>雑誌の撮影・ラジオで話したお店ほか<small>3軒</small></span></a><a href="#src8">{% include chico.html kind="studio" %}<span>スタジオに料理が登場したお店<small>6軒</small></span></a></div>
 </div>
 {% include matome-members.html group="sixtones" %}
 
 <h2>はじめての3軒：編集部が選ぶならここから</h2>
-<p>98軒のなかから、東京で行きやすく、6人そろって食べた回のお店を3つ選びました。</p>
+<p>110軒のなかから、東京で行きやすく、6人そろって食べた回のお店を3つ選びました。</p>
 <div class="picks">
 {% include pick.html id="sixtones-428441dc-20250124" no="其の一" why="「６人念願の朝ラー」（2025年1月）の回。6人で並んで入り、ラーメンとゆで卵を頼んでいます。お店は神宮前（原宿）です。" %}
 {% include pick.html id="sixtones-dintaifung-soramachi" no="其の二" why="「ガチリアルな忘年会」（2024年1月）で、念願の小籠包を囲んだお店。同じ東京ソラマチには、次の年の忘年会のもんじゃ だるまも入っています。" %}
@@ -183,7 +195,7 @@ stay_inline: true
 <p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
 
-<div class="pf-quote"><p>ストチューブの49軒は、6人そろって同じテーブルを囲む回が中心です。2019〜2020年は秩父・京都・金沢・静岡などのドライブと旅の回、2022年からは忘年会・打ち上げ、大食い企画、東京での朝メシの回が増えます。一方、テレビ番組のロケは京本大我・髙地優吾など1〜2人の回が多く、ドラマのロケ地は森本慎太郎の『だが、情熱はある』と、松村北斗の2作品のものです。</p><footer>— 推しグルメ巡礼MAP 編集部</footer></div>
+<div class="pf-quote"><p>ストチューブの49軒は、6人そろって同じテーブルを囲む回が中心です。2019〜2020年は秩父・京都・金沢・静岡などのドライブと旅の回、2022年からは忘年会・打ち上げ、大食い企画、東京での朝メシの回が増えます。一方、テレビ番組のロケは、髙地優吾の『ヒルナンデス！』伊香保温泉の回など、京本大我・髙地優吾など1〜2人の回が多く、ドラマのロケ地は森本慎太郎の『だが、情熱はある』と、松村北斗の2作品のものです。</p><footer>— 推しグルメ巡礼MAP 編集部</footer></div>
 
 {% include stay-inline.html %}
 
@@ -230,8 +242,8 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="sixtones-f05aec86-20230407" %}<span class="wr__k">2023.4</span><b class="wr__name">ストロベリーマニア 東京ソラマチ店</b><span class="wr__t">【SixTONES】スカイツリー顔バレせずに登れるか？〜完結編〜／田中樹・松村北斗／いちご大福カスタード、白いちご大福こしあん、いちご大福つぶあん、いちごミルキーソフト（墨田区 押上）</span>{% include wr-close.html id="sixtones-f05aec86-20230407" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-gyugyu-nishiazabu" %}<span class="wr__k">2024.4</span><b class="wr__name">牛牛 西麻布 総本店</b><span class="wr__t">ジェシーソロ【せいやとメシ会】まったりプライベートトーク／ジェシーと霜降り明星のせいや／焼肉（港区 西麻布）</span><span class="wr__more"><span class="wr__oi">頼んだ物：生ビール・ナムルの盛り合わせ・ユッケ</span></span>{% include wr-close.html id="sixtones-gyugyu-nishiazabu" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-breath_cafe-" %}<span class="wr__k">2025.8</span><b class="wr__name">breath cafe（ブレスカフェ）</b><span class="wr__t">【子育てVlog Cafe編】久しぶりに娘と遊んだよ／松村北斗と、ドラマで共演した倉田瑛茉（新宿区 新宿3丁目）</span>{% include wr-close.html id="sixtones-breath_cafe-" %}</li>
-  <li class="wr">{% include wr-open.html id="sixtones-fce1c71f-" %}<span class="wr__k">2024.3</span><b class="wr__name">鬼太郎茶屋</b><span class="wr__t">「俺たちに絆はあるのか!?in三鷹・吉祥寺」の回／髙地優吾・松村北斗／目玉おやじまん（調布市 深大寺）</span>{% include wr-close.html id="sixtones-fce1c71f-" %}</li>
-  <li class="wr">{% include wr-open.html id="sixtones-182b33d7-" %}<span class="wr__k">2024.3</span><b class="wr__name">松葉茶屋</b><span class="wr__t">「俺たちに絆はあるのか!?in三鷹・吉祥寺」の回／髙地優吾・松村北斗／そば（調布市 深大寺）</span><span class="wr__more"><span class="wr__oi">頼んだ物：山菜そば・もりそば</span></span>{% include wr-close.html id="sixtones-182b33d7-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-fce1c71f-" ym="2024.03" %}<span class="wr__k">2024.3</span><b class="wr__name">鬼太郎茶屋</b><span class="wr__t">「俺たちに絆はあるのか!?in三鷹・吉祥寺」の回／髙地優吾・松村北斗／目玉おやじまん（調布市 深大寺）</span>{% include wr-close.html id="sixtones-fce1c71f-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-182b33d7-" ym="2024.03" %}<span class="wr__k">2024.3</span><b class="wr__name">松葉茶屋</b><span class="wr__t">「俺たちに絆はあるのか!?in三鷹・吉祥寺」の回／髙地優吾・松村北斗／そば（調布市 深大寺）</span><span class="wr__more"><span class="wr__oi">頼んだ物：山菜そば・もりそば</span></span>{% include wr-close.html id="sixtones-182b33d7-" %}</li>
 </ul>
 
 <h3>横浜：MV撮影の合間の中華街・赤レンガ倉庫</h3>
@@ -317,7 +329,24 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="sixtones-57dde2bc-" %}<span class="wr__k">2025.2</span><b class="wr__name">三笠会館</b><span class="wr__t">『THE TIME,』の企画／松村北斗と松たか子・安住紳一郎アナ（中央区 銀座）</span>{% include wr-close.html id="sixtones-57dde2bc-" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-f292e213-" %}<span class="wr__k">2026.4</span><b class="wr__name">炭火ホルモン焼のネバーランド</b><span class="wr__t">『モニタリング×アニマリング』の戸越銀座ロケ／髙地優吾とSnow Manの佐久間大介／焼肉（品川区 戸越）</span><span class="wr__more"><span class="wr__oi">頼んだ物：ハラミ・厚切り上タン</span></span>{% include wr-close.html id="sixtones-f292e213-" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-53510465-" %}<span class="wr__k">2026.4</span><b class="wr__name">つづみ団子</b><span class="wr__t">『モニタリング×アニマリング』の戸越銀座ロケ／髙地優吾／いちご大福（品川区 戸越）</span>{% include wr-close.html id="sixtones-53510465-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-f5615971-20221205" %}<span class="wr__k">2022.12</span><b class="wr__name">神戸牛和ノ宮 道頓堀本店</b><span class="wr__t">『ラヴィット！』の大阪・道頓堀ロケ／髙地優吾／ステーキ寿司 大とろ（大阪市中央区 道頓堀）</span>{% include wr-close.html id="sixtones-f5615971-20221205" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-d0a476d5-20221205" %}<span class="wr__k">2022.12</span><b class="wr__name">金龍ラーメン 道頓堀店</b><span class="wr__t">『ラヴィット！』の大阪・道頓堀ロケ／髙地優吾／ラーメン（大阪市中央区 道頓堀）</span>{% include wr-close.html id="sixtones-d0a476d5-20221205" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-f8152996-20221205" %}<span class="wr__k">2022.12</span><b class="wr__name">純喫茶アメリカン</b><span class="wr__t">『ラヴィット！』の大阪・道頓堀ロケ／髙地優吾／ホットケーキ・ホットコーヒー（大阪市中央区 道頓堀）</span>{% include wr-close.html id="sixtones-f8152996-20221205" %}</li>
+  <li class="wr">{% include wr-open.html id="naniwa-a47465ac-202410" ym="2023.09" %}<span class="wr__k">2023.9</span><b class="wr__name">石松餃子 本店</b><span class="wr__t">『スクール革命！』で訪れた浜松餃子のお店／髙地優吾とHey! Say! JUMPの八乙女光（静岡県浜松市）</span>{% include wr-close.html id="naniwa-a47465ac-202410" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-7a5f2495-20250807" %}<span class="wr__k">2025.8</span><b class="wr__name">らーめん とめ治</b><span class="wr__t">『ワイルドトリッパー!!』（Prime Video）第10話／髙地優吾（札幌市北区）</span>{% include wr-close.html id="sixtones-7a5f2495-20250807" %}</li>
+  <li class="wr">{% include wr-open.html id="ossampo-bef4d6a5-20251220" %}<span class="wr__k">2025.12</span><b class="wr__name">夫婦善哉</b><span class="wr__t">『大阪おっさんぽ』ミナミ・うめきたの回／髙地優吾（大阪市中央区 難波）</span>{% include wr-close.html id="ossampo-bef4d6a5-20251220" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-034732d2-20260121" %}<span class="wr__k">2026.1</span><b class="wr__name">どんぐり 大通店</b><span class="wr__t">『イチモニ！』（HTB）／ジェシー（札幌市中央区 大通西）</span>{% include wr-close.html id="sixtones-034732d2-20260121" %}</li>
 </ul>
+<h3>『ヒルナンデス！』伊香保温泉の「女将3ツ星グルメ」（髙地優吾）</h3>
+<p>2026年10月5日と11月2日の放送で、髙地優吾が柳沢慎吾・ニッチェと、伊香保温泉の女将がすすめるお店を訪れました。</p>
+<ul class="wrs">
+  <li class="wr">{% include wr-open.html id="sixtones-6aec06a8-20261102" %}<span class="wr__k">2026.11</span><b class="wr__name">いけや</b><span class="wr__t">伊香保温泉で女将が教える女将3ツ星グルメ！（11月2日）／髙地優吾（群馬県渋川市 伊香保町）</span>{% include wr-close.html id="sixtones-6aec06a8-20261102" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-fdac5df6-20261102" %}<span class="wr__k">2026.11</span><b class="wr__name">いなり寿司専門店CON</b><span class="wr__t">伊香保温泉で女将が教える女将3ツ星グルメ！（11月2日）／髙地優吾（群馬県渋川市 伊香保町）</span>{% include wr-close.html id="sixtones-fdac5df6-20261102" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-4eab7669-20261005" %}<span class="wr__k">2026.10</span><b class="wr__name">花山うどん 伊香保石段店</b><span class="wr__t">伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！（10月5日）／髙地優吾（群馬県渋川市 伊香保町）</span>{% include wr-close.html id="sixtones-4eab7669-20261005" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-1929dc74-20261005" %}<span class="wr__k">2026.10</span><b class="wr__name">SARA'S terrace Arraiya</b><span class="wr__t">伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！（10月5日）／髙地優吾（群馬県渋川市 伊香保町）</span>{% include wr-close.html id="sixtones-1929dc74-20261005" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-c6c9c70f-20261005" %}<span class="wr__k">2026.10</span><b class="wr__name">炭焼き酒場 ぶんきち</b><span class="wr__t">伊香保温泉を知り尽くす女将が教える女将3ツ星グルメ！（10月5日）／髙地優吾（群馬県渋川市 伊香保町）</span>{% include wr-close.html id="sixtones-c6c9c70f-20261005" %}</li>
+</ul>
+
 <h3>『ぐるぐるナインティナイン ゴチになります』（松村北斗・森本慎太郎）</h3>
 <p>日本テレビ『ぐるナイ』のゴチになります。ゲストで出た回のお店です。</p>
 <ul class="wrs">
@@ -360,7 +389,7 @@ stay_inline: true
 
 <h2 id="src7">{% include chico.html kind="other" %}雑誌の撮影・ラジオで話したお店ほか</h2>
 <ul class="wrs">
-  <li class="wr">{% include wr-open.html id="sixtones-84658c1e-" %}<span class="wr__k">2025.11号</span><b class="wr__name">西尾さん</b><span class="wr__t">雑誌『CLASSY.』2025年11月号の「おでん屋さんでデート」企画で、松村北斗が撮影をした静岡おでんの居酒屋（新宿区 新宿3丁目）</span>{% include wr-close.html id="sixtones-84658c1e-" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-84658c1e-" ym="2025.11" %}<span class="wr__k">2025.11号</span><b class="wr__name">西尾さん</b><span class="wr__t">雑誌『CLASSY.』2025年11月号の「おでん屋さんでデート」企画で、松村北斗が撮影をした静岡おでんの居酒屋（新宿区 新宿3丁目）</span>{% include wr-close.html id="sixtones-84658c1e-" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-52936d22-" %}<span class="wr__k">2025.5</span><b class="wr__name">中國名菜「孫」六本木店（本店）</b><span class="wr__t">結成10周年の食事会を開いたと、6人がラジオ（オールナイトニッポンサタデースペシャル）で話した中国料理店。冠番組『Game of SixTONES』のご褒美グルメで店主の孫成順さんが料理を作ったのが縁（港区 六本木）</span>{% include wr-close.html id="sixtones-52936d22-" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-cd8bce35-" %}<span class="wr__k">—</span><b class="wr__name">五右衛門 赤坂店</b><span class="wr__t">『CDTVライブ！ライブ！』の空き時間に6人が訪れたと伝えられるパスタのお店。公式の出典はなく、ファンブログが引用した個人のSNS投稿によるもの（港区 赤坂）</span><span class="wr__more"><span class="wr__oi">頼んだ物：たらこと湯葉とモッツァレラチーズのカルボナーラ・タコのペペロンチーノ</span><span class="wr__seat">席：奥の席（SixTONES 6人の定位置）</span></span>{% include wr-close.html id="sixtones-cd8bce35-" %}</li>
 </ul>
@@ -373,7 +402,7 @@ stay_inline: true
   <li class="wr">{% include wr-open.html id="sixtones-series-" %}<span class="wr__k">2025.9</span><b class="wr__name">Series（シリーズ）</b><span class="wr__t">『Golden SixTONES』のご褒美グルメ／担々麺（港区 麻布台）</span>{% include wr-close.html id="sixtones-series-" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-initial_omotesando-" %}<span class="wr__k">2024.6</span><b class="wr__name">INITIAL Omotesando</b><span class="wr__t">森本慎太郎がゲスト出演した『シューイチ』の「日本食ハジメマシ亭」のご褒美グルメ／パフェ（渋谷区 神宮前）</span>{% include wr-close.html id="sixtones-initial_omotesando-" %}</li>
   <li class="wr">{% include wr-open.html id="sixtones-8aa515cd-" %}<span class="wr__k">2024.6</span><b class="wr__name">合奇苑（アイキエン）</b><span class="wr__t">森本慎太郎がゲスト出演した『シューイチ』の「日本食ハジメマシ亭」のご褒美グルメ／ハンバーガー（港区 南青山）</span>{% include wr-close.html id="sixtones-8aa515cd-" %}</li>
-  <li class="wr">{% include wr-open.html id="sixtones-37abdfe3-20230304" %}<span class="wr__k">2025.1</span><b class="wr__name">おにぎり浅草宿六</b><span class="wr__t">松村北斗が川口春奈とゲスト出演した『ニノさん』で、「川口春奈の今一番気になるモノ」として紹介されたおにぎり専門店（台東区 浅草）</span>{% include wr-close.html id="sixtones-37abdfe3-20230304" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-37abdfe3-20230304" ym="2025.01" %}<span class="wr__k">2025.1</span><b class="wr__name">おにぎり浅草宿六</b><span class="wr__t">松村北斗が川口春奈とゲスト出演した『ニノさん』で、「川口春奈の今一番気になるモノ」として紹介されたおにぎり専門店（台東区 浅草）</span>{% include wr-close.html id="sixtones-37abdfe3-20230304" %}</li>
 </ul>
 
 <p class="note">ストチューブの動画のタイトルは公式チャンネルのものです（先頭の「SixTONES」と絵文字は省きました）。店名の上の日付は、YouTubeは動画の公開年月、テレビ番組は放送年月、ドラマは放送年です。回の特定がまだのお店は年だけ、またはシリーズ名だけを書いています。「6人」などはその回に出たメンバーです。</p>
@@ -385,7 +414,7 @@ stay_inline: true
 </details></div>
 
 <h2>ジャンルと場所</h2>
-<figure class="fig"><img src="/assets/img/posts/sixtones-gourmet-matome/genre.svg" alt="お店のジャンルと場所：その他32軒、和食18軒、カフェ17軒、中華7軒、焼肉7軒、食事6軒、居酒屋4軒、ラーメン4軒、スイーツ3軒。東京都内は港区12軒、新宿区8軒、墨田区・渋谷区・中央区が7軒ずつ、世田谷区・品川区が4軒ずつなど。東京の外は神奈川県8軒（横浜市が中心）、静岡県6軒（熱海市3軒など）、埼玉県3軒、シンガポール3軒、愛知県・栃木県・群馬県・石川県・大阪府が2軒ずつ、北海道・千葉県・山梨県・京都府・奈良県が1軒ずつ" width="420" height="806" loading="lazy" decoding="async"><figcaption>この記事の98軒を数えました（ジャンルは推しグルメ巡礼MAPの分類）</figcaption></figure>
+<figure class="fig"><img src="/assets/img/posts/sixtones-gourmet-matome/genre.svg" alt="お店のジャンルと場所（110軒）：その他33軒、和食21軒、カフェ19軒、中華8軒、焼肉8軒、食事7軒、ラーメン6軒、居酒屋5軒、スイーツ3軒。東京都63軒、神奈川県8軒、静岡県7軒、群馬県7軒、大阪府6軒、北海道3軒、埼玉県3軒、シンガポール3軒、愛知県2軒。東京では港区12軒、新宿区8軒、墨田区7軒、渋谷区7軒、中央区7軒" width="420" height="806" loading="lazy" decoding="async"><figcaption>この記事の110軒を数えました（ジャンルは推しグルメ巡礼MAPの分類）</figcaption></figure>
 
 <h2>はじめて見るならこの4本</h2>
 <p>SixTONESの公式YouTubeチャンネルから、企画の違う4本を選びました（タップすると再生します）。</p>
@@ -397,7 +426,7 @@ stay_inline: true
 </div>
 
 <h2>エリアで巡るなら</h2>
-<figure class="fig"><img src="/assets/img/posts/sixtones-gourmet-matome/wards.svg" alt="お店の場所の図。東京23区は1区＝1マスの地図で、港区12軒、新宿区8軒、墨田区7軒、渋谷区7軒、中央区7軒など。23区の外は神奈川県8軒、東京の市部・島4軒、埼玉県3軒、千葉県1軒、そのほかの道府県23軒" width="420" height="666" loading="lazy" decoding="async"><figcaption>この記事のお店を区・地域ごとに数えた図。東京23区は1区＝1マス（位置はおおよそ）</figcaption></figure>
+<figure class="fig"><img src="/assets/img/posts/sixtones-gourmet-matome/wards.svg" alt="お店の場所の図。東京23区は1区＝1マスの地図で、港区12軒、新宿区8軒、墨田区7軒、渋谷区7軒、中央区7軒など。23区の外は神奈川県8軒、東京の市部・島4軒、埼玉県3軒、千葉県1軒、そのほかの道府県35軒" width="420" height="666" loading="lazy" decoding="async"><figcaption>この記事のお店を区・地域ごとに数えた図。東京23区は1区＝1マス（位置はおおよそ）</figcaption></figure>
 <p>スタジオに料理が出ただけのお店は入れていません。行く前に各お店の公式情報で営業日を確かめてください。</p>
 <ul>
   <li><strong>押上（東京ソラマチ）</strong>：鼎泰豊 東京ソラマチ店・月島名物もんじゃ だるま ソラマチ店（どちらも押上〈スカイツリー前〉駅 徒歩2分）と、同じソラマチ4階のストロベリーマニア。2つの忘年会の会場がまとまっています。</li>
@@ -412,12 +441,15 @@ stay_inline: true
   <li><strong>横浜</strong>：上海小籠包専門店 鵬天閣（元町・中華街駅 徒歩5分）・龍海飯店（同 徒歩2分）・香港飲茶専門店 西遊記と、赤レンガ倉庫のLA COCORICO（馬車道駅 徒歩14分）。</li>
   <li><strong>熱海</strong>：『6SixTONES』の網元丸福・桜井商店（熱海駅前の商店街）と、CODA ROSSA（伊豆多賀駅 徒歩10分）。</li>
   <li><strong>名古屋</strong>：くるみ 新栄店（栄駅 徒歩8分）と、同じ東区の牛追道中。2つの打ち上げの会場です。</li>
+  <li><strong>伊香保（群馬）</strong>：『ヒルナンデス！』の「女将3ツ星グルメ」で髙地優吾が訪れた花山うどん 伊香保石段店・SARA'S terrace Arraiya・炭焼き酒場 ぶんきち・いけや・いなり寿司専門店CON。</li>
+  <li><strong>大阪・ミナミ</strong>：『ラヴィット！』の道頓堀ロケの神戸牛和ノ宮 道頓堀本店・金龍ラーメン 道頓堀店・純喫茶アメリカンと、『大阪おっさんぽ』の夫婦善哉（難波1丁目）。</li>
+  <li><strong>札幌</strong>：らーめん とめ治（北区）とどんぐり 大通店（中央区大通西）。</li>
   <li><strong>秩父</strong>：阿左美冷蔵 金崎本店（上長瀞駅 徒歩9分）、きのこの里 鈴加園。</li>
 </ul>
 
 <div class="pf-cta">
   <p>SixTONESのお店を、地図でぜんぶ見る</p>
-  <span>この記事の98軒のほかにも、SixTONESのお店を地図で探せます。行きたいお店は保存して、巡礼の計画に。</span>
+  <span>この記事の110軒のほかにも、SixTONESのお店を地図で探せます。行きたいお店は保存して、巡礼の計画に。</span>
   <a class="btn" href="/shops/?g=sixtones&amp;view=map">地図でSixTONESのお店を見る</a>
 </div>
 <p><a href="{{ site.data.group_ix.sixtones.u }}">SixTONESのお店一覧（グループのページ）</a>もどうぞ。</p>

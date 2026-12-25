@@ -76,8 +76,8 @@ courses:
   - hihijets-4822ccb7-20240211
   - hihijets-3bb3a601-20240218
   labels:
-  - もんなか がっちゃん's C
-  - ブルーボトルコーヒー 清澄白
+  - "もんなか がっちゃん's CAFE"
+  - "ブルーボトルコーヒー 清澄白河"
   - teiOUT
   legs:
   - ''
@@ -125,7 +125,11 @@ summary:
 
 <!-- stops:1 -->
 <ol class="stops">
+  <li><a href="/shops/hihijets-19eeb329-20240211/"><b>もんなか がっちゃん&#x27;s CAFE</b><span>江東区冬木／井上瑞稀・作間龍斗</span></a><small>次のお店まで直線で約0.3km</small></li>
+  <li><a href="/shops/hihijets-4822ccb7-20240211/"><b>ブルーボトルコーヒー 清澄白河</b><span>江東区平野／井上瑞稀・作間龍斗</span></a><small>次のお店まで直線で約0.2km</small></li>
+  <li><a href="/shops/hihijets-3bb3a601-20240218/"><b>teiOUT</b><span>江東区平野／髙橋優斗・橋本涼・猪狩蒼弥</span></a></li>
 </ol>
+<p class="note">距離はお店どうしの直線距離です。営業日は各お店の公式情報で確かめてください。</p>
 <!-- /stops -->
 
 {% include stay-inline.html %}

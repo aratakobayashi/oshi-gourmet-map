@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 3856" width="420" height="3856" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
-<rect width="420" height="3856" rx="18" fill="#F7F3EC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 4834" width="420" height="4834" font-family="'Hiragino Sans','Noto Sans CJK JP','Noto Sans JP',sans-serif">
+<rect width="420" height="4834" rx="18" fill="#F7F3EC"/>
 <text x="20" y="42" font-size="21" font-weight="800" fill="#241F1A" font-family="'Hiragino Mincho ProN','Noto Serif CJK JP','Noto Serif JP',serif">Hey! Say! JUMPの聖地 年表</text>
 <text x="20" y="64" font-size="12" fill="#6B6258">放送日の古い順。（ ）は番組、いたジャン＝いただきハイジャンプ</text>
-<line x1="86" y1="88" x2="86" y2="3830" stroke="#ef4444" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>
+<line x1="86" y1="88" x2="86" y2="4808" stroke="#ef4444" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>
 <text x="70" y="112" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2015</text>
 <text x="70" y="129" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
 <circle cx="86" cy="107" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
@@ -47,222 +47,292 @@
 <text x="70" y="706" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2017</text>
 <text x="70" y="723" font-size="12" text-anchor="end" fill="#6B6258">2月</text>
 <circle cx="86" cy="701" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="682" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<rect x="104" y="682" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
 <text x="118" y="706" font-size="16" font-weight="800" fill="#241F1A">女子会スイーツ（いたジャン）</text>
 <text x="118" y="728" font-size="12.5" fill="#ef4444">Bee 新宿店・2BOUZE・丸子峠鯛焼き屋</text>
-<text x="70" y="808" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2017</text>
-<text x="70" y="825" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
-<circle cx="86" cy="803" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="784" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="808" font-size="16" font-weight="800" fill="#241F1A">イノ調（めざましテレビ）</text>
-<text x="118" y="830" font-size="12.5" fill="#ef4444">もやし・All About My Croquette・</text>
-<text x="118" y="848" font-size="12.5" fill="#ef4444">MUSHROOM TOKYO</text>
-<text x="70" y="910" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2017</text>
-<text x="70" y="927" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="905" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="886" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="910" font-size="16" font-weight="800" fill="#241F1A">メレンゲの気持ち</text>
-<text x="118" y="932" font-size="12.5" fill="#ef4444">味芳斎・孔家飯店・GOOD LUCK CURRY・</text>
-<text x="118" y="950" font-size="12.5" fill="#ef4444">スタジオに料理の4軒</text>
-<text x="70" y="1012" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2017</text>
-<text x="70" y="1029" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
-<circle cx="86" cy="1007" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="988" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1012" font-size="16" font-weight="800" fill="#241F1A">イノ調・鍋（めざまし）</text>
-<text x="118" y="1034" font-size="12.5" fill="#ef4444">あくとり代官 鍋之進・黒太鼓 池袋店・</text>
-<text x="118" y="1052" font-size="12.5" fill="#ef4444">七色てまりうた</text>
-<text x="70" y="1114" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1131" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="1109" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1090" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1114" font-size="16" font-weight="800" fill="#241F1A">そっくり絶景（いたジャン）</text>
-<text x="118" y="1136" font-size="12.5" fill="#ef4444">堂ヶ島食堂</text>
-<text x="70" y="1198" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1215" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="1193" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1174" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1198" font-size="16" font-weight="800" fill="#241F1A">伊豆箱根ツーリング</text>
-<text x="118" y="1220" font-size="12.5" fill="#ef4444">箱根ベーカリー・山六ひもの店・</text>
-<text x="118" y="1238" font-size="12.5" fill="#ef4444">伊豆高原ビールなど5軒</text>
-<text x="70" y="1300" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1317" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="1295" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1276" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1300" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！新大久保</text>
-<text x="118" y="1322" font-size="12.5" fill="#ef4444">BWCAFE・TAK CAFE・Snowy Village・</text>
-<text x="118" y="1340" font-size="12.5" fill="#ef4444">チョルドゥンノム</text>
-<text x="70" y="1402" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1419" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="1397" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1378" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1402" font-size="16" font-weight="800" fill="#241F1A">房総サイクリング</text>
-<text x="118" y="1424" font-size="12.5" fill="#ef4444">海鮮茶屋 活き活き亭</text>
-<text x="70" y="1486" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1503" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
-<circle cx="86" cy="1481" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1462" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1486" font-size="16" font-weight="800" fill="#241F1A">グルメ刑事（いたジャン）</text>
-<text x="118" y="1508" font-size="12.5" fill="#ef4444">亀戸餃子・ひき肉少年・路地裏・うな達</text>
-<text x="70" y="1570" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1587" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="1565" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1546" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1570" font-size="16" font-weight="800" fill="#241F1A">イノ調（めざましテレビ）</text>
-<text x="118" y="1592" font-size="12.5" fill="#ef4444">築地本願寺カフェ Tsumugi・寺カフェ</text>
-<text x="70" y="1654" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1671" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="1649" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1630" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1654" font-size="16" font-weight="800" fill="#241F1A">川越特集 前編</text>
-<text x="118" y="1676" font-size="12.5" fill="#ef4444">大玉や・龜屋 本店・</text>
-<text x="118" y="1694" font-size="12.5" fill="#ef4444">鐘撞堂下 田中屋など8軒</text>
-<text x="70" y="1756" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
-<text x="70" y="1773" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="1751" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1732" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1756" font-size="16" font-weight="800" fill="#241F1A">川越特集 後編</text>
-<text x="118" y="1778" font-size="12.5" fill="#ef4444">まことや・餃子菜館 大八・</text>
-<text x="118" y="1796" font-size="12.5" fill="#ef4444">松本製菓など7軒</text>
-<text x="70" y="1858" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2019</text>
-<text x="70" y="1875" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="1853" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1834" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1858" font-size="16" font-weight="800" fill="#241F1A">からあげブラックジャック</text>
-<text x="118" y="1880" font-size="12.5" fill="#ef4444">腹八分目・もりやま 学芸大学店・</text>
-<text x="118" y="1898" font-size="12.5" fill="#ef4444">とり多津</text>
-<text x="70" y="1960" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="1977" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="1955" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="1936" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="1960" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 日本橋</text>
-<text x="118" y="1982" font-size="12.5" fill="#ef4444">REWILD OUTDO OR TOKYO</text>
-<text x="70" y="2044" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="2061" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="2039" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2020" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2044" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！しなの鉄道</text>
-<text x="118" y="2066" font-size="12.5" fill="#ef4444">お食事処やまへい</text>
-<text x="70" y="2128" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
-<text x="70" y="2145" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="2123" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2104" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2128" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 横浜</text>
-<text x="118" y="2150" font-size="12.5" fill="#ef4444">THE YOKOHAMA BAY</text>
-<text x="70" y="2212" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2229" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
-<circle cx="86" cy="2207" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2188" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2212" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 川越</text>
-<text x="118" y="2234" font-size="12.5" fill="#ef4444">Mrs hamburger 川越</text>
-<text x="70" y="2296" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2313" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
-<circle cx="86" cy="2291" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2272" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2296" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 相模原</text>
-<text x="118" y="2318" font-size="12.5" fill="#ef4444">やきとり本舗・</text>
-<text x="118" y="2336" font-size="12.5" fill="#ef4444">鳥忠さがみの亭 相模原店</text>
-<text x="70" y="2398" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2415" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="2393" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2374" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2398" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 木更津</text>
-<text x="118" y="2420" font-size="12.5" fill="#ef4444">宝家</text>
-<text x="70" y="2482" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2499" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
-<circle cx="86" cy="2477" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2458" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2482" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 浅草</text>
-<text x="118" y="2504" font-size="12.5" fill="#ef4444">鮮魚・天麩羅 ならさか・</text>
-<text x="118" y="2522" font-size="12.5" fill="#ef4444">おにぎり浅草宿六</text>
-<text x="70" y="2584" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2601" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="2579" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2560" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2584" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 柴又</text>
-<text x="118" y="2606" font-size="12.5" fill="#ef4444">もんじゃ と陸</text>
-<text x="70" y="2668" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
-<text x="70" y="2685" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
-<circle cx="86" cy="2663" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2644" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2668" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！駿豆線</text>
-<text x="118" y="2690" font-size="12.5" fill="#ef4444">うなぎ桜家</text>
-<text x="70" y="2752" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="2769" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
-<circle cx="86" cy="2747" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2728" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2752" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 十条</text>
-<text x="118" y="2774" font-size="12.5" fill="#ef4444">餃餃者大衆酒場 十条店</text>
-<text x="70" y="2836" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="2853" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="2831" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2812" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2836" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！修学旅行 京都</text>
-<text x="118" y="2858" font-size="12.5" fill="#ef4444">うなぎ四代目菊川 京都ポルタ店</text>
-<text x="70" y="2920" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="2937" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
-<circle cx="86" cy="2915" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2896" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="2920" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！箱根登山電車</text>
-<text x="118" y="2942" font-size="12.5" fill="#ef4444">HAKONE PICNIC</text>
-<text x="70" y="3004" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
-<text x="70" y="3021" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
-<circle cx="86" cy="2999" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="2980" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3004" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！修学旅行 松島</text>
-<text x="118" y="3026" font-size="12.5" fill="#ef4444">丼松島</text>
-<text x="70" y="3088" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="3105" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="3083" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3064" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3088" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！木更津</text>
-<text x="118" y="3110" font-size="12.5" fill="#ef4444">わっぱ茶屋 かわな</text>
-<text x="70" y="3172" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
-<text x="70" y="3189" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="3167" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3148" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3172" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！レイクタウン</text>
-<text x="118" y="3194" font-size="12.5" fill="#ef4444">ドトール珈琲店レイクタウンmori店・</text>
-<text x="118" y="3212" font-size="12.5" fill="#ef4444">利久食堂 イオンレイクタウンkaze店</text>
-<text x="70" y="3274" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="3291" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="3269" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3250" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3274" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！桃の節句</text>
-<text x="118" y="3296" font-size="12.5" fill="#ef4444">回転火鍋 なべ丸 上野本店</text>
-<text x="70" y="3358" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="3375" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
-<circle cx="86" cy="3353" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3334" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3358" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！箱根</text>
-<text x="118" y="3380" font-size="12.5" fill="#ef4444">BOX BURGER 箱根湯本</text>
-<text x="70" y="3442" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="3459" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
-<circle cx="86" cy="3437" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3418" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3442" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！ランキング 浅草</text>
-<text x="118" y="3464" font-size="12.5" fill="#ef4444">江戸肉割烹さゝや 浅草</text>
-<text x="70" y="3526" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="3543" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="3521" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3502" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3526" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！山手線</text>
-<text x="118" y="3548" font-size="12.5" fill="#ef4444">小林食堂</text>
-<text x="70" y="3610" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="3627" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
-<circle cx="86" cy="3605" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3586" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3610" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！口コミ 軽井沢</text>
-<text x="118" y="3632" font-size="12.5" fill="#ef4444">信州十割そば てん 軽井沢</text>
-<text x="70" y="3694" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="3711" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
-<circle cx="86" cy="3689" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3670" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3694" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！ランキング 上野</text>
-<text x="118" y="3716" font-size="12.5" fill="#ef4444">翠雲 上野店</text>
-<text x="70" y="3778" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
-<text x="70" y="3795" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
-<circle cx="86" cy="3773" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
-<rect x="104" y="3754" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
-<text x="118" y="3778" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！口コミ 熱海</text>
-<text x="118" y="3800" font-size="12.5" fill="#ef4444">展望レトロ喫茶 桃山館</text>
+<text x="70" y="790" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2017</text>
+<text x="70" y="807" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="785" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="766" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="790" font-size="16" font-weight="800" fill="#241F1A">イノ調（めざましテレビ）</text>
+<text x="118" y="812" font-size="12.5" fill="#ef4444">もやし・All About My Croquette・</text>
+<text x="118" y="830" font-size="12.5" fill="#ef4444">MUSHROOM TOKYO</text>
+<text x="70" y="892" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2017</text>
+<text x="70" y="909" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="887" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="868" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="892" font-size="16" font-weight="800" fill="#241F1A">メレンゲの気持ち</text>
+<text x="118" y="914" font-size="12.5" fill="#ef4444">味芳斎・孔家飯店・GOOD LUCK CURRY・</text>
+<text x="118" y="932" font-size="12.5" fill="#ef4444">スタジオに料理の4軒</text>
+<text x="70" y="994" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2017</text>
+<text x="70" y="1011" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="989" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="970" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="994" font-size="16" font-weight="800" fill="#241F1A">イノ調・鍋（めざまし）</text>
+<text x="118" y="1016" font-size="12.5" fill="#ef4444">あくとり代官 鍋之進・黒太鼓 池袋店・</text>
+<text x="118" y="1034" font-size="12.5" fill="#ef4444">七色てまりうた</text>
+<text x="70" y="1096" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1113" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="1091" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1072" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1096" font-size="16" font-weight="800" fill="#241F1A">そっくり絶景（いたジャン）</text>
+<text x="118" y="1118" font-size="12.5" fill="#ef4444">堂ヶ島食堂</text>
+<text x="70" y="1180" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1197" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="1175" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1156" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1180" font-size="16" font-weight="800" fill="#241F1A">伊豆箱根ツーリング</text>
+<text x="118" y="1202" font-size="12.5" fill="#ef4444">箱根ベーカリー・山六ひもの店・</text>
+<text x="118" y="1220" font-size="12.5" fill="#ef4444">伊豆高原ビールなど5軒</text>
+<text x="70" y="1282" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1299" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="1277" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1258" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1282" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！新大久保</text>
+<text x="118" y="1304" font-size="12.5" fill="#ef4444">BWCAFE・TAK CAFE・Snowy Village・</text>
+<text x="118" y="1322" font-size="12.5" fill="#ef4444">チョルドゥンノム</text>
+<text x="70" y="1384" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1401" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="1379" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1360" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1384" font-size="16" font-weight="800" fill="#241F1A">房総サイクリング</text>
+<text x="118" y="1406" font-size="12.5" fill="#ef4444">海鮮茶屋 活き活き亭</text>
+<text x="70" y="1468" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1485" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="1463" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1444" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1468" font-size="16" font-weight="800" fill="#241F1A">グルメ刑事（いたジャン）</text>
+<text x="118" y="1490" font-size="12.5" fill="#ef4444">亀戸餃子・ひき肉少年・路地裏・うな達</text>
+<text x="70" y="1552" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1569" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="1547" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1528" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1552" font-size="16" font-weight="800" fill="#241F1A">イノ調（めざましテレビ）</text>
+<text x="118" y="1574" font-size="12.5" fill="#ef4444">築地本願寺カフェ Tsumugi・寺カフェ</text>
+<text x="70" y="1636" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1653" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="1631" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1612" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1636" font-size="16" font-weight="800" fill="#241F1A">川越特集 前編</text>
+<text x="118" y="1658" font-size="12.5" fill="#ef4444">大玉や・龜屋 本店・</text>
+<text x="118" y="1676" font-size="12.5" fill="#ef4444">鐘撞堂下 田中屋など8軒</text>
+<text x="70" y="1738" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2018</text>
+<text x="70" y="1755" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="1733" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1714" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1738" font-size="16" font-weight="800" fill="#241F1A">川越特集 後編</text>
+<text x="118" y="1760" font-size="12.5" fill="#ef4444">まことや・餃子菜館 大八・</text>
+<text x="118" y="1778" font-size="12.5" fill="#ef4444">松本製菓など7軒</text>
+<text x="70" y="1840" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2019</text>
+<text x="70" y="1857" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="1835" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1816" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1840" font-size="16" font-weight="800" fill="#241F1A">からあげブラックジャック</text>
+<text x="118" y="1862" font-size="12.5" fill="#ef4444">腹八分目・もりやま 学芸大学店・</text>
+<text x="118" y="1880" font-size="12.5" fill="#ef4444">とり多津</text>
+<text x="70" y="1942" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
+<text x="70" y="1959" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="1937" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="1918" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="1942" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 日本橋</text>
+<text x="118" y="1964" font-size="12.5" fill="#ef4444">REWILD OUTDO OR TOKYO</text>
+<text x="70" y="2026" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
+<text x="70" y="2043" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="2021" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2002" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2026" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！しなの鉄道</text>
+<text x="118" y="2048" font-size="12.5" fill="#ef4444">お食事処やまへい</text>
+<text x="70" y="2110" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2022</text>
+<text x="70" y="2127" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="2105" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2086" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2110" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 横浜</text>
+<text x="118" y="2132" font-size="12.5" fill="#ef4444">THE YOKOHAMA BAY</text>
+<text x="70" y="2194" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2211" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<circle cx="86" cy="2189" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2170" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2194" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 川越</text>
+<text x="118" y="2216" font-size="12.5" fill="#ef4444">Mrs hamburger 川越</text>
+<text x="70" y="2278" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2295" font-size="12" text-anchor="end" fill="#6B6258">5月</text>
+<circle cx="86" cy="2273" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2254" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2278" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 相模原</text>
+<text x="118" y="2300" font-size="12.5" fill="#ef4444">やきとり本舗・</text>
+<text x="118" y="2318" font-size="12.5" fill="#ef4444">鳥忠さがみの亭 相模原店</text>
+<text x="70" y="2380" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2397" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="2375" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2356" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2380" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 木更津</text>
+<text x="118" y="2402" font-size="12.5" fill="#ef4444">宝家</text>
+<text x="70" y="2464" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2481" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="2459" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2440" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2464" font-size="16" font-weight="800" fill="#241F1A">スクール革命！ 浜松</text>
+<text x="118" y="2486" font-size="12.5" fill="#ef4444">石松餃子 本店</text>
+<text x="70" y="2548" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2565" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="2543" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2524" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2548" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 浅草</text>
+<text x="118" y="2570" font-size="12.5" fill="#ef4444">鮮魚・天麩羅 ならさか・</text>
+<text x="118" y="2588" font-size="12.5" fill="#ef4444">おにぎり浅草宿六</text>
+<text x="70" y="2650" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2667" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="2645" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2626" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2650" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 柴又</text>
+<text x="118" y="2672" font-size="12.5" fill="#ef4444">もんじゃ と陸</text>
+<text x="70" y="2734" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2023</text>
+<text x="70" y="2751" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="2729" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2710" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2734" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！駿豆線</text>
+<text x="118" y="2756" font-size="12.5" fill="#ef4444">うなぎ桜家</text>
+<text x="70" y="2818" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="2835" font-size="12" text-anchor="end" fill="#6B6258">1月</text>
+<circle cx="86" cy="2813" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2794" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2818" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！一番探し 十条</text>
+<text x="118" y="2840" font-size="12.5" fill="#ef4444">餃餃者大衆酒場 十条店</text>
+<text x="70" y="2902" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="2919" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="2897" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2878" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2902" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！修学旅行 京都</text>
+<text x="118" y="2924" font-size="12.5" fill="#ef4444">うなぎ四代目菊川 京都ポルタ店</text>
+<text x="70" y="2986" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="3003" font-size="12" text-anchor="end" fill="#6B6258">4月</text>
+<circle cx="86" cy="2981" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="2962" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="2986" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！箱根登山電車</text>
+<text x="118" y="3008" font-size="12.5" fill="#ef4444">HAKONE PICNIC</text>
+<text x="70" y="3070" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2024</text>
+<text x="70" y="3087" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="3065" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3046" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3070" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！修学旅行 松島</text>
+<text x="118" y="3092" font-size="12.5" fill="#ef4444">丼松島</text>
+<text x="70" y="3154" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="3171" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="3149" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3130" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3154" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！木更津</text>
+<text x="118" y="3176" font-size="12.5" fill="#ef4444">わっぱ茶屋 かわな</text>
+<text x="70" y="3238" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="3255" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="3233" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3214" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3238" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！レイクタウン</text>
+<text x="118" y="3260" font-size="12.5" fill="#ef4444">ドトール珈琲店レイクタウンmori店・</text>
+<text x="118" y="3278" font-size="12.5" fill="#ef4444">利久食堂 イオンレイクタウンkaze店</text>
+<text x="70" y="3340" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2025</text>
+<text x="70" y="3357" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="3335" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3316" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3340" font-size="16" font-weight="800" fill="#241F1A">ゴチになります26</text>
+<text x="118" y="3362" font-size="12.5" fill="#ef4444">BEACHEND CAFE</text>
+<text x="70" y="3424" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="3441" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="3419" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3400" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3424" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！桃の節句</text>
+<text x="118" y="3446" font-size="12.5" fill="#ef4444">回転火鍋 なべ丸 上野本店</text>
+<text x="70" y="3508" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="3525" font-size="12" text-anchor="end" fill="#6B6258">3月</text>
+<circle cx="86" cy="3503" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3484" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3508" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！箱根</text>
+<text x="118" y="3530" font-size="12.5" fill="#ef4444">BOX BURGER 箱根湯本</text>
+<text x="70" y="3592" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="3609" font-size="12" text-anchor="end" fill="#6B6258">6月</text>
+<circle cx="86" cy="3587" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3568" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3592" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！ランキング 浅草</text>
+<text x="118" y="3614" font-size="12.5" fill="#ef4444">江戸肉割烹さゝや 浅草</text>
+<text x="70" y="3676" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="3693" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="3671" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3652" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3676" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！山手線</text>
+<text x="118" y="3698" font-size="12.5" fill="#ef4444">小林食堂</text>
+<text x="70" y="3760" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="3777" font-size="12" text-anchor="end" fill="#6B6258">7月</text>
+<circle cx="86" cy="3755" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3736" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3760" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！口コミ 軽井沢</text>
+<text x="118" y="3782" font-size="12.5" fill="#ef4444">信州十割そば てん 軽井沢</text>
+<text x="70" y="3844" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="3861" font-size="12" text-anchor="end" fill="#6B6258">8月</text>
+<circle cx="86" cy="3839" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3820" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3844" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！ランキング 上野</text>
+<text x="118" y="3866" font-size="12.5" fill="#ef4444">翠雲 上野店</text>
+<text x="70" y="3928" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="3945" font-size="12" text-anchor="end" fill="#6B6258">9月</text>
+<circle cx="86" cy="3923" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3904" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="3928" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！口コミ 熱海</text>
+<text x="118" y="3950" font-size="12.5" fill="#ef4444">展望レトロ喫茶 桃山館</text>
+<text x="70" y="4012" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4029" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4007" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="3988" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4012" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！新宿</text>
+<text x="118" y="4034" font-size="12.5" fill="#ef4444">ZUZU 新宿御苑前店・cafe AALIYA</text>
+<text x="70" y="4096" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4113" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4091" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4072" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4096" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！山手線 原宿</text>
+<text x="118" y="4118" font-size="12.5" fill="#ef4444">コロンバン原宿サロン・ハンバーグとはん</text>
+<text x="118" y="4136" font-size="12.5" fill="#ef4444">ばーぐ</text>
+<text x="70" y="4198" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4215" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4193" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4174" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4198" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！山手線 代々木</text>
+<text x="118" y="4220" font-size="12.5" fill="#ef4444">BENE REGALO・nico・サンカク・TOKYOエ</text>
+<text x="118" y="4238" font-size="12.5" fill="#ef4444">ビフライほか</text>
+<text x="70" y="4300" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4317" font-size="12" text-anchor="end" fill="#6B6258">10月</text>
+<circle cx="86" cy="4295" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4276" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4300" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！レイクタウン</text>
+<text x="118" y="4322" font-size="12.5" fill="#ef4444">ヴィレッジヴァンガードダイナー・㐂久好</text>
+<text x="70" y="4384" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4401" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="4379" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4360" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4384" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！ウワサ調査</text>
+<text x="118" y="4406" font-size="12.5" fill="#ef4444">鉄板焼 THE 七海</text>
+<text x="70" y="4468" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4485" font-size="12" text-anchor="end" fill="#6B6258">11月</text>
+<circle cx="86" cy="4463" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4444" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4468" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！武蔵小山</text>
+<text x="118" y="4490" font-size="12.5" fill="#ef4444">ラ トリプレッタ・うなぎ亭 智・王様と</text>
+<text x="118" y="4508" font-size="12.5" fill="#ef4444">ストロベリーほか</text>
+<text x="70" y="4570" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4587" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="4565" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4546" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4570" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！口コミ 川崎大師</text>
+<text x="118" y="4592" font-size="12.5" fill="#ef4444">蕎麦膳 はやま・住吉</text>
+<text x="70" y="4654" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4671" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="4649" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4630" width="302" height="90" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4654" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！神楽坂</text>
+<text x="118" y="4676" font-size="12.5" fill="#ef4444">龍公亭・紀の善・CANAL CAFE・江戸名代</text>
+<text x="118" y="4694" font-size="12.5" fill="#ef4444">亜門</text>
+<text x="70" y="4756" font-size="15" font-weight="800" text-anchor="end" fill="#241F1A">2026</text>
+<text x="70" y="4773" font-size="12" text-anchor="end" fill="#6B6258">12月</text>
+<circle cx="86" cy="4751" r="7" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+<rect x="104" y="4732" width="302" height="72" rx="12" fill="#fff" stroke="#E2D9CC"/>
+<text x="118" y="4756" font-size="16" font-weight="800" fill="#241F1A">ヒルナンデス！木更津</text>
+<text x="118" y="4778" font-size="12.5" fill="#ef4444">利久・金子半之助・松戸富田製麺ほか</text>
 </svg>
