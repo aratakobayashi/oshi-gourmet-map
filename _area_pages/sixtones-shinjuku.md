@@ -28,6 +28,7 @@ siblings:
   - ["品川区", "/groups/sixtones/shinagawa/", 4]
   - ["東京", "/groups/sixtones/tokyo/", 63]
   - ["神奈川", "/groups/sixtones/kanagawa/", 8]
+  - ["群馬", "/groups/sixtones/gunma/", 7]
   - ["静岡", "/groups/sixtones/shizuoka/", 7]
   - ["大阪", "/groups/sixtones/osaka/", 6]
   - ["埼玉", "/groups/sixtones/saitama/", 3]
@@ -40,9 +41,9 @@ others:
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]
   - ["machichuka", "/groups/machichuka/shinjuku/", 19]
   - ["west", "/groups/west/shinjuku/", 17]
+  - ["heysayjump", "/groups/heysayjump/shinjuku/", 14]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shinjuku/", 14]
   - ["yonino", "/groups/yonino/shinjuku/", 12]
   - ["arashi", "/groups/arashi/shinjuku/", 12]
   - ["susuru", "/groups/susuru/shinjuku/", 12]
-  - ["gochi", "/groups/gochi/shinjuku/", 11]
 ---

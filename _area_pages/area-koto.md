@@ -1,16 +1,18 @@
 ---
 layout: area_hub
-title: "江東区の聖地巡礼・ロケ地グルメ176軒【2026年12月】｜29組の推し・番組"
-description: "【2026年12月時点】江東区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店176軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・夕焼け酒場・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "江東区の聖地巡礼・ロケ地グルメ178軒【2026年12月】｜30組の推し・番組"
+description: "【2026年12月時点】江東区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店178軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・夕焼け酒場・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "江東区"
 area_name: "江東区"
 permalink: /area/koto/
-shop_count: 176
+shop_count: 178
 stay_kw: "東京都江東区"
 stay_hj: "%93%8C%8B%9E%93s%8D%5D%93%8C%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "mazzel-88eff7ad-20261028"
+  - "mazzel-478bcf19-20261028"
   - "shuichi-2fa95a88-20260919"
   - "burari-74ec009d-20260829"
   - "haiji-689fc0b2-20260825"
@@ -33,8 +35,6 @@ ids:
   - "yonino-sanomiso-kameido"
   - "machichuka-563b430d-20250127"
   - "max_suzuki-4d671cfb-20241205"
-  - "burari-2157a214-20241130"
-  - "kattun-aburi-"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/koto/", 30]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/koto/", 30]
@@ -49,6 +49,7 @@ groups:
   - ["travisjapan", "/groups/travisjapan/koto/", 3]
   - ["naniwa", "/groups/naniwa/koto/", 3]
   - ["jinsei_saiko", "/groups/jinsei-saiko/koto/", 3]
+  - ["mazzel", "/shops/?g=mazzel&city=%E6%B1%9F%E6%9D%B1%E5%8C%BA", 2]
   - ["haiji", "/shops/?g=haiji&city=%E6%B1%9F%E6%9D%B1%E5%8C%BA", 2]
   - ["max_suzuki", "/shops/?g=max_suzuki&city=%E6%B1%9F%E6%9D%B1%E5%8C%BA", 2]
   - ["imp", "/groups/imp/koto/", 2]

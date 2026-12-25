@@ -20,6 +20,9 @@ lat: 35.674171
 lng: 139.766876
 members:
   - "ビートたけし"
+  - "NAOYA"
+  - "RAN"
 groups:
   - "jinsei_saiko"
+  - "mazzel"
 ---

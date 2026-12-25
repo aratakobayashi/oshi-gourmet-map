@@ -20,7 +20,7 @@ ids:
   - "chotokkyu-ed3e3827-20220819"
   - "chotokkyu-b170c172-20220617"
 siblings:
-  - ["神奈川", "/groups/chotokkyu/kanagawa/", 3]
+  - ["神奈川", "/groups/chotokkyu/kanagawa/", 7]
   - ["渋谷区", "/groups/chotokkyu/shibuya/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]

@@ -1,15 +1,19 @@
 ---
 layout: area_hub
-title: "栃木の聖地巡礼・ロケ地グルメ81軒【2026年12月】｜27組の推し・番組"
-description: "【2026年12月時点】栃木県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店81軒の聖地巡礼まとめ。多いのはSUSURU TV.・MAX鈴木・超ときめき♡宣伝部など。推し・駅・ジャンルで地図から探せます。"
+title: "栃木の聖地巡礼・ロケ地グルメ85軒【2026年12月】｜27組の推し・番組"
+description: "【2026年12月時点】栃木県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店85軒の聖地巡礼まとめ。多いのはSUSURU TV.・MAX鈴木・超ときめき♡宣伝部など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "栃木県"
 area_name: "栃木"
 permalink: /area/tochigi/
-shop_count: 81
+shop_count: 85
 stay_kw: "栃木"
 stay_hj: "%93%C8%96%D8"
 ids:
+  - "meshidora-ca09154d-20261108"
+  - "meshidora-262d5403-20261108"
+  - "meshidora-31eaa2e4-20261101"
+  - "meshidora-86521009-20261101"
   - "shinoken-8fc07e34-20260923"
   - "susuru-557256d3-20260913"
   - "susuru-90012c71-20260913"
@@ -30,20 +34,18 @@ ids:
   - "zousan-4188c2fa-20260623"
   - "machichuka-2cc447c5-20260615"
   - "max_suzuki-4bdafed2-20260606"
-  - "gyoza_tv-6c3862f5-20260606"
-  - "keytolit-5430db80-20260531"
-  - "susuru-80ee6605-20260528"
-  - "keytolit-aeffd844-20260517"
 groups:
   - ["susuru", "/groups/susuru/tochigi/", 12]
   - ["max_suzuki", "/groups/max-suzuki/tochigi/", 7]
   - ["tokisen", "/groups/tokisen/tochigi/", 7]
+  - ["meshidora", "/groups/meshidora/tochigi/", 5]
   - ["burari", "/groups/burari/tochigi/", 5]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/tochigi/", 4]
   - ["gyoza_tv", "/groups/gyoza-tv/tochigi/", 4]
   - ["jo1", "/groups/jo1/tochigi/", 4]
   - ["momoclo", "/groups/momoclo/tochigi/", 4]
   - ["snowman", "/groups/snowman/tochigi/", 4]
+  - ["naniwa", "/groups/naniwa/tochigi/", 3]
   - ["zousan", "/groups/zousan/tochigi/", 3]
   - ["machichuka", "/groups/machichuka/tochigi/", 3]
   - ["acees", "/groups/acees/tochigi/", 3]
@@ -54,10 +56,8 @@ groups:
   - ["kingprince", "/shops/?g=kingprince&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 2]
   - ["west", "/shops/?g=west&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 2]
   - ["shinoken", "/shops/?g=shinoken&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]
-  - ["meshidora", "/shops/?g=meshidora&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]
   - ["equal_love", "/shops/?g=equal_love&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]
   - ["timelesz", "/shops/?g=timelesz&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]
-  - ["naniwa", "/shops/?g=naniwa&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]
   - ["akb48", "/shops/?g=akb48&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]
   - ["jinsei_saiko", "/shops/?g=jinsei_saiko&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]
   - ["arashi", "/shops/?g=arashi&pref=%E6%A0%83%E6%9C%A8%E7%9C%8C", 1]

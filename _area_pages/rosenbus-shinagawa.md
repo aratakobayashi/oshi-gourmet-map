@@ -51,9 +51,9 @@ others:
   - ["burari", "/groups/burari/shinagawa/", 15]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shinagawa/", 12]
   - ["kingprince", "/groups/kingprince/shinagawa/", 11]
+  - ["heysayjump", "/groups/heysayjump/shinagawa/", 7]
   - ["niziu", "/groups/niziu/shinagawa/", 6]
   - ["arashi", "/groups/arashi/shinagawa/", 5]
   - ["susuru", "/groups/susuru/shinagawa/", 5]
   - ["harapeko_twins", "/groups/harapeko-twins/shinagawa/", 5]
-  - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/shinagawa/", 4]
 ---

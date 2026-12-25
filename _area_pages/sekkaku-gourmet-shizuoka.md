@@ -36,7 +36,7 @@ siblings:
   - ["栃木", "/groups/sekkaku-gourmet/tochigi/", 4]
   - ["島根", "/groups/sekkaku-gourmet/shimane/", 3]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]
   - ["shiyago", "/groups/shiyago/shizuoka/", 11]

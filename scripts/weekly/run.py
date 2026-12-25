@@ -108,6 +108,9 @@ def main():
             continue
         log(f'== {src.get("name", sid)}')
         try:
+            miss = [k for k in src.get('needs_env', []) if not os.environ.get(k)]
+            if miss:  # キーがないまま読むと、店を1軒も拾えないのに「OK」になり state も進んでしまう
+                raise RuntimeError('、'.join(miss) + ' が空（GitHub の Settings → Secrets and variables → Actions に登録）')
             mod = importlib.import_module(src['adapter'])
             r = mod.collect(src, state.get(sid, {}), log)
             for c in r['new']:
@@ -150,6 +153,8 @@ def main():
         open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8').write(summary + '\n')
     if os.environ.get('GITHUB_OUTPUT'):
         open(os.environ['GITHUB_OUTPUT'], 'a').write(f'added={0 if a.dry_run else len(added) + attached}\n')
+        failed = [r[1].split('（')[0] for r in results if r[2] != 'ok']
+        open(os.environ['GITHUB_OUTPUT'], 'a').write(f'failed={"・".join(failed)}\n')  # weekly-update.yml の check が赤くする
     if not a.dry_run:
         new_state['_updated'] = today()
         json.dump(new_state, open(STATE, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)

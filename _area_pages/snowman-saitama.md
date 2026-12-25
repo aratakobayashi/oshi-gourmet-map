@@ -42,7 +42,7 @@ others:
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]
-  - ["heysayjump", "/groups/heysayjump/saitama/", 19]
+  - ["heysayjump", "/groups/heysayjump/saitama/", 21]
   - ["zousan", "/groups/zousan/saitama/", 17]
   - ["gyoza_tv", "/groups/gyoza-tv/saitama/", 16]
   - ["shinoken", "/groups/shinoken/saitama/", 15]

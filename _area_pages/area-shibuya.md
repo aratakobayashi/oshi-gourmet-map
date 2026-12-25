@@ -1,16 +1,23 @@
 ---
 layout: area_hub
-title: "渋谷区の聖地巡礼・ロケ地グルメ510軒【2026年12月】｜71組の推し・番組"
-description: "【2026年12月時点】渋谷区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店510軒の聖地巡礼まとめ。多いのは人生最高レストラン・ぶらり途中下車の旅・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
+title: "渋谷区の聖地巡礼・ロケ地グルメ517軒【2026年12月】｜71組の推し・番組"
+description: "【2026年12月時点】渋谷区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店517軒の聖地巡礼まとめ。多いのは人生最高レストラン・ぶらり途中下車の旅・東京カフェちゃんねるなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "渋谷区"
 area_name: "渋谷区"
 permalink: /area/shibuya/
-shop_count: 510
+shop_count: 517
 stay_kw: "東京都渋谷区"
 stay_hj: "%93%8C%8B%9E%93s%8Fa%92J%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "heysayjump-51510b83-20261027"
+  - "heysayjump-93e4bf77-20261027"
+  - "heysayjump-82cc012f-20261027"
+  - "heysayjump-b1f857c6-20261027"
+  - "heysayjump-c0fd139e-20261027"
+  - "heysayjump-4ab72658-20261027"
+  - "heysayjump-171621ed-20261013"
   - "zousan-39056acb-20261009"
   - "mei-691376e8-20260914"
   - "haiji-0cccbe9e-20260906"
@@ -28,13 +35,6 @@ ids:
   - "jinsei_saiko-d0dc4321-20260711"
   - "haiji-fb102750-20260707"
   - "shuichi-1cefe0c3-20260628"
-  - "shiori-flamingo-20260514"
-  - "haiji-99e9f15e-20260430"
-  - "susuru-7bce0ebb-20260414"
-  - "jinsei_saiko-28965c5e-20260411"
-  - "susuru-f6442b0b-20260329"
-  - "rosenbus-d3f1575e-20260322"
-  - "jinsei_saiko-eadc54ab-20260321"
 groups:
   - ["jinsei_saiko", "/groups/jinsei-saiko/shibuya/", 74]
   - ["burari", "/groups/burari/shibuya/", 46]
@@ -43,6 +43,7 @@ groups:
   - ["rosenbus", "/groups/rosenbus/shibuya/", 20]
   - ["sakaba_horoki", "/groups/sakaba-horoki/shibuya/", 20]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shibuya/", 19]
+  - ["heysayjump", "/groups/heysayjump/shibuya/", 18]
   - ["harapeko_twins", "/groups/harapeko-twins/shibuya/", 17]
   - ["west", "/groups/west/shibuya/", 13]
   - ["gochi", "/groups/gochi/shibuya/", 13]
@@ -55,7 +56,6 @@ groups:
   - ["naniwa", "/groups/naniwa/shibuya/", 9]
   - ["snowman", "/groups/snowman/shibuya/", 9]
   - ["yonino", "/groups/yonino/shibuya/", 8]
-  - ["heysayjump", "/groups/heysayjump/shibuya/", 8]
   - ["haiji", "/groups/haiji/shibuya/", 7]
   - ["sixtones", "/groups/sixtones/shibuya/", 7]
   - ["zip", "/groups/zip/shibuya/", 7]

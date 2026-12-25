@@ -73,7 +73,7 @@ siblings:
   - ["港区", "/groups/machichuka/minato/", 8]
   - ["文京区", "/groups/machichuka/bunkyo/", 5]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]
   - ["shiyago", "/groups/shiyago/shizuoka/", 11]

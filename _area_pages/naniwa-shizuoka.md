@@ -1,12 +1,12 @@
 ---
-title: "なにわ男子の静岡（熱海）の聖地巡礼・ロケ地グルメ15軒【2026年12月】"
-description: "【2026年12月時点】なにわ男子が静岡県で訪れたお店15軒の聖地巡礼・ロケ地まとめ。熱海など、カフェ6軒・和食3軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "なにわ男子の静岡（熱海）の聖地巡礼・ロケ地グルメ16軒【2026年12月】"
+description: "【2026年12月時点】なにわ男子が静岡県で訪れたお店16軒の聖地巡礼・ロケ地まとめ。熱海など、カフェ6軒・和食4軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: naniwa
 area_kind: pref
 area: "静岡県"
 area_name: "静岡"
 permalink: /groups/naniwa/shizuoka/
-shop_count: 15
+shop_count: 16
 stay_kw: "静岡"
 stay_hj: "%90%C3%89%AA"
 ids:
@@ -14,6 +14,7 @@ ids:
   - "naniwa-7a9ca112-20241119"
   - "naniwa-a47465ac-202410"
   - "naniwa-9dadf389-20240905"
+  - "naniwa-83789ab5-20261210"
   - "naniwa-bonbonberry_atami_ho-20260327"
   - "naniwa-2c7cd0a3-20260327"
   - "naniwa-a9c8e6d3-20260327"
@@ -32,6 +33,7 @@ siblings:
   - ["埼玉", "/groups/naniwa/saitama/", 5]
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
+  - ["栃木", "/groups/naniwa/tochigi/", 3]
   - ["千葉", "/groups/naniwa/chiba/", 3]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]

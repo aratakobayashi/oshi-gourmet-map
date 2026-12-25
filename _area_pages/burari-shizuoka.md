@@ -53,7 +53,7 @@ siblings:
   - ["墨田区", "/groups/burari/sumida/", 5]
   - ["葛飾区", "/groups/burari/katsushika/", 4]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

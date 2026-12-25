@@ -19,17 +19,18 @@ ids:
   - "heysayjump-ceef2a90-"
   - "heysayjump-5f35bf24-"
 siblings:
+  - ["渋谷区", "/groups/heysayjump/shibuya/", 18]
+  - ["新宿区", "/groups/heysayjump/shinjuku/", 14]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
-  - ["渋谷区", "/groups/heysayjump/shibuya/", 8]
-  - ["新宿区", "/groups/heysayjump/shinjuku/", 8]
+  - ["品川区", "/groups/heysayjump/shinagawa/", 7]
   - ["台東区", "/groups/heysayjump/taito/", 6]
   - ["豊島区", "/groups/heysayjump/toshima/", 4]
   - ["目黒区", "/groups/heysayjump/meguro/", 3]
-  - ["東京", "/groups/heysayjump/tokyo/", 57]
-  - ["埼玉", "/groups/heysayjump/saitama/", 19]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
+  - ["東京", "/groups/heysayjump/tokyo/", 79]
+  - ["埼玉", "/groups/heysayjump/saitama/", 21]
+  - ["千葉", "/groups/heysayjump/chiba/", 11]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 11]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["千葉", "/groups/heysayjump/chiba/", 5]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/minato/", 84]
   - ["gochi", "/groups/gochi/minato/", 40]

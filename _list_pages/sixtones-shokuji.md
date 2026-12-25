@@ -11,8 +11,8 @@ group_bio: "SixTONES（ストーンズ）はSTARTO ENTERTAINMENTの6人組男性
 youtube_id: RtDfRvCiBEo
 related_genres:
   - sixtones-others
-  - sixtones-cafe
   - sixtones-washoku
+  - sixtones-cafe
 related_groups:
   - jinsei-saiko-shokuji
   - burari-shokuji

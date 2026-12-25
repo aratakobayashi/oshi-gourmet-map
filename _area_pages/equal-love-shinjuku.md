@@ -27,6 +27,7 @@ siblings:
   - ["広島", "/groups/equal-love/hiroshima/", 9]
   - ["石川", "/groups/equal-love/ishikawa/", 5]
   - ["京都", "/groups/equal-love/kyoto/", 4]
+  - ["埼玉", "/groups/equal-love/saitama/", 3]
   - ["沖縄", "/groups/equal-love/okinawa/", 3]
   - ["静岡", "/groups/equal-love/shizuoka/", 3]
 others:
@@ -37,9 +38,9 @@ others:
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/shinjuku/", 21]
   - ["machichuka", "/groups/machichuka/shinjuku/", 19]
   - ["west", "/groups/west/shinjuku/", 17]
+  - ["heysayjump", "/groups/heysayjump/shinjuku/", 14]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/shinjuku/", 14]
   - ["yonino", "/groups/yonino/shinjuku/", 12]
   - ["arashi", "/groups/arashi/shinjuku/", 12]
   - ["susuru", "/groups/susuru/shinjuku/", 12]
-  - ["gochi", "/groups/gochi/shinjuku/", 11]
 ---

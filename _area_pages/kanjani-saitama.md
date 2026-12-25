@@ -16,12 +16,15 @@ ids:
   - "kanjani-1ac04db5-20240222"
   - "ebe1f3a0"
 siblings:
-  - ["東京", "/groups/kanjani/tokyo/", 13]
+  - ["東京", "/groups/kanjani/tokyo/", 20]
+  - ["神奈川", "/groups/kanjani/kanagawa/", 11]
   - ["大阪", "/groups/kanjani/osaka/", 6]
-  - ["神奈川", "/groups/kanjani/kanagawa/", 4]
   - ["広島", "/groups/kanjani/hiroshima/", 3]
+  - ["熊本", "/groups/kanjani/kumamoto/", 3]
+  - ["山梨", "/groups/kanjani/yamanashi/", 3]
+  - ["中央区", "/groups/kanjani/chuo/", 6]
+  - ["千代田区", "/groups/kanjani/chiyoda/", 5]
   - ["港区", "/groups/kanjani/minato/", 3]
-  - ["千代田区", "/groups/kanjani/chiyoda/", 3]
   - ["台東区", "/groups/kanjani/taito/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
@@ -29,7 +32,7 @@ others:
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]
-  - ["heysayjump", "/groups/heysayjump/saitama/", 19]
+  - ["heysayjump", "/groups/heysayjump/saitama/", 21]
   - ["zousan", "/groups/zousan/saitama/", 17]
   - ["gyoza_tv", "/groups/gyoza-tv/saitama/", 16]
   - ["shinoken", "/groups/shinoken/saitama/", 15]

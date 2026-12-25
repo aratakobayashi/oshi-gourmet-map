@@ -14,11 +14,12 @@ ids:
   - "meshidora-39014d80-20260201"
   - "meshidora-d04013ad-20241102"
 siblings:
-  - ["千葉", "/groups/meshidora/chiba/", 11]
-  - ["埼玉", "/groups/meshidora/saitama/", 8]
-  - ["神奈川", "/groups/meshidora/kanagawa/", 6]
+  - ["千葉", "/groups/meshidora/chiba/", 20]
+  - ["神奈川", "/groups/meshidora/kanagawa/", 10]
+  - ["埼玉", "/groups/meshidora/saitama/", 10]
+  - ["茨城", "/groups/meshidora/ibaraki/", 7]
+  - ["栃木", "/groups/meshidora/tochigi/", 5]
   - ["群馬", "/groups/meshidora/gunma/", 4]
-  - ["茨城", "/groups/meshidora/ibaraki/", 4]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
   - ["burari", "/groups/burari/tokyo/", 485]

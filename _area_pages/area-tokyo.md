@@ -1,39 +1,39 @@
 ---
 layout: area_hub
-title: "東京の聖地巡礼・ロケ地グルメ5348軒【2026年12月】｜86組の推し・番組"
-description: "【2026年12月時点】東京都にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店5348軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "東京の聖地巡礼・ロケ地グルメ5383軒【2026年12月】｜86組の推し・番組"
+description: "【2026年12月時点】東京都にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店5383軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /area/tokyo/
-shop_count: 5348
+shop_count: 5383
 stay_kw: "東京"
 stay_hj: "%93%8C%8B%9E"
 ids:
   - "gochi-2640f6ca-20261224"
+  - "niziu-344b6f03-20261223"
+  - "niziu-bef3390f-20261223"
   - "burari-3f927e44-20261219"
   - "burari-ec9f65d1-20261219"
   - "burari-d300fb1d-20261212"
   - "machichuka-b0c5f773-20261207"
   - "gochi-7739318b-20261203"
+  - "heysayjump-326423f7-20261201"
+  - "heysayjump-f5d7cff3-20261201"
+  - "heysayjump-cd19d148-20261201"
+  - "heysayjump-0b9c4323-20261201"
   - "sakaba_horoki-dd72a5cb-20261130"
+  - "mazzel-c35c9952-20261125"
+  - "mazzel-92b24cdd-20261125"
+  - "mazzel-c3b47edf-20261125"
+  - "heysayjump-a76c8101-20261124"
+  - "heysayjump-a927a50c-20261124"
+  - "heysayjump-f005c2ec-20261124"
+  - "heysayjump-941c643e-20261124"
+  - "heysayjump-6796c106-20261124"
   - "sakaba_horoki-2da8f977-20261123"
   - "burari-86c3dfbc-20261121"
-  - "gochi-1b45375f-20261112"
-  - "sakaba_horoki-40c631f5-20261109"
-  - "burari-3847dbff-20261107"
-  - "sakaba_horoki-504bb59f-20261026"
-  - "gochi-73c88b93-20261022"
-  - "mazzel-4ced3d29-20261020"
-  - "mazzel-f46dfc8d-20261020"
-  - "mazzel-8c0a8369-20261020"
-  - "mazzel-060ef1b5-20261020"
-  - "mazzel-ea0ef2c5-20261020"
-  - "mazzel-e3d46218-20261020"
-  - "mazzel-61338382-20261020"
-  - "sakaba_horoki-56509168-20261019"
-  - "susuru-16269e0d-20261012"
-  - "gyoza_tv-bda5032c-20261010"
+  - "kanjani-73fc7623-20261119"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
   - ["burari", "/groups/burari/tokyo/", 485]
@@ -53,11 +53,11 @@ groups:
   - ["kingprince", "/groups/kingprince/tokyo/", 92]
   - ["naniwa", "/groups/naniwa/tokyo/", 88]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/tokyo/", 88]
+  - ["heysayjump", "/groups/heysayjump/tokyo/", 79]
   - ["yonino", "/shops/?g=yonino&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 71]
   - ["harapeko_twins", "/groups/harapeko-twins/tokyo/", 71]
   - ["snowman", "/groups/snowman/tokyo/", 64]
   - ["sixtones", "/groups/sixtones/tokyo/", 63]
-  - ["heysayjump", "/groups/heysayjump/tokyo/", 57]
   - ["shinoken", "/groups/shinoken/tokyo/", 51]
   - ["shuichi", "/groups/shuichi/tokyo/", 50]
   - ["equal_love", "/groups/equal-love/tokyo/", 45]
@@ -71,19 +71,20 @@ groups:
   - ["zip", "/groups/zip/tokyo/", 26]
   - ["ini", "/shops/?g=ini&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 24]
   - ["kinkikids", "/groups/kinkikids/tokyo/", 22]
+  - ["mazzel", "/groups/mazzel/tokyo/", 21]
+  - ["kanjani", "/groups/kanjani/tokyo/", 20]
   - ["agroup", "/groups/agroup/tokyo/", 20]
   - ["momoclo", "/groups/momoclo/tokyo/", 20]
   - ["kamaitachi", "/groups/kamaitachi/tokyo/", 20]
   - ["hihijets", "/groups/hihijets/tokyo/", 18]
   - ["travisjapan", "/groups/travisjapan/tokyo/", 14]
   - ["akb48", "/groups/akb48/tokyo/", 13]
-  - ["kanjani", "/groups/kanjani/tokyo/", 13]
   - ["kpop_andteam", "/groups/kpop-andteam/tokyo/", 12]
   - ["kismai", "/groups/kismai/tokyo/", 12]
   - ["neajoy", "/groups/neajoy/tokyo/", 11]
   - ["sakurazaka46", "/groups/sakurazaka46/tokyo/", 11]
   - ["notme", "/groups/notme/tokyo/", 10]
-  - ["mazzel", "/groups/mazzel/tokyo/", 9]
+  - ["niziu", "/shops/?g=niziu&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 9]
   - ["gyoza_tv", "/groups/gyoza-tv/tokyo/", 9]
   - ["chotokkyu", "/groups/chotokkyu/tokyo/", 9]
   - ["kpop_enhypen", "/shops/?g=kpop_enhypen&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 9]
@@ -92,7 +93,6 @@ groups:
   - ["ginga", "/groups/ginga/tokyo/", 8]
   - ["kpop_straykids", "/groups/kpop-straykids/tokyo/", 8]
   - ["hinatazaka46", "/groups/hinatazaka46/tokyo/", 7]
-  - ["niziu", "/shops/?g=niziu&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 7]
   - ["lilkansai", "/groups/lilkansai/tokyo/", 6]
   - ["kimura", "/groups/kimura/tokyo/", 6]
   - ["numberi", "/groups/numberi/tokyo/", 6]
@@ -122,18 +122,18 @@ groups:
   - ["shonen_ninja", "/shops/?g=shonen_ninja&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 1]
   - ["morningmusume", "/shops/?g=morningmusume&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 1]
 subs:
-  - ["渋谷区", "/area/shibuya/", 510]
+  - ["渋谷区", "/area/shibuya/", 517]
   - ["港区", "/area/minato/", 488]
-  - ["新宿区", "/area/shinjuku/", 431]
-  - ["中央区", "/area/chuo/", 337]
-  - ["千代田区", "/area/chiyoda/", 321]
+  - ["新宿区", "/area/shinjuku/", 436]
+  - ["中央区", "/area/chuo/", 346]
+  - ["千代田区", "/area/chiyoda/", 323]
+  - ["台東区", "/area/taito/", 319]
   - ["世田谷区", "/area/setagaya/", 319]
-  - ["台東区", "/area/taito/", 314]
   - ["目黒区", "/area/meguro/", 229]
   - ["豊島区", "/area/toshima/", 202]
-  - ["品川区", "/area/shinagawa/", 189]
+  - ["品川区", "/area/shinagawa/", 194]
   - ["杉並区", "/area/suginami/", 181]
-  - ["江東区", "/area/koto/", 176]
+  - ["江東区", "/area/koto/", 178]
   - ["大田区", "/area/ota/", 164]
   - ["墨田区", "/area/sumida/", 127]
   - ["葛飾区", "/area/katsushika/", 125]

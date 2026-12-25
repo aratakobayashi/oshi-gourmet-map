@@ -1,5 +1,5 @@
 {
- "_説明": "週1回の自動更新（scripts/weekly/run.py）が読む情報源。adapter は scripts/weekly/<adapter>.py。enabled を false にすると止まる。lookback_days は前回読んだ日より何日前から読み直すか（店ページが後から埋まる回を拾い直す。足し済みの店は merge_candidates.py が重複として外す）。",
+ "_説明": "週1回の自動更新（scripts/weekly/run.py）が読む情報源。adapter は scripts/weekly/<adapter>.py。enabled を false にすると止まる。lookback_days は前回読んだ日より何日前から読み直すか（店ページが後から埋まる回を拾い直す。足し済みの店は merge_candidates.py が重複として外す）。needs_env のキーが空のときは読まずに「失敗」と出す（state も進めないので、キーを入れた次の回に拾い直す）。",
  "sources": [
   {
    "id": "machichuka",
@@ -42,6 +42,7 @@
   {
    "id": "meshidora",
    "adapter": "meshidora",
+   "needs_env": ["HOTPEPPER_API_KEY"],
    "name": "メシドラ（日本テレビ articles.js。MCとゲストが訪れた店をホットペッパーAPIで1軒に決める。STARTO のゲストはそのグループにも）",
    "enabled": true,
    "lookback_days": 14
@@ -56,6 +57,7 @@
   {
    "id": "hirunan",
    "adapter": "hirunan",
+   "needs_env": ["HOTPEPPER_API_KEY"],
    "name": "ヒルナンデス!（日本テレビ articles.js。STARTO のメンバーが出たロケのコーナーの店をホットペッパーAPIで1軒に決める）",
    "enabled": true,
    "lookback_days": 14
@@ -63,6 +65,7 @@
   {
    "id": "youtube",
    "adapter": "youtube",
+   "needs_env": ["YOUTUBE_API_KEY", "HOTPEPPER_API_KEY"],
    "name": "YouTube チャンネルの説明文",
    "enabled": true,
    "_channels_の書き方": "channel_id（UC…）・name（表示用）・group（_data/groups.json にあるID）・format（credit_hotpepper＝「撮影協力」の店名をホットペッパーAPIで1軒に決める / name_address＝説明文に「店名：」「住所：」の行がある。name_label・address_label で見出しの言葉を正規表現で変えられる）・members（「出演」の行がないときの出演者）・skip_title（題名がこれに当たる動画は読まない。正規表現）。書式が分からないチャンネルは format を空にしておくと、Summary に「書式が未設定」と出るだけで何も足さない。",

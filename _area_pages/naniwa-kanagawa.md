@@ -20,11 +20,12 @@ ids:
   - "naniwa-kosugi_grill_market-20240517"
 siblings:
   - ["東京", "/groups/naniwa/tokyo/", 88]
-  - ["静岡", "/groups/naniwa/shizuoka/", 15]
+  - ["静岡", "/groups/naniwa/shizuoka/", 16]
   - ["大阪", "/groups/naniwa/osaka/", 10]
   - ["埼玉", "/groups/naniwa/saitama/", 5]
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
+  - ["栃木", "/groups/naniwa/tochigi/", 3]
   - ["千葉", "/groups/naniwa/chiba/", 3]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]

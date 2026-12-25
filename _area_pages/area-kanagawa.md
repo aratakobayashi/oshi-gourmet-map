@@ -1,39 +1,39 @@
 ---
 layout: area_hub
-title: "神奈川の聖地巡礼・ロケ地グルメ957軒【2026年12月】｜53組の推し・番組"
-description: "【2026年12月時点】神奈川県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店957軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・はいじぃ迷作劇場・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
+title: "神奈川の聖地巡礼・ロケ地グルメ972軒【2026年12月】｜53組の推し・番組"
+description: "【2026年12月時点】神奈川県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店972軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・はいじぃ迷作劇場・ぶらり途中下車の旅など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "神奈川県"
 area_name: "神奈川"
 permalink: /area/kanagawa/
-shop_count: 957
+shop_count: 972
 stay_kw: "神奈川"
 stay_hj: "%90_%93%DE%90%EC"
 ids:
   - "sakaba_horoki-15e4dede-20261207"
   - "sakaba_horoki-358bffbc-20261207"
+  - "meshidora-48da47a5-20261206"
+  - "meshidora-e00c5b0b-20261206"
+  - "meshidora-07628adb-20261206"
+  - "meshidora-4e33c0c1-20261206"
+  - "heysayjump-6aa319c8-20261201"
+  - "chotokkyu-6ca150c8-20261111"
+  - "chotokkyu-3857ad0f-20261111"
   - "machichuka-ae94e562-20261109"
   - "machichuka-2f48a393-20261109"
   - "machichuka-98b29f7a-20261109"
   - "machichuka-51997062-20261026"
   - "burari-3da8109e-20261024"
+  - "chotokkyu-439dbecd-20261014"
+  - "chotokkyu-e46281fe-20261014"
   - "haiji-b6fe2e40-20261011"
   - "haiji-3e3076bc-20261010"
-  - "haiji-24d3524c-20261007"
-  - "max_suzuki-d05a2fa8-20261006"
-  - "machichuka-74583bdc-20261005"
-  - "machichuka-a607b535-20261005"
-  - "max_suzuki-2998f1aa-20261002"
-  - "haiji-cb6190cf-20260926"
-  - "haiji-5a077594-20260923"
-  - "zousan-6ea1f153-20260921"
-  - "haiji-fe10a17e-20260920"
-  - "susuru-4ecd59e4-20260918"
-  - "haiji-921e7321-20260912"
-  - "burari-686002a6-20260912"
-  - "haiji-c67bb9cb-20260908"
-  - "machichuka-8736e23f-20260907"
-  - "machichuka-1f39b486-20260907"
+  - "kanjani-5603625c-20261009"
+  - "kanjani-0fa2b640-20261009"
+  - "kanjani-1cc7efbc-20261009"
+  - "kanjani-c2cc9e24-20261009"
+  - "kanjani-f105fe8e-20261009"
+  - "kanjani-5a421fee-20261009"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/kanagawa/", 156]
   - ["haiji", "/groups/haiji/kanagawa/", 133]
@@ -51,9 +51,11 @@ groups:
   - ["kingprince", "/groups/kingprince/kanagawa/", 14]
   - ["momoclo", "/groups/momoclo/kanagawa/", 13]
   - ["equal_love", "/groups/equal-love/kanagawa/", 12]
+  - ["heysayjump", "/groups/heysayjump/kanagawa/", 11]
+  - ["kanjani", "/groups/kanjani/kanagawa/", 11]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/kanagawa/", 11]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/kanagawa/", 11]
-  - ["heysayjump", "/groups/heysayjump/kanagawa/", 9]
+  - ["meshidora", "/groups/meshidora/kanagawa/", 10]
   - ["jo1", "/groups/jo1/kanagawa/", 9]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/kanagawa/", 8]
   - ["naniwa", "/groups/naniwa/kanagawa/", 8]
@@ -62,10 +64,10 @@ groups:
   - ["snowman", "/groups/snowman/kanagawa/", 8]
   - ["sixtones", "/groups/sixtones/kanagawa/", 8]
   - ["shiyago", "/groups/shiyago/kanagawa/", 8]
+  - ["chotokkyu", "/groups/chotokkyu/kanagawa/", 7]
   - ["harapeko_twins", "/groups/harapeko-twins/kanagawa/", 7]
   - ["shiori", "/groups/shiori/kanagawa/", 7]
   - ["shinoken", "/groups/shinoken/kanagawa/", 6]
-  - ["meshidora", "/groups/meshidora/kanagawa/", 6]
   - ["sannen_shokutaro", "/groups/sannen-shokutaro/kanagawa/", 6]
   - ["shuichi", "/groups/shuichi/kanagawa/", 5]
   - ["kismai", "/groups/kismai/kanagawa/", 5]
@@ -73,10 +75,8 @@ groups:
   - ["shojikisanpo", "/groups/shojikisanpo/kanagawa/", 5]
   - ["kpop_ive", "/shops/?g=kpop_ive&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 5]
   - ["gyoza_tv", "/groups/gyoza-tv/kanagawa/", 4]
-  - ["kanjani", "/groups/kanjani/kanagawa/", 4]
   - ["neajoy", "/groups/neajoy/kanagawa/", 4]
   - ["agroup", "/groups/agroup/kanagawa/", 4]
-  - ["chotokkyu", "/groups/chotokkyu/kanagawa/", 3]
   - ["yonino", "/groups/yonino/kanagawa/", 3]
   - ["travisjapan", "/groups/travisjapan/kanagawa/", 3]
   - ["mazzel", "/shops/?g=mazzel&pref=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C", 2]

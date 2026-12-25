@@ -16,11 +16,12 @@ ids:
   - "naniwa-850336c2-20260606"
 siblings:
   - ["東京", "/groups/naniwa/tokyo/", 88]
-  - ["静岡", "/groups/naniwa/shizuoka/", 15]
+  - ["静岡", "/groups/naniwa/shizuoka/", 16]
   - ["大阪", "/groups/naniwa/osaka/", 10]
   - ["神奈川", "/groups/naniwa/kanagawa/", 8]
   - ["埼玉", "/groups/naniwa/saitama/", 5]
   - ["愛知", "/groups/naniwa/aichi/", 4]
+  - ["栃木", "/groups/naniwa/tochigi/", 3]
   - ["千葉", "/groups/naniwa/chiba/", 3]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]

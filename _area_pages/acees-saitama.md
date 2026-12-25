@@ -22,6 +22,7 @@ ids:
   - "acees-6e1a4909-20260716"
 siblings:
   - ["静岡", "/groups/acees/shizuoka/", 4]
+  - ["山梨", "/groups/acees/yamanashi/", 4]
   - ["栃木", "/groups/acees/tochigi/", 3]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
@@ -29,11 +30,11 @@ others:
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]
-  - ["heysayjump", "/groups/heysayjump/saitama/", 19]
+  - ["heysayjump", "/groups/heysayjump/saitama/", 21]
   - ["zousan", "/groups/zousan/saitama/", 17]
   - ["gyoza_tv", "/groups/gyoza-tv/saitama/", 16]
   - ["shinoken", "/groups/shinoken/saitama/", 15]
   - ["max_suzuki", "/groups/max-suzuki/saitama/", 14]
   - ["haiji", "/groups/haiji/saitama/", 10]
-  - ["snowman", "/groups/snowman/saitama/", 9]
+  - ["meshidora", "/groups/meshidora/saitama/", 10]
 ---

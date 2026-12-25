@@ -17,11 +17,12 @@ ids:
   - "naniwa-6826556b-20230721"
 siblings:
   - ["東京", "/groups/naniwa/tokyo/", 88]
-  - ["静岡", "/groups/naniwa/shizuoka/", 15]
+  - ["静岡", "/groups/naniwa/shizuoka/", 16]
   - ["大阪", "/groups/naniwa/osaka/", 10]
   - ["神奈川", "/groups/naniwa/kanagawa/", 8]
   - ["愛知", "/groups/naniwa/aichi/", 4]
   - ["京都", "/groups/naniwa/kyoto/", 4]
+  - ["栃木", "/groups/naniwa/tochigi/", 3]
   - ["千葉", "/groups/naniwa/chiba/", 3]
   - ["港区", "/groups/naniwa/minato/", 10]
   - ["渋谷区", "/groups/naniwa/shibuya/", 9]
@@ -40,7 +41,7 @@ others:
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]
-  - ["heysayjump", "/groups/heysayjump/saitama/", 19]
+  - ["heysayjump", "/groups/heysayjump/saitama/", 21]
   - ["zousan", "/groups/zousan/saitama/", 17]
   - ["gyoza_tv", "/groups/gyoza-tv/saitama/", 16]
   - ["shinoken", "/groups/shinoken/saitama/", 15]

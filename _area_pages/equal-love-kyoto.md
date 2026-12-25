@@ -19,6 +19,7 @@ siblings:
   - ["神奈川", "/groups/equal-love/kanagawa/", 12]
   - ["広島", "/groups/equal-love/hiroshima/", 9]
   - ["石川", "/groups/equal-love/ishikawa/", 5]
+  - ["埼玉", "/groups/equal-love/saitama/", 3]
   - ["沖縄", "/groups/equal-love/okinawa/", 3]
   - ["静岡", "/groups/equal-love/shizuoka/", 3]
   - ["渋谷区", "/groups/equal-love/shibuya/", 10]

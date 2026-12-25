@@ -9,6 +9,7 @@ shop_count: 6
 youtube_id: Y_lfEl-H5gc
 related_genres:
   - chotokkyu-washoku
+  - chotokkyu-shokuji
 related_groups:
   - tokyo-cafe-ch-cafe
   - katappashi-kissa-cafe

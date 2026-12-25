@@ -19,6 +19,7 @@ siblings:
   - ["広島", "/groups/equal-love/hiroshima/", 9]
   - ["石川", "/groups/equal-love/ishikawa/", 5]
   - ["京都", "/groups/equal-love/kyoto/", 4]
+  - ["埼玉", "/groups/equal-love/saitama/", 3]
   - ["沖縄", "/groups/equal-love/okinawa/", 3]
   - ["渋谷区", "/groups/equal-love/shibuya/", 10]
   - ["台東区", "/groups/equal-love/taito/", 6]
@@ -27,7 +28,7 @@ siblings:
   - ["港区", "/groups/equal-love/minato/", 4]
   - ["豊島区", "/groups/equal-love/toshima/", 3]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

@@ -15,17 +15,18 @@ ids:
   - "heysayjump-ec693043-"
   - "heysayjump-7b3cff12-"
 siblings:
+  - ["渋谷区", "/groups/heysayjump/shibuya/", 18]
+  - ["新宿区", "/groups/heysayjump/shinjuku/", 14]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
-  - ["渋谷区", "/groups/heysayjump/shibuya/", 8]
-  - ["新宿区", "/groups/heysayjump/shinjuku/", 8]
   - ["港区", "/groups/heysayjump/minato/", 7]
+  - ["品川区", "/groups/heysayjump/shinagawa/", 7]
   - ["台東区", "/groups/heysayjump/taito/", 6]
   - ["豊島区", "/groups/heysayjump/toshima/", 4]
-  - ["東京", "/groups/heysayjump/tokyo/", 57]
-  - ["埼玉", "/groups/heysayjump/saitama/", 19]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
+  - ["東京", "/groups/heysayjump/tokyo/", 79]
+  - ["埼玉", "/groups/heysayjump/saitama/", 21]
+  - ["千葉", "/groups/heysayjump/chiba/", 11]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 11]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["千葉", "/groups/heysayjump/chiba/", 5]
 others:
   - ["jinsei_saiko", "/groups/jinsei-saiko/meguro/", 29]
   - ["tokyo_cafe_ch", "/groups/tokyo-cafe-ch/meguro/", 26]

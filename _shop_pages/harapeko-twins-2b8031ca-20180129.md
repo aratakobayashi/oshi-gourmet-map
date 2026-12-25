@@ -21,6 +21,8 @@ lat: 35.619114
 lng: 139.70488
 members:
   - "はらぺこツインズ"
+  - "有岡大貴"
 groups:
   - "harapeko_twins"
+  - "heysayjump"
 ---

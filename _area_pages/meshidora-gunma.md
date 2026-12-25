@@ -15,10 +15,11 @@ ids:
   - "meshidora-4e46e0b4-20240713"
   - "meshidora-0cc4a1c2-20231007"
 siblings:
-  - ["千葉", "/groups/meshidora/chiba/", 11]
-  - ["埼玉", "/groups/meshidora/saitama/", 8]
-  - ["神奈川", "/groups/meshidora/kanagawa/", 6]
-  - ["茨城", "/groups/meshidora/ibaraki/", 4]
+  - ["千葉", "/groups/meshidora/chiba/", 20]
+  - ["神奈川", "/groups/meshidora/kanagawa/", 10]
+  - ["埼玉", "/groups/meshidora/saitama/", 10]
+  - ["茨城", "/groups/meshidora/ibaraki/", 7]
+  - ["栃木", "/groups/meshidora/tochigi/", 5]
   - ["東京", "/groups/meshidora/tokyo/", 3]
 others:
   - ["zousan", "/groups/zousan/gunma/", 22]
@@ -26,6 +27,7 @@ others:
   - ["max_suzuki", "/groups/max-suzuki/gunma/", 11]
   - ["shinoken", "/groups/shinoken/gunma/", 11]
   - ["susuru", "/groups/susuru/gunma/", 9]
+  - ["sixtones", "/groups/sixtones/gunma/", 7]
   - ["kodoku_no_gurume", "/groups/kodoku-no-gurume/gunma/", 6]
   - ["haiji", "/groups/haiji/gunma/", 6]
   - ["burari", "/groups/burari/gunma/", 5]

@@ -16,9 +16,10 @@ ids:
   - "naniwa-b4071bf9-20220114"
 siblings:
   - ["埼玉", "/groups/acees/saitama/", 10]
+  - ["山梨", "/groups/acees/yamanashi/", 4]
   - ["栃木", "/groups/acees/tochigi/", 3]
 others:
-  - ["naniwa", "/groups/naniwa/shizuoka/", 15]
+  - ["naniwa", "/groups/naniwa/shizuoka/", 16]
   - ["machichuka", "/groups/machichuka/shizuoka/", 15]
   - ["sekkaku_gourmet", "/groups/sekkaku-gourmet/shizuoka/", 12]
   - ["rosenbus", "/groups/rosenbus/shizuoka/", 11]

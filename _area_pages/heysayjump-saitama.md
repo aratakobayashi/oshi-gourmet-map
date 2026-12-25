@@ -1,18 +1,20 @@
 ---
-title: "Hey! Say! JUMPの埼玉（川越・越谷）の聖地巡礼・ロケ地グルメ19軒【2026年12月】"
-description: "【2026年12月時点】Hey! Say! JUMPが埼玉県で訪れたお店19軒の聖地巡礼・ロケ地まとめ。川越・越谷など、スイーツ8軒・食事4軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "Hey! Say! JUMPの埼玉（川越・越谷）の聖地巡礼・ロケ地グルメ21軒【2026年12月】"
+description: "【2026年12月時点】Hey! Say! JUMPが埼玉県で訪れたお店21軒の聖地巡礼・ロケ地まとめ。川越・越谷など、スイーツ8軒・食事5軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: heysayjump
 area_kind: pref
 area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/heysayjump/saitama/
-shop_count: 19
+shop_count: 21
 stay_kw: "埼玉"
 stay_hj: "%8D%E9%8B%CA"
 ids:
+  - "heysayjump-29a2a1f4-20261027"
   - "heysayjump-50128187-20250729"
   - "heysayjump-fecce96b-20250729"
   - "heysayjump-a35ecd50-20230418"
+  - "heysayjump-260fcdc2-20261027"
   - "heysayjump-0b963b6e-20181124"
   - "heysayjump-243a0b6a-20181124"
   - "heysayjump-6760425c-20181124"
@@ -30,14 +32,15 @@ ids:
   - "heysayjump-300a1c2c-20181110"
   - "heysayjump-eea6c892-20181110"
 siblings:
-  - ["東京", "/groups/heysayjump/tokyo/", 57]
-  - ["神奈川", "/groups/heysayjump/kanagawa/", 9]
+  - ["東京", "/groups/heysayjump/tokyo/", 79]
+  - ["千葉", "/groups/heysayjump/chiba/", 11]
+  - ["神奈川", "/groups/heysayjump/kanagawa/", 11]
   - ["静岡", "/groups/heysayjump/shizuoka/", 8]
-  - ["千葉", "/groups/heysayjump/chiba/", 5]
+  - ["渋谷区", "/groups/heysayjump/shibuya/", 18]
+  - ["新宿区", "/groups/heysayjump/shinjuku/", 14]
   - ["中央区", "/groups/heysayjump/chuo/", 12]
-  - ["渋谷区", "/groups/heysayjump/shibuya/", 8]
-  - ["新宿区", "/groups/heysayjump/shinjuku/", 8]
   - ["港区", "/groups/heysayjump/minato/", 7]
+  - ["品川区", "/groups/heysayjump/shinagawa/", 7]
   - ["台東区", "/groups/heysayjump/taito/", 6]
   - ["豊島区", "/groups/heysayjump/toshima/", 4]
   - ["目黒区", "/groups/heysayjump/meguro/", 3]
@@ -53,5 +56,5 @@ others:
   - ["max_suzuki", "/groups/max-suzuki/saitama/", 14]
   - ["acees", "/groups/acees/saitama/", 10]
   - ["haiji", "/groups/haiji/saitama/", 10]
-  - ["snowman", "/groups/snowman/saitama/", 9]
+  - ["meshidora", "/groups/meshidora/saitama/", 10]
 ---
