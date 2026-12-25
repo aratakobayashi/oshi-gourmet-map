@@ -1,0 +1,43 @@
+{
+ "slug": "mazzel-kyocera-dome-osaka-2027-06",
+ "group": "mazzel",
+ "tour": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+ "official_url": "https://mazzel.tokyo/tour/final_mission",
+ "checked_at": "2026-12-25",
+ "sources": [
+  {
+   "label": "MAZZEL公式（ドームツアー特設サイト：日程・会場・席の種類・申し込みの決まり）",
+   "url": "https://mazzel.tokyo/tour/final_mission"
+  },
+  {
+   "label": "MAZZEL公式（ドームツアー開催決定のお知らせ）",
+   "url": "https://mazzel.tokyo/news/5832/"
+  },
+  {
+   "label": "モデルプレス（初ドームツアーの発表）",
+   "url": "https://mdpr.jp/music/detail/4899174"
+  }
+ ],
+ "venue_key": "kyocera-dome-osaka",
+ "venue_official": "京セラドーム大阪",
+ "pref": "大阪府",
+ "dates": [
+  "2027-06-05",
+  "2027-06-06"
+ ],
+ "times": {},
+ "note": "時刻・注意事項・グッズは未発表（NOTES・MERCHANDISE は COMING SOON）。特設サイトのFAQは2026年アリーナツアーのもの",
+ "tickets": [
+  {
+   "name": "チケット最速先行",
+   "start": "",
+   "end": "",
+   "who": "対象は未発表",
+   "what": "席の種類はSS席・一般指定席・着席指定席・注釈指定席",
+   "url": "https://mazzel.tokyo/news/5832/",
+   "note": "2027年1月中旬から受付が始まる予定です"
+  }
+ ],
+ "tickets_note": "1人1公演4枚まで。3歳以上はチケットが必要で、3歳未満は入れません。同行者は会員でなくても申し込めます（SS席だけは、買う人も同行者もファンクラブ「MUZEUM」か「B-Town」の会員に限られます）。着席指定席は、小さな子どもや年配の人など座ったまま見たい人のための席、注釈指定席は、出演者や演出が見えにくい・音が聞き取りにくいことがある席です。",
+ "public_note": "MAZZEL初のドームツアーで、6月5日（土）・6日（日）は、発表されている日程ではツアーの最後の2公演です。公演の注意事項とグッズは、2026年12月25日時点ではまだ発表されていません。"
+}

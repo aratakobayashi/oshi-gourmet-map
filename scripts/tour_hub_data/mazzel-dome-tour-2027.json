@@ -1,0 +1,53 @@
+{
+ "slug": "mazzel-dome-tour-2027",
+ "group": "mazzel",
+ "series": "FINAL MISSION",
+ "series_long": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+ "title_core": "初ドームツアー2027「FINAL MISSION」",
+ "title_venues": "名古屋・東京・大阪",
+ "lives": [
+  "mazzel-vantelin-dome-nagoya-2027-05",
+  "mazzel-tokyo-dome-2027-05",
+  "mazzel-kyocera-dome-osaka-2027-06"
+ ],
+ "checked_at": "2026-12-25",
+ "first_live": "mazzel-first-live",
+ "lead": "MAZZEL（マーゼル）の『FINAL MISSION: MAZZEL DOME TOUR 2027』は、グループ初のドームツアーです。2027年5月4日のバンテリンドーム ナゴヤから、東京ドーム、6月6日の京セラドーム大阪まで、3会場・6公演。2026年12月23日、熊本城ホールで開かれたファンミーティングツアーの最終公演の生配信で発表されました（<a href=\"https://mdpr.jp/music/detail/4899174\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。日程とチケットの受付、会場ごとの近い宿と近くの聖地をこのページにまとめます",
+ "nagoya_note": "開場・開演の時刻はまだ発表されていません。発表されたらこのページに足します。",
+ "goods": [
+  [
+   "ツアーのグッズ",
+   "まだ発表されていません（特設サイトのグッズの欄は「COMING SOON」）",
+   "https://mazzel.tokyo/tour/final_mission"
+  ],
+  [
+   "公式ペンライト",
+   "「MAZZEL OFFICIAL LIGHT BAND」。手首につけるリストバンド型（公式ショップでは2026年12月25日時点で売り切れ）",
+   "https://bmsg.shop/products/mazzel-official-light-band"
+  ]
+ ],
+ "setlists": [],
+ "setlist_pending": "ツアーは2027年5月4日のバンテリンドーム ナゴヤからです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "sources": [
+  [
+   "MAZZEL公式（FINAL MISSION: MAZZEL DOME TOUR 2027 特設サイト）",
+   "https://mazzel.tokyo/tour/final_mission"
+  ],
+  [
+   "MAZZEL公式（ドームツアー開催決定のお知らせ）",
+   "https://mazzel.tokyo/news/5832/"
+  ],
+  [
+   "モデルプレス（初ドームツアーの発表）",
+   "https://mdpr.jp/music/detail/4899174"
+  ],
+  [
+   "Real Sound（初ドームツアーの発表・メンバーのコメント）",
+   "https://realsound.jp/2026/12/post-2626214.html"
+  ],
+  [
+   "BMSG SHOP（公式ペンライト）",
+   "https://bmsg.shop/products/mazzel-official-light-band"
+  ]
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "slug": "mazzel-first-live",
+ "group": "mazzel",
+ "name": "MAZZEL",
+ "kana": "マーゼル",
+ "aka": "マーゼル",
+ "color": "#9333ea",
+ "checked_at": "2026-12-25",
+ "title": "MAZZEL（マーゼル）ライブ初参戦ガイド｜ペンライト・応援グッズの決まり・定番曲・席の種類・初ドームツアー2027",
+ "description": "MAZZEL（マーゼル）のライブにはじめて行く人のために、公式の案内と大手報道で確かめたことをまとめました。初のドームツアー『FINAL MISSION: MAZZEL DOME TOUR 2027』（バンテリンドーム ナゴヤ 5月4日・5日、東京ドーム 5月19日・20日、京セラドーム大阪 6月5日・6日）の日程、席の種類、公式ペンライト、応援グッズの決まり、2つのツアーで共通して歌われた定番曲、予習の動画、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "バンテリンドーム ナゴヤ",
+   "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+   "venue_key": "vantelin-dome-nagoya",
+   "dates": [
+    "2027-05-04",
+    "2027-05-05"
+   ],
+   "src": "https://mazzel.tokyo/tour/final_mission"
+  },
+  {
+   "label": "東京ドーム",
+   "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+   "venue_key": "tokyo-dome",
+   "dates": [
+    "2027-05-19",
+    "2027-05-20"
+   ],
+   "src": "https://mazzel.tokyo/tour/final_mission"
+  },
+  {
+   "label": "京セラドーム大阪",
+   "title": "FINAL MISSION: MAZZEL DOME TOUR 2027",
+   "venue_key": "kyocera-dome-osaka",
+   "dates": [
+    "2027-06-05",
+    "2027-06-06"
+   ],
+   "src": "https://mazzel.tokyo/tour/final_mission"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'mazzel-dome-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}\">MAZZEL初ドームツアー2027「FINAL MISSION」まとめ（日程・チケット・宿）</a>",
+ "tour_page_word": "ドームツアー",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'mazzel-dome-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">MAZZELドームツアー2027まとめ「チケットの受付」</a>",
+ "intro": "MAZZEL（マーゼル）のライブに、はじめて行く人のためのページです。席の種類、応援グッズの決まり、ペンライト、定番曲、予習の動画、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。ドームツアーの注意事項はまだ発表されていないので、直前のファンミーティングツアー（2026年10〜12月）の公式の決まりを参考に載せ、そのつど書き分けています。",
+ "entry_lead": "ドームツアーの入場のしかたは、<strong>まだ発表されていません</strong>。直前のツアーのチケットは<a href=\"https://anypass.jp/\" target=\"_blank\" rel=\"noopener\">AnyPASS</a>アプリの電子チケットでした。",
+ "three": [
+  [
+   "席は4種類・1人4枚まで",
+   "SS席・一般指定席・着席指定席・注釈指定席。3歳以上はチケットが必要で、3歳未満は入れない（ドームツアーの公式サイト）"
+  ],
+  [
+   "スマホを準備しておく",
+   "直前のツアーはAnyPASSの電子チケットだけ。申し込んだ電話番号のスマホに届き、同行者にはアプリで分ける形だった（ファンミーティングの公式サイト）"
+  ],
+  [
+   "応援は公式グッズだけ",
+   "直前のツアーでは、公式に売っているもの以外の応援グッズ（うちわ・ペンライトなど）は使えなかった（ファンミーティングの公式サイト）"
+  ]
+ ],
+ "three_more": {
+  "q": "同行者がファンクラブの会員でないときは？",
+  "a": "ドームツアーは、会員でない同行者の分も申し込めます。SS席だけは、買う人も同行者もファンクラブ「MUZEUM」か「B-Town」の会員に限られます（ドームツアーの公式サイトより）。"
+ },
+ "flow": [
+  [
+   "2027年1月中旬",
+   "チケットの最速先行",
+   "受付が始まる予定（公式のお知らせ）。対象や期間は続報待ち"
+  ],
+  [
+   "前日まで",
+   "アプリと持ち物",
+   "入場のしかたが発表されたら、電子チケットのアプリを入れておく。同行者の分も早めに分ける"
+  ],
+  [
+   "{open}",
+   "入場",
+   "開場の時刻は未発表。ドームは入口（ゲート）が多いので、チケットのゲート番号を先に見ておく"
+  ],
+  [
+   "{start}",
+   "開演",
+   "開演の時刻は未発表。撮影・録音は、主催者が許可を案内したときだけ（直前のツアーの決まり）"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻も未発表。初のアリーナツアーは約2時間半だった（THE FIRST TIMES）。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "phone",
+   "スマホ（電子チケットを申し込んだ電話番号のもの）"
+  ],
+  [
+   "battery",
+   "モバイルバッテリー"
+  ],
+  [
+   "id",
+   "本人確認書類（顔写真付き）"
+  ],
+  [
+   "light",
+   "公式ペンライト"
+  ],
+  [
+   "towel",
+   "公式タオル"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "ドームツアーの席の種類です（<a href=\"https://mazzel.tokyo/tour/final_mission\" target=\"_blank\" rel=\"noopener\">公式の特設サイト</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "SS席",
+   "オリジナルグッズの特典つき（当日、会場で渡される）。買う人も同行者もファンクラブ「MUZEUM」か「B-Town」の会員だけ"
+  ],
+  [
+   "一般指定席",
+   "ふつうの指定席"
+  ],
+  [
+   "着席指定席",
+   "小さな子どもや年配の人など、座ったまま見たい人のための席"
+  ],
+  [
+   "注釈指定席",
+   "機材の近くなどで、出演者や演出が見えにくい・音が聞き取りにくいことがある席"
+  ]
+ ],
+ "seats_note": "1人1公演4枚まで。公演ごとに申し込めます。3歳以上はチケットが必要で、3歳未満は入れません。",
+ "rules": {
+  "ng_items": [
+   "公式グッズでないペンライト",
+   "公式グッズでないうちわ",
+   "そのほか公式に売っていない応援グッズ"
+  ],
+  "ng_acts": [
+   "許可のない撮影・録画・録音",
+   "自分の席以外で見る",
+   "お酒を飲んでの入場",
+   "入待ち・出待ち",
+   "手紙・プレゼント・フラワースタンド（受け取りなし）"
+  ],
+  "ok": [
+   "主催者が案内したときだけ、ステージを撮影できることがある",
+   "公式ペンライト・公式グッズでの応援"
+  ],
+  "note": "出典：<a href=\"https://mazzel.tokyo/tour/play_at_the_muzeum2/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式（2nd Fan Meeting -Play at the MUZEUM Vol.2- の注意事項）</a>。<strong>2026年秋のファンミーティングツアーの決まり</strong>で、ドームツアーの注意事項は2026年12月25日時点ではまだ発表されていません。"
+ },
+ "penlight": {
+  "heading": "ペンライト（公式ライトバンド）",
+  "text": "MAZZELの公式ペンライトは「MAZZEL OFFICIAL LIGHT BAND」です。<strong>手首につけるリストバンド型</strong>で、バンドを外して別売りのネックストラップをつけると、首から下げても使えます。ツアーやファンミーティングに合わせた色の、付け替えバンドも別に売られています。ドームツアーで新しいペンライトが出るかは、まだ発表されていません。",
+  "colors": [],
+  "modes": [
+   "手首につける",
+   "首から下げる（別売りのストラップ）",
+   "バンドの付け替え（別売り）"
+  ],
+  "note": "出典：<a href=\"https://bmsg.shop/products/mazzel-official-light-band\" target=\"_blank\" rel=\"noopener\">公式ショップ（OFFICIAL LIGHT BAND）</a>・<a href=\"https://bmsg.shop/products/mazzel-official-light-custom-band\" target=\"_blank\" rel=\"noopener\">公式ショップ（CUSTOM BAND）</a>。本体は2026年12月25日時点で売り切れです。"
+ },
+ "members": {
+  "list": [
+   "KAIRYU",
+   "NAOYA",
+   "RAN",
+   "SEITO",
+   "RYUKI",
+   "TAKUTO",
+   "HAYATO",
+   "EIKI"
+  ],
+  "colors": {},
+  "birth": {
+   "KAIRYU": "2000年10月22日",
+   "NAOYA": "2003年4月28日",
+   "RAN": "2002年8月23日",
+   "SEITO": "2001年12月26日",
+   "RYUKI": "2004年10月4日",
+   "TAKUTO": "1998年10月28日",
+   "HAYATO": "2005年1月1日",
+   "EIKI": "2001年12月6日"
+  },
+  "note": "並びと生年月日は<a href=\"https://mazzel.tokyo/profile/\" target=\"_blank\" rel=\"noopener\">公式プロフィール</a>より。メンバーカラーは公式サイトに案内がなく、大手報道でも確かめられませんでした。ファンの呼び名は「MUZE（ミューズ）」。くわしくは<a href=\"/guide/mazzel-profile/\">MAZZELのメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "MAZZELの公式サイトと公式YouTubeには、<strong>コールの案内やコール表は見当たりませんでした</strong>（2026年12月25日時点）。初のアリーナツアーでは、MCで客席に声出しを呼びかけたり、「Get Up And Dance」のコーラスを会場全体で歌ったりする場面が伝えられています（<a href=\"https://realsound.jp/2026/06/post-2422331.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。声出しの決まりは、ドームツアーの注意事項が出たら確かめてください。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で曲の流れを見ておくのが確実です。下の6本のうち3本は初のアリーナツアー、3本は2025年のツアーの映像です。",
+  "channel": "MAZZEL",
+  "videos": [
+   [
+    "vd4_d5r0OIQ",
+    "Get Up And Dance",
+    "1st Arena Tour 2026 より"
+   ],
+   [
+    "7ETzUN2mxS0",
+    "Only You",
+    "1st Arena Tour 2026 より"
+   ],
+   [
+    "B0-OaM9fmOs",
+    "So Strawberry",
+    "1st Arena Tour 2026 より"
+   ],
+   [
+    "LsG4PZe7fBQ",
+    "DANGER",
+    "2nd One Man Tour 2025 より"
+   ],
+   [
+    "OYWifAyndsE",
+    "King Kila Game",
+    "2nd One Man Tour 2025 より"
+   ],
+   [
+    "yVmZvKrL00w",
+    "Fantasy",
+    "2nd One Man Tour 2025 より"
+   ]
+  ]
+ },
+ "setlist": {
+  "top_label": "2025年と2026年のツアーの両方で歌われた曲（公式と大手報道のセットリストから）",
+  "intro": "2026年の初のアリーナツアー（6月7日 国立代々木競技場 第一体育館）と、2025年のツアー（8月24日 有明アリーナ）のセットリストを比べました。<strong>両方で歌われたのは16曲</strong>。ドームツアーで歌われるかは分かりませんが、予習の手がかりになります。",
+  "top": [
+   "J.O.K.E.R.",
+   "Vivid",
+   "CAME TO DANCE",
+   "to me",
+   "Seaside Story",
+   "Fantasy",
+   "I'm yours, You're mine",
+   "MAZQUERADE",
+   "Fire",
+   "K&K",
+   "HERO SUIT",
+   "MISSION",
+   "DANGER",
+   "King Kila Game",
+   "Parade",
+   "Our Life Is Always Right"
+  ],
+  "two": "「HERO SUIT」は2025年はSEITO・RYUKI・EIKIの3人、2026年は8人全員の版でした。2026年だけの曲では「BANQUET BANG」が始まりと終盤の2回、「The Voice」が最後に歌われています。",
+  "sets": [
+   {
+    "title": "1st Arena Tour 2026 “Shall we hit the Banquet?”（2026年6月7日 国立代々木競技場 第一体育館）",
+    "parts": [
+     [
+      "曲目",
+      "BANQUET BANG／MAZQUERADE／MAKERZ／Fire／Get Down／CAME TO DANCE／to me／T.O.P／Fantasy／I'm yours, You're mine／Trap／DANGER／K&K／HERO SUIT -All Members ver.-／J.O.K.E.R.／MISSION／Get Up And Dance／Parade／King Kila Game／So Strawberry／Only You／Clover／Our Life Is Always Right／Seaside Story／Vivid／BANQUET BANG／The Voice"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000823325/",
+     "最終公演"
+    ]
+   },
+   {
+    "title": "2nd One Man Tour 2025 “Royal Straight Flush”（2025年8月24日 有明アリーナ）",
+    "parts": [
+     [
+      "曲目",
+      "J.O.K.E.R.／Counterattack／Waterfall／Vivid／CAME TO DANCE／to me／Seaside Story／Fantasy／I'm yours, You're mine／ICE／MAZQUERADE／Fire／K&K／HERO SUIT／MISSION／DANGER／King Kila Game／Parade／Love Letter／Our Life Is Always Right／Holiday／King Kila Game × J.O.K.E.R. -Mashup-"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/news/0000726865/",
+     "ライブ映像作品の収録曲"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた初のアリーナツアーと2025年のツアー、直前のファンミーティングの様子です。",
+ "past": [
+  [
+   "初のアリーナツアー（2026年4〜6月・4都市11公演）",
+   "予定していた9公演が売り切れ、国立代々木競技場 第一体育館で2公演を追加。全27曲を約2時間半で披露した",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4794295"
+  ],
+  [
+   "円卓・トロッコ・火柱の演出",
+   "「BANQUET BANG」のMVと同じ円卓のセットで開演。トロッコで客席に近づく曲や、火柱・銀テープの演出も。後半はバンドの生演奏",
+   "Real Sound",
+   "https://realsound.jp/2026/06/post-2422331.html"
+  ],
+  [
+   "サプライズもある",
+   "6月7日の公演では、MVで共演したガチャピン・ムックが「Get Up And Dance」に登場。新曲「So Strawberry」も初めて披露した",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000823325/"
+  ],
+  [
+   "2025年のツアー（10都市17公演）",
+   "最後は有明アリーナ。「Vivid」「CAME TO DANCE」では二手に分かれてトロッコに乗り、会場を回った",
+   "Real Sound",
+   "https://realsound.jp/2025/08/post-2136936.html"
+  ],
+  [
+   "直前のファンミーティング（2026年10〜12月・20都市22公演）",
+   "全16曲とゲーム企画。12月23日の熊本城ホールの最終公演で、ドームツアーを発表した",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4899174"
+  ]
+ ],
+ "album": {
+  "title": "Banquet",
+  "text": "2026年4月8日に出た2枚目のアルバム『Banquet』です（<a href=\"https://mazzel.tokyo/discography/banquet/\" target=\"_blank\" rel=\"noopener\">公式のディスコグラフィ</a>）。初のアリーナツアーは、このアルバムの世界観をもとに作られました（<a href=\"https://www.thefirsttimes.jp/report/0000823325/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "tracks": [
+   "BANQUET BANG",
+   "J.O.K.E.R.",
+   "Get Up And Dance",
+   "T.O.P",
+   "King Kila Game",
+   "DANGER",
+   "MAKERZ",
+   "MAZQUERADE",
+   "Interlude ~Back On The Summer Day~",
+   "Seaside Story",
+   "Our Life Is Always Right",
+   "Clover",
+   "Only You",
+   "The Voice",
+   "HERO SUIT -All Members ver.-（ボーナストラック）"
+  ],
+  "live_songs": [
+   "BANQUET BANG",
+   "J.O.K.E.R.",
+   "Get Up And Dance",
+   "T.O.P",
+   "King Kila Game",
+   "DANGER",
+   "MAKERZ",
+   "MAZQUERADE",
+   "Seaside Story",
+   "Our Life Is Always Right",
+   "Clover",
+   "Only You",
+   "The Voice",
+   "HERO SUIT -All Members ver.-（ボーナストラック）"
+  ],
+  "note": "「ツアーで披露」は、アリーナツアーの最終公演のセットリスト（<a href=\"https://www.thefirsttimes.jp/report/0000823325/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）に入っていた曲です。このあと2026年10月21日にシングル『Touch』も出ています。アリーナツアーの最終公演を収めた映像作品は、2027年1月13日に発売予定です（<a href=\"https://mazzel.tokyo/news/5785/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。"
+ },
+ "goods": [
+  [
+   "ドームツアーのグッズ",
+   "まだ発表されていません（<a href=\"https://mazzel.tokyo/tour/final_mission\" target=\"_blank\" rel=\"noopener\">公式の特設サイト</a>のグッズの欄は「COMING SOON」）"
+  ],
+  [
+   "参考：直前のツアーでは",
+   "会場での販売があり、付け替えバンド・タオル・Tシャツ・アクリルスタンドなどが並びました（<a href=\"https://mazzel.tokyo/tour/play_at_the_muzeum2/\" target=\"_blank\" rel=\"noopener\">ファンミーティングの公式サイト</a>）"
+  ],
+  [
+   "通販",
+   "MAZZELの公式グッズは<a href=\"https://bmsg.shop/collections/mazzel\" target=\"_blank\" rel=\"noopener\">BMSG SHOP</a>で売られています"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「MUZEUM」（<a href=\"https://bmsg.shop/pages/mazzel-fc-members\" target=\"_blank\" rel=\"noopener\">公式の案内</a>）、BMSGのオンラインサロンは「B-Town」（<a href=\"https://bmsg.shop/pages/b-town\" target=\"_blank\" rel=\"noopener\">公式の案内</a>）です。直前のファンミーティングは、どちらかの会員だけが申し込めました。",
+ "official_links": [
+  [
+   "公式サイト",
+   "https://mazzel.tokyo/",
+   "お知らせ・プロフィール"
+  ],
+  [
+   "ドームツアー2027",
+   "https://mazzel.tokyo/tour/final_mission",
+   "日程・席・チケット"
+  ],
+  [
+   "公式ファンクラブ MUZEUM",
+   "https://bmsg.shop/pages/mazzel-fc-members",
+   "会員の案内"
+  ],
+  [
+   "BMSG SHOP",
+   "https://bmsg.shop/collections/mazzel",
+   "グッズ・ペンライト"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@MAZZEL_official",
+   "ライブ映像・MV"
+  ],
+  [
+   "AnyPASS",
+   "https://anypass.jp/",
+   "直前のツアーで使われた電子チケットのアプリ"
+  ]
+ ],
+ "stay_text": "名古屋の2日間は大型連休中の祝日、東京の2日間は平日の水・木、大阪は土日です。開演・終演の時刻はまだ発表されていないので、遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "MAZZEL公式（FINAL MISSION: MAZZEL DOME TOUR 2027 特設サイト）",
+   "https://mazzel.tokyo/tour/final_mission"
+  ],
+  [
+   "MAZZEL公式（ドームツアー開催決定のお知らせ）",
+   "https://mazzel.tokyo/news/5832/"
+  ],
+  [
+   "MAZZEL公式（2nd Fan Meeting -Play at the MUZEUM Vol.2-：注意事項・チケット）",
+   "https://mazzel.tokyo/tour/play_at_the_muzeum2/"
+  ],
+  [
+   "MAZZEL公式（アリーナツアーの映像作品・収録曲）",
+   "https://mazzel.tokyo/news/5785/"
+  ],
+  [
+   "MAZZEL公式（アルバム『Banquet』）",
+   "https://mazzel.tokyo/discography/banquet/"
+  ],
+  [
+   "BMSG SHOP（OFFICIAL LIGHT BAND）",
+   "https://bmsg.shop/products/mazzel-official-light-band"
+  ],
+  [
+   "THE FIRST TIMES（初のアリーナツアー完走・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000823325/"
+  ],
+  [
+   "THE FIRST TIMES（2025年ツアーの映像作品・収録曲）",
+   "https://www.thefirsttimes.jp/news/0000726865/"
+  ],
+  [
+   "Real Sound（アリーナツアー 代々木公演のレポート）",
+   "https://realsound.jp/2026/06/post-2422331.html"
+  ],
+  [
+   "Real Sound（2025年ツアー 有明アリーナのレポート）",
+   "https://realsound.jp/2025/08/post-2136936.html"
+  ],
+  [
+   "モデルプレス（アリーナツアーの挨拶）",
+   "https://mdpr.jp/music/detail/4794295"
+  ],
+  [
+   "モデルプレス（初ドームツアーの発表）",
+   "https://mdpr.jp/music/detail/4899174"
+  ]
+ ],
+ "summary": [
+  "次のライブは、初のドームツアー『FINAL MISSION: MAZZEL DOME TOUR 2027』。バンテリンドーム ナゴヤ 5月4日・5日、東京ドーム 5月19日・20日、京セラドーム大阪 6月5日・6日",
+  "チケットの最速先行は2027年1月中旬から始まる予定。席はSS席・一般指定席・着席指定席・注釈指定席の4種類で、1人1公演4枚まで",
+  "公式ペンライトは手首につけるリストバンド型。直前のツアーでは、公式でない応援グッズ（うちわ・ペンライトなど）は使えなかった",
+  "2025年と2026年のツアーの両方で歌われた曲は16曲。予習はアルバム『Banquet』と公式YouTubeのライブ映像で",
+  "3歳以上はチケットが必要で、3歳未満は入れない"
+ ],
+ "faq": [
+  [
+   "MAZZELのドームツアーはいつ、どこでありますか？",
+   "2027年5月4日・5日がバンテリンドーム ナゴヤ、5月19日・20日が東京ドーム、6月5日・6日が京セラドーム大阪です。3会場・6公演で、開場・開演の時刻は2026年12月25日時点ではまだ発表されていません（MAZZEL公式）。"
+  ],
+  [
+   "チケットはいつから申し込めますか？",
+   "最速先行が2027年1月中旬から始まる予定です（MAZZEL公式）。対象や期間は、発表されたら「MAZZELドームツアー2027まとめ」の「チケットの受付」に足します。"
+  ],
+  [
+   "ファンクラブに入っていないと行けませんか？",
+   "ドームツアーは、同行者の分は会員でなくても申し込めます。SS席だけは、買う人も同行者もファンクラブ「MUZEUM」か「B-Town」の会員に限られます。一般の受付があるかは、まだ発表されていません。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "公式の「MAZZEL OFFICIAL LIGHT BAND」です。手首につけるリストバンド型です。直前のファンミーティングツアーでは、公式に売っているもの以外のペンライトやうちわは使えませんでした。"
+  ],
+  [
+   "コールはありますか？",
+   "公式のコール案内やコール表は見当たりません（2026年12月25日時点）。アリーナツアーでは「Get Up And Dance」のコーラスを会場全体で歌う場面が伝えられています（Real Sound）。"
+  ],
+  [
+   "子どもも入れますか？",
+   "3歳以上はチケットが必要で、3歳未満は入れません。座ったまま見たい人のための着席指定席があります。"
+  ],
+  [
+   "ライブの長さはどのくらいですか？",
+   "初のアリーナツアーは約2時間半でした（THE FIRST TIMES）。ドームツアーの終演の時刻は発表されていません。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年4月8日発売の『Banquet』です。収録曲のほとんどがアリーナツアーで歌われました。"
+  ]
+ ]
+}

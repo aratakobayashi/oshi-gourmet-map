@@ -2337,5 +2337,60 @@
    "日本人メンバー2人"
   ],
   "color": "#db2777"
+ },
+ "mazzel-dome-tour-2027": {
+  "color": "#a855f7",
+  "group": "mazzel",
+  "bg": [
+   "#12041f",
+   "#2e1065",
+   "#07010f"
+  ],
+  "lights": [
+   "#c084fc",
+   "#ffffff",
+   "#f0abfc",
+   "#fbbf24"
+  ],
+  "title_size": 80,
+  "label": "ツアーまとめ",
+  "title": "MAZZEL",
+  "sub": "FINAL MISSION\nDOME TOUR 2027",
+  "chips": [
+   "名古屋 5.4・5",
+   "東京 5.19・20",
+   "大阪 6.5・6",
+   "近くの宿"
+  ],
+  "logo_text": "MAZZEL",
+  "logo_sub": "DOME TOUR",
+  "out": "assets/img/posts/mazzel-dome-tour-2027/thumb"
+ },
+ "mazzel-first-live": {
+  "color": "#a855f7",
+  "group": "mazzel",
+  "bg": [
+   "#12041f",
+   "#2e1065",
+   "#07010f"
+  ],
+  "lights": [
+   "#c084fc",
+   "#ffffff",
+   "#f0abfc",
+   "#fbbf24"
+  ],
+  "title_size": 80,
+  "label": "はじめてのライブ",
+  "title": "MAZZEL",
+  "sub": "マーゼルのライブに\nはじめて行く人へ",
+  "chips": [
+   "初ドームツアー2027",
+   "ペンライト",
+   "応援グッズの決まり",
+   "定番曲16曲"
+  ],
+  "logo_text": "MAZZEL",
+  "logo_sub": "FIRST LIVE"
  }
 }
