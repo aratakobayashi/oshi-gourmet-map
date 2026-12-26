@@ -23,7 +23,7 @@
 <circle cx="65.6" cy="160.1" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="65.6" y="164.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">14</text>
 <circle cx="143.0" cy="336.0" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="143.0" y="340.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">15</text>
 <path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
-<text x="210.0" y="181.0" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">パシフィコ横浜 国立大ホール</text>
+<text x="210.0" y="181.0" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">パシフィコ横浜</text>
 <text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
 <text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
 </svg>
