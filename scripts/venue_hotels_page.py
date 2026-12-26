@@ -15,6 +15,7 @@ _guides/<会場>-hotels.html（guide_category: hotels・venue_key・permalink）
 import datetime
 import html
 import json
+import math
 import os
 import re
 import subprocess
@@ -26,6 +27,7 @@ import venue_guide_images as V  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
+WALK_MAX = 40    # これより長くかかる宿には徒歩の時間を出さない（電車・バスで行く距離）
 MIN_HOTELS = 5   # これより少ない会場はページを作らない（会場ガイドの「会場から近い宿」で足りる）
 
 
@@ -55,11 +57,15 @@ def sname(s):
     return re.sub(r'（[^）]*）$', '', s) + '駅'
 
 
+def hno(h):
+    return re.search(r'f_no%3D(\d+)', h['u']).group(1)
+
+
 def row(h, no=None):
     num = f'<i class="vhotels__no" aria-label="地図の{no}">{no}</i>' if no else ''
     img = (f'<img src="{esc(h["img"])}" alt="" width="56" height="56" loading="lazy" decoding="async">' if h.get('img')
            else '<span class="vhotels__ph" aria-hidden="true">🏨</span>')
-    meta = dist(h['m']) + (f'・最寄り {esc(h["st"])}' if h.get('st') else '')
+    meta = (f'<b class="vhotels__walk">徒歩約{h["w"][1]}分</b>' if h.get('w') and h['w'][1] <= WALK_MAX else '') + dist(h['m']) + (f'・最寄り {esc(h["st"])}' if h.get('st') else '')
     ac = f'<span class="vhotels__ac">{esc(h["ac"])}</span>' if h.get('ac') else ''
     return (f'    <li><a href="{esc(h["u"])}" target="_blank" rel="sponsored noopener" data-aff="rakuten">{num}{img}'
             f'<span class="vhotels__b"><b>{esc(h["n"])}</b><small>{meta}</small>{ac}</span>'
@@ -219,7 +225,28 @@ ALIASES = {'nippon-budokan': '武道館', 'yoyogi-national-gymnasium': '代々�
            'kanamoto-hall': '札幌市民ホール', 'okinawa-arena': '沖縄アリーナ', 'makomanai-ice-arena': '真駒内アイスアリーナ',
            'es-con-field': 'エスコンフィールド', 'omiya-sonic-city': 'ソニックシティ', 'tokyo-international-forum': '国際フォーラム',
            'pacifico-yokohama': 'パシフィコ横浜', 'tachikawa-stage-garden': 'ステージガーデン', 'kt-zepp-yokohama': 'Zepp横浜',
-           'zepp-namba': 'Zeppなんば', 'zepp-haneda': 'Zepp羽田', 'zepp-divercity': 'Zeppダイバーシティ', 'zepp-shinjuku': 'Zepp新宿', 'yokohama-stadium': 'ハマスタ'}
+           'zepp-namba': 'Zeppなんば', 'zepp-haneda': 'Zepp羽田', 'zepp-divercity': 'Zeppダイバーシティ', 'zepp-shinjuku': 'Zepp新宿', 'yokohama-stadium': 'ハマスタ',
+           'asty-tokushima': 'アスティ徳島', 'saitama-super-arena': 'GMOアリーナ', 'pia-arena-mm': 'ぴあアリーナ', 'zepp-fukuoka': 'Zepp福岡',
+           'zepp-sapporo': 'Zepp札幌', 'zepp-nagoya': 'Zepp名古屋', 'zepp-osaka-bayside': 'Zepp大阪ベイサイド', 'national-stadium': 'MUFGスタジアム',
+           'sapporo-dome': 'プレミストドーム', 'morioka-takaya-arena': 'タカヤアリーナ', 'namba-hatch': 'なんばハッチ',
+           'fukuoka-sunpalace': 'サンパレス', 'rohm-theatre-kyoto': 'ロームシアター', 'ykk-ap-arena': '富山市まちなかアリーナ',
+           'yoyogi-2nd-gymnasium': '代々木第二体育館', 'toyosu-pit': '豊洲ピット', 'chiba-port-arena': '千葉ポートアリーナ', 'sendai-gigs': '仙台GIGS',
+           'happiness-arena': 'ハピネスアリーナ', 'diamond-hall': 'ダイアモンドホール', 'hbg-hall': '広島市文化交流会館',
+           'ueno-gakuen-hall': '広島県立文化芸術ホール', 'rexxam-hall': '香川県県民ホール', 'link-station-hall-aomori': '青森市文化会館',
+           'kenshin-koriyama': '郡山市民文化センター', 'iichiko-grand-theatre': 'iichiko総合文化センター',
+           'granship': '静岡県コンベンションアーツセンター'}
+
+
+# ホテルのページで使う短い会場名。「国立競技場（MUFGスタジアム） 近くのホテル」のように括弧やホール名がはさまると、
+# 検索される言葉（「国立競技場 近くのホテル」）と離れるため（2026-12-26。「国立競技場 ホテル」が46.8位だった）。括弧の中の名前は ALIASES に
+SHORT = {'pacifico-yokohama': 'パシフィコ横浜', 'tokyo-international-forum': '東京国際フォーラム', 'omiya-sonic-city': '大宮ソニックシティ',
+         'fukuoka-sunpalace': '福岡サンパレス', 'rohm-theatre-kyoto': 'ロームシアター京都', 'niigata-kenmin-kaikan': '新潟県民会館',
+         'granship': 'グランシップ', 'rexxam-hall': 'レクザムホール', 'zepp-haneda': 'Zepp Haneda', 'zepp-divercity': 'Zepp DiverCity',
+         'zepp-shinjuku': 'Zepp Shinjuku', 'zepp-namba': 'Zepp Namba'}
+
+
+def short_name(key, name):
+    return SHORT.get(key) or re.sub(r'（[^）]*）$', '', name)
 
 
 # 宿の多い駅から会場までが歩けない会場の行き方（会場の公式サイトの案内で確かめた事実だけ）。
@@ -248,12 +275,26 @@ def build(key, venues, hotels, vnear):
     if len(allh) + nhub < MIN_HOTELS or not allh:
         print(key, f'宿が{len(allh)}軒なので作らない')
         return None
-    v = venues[key]
-    vname = v['name']
+    vfull = venues[key]['name']
+    vname = short_name(key, vfull)
+    v = dict(venues[key], name=vname)
+    wk = (J('_data/venue_walk.json').get(key) or {}).get('w', {})
+    def foot(h):
+        w = wk.get(hno(h))
+        # 会場のすぐ隣の宿は、会場の点が建物の反対側の道に寄って長く出ることがあるので、直線距離の1.3倍・分速75mで計算する
+        # （例: 広島サンプラザの中のホテルが11分・横浜スタジアム前の東横INNが9分になっていた）
+        if h['m'] <= 350 and wk and (not w or w[0] > h['m'] * 2.5):
+            w = [round(h['m'] * 1.3), max(1, math.ceil(h['m'] * 1.3 / 75))]
+        return w
+    allh = [dict(h, w=foot(h)) for h in allh]   # w＝[歩く道のりm, 徒歩の分]（fetch_venue_walk.py）
+    feet = sorted((h for h in allh if h['w'] and h['w'][1] <= WALK_MAX), key=lambda h: h['w'])
+    wt = lambda h: f'徒歩約{h["w"][1]}分' if h.get('w') and h['w'][1] <= WALK_MAX else dist(h['m'])
+    wmin = feet[0]['w'][1] if feet else 99
     old = OLD_NAMES.get(key)
     alias = ALIASES.get(key)
     tname = f'{vname}（旧 {old}）' if old else vname   # 題名・説明には旧名も（旧名で探す人が多い）
     also = '・'.join(x for x in (alias, old) if x)
+    full_note = vfull if vfull != vname and not (alias and alias in vfull) else ''
     at = vh.get('at') or TODAY
     atl = f'{at[:4]}年{int(at[5:7])}月'
     n = len(allh)
@@ -263,6 +304,8 @@ def build(key, venues, hotels, vnear):
     groups, order, alts = {}, [], {}
     for h in allh:
         st0 = h.get('st') or ''
+        if st0 == '那覇空港':   # 沖縄市・北谷などの宿も「最寄り 那覇空港」になっているが、近くではないので駅で分けない
+            st0 = ''
         st = next((o for o in order if o.replace('ノ', '') == st0.replace('ノ', '')), st0)
         if st not in groups:
             groups[st] = []
@@ -288,10 +331,10 @@ def build(key, venues, hotels, vnear):
     is_off = lambda s: bool(s) and okey(s) in offi
     secs = [s for s in order if is_off(s)] + [s for s in big if not is_off(s)]
     rest = [h for s in order if s not in secs for h in groups[s]]
-    def walk(s):  # 会場データの出口の文から「徒歩5分」だけ
+    def offwalk(s):  # 会場データの出口の文から「徒歩5分」だけ
         m = re.search(r'徒歩(約)?[0-9０-９〜~]+分', offi.get(okey(s), ''))
         return m.group(0) if m else ''
-    off_lb = lambda s: (f'（会場まで{walk(s)}）' if walk(s) else '（会場の案内にある駅）') if is_off(s) else ''
+    off_lb = lambda s: (f'（会場まで{offwalk(s)}）' if offwalk(s) else '（会場の案内にある駅）') if is_off(s) else ''
     sections = [(s, '・'.join(sname(x) for x in [s] + alts.get(s, [])) + off_lb(s) + 'が最寄りの宿', groups[s]) for s in secs]
     if rest:
         sections.append(('', 'そのほかの駅が最寄りの宿' if secs else '会場から近い宿', rest))
@@ -310,16 +353,21 @@ def build(key, venues, hotels, vnear):
     # 題名は「会場名 近くのホテル」で始める（検索語の形のまま）。旧名は最後に（2026-12-17。「クロコくんホール 近くのホテル」が約10位だったため）
     tail = f'｜旧 {old}' if old else ''
     tname = vname
+    # 題名: 会場名 近くのホテル・周辺の宿○軒｜会場まで徒歩○分から（2026-12-26。上位のページが「徒歩圏」を題名の前に出していたため）
+    head = f'{tname} 近くのホテル・周辺の宿{n}軒'
+    wlab = f'｜会場まで徒歩{wmin}分から' if wmin <= 25 else ''
     if route:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜{route["from"]}周辺・{route["short"]}（会場への行き方つき）{tail}'
+        title = f'{head}｜{route["from"]}周辺・{route["short"]}（会場への行き方つき）【{atl}】{tail}'
     elif hubs:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】＋{hub_txt}周辺{nhub}軒' + (tail or '｜会場への行き方つき')
+        title = f'{head}{wlab}＋{hub_txt}周辺{nhub}軒【{atl}】' + tail
     elif st_txt:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}・最寄り駅ごと（{st_txt}）{tail}'
+        title = f'{head}{wlab or "｜会場から" + rng}・最寄り駅ごと（{st_txt}）【{atl}】{tail}'
     else:
-        title = f'{tname} 近くのホテル・周辺の宿{n}軒【{atl}】｜会場から{rng}（最寄り駅・アクセスつき）{tail}'
-    desc = (f'{vname}{"（旧 " + old + "）" if old else ""}{"（" + alias + "）" if alias else ""}の近くのホテル・周辺の宿を探す人へ。楽天トラベルに載っている宿のうち、{vname}から近い順に{n}軒'
-            f'（いちばん遠い宿で{dist(far)}・直線距離）を、最寄り駅ごとに、宿が案内しているアクセスと一緒にまとめました'
+        title = f'{head}{wlab or "｜会場から" + rng}（最寄り駅・アクセスつき）【{atl}】{tail}'
+    desc = (f'{vname}{"（旧 " + old + "）" if old else ""}{"（" + alias + "）" if alias else ""}の近くのホテル・周辺の宿を、会場から近い順に{n}軒。'
+            + (f'歩いて行けるのは{feet[0]["n"]}（{wt(feet[0])}）など。' if wmin <= 25 else '')
+            + f'楽天トラベルに載っている宿'
+            f'を、徒歩の時間・最寄り駅・宿が案内しているアクセスと一緒にまとめました'
             + (f'。会場のまわりの宿が少ないので、{hub_txt}の近くの宿{nhub}軒と、そこから会場への行き方も載せています' if hubs else '')
             + f'（{atl}時点）。')
     summary = [f'{vname}からいちばん近いのは{near1["n"]}（{dist(near1["m"])}）' + (f'、次が{near2["n"]}（{dist(near2["m"])}）' if near2 else '') + '。距離は会場からの直線距離',
@@ -333,10 +381,14 @@ def build(key, venues, hotels, vnear):
         summary.append('最寄り駅で多いのは ' + '、'.join(f'{sname(s)}（{len(groups[s])}軒）' for s in top_st[:3]))
     offs = [s for s in secs if is_off(s)]
     if offs:
-        summary.append('会場の公式の案内にある駅が最寄りの宿は、' + '、'.join(sname(s) + (f'（会場まで{walk(s)}）' if walk(s) else '') + f'{len(groups[s])}軒' for s in offs))
+        summary.append('会場の公式の案内にある駅が最寄りの宿は、' + '、'.join(sname(s) + (f'（会場まで{offwalk(s)}）' if offwalk(s) else '') + f'{len(groups[s])}軒' for s in offs))
     n1k = sum(1 for h in allh if h['m'] <= 1000)
-    if n1k:
-        summary.insert(1, f'{vname}から直線1km以内の宿は{n1k}軒（{atl}時点・楽天トラベルに載っている宿）')
+    band = next((b for b in (15, 20, 30) if any(h['w'][1] <= b for h in feet)), None)   # 歩いて行ける宿の目安の時間
+    inb = [h for h in feet if band and h['w'][1] <= band]
+    if inb:
+        summary.insert(1, f'会場まで歩いて{band}分以内の宿は{len(inb)}軒。' + '、'.join(f'{h["n"]}（{wt(h)}）' for h in inb[:3]) + ('など' if len(inb) > 3 else '') + f'（{atl}時点・徒歩は道のりから計算した目安）')
+    if inb:   # 「いちばん近い（直線）」の点は、歩く時間の点と中身が重なるので出さない
+        summary.pop(0)
     summary.append('料金・空室は日によって変わるので、楽天トラベルの宿のページで確かめてください')
 
     faq = [{'q': f'{vname}からいちばん近い宿はどこですか？',
@@ -346,29 +398,27 @@ def build(key, venues, hotels, vnear):
                     'a': f'この記事に載せた{n}軒では、最寄り駅が' + '、'.join(f'{sname(s)}の宿が{len(groups[s])}軒' for s in top_st[:3]) + f'です（{atl}時点・楽天トラベルの情報）。'})
     if offs:  # 「日本武道館 最寄り駅 ホテル」のような検索に（2026-12-20）
         faq.append({'q': f'{vname}の最寄り駅の近くに泊まれる宿はありますか？',
-                    'a': f'{vname}の公式の案内にある駅のうち、' + '、'.join(sname(s) + (f'（会場まで{walk(s)}）' if walk(s) else '') + f'が最寄りの宿が{len(groups[s])}軒' for s in offs)
+                    'a': f'{vname}の公式の案内にある駅のうち、' + '、'.join(sname(s) + (f'（会場まで{offwalk(s)}）' if offwalk(s) else '') + f'が最寄りの宿が{len(groups[s])}軒' for s in offs)
                          + f'です（{atl}時点・楽天トラベルの情報）。駅から会場までの時間は会場の公式の案内、駅から宿までは各宿の案内です。'})
     if route:
         faq.insert(1, {'q': f'{route["from"]}から{vname}への行き方は？',
                        'a': f'{route["text"]}です（{route["src"]}）。この記事に載せた宿は、どれも最寄り駅が{route["from"]}です（{atl}時点・楽天トラベルの情報）。'})
-    for x in hubs:
+    if hubs:
         faq.append({'q': f'{vname}の近くに宿が' + ('少ないときは' if few else '取れないときは') + 'どこに泊まればいいですか？',
-                    'a': f'{sname(x["name"])}の近くに泊まる方法があります。{sname(x["name"])}からは{x["access"]}です（{x.get("src") or vname + "の公式サイトの案内より"}）。この記事に{sname(x["name"])}から1km以内の宿を{len(x["hotels"])}軒載せています（{atl}時点・楽天トラベルの情報）。'})
-    if n1k:
-        faq.append({'q': f'{vname}から1km以内の宿は何軒ありますか？',
-                    'a': f'楽天トラベルに載っている宿では{n1k}軒です（会場からの直線距離・{atl}時点）。いちばん近いのは{near1["n"]}です。'})
-    walk = [h for h in allh if h['m'] <= 1000]
-    if walk:
+                    'a': f'{hub_txt}の近くに泊まる方法があります。' + ''.join(
+                        f'{sname(x["name"])}からは{x["access"]}です（{x.get("src") or vname + "の公式サイトの案内より"}）。' for x in hubs)
+                         + 'この記事に、' + '、'.join(f'{sname(x["name"])}から1km以内の宿を{len(x["hotels"])}軒' for x in hubs) + f'載せています（{atl}時点・楽天トラベルの情報）。'})
+    if inb:
         faq.insert(1, {'q': f'{vname}から歩いて行けるホテルはありますか？',
-                       'a': f'会場から直線1km以内の宿は、楽天トラベルに載っている宿では{len(walk)}軒です：'
-                            + '、'.join(f'{h["n"]}（{dist(h["m"])}）' for h in walk[:6])
-                            + f'（{atl}時点）。直線距離なので、歩く道のりはこれより長くなります。'})
+                       'a': f'会場まで歩いて{band}分以内の宿は、楽天トラベルに載っている宿では{len(inb)}軒です：'
+                            + '、'.join(f'{h["n"]}（{wt(h)}・道のり約{h["w"][0] / 1000:.1f}km）' for h in inb[:6])
+                            + f'{"など" if len(inb) > 6 else ""}（{atl}時点）。徒歩の時間は地図の道のりから計算した目安で、入口の位置や信号、終演後の混雑で変わります。'})
     if old:
         faq.append({'q': f'{old}の近くのホテルを探しています。',
                     'a': f'{old}は、今の{vname}です。この記事の宿は、{vname}（旧 {old}）から近い順に並べています（{atl}時点・楽天トラベルの情報）。'})
     for h in allh[:3]:
         faq.append({'q': f'{h["n"]}から{vname}まではどのくらいですか？',
-                    'a': f'直線距離で{dist(h["m"])}です' + (f'（最寄り駅は{sname(h["st"])}）' if h.get('st') else '')
+                    'a': (f'歩いて約{h["w"][1]}分（道のり約{h["w"][0] / 1000:.1f}km・目安）、' if h.get('w') and h['w'][1] <= WALK_MAX else '') + f'直線距離で{dist(h["m"])}です' + (f'（最寄り駅は{sname(h["st"])}）' if h.get('st') else '')
                          + (f'。宿の案内では「{h["ac"]}」となっています' if h.get('ac') else '') + f'（{atl}時点・楽天トラベルの情報）。'})
     faq.append({'q': '宿の料金や空室はこの記事でわかりますか？',
                 'a': '料金・空室は日によって変わるので載せていません。宿の名前を押すと楽天トラベルの宿のページが開くので、そこで泊まる日の料金と空室を確かめてください。'})
@@ -385,9 +435,17 @@ def build(key, venues, hotels, vnear):
     import yaml
     fm_txt = yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=1000)
 
-    b = [f'<p>{esc(vname)}でライブがある日に、終演後の移動を少なくしたい人へ。楽天トラベルに載っている宿のうち、'
-         f'会場から近い順に{n}軒を、最寄り駅ごとにまとめました。それぞれの宿が案内しているアクセス（駅から徒歩何分か）も載せています。'
-         f'宿の名前を押すと、楽天トラベルの宿のページが開きます。</p>']
+    # 冒頭で「どこに泊まれるか」に先に答える（2026-12-26）
+    ans = f'{esc(vname)}の近くのホテルを探している人へ。'
+    if inb:
+        ans += (f'<strong>会場まで歩いて{band}分以内の宿は{len(inb)}軒</strong>あり、' + f'いちばん近いのは{esc(feet[0]["n"])}（{wt(feet[0])}）です。')
+    else:
+        ans += f'会場からいちばん近い宿は{esc(near1["n"])}（直線で{dist(near1["m"])}）' + ('で、歩いて行くには遠い距離です。' if wk and not feet else 'です。')
+    if hubs:
+        ans += f'{esc(hub_txt)}の近くの宿と、会場への行き方ものせています。'
+    elif top_st:
+        ans += f'宿が多いのは{esc(sname(top_st[0]))}の近くです。'
+    b = [f'<p>{ans}会場から近い順に{n}軒を、徒歩の時間と最寄り駅つきでまとめました。宿の名前を押すと、楽天トラベルの宿のページが開きます。</p>']
     # 公演の日の空室検索（公演がある会場だけ出る）を、いちばん上に。ライブの日が決まっている人はここから探せる
     b.append(f'{{% include stay-dates.html key="{key}" %}}')
     # 日付・泊数・人数を選んで探す入力欄（公演の日のボタンが出ない会場・公演の日以外・2泊・2人以上のため。2026-12-20）
@@ -401,10 +459,32 @@ def build(key, venues, hotels, vnear):
         b.append(f'<div class="hub-route"><p class="hub-route__h">🚌 {esc(route["from"])}から{esc(vname)}へ</p>'
                  f'<p>{esc(route["text"])}です（{esc(route["src"])}：<a href="{route["src_url"]}" target="_blank" rel="noopener">岩手県交通</a>）。'
                  f'この記事の宿は、最寄り駅が{esc(route["from"])}の宿です。駅の近くに泊まるなら、このバスで会場へ向かえます。</p></div>')
+    # 目的別の早見（どこに泊まるか）。書くのは時間・軒数・公式の行き方だけで、おすすめの順位はつけない
+    pk = []
+    if inb:
+        pk.append(('🚶', '終演後に歩いて帰りたい', f'会場まで歩いて{band}分以内：{len(inb)}軒', '、'.join(f'{h["n"]}（{wt(h)}）' for h in inb[:3]) + ('など' if len(inb) > 3 else '')))
+    if offs:
+        pk.append(('🚉', '会場の最寄り駅の近くがいい', '・'.join(f'{sname(s)}：{len(groups[s])}軒' for s in offs[:3]),
+                   '会場までは、' + '、'.join(f'{sname(s)}から{offwalk(s)}' for s in offs[:3] if offwalk(s)) + '（会場の公式の案内）' if any(offwalk(s) for s in offs[:3]) else '会場の公式の案内にある駅です'))
+    if hubs:
+        for x in hubs:
+            pk.append(('🚄', f'{sname(x["name"])}の近くに泊まりたい', f'{sname(x["name"])}から1km以内：{len(x["hotels"])}軒', f'会場へは、{x["access"]}'))
+    elif top_st and top_st[0] not in offs:
+        ws = [h['w'][1] for h in groups[top_st[0]] if h.get('w') and h['w'][1] <= WALK_MAX]
+        pk.append(('🏨', '選べる宿が多いところがいい', f'最寄り駅が{sname(top_st[0])}の宿：{len(groups[top_st[0]])}軒',
+                   (f'会場まで歩いて約{min(ws)}〜{max(ws)}分の宿があります' if ws and min(ws) != max(ws) else f'会場まで歩いて約{ws[0]}分です' if ws else '歩くには遠いので、電車やバスで会場へ向かう場所です')))
+    if len(pk) > 1:
+        b.append(f'<h2 id="choose">{esc(vname)}のライブ、どこに泊まる？</h2>\n<ul class="hpick">\n' + '\n'.join(
+            f'  <li><span class="hpick__i" aria-hidden="true">{i}</span><div><p class="hpick__q">{esc(q)}</p><p class="hpick__a">{esc(a)}</p><p class="hpick__t">{esc(t)}</p></div></li>'
+            for i, q, a, t in pk) + '\n</ul>')
+    if also or full_note:
+        _pre = f'{esc(vname)}の会場名は、くわしくは「{esc(full_note)}」です。' if full_note else ''
+        if not also:
+            b.append(f'<p class="note">{_pre}</p>')
     if also:
         _t = (f'「{esc(alias)}」とも呼ばれます。' if alias else '') + (f'以前の名前は「{esc(old)}」です。' if old else '')
         _t = _t if alias else _t.replace('以前の名前は', 'の以前の名前は', 1)
-        b.append(f'<p class="note">{esc(vname)}{"は" if alias else ""}{_t}</p>')
+        b.append(f'<p class="note">{_pre}{esc(vname)}{"は" if alias else ""}{_t}</p>')
     if len(sections) > 1 or hubs:
         b.append('<nav class="live-jump" aria-label="最寄り駅で選ぶ">' + ''.join(
             f'<a class="chip chip--area" href="#st{i + 1}">{esc(sname(s)) if s else "そのほか"}<span class="cnt">{len(hs)}</span></a>'
@@ -433,7 +513,8 @@ def build(key, venues, hotels, vnear):
         b.append(f'<div class="vhotels vhotels--full">\n  <h3 class="vhotels__h">{esc(hn)}から1km以内の宿<span>{len(x["hotels"])}軒・駅から近い順</span><small class="stay-in__pr">PR</small></h3>\n  <ul>')
         b += [row(h).replace('<small>' + dist(h['m']), '<small>駅から' + dist(h['m'])) for h in x['hotels']]
         b.append('  </ul>\n</div>')
-    b.append(f'<p class="note vhotels__credit">宿の情報は{atl}時点の楽天トラベルの情報です。距離は{esc(vname)}（大きな駅の近くの宿は駅）からの直線距離で、歩く距離とは違います。'
+    b.append(f'<p class="note vhotels__credit">宿の情報は{atl}時点の楽天トラベルの情報です。距離は{esc(vname)}（大きな駅の近くの宿は駅）からの直線距離です。徒歩の時間は、<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> の道路の地図から'
+             '経路サービス（<a href="https://routing.openstreetmap.de/about.html" target="_blank" rel="noopener">FOSSGIS / OSRM</a>）で計算した目安で、入口の位置・信号・終演後の混雑で変わります。広い会場は、着く入口によって10分ほど違うことがあります（<a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">地図の間違いを知らせる</a>）。'
              '最寄り駅とアクセスは各宿の案内です。料金・空室は楽天トラベルで確かめてください。'
              '<a href="https://developers.rakuten.com/" target="_blank">Supported by Rakuten Developers</a></p>')
 
@@ -446,6 +527,25 @@ def build(key, venues, hotels, vnear):
     b.append(f'{{% include travel-pack.html key="{key}" %}}')
 
     b.append(f'{{% include live-list.html venue="{key}" title="{esc(vname)}でこれからある公演" %}}')
+
+    # 泊まる日に寄れる、会場の近くの推しの聖地（このサイトの店のデータ。会場から近い順）
+    cards = J('_data/shop_cards.json') if not hasattr(build, 'cards') else build.cards
+    build.cards = cards
+    pick, seen, place = [], set(), set()
+    for once in (True, False):   # まず1グループ1軒（いろいろな推しの店が並ぶように）、足りなければ同じグループからも
+        for x in vn.get('ids') or []:
+            c = cards.get(x['id'])
+            if not c or c['n'] in place or (once and c['gr'] in seen) or len(pick) >= 4:
+                continue
+            seen.add(c['gr'])
+            place.add(c['n'])
+            pick.append(x)
+    pick.sort(key=lambda x: x['m'])
+    if len(pick) >= 2:
+        b.append(f'<h2 id="shops">泊まる日に寄れる、{esc(vname)}の近くの推しの聖地</h2>\n'
+                 f'<p>会場から{vn.get("r", 3)}km以内に、アイドルや番組が訪れたお店が{vn["n"]}軒あります（{atl}時点）。チェックインの前や、ライブの次の日のごはんに。</p>\n'
+                 '<div class="cards">\n' + '\n'.join(f'{{% include card.html id="{x["id"]}" from="会場" m={x["m"]} %}}' for x in pick) + '\n</div>\n'
+                 f'<p><a class="btn" href="/shops/?near={v["lat"]},{v["lng"]}&amp;nl={urllib.parse.quote(vname)}">地図で会場の近くのお店を見る</a></p>')
 
     b.append('<h2 id="more">会場への行き方・持ち込み</h2>')
     more = []

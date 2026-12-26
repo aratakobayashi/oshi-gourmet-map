@@ -24,7 +24,7 @@
 <circle cx="17.1" cy="254.9" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="17.1" y="259.4" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">14</text>
 <circle cx="71.0" cy="322.2" r="10" fill="#b4452f" stroke="#fff" stroke-width="2"/><text x="71.0" y="326.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">15</text>
 <path d="M210.0,187.0 l4.2,8.6 9.4,1.4 -6.8,6.6 1.6,9.4 -8.4,-4.4 -8.4,4.4 1.6,-9.4 -6.8,-6.6 9.4,-1.4z" fill="#20160f" stroke="#fff" stroke-width="1.5"/>
-<text x="210.0" y="181.0" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">グランシップ（静岡県コンベンションアーツセンター） 大ホール・海</text>
+<text x="210.0" y="181.0" font-size="13" font-weight="700" text-anchor="middle" fill="#20160f" stroke="#F7F3EC" stroke-width="4" paint-order="stroke">グランシップ</text>
 <text x="408" y="24" font-size="12" text-anchor="end" fill="#3d3428">↑北</text>
 <text x="12" y="388" font-size="12" fill="#8a7f6e">★会場　●宿（番号は一覧と同じ）　□駅　ふちの宿は図の外</text>
 </svg>

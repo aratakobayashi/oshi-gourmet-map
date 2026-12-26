@@ -1141,6 +1141,18 @@ a.badge { min-height: 32px; }
 .hotels-cta__b b { font-size: 16px; line-height: 1.4; }
 .hotels-cta__b small { font-size: 13px; color: var(--ink-2); }
 .hotels-cta__go { font-size: 28px; color: var(--accent); font-weight: 700; }
+.vhotels--top5 .vhotels__b small, .vhotels--full .vhotels__b small { white-space: normal; }
+.vhotels__b small .vhotels__walk { display: inline; margin-right: 6px; font-size: 13px; color: var(--ink); }
+/* ホテルのページ「どこに泊まる？」目的別の早見（2026-12-26） */
+.prose .hpick { margin: var(--s-3) 0 var(--s-4); padding: 0; list-style: none; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); }
+.prose .hpick li { display: flex; gap: 12px; margin: 0; padding: 14px; }
+.prose .hpick li + li { border-top: 1px solid var(--line); }
+.prose .hpick li::before { content: none; }
+.hpick__i { flex: none; font-size: 22px; line-height: 1.4; }
+.prose .hpick p { margin: 0; }
+.prose .hpick .hpick__q { font-size: 14px; color: var(--ink-2); }
+.prose .hpick .hpick__a { margin: 2px 0; font-size: 16px; font-weight: 700; }
+.prose .hpick .hpick__t { font-size: 14px; line-height: 1.7; font-feature-settings: "hwid"; }
 .vhotels__credit { margin-top: calc(-1 * var(--s-2)); }
 .vhotels__note { margin: 6px 0 0; font-size: 11px; line-height: 1.6; color: var(--ink-2); }
 
