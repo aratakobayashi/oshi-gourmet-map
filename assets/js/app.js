@@ -283,9 +283,9 @@
   // ---------- 長い記事の「いまの章」バー（2026-12-21〜。スマホ〜1199px。章が5つ以上で画面12枚以上の記事・ガイド） ----------
   // 画面の上に、いま読んでいる章の名前と「目次」を出す。押すと章の一覧が開き、選ぶとその章へ。計測は chapter_bar（place: open / jump）
   window.addEventListener('load', function () {
-    var pr = document.querySelector('.prose');
+    var pr = document.querySelector('.prose:not(.prose--lead)'), lead = document.querySelector('.prose--lead');
     var h2s = heads.filter(function (h) { return h.tagName === 'H2'; });
-    if (!pr || h2s.length < 5 || window.innerWidth >= 1200 || pr.offsetHeight < window.innerHeight * 12 || !('IntersectionObserver' in window)) return;
+    if (!pr || h2s.length < 5 || window.innerWidth >= 1200 || pr.offsetHeight + (lead ? lead.offsetHeight : 0) < window.innerHeight * 12 || !('IntersectionObserver' in window)) return;
     var bar = el('div', 'chbar'), lab = el('span', 'chbar__t'), btn = el('button', 'chbar__b', '目次');
     btn.type = 'button'; btn.setAttribute('aria-expanded', 'false');
     var no = el('b', 'chbar__n');
