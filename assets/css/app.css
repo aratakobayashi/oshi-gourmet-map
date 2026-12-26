@@ -1142,6 +1142,7 @@ a.badge { min-height: 32px; }
 .hotels-cta__b small { font-size: 13px; color: var(--ink-2); }
 .hotels-cta__go { font-size: 28px; color: var(--accent); font-weight: 700; }
 .vhotels--top5 .vhotels__b small, .vhotels--full .vhotels__b small { white-space: normal; }
+.vhotels__sta { display: inline-block; }
 .vhotels__b small .vhotels__walk { display: inline; margin-right: 6px; font-size: 13px; color: var(--ink); }
 /* ホテルのページ「どこに泊まる？」目的別の早見（2026-12-26） */
 .prose .hpick { margin: var(--s-3) 0 var(--s-4); padding: 0; list-style: none; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); }

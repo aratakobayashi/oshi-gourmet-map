@@ -65,7 +65,7 @@ def row(h, no=None):
     num = f'<i class="vhotels__no" aria-label="地図の{no}">{no}</i>' if no else ''
     img = (f'<img src="{esc(h["img"])}" alt="" width="56" height="56" loading="lazy" decoding="async">' if h.get('img')
            else '<span class="vhotels__ph" aria-hidden="true">🏨</span>')
-    meta = (f'<b class="vhotels__walk">徒歩約{h["w"][1]}分</b>' if h.get('w') and h['w'][1] <= WALK_MAX else '') + dist(h['m']) + (f'・最寄り {esc(h["st"])}' if h.get('st') else '')
+    meta = (f'<b class="vhotels__walk">徒歩約{h["w"][1]}分</b>' if h.get('w') and h['w'][1] <= WALK_MAX else '') + dist(h['m']) + (f'・<span class="vhotels__sta">最寄り {esc(h["st"])}</span>' if h.get('st') else '')
     ac = f'<span class="vhotels__ac">{esc(h["ac"])}</span>' if h.get('ac') else ''
     return (f'    <li><a href="{esc(h["u"])}" target="_blank" rel="sponsored noopener" data-aff="rakuten">{num}{img}'
             f'<span class="vhotels__b"><b>{esc(h["n"])}</b><small>{meta}</small>{ac}</span>'
