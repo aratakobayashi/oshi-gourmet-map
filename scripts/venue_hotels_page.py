@@ -442,7 +442,7 @@ def build(key, venues, hotels, vnear):
     else:
         ans += f'会場からいちばん近い宿は{esc(near1["n"])}（直線で{dist(near1["m"])}）' + ('で、歩いて行くには遠い距離です。' if wk and not feet else 'です。')
     if hubs:
-        ans += f'{esc(hub_txt)}の近くの宿と、会場への行き方ものせています。'
+        ans += f'{esc(hub_txt)}の近くの宿と、会場への行き方も載せています。'
     elif top_st:
         ans += f'宿が多いのは{esc(sname(top_st[0]))}の近くです。'
     b = [f'<p>{ans}会場から近い順に{n}軒を、徒歩の時間と最寄り駅つきでまとめました。宿の名前を押すと、楽天トラベルの宿のページが開きます。</p>']
