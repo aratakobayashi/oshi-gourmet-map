@@ -126,7 +126,7 @@
     var now = new Date(), today = iso(now);
     di.min = today;
     if (!di.value || di.value < today) { var t = new Date(now.getTime() + 14 * 864e5); di.value = iso(t); }
-    var rid = box.getAttribute('data-rid');
+    var rid = box.getAttribute('data-rid'), rm = box.getAttribute('data-rm') || '';
     var build = function () {
       var v = di.value || today, n = +box.querySelector('[name=n]').value || 1, p = +box.querySelector('[name=p]').value || 1;
       var c1 = new Date(v + 'T00:00:00'), c2 = new Date(c1.getTime() + n * 864e5 + 36e5);
@@ -135,7 +135,7 @@
         + '&f_heya_su=1&f_otona_su=' + p + '&f_s1=0&f_s2=0&f_y1=0&f_y2=0&f_y3=0&f_y4=0&f_no=' + encodeURIComponent(box.getAttribute('data-no'))
         + '&f_image=1&f_hyoji=30&f_dai=japan&f_sort=hotel&f_teikei=';
       var u = 'https://search.travel.rakuten.co.jp/ds/vacant/searchVacant?' + q;
-      a.href = rid ? 'https://hb.afl.rakuten.co.jp/hgc/' + rid + '/?pc=' + encodeURIComponent(u) + '&m=' + encodeURIComponent(u) : u;
+      a.href = rid ? 'https://hb.afl.rakuten.co.jp/hgc/' + rid + '/' + rm + '?pc=' + encodeURIComponent(u) + '&m=' + encodeURIComponent(u) : u;
     };
     box.addEventListener('change', build);
     build();

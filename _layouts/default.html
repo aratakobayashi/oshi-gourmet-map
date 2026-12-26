@@ -1,3 +1,10 @@
+{%- comment -%} 楽天リンクの計測ID（_config.yml の affiliate.rakuten.mid）。ページの種類で分け、本文の楽天リンクすべてに付ける {%- endcomment -%}
+{%- assign _rk = site.affiliate.rakuten -%}
+{%- if page.guide_category == 'hotels' -%}{%- assign _rm = _rk.mid.hotel -%}
+{%- elsif page.guide_category == 'venue' -%}{%- assign _rm = _rk.mid.venue -%}
+{%- elsif page.guide_category == 'firstlive' or page.guide_category == 'lives' or page.article_type == 'live' or page.article_type == 'tourhub' or page.article_type == 'tour' -%}{%- assign _rm = _rk.mid.live -%}
+{%- elsif page.layout == 'shop' or page.layout == 'group' or page.layout == 'area' or page.layout == 'area_hub' or page.layout == 'list' -%}{%- assign _rm = _rk.mid.shop -%}
+{%- else -%}{%- assign _rm = _rk.mid.read -%}{%- endif -%}
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -7,7 +14,7 @@
   {% include header.html %}
 
   <main id="main">
-    {{ content }}
+    {% if _rm and _rm != '' %}{% assign _ra = _rk.id | append: '/?pc=' %}{% assign _rb = _rk.id | append: '/' | append: _rm | append: '?pc=' %}{% capture _rc %}data-rm="{{ _rm }}" data-rid="{% endcapture %}{{ content | replace: _ra, _rb | replace: 'data-rid="', _rc }}{% else %}{{ content }}{% endif %}
   </main>
 
   {% include footer.html %}
