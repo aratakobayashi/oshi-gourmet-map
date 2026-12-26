@@ -44,6 +44,11 @@ layout: default
       {%- if _pts %}
       {% include points.html items=_pts %}
       {%- endif %}
+      {%- comment %}答えの箱のあとに <!--answer-end--> があるページは、答え → 次のライブの箱 → 目次 → 残りの本文 の順（2026-12-26。答えが1画面より下にあったため）{% endcomment -%}
+      {%- assign _ap = content | split: '<!--answer-end-->' -%}{%- assign _rest = content -%}
+      {%- if _ap.size == 2 %}{%- assign _rest = _ap[1] %}
+      <div class="prose prose--lead">{{ _ap[0] }}</div>
+      {%- endif %}
       {{- _nlive }}
       {%- if page.guide_category == 'venue' %}{% include venue-stay.html compact=true %}{% include venue-hotels.html key=page.slug limit=3 top=true %}{% include hotels-link.html key=page.slug %}{% include live-list.html venue=page.slug title="この会場でこれからある公演" fold=4 %}{% endif %}
       {%- capture _notes %}
@@ -56,7 +61,7 @@ layout: default
       {%- endif %}
       {%- endcapture %}
       {% include toc.html html=content %}
-      <div class="prose">{{ content }}{%- if _album %}{% include album-buy.html group=_ak %}{% endif %}</div>
+      <div class="prose">{{ _rest }}{%- if _album %}{% include album-buy.html group=_ak %}{% endif %}</div>
       {%- assign _nt = _notes | strip %}{% if _nt != '' %}<div class="art__notes">{{ _notes }}</div>{% endif %}
       {%- if page.guide_category == 'hotels' %}{% include hotels-near.html key=_vk name=venue.name %}{% endif %}
     </article>
