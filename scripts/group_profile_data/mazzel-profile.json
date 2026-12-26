@@ -11,7 +11,7 @@
  "summary": [
   "メンバーは8人（KAIRYU・NAOYA・RAN・SEITO・RYUKI・TAKUTO・HAYATO・EIKI）。リーダーは最年長のTAKUTO（MAZZEL公式・THE FIRST TIMES）",
   "SKY-HIが代表のBMSGのオーディション番組『MISSIONx2』から誕生。2023年5月17日に『Vivid』でデビューした、BE:FIRSTに続くBMSGの2組目のボーイズグループ（THE FIRST TIMES）",
-  "2026年6月に初の全国アリーナツアー（4都市11公演）を完走。秋から冬は全国20か所のファンミーティングツアーを回った（THE FIRST TIMES・MAZZEL公式）"
+  "2026年6月に初の全国アリーナツアー（4都市11公演）を完走。2027年5〜6月に、名古屋・東京・大阪で初のドームツアー（3会場・6公演）を開く（THE FIRST TIMES・MAZZEL公式）"
  ],
  "answer": "<b>MAZZEL（マーゼル）のメンバーは8人です。</b>KAIRYU（カイリュウ）、NAOYA（ナオヤ）、RAN（ラン）、SEITO（セイト）、RYUKI（リュウキ）、TAKUTO（タクト）、HAYATO（ハヤト）、EIKI（エイキ）。所属はSKY-HIが代表のBMSGで、2023年5月17日にシングル『Vivid』でデビューしました。",
  "lead": [
@@ -163,7 +163,7 @@
   ],
   [
    "2026年10〜12月",
-   "全国20か所のファンミーティングツアー「Play at the MUZEUM Vol.2」。最終公演は12月23日の熊本城ホール（<a href=\"https://mazzel.tokyo/tour/play_at_the_muzeum2/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
+   "全国20か所のファンミーティングツアー「Play at the MUZEUM Vol.2」。最終公演の12月23日 熊本城ホールで、初のドームツアーを発表（<a href=\"https://mazzel.tokyo/tour/play_at_the_muzeum2/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
   ],
   [
    "2026年12月",
@@ -172,6 +172,10 @@
   [
    "2027年1月",
    "13日、初のアリーナツアーの映像作品を発売予定（<a href=\"https://mazzel.tokyo/news/5794/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
+  ],
+  [
+   "2027年5〜6月",
+   "初のドームツアー「FINAL MISSION」を開催予定（<a href=\"https://mazzel.tokyo/news/5832/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）"
   ]
  ],
  "quotes": [
@@ -213,7 +217,7 @@
   }
  ],
  "youtube": "https://www.youtube.com/@MAZZEL_official",
- "live_html": "<b>MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-</b>：2026年10月から全国を回り、最終公演は12月23日（水）熊本城ホール メインホール（開場15:30・開演16:30）（<a href=\"https://mazzel.tokyo/tour/play_at_the_muzeum2/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。2027年は3月20日「D.U.N.K. Showcase in Ariake Arena 2027」、4月4日「CENTRAL27 Curated by THE FIRST TAKE」、5月1日「JAPAN JAM 2027」への出演が公式サイトに載っています（<a href=\"https://mazzel.tokyo/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。",
+ "live_html": "<b>FINAL MISSION: MAZZEL DOME TOUR 2027</b>：グループ初のドームツアー。2027年5月4日・5日 バンテリンドーム ナゴヤ、5月19日・20日 東京ドーム、6月5日・6日 京セラドーム大阪の3会場・6公演です（<a href=\"https://mazzel.tokyo/news/5832/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。くわしくは<a href=\"{% for p in site.posts %}{% if p.slug == 'mazzel-dome-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}\">MAZZELドームツアー2027まとめ</a>へ。このほか、3月20日「D.U.N.K. Showcase in Ariake Arena 2027」、4月4日「CENTRAL27 Curated by THE FIRST TAKE」、5月1日「JAPAN JAM 2027」への出演が公式サイトに載っています（<a href=\"https://mazzel.tokyo/live/\" target=\"_blank\" rel=\"noopener\">MAZZEL公式</a>）。",
  "food": [],
  "faq": [
   {
@@ -243,6 +247,10 @@
   {
    "q": "グループ名の意味とファンの呼び名は？",
    "a": "幸福の「Mazel」・迷路の「Maze」・情熱の「Zeal」を合わせた名前です（MAZZEL公式）。ファンの呼び名は「MUZE（ミューズ）」です（THE FIRST TIMES）。"
+  },
+  {
+   "q": "MAZZELの次のライブは？",
+   "a": "初のドームツアー「FINAL MISSION: MAZZEL DOME TOUR 2027」です。バンテリンドーム ナゴヤ（2027年5月4日・5日）、東京ドーム（5月19日・20日）、京セラドーム大阪（6月5日・6日）の3会場・6公演です（MAZZEL公式・2026年12月25日時点）。"
   }
  ],
  "sources": [
@@ -277,12 +285,16 @@
   {
    "label": "モデルプレス（アリーナツアーの挨拶ほぼ全文・2026年6月）",
    "url": "https://mdpr.jp/music/detail/4794295"
+  },
+  {
+   "label": "MAZZEL公式（初のドームツアー開催決定）",
+   "url": "https://mazzel.tokyo/news/5832/"
   }
  ],
  "same_as": [
   "https://mazzel.tokyo/",
   "https://www.youtube.com/@MAZZEL_official"
  ],
- "checked_at": "2026-12-22",
+ "checked_at": "2026-12-25",
  "research_notes": "mazzel.tokyo・bmsg.tokyo は robots.txt で ClaudeBot を断っておらず（wp-admin だけ禁止）、mazzel.tokyo を読んだ。公式の読み方の表記はグループ名（マーゼル）だけで、メンバーのカタカナは THE FIRST TIMES（2026-03-20）とモデルプレスで一致。「Only You」の日付は公式のディスコグラフィが2025.11.03（配信）、THE FIRST TIMES は発売日2025年11月26日（CDの日付とみられる）で食い違うので、本文は「2025年11月」とだけ書いた。アリーナツアーの会場数は Real Sound が「5会場」、THE FIRST TIMES・モデルプレスは「4都市11公演」なので後者で書いた。メンバーカラーは見つからず。人数の変化の報道は見当たらない（公式プロフィールは8人）。食の発言は探しきれず food は空。"
 }

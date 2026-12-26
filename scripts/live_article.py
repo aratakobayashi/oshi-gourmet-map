@@ -277,7 +277,7 @@ def build(slug, ctx):
         tk = [t for t in spec['tickets'] if t.get('start')]
         faq.append({'q': f'{gl}の{vname}公演のチケットの受付は？',
                     'a': '、'.join(f'{t["name"]}（{int(t["start"][5:7])}月{int(t["start"][8:10])}日〜' + (f'{int(t["end"][5:7])}月{int(t["end"][8:10])}日）' if t.get('end') else (f'。{t["note"]}）' if t.get('note') else '）')) for t in tk)
-                         + f'があります（{ckl}時点の{ofc}）。' + ''.join(f'{t["name"]}は{t["note"]}。' for t in spec['tickets'] if not t.get('start') and t.get('note'))
+                         + (f'があります（{ckl}時点の{ofc}）。' if tk else f'期間が決まった受付は、{ckl}時点ではまだ発表されていません。') + ''.join(f'{t["name"]}は{t["note"]}。' for t in spec['tickets'] if not t.get('start') and t.get('note'))
                          + 'くわしい条件と値段は公式のお知らせで確かめてください。'})
     faq.append({'q': '会場の近くに泊まる宿はどう探せばいいですか？',
                 'a': (f'この記事の「会場から近い宿」に、{vname}から近い順に宿を載せています（楽天トラベル）。「{vname}周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。' if has_hotels else f'この記事の「{vname}周辺に泊まる」から、じゃらん・楽天トラベルで会場の近くの宿を検索できます。') + f'終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。'})

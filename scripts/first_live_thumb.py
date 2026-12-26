@@ -47,7 +47,7 @@ def page(d, img_b64):
             f'<div class="logo logo--txt"><b>{e(d.get("logo_text", t))}</b><small>{e(d.get("logo_sub", ""))}</small></div>')
     bg = d.get('bg', ['#2a0f22', '#3b0f2c', '#16091a'])
     tw = sum(1 if ord(c) > 255 else .6 for c in t)  # 全角1・半角0.6で幅を見積もる
-    size = 150 if tw <= 4 else (116 if tw <= 5.6 else 92)
+    size = d.get('title_size') or (150 if tw <= 4 else (116 if tw <= 5.6 else 92))   # 幅の広い字（MAZZEL など）でロゴに当たるときは title_size
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>
 body{{margin:0}}
 #t{{position:relative;width:1200px;height:675px;overflow:hidden;font-family:"IPAPGothic","IPAGothic","Hiragino Sans","Noto Sans JP",sans-serif;
