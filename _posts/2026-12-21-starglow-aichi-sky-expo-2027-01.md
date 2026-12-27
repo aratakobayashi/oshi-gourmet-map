@@ -2,7 +2,7 @@
 layout: post
 title: STARGLOW Aichi Sky Expo公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-21'
-last_modified_at: '2026-12-21'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-21'
 checked_label: 公演の日程と会場のルール
 description: 『STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -』のAichi Sky Expo公演（2027年1月30日（土）・31日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月21日時点の公式発表です。
@@ -98,6 +98,8 @@ thumbnail: /assets/img/posts/starglow-aichi-sky-expo-2027-01/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=Aichi%20Sky%20Expo" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
+
+<p class="first-live">はじめてSTARGLOWのライブに行くなら：<a href="/guide/starglow-first-live/">STARGLOWのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'starglow-arena-tour-2027-aurora' %}{{ p.url }}{% endif %}{% endfor %}">STARGLOW 1st Arena Tour 2027「Aurora – The Dawn -」まとめ</a></p>
 
@@ -198,6 +200,7 @@ thumbnail: /assets/img/posts/starglow-aichi-sky-expo-2027-01/thumb.webp
 
 <ul>
   <li><a href="/guide/aichi-sky-expo/">Aichi Sky Expo ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/starglow-first-live/">STARGLOWのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'starglow-arena-tour-2027-aurora' %}{{ p.url }}{% endif %}{% endfor %}">STARGLOW 1st Arena Tour 2027「Aurora – The Dawn -」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
 

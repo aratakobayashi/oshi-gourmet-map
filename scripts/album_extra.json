@@ -46,6 +46,14 @@
   "ohno": {"n": "大野智", "t": "", "g": "003", "label": "出演作のBlu-ray・DVD", "o": "嵐", "og": "002"},
   "kpop_alphadriveone": {"n": "ALPHA DRIVE ONE", "t": "", "g": "002", "label": "CD"},
   "kpop_babydontcry": {"n": "Baby DONT Cry", "t": "DAYBREAK / Replay", "g": "002", "label": "日本デビュー作", "q": "Baby DONT Cry DAYBREAK"},
+  "kpop_ateez": {"n": "ATEEZ", "t": "", "g": "002", "label": "CD"},
+  "kpop_boynextdoor": {"n": "BOYNEXTDOOR", "t": "", "g": "002", "label": "CD"},
+  "kpop_zb1": {"n": "ZEROBASEONE", "t": "", "g": "002", "label": "CD"},
+  "kpop_bigbang": {"n": "BIGBANG", "t": "", "g": "002", "label": "CD"},
+  "kpop_babymonster": {"n": "BABYMONSTER", "t": "", "g": "002", "label": "CD"},
+  "ilife": {"n": "iLiFE!", "t": "", "g": "002", "label": "CD"},
+  "nogizaka46": {"n": "乃木坂46", "t": "", "g": "002", "label": "CD"},
+  "candytune": {"n": "CANDY TUNE", "t": "", "g": "002", "label": "CD"},
   "ninomiya": {"n": "二宮和也", "t": "", "g": "003", "label": "Blu-ray・DVD"},
   "kattun": {"n": "KAT-TUN", "t": ""}
 }

@@ -2,7 +2,7 @@
 layout: post
 title: 乃木坂46 大阪城ホール公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-20'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-20'
 checked_label: 公演の日程と会場のルール
 description: 『乃木坂46 真夏の全国ツアー2027』の大阪城ホール公演（2027年7月20日（火）・21日（水））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内に乃木坂46のメンバーが行ったお店が8軒をまとめました。日程は2026年12月20日時点の発表です。
@@ -100,6 +100,8 @@ thumbnail: /assets/img/posts/nogizaka46-osaka-jo-hall-2027-07/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E5%A4%A7%E9%98%AA%E5%9F%8E%E3%83%9B%E3%83%BC%E3%83%AB" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
+
+<p class="first-live">はじめて乃木坂46のライブに行くなら：<a href="/guide/nogizaka46-first-live/">乃木坂46のライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <h2 id="date">公演の日程</h2>
 
@@ -210,6 +212,7 @@ thumbnail: /assets/img/posts/nogizaka46-osaka-jo-hall-2027-07/thumb.webp
 
 <ul>
   <li><a href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/nogizaka46-first-live/">乃木坂46のライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.nogizaka46.u }}">乃木坂46のお店一覧</a>（グループのページ）</li>
 </ul>
 

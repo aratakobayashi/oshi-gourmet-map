@@ -2,7 +2,7 @@
 layout: post
 title: SixTONES（ストーンズ） 日産スタジアム公演2026 セトリ・参戦ガイド｜座席・アクセス・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-27'
 checked_at: '2026-10-26'
 checked_label: 公演の日程と会場のルール
 description: SixTONES『MILESixTONES（スタジアムツアー）』の日産スタジアム公演（2026年11月21日（土）・22日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にSixTONESのメンバーが行ったお店が5軒をまとめました。日程は2026年10月26日時点の公式発表です。
@@ -164,7 +164,7 @@ thumbnail: /assets/img/posts/sixtones-nissan-stadium-2026-11/thumb.webp
 
   <li class="wr">{% include wr-open.html id="sixtones-lacocorico-akarenga" %}<span class="wr__k">2023.3</span><b class="wr__name">Cafe &amp; Rotisserie LA COCORICO 横浜赤レンガ倉庫店</b><span class="wr__t">「【SixTONES】MV撮影の合間に…カメラ回してみた!!」／髙地優吾・京本大我・ジェシー・森本慎太郎／D.O.C（ピザ）・ヒラメのカルパッチョ（横浜市 中区新港・会場から約7.1km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：カルボナーラ・ロティサリーチキンハーフ・ポテト</span></span>{% include wr-close.html id="sixtones-lacocorico-akarenga" %}</li>
 
-  <li class="wr">{% include wr-open.html id="sixtones-57696988-20230310" %}<span class="wr__k">2023.3</span><b class="wr__name">香港飲茶専門店 西遊記</b><span class="wr__t">「【SixTONES】MV撮影の合間に…カメラ回してみた!!」／髙地優吾・田中樹・松村北斗・森本慎太郎／叉焼メロンパン・エッグタルト（横浜市 中区山下町・会場から約8.2km）</span>{% include wr-close.html id="sixtones-57696988-20230310" %}</li>
+  <li class="wr">{% include wr-open.html id="sixtones-57696988-20230310" %}<span class="wr__k">2023.3</span><b class="wr__name">香港飲茶専門店 西遊記</b><span class="wr__t">「【SixTONES】MV撮影の合間に…カメラ回してみた!!」／髙地優吾・田中樹・松村北斗・森本慎太郎ほか／叉焼メロンパン・エッグタルト（横浜市 中区山下町・会場から約8.2km）</span>{% include wr-close.html id="sixtones-57696988-20230310" %}</li>
 
   <li class="wr">{% include wr-open.html id="sixtones-ryukaihanten-chinatown" %}<span class="wr__k">2023.3</span><b class="wr__name">彩り五色小籠包専門店 龍海飯店</b><span class="wr__t">「【SixTONES】MV撮影の合間に…カメラ回してみた!!」／髙地優吾・田中樹・松村北斗・森本慎太郎／フカヒレの姿煮・豆苗にんにく炒め（横浜市 中区山下町・会場から約8.3km）</span><span class="wr__more"><span class="wr__oi">頼んだ物：クラゲの冷製・牛肉チャーハン・マーボー豆腐</span><span class="wr__seat">席：個室</span></span>{% include wr-close.html id="sixtones-ryukaihanten-chinatown" %}</li>
 

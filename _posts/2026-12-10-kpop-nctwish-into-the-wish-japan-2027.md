@@ -2,7 +2,7 @@
 layout: post
 title: NCT WISH（エヌシーティーウィッシュ） アリーナツアー2027「Face Our WISH」まとめ｜代々木・神戸・北九州の日程・時刻・セトリ・近くのホテル
 date: '2026-12-10'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-10'
 checked_label: 公演の日程
 description: 'NCT WISH 2nd CONCERT TOUR ''INTO THE WISH : Face Our WISH'' IN JAPAN（国立代々木競技場第一体育館 2027年2月26日（金）・27日（土）・28日（日）、GLION ARENA KOBE 2027年3月5日（金）・6日（土）・7日（日）、北九州メッセ 2027年3月13日（土）・14日（日））の日程と会場、会場ごとの近い宿、公演のあとのセットリストをまとめました。日程は2026年12月10日時点の公式発表です。'
@@ -149,7 +149,9 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
 
 <h3 class="fl-h3">国立代々木競技場第一体育館（2027年2月26日（金）・27日（土）・28日（日））</h3>
 
-
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-12-21T15:00" data-e="2027-01-05T23:59"><span class="tk__st">受付中</span><b class="tk__n">ローソンチケット先行（抽選）</b><span class="tk__p">12月21日（月）15:00〜1月5日（火）23:59</span><span class="tk__w">公式のお知らせにあるローソンチケットの受付ページから申し込み・ステージサイド席（全席指定の取り扱いはなし）。当落発表・入金は1月9日12:00から（入金は1月13日23:59まで）</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137919" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
 <details class="tk-done"><summary>終わった受付（4）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-04T15:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット最速先行</b><span class="tk__p">11月4日（水）15:00〜11月16日（月）23:59</span><span class="tk__w">ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）・当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137082" target="_blank" rel="noopener">公式のお知らせ</a></li>
@@ -162,7 +164,9 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
 
 <h3 class="fl-h3">GLION ARENA KOBE（2027年3月5日（金）・6日（土）・7日（日））</h3>
 
-
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-12-21T15:00" data-e="2027-01-05T23:59"><span class="tk__st">受付中</span><b class="tk__n">ローソンチケット先行（抽選）</b><span class="tk__p">12月21日（月）15:00〜1月5日（火）23:59</span><span class="tk__w">公式のお知らせにあるローソンチケットの受付ページから申し込み・ステージサイド席・立見（全席指定の取り扱いはなし）。当落発表・入金は1月9日12:00から（入金は1月13日23:59まで）</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137919" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
 <details class="tk-done"><summary>終わった受付（4）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-04T15:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット最速先行</b><span class="tk__p">11月4日（水）15:00〜11月16日（月）23:59</span><span class="tk__w">ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）・当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137082" target="_blank" rel="noopener">公式のお知らせ</a></li>
@@ -175,7 +179,9 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
 
 <h3 class="fl-h3">北九州メッセ（2027年3月13日（土）・14日（日））</h3>
 
-
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-12-21T15:00" data-e="2027-01-05T23:59"><span class="tk__st">受付中</span><b class="tk__n">ローソンチケット先行（抽選）</b><span class="tk__p">12月21日（月）15:00〜1月5日（火）23:59</span><span class="tk__w">公式のお知らせにあるローソンチケットの受付ページから申し込み・ステージサイド席（全席指定の取り扱いはなし）。当落発表・入金は1月9日12:00から（入金は1月13日23:59まで）</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137919" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
 <details class="tk-done"><summary>終わった受付（4）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-04T15:00" data-e="2026-11-16T23:59"><span class="tk__st">終了</span><b class="tk__n">NCTzen WISH-JAPAN チケット最速先行</b><span class="tk__p">11月4日（水）15:00〜11月16日（月）23:59</span><span class="tk__w">ファンクラブ「NCTzen WISH-JAPAN」MEMBERSHIP (JP)の会員（受付期間中に入会した人も申し込める）・当落発表・入金は11月26日12:00から（入金は11月30日23:59まで）。この受付で全席指定に当選・入金した会員は、プレミアムシート（アリーナ席保証＋優先入場レーン）へのアップグレード抽選の対象</span><a class="tk__go" href="https://nct-jp.net/news/detail.php?id=1137082" target="_blank" rel="noopener">公式のお知らせ</a></li>
@@ -251,6 +257,16 @@ thumbnail: /assets/img/posts/kpop-nctwish-into-the-wish-japan-2027/thumb.webp
 <p>ツアーは2027年2月26日からです。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+<p>前回の日本ツアーの記事に出てくる曲（大手報道から）：</p>
+
+<ul class="setl-top"><li>Hello Mellow</li><li>Dreamcatcher</li><li>poppop</li><li>Songbird</li><li>WISH</li><li>Hands Up</li><li>We Go!</li><li>COLOR</li><li>Surf</li><li>Melt Inside My Pocket</li><li>NASA</li></ul>
+
+<div class="pf-cta">
+  <p>NCT WISHのライブにはじめて行く人へ</p>
+  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
+  <a class="btn" href="/guide/kpop-nctwish-first-live/">エヌシーティーウィッシュのライブ初参戦ガイド（ペンライトの色・コール）</a>
+</div>
 
 {% include album-buy.html group="kpop_nctwish" %}
 

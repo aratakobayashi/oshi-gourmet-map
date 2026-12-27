@@ -2,7 +2,7 @@
 layout: post
 title: 超ときめき♡宣伝部（超とき宣） 横浜スタジアム公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-08'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-07'
 checked_label: 公演の日程と会場のルール
 description: 超ときめき♡宣伝部『行くぜ！超ときめき♡宣伝部 at 横浜スタジアム』の横浜スタジアム公演（2027年4月24日（土）・25日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月7日時点の公式発表です。
@@ -162,7 +162,7 @@ thumbnail: /assets/img/posts/tokisen-yokohama-stadium-2027-04/thumb.webp
 
 <p>2026年12月時点で、神奈川県に超ときめき♡宣伝部のメンバーが行ったお店は登録されていません。会場の近くにある、ほかのグループや番組の聖地を近い順に載せます。開演前のご飯や、翌日の寄り道に。</p>
 
-<div class="ensei__shops">{% include mini.html id="nogizaka46-e4afd786-20260623" m=230 from="会場から" %}{% include mini.html id="agroup-486b5a07-" m=320 from="会場から" %}{% include mini.html id="machichuka-a2ac2794-20250317" m=320 from="会場から" %}{% include mini.html id="chotokkyu-5450d9d9-20260313" m=330 from="会場から" %}</div>
+<div class="ensei__shops">{% include mini.html id="chotokkyu-439dbecd-20261014" m=230 from="会場から" %}{% include mini.html id="nogizaka46-e4afd786-20260623" m=230 from="会場から" %}{% include mini.html id="agroup-486b5a07-" m=320 from="会場から" %}{% include mini.html id="machichuka-a2ac2794-20250317" m=320 from="会場から" %}</div>
 
 <div class="btn-row"><a class="btn" href="/shops/?near=35.44328,139.64084&amp;nl=%E6%A8%AA%E6%B5%9C%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0">地図で会場の近くのお店</a><a class="btn" href="/shops/?g=tokisen&amp;view=map">地図で超ときめき♡宣伝部のお店を見る</a></div>
 

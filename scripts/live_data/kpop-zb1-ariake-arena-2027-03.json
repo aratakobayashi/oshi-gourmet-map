@@ -3,7 +3,7 @@
  "group": "kpop_zb1",
  "tour": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN TOKYO",
  "official_url": "https://zerobaseone.jp/feature/2027zwt_intothev",
- "checked_at": "2026-12-10",
+ "checked_at": "2026-12-27",
  "sources": [
   {
    "label": "ZEROBASEONE日本公式サイト（[INTO THE V] IN TOKYO 特設ページ：日程・開場・開演・チケット・注意事項）",
@@ -33,13 +33,21 @@
    "url": "https://zerobaseone.jp/feature/2027zwt_intothev"
   },
   {
+   "name": "ZEROSE JAPAN 会員2次先行",
+   "start": "2026-12-16T12:00",
+   "end": "2026-12-21T23:59",
+   "who": "「ZEROSE JAPAN」の会員（年額・月額のどちらのコースでもよい。同行者は会員でなくてよい）",
+   "what": "当落の発表と入金は2026年12月26日12:00〜12月31日23:59",
+   "url": "https://zerobaseone.jp/news/detail/1343"
+  },
+  {
    "name": "アップグレードシート抽選受付",
    "start": "",
    "end": "",
    "who": "",
    "what": "",
    "url": "https://zerobaseone.jp/feature/2027zwt_intothev",
-   "note": "アリーナ席保証とサウンドチェックイベント付きの席。受付の日程は未発表（2026年12月10日時点）。申し込むときは同行者も「ZEROSE JAPAN」の会員であること"
+   "note": "アリーナ席保証とサウンドチェックイベント付きの席。受付の日程は未発表（2026年12月16日時点）。申し込むときは同行者も「ZEROSE JAPAN」の会員であること"
   }
  ],
  "tickets_note": "入場はローチケ電子チケット（スマートフォンのアプリだけ）で、受け取りは2027年3月5日10:00からの予定です。2枚以上のときは同行者へチケットを分配し、同行者も分配のときに個人情報の登録が必要です。チケットには来場する人の名前が出て、入場のときに本人確認をすることがあるので、身分証を持っていきます。3歳未満は入れず、3歳からチケットが必要です。会場にクロークはありません。",

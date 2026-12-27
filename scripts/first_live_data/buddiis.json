@@ -1,0 +1,472 @@
+{
+ "slug": "buddiis-first-live",
+ "group": "buddiis",
+ "name": "BUDDiiS",
+ "kana": "バディーズ",
+ "aka": "バディーズ",
+ "color": "#4f46e5",
+ "checked_at": "2026-12-27",
+ "title": "BUDDiiS（バディーズ）ライブ初参戦ガイド｜公式コール講座・うちわとペンライトの決まり・本人確認・定番曲・2027年の公演",
+ "description": "BUDDiiS（バディーズ）のライブにはじめて行く人のために、公式の案内と大手報道で確かめたことをまとめました。『LiMiT』ツアーファイナル（東京ガーデンシアター 2027年1月16日・17日）と『WiiSH』（グランキューブ大阪 5月28日・29日、ぴあアリーナMM 6月26日）の開場・開演、公式YouTubeの「コール講座」、うちわとペンライトの決まり、本人確認、報道に出てくる定番曲、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "東京ガーデンシアター",
+   "title": "BUDDiiS vol.12 Hall Tour - LiMiT -",
+   "venue_key": "tokyo-garden-theater",
+   "dates": [
+    "2027-01-16",
+    "2027-01-17"
+   ],
+   "open": "17:00",
+   "start": "18:00",
+   "src": "https://sogotokyo.com/live_information/detail/2945",
+   "src_label": "SOGO TOKYOの公演ページ",
+   "time_note": "1月17日は開場14:00・開演15:00",
+   "end_note": "終演は1日目20:30・2日目17:30の予定"
+  },
+  {
+   "label": "グランキューブ大阪",
+   "title": "BUDDiiS vol.13 Hall Tour - WiiSH -",
+   "venue_key": "grandcube-osaka",
+   "dates": [
+    "2027-05-28",
+    "2027-05-29"
+   ],
+   "open": "18:00",
+   "start": "19:00",
+   "src": "https://ebidan.jp/news/detail/21139252",
+   "src_label": "EBiDAN公式のお知らせ",
+   "time_note": "5月29日は開場16:00・開演17:00"
+  },
+  {
+   "label": "ぴあアリーナMM",
+   "title": "BUDDiiS vol.13 Hall Tour - WiiSH -",
+   "venue_key": "pia-arena-mm",
+   "dates": [
+    "2027-06-26"
+   ],
+   "open": "14:00",
+   "start": "15:00",
+   "src": "https://ebidan.jp/news/detail/21139252",
+   "src_label": "EBiDAN公式のお知らせ"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'buddiis-tokyo-garden-theater-2027-01' %}{{ p.url }}{% endif %}{% endfor %}\">BUDDiiS 東京ガーデンシアター公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'buddiis-grandcube-osaka-2027-05' %}{{ p.url }}{% endif %}{% endfor %}\">グランキューブ大阪公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'buddiis-pia-arena-mm-2027-06' %}{{ p.url }}{% endif %}{% endfor %}\">ぴあアリーナMM公演 参戦ガイド</a>",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page_word": "それぞれの公演",
+ "intro": "BUDDiiS（バディーズ）のライブに、はじめて行く人のためのページです。本人確認、うちわとペンライトの決まり、公式YouTubeの「コール講座」、報道に出てくる定番曲、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。決まりは、いちばん近い東京ガーデンシアター公演のものを中心に載せています。",
+ "entry_lead": "電子チケットです。会場では本人確認がある場合があるので、<strong>全員が本人確認書類の原本</strong>を持っていきます（<a href=\"https://sogotokyo.com/live_information/detail/2945\" target=\"_blank\" rel=\"noopener\">SOGO TOKYO</a>・<a href=\"https://ebidan.jp/news/detail/21138291\" target=\"_blank\" rel=\"noopener\">EBiDAN公式</a>）。",
+ "three": [
+  [
+   "全員が身分証の原本を持つ",
+   "入口と客席で、無作為に本人確認がある。買うときに登録した全員の分が必要（SOGO TOKYO）"
+  ],
+  [
+   "うちわは公式の大きさまで",
+   "縦約42cm・横約29.5cm（持ち手も入れて）より大きいうちわは持ち込めない。メッセージボードは大きさに関わらず不可（SOGO TOKYO）"
+  ],
+  [
+   "コールは公式動画で予習",
+   "公式YouTubeに「コール講座」の再生リストがある（BUDDiiS Channel）"
+  ]
+ ],
+ "three_more": {
+  "q": "同行者がチケットを受け取れないときは？",
+  "a": "東京ガーデンシアター公演では、同行者に電子チケットを分けられないとき、代表者といっしょに入場します（SOGO TOKYOより）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットと身分証",
+   "電子チケットを同行者に分ける。登録した全員の本人確認書類（原本）をそろえる"
+  ],
+  [
+   "当日の昼",
+   "グッズ",
+   "会場での販売時間は、公式の案内を公演の前に確かめる"
+  ],
+  [
+   "{open}",
+   "入場",
+   "チケットと身分証をすぐ出せるように。荷物の預かりはないので、大きな荷物は駅などに"
+  ],
+  [
+   "{start}",
+   "開演",
+   "ペンライトは後ろの人のじゃまにならない高さで。撮影は、主催者が案内したときだけ"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "東京ガーデンシアターは1日目が20時30分、2日目が17時30分に終わる予定。規制退場のことがある。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "phone",
+   "スマホ（電子チケット）"
+  ],
+  [
+   "battery",
+   "モバイルバッテリー"
+  ],
+  [
+   "id",
+   "本人確認書類の原本（全員分）"
+  ],
+  [
+   "light",
+   "ペンライト（公式グッズ）と替えの電池"
+  ],
+  [
+   "towel",
+   "公式タオル"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（預かりなし）"
+  ]
+ ],
+ "seats_lead": "公演によって席の種類が違います（<a href=\"https://sogotokyo.com/live_information/detail/2945\" target=\"_blank\" rel=\"noopener\">SOGO TOKYO</a>・<a href=\"https://ebidan.jp/news/detail/21139252\" target=\"_blank\" rel=\"noopener\">EBiDAN公式</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "LiMiT：全席指定",
+   "東京ガーデンシアター公演。小学生以上はチケットが必要。小さな子どもは、大人1人につき1人まで膝の上で見られる"
+  ],
+  [
+   "WiiSH：指定席",
+   "グランキューブ大阪・ぴあアリーナMMなど。ふつうの指定席"
+  ],
+  [
+   "WiiSH：着席指定席",
+   "公演の間、ずっと座って見る席"
+  ]
+ ],
+ "seats_note": "WiiSHは3歳以上でチケットが必要です。3歳未満は、保護者1人につき1人まで膝の上で見られます。会員先行は1会員1公演4枚までです。",
+ "rules": {
+  "ng_items": [
+   "公式グッズでないペンライト・光り物（改良したサイリウムなど）",
+   "公式うちわより大きいうちわ（縦約42cm・横約29.5cmを超えるもの）",
+   "メッセージボード・ブック（大きさに関わらず）",
+   "お酒"
+  ],
+  "ng_acts": [
+   "許可のない撮影・録音・録画（開場中から終演後まで）",
+   "席の交換・移動",
+   "客席でのサプライズ企画",
+   "お酒を飲んでの入場",
+   "手紙・プレゼント・お祝いの花（受け取りなし）",
+   "チケットの譲渡・転売"
+  ],
+  "ok": [
+   "主催者が案内したときだけ、撮影できることがある",
+   "公式の大きさまでのうちわ",
+   "ペンライトは、ストラップを手につけて、まわりの人の見えるじゃまにならない高さで"
+  ],
+  "note": "出典：<a href=\"https://sogotokyo.com/live_information/detail/2945\" target=\"_blank\" rel=\"noopener\">SOGO TOKYO（LiMiT 東京公演の注意事項）</a>。WiiSHは、本人確認の決まりが変わっています。<strong>全員が顔写真付きの身分証1点</strong>（運転免許証・マイナンバーカード・パスポートなど）で、高校生は学生証か生徒手帳と住民票、中学生以下は住民票です。くわしくは<a href=\"https://ebidan.jp/news/detail/21138291\" target=\"_blank\" rel=\"noopener\">EBiDAN公式の本人確認の案内</a>へ。"
+ },
+ "penlight": {
+  "heading": "ペンライト",
+  "text": "持ち込めるのは<strong>公式グッズのペンライトだけ</strong>です（<a href=\"https://sogotokyo.com/live_information/detail/2945\" target=\"_blank\" rel=\"noopener\">SOGO TOKYO</a>）。ペンライトの商品のくわしい案内（光る色など）は、このサイトから確かめられる公式のページには見つかりませんでした。買う前に、公式サイトのグッズの案内を見てください。",
+  "colors": [],
+  "modes": [
+   "公式グッズだけ",
+   "ストラップを手につける",
+   "人の見えるじゃまにならない高さで"
+  ],
+  "note": "2026年6月の幕張公演では、「BUD」でメンバーがタオルを、客席がペンライトを振りました（<a href=\"https://realsound.jp/2026/06/post-2418539.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。"
+ },
+ "members": {
+  "list": [
+   "FUMINORI",
+   "KEVIN",
+   "MORRIE",
+   "SEIYA",
+   "SHOOT",
+   "SHOW",
+   "TAKUYA",
+   "FUMIYA"
+  ],
+  "colors": {},
+  "birth": {
+   "FUMINORI": "1994年11月21日",
+   "KEVIN": "1997年7月12日",
+   "MORRIE": "1999年11月20日",
+   "SEIYA": "2000年12月20日",
+   "SHOOT": "2002年9月18日",
+   "SHOW": "2003年1月1日",
+   "TAKUYA": "2003年3月5日",
+   "FUMIYA": "2004年10月3日"
+  },
+  "note": "生年月日は<a href=\"https://www.stardust.co.jp/talent/sdr/buddiis/\" target=\"_blank\" rel=\"noopener\">スターダストプロモーション公式</a>より。YUMAは2026年11月1日に卒業しました（<a href=\"https://mdpr.jp/news/detail/4869396\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。メンバーカラーは、公式の案内にも大手報道にも見つかりませんでした。ファンの呼び名は「バディ」。くわしくは<a href=\"/guide/buddiis-profile/\">BUDDiiSのメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "公式YouTube「BUDDiiS Channel」に、<strong><a href=\"https://www.youtube.com/playlist?list=PLH8pbpexTrgU\" target=\"_blank\" rel=\"noopener\">コール講座</a></strong>の再生リストがあります。メンバーがコールの入れ方を教える動画で、「無限大LOVE!!!」「キミは都市伝説」「Feelink」「Sonic」「カンケイナイ」「BUD」「The One」「#KISSYOU」の分が出ています。",
+  "memo": "8曲全部を覚えなくても大丈夫です。Real Soundが「ライブの定番曲」と書く「The One」と、会場が盛り上がる「BUD」が入った動画から見るのがおすすめです。",
+  "channel": "BUDDiiS Channel",
+  "videos": [
+   [
+    "1phxYzZVyAo",
+    "コール講座「BUD」「The One」",
+    "公式のコール講座"
+   ],
+   [
+    "C7AS66S2iCo",
+    "コール講座「カンケイナイ」",
+    "公式のコール講座"
+   ],
+   [
+    "siKeZbilXvg",
+    "コール講座「#KISSYOU」",
+    "公式のコール講座"
+   ],
+   [
+    "O3dRPevnNKE",
+    "コール講座「無限大LOVE!!!」",
+    "公式のコール講座"
+   ],
+   [
+    "VyWd_0quAmk",
+    "BUD",
+    "ライブ映像"
+   ],
+   [
+    "BT86G_UtWJg",
+    "LIGHTS",
+    "COSMiiC のライブ映像"
+   ]
+  ]
+ },
+ "setlist": {
+  "top_label": "2025年と2026年のツアーの両方で、報道に出てくる曲",
+  "intro": "2026年6月の『FLORiiA』追加公演（幕張イベントホール）と、2025年9月の『COSMiiC』（横浜アリーナ）のライブレポートに出てくる曲を比べました。<strong>両方に出てくるのは13曲</strong>。どちらも番号つきの公式セットリストではなく、記事の本文に出てくる曲です。",
+  "top": [
+   "Brightness",
+   "LÖVE ME",
+   "YO HO",
+   "Under The Sea",
+   "BLUE SODA",
+   "Iris",
+   "The One",
+   "RUN",
+   "Koi to me",
+   "BUD",
+   "LIGHTS",
+   "HONEY",
+   "Sonic"
+  ],
+  "two": "秋から始まった『LiMiT』のライブレポートは、2026年12月27日時点で大手報道に見つかりませんでした。",
+  "sets": [
+   {
+    "title": "vol.11 Hall Tour - FLORiiA - 追加公演（2026年6月6日・7日 幕張イベントホール）",
+    "parts": [
+     [
+      "記事に出てくる曲",
+      "#KISSYOU／Brightness／LÖVE ME／more rain／YO HO／Under The Sea／BLUE SODA／クラッシュパラダイス／べり〜ぐんない（KEVIN・MORRIE・SHOW）／カンケイナイ（SHOOT・YUMA・TAKUYA）／NEW OSHI（FUMINORI・SEIYA・FUMIYA）／Iris／The One／P.A.R.T.Y／RUN／Koi to me／BUD／LIGHTS／her+art／HONEY／青炎／Palette of Us／Season To Bloom／キミは都市伝説／Feelink／Sonic"
+     ]
+    ],
+    "src": [
+     "Real Sound",
+     "https://realsound.jp/2026/06/post-2418539.html",
+     "YUMAの卒業前の9人での公演。THE FIRST TIMESの記事とあわせて確認"
+    ]
+   },
+   {
+    "title": "vol.10 - COSMiiC -（2025年9月20日 横浜アリーナ）",
+    "parts": [
+     [
+      "記事に出てくる曲",
+      "SHINE ON!!／Koi to me／HONEY／YO HO／LÖVE ME／Mr.Freak Out／Instinctive Love／RUN／わがまま／Lack／Magic／HOT CHEESE／Iris／Brightness／Dear／OZ／The One／LIGHTS／Under The Sea／Ütopia／R4U／ALIEN BOY／JEALOUS／LOUD／BUD／BLUE SODA／Dear／CLICK ME／Sonic／WE HIGH"
+     ]
+    ],
+    "src": [
+     "Real Sound",
+     "https://realsound.jp/2025/10/post-2176492.html",
+     "9人での公演"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられたこれまでの公演の様子です。",
+ "past": [
+  [
+   "季節をめぐるホールツアー『FLORiiA』（2026年）",
+   "四季がテーマ。6月の幕張イベントホールの追加公演では、トロッコに乗って客席をまわった",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000823391/"
+  ],
+  [
+   "「The One」は日替わりのせりふ",
+   "曲の中のせりふを、公演ごとに違うメンバーが言う。『COSMiiC』の9月20日はSEIYAの番だった",
+   "Real Sound",
+   "https://realsound.jp/2025/10/post-2176492.html"
+  ],
+  [
+   "5周年のアリーナツアー『COSMiiC』（2025年9月・横浜アリーナ）",
+   "宇宙服のような衣装で始まり、メンバーがゲームのキャラクターになる映像も。客席の中で歌うメドレーがあった",
+   "Real Sound",
+   "https://realsound.jp/2025/10/post-2176492.html"
+  ],
+  [
+   "さいたまスーパーアリーナ公演『MiiRAI』（2024年12月）",
+   "過去と未来をテーマにした当時いちばん大きなワンマンライブ。新曲「LÖVE ME」をその場で初めて披露した",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000546152/"
+  ]
+ ],
+ "album": {
+  "title": "THIS IS BUDDiiS",
+  "text": "2026年2月11日に出たメジャー1枚目のアルバム『THIS IS BUDDiiS』です。下は通常盤の10曲（<a href=\"https://realsound.jp/2025/12/post-2261177.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。初回生産限定盤は2種類あり、どちらもこの10曲に4曲が足されています。",
+  "tracks": [
+   "#KISSYOU",
+   "LÖVE ME",
+   "more rain",
+   "青炎",
+   "Iris",
+   "Season To Bloom",
+   "BLUE SODA",
+   "Feelink",
+   "Dear",
+   "Palette of Us"
+  ],
+  "live_songs": [
+   "#KISSYOU",
+   "LÖVE ME",
+   "more rain",
+   "青炎",
+   "Iris",
+   "Season To Bloom",
+   "BLUE SODA",
+   "Feelink",
+   "Palette of Us"
+  ],
+  "note": "「ツアーで披露」は、『FLORiiA』追加公演の記事（<a href=\"https://realsound.jp/2026/06/post-2418539.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>・<a href=\"https://www.thefirsttimes.jp/report/0000823391/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）に出てくる曲です。このあとシングル『キミは都市伝説 / クラッシュパラダイス』（7月8日）と『無限大LOVE!!!』（11月18日）が出ています。"
+ },
+ "goods": [
+  [
+   "東京公演のグッズ",
+   "公式サイトのグッズの案内は、このサイトからは読めませんでした。販売の時間と品物は、行く前に<a href=\"https://buddiis.com/\" target=\"_blank\" rel=\"noopener\">BUDDiiS公式サイト</a>で確かめてください"
+  ],
+  [
+   "うちわを買うなら",
+   "公式うちわの大きさが、持ち込めるうちわの上限です（縦約42cm・横約29.5cm、持ち手も入れて）"
+  ],
+  [
+   "タオル",
+   "「BUD」は、タオルを振り回して盛り上がる場面が伝えられています（<a href=\"https://realsound.jp/2025/10/post-2176492.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「BUDDiiSLAND」です。WiiSHの会員先行（抽選）は2027年1月6日23時59分まで。代表者が会員なら、同行者は会員でなくても申し込めます（<a href=\"https://ebidan.jp/news/detail/21139252\" target=\"_blank\" rel=\"noopener\">EBiDAN公式</a>）。",
+ "official_links": [
+  [
+   "公式サイト",
+   "https://buddiis.com/",
+   "お知らせ・グッズ・ファンクラブ"
+  ],
+  [
+   "LiMiT 東京公演",
+   "https://sogotokyo.com/live_information/detail/2945",
+   "主催のSOGO TOKYO。日程・注意事項"
+  ],
+  [
+   "WiiSH のお知らせ",
+   "https://ebidan.jp/news/detail/21139252",
+   "EBiDAN公式。日程・席・チケット"
+  ],
+  [
+   "本人確認の案内",
+   "https://ebidan.jp/news/detail/21138291",
+   "EBiDAN公式。WiiSHで使える書類"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/channel/UCH3rQwjymt2WWLKpDbAb2Dg",
+   "コール講座・ライブ映像"
+  ]
+ ],
+ "stay_text": "東京ガーデンシアターの1日目は20時30分に終わる予定で、2日目は15時開演です。大阪の1日目（5月28日）は金曜の19時開演です。2日続けて行く人や遠くから行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "source_note": "EBiDAN公式・公演の主催者・公式YouTubeと、大手報道のライブレポート",
+ "sources": [
+  [
+   "SOGO TOKYO（LiMiT 東京ガーデンシアター公演）",
+   "https://sogotokyo.com/live_information/detail/2945"
+  ],
+  [
+   "EBiDAN公式（vol.13 Hall Tour - WiiSH -）",
+   "https://ebidan.jp/news/detail/21139252"
+  ],
+  [
+   "EBiDAN公式（本人確認の案内）",
+   "https://ebidan.jp/news/detail/21138291"
+  ],
+  [
+   "スターダストプロモーション公式（BUDDiiS）",
+   "https://www.stardust.co.jp/talent/sdr/buddiis/"
+  ],
+  [
+   "モデルプレス（YUMAの卒業）",
+   "https://mdpr.jp/news/detail/4869396"
+  ],
+  [
+   "THE FIRST TIMES（FLORiiA 幕張公演）",
+   "https://www.thefirsttimes.jp/report/0000823391/"
+  ],
+  [
+   "Real Sound（FLORiiA 幕張公演）",
+   "https://realsound.jp/2026/06/post-2418539.html"
+  ],
+  [
+   "Real Sound（COSMiiC 横浜アリーナ公演）",
+   "https://realsound.jp/2025/10/post-2176492.html"
+  ],
+  [
+   "THE FIRST TIMES（MiiRAI さいたまスーパーアリーナ公演）",
+   "https://www.thefirsttimes.jp/report/0000546152/"
+  ],
+  [
+   "Real Sound（アルバムの収録曲）",
+   "https://realsound.jp/2025/12/post-2261177.html"
+  ]
+ ],
+ "summary": [
+  "次のライブは『BUDDiiS vol.12 Hall Tour - LiMiT -』のファイナル。東京ガーデンシアター 2027年1月16日（18時開演）・17日（15時開演）",
+  "そのあとは『WiiSH』。グランキューブ大阪 5月28日・29日、ぴあアリーナMM 6月26日など、4都市9公演",
+  "コールは公式YouTubeの「コール講座」で予習できる（8曲分）",
+  "公式グッズでないペンライト、公式うちわより大きいうちわ、メッセージボードは持ち込めない。荷物の預かりもない",
+  "会場で本人確認があるので、登録した全員が身分証の原本を持っていく"
+ ],
+ "faq": [
+  [
+   "BUDDiiSの次のライブはいつですか？",
+   "2027年1月16日・17日の東京ガーデンシアターです。1日目は開場17時・開演18時、2日目は開場14時・開演15時です（SOGO TOKYO）。4月からは次のホールツアー『WiiSH』が始まります。"
+  ],
+  [
+   "コールはどこで予習できますか？",
+   "公式YouTube「BUDDiiS Channel」の「コール講座」です。「BUD」「The One」「#KISSYOU」「無限大LOVE!!!」など8曲分の動画があります。"
+  ],
+  [
+   "うちわの大きさに決まりはありますか？",
+   "公式うちわ（縦約42cm・横約29.5cm、持ち手も入れて）より大きいものは持ち込めません。メッセージボードやブックは、大きさに関わらず持ち込めません（東京ガーデンシアター公演の注意事項）。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "公式グッズのペンライトです。改良したサイリウムなど、公式グッズでないペンライトや光り物は持ち込めません（東京ガーデンシアター公演の注意事項）。"
+  ],
+  [
+   "本人確認には何が必要ですか？",
+   "東京ガーデンシアター公演は、買うときに登録した全員の本人確認書類の原本です。『WiiSH』は全員が顔写真付きの身分証1点で、高校生以下は別の決まりがあります（EBiDAN公式）。"
+  ],
+  [
+   "子どもも入れますか？",
+   "東京ガーデンシアター公演は小学生以上、『WiiSH』は3歳以上でチケットが必要です。それより小さい子は、大人1人につき1人まで膝の上で見られます。"
+  ],
+  [
+   "ライブの長さはどのくらいですか？",
+   "東京ガーデンシアター公演は、開演から終演の予定まで約2時間30分です（SOGO TOKYO）。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年2月11日発売の『THIS IS BUDDiiS』です。通常盤の10曲のうち9曲が、2026年6月の幕張公演の記事に出てきます。"
+  ]
+ ]
+}

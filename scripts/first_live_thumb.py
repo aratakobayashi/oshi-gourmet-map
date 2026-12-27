@@ -43,8 +43,11 @@ def page(d, img_b64):
     chips = ''.join(f'<span>{e(c)}</span>' for c in d.get('chips', []))
     t = d['title']
     # グループの画像がないときは、円の中にグループ名の文字（logo_text）
+    # いちばん長い語が円に入る大きさにする（STARGLOW・STREET など。84px で入るときはそのまま）
+    lw = max(sum(1 if ord(c) > 255 else .74 for c in w) for w in d.get('logo_text', t).split() or [t])
+    lsz = f' style="font-size:{min(84, int(360 / lw))}px;text-align:center;line-height:1.1"' if lw * 84 > 420 or ' ' in d.get('logo_text', t) or chr(10) in d.get('logo_text', t) else ''
     logo = (f'<div class="logo"><img src="data:image/jpeg;base64,{img_b64}" alt=""></div>' if img_b64 else
-            f'<div class="logo logo--txt"><b>{e(d.get("logo_text", t))}</b><small>{e(d.get("logo_sub", ""))}</small></div>')
+            f'<div class="logo logo--txt"><b{lsz}>{e(d.get("logo_text", t))}</b><small>{e(d.get("logo_sub", ""))}</small></div>')
     bg = d.get('bg', ['#2a0f22', '#3b0f2c', '#16091a'])
     tw = sum(1 if ord(c) > 255 else .6 for c in t)  # 全角1・半角0.6で幅を見積もる
     size = d.get('title_size') or (150 if tw <= 4 else (116 if tw <= 5.6 else 92))   # 幅の広い字（MAZZEL など）でロゴに当たるときは title_size

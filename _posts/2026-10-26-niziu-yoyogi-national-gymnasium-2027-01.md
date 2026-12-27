@@ -2,10 +2,10 @@
 layout: post
 title: NiziU（ニジュー） 国立代々木競技場第一体育館公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-10-26'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-08'
 checked_label: 公演の日程と会場のルール
-description: 『NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”』の国立代々木競技場第一体育館公演（2027年1月20日（水）・21日（木）・23日（土）・24日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にNiziUのメンバーが行ったお店が7軒をまとめました。日程は2026年12月8日時点の公式発表です。
+description: 『NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”』の国立代々木競技場第一体育館公演（2027年1月20日（水）・21日（木）・23日（土）・24日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にNiziUのメンバーが行ったお店が8軒をまとめました。日程は2026年12月8日時点の公式発表です。
 group: niziu
 genre: ライブ
 article_type: live
@@ -45,20 +45,21 @@ shop_ids:
 - niziu-c60b39f8-20250108
 - niziu-8e68a5be-20250108
 - niziu-6f3acec5-20250108
+- niziu-344b6f03-20261223
 faq:
 - q: NiziUの国立代々木競技場第一体育館公演はいつですか？
   a: 2027年1月20日（水）・21日（木）・23日（土）・24日（日）です（NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”）。1月20日は開場17:30／開演18:30。1月21日は開場17:30／開演18:30。1月23日は開場16:00／開演17:00。1月24日は開場15:00／開演16:00。2026年12月8日時点の公式発表で、変わることがあります。最新はNiziUの公式サイトで確かめてください。
 - q: 国立代々木競技場第一体育館の最寄り駅はどこですか？
   a: JR 原宿駅です（徒歩5分）。東京メトロ 明治神宮前駅からは徒歩5分。東京メトロ 代々木公園駅からは徒歩10分。
 - q: 国立代々木競技場第一体育館の近くにNiziUの聖地はありますか？
-  a: 会場から10km以内に7軒あります。ヨプトッポッキ 日本本店（約3.8km）、おめで鯛焼き本舗 戸越銀座店（約5.8km）、京都鳳焼売（約5.8km）などです。距離は直線距離です。
+  a: 会場から10km以内に8軒あります。ヨプトッポッキ 日本本店（約3.8km）、おめで鯛焼き本舗 戸越銀座店（約5.8km）、京都鳳焼売（約5.8km）などです。距離は直線距離です。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、国立代々木競技場第一体育館から近い順に宿を載せています（楽天トラベル）。「国立代々木競技場第一体育館周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
 - 『NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”』の国立代々木競技場第一体育館公演は2027年1月20日（水）・21日（木）・23日（土）・24日（日）（2026年12月8日時点の公式発表）
 - 最寄り駅はJR 原宿駅（徒歩5分）。東京メトロ 明治神宮前駅からは徒歩5分
-- 会場から10km以内にNiziUのメンバーが行ったお店が7軒。会場からの近さ順に載せています
+- 会場から10km以内にNiziUのメンバーが行ったお店が8軒。会場からの近さ順に載せています
 events:
 - name: NiziU Live with U 2026-2027 “Who? U! NiziU Fes.”
   date: '2027-01-20'
@@ -176,7 +177,7 @@ thumbnail: /assets/img/posts/niziu-yoyogi-national-gymnasium-2027-01/thumb.webp
 
 <h2 id="seichi">会場の近くのNiziUの聖地</h2>
 
-<p>会場から10km以内にある、NiziUのメンバーが行ったお店を近い順に7軒。開演前や翌日に寄れる距離か、直線距離で確かめられます。</p>
+<p>会場から10km以内にある、NiziUのメンバーが行ったお店を近い順に8軒。開演前や翌日に寄れる距離か、直線距離で確かめられます。</p>
 
 <ul class="wrs">
 
@@ -193,6 +194,8 @@ thumbnail: /assets/img/posts/niziu-yoyogi-national-gymnasium-2027-01/thumb.webp
   <li class="wr">{% include wr-open.html id="niziu-8e68a5be-20250108" %}<span class="wr__k">2025.1</span><b class="wr__name">おにぎり戸越屋 戸越銀座本店</b><span class="wr__t">『ヒルナンデス！』／MAKO・MIIHI（品川区 戸越・会場から約6.1km）</span>{% include wr-close.html id="niziu-8e68a5be-20250108" %}</li>
 
   <li class="wr">{% include wr-open.html id="niziu-6f3acec5-20250108" %}<span class="wr__k">2025.1</span><b class="wr__name">後藤蒲鉾店</b><span class="wr__t">『ヒルナンデス！』／MAKO・MIIHI（品川区 戸越・会場から約6.2km）</span>{% include wr-close.html id="niziu-6f3acec5-20250108" %}</li>
+
+  <li class="wr">{% include wr-open.html id="niziu-344b6f03-20261223" %}<span class="wr__k">2026.12</span><b class="wr__name">魚塚</b><span class="wr__t">『ヒルナンデス！』／MAKO・NINA・吉村崇・井森美幸ほか（台東区 上野・会場から約8.2km）</span>{% include wr-close.html id="niziu-344b6f03-20261223" %}</li>
 
 </ul>
 

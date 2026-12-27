@@ -222,7 +222,7 @@ def build_group_album():
     for f in sorted(_g.glob(os.path.join(ROOT, 'scripts', 'first_live_data', '*.json'))):
         d = json.load(open(f, encoding='utf-8'))
         al = d.get('album') or {}
-        if d.get('group') and al.get('title'):
+        if d.get('group') and al.get('title') and not al.get('no_box'):
             if al.get('no_buy'):   # 楽天ブックスでCDが見つからない作品はグループ名の検索に
                 out[d['group']] = {'n': d['name'], 't': '', 'q': d['name']}
             else:

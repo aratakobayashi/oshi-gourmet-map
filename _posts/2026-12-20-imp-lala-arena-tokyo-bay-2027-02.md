@@ -2,10 +2,10 @@
 layout: post
 title: IMP.（インプ） LaLa arena TOKYO-BAY公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-20'
-last_modified_at: '2026-12-20'
-checked_at: '2026-12-20'
+last_modified_at: '2026-12-27'
+checked_at: '2026-12-27'
 checked_label: 公演の日程と会場のルール
-description: 『IMP. LIVE TOUR 2027 PERIOD.』のLaLa arena TOKYO-BAY公演（2027年2月5日（金）・6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月20日時点の公式発表です。
+description: 『IMP. LIVE TOUR 2027 PERIOD.』のLaLa arena TOKYO-BAY公演（2027年2月5日（金）・6日（土）・7日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月27日時点の公式発表です。
 group: imp
 genre: ライブ
 article_type: live
@@ -39,16 +39,16 @@ sources:
 shop_ids: []
 faq:
 - q: IMP.のLaLa arena TOKYO-BAY公演はいつですか？
-  a: 2027年2月5日（金）・6日（土）・7日（日）です（IMP. LIVE TOUR 2027 PERIOD.）。2月5日は開演17:30。2月6日は1回目 開演12:30、2回目 開演17:30。2月7日は1回目 開演12:30、2回目 開演17:30。2026年12月20日時点の公式発表で、変わることがあります。最新はIMP.の公式サイトで確かめてください。
+  a: 2027年2月5日（金）・6日（土）・7日（日）です（IMP. LIVE TOUR 2027 PERIOD.）。2月5日は開演17:30。2月6日は1回目 開演12:30、2回目 開演17:30。2月7日は1回目 開演12:30、2回目 開演17:30。2026年12月27日時点の公式発表で、変わることがあります。最新はIMP.の公式サイトで確かめてください。
 - q: LaLa arena TOKYO-BAYの最寄り駅はどこですか？
   a: JR 南船橋駅です（南口・徒歩6分）。京成 船橋競馬場駅からは南口・徒歩16分。
 - q: IMP.のLaLa arena TOKYO-BAY公演のチケットの受付は？
-  a: ファンクラブ受付（IMP.）（11月18日〜11月23日）、ファンクラブ受付（TRAINEE）（11月20日〜11月23日）があります（2026年12月20日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
+  a: ファンクラブ受付（IMP.）（11月18日〜11月23日）、ファンクラブ受付（TRAINEE）（11月20日〜11月23日）、一般発売（1月9日〜。2027年1月9日（土）10:00発売。予定枚数に達し次第終了）があります（2026年12月27日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、LaLa arena TOKYO-BAYから近い順に宿を載せています（楽天トラベル）。「LaLa arena TOKYO-BAY周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『IMP. LIVE TOUR 2027 PERIOD.』のLaLa arena TOKYO-BAY公演は2027年2月5日（金）・6日（土）・7日（日）（2026年12月20日時点の公式発表）
+- 『IMP. LIVE TOUR 2027 PERIOD.』のLaLa arena TOKYO-BAY公演は2027年2月5日（金）・6日（土）・7日（日）（2026年12月27日時点の公式発表）
 - 最寄り駅はJR 南船橋駅（南口・徒歩6分）。京成 船橋競馬場駅からは南口・徒歩16分
 - 会場の近くのほかの推しの聖地
 events:
@@ -96,7 +96,7 @@ thumbnail: /assets/img/posts/imp-lala-arena-tokyo-bay-2027-02/thumb.webp
 {% include live-list.html group="imp" title="IMP.のこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>IMP.</strong>『IMP. LIVE TOUR 2027 PERIOD.』の<strong>LaLa arena TOKYO-BAY</strong>公演は、<strong>2027年2月5日（金）・6日（土）・7日（日）</strong>です（<a href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月20日時点）。この記事では、LaLa arena TOKYO-BAYへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、IMP.のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>IMP.</strong>『IMP. LIVE TOUR 2027 PERIOD.』の<strong>LaLa arena TOKYO-BAY</strong>公演は、<strong>2027年2月5日（金）・6日（土）・7日（日）</strong>です（<a href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月27日時点）。この記事では、LaLa arena TOKYO-BAYへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、IMP.のメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-02-05" data-e="2027-02-07"><b>公演日</b>2027年2月5日（金）・6日（土）・7日（日）</p>
 
@@ -112,6 +112,8 @@ thumbnail: /assets/img/posts/imp-lala-arena-tokyo-bay-2027-02/thumb.webp
   </div>
 </div>
 
+<p class="first-live">はじめてIMP.のライブに行くなら：<a href="/guide/imp-first-live/">インプのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -124,20 +126,22 @@ thumbnail: /assets/img/posts/imp-lala-arena-tokyo-bay-2027-02/thumb.webp
 
 <p class="note">日程・開演の時刻・チケットの受付はTOBEの公式サイトより。開場の時刻は2026年12月20日時点で発表されていません。公式の案内では、顔認証での入場のため、来場する人全員の顔写真を前もって登録する必要があります（公式の「顔認証ガイド」）。出演はIMP.のほか、wink first（TRAINEE）・TRAINEE（公演により異なる）。</p>
 
-<p class="note">日程・時刻は2026年12月20日時点の<a href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程・時刻は2026年12月27日時点の<a href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="tickets">チケットの受付</h2>
 
-<p>LaLa arena TOKYO-BAY公演のチケットの受付です（2026年12月20日時点の公式発表）。</p>
+<p>LaLa arena TOKYO-BAY公演のチケットの受付です（2026年12月27日時点の公式発表）。</p>
 
-
+<ol class="tk-list">
+  <li class="tk is-soon" data-s="2027-01-09T10:00" data-e=""><span class="tk__st">これから</span><b class="tk__n">一般発売</b><span class="tk__p">1月9日（土）10:00〜（2027年1月9日（土）10:00発売。予定枚数に達し次第終了）</span><span class="tk__w">だれでも申し込めます・先着</span><a class="tk__go" href="https://tobe-official.jp/artists/imp/news/2619" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
 <details class="tk-done"><summary>終わった受付（2）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-18T11:00" data-e="2026-11-23T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ受付（IMP.）</b><span class="tk__p">11月18日（水）11:00〜11月23日（月）23:59</span><span class="tk__w">IMP. のファンクラブ会員</span><a class="tk__go" href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式のお知らせ</a></li>
   <li class="tk is-done" data-s="2026-11-20T11:00" data-e="2026-11-23T23:59"><span class="tk__st">終了</span><b class="tk__n">ファンクラブ受付（TRAINEE）</b><span class="tk__p">11月20日（金）11:00〜11月23日（月）23:59</span><span class="tk__w">TRAINEE のファンクラブ会員</span><a class="tk__go" href="https://tobe-official.jp/artists/imp/concert/497" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
-<p class="note">ファンクラブ受付は2026年11月23日で終わりました。ほかの受付は2026年12月20日時点で発表されていません。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
+<p class="note">ファンクラブ受付は2026年11月23日で終わりました。一般発売は2027年1月9日（土）10:00からです。くわしい注意事項は販売ページで確かめてください。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="access">会場への行き方</h2>
 
@@ -210,6 +214,7 @@ thumbnail: /assets/img/posts/imp-lala-arena-tokyo-bay-2027-02/thumb.webp
 
 <ul>
   <li><a href="/guide/lala-arena-tokyo-bay/">LaLa arena TOKYO-BAY ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/imp-first-live/">インプのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.imp.u }}">IMP.のお店一覧</a>（グループのページ）</li>
 </ul>
 

@@ -1578,7 +1578,7 @@
   "sub": "ZERO TO ALL\nIN JAPAN",
   "chips": [
    "代々木 2.2〜",
-   "東京・神戸 4公演",
+   "3会場 6公演",
    "近くの宿"
   ],
   "logo_text": "ATEEZ",
@@ -1931,7 +1931,7 @@
  "kyururin-profile": {
   "label": "グループ紹介",
   "title": "きゅるりんってしてみて",
-  "sub": "メンバー4人・読み方・歩み",
+  "sub": "メンバー3人・読み方・歩み",
   "chips": [],
   "color": "#f472b6"
  },
@@ -2310,12 +2310,12 @@
   "title": "TWiiNE",
   "sub": "藤井流星・小瀧望の新ユニット",
   "chips": [
-    "読み方はツイン",
-    "名前の意味",
-    "横浜アリーナ"
+   "読み方はツイン",
+   "名前の意味",
+   "横浜アリーナ"
   ],
   "color": "#6d28d9"
-},
+ },
  "kpop-alphadriveone-profile": {
   "label": "グループ紹介",
   "title": "ALPHA DRIVE ONE",
@@ -2391,6 +2391,316 @@
    "定番曲16曲"
   ],
   "logo_text": "MAZZEL",
+  "logo_sub": "FIRST LIVE"
+ },
+ "kpop-txt-profile": {
+  "label": "グループ紹介",
+  "title": "TXT",
+  "sub": "メンバー5人の名前・プロフィール",
+  "chips": [
+   "リーダーはスビン",
+   "ファンはMOA",
+   "ドームツアー2027"
+  ],
+  "color": "#38bdf8"
+ },
+ "xg-profile": {
+  "label": "グループ紹介",
+  "title": "XG",
+  "sub": "メンバー7人の名前・プロフィール",
+  "chips": [
+   "リーダーはジュリン",
+   "ファンはALPHAZ",
+   "東京ドーム2027"
+  ],
+  "color": "#334155"
+ },
+ "kpop-ateez-profile": {
+  "label": "グループ紹介",
+  "title": "ATEEZ",
+  "sub": "メンバー8人の名前・プロフィール",
+  "chips": [
+   "読みはエイティーズ",
+   "キャプテンはホンジュン",
+   "東京ドーム2027"
+  ],
+  "color": "#f97316"
+ },
+ "kpop-nctwish-profile": {
+  "label": "グループ紹介",
+  "title": "NCT WISH",
+  "sub": "メンバー6人の名前・プロフィール",
+  "chips": [
+   "日本人は4人",
+   "読み方・誕生日",
+   "アリーナツアー2027"
+  ],
+  "color": "#22c55e"
+ },
+ "kpop-boynextdoor-profile": {
+  "label": "グループ紹介",
+  "title": "BOYNEXTDOOR",
+  "sub": "メンバー6人の名前・プロフィール",
+  "chips": [
+   "リーダーはジェヒョン",
+   "読み方・誕生日",
+   "ZOZOマリン2027"
+  ],
+  "color": "#65a30d"
+ },
+ "kpop-zb1-profile": {
+  "label": "グループ紹介",
+  "title": "ZEROBASEONE",
+  "sub": "いまのメンバー5人のプロフィール",
+  "chips": [
+   "9人から5人へ",
+   "読み方・誕生日",
+   "有明アリーナ2027"
+  ],
+  "color": "#60a5fa"
+ },
+ "kpop-bigbang-profile": {
+  "label": "グループ紹介",
+  "title": "BIGBANG",
+  "sub": "メンバー3人の名前・プロフィール",
+  "chips": [
+   "読み方・誕生日",
+   "デビュー20周年",
+   "いまのメンバー"
+  ],
+  "color": "#ca8a04"
+ },
+ "kpop-babymonster-profile": {
+  "label": "グループ紹介",
+  "title": "BABYMONSTER",
+  "sub": "メンバー7人の名前・プロフィール",
+  "chips": [
+   "読み方・誕生日",
+   "日本出身は2人",
+   "さいたま2027"
+  ],
+  "color": "#e11d48"
+ },
+ "ilife-profile": {
+  "label": "グループ紹介",
+  "title": "iLiFE!",
+  "sub": "メンバー9人の名前・プロフィール",
+  "chips": [
+   "読みはアイライフ",
+   "メンバーカラー",
+   "1/11 メジャーデビュー"
+  ],
+  "color": "#a855f7"
+ },
+ "starglow-first-live": {
+  "color": "#0ea5e9",
+  "group": "starglow",
+  "bg": [
+   "#06142b",
+   "#0b2a4d",
+   "#030817"
+  ],
+  "lights": [
+   "#38bdf8",
+   "#ffffff",
+   "#fde68a",
+   "#7dd3fc"
+  ],
+  "label": "はじめてのライブ",
+  "title": "STARGLOW",
+  "sub": "スターグロウのライブに\nはじめて行く人へ",
+  "chips": [
+   "初アリーナツアー2027",
+   "公式ペンライト",
+   "うちわの決まり",
+   "定番8曲"
+  ],
+  "logo_text": "STARGLOW",
+  "logo_sub": "FIRST LIVE",
+  "title_size": 76
+ },
+ "buddiis-first-live": {
+  "color": "#4f46e5",
+  "group": "buddiis",
+  "bg": [
+   "#0d0b2e",
+   "#1e1b6b",
+   "#060515"
+  ],
+  "lights": [
+   "#818cf8",
+   "#ffffff",
+   "#f9a8d4",
+   "#a5b4fc"
+  ],
+  "label": "はじめてのライブ",
+  "title": "BUDDiiS",
+  "sub": "バディーズのライブに\nはじめて行く人へ",
+  "chips": [
+   "公式コール講座",
+   "うちわの大きさ",
+   "本人確認",
+   "定番13曲"
+  ],
+  "logo_text": "BUDDiiS",
+  "logo_sub": "FIRST LIVE"
+ },
+ "imp-first-live": {
+  "color": "#0ea5e9",
+  "group": "imp",
+  "bg": [
+   "#06142b",
+   "#0b2a4d",
+   "#030817"
+  ],
+  "lights": [
+   "#38bdf8",
+   "#ffffff",
+   "#f87171",
+   "#fcd34d"
+  ],
+  "label": "はじめてのライブ",
+  "title": "IMP.",
+  "sub": "アイエムピーのライブに\nはじめて行く人へ",
+  "chips": [
+   "ツアー2027",
+   "顔認証で入場",
+   "ペンライト8色",
+   "定番10曲"
+  ],
+  "logo_text": "IMP.",
+  "logo_sub": "FIRST LIVE"
+ },
+ "nogizaka46-first-live": {
+  "color": "#7c3aed",
+  "group": "nogizaka46",
+  "bg": [
+   "#16082e",
+   "#3b1a78",
+   "#0a0416"
+  ],
+  "lights": [
+   "#a78bfa",
+   "#ffffff",
+   "#c4b5fd",
+   "#f0abfc"
+  ],
+  "label": "はじめてのライブ",
+  "title": "乃木坂46",
+  "sub": "乃木坂46のライブに\nはじめて行く人へ",
+  "chips": [
+   "15周年ライブ",
+   "夏ツアー2027",
+   "ペンライトの色",
+   "定番12曲"
+  ],
+  "logo_text": "乃木坂46",
+  "logo_sub": "FIRST LIVE"
+ },
+ "cutiestreet-first-live": {
+  "color": "#ec4899",
+  "group": "cutiestreet",
+  "bg": [
+   "#33091f",
+   "#7a1747",
+   "#18040e"
+  ],
+  "lights": [
+   "#f472b6",
+   "#ffffff",
+   "#fde68a",
+   "#93c5fd"
+  ],
+  "label": "はじめてのライブ",
+  "title": "CUTIE STREET",
+  "sub": "きゅーすとのライブに\nはじめて行く人へ",
+  "chips": [
+   "ぴあアリーナMM 2027",
+   "メンバーカラー8色",
+   "公式エール動画",
+   "定番8曲"
+  ],
+  "logo_text": "CUTIE\nSTREET",
+  "logo_sub": "FIRST LIVE",
+  "title_size": 64
+ },
+ "candytune-first-live": {
+  "color": "#ec4899",
+  "group": "candytune",
+  "bg": [
+   "#33091f",
+   "#7a1747",
+   "#18040e"
+  ],
+  "lights": [
+   "#f472b6",
+   "#ffffff",
+   "#fcd34d",
+   "#86efac"
+  ],
+  "label": "はじめてのライブ",
+  "title": "CANDY TUNE",
+  "sub": "きゃんちゅーのライブに\nはじめて行く人へ",
+  "chips": [
+   "さいたま 2027",
+   "メンバーカラー7色",
+   "公式コール動画",
+   "本人確認"
+  ],
+  "logo_text": "CANDY\nTUNE",
+  "logo_sub": "FIRST LIVE",
+  "title_size": 72
+ },
+ "kpop-bts-first-live": {
+  "color": "#6d28d9",
+  "group": "kpop_bts",
+  "bg": [
+   "#16082e",
+   "#3b1a78",
+   "#0a0416"
+  ],
+  "lights": [
+   "#a78bfa",
+   "#ffffff",
+   "#c4b5fd",
+   "#f0abfc"
+  ],
+  "title": "BTS",
+  "sub": "ビーティーエスのライブに\nはじめて行く人へ",
+  "chips": [
+   "日本公演2027",
+   "応援法・ペンライト",
+   "本人確認",
+   "席の種類"
+  ],
+  "logo_text": "BTS",
+  "label": "はじめてのライブ",
+  "logo_sub": "FIRST LIVE"
+ },
+ "kpop-nctwish-first-live": {
+  "color": "#22c55e",
+  "group": "kpop_nctwish",
+  "bg": [
+   "#04210f",
+   "#0b4a26",
+   "#02120a"
+  ],
+  "lights": [
+   "#4ade80",
+   "#ffffff",
+   "#fde68a",
+   "#86efac"
+  ],
+  "title": "NCT WISH",
+  "sub": "エヌシーティーウィッシュの\nライブにはじめて行く人へ",
+  "chips": [
+   "アリーナツアー2027",
+   "公式の応援法の動画",
+   "AnyPASS",
+   "席の種類"
+  ],
+  "logo_text": "NCT\nWISH",
+  "label": "はじめてのライブ",
   "logo_sub": "FIRST LIVE"
  }
 }
