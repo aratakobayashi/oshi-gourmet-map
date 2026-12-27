@@ -1,0 +1,16 @@
+{%- comment -%}
+  次のライブのあとの公演（近い順に limit 件。既定3）から、会場の近くのホテルのページへ。2026-12-27
+  次の1公演の分しか宿への入口がなく、すぐ後の公演に行く人が宿を探せなかったため（next-live.html と group.html）
+  引数: group。データは _data/group_lives.json（[5]＝ホテルのページの宿の数・[6]＝表示用の日付）
+{%- endcomment -%}
+{%- assign _lm_d = site.data.group_lives[include.group] -%}
+{%- assign _lm_today = site.time | date: "%Y-%m-%d" -%}
+{%- assign _lm_max = include.limit | default: 3 | plus: 1 -%}{%- assign _lm_i = 0 -%}
+{%- capture _lm_rows -%}
+{%- for _x in _lm_d.l -%}{%- if _x[0] >= _lm_today and _x[5] > 0 -%}{%- assign _lm_i = _lm_i | plus: 1 -%}{%- if _lm_i > _lm_max -%}{%- break -%}{%- endif -%}{%- if _lm_i > 1 -%}{%- assign _lm_v = _x[2] -%}
+<li><a href="{{ '/guide/' | append: _lm_v | append: '/hotels/' | relative_url }}" data-hopen="more"><span class="lmore__d">{{ _x[6] }}</span><span class="lmore__t"><b>{{ site.data.venues[_lm_v].name }}</b><small>近くのホテル{{ _x[5] }}軒</small></span><span aria-hidden="true">›</span></a></li>
+{%- endif -%}{%- endif -%}{%- endfor -%}
+{%- endcapture -%}
+{%- if _lm_rows != '' %}
+<div class="lmore"><p class="lmore__h">そのあとの公演の宿を探す</p><ul>{{ _lm_rows }}</ul></div>
+{%- endif %}

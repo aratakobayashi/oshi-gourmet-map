@@ -99,6 +99,11 @@
       : a.closest('.mini') ? 'mini' : 'other';
     window.track('shop_open', { place: place });
   });
+  // 会場の近くのホテルのページを開いた入口（cta＝大きな箱・more＝そのあとの公演・slim＝一覧の上の1行・calendar＝公演の日から探す）
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-hopen]');
+    if (a) window.track('hotel_open', { place: a.getAttribute('data-hopen') });
+  });
 
   // ---------- 外部の予約・宿・広告リンクのクリックを GA4 に記録（どのページのどのボタンが押されたか） ----------
   document.addEventListener('click', function (e) {

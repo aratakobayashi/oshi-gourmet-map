@@ -1261,7 +1261,7 @@ a.badge { min-height: 32px; }
 .nlive__go em { font-style: normal; font-size: 13px; color: var(--ink-2); }
 .nlive__go i { font-style: normal; font-size: 26px; color: var(--accent); font-weight: 700; }
 .nlive .hotels-cta { margin-bottom: 10px; }
-.nlive__sub { display: block; font-size: 14px; font-weight: 700; color: var(--accent); }
+.nlive__sub { display: block; margin-top: 12px; font-size: 14px; font-weight: 700; color: var(--accent); }
 .venue-chip { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--ink-2); }
 
 /* 公演の日に空いている宿を探す（_includes/stay-dates.html） */
@@ -1349,3 +1349,20 @@ a.badge { min-height: 40px; }
 }
 /* ○○を知る（紹介ページへの入口。_includes/know-group.html。2026-12-24） */
 .know .know__g { background: var(--ink); border-color: var(--ink); color: #fff; height: auto; min-height: 40px; white-space: normal; }
+
+/* そのあとの公演の宿・公演の日から探す（live-more.html・/guide/hotels/）と、一覧ページの上の1行（live-slim.html）。2026-12-27 */
+.lmore { margin: 14px 0; }
+.lmore__h { margin: 0 0 6px; font-weight: 700; font-size: 14px; }
+.lmore ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.lmore li { margin: 0; }
+.lmore li a { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 10px; min-height: 48px; padding: 9px 2px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.lmore li a > span[aria-hidden] { grid-column: 2; grid-row: 1 / 3; font-size: 20px; color: var(--accent); }
+.lmore__d { font-size: 13px; font-weight: 700; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.lmore__t { min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; }
+@media (min-width: 720px) { .lmore li a { grid-template-columns: 11em 1fr auto; } .lmore li a > span[aria-hidden] { grid-column: 3; grid-row: 1; } }
+.lmore__t b { font-size: 14px; line-height: 1.4; }
+.lmore__t small { font-size: 13px; color: var(--ink-2); }
+.lslim { display: flex; align-items: center; gap: 10px; min-height: 48px; margin: var(--s-4) 0 0; padding: 8px 14px; border: 1px solid var(--accent); border-radius: var(--r-md); background: var(--surface); color: var(--ink); text-decoration: none; }
+.lslim__b { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.lslim__b small { font-size: 13px; color: var(--ink-2); }
+.lslim__b b { font-size: 15px; line-height: 1.4; }
