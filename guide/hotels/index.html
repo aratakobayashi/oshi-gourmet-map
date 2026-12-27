@@ -12,6 +12,20 @@ permalink: /guide/hotels/
   <ol class="crumbs" aria-label="パンくずリスト"><li><a href="{{ '/' | relative_url }}">ホーム</a></li><li><a href="{{ '/guide/' | relative_url }}">推し活ガイド</a></li><li aria-current="page">会場の近くのホテル</li></ol>
   <h1 class="page-title">ライブ会場の近くのホテル一覧（全国{{ _n }}会場）</h1>
   <p class="page-lead">ライブの日に、会場から近い宿を探す人へ。会場ごとに、楽天トラベルに載っている宿を会場から近い順に、最寄り駅と宿が案内しているアクセスと一緒にまとめています。距離は会場からの直線距離です。料金・空室は日によって変わるので、楽天トラベルで確かめてください。</p>
+  {%- comment -%} 近い公演の宿を先に（2026-12-27）。これから約2か月半の公演を日付順に。10公演より多い分は開いて見る {%- endcomment -%}
+  {%- assign _until = site.time | date: "%s" | plus: 6480000 | date: "%Y-%m-%d" -%}
+  {%- assign _ci = 0 -%}{%- assign _cn = 0 -%}{%- for _x in site.data.live_calendar %}{% if _x[0] >= _today and _x[1] <= _until %}{% assign _cn = _cn | plus: 1 %}{% endif %}{% endfor -%}
+  {%- if _cn > 0 %}
+  <section class="section" id="dates">
+    <h2>公演の日から探す（これからの{{ _cn }}公演）</h2>
+    <div class="lmore lmore--cal"><ul>
+    {%- for _x in site.data.live_calendar %}{% if _x[0] >= _today and _x[1] <= _until %}{% assign _ci = _ci | plus: 1 %}{% assign _cv = _x[3] %}{% assign _cg = _x[4] %}
+      <li><a href="{{ '/guide/' | append: _cv | append: '/hotels/' | relative_url }}" data-hopen="calendar"><span class="lmore__d">{{ _x[2] }}</span><span class="lmore__t"><b>{{ site.data.groups[_cg] }}</b><small>{{ site.data.venues[_cv].name }}・近くのホテル{{ _x[5] }}軒</small></span><span aria-hidden="true">›</span></a></li>
+      {%- if _ci == 10 and _cn > 10 %}</ul><details class="lives__more"><summary>ほか{{ _cn | minus: 10 }}公演を見る</summary><ul>{% endif %}
+    {%- endif %}{% endfor %}
+    </ul>{% if _cn > 10 %}</details>{% endif %}</div>
+  </section>
+  {%- endif %}
   {%- for _r in site.data.venue_regions %}
   {%- assign _has = false %}{% for _k in _r.venues %}{% if site.data.venue_hotels[_k].all and _hp contains _k %}{% assign _has = true %}{% endif %}{% endfor %}
   {%- if _has %}

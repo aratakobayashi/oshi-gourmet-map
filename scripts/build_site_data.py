@@ -133,6 +133,20 @@ def build_group_lives():
     import datetime
     today = datetime.date.today().isoformat()
     out = {}
+    vh = json.load(open(os.path.join(ROOT, '_data', 'venue_hotels.json'), encoding='utf-8'))
+    hotels = {k: v.get('n') or len(v.get('all') or []) for k, v in vh.items()
+              if isinstance(v, dict) and os.path.exists(os.path.join(ROOT, '_guides', k + '-hotels.html'))}
+
+    def day_label(ds):
+        d = [datetime.date.fromisoformat(x) for x in ds]
+        w = lambda x: '月火水木金土日'[x.weekday()]
+        if not d:
+            return ''
+        s = f'{d[0].month}/{d[0].day}（{w(d[0])}）'
+        if len(d) == 1:
+            return s
+        e = d[-1]
+        return s + ('・' if len(d) == 2 else '〜') + (f'{e.day}' if e.month == d[0].month else f'{e.month}/{e.day}') + f'（{w(e)}）'
     for f in sorted(os.listdir(os.path.join(ROOT, '_posts'))):
         if not f.endswith('.md'):
             continue
@@ -141,7 +155,9 @@ def build_group_lives():
             continue
         ds = [str(x) for x in (fm.get('live_dates') or [])]
         out.setdefault(fm['group'], {}).setdefault('l', []).append(
-            [str(fm['live_end']), f'/articles/{f[:4]}/{f[5:7]}/{f[8:10]}/{f[11:-3]}/', fm.get('venue_key', ''), ds[0] if ds else '', ds[-1] if ds else ''])
+            [str(fm['live_end']), f'/articles/{f[:4]}/{f[5:7]}/{f[8:10]}/{f[11:-3]}/', fm.get('venue_key', ''), ds[0] if ds else '', ds[-1] if ds else '',
+             # 近くのホテルのページがある会場は宿の数（なければ0）と、表示用の日付
+             hotels.get(fm.get('venue_key', ''), 0), day_label(ds)])
     for f in sorted(os.listdir(os.path.join(ROOT, '_guides'))):
         if not f.endswith('.html'):
             continue
@@ -702,7 +718,10 @@ def main():
     dump('article_rel.json', article_rel)
     # OGP画像のあるグループ（head.html が、無いグループは default.png にする）
     dump('ogp_groups.json', sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, 'assets', 'images', 'ogp')) if f.endswith('.png') and f != 'default.png'))
-    dump('group_lives.json', build_group_lives())
+    gl = build_group_lives()
+    dump('group_lives.json', gl)
+    # /guide/hotels/ の「公演の日から探す」: [終わる日, 初日, 表示用の日付, 会場, グループ, 宿の数]（近い順）
+    dump('live_calendar.json', sorted(([x[0], x[3], x[6], x[2], g, x[5]] for g, v in gl.items() for x in v.get('l', []) if x[5]), key=lambda r: (r[1], r[0])))
     dump('venue_dates.json', build_venue_dates())
     dump('venue_nos.json', build_venue_nos())
     dump('profile_ix.json', build_profile_ix(shops, {g['id'] for g in meta}))

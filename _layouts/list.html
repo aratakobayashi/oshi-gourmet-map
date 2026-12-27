@@ -7,6 +7,7 @@ layout: default
 {%- assign glabel = gx.l | default: page.group_label -%}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":{{ glabel | jsonify }},"item":"{{ site.url }}{{ gx.u }}"},{"@type":"ListItem","position":3,"name":{{ page.title | split: "【" | first | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
 
+{%- capture _nlive %}{% include next-live.html group=page.group %}{% endcapture %}
 <div class="ghero" style="--g:{{ gx.c | default: page.group_color }}">
   <div class="wrap">
     <ol class="crumbs" aria-label="パンくずリスト">
@@ -24,10 +25,12 @@ layout: default
       </div>
       <p class="stats"><b>{{ ids.size }}</b><span>軒</span></p>
     </div>
+    {%- if _nlive contains 'class="sdates' %}<p class="pr-note pr-note--top">#アフィリエイト広告　本ページはプロモーションを含みます</p>{% endif %}
   </div>
 </div>
 
 <div class="wrap">
+  {%- include live-slim.html group=page.group %}
   <section class="section" data-listpage data-group="{{ page.group }}" data-genre="{{ page.genre }}">
     <div class="section__head"><h2 class="h2">お店 <span data-count>{{ ids.size }}</span>軒</h2>
       <select class="sel" data-sort aria-label="並び順"><option value="pick">おすすめ順（写真のある店を先に）</option><option value="new">新着順</option><option value="video">動画ありを先に</option><option value="book">予約できる店を先に</option><option value="name">名前順</option></select>
@@ -36,6 +39,7 @@ layout: default
     <div class="more-wrap listpage__btns"><a class="btn btn--ink btn--block" href="{{ '/shops/' | relative_url }}?g={{ page.group }}&amp;genre={{ page.genre }}&amp;view=map" data-maplink>{{ ids.size }}軒を地図で見る</a></div>
   </section>
 
+  {{ _nlive }}
   {%- assign _fk = page.group | append: "|" | append: page.genre %}{% assign _fl = glabel | append: "の" | append: genre.label %}
   <div style="--g:{{ gx.c | default: page.group_color }}">{% include page-facts.html key=_fk label=_fl %}</div>
 

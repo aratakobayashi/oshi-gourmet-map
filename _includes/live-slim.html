@@ -1,0 +1,9 @@
+{%- comment -%}
+  一覧ページ（グループ×エリア・ジャンル別）の上に出す1行: 次の公演と、会場の近くのホテルのページへの入口。2026-12-27
+  広告リンクではない（サイトの中のページへ）。次の公演がなければ何も出さない。引数: group
+{%- endcomment -%}
+{%- assign _ls_d = site.data.group_lives[include.group] -%}
+{%- assign _ls_today = site.time | date: "%Y-%m-%d" -%}
+{%- for _x in _ls_d.l -%}{%- if _x[0] >= _ls_today and _x[5] > 0 -%}{%- assign _ls_v = _x[2] %}
+<a class="lslim" href="{{ '/guide/' | append: _ls_v | append: '/hotels/' | relative_url }}" data-hopen="slim"><span aria-hidden="true">🎤</span><span class="lslim__b"><small>次のライブ {{ _x[6] }}</small><b>{{ site.data.venues[_ls_v].name }}の近くのホテル{{ _x[5] }}軒</b></span><span aria-hidden="true">›</span></a>
+{%- break -%}{%- endif -%}{%- endfor -%}

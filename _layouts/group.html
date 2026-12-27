@@ -9,7 +9,7 @@ layout: default
 {%- comment -%} 次の公演の会場の近くのホテルへの入口（宿の予約につなぐ。2026-12-05）。宿の広告があるときは上部にPR表記（2026-12-24） {%- endcomment -%}
 {%- assign _gtoday = site.time | date: "%Y-%m-%d" -%}{%- assign _gnx = nil -%}
 {%- assign _gnls = site.posts | where: "article_type", "live" | where: "group", key | sort: "live_end" -%}{%- for p in _gnls -%}{%- if p.live_end >= _gtoday -%}{%- assign _gnx = p -%}{%- break -%}{%- endif -%}{%- endfor -%}
-{%- capture _gstay %}{% if _gnx %}{% include hotels-link.html key=_gnx.venue_key %}{% assign _gnvk = _gnx.venue_key %}{% include stay-dates.html key=_gnvk group=key compact=true %}{% endif %}{% endcapture -%}
+{%- capture _gstay %}{% if _gnx %}{% include hotels-link.html key=_gnx.venue_key %}{% assign _gnvk = _gnx.venue_key %}{% include stay-dates.html key=_gnvk group=key compact=true %}{% include live-more.html group=key %}{% endif %}{% endcapture -%}
 {%- assign shops_url = '/shops/?g=' | append: key | relative_url -%}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"推しから探す","item":"{{ site.url }}/groups/"},{"@type":"ListItem","position":3,"name":{{ page.group_label | jsonify }},"item":"{{ page.url | absolute_url }}"}]}</script>
 
