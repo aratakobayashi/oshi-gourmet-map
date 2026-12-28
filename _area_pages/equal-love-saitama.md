@@ -28,7 +28,7 @@ siblings:
   - ["港区", "/groups/equal-love/minato/", 4]
   - ["豊島区", "/groups/equal-love/toshima/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]

@@ -17,7 +17,7 @@ ids:
   - "machichuka-f636580a-20200104"
   - "machichuka-648470c5-20200104"
 siblings:
-  - ["東京", "/groups/machichuka/tokyo/", 418]
+  - ["東京", "/groups/machichuka/tokyo/", 420]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]
   - ["埼玉", "/groups/machichuka/saitama/", 43]
   - ["千葉", "/groups/machichuka/chiba/", 35]
@@ -42,9 +42,9 @@ siblings:
   - ["山形", "/groups/machichuka/yamagata/", 3]
   - ["大田区", "/groups/machichuka/ota/", 32]
   - ["世田谷区", "/groups/machichuka/setagaya/", 31]
+  - ["江戸川区", "/groups/machichuka/edogawa/", 26]
   - ["台東区", "/groups/machichuka/taito/", 24]
   - ["足立区", "/groups/machichuka/adachi/", 24]
-  - ["江戸川区", "/groups/machichuka/edogawa/", 24]
   - ["葛飾区", "/groups/machichuka/katsushika/", 23]
   - ["江東区", "/groups/machichuka/koto/", 22]
   - ["板橋区", "/groups/machichuka/itabashi/", 20]

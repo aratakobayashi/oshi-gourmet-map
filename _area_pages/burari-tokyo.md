@@ -531,7 +531,7 @@ siblings:
   - ["葛飾区", "/groups/burari/katsushika/", 4]
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["machichuka", "/groups/machichuka/tokyo/", 418]
+  - ["machichuka", "/groups/machichuka/tokyo/", 420]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]

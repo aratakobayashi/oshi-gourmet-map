@@ -36,7 +36,7 @@ siblings:
   - ["山口", "/groups/gyoza-tv/yamaguchi/", 4]
   - ["板橋区", "/groups/gyoza-tv/itabashi/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]

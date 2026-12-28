@@ -54,7 +54,7 @@ ids:
   - "machichuka-6a82903d-20191021"
   - "machichuka-19b822e8-20191021"
 siblings:
-  - ["東京", "/groups/machichuka/tokyo/", 418]
+  - ["東京", "/groups/machichuka/tokyo/", 420]
   - ["神奈川", "/groups/machichuka/kanagawa/", 74]
   - ["千葉", "/groups/machichuka/chiba/", 35]
   - ["大阪", "/groups/machichuka/osaka/", 16]
@@ -79,9 +79,9 @@ siblings:
   - ["山形", "/groups/machichuka/yamagata/", 3]
   - ["大田区", "/groups/machichuka/ota/", 32]
   - ["世田谷区", "/groups/machichuka/setagaya/", 31]
+  - ["江戸川区", "/groups/machichuka/edogawa/", 26]
   - ["台東区", "/groups/machichuka/taito/", 24]
   - ["足立区", "/groups/machichuka/adachi/", 24]
-  - ["江戸川区", "/groups/machichuka/edogawa/", 24]
   - ["葛飾区", "/groups/machichuka/katsushika/", 23]
   - ["江東区", "/groups/machichuka/koto/", 22]
   - ["板橋区", "/groups/machichuka/itabashi/", 20]
@@ -101,7 +101,7 @@ siblings:
   - ["港区", "/groups/machichuka/minato/", 8]
   - ["文京区", "/groups/machichuka/bunkyo/", 5]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]

@@ -465,7 +465,7 @@ siblings:
 others:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
   - ["burari", "/groups/burari/tokyo/", 485]
-  - ["machichuka", "/groups/machichuka/tokyo/", 418]
+  - ["machichuka", "/groups/machichuka/tokyo/", 420]
   - ["rosenbus", "/groups/rosenbus/tokyo/", 251]
   - ["arashi", "/groups/arashi/tokyo/", 169]
   - ["susuru", "/groups/susuru/tokyo/", 153]

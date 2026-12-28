@@ -28,7 +28,7 @@ siblings:
   - ["世田谷区", "/groups/sixtones/setagaya/", 4]
   - ["品川区", "/groups/sixtones/shinagawa/", 4]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]

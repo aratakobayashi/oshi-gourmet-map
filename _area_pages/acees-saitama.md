@@ -25,7 +25,7 @@ siblings:
   - ["山梨", "/groups/acees/yamanashi/", 4]
   - ["栃木", "/groups/acees/tochigi/", 3]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
