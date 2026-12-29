@@ -168,7 +168,7 @@ ids:
   - "sakaba_horoki-6d037d6f-20060310"
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
-  - ["埼玉", "/groups/sakaba-horoki/saitama/", 62]
+  - ["埼玉", "/groups/sakaba-horoki/saitama/", 63]
   - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
   - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
   - ["京都", "/groups/sakaba-horoki/kyoto/", 14]

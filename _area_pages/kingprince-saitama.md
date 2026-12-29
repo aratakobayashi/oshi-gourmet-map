@@ -33,7 +33,7 @@ siblings:
   - ["大田区", "/groups/kingprince/ota/", 5]
   - ["台東区", "/groups/kingprince/taito/", 4]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]

@@ -27,7 +27,7 @@ ids:
 siblings:
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
   - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]
-  - ["埼玉", "/groups/sakaba-horoki/saitama/", 62]
+  - ["埼玉", "/groups/sakaba-horoki/saitama/", 63]
   - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
   - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
   - ["高知", "/groups/sakaba-horoki/kochi/", 14]

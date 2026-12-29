@@ -1,12 +1,12 @@
 ---
-title: "町中華で飲ろうぜの東京（大田区・世田谷区）の聖地巡礼・ロケ地グルメ418軒【2026年12月】"
-description: "【2026年12月時点】町中華で飲ろうぜに東京都で出てきたお店418軒の聖地巡礼・ロケ地まとめ。大田区・世田谷区など、中華418軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "町中華で飲ろうぜの東京（大田区・世田谷区）の聖地巡礼・ロケ地グルメ420軒【2026年12月】"
+description: "【2026年12月時点】町中華で飲ろうぜに東京都で出てきたお店420軒の聖地巡礼・ロケ地まとめ。大田区・世田谷区など、中華420軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: machichuka
 area_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /groups/machichuka/tokyo/
-shop_count: 418
+shop_count: 420
 stay_kw: "東京"
 stay_hj: "%93%8C%8B%9E"
 ids:
@@ -54,6 +54,8 @@ ids:
   - "machichuka-31eb0345-20190701"
   - "machichuka-245a318a-20190520"
   - "machichuka-d944fadc-20190408"
+  - "machichuka-f5b1cc6e-20261221"
+  - "machichuka-d8f38202-20261221"
   - "machichuka-b0c5f773-20261207"
   - "machichuka-05e87e8a-20260622"
   - "machichuka-413b6f09-20260622"
@@ -454,9 +456,9 @@ siblings:
   - ["山形", "/groups/machichuka/yamagata/", 3]
   - ["大田区", "/groups/machichuka/ota/", 32]
   - ["世田谷区", "/groups/machichuka/setagaya/", 31]
+  - ["江戸川区", "/groups/machichuka/edogawa/", 26]
   - ["台東区", "/groups/machichuka/taito/", 24]
   - ["足立区", "/groups/machichuka/adachi/", 24]
-  - ["江戸川区", "/groups/machichuka/edogawa/", 24]
   - ["葛飾区", "/groups/machichuka/katsushika/", 23]
   - ["江東区", "/groups/machichuka/koto/", 22]
   - ["板橋区", "/groups/machichuka/itabashi/", 20]

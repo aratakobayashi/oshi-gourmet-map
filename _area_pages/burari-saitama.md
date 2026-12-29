@@ -97,7 +97,7 @@ siblings:
   - ["墨田区", "/groups/burari/sumida/", 5]
   - ["葛飾区", "/groups/burari/katsushika/", 4]
 others:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]
   - ["susuru", "/groups/susuru/saitama/", 24]

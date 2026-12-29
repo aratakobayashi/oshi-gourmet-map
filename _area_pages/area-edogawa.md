@@ -1,16 +1,18 @@
 ---
 layout: area_hub
-title: "江戸川区の聖地巡礼・ロケ地グルメ91軒【2026年12月】｜20組の推し・番組"
-description: "【2026年12月時点】江戸川区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店91軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・町中華で飲ろうぜ・夕焼け酒場など。推し・駅・ジャンルで地図から探せます。"
+title: "江戸川区の聖地巡礼・ロケ地グルメ93軒【2026年12月】｜20組の推し・番組"
+description: "【2026年12月時点】江戸川区にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店93軒の聖地巡礼まとめ。多いのは町中華で飲ろうぜ・吉田類の酒場放浪記・夕焼け酒場など。推し・駅・ジャンルで地図から探せます。"
 hub_kind: ward
 area: "江戸川区"
 area_name: "江戸川区"
 permalink: /area/edogawa/
-shop_count: 91
+shop_count: 93
 stay_kw: "東京都江戸川区"
 stay_hj: "%93%8C%8B%9E%93s%8D%5D%8C%CB%90%EC%8B%E6"
 parent_url: /area/tokyo/
 ids:
+  - "machichuka-f5b1cc6e-20261221"
+  - "machichuka-d8f38202-20261221"
   - "sakaba_horoki-960c29de-20260525"
   - "burari-a9602f99-20260418"
   - "susuru-caeeaece-20260311"
@@ -33,11 +35,9 @@ ids:
   - "rosenbus-62b724da-20230820"
   - "rosenbus-2ce84072-20230820"
   - "sakaba_horoki-47ce5f7d-20230227"
-  - "kingprince-d1f210bb-20230207"
-  - "machichuka-4923871e-20221101"
 groups:
+  - ["machichuka", "/groups/machichuka/edogawa/", 26]
   - ["sakaba_horoki", "/groups/sakaba-horoki/edogawa/", 24]
-  - ["machichuka", "/groups/machichuka/edogawa/", 24]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/edogawa/", 17]
   - ["burari", "/groups/burari/edogawa/", 5]
   - ["susuru", "/groups/susuru/edogawa/", 4]

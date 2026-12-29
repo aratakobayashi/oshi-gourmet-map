@@ -55,7 +55,7 @@ siblings:
   - ["静岡", "/groups/susuru/shizuoka/", 3]
   - ["富山", "/groups/susuru/toyama/", 3]
 others:
-  - ["machichuka", "/groups/machichuka/edogawa/", 24]
+  - ["machichuka", "/groups/machichuka/edogawa/", 26]
   - ["sakaba_horoki", "/groups/sakaba-horoki/edogawa/", 24]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/edogawa/", 17]
   - ["burari", "/groups/burari/edogawa/", 5]

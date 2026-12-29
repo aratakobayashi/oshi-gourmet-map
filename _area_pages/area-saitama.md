@@ -1,15 +1,16 @@
 ---
 layout: area_hub
-title: "埼玉の聖地巡礼・ロケ地グルメ410軒【2026年12月】｜40組の推し・番組"
-description: "【2026年12月時点】埼玉県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店410軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "埼玉の聖地巡礼・ロケ地グルメ411軒【2026年12月】｜40組の推し・番組"
+description: "【2026年12月時点】埼玉県にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店411軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "埼玉県"
 area_name: "埼玉"
 permalink: /area/saitama/
-shop_count: 410
+shop_count: 411
 stay_kw: "埼玉"
 stay_hj: "%8D%E9%8B%CA"
 ids:
+  - "sakaba_horoki-8afcc17b-20261221"
   - "meshidora-b145190c-20261218"
   - "machichuka-828fec27-20261123"
   - "machichuka-ee60bebe-20261123"
@@ -33,9 +34,8 @@ ids:
   - "gyoza_tv-00d98892-20260913"
   - "max_suzuki-e7d59a56-20260907"
   - "gyoza_tv-df1b393c-20260906"
-  - "gyoza_tv-34675519-20260903"
 groups:
-  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 62]
+  - ["sakaba_horoki", "/groups/sakaba-horoki/saitama/", 63]
   - ["burari", "/groups/burari/saitama/", 52]
   - ["machichuka", "/groups/machichuka/saitama/", 43]
   - ["rosenbus", "/groups/rosenbus/saitama/", 25]

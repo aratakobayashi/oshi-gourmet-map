@@ -60,7 +60,7 @@ siblings:
   - ["目黒区", "/groups/sakaba-horoki/meguro/", 17]
   - ["東京", "/groups/sakaba-horoki/tokyo/", 764]
   - ["神奈川", "/groups/sakaba-horoki/kanagawa/", 156]
-  - ["埼玉", "/groups/sakaba-horoki/saitama/", 62]
+  - ["埼玉", "/groups/sakaba-horoki/saitama/", 63]
   - ["千葉", "/groups/sakaba-horoki/chiba/", 58]
   - ["北海道", "/groups/sakaba-horoki/hokkaido/", 14]
   - ["京都", "/groups/sakaba-horoki/kyoto/", 14]
@@ -97,7 +97,7 @@ siblings:
   - ["山梨", "/groups/sakaba-horoki/yamanashi/", 3]
   - ["群馬", "/groups/sakaba-horoki/gunma/", 3]
 others:
-  - ["machichuka", "/groups/machichuka/edogawa/", 24]
+  - ["machichuka", "/groups/machichuka/edogawa/", 26]
   - ["yuyake_sakaba", "/groups/yuyake-sakaba/edogawa/", 17]
   - ["burari", "/groups/burari/edogawa/", 5]
   - ["susuru", "/groups/susuru/edogawa/", 4]

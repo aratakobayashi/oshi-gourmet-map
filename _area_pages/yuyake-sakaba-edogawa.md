@@ -53,7 +53,7 @@ siblings:
   - ["神奈川", "/groups/yuyake-sakaba/kanagawa/", 11]
   - ["埼玉", "/groups/yuyake-sakaba/saitama/", 4]
 others:
-  - ["machichuka", "/groups/machichuka/edogawa/", 24]
+  - ["machichuka", "/groups/machichuka/edogawa/", 26]
   - ["sakaba_horoki", "/groups/sakaba-horoki/edogawa/", 24]
   - ["burari", "/groups/burari/edogawa/", 5]
   - ["susuru", "/groups/susuru/edogawa/", 4]

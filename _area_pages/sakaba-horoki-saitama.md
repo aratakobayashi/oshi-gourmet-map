@@ -1,17 +1,18 @@
 ---
-title: "吉田類の酒場放浪記の埼玉（さいたま・川口）の聖地巡礼・ロケ地グルメ62軒【2026年12月】"
-description: "【2026年12月時点】吉田類の酒場放浪記に埼玉県で出てきたお店62軒の聖地巡礼・ロケ地まとめ。さいたま・川口など、居酒屋51軒・スイーツ5軒ほか。出てきた動画・番組つきで地図から探せます。"
+title: "吉田類の酒場放浪記の埼玉（さいたま・川口）の聖地巡礼・ロケ地グルメ63軒【2026年12月】"
+description: "【2026年12月時点】吉田類の酒場放浪記に埼玉県で出てきたお店63軒の聖地巡礼・ロケ地まとめ。さいたま・川口など、居酒屋52軒・スイーツ5軒ほか。出てきた動画・番組つきで地図から探せます。"
 group: sakaba_horoki
 area_kind: pref
 area: "埼玉県"
 area_name: "埼玉"
 permalink: /groups/sakaba-horoki/saitama/
-shop_count: 62
+shop_count: 63
 stay_kw: "埼玉"
 stay_hj: "%8D%E9%8B%CA"
 ids:
   - "sakaba_horoki-cc8c03a1-20190429"
   - "sakaba_horoki-89d002e2-20140324"
+  - "sakaba_horoki-8afcc17b-20261221"
   - "sakaba_horoki-a1207992-20261116"
   - "sakaba_horoki-21840c43-20260914"
   - "sakaba_horoki-969d48a7-20260518"

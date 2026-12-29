@@ -1,18 +1,20 @@
 ---
 layout: area_hub
-title: "東京の聖地巡礼・ロケ地グルメ5383軒【2026年12月】｜86組の推し・番組"
-description: "【2026年12月時点】東京都にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店5383軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
+title: "東京の聖地巡礼・ロケ地グルメ5385軒【2026年12月】｜86組の推し・番組"
+description: "【2026年12月時点】東京都にある、アイドル・芸人・YouTuber・テレビ番組に出てきたお店5385軒の聖地巡礼まとめ。多いのは吉田類の酒場放浪記・ぶらり途中下車の旅・町中華で飲ろうぜなど。推し・駅・ジャンルで地図から探せます。"
 hub_kind: pref
 area: "東京都"
 area_name: "東京"
 permalink: /area/tokyo/
-shop_count: 5383
+shop_count: 5385
 stay_kw: "東京"
 stay_hj: "%93%8C%8B%9E"
 ids:
   - "gochi-2640f6ca-20261224"
   - "niziu-344b6f03-20261223"
   - "niziu-bef3390f-20261223"
+  - "machichuka-f5b1cc6e-20261221"
+  - "machichuka-d8f38202-20261221"
   - "burari-3f927e44-20261219"
   - "burari-ec9f65d1-20261219"
   - "burari-d300fb1d-20261212"
@@ -32,12 +34,10 @@ ids:
   - "heysayjump-941c643e-20261124"
   - "heysayjump-6796c106-20261124"
   - "sakaba_horoki-2da8f977-20261123"
-  - "burari-86c3dfbc-20261121"
-  - "kanjani-73fc7623-20261119"
 groups:
   - ["sakaba_horoki", "/groups/sakaba-horoki/tokyo/", 764]
   - ["burari", "/groups/burari/tokyo/", 485]
-  - ["machichuka", "/groups/machichuka/tokyo/", 418]
+  - ["machichuka", "/groups/machichuka/tokyo/", 420]
   - ["jinsei_saiko", "/groups/jinsei-saiko/tokyo/", 404]
   - ["yuyake_sakaba", "/shops/?g=yuyake_sakaba&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 398]
   - ["tokyo_cafe_ch", "/shops/?g=tokyo_cafe_ch&pref=%E6%9D%B1%E4%BA%AC%E9%83%BD", 275]
@@ -139,8 +139,8 @@ subs:
   - ["葛飾区", "/area/katsushika/", 125]
   - ["足立区", "/area/adachi/", 123]
   - ["文京区", "/area/bunkyo/", 101]
+  - ["江戸川区", "/area/edogawa/", 93]
   - ["北区", "/area/kita/", 91]
-  - ["江戸川区", "/area/edogawa/", 91]
   - ["練馬区", "/area/nerima/", 88]
   - ["中野区", "/area/nakano/", 86]
   - ["板橋区", "/area/itabashi/", 86]
