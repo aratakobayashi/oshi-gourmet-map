@@ -1,0 +1,472 @@
+{
+ "slug": "cutiestreet-first-live",
+ "group": "cutiestreet",
+ "name": "CUTIE STREET",
+ "kana": "キューティーストリート",
+ "aka": "きゅーすと",
+ "color": "#f472b6",
+ "checked_at": "2026-12-27",
+ "title": "CUTIE STREET（きゅーすと）ライブ初参戦ガイド｜メンバーカラー・ペンライト・コール・定番曲・ぴあアリーナMM 2027",
+ "description": "CUTIE STREET（きゅーすと）のライブにはじめて行く人のために、公式サイトと大手報道で確かめたことをまとめました。アジアツアーのぴあアリーナMM公演（2027年4月24日）、2026年秋のアリーナツアーの公式の決まり（本人確認・無線ペンライト・コール）、メンバーとメンバーカラー、公式のエール紹介動画、大手報道のセットリストから定番曲、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "ぴあアリーナMM",
+   "title": "CUTIE STREET 1st ASIA TOUR 2027",
+   "venue_key": "pia-arena-mm",
+   "dates": [
+    "2027-04-24"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://cutiestreet.asobisystem.com/news/detail/98036",
+   "src_label": "CUTIE STREET公式のお知らせ",
+   "time_note": "開場・開演の時刻は、2026年12月27日時点の公式のお知らせには載っていません"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'cutiestreet-pia-arena-mm-2027-04' %}{{ p.url }}{% endif %}{% endfor %}\">CUTIE STREET ぴあアリーナMM公演 参戦ガイド（座席・アクセス・宿）</a>",
+ "tour_page_label": "公演の日程・座席・行き方・宿は：",
+ "tour_page_word": "ぴあアリーナMM公演",
+ "intro": "CUTIE STREETのライブに、はじめて行く人のためのページです。日程、本人確認やペンライトの決まり、メンバーカラー、コール、定番曲、帰りの宿までを、<strong>公式サイトと大手報道で確かめたこと</strong>だけでまとめました",
+ "entry_lead": "ぴあアリーナMM公演のチケット・入場の案内は、<strong>2026年12月27日時点では見つかりませんでした</strong>（<a href=\"https://cutiestreet.asobisystem.com/news/detail/43664\" target=\"_blank\" rel=\"noopener\">公式のチケット情報のまとめ</a>）。ここでは、2026年秋のアリーナツアー「CUTIE LAND」の公式の案内（<a href=\"https://cutiestreet.asobisystem.com/feature/autumntour\" target=\"_blank\" rel=\"noopener\">特設ページ</a>）を参考に載せます。公式は、禁止事項と注意事項はKAWAII LAB.のメンバーが出るほかの主催のライブでも同じと書いています。",
+ "three": [
+  [
+   "時間とチケットは公式で",
+   "ぴあアリーナMMは2027年4月24日（土）。時刻とチケットの受付は、2026年12月27日時点の公式の案内には載っていません"
+  ],
+  [
+   "本人確認の書類を用意",
+   "秋のアリーナツアーでは、入場のときに本人確認があり、同行者も本人確認書類（有効期限内の原本）が必要だった"
+  ],
+  [
+   "ペンライトは公式の無線のもの",
+   "秋のアリーナツアーで持ち込めたのは「CUTIE STREET OFFICIAL FAN LIGHT」だけ。前の公式ペンライト ver.1・ver.2 も使えなかった"
+  ]
+ ],
+ "three_more": {
+  "q": "秋のツアーで使えた本人確認書類は？",
+  "a": "運転免許証・パスポート・在留カード・特別永住者証明書・身体障害者手帳・マイナンバーカード（通知カードは不可）・顔写真付きクレジットカード・顔写真付き学生証で、有効期限内の原本だけです（コピー不可）。スマホを持っていない子どもも、本人確認書類と、家族だとわかる公的な書類を持っていきます（秋のツアーの特設ページより）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "公式の案内を確かめる",
+   "時刻・入場・持ち込みの案内が出たら確かめる。本人確認書類と、ペンライトの電池も"
+  ],
+  [
+   "{open}",
+   "開場",
+   "時刻は未発表。秋のツアーでは、入場のときに本人確認があり、手荷物の検査をすることがあると案内された"
+  ],
+  [
+   "{start}",
+   "開演",
+   "秋のツアーでは、客席での録音・撮影は禁止。一部のパートは座って見るよう案内があった"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。4月24日は土曜日。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "電子チケットを入れたスマホと充電器（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "本人確認書類（有効期限内の原本。同行者も）"
+  ],
+  [
+   "light",
+   "公式ペンライト（使えるものは公式の案内で）"
+  ],
+  [
+   "towel",
+   "タオル（「モアベリサマー」で回す）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "ぴあアリーナMM公演の席の種類は、まだ見つかりませんでした。秋のアリーナツアーの公式の案内では次のとおりでした（参考）。",
+ "seats": [
+  [
+   "指定席",
+   "6歳以上はチケットが必要。5歳以下で席がいらない子どもは、保護者1人につき1人までひざの上で見られた"
+  ],
+  [
+   "アップグレード",
+   "CUTIE STREETのファンクラブ先行で指定席を買った人だけが対象。ひざの上での観覧はできない"
+  ],
+  [
+   "車椅子の人の場所",
+   "会場の車椅子スペースへの案内。買ったあと、事前に問い合わせる"
+  ]
+ ],
+ "seats_note": "ぴあアリーナMM公演の席の種類は、公式の発表を確かめてください。",
+ "rules": {
+  "ng_items": [
+   "アルコール類（飲んでの入場も不可）",
+   "公式の無線ペンライト以外のペンライト（秋のアリーナツアー）"
+  ],
+  "ng_acts": [
+   "客席での録音・撮影",
+   "チケットの転売・譲渡、本人確認書類の貸し借り",
+   "笛・口笛、タイミングを外したコール、必要以上に大きな声でのコール",
+   "過度なジャンプ、席の交換",
+   "会場や近くでの座り込み・長い時間の滞留、お金のやり取りがある物の交換"
+  ],
+  "ok": [
+   "グッズの交換は、節度を守って周りの迷惑にならないように（公式の案内）",
+   "公演中、一部のパートは座って見るよう案内があることがある",
+   "ごみは持ち帰る。たばこは決められた場所で"
+  ],
+  "note": "出典：<a href=\"https://cutiestreet.asobisystem.com/feature/autumntour\" target=\"_blank\" rel=\"noopener\">CUTIE STREET 秋のアリーナツアー「CUTIE LAND」の特設ページ</a>。ぴあアリーナMM公演の決まりは、公式サイトの案内で確かめてください。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "2026年秋のアリーナツアーでは、<strong>CUTIE STREET OFFICIAL FAN LIGHT（無線コントロールペンライト）</strong>で会場の光を操る演出があり、持ち込めるのはこのペンライトだけでした。前に売られていた「オフィシャルペンライト ver.1」「ver.2」や、市販のペンライトは持ち込めませんでした（<a href=\"https://cutiestreet.asobisystem.com/feature/autumntour\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。<strong>ぴあアリーナMM公演で同じ決まりになるかは、2026年12月27日時点では案内が見つかりませんでした。</strong>",
+  "colors": [
+   [
+    "黄色（古澤里紗）",
+    "#facc15"
+   ],
+   [
+    "赤色（佐野愛花）",
+    "#ef4444"
+   ],
+   [
+    "ミントグリーン（板倉可奈）",
+    "#5eead4"
+   ],
+   [
+    "青色（増田彩乃）",
+    "#3b82f6"
+   ],
+   [
+    "オレンジ（川本笑瑠）",
+    "#f97316"
+   ],
+   [
+    "水色（梅田みゆ）",
+    "#7dd3fc"
+   ],
+   [
+    "紫色（真鍋凪咲）",
+    "#a855f7"
+   ],
+   [
+    "ピンク（桜庭遥花）",
+    "#f472b6"
+   ]
+  ],
+  "note": "色の見本はイメージです。ペンライトの出典：<a href=\"https://cutiestreet.asobisystem.com/feature/autumntour\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>。メンバーカラーの出典：<a href=\"https://www.thefirsttimes.jp/column/0000660741/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>。"
+ },
+ "members": {
+  "list": [
+   "古澤里紗",
+   "佐野愛花",
+   "板倉可奈",
+   "増田彩乃",
+   "川本笑瑠",
+   "梅田みゆ",
+   "真鍋凪咲",
+   "桜庭遥花"
+  ],
+  "colors": {
+   "古澤里紗": "#facc15",
+   "佐野愛花": "#ef4444",
+   "板倉可奈": "#5eead4",
+   "増田彩乃": "#3b82f6",
+   "川本笑瑠": "#f97316",
+   "梅田みゆ": "#7dd3fc",
+   "真鍋凪咲": "#a855f7",
+   "桜庭遥花": "#f472b6"
+  },
+  "birth": {
+   "古澤里紗": "2000年11月8日",
+   "佐野愛花": "2000年11月26日",
+   "板倉可奈": "2001年11月11日",
+   "増田彩乃": "2003年5月26日",
+   "川本笑瑠": "2002年4月22日",
+   "梅田みゆ": "2004年9月13日",
+   "真鍋凪咲": "2004年6月28日",
+   "桜庭遥花": "2006年1月29日"
+  },
+  "note": "8人組で、2024年8月にデビューしました。KAWAII LAB.のグループです。ファンの呼び名は「きゅーてすと」（<a href=\"https://www.thefirsttimes.jp/report/0000871655/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。生年月日は<a href=\"https://asobisystem.com/talent/cutiestreet/\" target=\"_blank\" rel=\"noopener\">アソビシステムの公式プロフィール</a>、メンバーカラーは<a href=\"https://www.thefirsttimes.jp/column/0000660741/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。"
+ },
+ "call": {
+  "text": "公式YouTubeに、メンバーが応援のしかたを見せる<strong>「エール紹介動画」</strong>があります。「モアベリサマー」「でぃすこみゅーたんと！」「ホメマクリズム」「Top of the top」「ぷりきゅきゅ」と、「ゆめみるプリマドンナ」の「楽しみ方講座」です。日本武道館公演では、「きゅーすとのうた」のコール＆レスポンスや、「モアベリサマー」のタオルが伝えられています（<a href=\"https://www.thefirsttimes.jp/report/0000871655/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "memo": "公式の決まりでは、タイミングを外したコールや、必要以上に大きな声でのコールは禁止です。まずエール紹介動画のとおりにやってみるのが安心です。",
+  "channel": "CUTIE STREET 公式YouTubeチャンネル",
+  "videos": [
+   [
+    "h_oBFLYz5PQ",
+    "モアベリサマー",
+    "エール紹介動画（公式の応援のしかた）"
+   ],
+   [
+    "ftpGQMtqZLM",
+    "でぃすこみゅーたんと！",
+    "エール紹介動画（公式の応援のしかた）"
+   ],
+   [
+    "l66YG2t447o",
+    "Top of the top",
+    "エール紹介動画（公式の応援のしかた）"
+   ],
+   [
+    "Yygy6mM-MCs",
+    "かわいいだけじゃだめですか？",
+    "日本武道館のライブ映像"
+   ],
+   [
+    "FxxtaHAjAvA",
+    "キュートなキューたい",
+    "有明アリーナ（2026年9月30日）のライブ映像"
+   ],
+   [
+    "RkYdZaQU3n8",
+    "Error404♡",
+    "代々木第一体育館（2026年7月11日）のライブ映像"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道に載った2つのセットリスト（8月のフェス「LuckyFes'26」・11月29日のIGアリーナ）を比べました。<strong>両方で歌われたのは8曲</strong>。どの曲も、8月26日の日本武道館公演のレポートに出てきます。ぴあアリーナMMで歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "フェスとアリーナツアーの両方で歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "かわいいだけじゃだめですか？",
+   "キュートなキューたい",
+   "キューにストップできません！",
+   "でぃすこみゅーたんと！",
+   "モアベリサマー",
+   "ハッピー世界！",
+   "ちきゅーめいくあっぷ計画",
+   "Error404♡"
+  ],
+  "sets": [
+   {
+    "title": "アリーナツアー「CUTIE LAND」（2026年11月29日 IGアリーナ）",
+    "parts": [
+     [
+      "本編",
+      "ナイスだね／ゆめみるプリマドンナ／かわいいさがしてくれますか？／ひたむきシンデレラ！／ちきゅーめいくあっぷ計画／どんどんどん！（古澤里紗・佐野愛花・梅田みゆ）／おやすみサイレンナイト（真鍋凪咲・桜庭遥花）／君なんだ（川本笑瑠・板倉可奈・増田彩乃）／ラブトレ／モアベリサマー／TREASURES／daylight／多元幸福論／チョットヒトサジ／解／PARTY TIME／ホメマクリズム／キューにストップできません！／ご褒美しよっ！／Error404♡／ハッピー世界！／キュートなキューたい／でぃすこみゅーたんと！／Top of the top／かわいいだけじゃだめですか？"
+     ],
+     [
+      "アンコール",
+      "ご褒美しよっ！／Top of the top"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000928460/",
+     ""
+    ]
+   },
+   {
+    "title": "LuckyFes'26（2026年8月）",
+    "parts": [
+     [
+      "本編",
+      "ちきゅーめいくあっぷ計画／キューにストップできません！／Error404♡／キュートなキューたい／でぃすこみゅーたんと！／ハッピー世界！／モアベリサマー／かわいいだけじゃだめですか？"
+     ]
+    ],
+    "src": [
+     "BARKS",
+     "https://barks.jp/news/1082242/",
+     "フェスのステージ"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた2026年のライブの様子です。",
+ "past": [
+  [
+   "アリーナツアー「CUTIE LAND」（2026年9月〜11月）",
+   "9月23日の横浜アリーナから11月29日のIGアリーナまで。3つのユニット曲があり、トロッコで客席の近くまで来る場面も。最後の公演でアジアツアーが発表された",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000928460/"
+  ],
+  [
+   "はじめての日本武道館（2026年8月25日・26日）",
+   "ステージを客席が360度囲むつくりで、2日間でのべ2万人。「モアベリサマー」でタオルを回し、「ハッピー世界！」では客席も一緒に声を出した",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000871655/"
+  ],
+  [
+   "日本武道館で歌った曲",
+   "これまでに発表した全27曲を含む、のべ29曲。約2時間半をほとんど休みなく歌った",
+   "Real Sound",
+   "https://realsound.jp/2026/09/post-2514354_2.html"
+  ]
+ ],
+ "album": {
+  "title": "CUTIE LAND",
+  "text": "2026年12月2日に出た、はじめてのアルバムです（<a href=\"https://cutiestreet.asobisystem.com/feature/1stalbumcutieland\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+  "tracks": [
+   "Overture -Welcome to CUTIE LAND-",
+   "きゅーすとのうた",
+   "ひたむきシンデレラ！",
+   "かわいいだけじゃだめですか？",
+   "かわいいさがしてくれますか？",
+   "ご褒美しよっ！",
+   "キュートなキューたい",
+   "PARTY TIME",
+   "でぃすこみゅーたんと！",
+   "ぷりきゅきゅ",
+   "おやすみサイレンナイト",
+   "どんどんどん！",
+   "君なんだ",
+   "ハロハロミライ",
+   "TREASURES",
+   "Shooting Star"
+  ],
+  "live_songs": [
+   "ひたむきシンデレラ！",
+   "かわいいだけじゃだめですか？",
+   "かわいいさがしてくれますか？",
+   "ご褒美しよっ！",
+   "キュートなキューたい",
+   "PARTY TIME",
+   "でぃすこみゅーたんと！",
+   "おやすみサイレンナイト",
+   "どんどんどん！",
+   "君なんだ",
+   "TREASURES"
+  ],
+  "note": "印のついた曲は、2026年11月29日のIGアリーナ公演で歌われた曲です（<a href=\"https://www.thefirsttimes.jp/report/0000928460/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。"
+ },
+ "goods": [
+  [
+   "ぴあアリーナMM公演のグッズ",
+   "2026年12月27日時点では案内が見つかりませんでした。公式サイトで確かめてください"
+  ],
+  [
+   "参考：秋のツアーでは",
+   "開演の何時間も前から先行販売があり、その時間はチケットがなくても買えた。開場中と終演後も販売（<a href=\"https://cutiestreet.asobisystem.com/feature/autumntour\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）"
+  ],
+  [
+   "参考：6月の有明アリーナでは",
+   "KAWAII LAB. STOREアプリで先に買って会場で受け取る方法と、買う時間の整理券があった。会場での支払いは現金・クレジットカード・PayPay（<a href=\"https://cutiestreet.asobisystem.com/news/detail/81302\" target=\"_blank\" rel=\"noopener\">公式のグッズ案内</a>）"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「CUTIE STREET OFFICIAL FANCLUB」です。秋のアリーナツアーのファンクラブ先行は、申し込む人も同行者も会員が必須で、公演日まで会員を続ける必要がありました（<a href=\"https://cutiestreet.asobisystem.com/feature/autumntour\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+ "official_links": [
+  [
+   "アジアツアー2027のお知らせ",
+   "https://cutiestreet.asobisystem.com/news/detail/98036",
+   "日程・会場"
+  ],
+  [
+   "チケット情報のまとめ",
+   "https://cutiestreet.asobisystem.com/news/detail/43664",
+   "受付が出たらここで確かめる"
+  ],
+  [
+   "秋のアリーナツアーの特設ページ",
+   "https://cutiestreet.asobisystem.com/feature/autumntour",
+   "注意事項・ペンライト（参考）"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@CUTIE_STREET",
+   "エール紹介動画・ライブ映像"
+  ]
+ ],
+ "stay_text": "ぴあアリーナMMの公演は2027年4月24日（土）です。時刻と終演の時刻は、公式の案内がまだ見つかりません。遠くから行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。CUTIE STREETは、KAWAII LAB.のグループが集まる「KAWAII LAB. 5th ANNIVERSARY TOUR」（2027年1月〜4月）にも出ますが、合同の公演のため、ここには載せていません。",
+ "sources": [
+  [
+   "CUTIE STREET公式（アジアツアー2027）",
+   "https://cutiestreet.asobisystem.com/news/detail/98036"
+  ],
+  [
+   "CUTIE STREET公式（チケット情報のまとめ）",
+   "https://cutiestreet.asobisystem.com/news/detail/43664"
+  ],
+  [
+   "CUTIE STREET公式（秋のアリーナツアーの特設ページ）",
+   "https://cutiestreet.asobisystem.com/feature/autumntour"
+  ],
+  [
+   "CUTIE STREET公式（6月の有明アリーナ公演のグッズ案内）",
+   "https://cutiestreet.asobisystem.com/news/detail/81302"
+  ],
+  [
+   "CUTIE STREET公式（アルバム『CUTIE LAND』）",
+   "https://cutiestreet.asobisystem.com/feature/1stalbumcutieland"
+  ],
+  [
+   "アソビシステム（プロフィール）",
+   "https://asobisystem.com/talent/cutiestreet/"
+  ],
+  [
+   "THE FIRST TIMES（メンバーカラー）",
+   "https://www.thefirsttimes.jp/column/0000660741/"
+  ],
+  [
+   "THE FIRST TIMES（IGアリーナ公演のレポート・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000928460/"
+  ],
+  [
+   "BARKS（LuckyFes'26のセットリスト）",
+   "https://barks.jp/news/1082242/"
+  ],
+  [
+   "THE FIRST TIMES（日本武道館公演のレポート）",
+   "https://www.thefirsttimes.jp/report/0000871655/"
+  ],
+  [
+   "Real Sound（日本武道館公演のレポート）",
+   "https://realsound.jp/2026/09/post-2514354.html"
+  ],
+  [
+   "Real Sound（アジアツアーの発表）",
+   "https://realsound.jp/2026/11/post-2598975.html"
+  ],
+  [
+   "CUTIE STREET 公式YouTube",
+   "https://www.youtube.com/@CUTIE_STREET"
+  ]
+ ],
+ "summary": [
+  "次の単独公演は、アジアツアーのぴあアリーナMM公演 2027年4月24日（土）。時刻とチケットの案内はまだ見つからない（2026年12月27日時点）",
+  "秋のアリーナツアーでは入場時に本人確認があり、同行者も本人確認書類が必要だった",
+  "秋のアリーナツアーで持ち込めたのは、無線で光る「CUTIE STREET OFFICIAL FAN LIGHT」だけ",
+  "メンバーカラーは 古澤里紗＝黄色・佐野愛花＝赤色・板倉可奈＝ミントグリーン・増田彩乃＝青色・川本笑瑠＝オレンジ・梅田みゆ＝水色・真鍋凪咲＝紫色・桜庭遥花＝ピンク（THE FIRST TIMES）",
+  "公式YouTubeの「エール紹介動画」で応援のしかたを予習できる。タイミングを外したコールや笛は禁止（公式）"
+ ],
+ "faq": [
+  [
+   "CUTIE STREETのぴあアリーナMM公演はいつですか？",
+   "2027年4月24日（土）です。「CUTIE STREET 1st ASIA TOUR 2027」の日本公演で、開場・開演の時刻は2026年12月27日時点の公式のお知らせには載っていません。"
+  ],
+  [
+   "チケットの受付は？",
+   "2026年12月27日時点の公式のチケット情報のまとめには、ぴあアリーナMM公演の受付は載っていません。公式サイトのお知らせを確かめてください。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "秋のアリーナツアーでは、無線の演出のため「CUTIE STREET OFFICIAL FAN LIGHT」だけが持ち込めました。前の公式ペンライト ver.1・ver.2 や市販のものは使えませんでした。ぴあアリーナMM公演の決まりは公式の発表を確かめてください。"
+  ],
+  [
+   "きゅーすとのメンバーカラーは？",
+   "古澤里紗が黄色、佐野愛花が赤色、板倉可奈がミントグリーン、増田彩乃が青色、川本笑瑠がオレンジ、梅田みゆが水色、真鍋凪咲が紫色、桜庭遥花がピンクです（THE FIRST TIMESより）。"
+  ],
+  [
+   "コールはどこで覚えられますか？",
+   "公式YouTubeに、メンバーが応援のしかたを見せる「エール紹介動画」があります。公式の決まりでは、タイミングを外したコールや必要以上に大きな声でのコール、笛・口笛は禁止です。"
+  ],
+  [
+   "予習するならどの曲？",
+   "8月のLuckyFes'26と11月29日のIGアリーナの両方で歌われたのは「かわいいだけじゃだめですか？」「キュートなキューたい」「モアベリサマー」など8曲です（大手報道のセットリストから）。"
+  ],
+  [
+   "子どもと一緒に行けますか？",
+   "秋のアリーナツアーでは、6歳以上はチケットが必要で、5歳以下で席がいらない子どもは保護者1人につき1人までひざの上で見られました（公式の特設ページ）。ぴあアリーナMM公演の決まりは公式の案内で確かめてください。"
+  ]
+ ],
+ "source_note": "CUTIE STREET公式サイト・公式YouTubeと、大手報道（THE FIRST TIMES・Real Sound・BARKS）"
+}

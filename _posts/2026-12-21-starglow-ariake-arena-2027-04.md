@@ -2,7 +2,7 @@
 layout: post
 title: STARGLOW 有明アリーナ公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-21'
-last_modified_at: '2026-12-21'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-21'
 checked_label: 公演の日程と会場のルール
 description: 『STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -』の有明アリーナ公演（2027年4月10日（土）・11日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月21日時点の公式発表です。
@@ -98,6 +98,8 @@ thumbnail: /assets/img/posts/starglow-ariake-arena-2027-04/thumb.webp
     {% include affiliate-link.html url="https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=%E6%9C%89%E6%98%8E%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A" label="楽天トラベルで探す" class="btn" service="rakuten" %}
   </div>
 </div>
+
+<p class="first-live">はじめてSTARGLOWのライブに行くなら：<a href="/guide/starglow-first-live/">STARGLOWのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
 <p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'starglow-arena-tour-2027-aurora' %}{{ p.url }}{% endif %}{% endfor %}">STARGLOW 1st Arena Tour 2027「Aurora – The Dawn -」まとめ</a></p>
 
@@ -204,6 +206,7 @@ thumbnail: /assets/img/posts/starglow-ariake-arena-2027-04/thumb.webp
 
 <ul>
   <li><a href="/guide/ariake-arena/">有明アリーナ ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/starglow-first-live/">STARGLOWのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{% for p in site.posts %}{% if p.slug == 'starglow-arena-tour-2027-aurora' %}{{ p.url }}{% endif %}{% endfor %}">STARGLOW 1st Arena Tour 2027「Aurora – The Dawn -」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
 

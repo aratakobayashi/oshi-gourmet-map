@@ -2,10 +2,10 @@
 layout: post
 title: Hey! Say! JUMP 東京ドーム公演2026 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-05'
 checked_label: 公演の日程と会場のルール
-description: 『Hey! Say! JUMP DOME TOUR 2026-2027 Juliet』の東京ドーム公演（2026年12月29日（火）・30日（水）・2027年1月1日（金））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から3km以内にHey! Say! JUMPのメンバーが行ったお店が5軒をまとめました。日程は2026年12月5日時点の公式発表です。
+description: 『Hey! Say! JUMP DOME TOUR 2026-2027 Juliet』の東京ドーム公演（2026年12月29日（火）・30日（水）・2027年1月1日（金））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から3km以内にHey! Say! JUMPのメンバーが行ったお店が8軒をまとめました。日程は2026年12月5日時点の公式発表です。
 group: heysayjump
 genre: ライブ
 article_type: live
@@ -35,10 +35,13 @@ sources:
   url: https://www.tokyo-dome.co.jp/dome/caution/
 shop_ids:
 - 95fa12cb
+- heysayjump-0b9c4323-20261201
+- heysayjump-f5d7cff3-20261201
+- heysayjump-326423f7-20261201
+- heysayjump-cd19d148-20261201
 - heysayjump-cafe-
 - heysayjump-hero_s-20160414
 - heysayjump-95c77555-20260811
-- heysayjump-5fb5d5ce-20260303
 faq:
 - q: Hey! Say! JUMPの東京ドーム公演はいつですか？
   a: 2026年12月29日（火）・30日（水）・2027年1月1日（金）です（Hey! Say! JUMP DOME TOUR 2026-2027 Juliet）。2026年12月5日時点の公式発表で、変わることがあります。最新はHey! Say! JUMPの公式サイトで確かめてください。
@@ -47,7 +50,7 @@ faq:
 - q: 東京ドームに持ち込めないものは？
   a: 会場のルールで、凍らせたペットボトル、1,000mlを超えるペットボトル、ビン・缶、アルコール類、ペットなどの動物（補助犬をのぞく）、危険物・大きすぎる荷物は持ち込めません。うちわ・ペンライト・双眼鏡などの扱いは公演ごとに主催者が決めるので、Hey! Say! JUMPの公式の案内で確かめてください。
 - q: 東京ドームの近くにHey! Say! JUMPの聖地はありますか？
-  a: 会場から3km以内に5軒あります。SUNDAY（約0.5km）、うさぎやCAFE（約1.8km）、HERO'S ステーキハウス 秋葉原店（約1.8km）などです。距離は直線距離です。
+  a: 会場から3km以内に8軒あります。SUNDAY（約0.5km）、紀の善（約1.0km）、CANAL CAFE（約1.1km）などです。距離は直線距離です。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、東京ドームから近い順に宿を載せています（楽天トラベル）。「東京ドーム周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
@@ -55,7 +58,7 @@ summary:
 - 『Hey! Say! JUMP DOME TOUR 2026-2027 Juliet』の東京ドーム公演は2026年12月29日（火）・30日（水）・2027年1月1日（金）（2026年12月5日時点の公式発表）
 - 最寄り駅はJR 水道橋駅（西口（東口もあり））。都営三田線 水道橋駅からはA2出口
 - '会場のルールで持ち込めないもの: 凍らせたペットボトル、1,000mlを超えるペットボトル、ビン・缶、アルコール類（公演ごとの案内も確かめる）'
-- 会場から3km以内にHey! Say! JUMPのメンバーが行ったお店が5軒。会場からの近さ順に載せています
+- 会場から3km以内にHey! Say! JUMPのメンバーが行ったお店が8軒。会場からの近さ順に載せています
 events:
 - name: Hey! Say! JUMP DOME TOUR 2026-2027 Juliet
   date: '2026-12-29'
@@ -173,19 +176,25 @@ thumbnail: /assets/img/posts/heysayjump-tokyo-dome-2026-12/thumb.webp
 
 <h2 id="seichi">会場の近くのHey! Say! JUMPの聖地</h2>
 
-<p>会場から3km以内にある、Hey! Say! JUMPのメンバーが行ったお店を近い順に5軒。開演前や翌日に寄れる距離か、直線距離で確かめられます。</p>
+<p>会場から3km以内にある、Hey! Say! JUMPのメンバーが行ったお店を近い順に8軒。開演前や翌日に寄れる距離か、直線距離で確かめられます。</p>
 
 <ul class="wrs">
 
   <li class="wr">{% include wr-open.html id="95fa12cb" %}<span class="wr__k">2024.1</span><b class="wr__name">SUNDAY</b><span class="wr__t">ドラマ『SUITS/スーツ』の撮影に使われたお店／中島裕翔（千代田区 神田三崎町・会場から約480m）</span>{% include wr-close.html id="95fa12cb" %}</li>
+
+  <li class="wr">{% include wr-open.html id="heysayjump-0b9c4323-20261201" %}<span class="wr__k">2026.12</span><b class="wr__name">紀の善</b><span class="wr__t">『ヒルナンデス！』／有岡大貴・佐藤栞里・照英（新宿区 神楽坂・会場から約1.0km）</span>{% include wr-close.html id="heysayjump-0b9c4323-20261201" %}</li>
+
+  <li class="wr">{% include wr-open.html id="heysayjump-f5d7cff3-20261201" %}<span class="wr__k">2026.12</span><b class="wr__name">CANAL CAFE</b><span class="wr__t">『ヒルナンデス！』／有岡大貴・佐藤栞里・照英（新宿区 神楽坂・会場から約1.1km）</span>{% include wr-close.html id="heysayjump-f5d7cff3-20261201" %}</li>
+
+  <li class="wr">{% include wr-open.html id="heysayjump-326423f7-20261201" %}<span class="wr__k">2026.12</span><b class="wr__name">江戸名代亜門 神楽坂店</b><span class="wr__t">『ヒルナンデス！』／有岡大貴・佐藤栞里・照英（新宿区 神楽坂・会場から約1.1km）</span>{% include wr-close.html id="heysayjump-326423f7-20261201" %}</li>
+
+  <li class="wr">{% include wr-open.html id="heysayjump-cd19d148-20261201" %}<span class="wr__k">2026.12</span><b class="wr__name">神楽坂 龍公亭</b><span class="wr__t">『ヒルナンデス！』／有岡大貴・佐藤栞里・照英（新宿区 神楽坂・会場から約1.2km）</span>{% include wr-close.html id="heysayjump-cd19d148-20261201" %}</li>
 
   <li class="wr">{% include wr-open.html id="heysayjump-cafe-" %}<span class="wr__k"></span><b class="wr__name">うさぎやCAFE</b><span class="wr__t">『メレンゲの気持ち』のスタジオに料理が出たお店（台東区 上野・会場から約1.8km）</span>{% include wr-close.html id="heysayjump-cafe-" %}</li>
 
   <li class="wr">{% include wr-open.html id="heysayjump-hero_s-20160414" %}<span class="wr__k">2016.4</span><b class="wr__name">HERO'S ステーキハウス 秋葉原店</b><span class="wr__t">『いただきハイジャンプ』／有岡大貴・髙木雄也・八乙女光・岡本圭人／3ポンドチャックステーキ（千代田区 外神田・会場から約1.8km）</span>{% include wr-close.html id="heysayjump-hero_s-20160414" %}</li>
 
   <li class="wr">{% include wr-open.html id="heysayjump-95c77555-20260811" %}<span class="wr__k">2026.8</span><b class="wr__name">翠雲 上野店</b><span class="wr__t">『ヒルナンデス！』／八乙女光・佐藤栞里・長田庄平・吉川ひより（台東区 上野・会場から約2.0km）</span>{% include wr-close.html id="heysayjump-95c77555-20260811" %}</li>
-
-  <li class="wr">{% include wr-open.html id="heysayjump-5fb5d5ce-20260303" %}<span class="wr__k">2026.3</span><b class="wr__name">回転火鍋 なべ丸 上野本店</b><span class="wr__t">『ヒルナンデス！』／有岡大貴・長田庄平・ハイヒール・モモコ（台東区 上野・会場から約2.1km）</span>{% include wr-close.html id="heysayjump-5fb5d5ce-20260303" %}</li>
 
 </ul>
 

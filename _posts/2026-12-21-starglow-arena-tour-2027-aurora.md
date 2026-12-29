@@ -2,7 +2,7 @@
 layout: post
 title: STARGLOW 1st Arena Tour 2027「Aurora – The Dawn -」まとめ｜新潟・愛知・福岡・北海道・広島・神戸・有明の7都市14公演の日程・時刻・セトリ・近くのホテル
 date: '2026-12-21'
-last_modified_at: '2026-12-21'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-21'
 checked_label: 公演の日程
 description: STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -（朱鷺メッセ 2027年1月16日（土）・17日（日）、Aichi Sky Expo 2027年1月30日（土）・31日（日）、マリンメッセ福岡 B館 2027年2月6日（土）・7日（日）、北海きたえーる 2027年2月27日（土）・28日（日）、GLION ARENA KOBE 2027年3月27日（土）・28日（日）、有明アリーナ 2027年4月10日（土）・11日（日））の日程と会場、会場ごとの近い宿、公演のあとのセットリストをまとめました。日程は2026年12月21日時点の公式発表です。
@@ -396,6 +396,16 @@ thumbnail: /assets/img/posts/starglow-arena-tour-2027-aurora/thumb.webp
 <p>セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。</p>
 
 <h2 id="prep">🔰 はじめての人へ・予習</h2>
+
+<p>2026年の2つの公演の両方で歌われた曲（大手報道のセットリストから）：</p>
+
+<ul class="setl-top"><li>Blast Off</li><li>My Job</li><li>GOTH</li><li>Love Myself &#x27;26</li><li>Green Light</li><li>Star Wish</li><li>PIECES</li><li>Moonchaser</li></ul>
+
+<div class="pf-cta">
+  <p>STARGLOWのライブにはじめて行く人へ</p>
+  <span>入場と本人確認・席の種類・ペンライト・撮影・コール・予習の動画・グッズの買い方を、公式の案内からまとめています。</span>
+  <a class="btn" href="/guide/starglow-first-live/">STARGLOWのライブ初参戦ガイド（ペンライトの色・コール）</a>
+</div>
 
 {% include album-buy.html group="starglow" %}
 

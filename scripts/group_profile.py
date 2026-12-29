@@ -104,6 +104,17 @@ def guides_for(group):
     return res
 
 
+def tag(who):
+    """「食」の札。6字まではそのまま。長い英字の名前は途中で切らず、6字以内の名前か頭文字に"""
+    if len(who) <= 6:
+        return who
+    m = re.match(r'[A-Za-z][A-Za-z.\- ]*', who)
+    if m:
+        w = m.group(0).strip()
+        return w if len(w) <= 6 else w[0]
+    return who[:6]
+
+
 def norm(n):
     return re.sub(r'\s', '', n or '')
 
@@ -173,7 +184,9 @@ def build(slug):
         for m in mem:
             if m.get('gen') and m['gen'] != last_gen:
                 last_gen = m['gen']
-            k = m.get('color') or (m['name'][:2] if not re.match(r'[A-Za-z]', m['name']) else m['name'][:6])
+            # 色がないメンバーの札: 英字の名前は、グループの全員が6字以内ならそのまま、長い人がいれば頭文字（途中で切らない）。日本語は頭の2字（姓が3字なら k に書く）
+            en = [x['name'] for x in d['members'] if re.match(r'[A-Za-z]', x['name'])]
+            k = m.get('color') or m.get('k') or (m['name'][:2] if m['name'] not in en else m['name'] if max(map(len, en)) <= 6 else m['name'][0])
             bits = []
             if m.get('gen'):
                 bits.append(esc(m['gen']))
@@ -263,7 +276,7 @@ def build(slug):
     if d.get('food'):
         b.append('<ul class="pf-works">')
         for f in d['food']:
-            b.append(f'  <li><span class="k">{esc(f["who"][:6])}</span><div><b>{esc(f["who"])}</b><span>{f["html"]}</span></div></li>')
+            b.append(f'  <li><span class="k">{esc(tag(f["who"]))}</span><div><b>{esc(f["who"])}</b><span>{f["html"]}</span></div></li>')
         b.append('</ul>')
     if live:
         n = len([x for x in mine if not x.get('closed')])

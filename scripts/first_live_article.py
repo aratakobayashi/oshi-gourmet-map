@@ -194,7 +194,10 @@ def build(gid):
         b.append(f'<p class="note">{al["note"]}</p>')
         # 買う場所（楽天ブックスの検索結果へ。値段・在庫・感想・おすすめ順位は書かない）
         # 楽天ブックスでCDが見つからない作品（album の no_buy）は、グループ名の検索にする。作品名の検索は CD（g=002）に絞る
-        if al.get('no_buy'):
+        # 名前で探しても関係のない作品ばかり出るグループ（IMP. など。album の no_box）は、箱を置かない
+        if al.get('no_box'):
+            pass
+        elif al.get('no_buy'):
             b.append('{% include buy-box.html title="' + f'{esc(name)}のCD・Blu-ray・DVDを探す' + '" note="新しい作品・形態・値段は、リンク先で確かめてください。" links="'
                      + f'楽天ブックスで探す|https://books.rakuten.co.jp/search?sitem={urllib.parse.quote(name)}' + '" %}')
         else:

@@ -1,0 +1,502 @@
+{
+ "slug": "starglow-first-live",
+ "group": "starglow",
+ "name": "STARGLOW",
+ "kana": "スターグロウ",
+ "aka": "スターグロウ",
+ "color": "#0ea5e9",
+ "checked_at": "2026-12-27",
+ "title": "STARGLOW（スターグロウ）ライブ初参戦ガイド｜ペンライト・うちわの決まり・AnyPASS・予習の曲・アリーナツアー2027",
+ "description": "STARGLOW（スターグロウ）のライブにはじめて行く人のために、公式の案内と大手報道で確かめたことをまとめました。初のアリーナツアー『Aurora – The Dawn -』（新潟・愛知・福岡・北海道・兵庫・東京ほか、2027年1月16日〜4月11日）の開場・開演、AnyPASSの電子チケット、席の種類、初の公式ペンライト、応援グッズの決まり、2つの公演で共通して歌われた曲、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "朱鷺メッセ",
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+   "venue_key": "toki-messe",
+   "dates": [
+    "2027-01-16",
+    "2027-01-17"
+   ],
+   "open": "17:00",
+   "start": "18:00",
+   "src": "https://starglow.tokyo/news/live/1658/",
+   "time_note": "1月17日は開場15:00・開演16:00"
+  },
+  {
+   "label": "AICHI SKY EXPO HALL A",
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+   "venue_key": "aichi-sky-expo",
+   "dates": [
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://starglow.tokyo/news/live/1658/",
+   "time_note": "1月31日は開場15:00・開演16:00"
+  },
+  {
+   "label": "マリンメッセ福岡 B館",
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+   "venue_key": "marine-messe-fukuoka",
+   "dates": [
+    "2027-02-06",
+    "2027-02-07"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://starglow.tokyo/news/live/1658/",
+   "venue_name": "マリンメッセ福岡 B館",
+   "time_note": "2月7日は開場15:00・開演16:00"
+  },
+  {
+   "label": "北海きたえーる",
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+   "venue_key": "hokkai-kitaeru",
+   "dates": [
+    "2027-02-27",
+    "2027-02-28"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://starglow.tokyo/news/live/1658/",
+   "time_note": "2月28日は開場15:00・開演16:00"
+  },
+  {
+   "label": "GLION ARENA KOBE",
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+   "venue_key": "glion-arena-kobe",
+   "dates": [
+    "2027-03-27",
+    "2027-03-28"
+   ],
+   "open": "15:00",
+   "start": "16:00",
+   "src": "https://starglow.tokyo/news/live/1658/"
+  },
+  {
+   "label": "有明アリーナ",
+   "title": "STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -",
+   "venue_key": "ariake-arena",
+   "dates": [
+    "2027-04-10",
+    "2027-04-11"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://starglow.tokyo/news/live/1658/",
+   "time_note": "4月11日は開場15:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'starglow-arena-tour-2027-aurora' %}{{ p.url }}{% endif %}{% endfor %}\">STARGLOWアリーナツアー2027「Aurora – The Dawn -」まとめ（日程・チケット・宿）</a>",
+ "tour_page_word": "アリーナツアー",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'starglow-arena-tour-2027-aurora' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">STARGLOWアリーナツアー2027まとめ「チケットの受付」</a>",
+ "intro": "STARGLOW（スターグロウ）のライブに、はじめて行く人のためのページです。電子チケット、席の種類、応援グッズの決まり、ペンライト、予習の曲、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。ツアーは広島（3月13日・14日 広島グリーンアリーナ）を合わせて7都市14公演です。",
+ "entry_lead": "チケットは<a href=\"https://anypass.jp/\" target=\"_blank\" rel=\"noopener\">AnyPASS</a>アプリの電子チケットだけです。<strong>申し込んだときの携帯電話番号のスマホ</strong>でしか受け取れません（<a href=\"https://starglow.tokyo/news/live/1658/\" target=\"_blank\" rel=\"noopener\">公式の公演のお知らせ</a>）。",
+ "three": [
+  [
+   "チケットはAnyPASSで",
+   "申し込んだ電話番号のスマホで受け取り、同行者の分は来る前にアプリで分ける。同行者も登録がいる（公式）"
+  ],
+  [
+   "ペンライト・うちわは公式だけ",
+   "公式に売っているもの以外の応援グッズは使えない（公式の注意事項）"
+  ],
+  [
+   "声出しはできる",
+   "マスクをしているかどうかに関わらず、声を出して応援できる（公式の注意事項）"
+  ]
+ ],
+ "three_more": {
+  "q": "同行者がスマホを持っていないときは？",
+  "a": "同行者全員がそろって、いっしょに入場します。スマホのない人は、身分証明書を見せて入ります（公式の公演のお知らせより）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットを分ける",
+   "AnyPASSで受け取り、同行者の分を分けておく。同行者もアプリの登録とSMSの認証がいる"
+  ],
+  [
+   "当日の昼",
+   "グッズ",
+   "会場での販売時間は「後日案内」とされている。公演の前にもう一度、<a href=\"https://starglow.tokyo/news/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>を見ておく"
+  ],
+  [
+   "{open}",
+   "入場",
+   "スマホのチケットを出しておく。顔写真付きの身分証も持っていく"
+  ],
+  [
+   "{start}",
+   "開演",
+   "携帯電話などでの撮影・録音・録画はできない。自分の席で応援する"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は公式の案内に見当たらない。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "phone",
+   "スマホ（申し込んだ電話番号のもの・AnyPASS）"
+  ],
+  [
+   "battery",
+   "モバイルバッテリー"
+  ],
+  [
+   "id",
+   "顔写真付きの身分証明書"
+  ],
+  [
+   "light",
+   "公式ペンライトと単4のアルカリ電池3本"
+  ],
+  [
+   "towel",
+   "公式タオル"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "アリーナツアーの席の種類です（<a href=\"https://starglow.tokyo/news/live/1658/\" target=\"_blank\" rel=\"noopener\">公式の公演のお知らせ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "SS指定席",
+   "先行受付で一般指定席に当選した会員だけが、あとから申し込めた席（受付は終了）。同行者も会員で、当日は全員が顔写真付きの身分証で本人確認"
+  ],
+  [
+   "一般指定席",
+   "ふつうの指定席。車椅子の人もこの席を買い、公演の問い合わせ先に連絡する"
+  ],
+  [
+   "着席指定席",
+   "座ったまま見たい人のための席"
+  ],
+  [
+   "注釈指定席",
+   "兵庫と東京だけにある席。会場の決まりで、一部が着席指定席になることがある"
+  ]
+ ],
+ "seats_note": "1人1公演4枚まで。3歳以上はチケットが必要で、3歳未満は入れません。",
+ "rules": {
+  "ng_items": [
+   "公式グッズでないペンライト",
+   "公式グッズでないうちわ",
+   "録音・録画の機材"
+  ],
+  "ng_acts": [
+   "携帯電話などでの撮影・録音・録画",
+   "自分の席以外で見る",
+   "お酒を飲んでの入場",
+   "入待ち・出待ち",
+   "手紙・プレゼント・フラワースタンド（受け取りなし）",
+   "チケットの転売"
+  ],
+  "ok": [
+   "声を出しての応援",
+   "公式ペンライト・公式うちわなど、公式グッズでの応援"
+  ],
+  "note": "出典：<a href=\"https://starglow.tokyo/news/live/1658/\" target=\"_blank\" rel=\"noopener\">STARGLOW公式（1st Arena Tour 2027 の注意事項）</a>。ファンクラブ会員などの応募から抽選で選ばれた人だけの「オフィシャル出待ち」は、<a href=\"https://starglow.tokyo/news/live/1700/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>のとおり別に案内されています。"
+ },
+ "penlight": {
+  "heading": "ペンライト（STARGLOW OFFICIAL LIGHT STICK）",
+  "text": "STARGLOW初の公式ペンライトが「STARGLOW OFFICIAL LIGHT STICK」です。<strong>このアリーナツアーから、公演の演出に使われます</strong>（<a href=\"https://starglow.tokyo/news/goods/1609/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。先の部分にグループのロゴ、ドームの中にメンバーの星座の模様が入っています。iPhone・Android用の公式アプリも2026年12月21日に出ました（<a href=\"https://starglow.tokyo/news/goods/1685/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。使い方は公式YouTubeの動画で見られます。",
+  "colors": [],
+  "modes": [
+   "公演の演出に使われる",
+   "公式アプリがある",
+   "部品を替えると部屋の明かりにもなる"
+  ],
+  "note": "出典：<a href=\"https://bmsg.shop/products/starglow-official-light-stick\" target=\"_blank\" rel=\"noopener\">公式ショップの商品ページ</a>。電池（単4アルカリ3本）は別売り、1人1点までです。2026年12月27日時点の予約は「2027年1月末以降順次発送」なので、新潟公演には間に合いません。光る色の一覧は、公式の案内に見つかりませんでした。"
+ },
+ "members": {
+  "list": [
+   "RUI",
+   "TAIKI",
+   "KANON",
+   "GOICHI",
+   "ADAM"
+  ],
+  "colors": {},
+  "birth": {
+   "RUI": "2007年6月1日",
+   "TAIKI": "2007年7月28日",
+   "KANON": "2006年4月3日",
+   "GOICHI": "2006年12月14日",
+   "ADAM": "2005年4月24日"
+  },
+  "note": "生年月日は<a href=\"https://www.thefirsttimes.jp/column/0000690432/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。メンバーカラーは、公式の案内にも大手報道にも見つかりませんでした。ファンの呼び名は「STARS（スターズ）」。くわしくは<a href=\"/guide/starglow-profile/\">STARGLOWのメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "公式サイトと公式YouTubeに、<strong>コールの案内やコール表は見つかりませんでした</strong>（2026年12月27日時点）。アリーナツアーは声を出して応援できます。2026年夏のファンミーティングでは、最後の「USOTSUKI」で客席もいっしょに歌う場面が伝えられています（<a href=\"https://www.thefirsttimes.jp/report/0000862598/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で曲の流れを見ておくのが確実です。ペンライトを買った人は、アプリの使い方の動画も公演の前に見ておくと安心です。",
+  "channel": "STARGLOW Official",
+  "videos": [
+   [
+    "eWyvZV6sU1E",
+    "STAR CRUISE Special Edition",
+    "ファンミーティング追加公演のダイジェスト"
+   ],
+   [
+    "taz_aJJEkDo",
+    "Moonchaser",
+    "BMSG FES'26 より"
+   ],
+   [
+    "fwBV9pZHOlk",
+    "Christmas Special Live",
+    "2026年12月公開のスペシャルライブ"
+   ],
+   [
+    "-Fhuw0VzelM",
+    "Star Wish",
+    "ミュージックビデオ"
+   ],
+   [
+    "pEn9DmzsQJw",
+    "Aurora",
+    "ミュージックビデオ"
+   ],
+   [
+    "rU-d01Mv2sU",
+    "ペンライトのアプリの使い方",
+    "公式の使用方法の動画"
+   ]
+  ]
+ },
+ "setlist": {
+  "top_label": "2026年の2つの公演の両方で歌われた曲（大手報道のセットリストから）",
+  "intro": "2026年夏のファンミーティング追加公演（8月9日 GLION ARENA KOBE）と、冬のデビューショーケース（横浜BUNTAI）のセットリストを比べました。<strong>両方で歌われたのは8曲</strong>。アリーナツアーで歌われるかは分かりませんが、予習の手がかりになります。",
+  "top": [
+   "Blast Off",
+   "My Job",
+   "GOTH",
+   "Love Myself '26",
+   "Green Light",
+   "Star Wish",
+   "PIECES",
+   "Moonchaser"
+  ],
+  "two": "どちらの公演も、ほかの歌手の曲のカバーが入っていました。このあと「Slam Dunk」「WISHES」「Aurora」などの新しい曲が出ています。",
+  "sets": [
+   {
+    "title": "1st Fan Meeting -STAR CRUISE Special Edition-（2026年8月9日 GLION ARENA KOBE）",
+    "parts": [
+     [
+      "曲目",
+      "Good Boys Anthem／Blast Off／My Job／GOTH -STARGLOW Ver.-／LOOP（SIRUPのカバー・KANON）／GLAMOROUS SKY（中島美嘉のカバー・RUI）／I LOVE YOU（尾崎豊のカバー・ADAM）／愛のかたまり（KinKi Kidsのカバー・RUI、GOICHI）／Fantasista（Dragon Ashのカバー・GOICHI、ADAM）／飛行船（三浦大知のカバー・RUI、TAIKI、KANON）／Come Wit Me（TAIKI）／5164（GOICHI）／Love Myself '26／Green Light／Star Wish／Drivin' My Life／PIECES -STARGLOW Ver.-／Moonchaser／USOTSUKI"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000862598/",
+     "最終公演"
+    ]
+   },
+   {
+    "title": "DEBUT SHOWCASE「Wish upon a star」（2026年1月31日・2月1日 横浜BUNTAI）",
+    "parts": [
+     [
+      "曲目",
+      "Moonchaser／GOTH／My Job／感電（米津玄師のカバー）／優しさ（藤井風のカバー）／何様（SKY-HIのカバー）／KARATE KID／Love Myself '26／Green Light／Blast Off／Secret Garden（BE:FIRSTのカバー）／PIECES -STARGLOW Ver.-／Star Wish／Forked Road／Moonchaser"
+     ]
+    ],
+    "src": [
+     "Billboard JAPAN",
+     "https://www.billboard-japan.com/d_news/detail/158099/2",
+     "デビューショーケース"
+    ]
+   }
+  ]
+ },
+ "past_lead": "単独のアリーナツアーは今回が初めてです。大手報道で伝えられた、これまでの公演の様子をまとめました。",
+ "past": [
+  [
+   "初のアリーナ公演（2026年8月・横浜アリーナとGLION ARENA KOBE）",
+   "全国17か所のファンミーティングツアーの追加公演。レーザーの中、5人が横一列に並んで登場し「Good Boys Anthem」で始まった",
+   "Real Sound",
+   "https://realsound.jp/2026/08/post-2489138.html"
+  ],
+  [
+   "客席の近くを歩く曲も",
+   "「My Job」では、メンバーが花道や通路に出て、客席に囲まれながら歌った",
+   "Real Sound",
+   "https://realsound.jp/2026/08/post-2489138.html"
+  ],
+  [
+   "一人ひとりのカバー曲",
+   "メンバーがあこがれの歌手の曲を歌うコーナーがあり、RUIは「GLAMOROUS SKY」、KANONは「LOOP」を選んだ",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000862598/"
+  ],
+  [
+   "デビューショーケース（2026年1月31日・2月1日 横浜BUNTAI）",
+   "全3公演で約1万5,000人が集まった。全15曲で「Moonchaser」が始まりと最後の2回歌われた",
+   "Billboard JAPAN",
+   "https://www.billboard-japan.com/d_news/detail/158099/2"
+  ]
+ ],
+ "album": {
+  "title": "Aurora",
+  "text": "2026年11月18日に出た1枚目のアルバム『Aurora』です。ツアーの名前にもなっています。全14曲で、プレデビュー曲「Moonchaser」やデビュー曲「Star Wish」も入っています（<a href=\"https://barks.jp/news/1111781/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。",
+  "tracks": [
+   "Aurora",
+   "Star Wish",
+   "Green Light",
+   "Slam Dunk",
+   "My Job",
+   "Good Boys Anthem",
+   "Blast Off",
+   "1 of 1（TAIKI・GOICHI）",
+   "Cherry（RUI・KANON・ADAM）",
+   "Drivin' My Life",
+   "USOTSUKI",
+   "Graduation Day",
+   "WISHES",
+   "Moonchaser"
+  ],
+  "live_songs": [],
+  "note": "「GOTH」「PIECES」「Love Myself '26」は、上の2つの公演の両方で歌われた曲ですが、このアルバムには入っていません。"
+ },
+ "goods": [
+  [
+   "事前の通販",
+   "1次・2次とも受付は終わりました。2次の分は2027年1月中旬以降の発送です（<a href=\"https://starglow.tokyo/news/goods/1609/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ],
+  [
+   "会場での販売",
+   "ツアーの会場でも売られます。時間や特典は「後日案内」とされています"
+  ],
+  [
+   "ツアーのあと",
+   "終わったあとの通販も予定されています。案内はツアーのあとに出ます"
+  ],
+  [
+   "買える数",
+   "通販では、各商品1人3点まで、公式ペンライトは1点まででした"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「STARS」（<a href=\"https://bmsg.shop/pages/starglow-fc-members/\" target=\"_blank\" rel=\"noopener\">公式の案内</a>）、BMSGのオンラインサロンは「B-Town」です。ツアーの先行受付は、このどちらかの会員が対象でした。",
+ "official_links": [
+  [
+   "公式サイト",
+   "https://starglow.tokyo/",
+   "お知らせ・プロフィール"
+  ],
+  [
+   "アリーナツアー2027",
+   "https://starglow.tokyo/news/live/1658/",
+   "日程・席・注意事項"
+  ],
+  [
+   "公式ファンクラブ STARS",
+   "https://bmsg.shop/pages/starglow-fc-members/",
+   "会員の案内"
+  ],
+  [
+   "BMSG SHOP",
+   "https://bmsg.shop/collections/starglow",
+   "グッズ・ペンライト"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@starglow_bmsg",
+   "ライブ映像・MV"
+  ],
+  [
+   "AnyPASS",
+   "https://anypass.jp/",
+   "電子チケットのアプリ"
+  ]
+ ],
+ "stay_text": "どの会場も土日の2日間で、土曜は開演が17時か18時（兵庫は16時）、日曜は16時です。終演の時刻は案内が見当たらないので、2日続けて行く人や遠くから行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "STARGLOW公式（1st Arena Tour 2027：日程・席・注意事項）",
+   "https://starglow.tokyo/news/live/1658/"
+  ],
+  [
+   "STARGLOW公式（ツアーグッズの事前販売）",
+   "https://starglow.tokyo/news/goods/1609/"
+  ],
+  [
+   "STARGLOW公式（ペンライトの公式アプリ）",
+   "https://starglow.tokyo/news/goods/1685/"
+  ],
+  [
+   "STARGLOW公式（オフィシャル出待ち・リハーサル観覧）",
+   "https://starglow.tokyo/news/live/1700/"
+  ],
+  [
+   "BMSG SHOP（OFFICIAL LIGHT STICK）",
+   "https://bmsg.shop/products/starglow-official-light-stick"
+  ],
+  [
+   "THE FIRST TIMES（ファンミーティング最終公演・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000862598/"
+  ],
+  [
+   "THE FIRST TIMES（メンバー紹介）",
+   "https://www.thefirsttimes.jp/column/0000690432/"
+  ],
+  [
+   "Real Sound（横浜アリーナ公演のレポート）",
+   "https://realsound.jp/2026/08/post-2489138.html"
+  ],
+  [
+   "Billboard JAPAN（デビューショーケース・セットリスト）",
+   "https://www.billboard-japan.com/d_news/detail/158099/2"
+  ],
+  [
+   "BARKS（アルバム『Aurora』の収録曲）",
+   "https://barks.jp/news/1111781/"
+  ]
+ ],
+ "summary": [
+  "次のライブは、初のアリーナツアー『STARGLOW 1st Arena Tour 2027 Aurora – The Dawn -』。2027年1月16日の朱鷺メッセ（新潟）から4月11日の有明アリーナ（東京）まで、7都市14公演",
+  "チケットはAnyPASSアプリの電子チケット。申し込んだ電話番号のスマホで受け取り、同行者の分は来る前に分ける",
+  "ペンライトとうちわは公式グッズだけ。声を出しての応援はできる",
+  "初の公式ペンライト「STARGLOW OFFICIAL LIGHT STICK」が、このツアーから公演の演出に使われる",
+  "2026年の2つの公演の両方で歌われた曲は8曲。予習はアルバム『Aurora』と公式YouTubeの映像で"
+ ],
+ "faq": [
+  [
+   "STARGLOWのアリーナツアーはいつ、どこでありますか？",
+   "2027年1月16日・17日が朱鷺メッセ、1月30日・31日がAICHI SKY EXPO、2月6日・7日がマリンメッセ福岡 B館、2月27日・28日が北海きたえーる、3月13日・14日が広島グリーンアリーナ、3月27日・28日がGLION ARENA KOBE、4月10日・11日が有明アリーナです（STARGLOW公式）。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "公式の「STARGLOW OFFICIAL LIGHT STICK」です。公式に売っているもの以外のペンライトやうちわは使えません（STARGLOW公式）。"
+  ],
+  [
+   "ペンライトは新潟公演に間に合いますか？",
+   "2026年12月27日時点の通販の予約は、2027年1月末以降の発送なので間に合いません。会場での販売はくわしい案内がこれから出るので、公式のお知らせを確かめてください。"
+  ],
+  [
+   "声出しやコールはできますか？",
+   "声を出しての応援はできます（公式の注意事項）。公式のコール案内やコール表は、2026年12月27日時点では見つかりません。"
+  ],
+  [
+   "ファンクラブに入っていないと行けませんか？",
+   "一般発売でも買えます。2026年12月12日から先着で始まり、予定の枚数がなくなると終わります。SS指定席は会員だけの席で、受付は終わっています（STARGLOW公式）。"
+  ],
+  [
+   "子どもも入れますか？",
+   "3歳以上はチケットが必要で、3歳未満は入れません（STARGLOW公式）。"
+  ],
+  [
+   "スマホを持っていない同行者はどう入りますか？",
+   "同行者全員がそろって入場し、スマホのない人は身分証明書を見せます（STARGLOW公式）。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年11月18日発売の『Aurora』です。ツアーの名前にもなっている、全14曲のアルバムです。"
+  ]
+ ]
+}

@@ -2,7 +2,7 @@
 layout: post
 title: BOYNEXTDOOR（ボネクド） ZOZOマリンスタジアム公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-10'
 checked_label: 公演の日程と会場のルール
 description: 『BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' ENCORE IN JAPAN』のZOZOマリンスタジアム公演（2027年4月17日（土）・18日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の公式発表です。
@@ -162,7 +162,7 @@ thumbnail: /assets/img/posts/kpop-boynextdoor-zozo-marine-2027-04/thumb.webp
 
 <p>2026年12月時点で、このサイトにはBOYNEXTDOORのメンバーが行ったお店はまだ載っていません。会場の近くにある、ほかの推しの聖地です。開演前のご飯や、翌日の寄り道に。</p>
 
-<div class="ensei__shops">{% include mini.html id="sixtones-5c3ceb65-" m=490 from="会場から" %}{% include mini.html id="burari-696fc094-20220402" m=910 from="会場から" %}{% include mini.html id="sannen_shokutaro-e54e9add-20190109" m=2120 from="会場から" %}</div>
+<div class="ensei__shops">{% include mini.html id="sixtones-5c3ceb65-" m=490 from="会場から" %}{% include mini.html id="heysayjump-bfb18292-20261110" m=610 from="会場から" %}{% include mini.html id="burari-696fc094-20220402" m=910 from="会場から" %}{% include mini.html id="sannen_shokutaro-e54e9add-20190109" m=2120 from="会場から" %}</div>
 
 <div class="btn-row"><a class="btn" href="/shops/?near=35.64523,140.03086&amp;nl=ZOZO%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0">地図で会場の近くのお店</a></div>
 

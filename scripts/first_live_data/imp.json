@@ -1,0 +1,555 @@
+{
+ "slug": "imp-first-live",
+ "group": "imp",
+ "name": "IMP.",
+ "kana": "アイエムピー",
+ "aka": "アイエムピー",
+ "color": "#0ea5e9",
+ "checked_at": "2026-12-27",
+ "title": "IMP.（アイエムピー）ライブ初参戦ガイド｜顔認証の入場・ペンライト8色・定番曲・グッズ・アリーナツアー2027『PERIOD.』",
+ "description": "IMP.（アイエムピー）のライブにはじめて行く人のために、公式の案内と大手報道で確かめたことをまとめました。『IMP. LIVE TOUR 2027 PERIOD.』（神戸・千葉・宮城・福岡・名古屋・札幌、2027年1月23日〜4月25日）の開演の時刻、顔認証の入場と顔写真の登録、本人確認書類、公式ペンライトの8色、会場での決まり、2つのツアーで共通して歌われた定番曲、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "ワールド記念ホール",
+   "title": "IMP. LIVE TOUR 2027 PERIOD.",
+   "venue_key": "kobe-world-kinen-hall",
+   "dates": [
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "start": "12:30／17:30",
+   "src": "https://tobe-official.jp/artists/imp/concert/497",
+   "time_note": "2日とも1日2回公演で、開演は12:30と17:30"
+  },
+  {
+   "label": "LaLa arena TOKYO-BAY",
+   "title": "IMP. LIVE TOUR 2027 PERIOD.",
+   "venue_key": "lala-arena-tokyo-bay",
+   "dates": [
+    "2027-02-05",
+    "2027-02-06",
+    "2027-02-07"
+   ],
+   "start": "17:30",
+   "src": "https://tobe-official.jp/artists/imp/concert/497",
+   "time_note": "2月6日・7日は1日2回公演で、開演は12:30と17:30"
+  },
+  {
+   "label": "セキスイハイムスーパーアリーナ",
+   "title": "IMP. LIVE TOUR 2027 PERIOD.",
+   "venue_key": "sekisui-heim-super-arena",
+   "dates": [
+    "2027-02-26",
+    "2027-02-27"
+   ],
+   "start": "18:00",
+   "src": "https://tobe-official.jp/artists/imp/concert/497",
+   "time_note": "2月27日は1日2回公演で、開演は12:30と17:30"
+  },
+  {
+   "label": "マリンメッセ福岡A館",
+   "title": "IMP. LIVE TOUR 2027 PERIOD.",
+   "venue_key": "marine-messe-fukuoka",
+   "dates": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "start": "17:30",
+   "src": "https://tobe-official.jp/artists/imp/concert/497",
+   "time_note": "3月14日の開演は13:00"
+  },
+  {
+   "label": "クロコくんホール",
+   "title": "IMP. LIVE TOUR 2027 PERIOD.",
+   "venue_key": "nippon-gaishi-hall",
+   "dates": [
+    "2027-03-25",
+    "2027-03-26"
+   ],
+   "start": "13:00／18:00",
+   "src": "https://tobe-official.jp/artists/imp/concert/497",
+   "time_note": "2日とも1日2回公演で、開演は13:00と18:00"
+  },
+  {
+   "label": "真駒内セキスイハイムアイスアリーナ",
+   "title": "IMP. LIVE TOUR 2027 PERIOD.",
+   "venue_key": "makomanai-ice-arena",
+   "dates": [
+    "2027-04-24",
+    "2027-04-25"
+   ],
+   "start": "17:30",
+   "src": "https://tobe-official.jp/artists/imp/concert/497",
+   "time_note": "4月25日の開演は13:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'imp-kobe-world-kinen-hall-2027-01' %}{{ p.url }}{% endif %}{% endfor %}\">IMP. ワールド記念ホール公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'imp-lala-arena-tokyo-bay-2027-02' %}{{ p.url }}{% endif %}{% endfor %}\">LaLa arena TOKYO-BAY公演 参戦ガイド</a>",
+ "tour_page_label": "近い公演の時刻・座席・行き方・宿は：",
+ "tour_page_word": "近い公演",
+ "intro": "IMP.（アイエムピー）のライブに、はじめて行く人のためのページです。顔認証の入場、本人確認書類、公式ペンライトの色、会場での決まり、定番曲、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。",
+ "entry_lead": "入場は<strong>顔認証</strong>です。来る人<strong>全員の顔写真</strong>を、前もって登録しておく必要があります（<a href=\"https://tobe-official.jp/artists/imp/concert/497\" target=\"_blank\" rel=\"noopener\">TOBE公式のツアーのページ</a>）。",
+ "three": [
+  [
+   "全員の顔写真を登録する",
+   "代表者だけでなく、同行者もTOBE IDとつないだMOALAアカウントに顔写真を登録する。登録した本人しか入れない（TOBE公式のチケットのQ&A）"
+  ],
+  [
+   "本人確認書類の原本を持つ",
+   "代表者も同行者も、TOBE IDの登録と同じ内容の公的な書類がいる。忘れると入れない（TOBE公式のチケットのQ&A）"
+  ],
+  [
+   "一度入ったら出られない",
+   "再入場はできない。当選した席以外で見ることもできない（TOBEのガイドライン）"
+  ]
+ ],
+ "three_more": {
+  "q": "同行者が来られなくなったときは？",
+  "a": "顔写真を登録した本人しか入れません。来られないときは、公式のリセールサービスの利用が案内されています（TOBE公式のチケットのQ&Aより）。"
+ },
+ "flow": [
+  [
+   "2027年1月9日 10時",
+   "一般発売",
+   "兵庫・千葉・宮城公演。予定の枚数がなくなると終わる（<a href=\"https://tobe-official.jp/artists/imp/news/2619\" target=\"_blank\" rel=\"noopener\">TOBE公式のお知らせ</a>）"
+  ],
+  [
+   "前日まで",
+   "顔写真と書類",
+   "同行者の分も、TOBE IDとMOALAアカウントのつながりと顔写真の登録を確かめる"
+  ],
+  [
+   "当日の開演前",
+   "グッズ",
+   "会場での販売が予定されている。時間は公式の案内で"
+  ],
+  [
+   "開場",
+   "入場",
+   "開場の時刻は、2026年12月27日時点で公式のツアーのページにない。本人確認に時間がかかることがあるので早めに"
+  ],
+  [
+   "{start}",
+   "開演",
+   "1日2回の日があるので、チケットの回をまちがえないように。撮影・録音は、許可の案内があったときだけ"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "規制退場のことがある。2026年のツアー最終公演は約2時間半だった（THE FIRST TIMES）。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "phone",
+   "スマホ（TOBE ID・MOALAアカウント）"
+  ],
+  [
+   "battery",
+   "モバイルバッテリー"
+  ],
+  [
+   "id",
+   "本人確認書類の原本（代表者も同行者も）"
+  ],
+  [
+   "light",
+   "公式ペンライトと単4電池の予備"
+  ],
+  [
+   "towel",
+   "公式タオル・うちわ"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（座席に置ける大きさ）"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "危険物",
+   "お酒",
+   "座席に置けない大きな荷物（控えるように案内されている）"
+  ],
+  "ng_acts": [
+   "許可のない撮影・録音",
+   "当選した席以外で見る",
+   "再入場",
+   "お酒に酔っての入場（断られることがある）",
+   "会場まわりでの徹夜や早朝からの集まり",
+   "手紙・プレゼント（預からない）",
+   "チケットの転売"
+  ],
+  "ok": [
+   "会場で「撮影OK」と案内された曲だけは撮影できる（2025年のツアーの千葉公演で実際にあった）"
+  ],
+  "note": "出典：<a href=\"https://tobe-official.jp/guideline\" target=\"_blank\" rel=\"noopener\">TOBEのガイドライン</a>・<a href=\"https://www.thefirsttimes.jp/report/0000600236/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>（撮影の例）。持ち込めるグッズは公演の主催者ごとに違い、それぞれのホームページで確かめるように案内されています。うちわの大きさや声出しの決まりは、公式の案内に見つかりませんでした。"
+ },
+ "penlight": {
+  "text": "『PERIOD.』の公式ペンライト「[PERIOD.]オリジナルペンライト」は、<strong>8色を順番に切り替える</strong>形です。ピンクから始まり、下の順で変わります。持ち手が同じ形の公式ペンライトを持っていれば、先の部分だけの「ペンライトトップ」に付け替えて使えます。",
+  "colors": [
+   [
+    "ピンク",
+    "#ec4899"
+   ],
+   [
+    "グリーン",
+    "#22c55e"
+   ],
+   [
+    "ブルー",
+    "#3b82f6"
+   ],
+   [
+    "レッド",
+    "#ef4444"
+   ],
+   [
+    "イエロー",
+    "#facc15"
+   ],
+   [
+    "バイオレット",
+    "#8b5cf6"
+   ],
+   [
+    "オレンジ",
+    "#f97316"
+   ],
+   [
+    "ホワイト",
+    "#cbd5e1"
+   ]
+  ],
+  "modes": [],
+  "note": "出典：<a href=\"https://tobe-store.jp/products/4570204134789\" target=\"_blank\" rel=\"noopener\">TOBE OFFICIAL STORE の商品ページ</a>。色の見本はイメージです。単4電池3本とストラップが付いています。通販の事前販売は2026年12月24日に終わり、会場での販売が案内される予定です。"
+ },
+ "members": {
+  "list": [
+   "松井奏",
+   "影山拓也",
+   "鈴木大河",
+   "佐藤新",
+   "基俊介",
+   "椿泰我",
+   "横原悠毅"
+  ],
+  "colors": {},
+  "birth": {
+   "松井奏": "2000年9月2日",
+   "影山拓也": "1997年6月11日",
+   "鈴木大河": "1998年6月29日",
+   "佐藤新": "2000年9月1日",
+   "基俊介": "1996年10月17日",
+   "椿泰我": "1998年2月10日",
+   "横原悠毅": "1996年9月13日"
+  },
+  "note": "並びと生年月日は<a href=\"https://tobe-official.jp/artists/imp/biography\" target=\"_blank\" rel=\"noopener\">TOBE公式のプロフィール</a>より。メンバーカラーは、公式の案内にも大手報道にも見つかりませんでした。ファンの呼び名は「PINKY.（ピンキー）」。くわしくは<a href=\"/guide/imp-profile/\">IMP.のメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "公式サイトと公式YouTubeに、<strong>コールの案内やコール表は見つかりませんでした</strong>（2026年12月27日時点）。2025年のツアーでは、開演の前に客席から「IMP.」と呼ぶコールが起きた様子が伝えられています（<a href=\"https://www.thefirsttimes.jp/report/0000600236/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で曲の流れを見ておくのが確実です。「ROCKIN' PARTY」は、2024年・2025年・2026年の3つの公演すべてのセットリストに入っています。",
+  "channel": "IMP. OFFICIAL」「IMP._sub",
+  "videos": [
+   [
+    "8Omy8s1aI4M",
+    "ROCKIN' PARTY",
+    "ライブ映像"
+   ],
+   [
+    "PVQpqIIYxMw",
+    "Revolution",
+    "ライブ映像"
+   ],
+   [
+    "YtRutcJ3Stg",
+    "KISS",
+    "ライブ映像"
+   ],
+   [
+    "CDspqURd9c4",
+    "LIVE TOUR 2026 MAGenter",
+    "Blu-ray本編のダイジェスト"
+   ]
+  ]
+ },
+ "setlist": {
+  "top_label": "2025年と2026年のツアーの両方で歌われた曲（大手報道のセットリストから）",
+  "intro": "初のアリーナツアー『MAGenter』（2026年）と、初の全国ツアー『IMPERIAL LIVE TOUR 2025』のセットリストを比べました。<strong>両方で歌われたのは10曲</strong>（一部の公演だけの曲も入れています）。『PERIOD.』で歌われるかは分かりませんが、予習の手がかりになります。",
+  "top": [
+   "Tricky",
+   "BAM-BOO",
+   "DO IT!!!",
+   "SHAKE ME UP",
+   "SYNERGY〜以心伝心〜",
+   "ROCKIN' PARTY",
+   "ミチシルベ",
+   "Cheek to Cheek",
+   "CRUISIN'",
+   "CHASE"
+  ],
+  "two": "このうち「DO IT!!!」・「SHAKE ME UP」・「SYNERGY〜以心伝心〜」・「ROCKIN' PARTY」・「CRUISIN'」・「CHASE」の6曲は、2024年の初の単独公演『DEPARTURE』でも歌われています。",
+  "sets": [
+   {
+    "title": "IMP. LIVE TOUR 2026 MAGenter（最終公演は4月5日 真駒内セキスイハイムアイスアリーナ）",
+    "parts": [
+     [
+      "本編",
+      "KISS／Tricky／Race／Go Higher／BAM-BOO／I Love Gotcha／CARAMEL／Heaven／FLOW／JUSS GET ON／Spotlight／PLEASE／DO IT!!!／SHAKE ME UP／Align／SYNERGY〜以心伝心〜／I Got It／Flavor Of You／Overnight／REALIZE／Bang Bang／Revolution／ROCKIN' PARTY"
+     ],
+     [
+      "アンコール",
+      "Rodeo／ミチシルベ／Cheek to Cheek／CRUISIN'／CHASE"
+     ],
+     [
+      "ダブルアンコール",
+      "STRANGER（4月5日13時の公演のみ）"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/news/0000789801/",
+     "ツアーのセットリスト"
+    ]
+   },
+   {
+    "title": "IMPERIAL LIVE TOUR 2025（最終公演は4月12日・13日 市川市文化会館）",
+    "parts": [
+     [
+      "本編",
+      "Out of Focus／BAM-BOO／ROCKIN' PARTY／Into The Wild／Go Crazy／Masquerade／Lady Dangerous／Butterfly／SYNERGY〜以心伝心〜／SHAKE ME UP／Cheek to Cheek（千葉公演のみ）／How good we are／Ice cream（日替わり）／それでいい。／T.T.M.／Tricky／Breakthrough／NINNIN JACK／CHASE／CRUISIN'／SWITCHing／ミチシルベ／IMP."
+     ],
+     [
+      "アンコール",
+      "DO IT!!!／Backbeat（日替わり）／AKANESASU"
+     ],
+     [
+      "ダブルアンコール",
+      "Cheek to Cheek（4月13日17時の公演のみ）"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000600236/",
+     "ツアーのセットリスト"
+    ]
+   },
+   {
+    "title": "DEPARTURE（2024年6月13日 有明アリーナ）",
+    "parts": [
+     [
+      "本編",
+      "SWITCHing／DO IT!!!／CRUISIN'／Into The Wild／T.T.M.／Butterfly／Lady Dangerous／Ice cream／Backbeat／SHAKE ME UP／How good we are／CANDY／それでいい。／Go Crazy／SYNERGY〜以心伝心〜／FLOW／The Core／AKANESASU／IMP.／To U／NINNIN JACK／I Got It／ROCKIN' PARTY／CHASE"
+     ],
+     [
+      "アンコール",
+      "CRUISIN'"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4302948",
+     "初の単独公演"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられたこれまでの公演の様子です。",
+ "past": [
+  [
+   "初の全国アリーナツアー『MAGenter』（2026年1〜4月）",
+   "6都市19公演で約20万人が集まった。最終公演は約2時間半・29曲",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000789801/"
+  ],
+  [
+   "ステージの上でのうれしい知らせ",
+   "最終公演で、メンバーも知らないまま初の地上波のレギュラー冠番組が発表された。最初の企画は、客席の投票で決まった",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000789801/"
+  ],
+  [
+   "初の全国ツアー『IMPERIAL LIVE TOUR 2025』",
+   "18会場31公演で約7万5千人。「SHAKE ME UP」では、メンバーが1階席の通路に出てきた",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000600236/"
+  ],
+  [
+   "初の単独公演『DEPARTURE』（2024年6月・有明アリーナ）",
+   "「CRUISIN'」では、7人の立つステージが高く上がり、アリーナ席の上を動いた",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4302948"
+  ]
+ ],
+ "album": {
+  "title": "PERIOD.",
+  "text": "2026年12月14日に出たアルバム『PERIOD.』です。ツアーと同じ名前で、7人それぞれの曲も入っています（<a href=\"https://tobe-store.jp/pages/period\" target=\"_blank\" rel=\"noopener\">TOBE OFFICIAL STORE</a>）。",
+  "tracks": [
+   "Period",
+   "RAD n' WILD",
+   "PUMP",
+   "Busy Bee",
+   "ウルサイアイ（影山拓也）",
+   "こっち向いて（松井奏）",
+   "アイの鎖（鈴木大河）",
+   "Effort（椿泰我）",
+   "Light it Up（横原悠毅）",
+   "ちゃお!!!!!!!（基俊介）",
+   "トリックスター（佐藤新）",
+   "INVADER",
+   "Bassphoria",
+   "おちゃらけラッキーDay！",
+   "Still Dreaming（通常盤のみ）"
+  ],
+  "live_songs": [],
+  "note": "ツアーはこれからなので、どの曲が歌われるかはまだ分かりません。2026年のツアー『MAGenter』は、2026年11月23日にBlu-rayが出ています。",
+  "no_box": true
+ },
+ "goods": [
+  [
+   "事前の通販",
+   "2026年12月18日〜24日で終わりました。お届けは2027年1月18日前後の予定です（<a href=\"https://tobe-store.jp/blogs/information/117\" target=\"_blank\" rel=\"noopener\">TOBE OFFICIAL STORE のお知らせ</a>）"
+  ],
+  [
+   "会場での販売",
+   "各公演の当日に予定されています。くわしいことは決まり次第、公式から案内があります"
+  ],
+  [
+   "並ぶもの",
+   "ペンライト・ペンライトトップ・メンバー別のうちわ・フェイスタオル・ロングTシャツ・ラバーキーホルダー・ステッカーなど（<a href=\"https://tobe-store.jp/collections/imp-live-tour-2027-period\" target=\"_blank\" rel=\"noopener\">公式ストアの一覧</a>）"
+  ]
+ ],
+ "fc_note": "ファンクラブ先行の受付は終わりました。兵庫・千葉・宮城公演は、2027年1月9日10時から一般発売があります（<a href=\"https://tobe-official.jp/artists/imp/news/2619\" target=\"_blank\" rel=\"noopener\">TOBE公式のお知らせ</a>）。",
+ "official_links": [
+  [
+   "公式サイト",
+   "https://tobe-official.jp/artists/imp",
+   "お知らせ・プロフィール"
+  ],
+  [
+   "ツアー2027 PERIOD.",
+   "https://tobe-official.jp/artists/imp/concert/497",
+   "日程・出演・チケット"
+  ],
+  [
+   "TOBEのガイドライン",
+   "https://tobe-official.jp/guideline",
+   "会場での決まり"
+  ],
+  [
+   "チケットのQ&A",
+   "https://ticketfaq.tobe-official.jp/",
+   "顔写真の登録・本人確認書類"
+  ],
+  [
+   "TOBE OFFICIAL STORE",
+   "https://tobe-store.jp/collections/imp-live-tour-2027-period",
+   "ツアーグッズ・ペンライト"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@_7mp_official_",
+   "ライブ映像・MV"
+  ]
+ ],
+ "stay_text": "1日2回の公演がある日は、夜の回の開演が17時30分か18時です。終演の時刻は案内が見当たらないので、夜の回に行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "source_note": "TOBE公式サイト・公式ストア・公式YouTubeと、大手報道のライブレポート",
+ "sources": [
+  [
+   "TOBE公式（IMP. LIVE TOUR 2027 PERIOD.）",
+   "https://tobe-official.jp/artists/imp/concert/497"
+  ],
+  [
+   "TOBE公式（兵庫・千葉・宮城公演の一般発売）",
+   "https://tobe-official.jp/artists/imp/news/2619"
+  ],
+  [
+   "TOBE公式（ガイドライン）",
+   "https://tobe-official.jp/guideline"
+  ],
+  [
+   "TOBE公式 チケットのQ&A（同行者の顔写真登録）",
+   "https://ticketfaq.tobe-official.jp/%E9%A1%94%E8%AA%8D%E8%A8%BC%E5%85%A5%E5%A0%B4%E5%85%AC%E6%BC%94%E3%81%AE%E5%90%8C%E8%A1%8C%E8%80%85%E9%A1%94%E5%86%99%E7%9C%9F%E7%99%BB%E9%8C%B2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-679c7dd34a313af4cd755f2d"
+  ],
+  [
+   "TOBE公式 チケットのQ&A（登録した本人以外の入場）",
+   "https://ticketfaq.tobe-official.jp/%E9%A1%94%E5%86%99%E7%9C%9F%E7%99%BB%E9%8C%B2%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E6%9C%AC%E4%BA%BA%E4%BB%A5%E5%A4%96%E3%81%A7%E3%82%82%E5%85%A5%E5%A0%B4%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B%E3%80%82-676e7792ce760ffae956d5bd"
+  ],
+  [
+   "TOBE公式 チケットのQ&A（本人確認証明書）",
+   "https://ticketfaq.tobe-official.jp/%E6%9C%AC%E4%BA%BA%E7%A2%BA%E8%AA%8D%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-658d242f3615c80025fd8642"
+  ],
+  [
+   "TOBE公式 チケットのQ&A（年齢制限）",
+   "https://ticketfaq.tobe-official.jp/%E5%B9%B4%E9%BD%A2%E5%88%B6%E9%99%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-654df3015d4f45001bda0190"
+  ],
+  [
+   "TOBE公式（プロフィール）",
+   "https://tobe-official.jp/artists/imp/biography"
+  ],
+  [
+   "TOBE OFFICIAL STORE（オリジナルペンライト）",
+   "https://tobe-store.jp/products/4570204134789"
+  ],
+  [
+   "TOBE OFFICIAL STORE（ツアーグッズのお知らせ）",
+   "https://tobe-store.jp/blogs/information/117"
+  ],
+  [
+   "TOBE OFFICIAL STORE（アルバム『PERIOD.』）",
+   "https://tobe-store.jp/pages/period"
+  ],
+  [
+   "THE FIRST TIMES（MAGenter 完走・セットリスト）",
+   "https://www.thefirsttimes.jp/news/0000789801/"
+  ],
+  [
+   "THE FIRST TIMES（IMPERIAL LIVE TOUR 2025 ファイナル・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000600236/"
+  ],
+  [
+   "モデルプレス（DEPARTURE・セットリスト）",
+   "https://mdpr.jp/music/detail/4302948"
+  ]
+ ],
+ "summary": [
+  "次のライブは『IMP. LIVE TOUR 2027 PERIOD.』。2027年1月23日・24日のワールド記念ホール（神戸）から、4月25日の真駒内（札幌）まで6会場",
+  "入場は顔認証。代表者も同行者も、前もって顔写真を登録する",
+  "公式ペンライトは8色。ピンクから順番に切り替わる",
+  "2025年と2026年のツアーの両方で歌われた曲は10曲。そのうち6曲は2024年の初の単独公演でも歌われた",
+  "兵庫・千葉・宮城公演の一般発売は、2027年1月9日10時から"
+ ],
+ "faq": [
+  [
+   "IMP.の2027年のライブはいつ、どこでありますか？",
+   "1月23日・24日がワールド記念ホール、2月5日〜7日がLaLa arena TOKYO-BAY、2月26日・27日がセキスイハイムスーパーアリーナ、3月13日・14日がマリンメッセ福岡A館、3月25日・26日がクロコくんホール（旧 日本ガイシホール）、4月24日・25日が真駒内セキスイハイムアイスアリーナです（TOBE公式）。"
+  ],
+  [
+   "顔写真の登録は同行者も必要ですか？",
+   "必要です。同行者も、TOBE IDとつないだMOALAアカウントに顔写真を登録します。登録した本人しか入れません（TOBE公式のチケットのQ&A）。"
+  ],
+  [
+   "本人確認書類は何が使えますか？",
+   "マイナンバーカード・運転免許証・パスポート・顔写真付きの学生証などは1点、顔写真のないものは2点です。すべて原本で、公演によって違うことがあるので、ツアーのページも確かめてください（TOBE公式のチケットのQ&A）。"
+  ],
+  [
+   "ペンライトの色は何色ありますか？",
+   "8色です。ピンク・グリーン・ブルー・レッド・イエロー・バイオレット・オレンジ・ホワイトの順に切り替わります（TOBE OFFICIAL STORE）。"
+  ],
+  [
+   "コールはありますか？",
+   "公式のコール案内やコール表は見つかりません（2026年12月27日時点）。2025年のツアーでは、開演前に「IMP.」と呼ぶコールが起きた様子が伝えられています（THE FIRST TIMES）。"
+  ],
+  [
+   "子どもも入れますか？",
+   "TOBE公式の一般の案内では、3歳以上はチケットが必要で、2歳以下は席がいらなければ保護者1人につき1人まで膝の上で見られます。公演によって違うことがあります。"
+  ],
+  [
+   "ライブの長さはどのくらいですか？",
+   "2026年のツアーの最終公演は、約2時間半で29曲でした（THE FIRST TIMES）。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年12月14日発売の『PERIOD.』です。ツアーと同じ名前のアルバムで、7人それぞれの曲も入っています。"
+  ]
+ ]
+}

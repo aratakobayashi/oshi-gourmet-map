@@ -2,7 +2,7 @@
 layout: post
 title: BUDDiiS（バディーズ） 東京ガーデンシアター公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-22'
-last_modified_at: '2026-12-22'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-22'
 checked_label: 公演の日程と会場のルール
 description: 『BUDDiiS vol.12 Hall Tour - LiMiT -』の東京ガーデンシアター公演（2027年1月16日（土）・17日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月22日時点の公式発表です。
@@ -93,6 +93,8 @@ thumbnail: /assets/img/posts/buddiis-tokyo-garden-theater-2027-01/thumb.webp
   </div>
 </div>
 
+<p class="first-live">はじめてBUDDiiSのライブに行くなら：<a href="/guide/buddiis-first-live/">バディーズのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -178,6 +180,7 @@ thumbnail: /assets/img/posts/buddiis-tokyo-garden-theater-2027-01/thumb.webp
 
 <ul>
   <li><a href="/guide/tokyo-garden-theater/">東京ガーデンシアター ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/buddiis-first-live/">バディーズのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
 </ul>
 
 {% include album-buy.html group="buddiis" %}

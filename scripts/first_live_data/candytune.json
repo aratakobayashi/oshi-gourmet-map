@@ -1,0 +1,453 @@
+{
+ "slug": "candytune-first-live",
+ "group": "candytune",
+ "name": "CANDY TUNE",
+ "kana": "キャンディーチューン",
+ "aka": "きゃんちゅー",
+ "color": "#ec4899",
+ "checked_at": "2026-12-27",
+ "title": "CANDY TUNE（きゃんちゅー）ライブ初参戦ガイド｜メンバーカラー・ペンライト・コール動画・定番曲・GMOアリーナさいたま 2027",
+ "description": "CANDY TUNE（きゃんちゅー）のライブにはじめて行く人のために、公式サイトと大手報道で確かめたことをまとめました。4周年ライブ（GMOアリーナさいたま 2027年6月26日・27日）の開場・開演の時刻、本人確認や禁止事項などの公式の決まり、ペンライト、メンバーとメンバーカラー、公式のコール動画、大手報道のセットリストから定番曲、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "GMOアリーナさいたま",
+   "title": "CANDY TUNE 4th ANNIVERSARY LIVE 2027",
+   "venue_key": "saitama-super-arena",
+   "dates": [
+    "2027-06-26",
+    "2027-06-27"
+   ],
+   "open": "15:00",
+   "start": "17:00",
+   "src": "https://candytune.asobisystem.com/feature/candytune_4thanniversarylive_2027",
+   "src_label": "CANDY TUNE公式の特設ページ",
+   "time_note": "6月27日は開場14:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'candytune-saitama-super-arena-2027-06' %}{{ p.url }}{% endif %}{% endfor %}\">CANDY TUNE GMOアリーナさいたま公演 参戦ガイド（座席・アクセス・宿）</a>",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page_word": "GMOアリーナさいたま公演",
+ "intro": "CANDY TUNEのライブに、はじめて行く人のためのページです。日程と時刻、本人確認などの決まり、ペンライト、メンバーカラー、コール、定番曲、帰りの宿までを、<strong>公式サイトと大手報道で確かめたこと</strong>だけでまとめました",
+ "entry_lead": "GMOアリーナさいたま公演は<strong>電子チケット</strong>で、入場のときに<strong>本人確認</strong>があります。同行者も、有効期限内の原本の本人確認書類が必要です（<a href=\"https://candytune.asobisystem.com/feature/candytune_4thanniversarylive_2027\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。チケットのファンクラブ先行は、CANDY TUNE OFFICIAL FANCLUBの会員先行が2026年12月26日18:00〜2027年1月7日23:59（<a href=\"https://candytune.asobisystem.com/news/detail/100379\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）、KAWAII LAB. OFFICIAL FANCLUBの会員先行が12月26日18:00〜1月14日23:59（<a href=\"https://kawaiilab.asobisystem.com/news/detail/100385\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）で、どちらも同行者も有料会員であることが条件です。",
+ "three": [
+  [
+   "日によって時刻が違う",
+   "6月26日（土）は開場15:00・開演17:00、27日（日）は開場14:00・開演16:00"
+  ],
+  [
+   "本人確認の書類を用意",
+   "入場のときに本人確認がある。同行者も、有効期限内の原本が必要（コピー不可）"
+  ],
+  [
+   "コール動画で予習",
+   "公式YouTubeに「Cheering Guide」（コール動画）がある。「倍倍FIGHT!」「WAO！アオハル！」など"
+  ]
+ ],
+ "three_more": {
+  "q": "使える本人確認書類は？",
+  "a": "運転免許証・パスポート・在留カード・特別永住者証明書・身体障害者手帳・マイナンバーカード（通知カードは不可）・顔写真付きクレジットカード・顔写真付き学生証で、有効期限内の原本だけです（コピー不可）。スマホを持っていない子どもも、本人確認書類と、家族だとわかる公的な書類を持っていきます（4周年ライブの特設ページより）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "電子チケットと書類を確かめる",
+   "本人確認書類は有効期限も見ておく。ペンライトの案内が出ていないかも公式サイトで"
+  ],
+  [
+   "{open}",
+   "開場",
+   "27日（日）は14:00開場。入場のときに本人確認があり、手荷物の検査をすることがある"
+  ],
+  [
+   "{start}",
+   "開演",
+   "27日（日）は16:00開演。客席での録音・撮影は禁止。一部のパートは座って見るよう案内がある"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は発表されていません。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "電子チケットを入れたスマホと充電器"
+  ],
+  [
+   "id",
+   "本人確認書類（有効期限内の原本。同行者も）"
+  ],
+  [
+   "light",
+   "公式ペンライト（使えるものは公式の案内で）"
+  ],
+  [
+   "towel",
+   "タオル（「WAO！アオハル！」で使う）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "4周年ライブの席は、公式の特設ページで次のように案内されています。",
+ "seats": [
+  [
+   "指定席",
+   "6歳以上はチケットが必要。5歳以下で席がいらない子どもは、保護者1人につき1人までひざの上で見られる"
+  ],
+  [
+   "アップグレード",
+   "CANDY TUNEのファンクラブ先行で買った人だけが対象。受付の時期は後日の案内で、ひざの上での観覧はできない"
+  ],
+  [
+   "車椅子の人の場所",
+   "会場の車椅子スペースへの案内。買ったあと、事前に問い合わせる"
+  ]
+ ],
+ "seats_note": "ステージのつくりや座席の図は、特設ページでは見つかりませんでした（2026年12月27日時点）。",
+ "rules": {
+  "ng_items": [
+   "アルコール類（飲んでの入場も不可）"
+  ],
+  "ng_acts": [
+   "客席での録音・撮影",
+   "チケットの転売・譲渡、本人確認書類の貸し借り",
+   "笛・口笛、タイミングを外したコール、必要以上に大きな声でのコール",
+   "過度なジャンプ、席の交換",
+   "会場や近くでの座り込み・長い時間の滞留、お金のやり取りがある物の交換"
+  ],
+  "ok": [
+   "グッズの交換は、節度を守って周りの迷惑にならないように",
+   "公演中、一部のパートは座って見るよう案内がある",
+   "特典会はない。ごみは持ち帰る"
+  ],
+  "note": "出典：<a href=\"https://candytune.asobisystem.com/feature/candytune_4thanniversarylive_2027\" target=\"_blank\" rel=\"noopener\">CANDY TUNE 4th ANNIVERSARY LIVE 2027 の特設ページ</a>。決まりは変わることがあるので、行く前に公式サイトで確かめてください。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "公式ペンライトは、無線で光を操る<strong>「CANDY TUNE OFFICIAL FAN LIGHT」</strong>と「オフィシャルペンライト ver.5」などがあります。2026年6月の日本武道館と秋のツアーでは、無線の演出のため<strong>FAN LIGHTだけ</strong>が持ち込めました。ver.1〜ver.5 と市販のペンライトは使えませんでした（<a href=\"https://candytune.asobisystem.com/feature/candytune_nationwide_tour2026\" target=\"_blank\" rel=\"noopener\">公式の秋のツアーの特設ページ</a>・<a href=\"https://candytune.asobisystem.com/news/detail/76346\" target=\"_blank\" rel=\"noopener\">公式の武道館公演のグッズ案内</a>）。<strong>4周年ライブのペンライトの決まりは、特設ページでは見つかりませんでした</strong>（2026年12月27日時点）。買う前に公式の案内を確かめてください。",
+  "colors": [
+   [
+    "青（桐原美月）",
+    "#3b82f6"
+   ],
+   [
+    "水色（福山梨乃）",
+    "#7dd3fc"
+   ],
+   [
+    "ミントグリーン（小川奈々子）",
+    "#5eead4"
+   ],
+   [
+    "オレンジ（南なつ）",
+    "#f97316"
+   ],
+   [
+    "赤（立花琴未）",
+    "#ef4444"
+   ],
+   [
+    "紫（宮野静）",
+    "#a855f7"
+   ],
+   [
+    "ピンク（村川緋杏）",
+    "#f472b6"
+   ]
+  ],
+  "note": "色の見本はイメージです。日本武道館では、曲に合わせてペンライトがメンバーカラーに変わる演出がありました（<a href=\"https://mdpr.jp/news/detail/4794536\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。メンバーカラーの出典：<a href=\"https://www.thefirsttimes.jp/column/0000622195/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>。"
+ },
+ "members": {
+  "list": [
+   "桐原美月",
+   "福山梨乃",
+   "小川奈々子",
+   "南なつ",
+   "立花琴未",
+   "宮野静",
+   "村川緋杏"
+  ],
+  "colors": {
+   "桐原美月": "#3b82f6",
+   "福山梨乃": "#7dd3fc",
+   "小川奈々子": "#5eead4",
+   "南なつ": "#f97316",
+   "立花琴未": "#ef4444",
+   "宮野静": "#a855f7",
+   "村川緋杏": "#f472b6"
+  },
+  "birth": {
+   "桐原美月": "2003年2月21日",
+   "福山梨乃": "1997年12月24日",
+   "小川奈々子": "1999年10月1日",
+   "南なつ": "2001年3月17日",
+   "立花琴未": "2002年5月25日",
+   "宮野静": "2002年5月30日",
+   "村川緋杏": "1999年12月3日"
+  },
+  "note": "7人組で、2023年3月にデビューしました。KAWAII LAB.のグループです。ファンの呼び名は「あめちゃん」（<a href=\"https://realsound.jp/2026/12/post-2621481.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。村川緋杏は休養のため、2026年12月18日以降の出演を当面見合わせると公式が発表しています（<a href=\"https://candytune.asobisystem.com/news/detail/99838\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。生年月日は<a href=\"https://asobisystem.com/talent/candytune/\" target=\"_blank\" rel=\"noopener\">アソビシステムの公式プロフィール</a>、メンバーカラーは<a href=\"https://www.thefirsttimes.jp/column/0000622195/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。"
+ },
+ "call": {
+  "text": "公式YouTubeに、コールを練習できる<strong>「Cheering Guide」（コール動画）</strong>の再生リストがあり、2026年12月27日時点で11曲あります。秋のツアーの最終公演では、小川奈々子の説明で客席がコールを練習してから「総意♡So Free」が始まりました。「HTAG」は旗上げの振り、「WAO！アオハル！」はタオルで参加します（<a href=\"https://realsound.jp/2026/12/post-2621481.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。",
+  "memo": "公式の決まりでは、タイミングを外したコールや、必要以上に大きな声でのコールは禁止です。まずコール動画のとおりにやってみるのが安心です。",
+  "channel": "CANDY TUNE 公式YouTubeチャンネル",
+  "videos": [
+   [
+    "2EyjXI_DkI8",
+    "倍倍FIGHT!",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "-TrnASOOqwE",
+    "WAO！アオハル！",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "auCjmRD47nM",
+    "スペシャル感謝祭",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "jsL-V4TxQKQ",
+    "総意♡So Free",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "kNGueHylbzo",
+    "備えあれば無問題",
+    "2025年12月5日のツアー追加公演のライブ映像"
+   ],
+   [
+    "da7sYyG2974",
+    "日本武道館のダイジェスト",
+    "3rd ANNIVERSARY LIVE 2026「CANDY CANDY CANDY PARTY」"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道に載った2026年の2つのセットリスト（8月のフェス「LuckyFes'26」・9月の横浜アリーナ「AGESTOCK2026」）を比べました。<strong>両方で歌われたのは5曲</strong>。4周年ライブで歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "2026年の2つのステージの両方で歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "倍倍FIGHT!",
+   "備えあれば無問題",
+   "WAO！アオハル！",
+   "スペシャル感謝祭",
+   "シャットダウン！"
+  ],
+  "two": "このうち「倍倍FIGHT!」と「備えあれば無問題」は、2025年12月のツアー追加公演でも歌われました。",
+  "sets": [
+   {
+    "title": "AGESTOCK2026（2026年9月20日 横浜アリーナ）",
+    "parts": [
+     [
+      "本編",
+      "hanamaru／レベチかわいい／総意♡So Free／スペシャル感謝祭／WAO!アオハル!／シャットダウン!／備えあれば無問題／HOT!SCOOP!／倍倍FIGHT!"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4847323",
+     "ほかの出演者もいるイベント"
+    ]
+   },
+   {
+    "title": "LuckyFes'26（2026年8月）",
+    "parts": [
+     [
+      "本編",
+      "夏しかサマーー！♡／キス・ミー・パティシエ／WAO！アオハル！／レイドバックジャーニー／HTAG／シャットダウン！／備えあれば無問題／倍倍FIGHT!／スペシャル感謝祭"
+     ]
+    ],
+    "src": [
+     "BARKS",
+     "https://barks.jp/news/1082243/",
+     "フェスのステージ"
+    ]
+   },
+   {
+    "title": "ツアー「TUNE QUEST」追加公演（2025年12月5日 東京ガーデンシアター）",
+    "parts": [
+     [
+      "本編",
+      "hanamaru／絶対きゃんちゅー宣言っ！／アイしちゃってます♡／きゅきゅきゅキュート／君もゾンビですか ゾンビですね／必殺あざとポーズ／エトセトLOVE YOU／推し♡好き♡しんどい／レベチかわいい！／いえなかったことば ～ありがとう～／永遠Twilight／ナナイロプロローグ／未完な青春／キス・ミー・パティシエ／Twilight Dilemma／TUNE MY WAY／備えあれば無問題／CATCH YOU／倍倍FIGHT!／アイしちゃってます♡"
+     ],
+     [
+      "アンコール",
+      "倍倍FIGHT!／LASTING TUNE"
+     ]
+    ],
+    "src": [
+     "BARKS",
+     "https://barks.jp/news/1034423/",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた2026年のライブの様子です。",
+ "past": [
+  [
+   "全国ツアー「CANDY CIRCUS」（2026年8月〜12月）",
+   "グループでいちばん多い18都市23公演。最終公演は生バンドの演奏と「倍倍FIGHT!」で始まり、ソロとユニットの曲も。アンコールで4周年ライブが発表された",
+   "Real Sound",
+   "https://realsound.jp/2026/12/post-2621481.html"
+  ],
+  [
+   "はじめての日本武道館（2026年6月5日・6日）",
+   "ステージを客席が360度囲むつくりで、チケットは2日とも完売。1階席・2階席・方角ごとに声をかけるコール＆レスポンスがあった",
+   "Real Sound",
+   "https://realsound.jp/2026/06/post-2419155_2.html"
+  ],
+  [
+   "武道館のペンライトの演出",
+   "曲に合わせてペンライトの光がメンバーカラーに変わり、会場が7人の色に染まった",
+   "モデルプレス",
+   "https://mdpr.jp/news/detail/4794536"
+  ]
+ ],
+ "goods": [
+  [
+   "4周年ライブのグッズ",
+   "2026年12月27日時点では案内が見つかりませんでした。公式サイトで確かめてください"
+  ],
+  [
+   "参考：秋のツアーの最終公演では",
+   "開場の数時間前から先行販売があり、その時間はチケットがなくても買えた。支払いは現金・クレジットカード・PayPay（<a href=\"https://candytune.asobisystem.com/feature/candytune_nationwide_tour2026\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「CANDY TUNE OFFICIAL FANCLUB」です。4周年ライブのファンクラブ先行は、申し込む人も同行者も有料会員が必須で、公演日まで会員を続ける必要があります（<a href=\"https://candytune.asobisystem.com/feature/candytune_4thanniversarylive_2027\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+ "official_links": [
+  [
+   "4周年ライブの特設ページ",
+   "https://candytune.asobisystem.com/feature/candytune_4thanniversarylive_2027",
+   "時刻・チケット・注意事項"
+  ],
+  [
+   "ファンクラブ先行のお知らせ",
+   "https://candytune.asobisystem.com/news/detail/100379",
+   "受付の期間・条件"
+  ],
+  [
+   "秋のツアーの特設ページ",
+   "https://candytune.asobisystem.com/feature/candytune_nationwide_tour2026",
+   "ペンライトとグッズ（参考）"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@candy_tune",
+   "コール動画・ライブ映像"
+  ]
+ ],
+ "stay_text": "GMOアリーナさいたまの公演は2027年6月26日（土）17:00開演、27日（日）16:00開演です。終演の時刻は発表されていません。2日続けて行く人や遠くから行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。CANDY TUNEは、KAWAII LAB.のグループが集まる「KAWAII LAB. 5th ANNIVERSARY TOUR」（2027年1月〜4月）もありますが、合同の公演のため、ここには載せていません。",
+ "sources": [
+  [
+   "CANDY TUNE公式（4周年ライブの特設ページ）",
+   "https://candytune.asobisystem.com/feature/candytune_4thanniversarylive_2027"
+  ],
+  [
+   "CANDY TUNE公式（4周年ライブのお知らせ）",
+   "https://candytune.asobisystem.com/news/detail/98744"
+  ],
+  [
+   "CANDY TUNE公式（ファンクラブ会員先行）",
+   "https://candytune.asobisystem.com/news/detail/100379"
+  ],
+  [
+   "KAWAII LAB.公式（ファンクラブ会員先行）",
+   "https://kawaiilab.asobisystem.com/news/detail/100385"
+  ],
+  [
+   "CANDY TUNE公式（秋のツアーの特設ページ）",
+   "https://candytune.asobisystem.com/feature/candytune_nationwide_tour2026"
+  ],
+  [
+   "CANDY TUNE公式（武道館公演のグッズ・ペンライトの案内）",
+   "https://candytune.asobisystem.com/news/detail/76346"
+  ],
+  [
+   "CANDY TUNE公式（村川緋杏の休養のお知らせ）",
+   "https://candytune.asobisystem.com/news/detail/99838"
+  ],
+  [
+   "アソビシステム（プロフィール）",
+   "https://asobisystem.com/talent/candytune/"
+  ],
+  [
+   "THE FIRST TIMES（メンバーカラー）",
+   "https://www.thefirsttimes.jp/column/0000622195/"
+  ],
+  [
+   "Real Sound（秋のツアー最終公演のレポート）",
+   "https://realsound.jp/2026/12/post-2621481.html"
+  ],
+  [
+   "Real Sound（4周年ライブの発表）",
+   "https://realsound.jp/2026/12/post-2609298.html"
+  ],
+  [
+   "Real Sound（日本武道館公演のレポート）",
+   "https://realsound.jp/2026/06/post-2419155.html"
+  ],
+  [
+   "モデルプレス（日本武道館公演）",
+   "https://mdpr.jp/news/detail/4794536"
+  ],
+  [
+   "モデルプレス（AGESTOCK2026のセットリスト）",
+   "https://mdpr.jp/music/detail/4847323"
+  ],
+  [
+   "BARKS（LuckyFes'26のセットリスト）",
+   "https://barks.jp/news/1082243/"
+  ],
+  [
+   "BARKS（TUNE QUEST追加公演のセットリスト）",
+   "https://barks.jp/news/1034423/"
+  ],
+  [
+   "CANDY TUNE 公式YouTube",
+   "https://www.youtube.com/@candy_tune"
+  ]
+ ],
+ "summary": [
+  "4周年ライブは、GMOアリーナさいたま 2027年6月26日（土）開場15:00・開演17:00、27日（日）開場14:00・開演16:00（CANDY TUNE公式）",
+  "電子チケットで、入場時に本人確認がある。同行者も本人確認書類（有効期限内の原本）が必要",
+  "2026年の武道館と秋のツアーで持ち込めたのは、無線で光る「CANDY TUNE OFFICIAL FAN LIGHT」だけ。4周年ライブのペンライトの案内はまだ見つからない",
+  "メンバーカラーは 桐原美月＝青・福山梨乃＝水色・小川奈々子＝ミントグリーン・南なつ＝オレンジ・立花琴未＝赤・宮野静＝紫・村川緋杏＝ピンク（THE FIRST TIMES）",
+  "公式YouTubeのコール動画「Cheering Guide」で予習できる。タイミングを外したコールや笛は禁止（公式）"
+ ],
+ "faq": [
+  [
+   "CANDY TUNEのGMOアリーナさいたま公演は何時からですか？",
+   "2027年6月26日（土）が開場15:00・開演17:00、27日（日）が開場14:00・開演16:00です（CANDY TUNE公式）。"
+  ],
+  [
+   "チケットの先行はいつですか？",
+   "CANDY TUNE OFFICIAL FANCLUBの会員先行が2026年12月26日18:00〜2027年1月7日23:59、KAWAII LAB. OFFICIAL FANCLUBの会員先行が2026年12月26日18:00〜2027年1月14日23:59です。どちらも同行者も有料会員が条件です（公式）。その後の受付は公式サイトで確かめてください。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "2026年の日本武道館と秋のツアーでは、無線の演出のため「CANDY TUNE OFFICIAL FAN LIGHT」だけが持ち込めました。4周年ライブの決まりは、2026年12月27日時点の特設ページでは見つかりませんでした。買う前に公式の案内を確かめてください。"
+  ],
+  [
+   "きゃんちゅーのメンバーカラーは？",
+   "桐原美月が青、福山梨乃が水色、小川奈々子がミントグリーン、南なつがオレンジ、立花琴未が赤、宮野静が紫、村川緋杏がピンクです（THE FIRST TIMESより）。"
+  ],
+  [
+   "コールはどこで覚えられますか？",
+   "公式YouTubeに「Cheering Guide」というコール動画があります。公式の決まりでは、タイミングを外したコールや必要以上に大きな声でのコール、笛・口笛は禁止です。"
+  ],
+  [
+   "予習するならどの曲？",
+   "2026年のLuckyFes'26とAGESTOCK2026の両方で歌われたのは「倍倍FIGHT!」「備えあれば無問題」「WAO！アオハル！」「スペシャル感謝祭」「シャットダウン！」の5曲です（大手報道のセットリストから）。"
+  ],
+  [
+   "子どもと一緒に行けますか？",
+   "6歳以上はチケットが必要です。5歳以下で席がいらない子どもは、保護者1人につき1人までひざの上で見られます。アップグレードした席では、ひざの上での観覧はできません（CANDY TUNE公式）。"
+  ]
+ ],
+ "source_note": "CANDY TUNE公式サイト・公式YouTubeと、大手報道（THE FIRST TIMES・Real Sound・モデルプレス・BARKS）"
+}

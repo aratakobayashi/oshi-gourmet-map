@@ -1,0 +1,437 @@
+{
+ "slug": "kpop-nctwish-first-live",
+ "group": "kpop_nctwish",
+ "name": "NCT WISH",
+ "kana": "エヌシーティー・ウィッシュ",
+ "aka": "エヌシティ ウィッシュ",
+ "color": "#22c55e",
+ "checked_at": "2026-12-27",
+ "title": "NCT WISH ライブ初参戦ガイド｜応援法・ペンライト・AnyPASS・ステージサイド席・アリーナツアー2027「Face Our WISH」",
+ "description": "NCT WISHのライブにはじめて行く人のために、公式の案内で確かめたことをまとめました。初の日本全国アリーナツアー『INTO THE WISH : Face Our WISH』（国立代々木競技場第一体育館 2027年2月26日〜28日・GLION ARENA KOBE 3月5日〜7日・北九州メッセ 3月13日・14日ほか）の開場・開演、スマホのチケットAnyPASS、席の種類、会場の決まり、公式ペンライト、公式の応援法の動画、前回のツアーで歌われた曲、グッズ、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "国立代々木競技場 第一体育館",
+   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
+   "venue_key": "yoyogi-national-gymnasium",
+   "dates": [
+    "2027-02-26",
+    "2027-02-27",
+    "2027-02-28"
+   ],
+   "open": "17:30",
+   "start": "18:30",
+   "src": "https://nct-jp.net/news/detail.php?id=1137722",
+   "src_label": "NCT公式サイト",
+   "time_note": "2月27日は開場16:00・開演17:00、2月28日は開場15:00・開演16:00"
+  },
+  {
+   "label": "GLION ARENA KOBE",
+   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
+   "venue_key": "glion-arena-kobe",
+   "dates": [
+    "2027-03-05",
+    "2027-03-06",
+    "2027-03-07"
+   ],
+   "open": "17:30",
+   "start": "18:30",
+   "src": "https://nct-jp.net/news/detail.php?id=1137722",
+   "src_label": "NCT公式サイト",
+   "time_note": "3月6日は開場16:00・開演17:00、3月7日は開場15:00・開演16:00"
+  },
+  {
+   "label": "北九州メッセ",
+   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
+   "venue_key": "kitakyushu-messe",
+   "dates": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://nct-jp.net/news/detail.php?id=1137722",
+   "src_label": "NCT公式サイト",
+   "time_note": "3月14日は開場15:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-nctwish-into-the-wish-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}\">NCT WISH アリーナツアー2027「Face Our WISH」まとめ（日程・時刻・会場の宿）</a>",
+ "tour_page_word": "アリーナツアー",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-nctwish-into-the-wish-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">NCT WISH アリーナツアーまとめ「チケットの受付」</a>",
+ "source_note": "NCT公式サイト・公式YouTubeと、大手報道の記事",
+ "intro": "NCT WISHのライブに、はじめて行く人のためのページです。スマホのチケットの受け取りから、席の種類、会場の決まり、ペンライト、応援法、グッズ、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。ツアーは東京・兵庫・福岡・愛知の4都市10公演です。愛知のポートメッセなごや 第1展示館（2027年3月21日・22日）は会場ガイドがないため、日程は<a href=\"https://nct-jp.net/news/detail.php?id=1137722\" target=\"_blank\" rel=\"noopener\">公式サイト</a>で確かめてください。",
+ "entry_lead": "チケットは、スマートフォンのアプリ<strong>「AnyPASS」</strong>で受け取ります。申し込みのときに登録した電話番号のスマホでしか受け取れません。いっしょに行く人もAnyPASSの登録が必要で、チケットは来場の前に分けて（分配して）おきます。",
+ "three": [
+  [
+   "AnyPASSをスマホに入れる",
+   "チケットは電子チケット。申し込んだ電話番号のスマホだけで受け取れる。同行者の分は来場の前に分配する"
+  ],
+  [
+   "応援法は公式の動画で予習",
+   "公式YouTubeに「I SPY」「COLOR」「Steady」「WISH」の応援法の動画がある"
+  ],
+  [
+   "ペンライトは電池と動作を先に確認",
+   "公式の「OFFICIAL FANLIGHT」は電池が別売り。前回のツアーでは、入場の前に光るか確かめるよう案内された"
+  ]
+ ],
+ "three_more": {
+  "q": "スマホを持っていない子どもといっしょに行くときは？",
+  "a": "スマホを持っていない未成年の同行者は、当日に身分証明書を見せて、全員そろって入場する案内になっています（NCT公式サイト）。申し込んだ人のスマホは必要です。くわしい手順は公式のお知らせで確かめてください。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "AnyPASSとペンライトの準備",
+   "AnyPASS（iOS14以降・Android9.0以降）でチケットが見られるか確かめる。同行者に分配する。スマホの充電と、ペンライトの新しい電池も"
+  ],
+  [
+   "{open}",
+   "開場",
+   "アルコールの持ち込みと、お酒を飲んでの入場はできない。プレゼント・祝い花・手紙は受け付けていない"
+  ],
+  [
+   "{start}",
+   "開演",
+   "録音・録画は禁止（スマホも使えない）。席を離れたり、前に駆け寄ったり、身を乗り出したりしない。立っても座っても見てよい"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終わったあとは、順番に外へ出る「規制退場」になることがある。終演の時刻は未発表。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "phone",
+   "スマートフォン（申し込んだ電話番号の端末・充電）"
+  ],
+  [
+   "anypass",
+   "AnyPASSのアプリ（同行者も登録・分配をすませる）"
+  ],
+  [
+   "light",
+   "公式ペンライト（OFFICIAL FANLIGHT）"
+  ],
+  [
+   "battery",
+   "ペンライトの電池（新しいもの・予備も）"
+  ],
+  [
+   "battery2",
+   "モバイルバッテリー（チケットがスマホに入るため）"
+  ]
+ ],
+ "seats_lead": "日本ツアーの席の種類です（<a href=\"https://nct-jp.net/news/detail.php?id=1137722\" target=\"_blank\" rel=\"noopener\">NCT公式サイト</a>・<a href=\"https://nct-jp.net/news/detail.php?id=1137919\" target=\"_blank\" rel=\"noopener\">ローソンチケット先行のお知らせ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "全席指定",
+   "ふつうの指定席"
+  ],
+  [
+   "プレミアムシート",
+   "アリーナ席の保証と優先入場レーンつき。ファンクラブの最速先行で当選した人だけが抽選でアップグレードできた席"
+  ],
+  [
+   "ステージサイド席",
+   "ステージの両端の席。メインステージや映像が見えない可能性が高く、音が聞き取りにくいこともある"
+  ],
+  [
+   "立見（兵庫公演だけ）",
+   "立つ位置が決まっている。ステージや映像が見えない可能性がある"
+  ]
+ ],
+ "seats_note": "チケットは1公演4枚まで。3歳以上はチケットが必要で、3歳未満は入れません。",
+ "rules": {
+  "ng_items": [
+   "録音・録画の機材（スマホも公演中は使えない）",
+   "アルコール",
+   "プレゼント・祝い花・手紙"
+  ],
+  "ng_acts": [
+   "録音・録画",
+   "席を離れる・前に駆け寄る",
+   "身を乗り出す",
+   "会場の中でお酒を飲む・お酒を飲んで入場する",
+   "ファンが独自に行う応援の企画",
+   "チケットの転売"
+  ],
+  "ok": [
+   "立って見ても、座って見てもよい",
+   "ファンクラブ先行の同行者は会員でなくてもよい"
+  ],
+  "note": "出典：<a href=\"https://nct-jp.net/news/detail.php?id=1137722\" target=\"_blank\" rel=\"noopener\">NCT公式サイトのお知らせ</a>（注意事項）。声出しについての案内は、確かめた範囲では見つかりませんでした。咳エチケットなど、まわりの人への気づかいも呼びかけられています。"
+ },
+ "penlight": {
+  "heading": "ペンライト（OFFICIAL FANLIGHT）",
+  "text": "公式のペンライトは「NCT WISH OFFICIAL FANLIGHT」です。会場では無線で光り方が変わる「無線コントロールライト」で、2024年の日本公演では、来場の前にSMTOWNの公式アプリでファームウェア（中のソフト）を最新にするよう案内されました（<a href=\"https://nct-jp.net/news/detail.php?id=1120507\" target=\"_blank\" rel=\"noopener\">NCT公式サイト 2024年11月</a>）。電池は別売りです。<strong>2027年のツアーで使えるペンライトの種類や設定の案内は、2026年12月27日時点では見つかりません。</strong>",
+  "colors": [],
+  "modes": [
+   "2024年の公演：無線の演出に対応。アプリでの更新は、電波が混み合う会場ではなく家ですませる",
+   "2024年の公演：公式でないライトは使用禁止",
+   "電池は別売り。新しい電池と予備を用意する",
+   "2026年1月の公演：入場の前に光るか確かめる案内"
+  ],
+  "note": "出典：<a href=\"https://nct-jp.net/news/detail.php?id=1120507\" target=\"_blank\" rel=\"noopener\">2024年のペンライトのお知らせ</a>・<a href=\"https://nct-jp.net/news/detail.php?id=1130313\" target=\"_blank\" rel=\"noopener\">2026年1月の会場グッズのお知らせ</a>。どちらも前の公演の案内です。NCTのほかのグループのペンライトや古い型が使えるかは、2027年の案内が出てから確かめてください。"
+ },
+ "members": {
+  "list": [
+   "SION（シオン）",
+   "RIKU（リク）",
+   "YUSHI（ユウシ）",
+   "JAEHEE（ジェヒ）",
+   "RYO（リョウ）",
+   "SAKUYA（サクヤ）"
+  ],
+  "colors": {},
+  "birth": {
+   "SION（シオン）": "2002年5月11日",
+   "RIKU（リク）": "2003年6月28日",
+   "YUSHI（ユウシ）": "2004年4月5日",
+   "JAEHEE（ジェヒ）": "2005年6月21日",
+   "RYO（リョウ）": "2007年8月4日",
+   "SAKUYA（サクヤ）": "2007年11月18日"
+  },
+  "note": "6人組。2024年2月21日に「WISH」で日本と韓国で同時にデビューしました（<a href=\"https://nct-jp.net/profile/\" target=\"_blank\" rel=\"noopener\">NCT公式サイト</a>）。生年月日は<a href=\"https://www.thefirsttimes.jp/column/0000452389/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。公式サイトにメンバーカラーの案内は見つかりません。ファンの呼び名は「NCTzen（エヌシティズン）」で、愛称は「シズニ」です。くわしくは<a href=\"/guide/kpop-nctwish-profile/\">NCT WISHの紹介ページ</a>へ。"
+ },
+ "call": {
+  "text": "K-POPのライブでは、曲に合わせてメンバーの名前などを声に出す<strong>応援法（ファンチャント）</strong>があります。NCT WISHは公式YouTubeに、<strong>応援法の動画</strong>（Fanchant Guide・Cheering Guide）を出しています。下の最初の4本がその動画です。",
+  "memo": "はじめてなら、いちばん新しい「I SPY」と、2026年1月の代々木公演でも歌われた「WISH」「COLOR」の動画から見るのが近道です。代々木の「WISH」は日本語バージョンだったので、動画と言葉がちがうところがあるかもしれません。",
+  "channel": "NCT WISH",
+  "videos": [
+   [
+    "ltHhVXx0KNQ",
+    "I SPY",
+    "公式の応援法の動画（Cheering Guide）"
+   ],
+   [
+    "oe-Jmu4DY-M",
+    "COLOR",
+    "公式の応援法の動画（Cheering Guide）"
+   ],
+   [
+    "_kDivZ54X-M",
+    "WISH",
+    "公式の応援法の動画（Fanchant Guide）"
+   ],
+   [
+    "SNur3cit8O0",
+    "Steady",
+    "公式の応援法の動画（Fanchant Guide）"
+   ],
+   [
+    "pzLTGAwn0a4",
+    "1st CONCERT TOUR",
+    "前回のツアーのふり返り映像"
+   ],
+   [
+    "UljsMyQ0rHw",
+    "Ode to Love",
+    "前回のツアーのソウルのアンコール公演のステージ"
+   ],
+   [
+    "XnFkB8UBF7Q",
+    "YO-I-DON!",
+    "2026年7月の日本のファンミーティングのステージ"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "「Face Our WISH」ツアーは2027年1月にソウルで始まるので、セットリストはまだありません。そこで、前回の日本ツアー「Our WISH」の代々木公演（2026年1月）の記事に出てくる曲を並べました。全曲ではなく、歌われた順番でもありませんが、予習の手がかりになります。",
+  "top_label": "前回の日本ツアーの記事に出てくる曲（大手報道から）",
+  "top": [
+   "Hello Mellow",
+   "Dreamcatcher",
+   "poppop",
+   "Songbird",
+   "WISH",
+   "Hands Up",
+   "We Go!",
+   "COLOR",
+   "Surf",
+   "Melt Inside My Pocket",
+   "NASA"
+  ],
+  "two": "「poppop」「Songbird」「WISH」は日本語バージョンで歌われました。このあとに出た「Ode to Love」「YO-I-DON!」「I SPY」は、この公演の記事には出てきません。",
+  "sets": [
+   {
+    "title": "INTO THE WISH : Our WISH（2026年1月17日・18日 国立代々木競技場 第一体育館）",
+    "parts": [
+     [
+      "記事に出てくる曲（歌われた順番ではありません）",
+      "Hello Mellow・Dreamcatcher・poppop (Japanese Ver.)・Songbird (Japanese Ver.)・WISH (Japanese Ver.)・Hands Up・We Go!・COLOR・Surf・Melt Inside My Pocket・NASA ほか（全曲は報道されていません）"
+     ]
+    ],
+    "src": [
+     "RBB TODAY",
+     "https://s.rbbtoday.com/article/2026/01/19/242475.html",
+     "一部"
+    ]
+   }
+  ]
+ },
+ "past_lead": "これまでのライブと今度のツアーについて、大手報道で伝えられたことです。",
+ "past": [
+  [
+   "初の日本ツアーは9都市17公演",
+   "2025年11月の石川から2026年1月の東京まで。全公演のチケットが売り切れた",
+   "RBB TODAY",
+   "https://s.rbbtoday.com/article/2026/01/19/242475.html"
+  ],
+  [
+   "最後は代々木の2日間",
+   "2026年1月17日・18日の国立代々木競技場 第一体育館に、2万4000人が集まった",
+   "RBB TODAY",
+   "https://s.rbbtoday.com/article/2026/01/19/242475.html"
+  ],
+  [
+   "2026年7月のファンミーティング",
+   "京王アリーナTOKYOの4公演に約4万人。メンバーが王子様、ファンがお姫様という設定で、アンコールで「BOY MEETS GIRL」「YO-I-DON!」を初めて披露した",
+   "BARKS",
+   "https://barks.jp/news/1078027/"
+  ],
+  [
+   "今度のツアーはソウルから",
+   "2027年1月14日〜16日のソウル公演で始まる。16日の公演は、日本の映画館でも17:00から生中継される",
+   "BARKS",
+   "https://barks.jp/news/1111444/"
+  ]
+ ],
+ "album": {
+  "title": "I SPY",
+  "text": "2026年10月12日に出た4枚目のミニアルバム『I SPY』は全6曲で、タイトル曲も「I SPY」です（<a href=\"https://barks.jp/news/1093846/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。BARKSは、このアルバムも引っさげて2027年のアリーナツアーを開くと伝えています。日本の曲では、2026年7月のシングル「YO-I-DON! / BOY MEETS GIRL」と、1月のミニアルバム『WISHLIST』もあります。",
+  "tracks": [
+   "I SPY（タイトル曲）",
+   "We Own This Street",
+   "UPGRADE",
+   "Super Major",
+   "Hubble Time",
+   "Like A Dream"
+  ],
+  "live_songs": [],
+  "note": "曲名は<a href=\"https://www.bandwagon.asia/articles/nct-wish-drop-4th-i-spy-mini-album-music-video-release-fourth\" target=\"_blank\" rel=\"noopener\">Bandwagon</a>（シンガポールの音楽メディア）の記事より。記事に出てくる順に並べました。ツアーはこれからなので、「ツアーで披露」の印は付けていません。"
+ },
+ "goods": [
+  [
+   "2027年のツアーグッズ",
+   "2026年12月27日に確かめた範囲では、ツアーグッズの案内は見つかりませんでした。<a href=\"https://nct-jp.net/news/\" target=\"_blank\" rel=\"noopener\">NCT公式サイトのお知らせ</a>で確かめてください"
+  ],
+  [
+   "前回のツアー（2026年1月）の会場での買い方",
+   "ふつうの販売ブースと、「NCT STORE」アプリで先に申し込む「会場受取」のブースがありました。会場受取は開演の時刻で終わりで、チケットがない人も使えました（<a href=\"https://nct-jp.net/news/detail.php?id=1130313\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ],
+  [
+   "2026年7月のファンミーティングでは",
+   "会場のふつうの販売はなく、Weverse Shopで先に買って時間を予約する「会場受取」だけでした。公演ごとに買い方がちがうので、早めに公式のお知らせを見ておくと安心です（<a href=\"https://nct-jp.net/news/detail.php?id=1134497\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ]
+ ],
+ "official_links": [
+  [
+   "NCT公式サイト（日本）",
+   "https://nct-jp.net/",
+   "お知らせ・ツアー・ディスコグラフィ"
+  ],
+  [
+   "アリーナツアーのお知らせ",
+   "https://nct-jp.net/news/detail.php?id=1137722",
+   "日程・開場開演・注意事項"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@nctwish",
+   "応援法の動画・ステージの映像"
+  ]
+ ],
+ "stay_text": "東京の2月26日と神戸の3月5日は金曜の18:30開演、ほかは土日の公演です。終演の時刻は発表されていません。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "NCT公式サイト（アリーナツアー：日程・開場開演・注意事項）",
+   "https://nct-jp.net/news/detail.php?id=1137722"
+  ],
+  [
+   "NCT公式サイト（ローソンチケット先行）",
+   "https://nct-jp.net/news/detail.php?id=1137919"
+  ],
+  [
+   "NCT公式サイト（アリーナツアー開催決定・プレミアムシート）",
+   "https://nct-jp.net/news/detail.php?id=1137082"
+  ],
+  [
+   "NCT公式サイト（2024年のペンライトのお知らせ）",
+   "https://nct-jp.net/news/detail.php?id=1120507"
+  ],
+  [
+   "NCT公式サイト（2026年1月の会場グッズ）",
+   "https://nct-jp.net/news/detail.php?id=1130313"
+  ],
+  [
+   "NCT公式サイト（2026年7月のファンミーティングのグッズ）",
+   "https://nct-jp.net/news/detail.php?id=1134497"
+  ],
+  [
+   "NCT公式サイト（前回の日本ツアー）",
+   "https://nct-jp.net/live/tour.php?id=1002821"
+  ],
+  [
+   "NCT公式サイト（プロフィール）",
+   "https://nct-jp.net/profile/"
+  ],
+  [
+   "THE FIRST TIMES（メンバーのプロフィール）",
+   "https://www.thefirsttimes.jp/column/0000452389/"
+  ],
+  [
+   "RBB TODAY（2026年1月 代々木公演）",
+   "https://s.rbbtoday.com/article/2026/01/19/242475.html"
+  ],
+  [
+   "BARKS（2026年7月 ファンミーティング）",
+   "https://barks.jp/news/1078027/"
+  ],
+  [
+   "BARKS（『I SPY』・アリーナツアー）",
+   "https://barks.jp/news/1093846/"
+  ],
+  [
+   "BARKS（ソウル公演のライブビューイング）",
+   "https://barks.jp/news/1111444/"
+  ],
+  [
+   "Bandwagon（『I SPY』の曲）",
+   "https://www.bandwagon.asia/articles/nct-wish-drop-4th-i-spy-mini-album-music-video-release-fourth"
+  ]
+ ],
+ "summary": [
+  "初の日本全国アリーナツアーは4都市10公演。国立代々木競技場 第一体育館（2027年2月26日〜28日）・GLION ARENA KOBE（3月5日〜7日）・北九州メッセ（3月13日・14日）・ポートメッセなごや 第1展示館（3月21日・22日）（NCT公式サイト）",
+  "チケットはスマホのアプリ「AnyPASS」。申し込んだ電話番号のスマホで受け取り、同行者には来場の前に分配する",
+  "公式YouTubeに「I SPY」「COLOR」「WISH」「Steady」の応援法の動画がある",
+  "公式ペンライト「OFFICIAL FANLIGHT」は電池が別売り。2027年のツアーでの設定の案内は12月27日時点で見つからない",
+  "ステージサイド席と立見（兵庫だけ）は、ステージや映像が見えない可能性がある"
+ ],
+ "faq": [
+  [
+   "NCT WISHのアリーナツアー2027の開場・開演は何時ですか？",
+   "東京（代々木第一体育館）は2月26日が開場17:30・開演18:30、27日が16:00・17:00、28日が15:00・16:00です。神戸（GLION ARENA KOBE）は3月5日が17:30・18:30、6日が16:00・17:00、7日が15:00・16:00、北九州メッセは3月13日が16:00・17:00、14日が15:00・16:00です（NCT公式サイト）。"
+  ],
+  [
+   "チケットは紙ですか？",
+   "スマートフォンのアプリ「AnyPASS」の電子チケットです。申し込んだ電話番号のスマホで受け取ります。同行者もAnyPASSの登録が必要です。"
+  ],
+  [
+   "ステージサイド席はどんな席ですか？",
+   "ステージの両端の席で、メインステージや映像が見えない可能性が高いと案内されています。"
+  ],
+  [
+   "応援法（ファンチャント）はどこで覚えられますか？",
+   "公式YouTube「NCT WISH」に、I SPY・COLOR・WISH・Steady の応援法の動画があります。"
+  ],
+  [
+   "ペンライトは必要ですか？",
+   "必ず要るという案内は見つかりません。公式のペンライトは「NCT WISH OFFICIAL FANLIGHT」で、電池は別売りです。2027年のツアーで使える種類は、公式のお知らせで確かめてください。"
+  ],
+  [
+   "NCT WISHのメンバーカラーは？",
+   "公式サイトにメンバーカラーの案内は見つかりません。"
+  ]
+ ]
+}

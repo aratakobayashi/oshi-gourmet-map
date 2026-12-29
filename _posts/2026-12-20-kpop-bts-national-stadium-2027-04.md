@@ -2,7 +2,7 @@
 layout: post
 title: BTS（バンタン） 国立競技場（MUFGスタジアム）公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-20'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-27'
 checked_at: '2026-12-20'
 checked_label: 公演の日程と会場のルール
 description: 『BTS WORLD TOUR 'ARIRANG' IN JAPAN』の国立競技場（MUFGスタジアム）公演（2027年4月8日（木）・10日（土）・11日（日）・24日（土）・25日（日）・27日（火）・28日（水））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から3km以内にBTSのメンバーが行ったお店が3軒をまとめました。日程は2026年12月20日時点の公式発表です。
@@ -131,6 +131,8 @@ thumbnail: /assets/img/posts/kpop-bts-national-stadium-2027-04/thumb.webp
   </div>
 </div>
 
+<p class="first-live">はじめてBTSのライブに行くなら：<a href="/guide/kpop-bts-first-live/">バンタンのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -246,6 +248,7 @@ thumbnail: /assets/img/posts/kpop-bts-national-stadium-2027-04/thumb.webp
 
 <ul>
   <li><a href="/guide/national-stadium/">国立競技場（MUFGスタジアム） ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/kpop-bts-first-live/">バンタンのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
   <li><a href="{{ site.data.group_ix.kpop_bts.u }}">BTSのお店一覧</a>（グループのページ）</li>
 </ul>
 

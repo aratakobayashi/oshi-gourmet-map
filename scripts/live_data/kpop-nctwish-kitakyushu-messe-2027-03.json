@@ -3,7 +3,7 @@
  "group": "kpop_nctwish",
  "tour": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
  "official_url": "https://nct-jp.net/news/detail.php?id=1137722",
- "checked_at": "2026-12-10",
+ "checked_at": "2026-12-27",
  "sources": [
   {
    "label": "NCT公式サイト（NCT WISH アリーナツアー オフィシャル先行のお知らせ：日程・開場開演）",
@@ -70,6 +70,14 @@
    "who": "NTTドコモ「ドコモ MAX」「ドコモ ポイ活 MAX」の契約者",
    "what": "抽選",
    "url": "https://nct-jp.net/news/detail.php?id=1137728"
+  },
+  {
+   "name": "ローソンチケット先行（抽選）",
+   "start": "2026-12-21T15:00",
+   "end": "2027-01-05T23:59",
+   "who": "公式のお知らせにあるローソンチケットの受付ページから申し込み",
+   "what": "ステージサイド席（全席指定の取り扱いはなし）。当落発表・入金は1月9日12:00から（入金は1月13日23:59まで）",
+   "url": "https://nct-jp.net/news/detail.php?id=1137919"
   }
  ],
  "tickets_note": "3歳以上はチケットが必要で、3歳未満は入れません。1公演4枚まで。チケットはスマートフォンのアプリ「AnyPASS」で受け取り、同行者にはAnyPASSで分配します（同行者もAnyPASSの登録が必要）。ステージサイド席は、メインステージのパフォーマンスや映像が見えない可能性が高い席です。",

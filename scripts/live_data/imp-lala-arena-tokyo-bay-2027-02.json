@@ -3,7 +3,7 @@
  "group": "imp",
  "tour": "IMP. LIVE TOUR 2027 PERIOD.",
  "official_url": "https://tobe-official.jp/artists/imp/concert/497",
- "checked_at": "2026-12-20",
+ "checked_at": "2026-12-27",
  "sources": [
   {
    "label": "TOBE 公式サイト IMP.「IMP. LIVE TOUR 2027 PERIOD.」（日程・開演・チケットの受付）",
@@ -46,7 +46,16 @@
    "what": "",
    "url": "https://tobe-official.jp/artists/imp/concert/497",
    "note": ""
+  },
+  {
+   "name": "一般発売",
+   "start": "2027-01-09T10:00",
+   "end": "",
+   "who": "だれでも申し込めます",
+   "what": "先着",
+   "url": "https://tobe-official.jp/artists/imp/news/2619",
+   "note": "2027年1月9日（土）10:00発売。予定枚数に達し次第終了"
   }
  ],
- "tickets_note": "ファンクラブ受付は2026年11月23日で終わりました。ほかの受付は2026年12月20日時点で発表されていません。"
+ "tickets_note": "ファンクラブ受付は2026年11月23日で終わりました。一般発売は2027年1月9日（土）10:00からです。くわしい注意事項は販売ページで確かめてください。"
 }

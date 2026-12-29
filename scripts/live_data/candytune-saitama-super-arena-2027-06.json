@@ -40,13 +40,20 @@
    "url": "https://candytune.asobisystem.com/news/detail/98744"
   },
   {
-   "name": "年会費コース・月会費コース会員の先行",
-   "start": "",
-   "end": "",
-   "who": "",
-   "what": "",
-   "url": "https://candytune.asobisystem.com/news/detail/98744",
-   "note": "年会費コースの先行のあとに行う予定と公式に案内（日程は未発表。2026年12月10日時点）"
+   "name": "CANDY TUNE OFFICIAL FANCLUB 会員先行",
+   "start": "2026-12-26T18:00",
+   "end": "2027-01-07T23:59",
+   "who": "CANDY TUNE OFFICIAL FANCLUB の有料会員（同行者も有料会員であること）",
+   "what": "指定席。1人1回、1申し込み2枚まで。公演の日まで会員であること",
+   "url": "https://candytune.asobisystem.com/news/detail/100379"
+  },
+  {
+   "name": "KAWAII LAB. OFFICIAL FANCLUB 会員先行",
+   "start": "2026-12-26T18:00",
+   "end": "2027-01-14T23:59",
+   "who": "KAWAII LAB. OFFICIAL FANCLUB の有料会員（同行者も有料会員であること）",
+   "what": "指定席。1申し込み2枚まで。公演の日まで会員であること",
+   "url": "https://kawaiilab.asobisystem.com/news/detail/100385"
   },
   {
    "name": "座席のアップグレード",
@@ -54,8 +61,8 @@
    "end": "",
    "who": "",
    "what": "",
-   "url": "https://candytune.asobisystem.com/news/detail/98744",
-   "note": "ファンクラブ先行で指定席を買った人が対象。時期は後日案内（2026年12月10日時点）"
+   "url": "https://candytune.asobisystem.com/news/detail/100379",
+   "note": "CANDY TUNE OFFICIAL FANCLUB の先行で指定席を買った人が対象。時期は後日案内（2026年12月26日時点）"
   }
  ],
  "tickets_note": "電子チケットです。入場のときに本人確認があり、同行者も有効期限内の本人確認書類（運転免許証・パスポート・マイナンバーカード・顔写真付き学生証など。原本だけ）を持っていきます。6歳からチケットが必要です（5歳以下でも席が要るときは必要）。この公演では特典会はありません。",
