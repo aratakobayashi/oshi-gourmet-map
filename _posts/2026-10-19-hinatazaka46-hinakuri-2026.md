@@ -2,10 +2,10 @@
 layout: post
 title: 日向坂46 アリーナツアー「ひなくり2026」まとめ｜ワールド記念ホール・国立代々木競技場第一体育館・クロコくんホールの日程・時刻・セトリ・近くのホテル
 date: '2026-10-19'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-29'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
-description: 日向坂46 ARENA TOUR「ひなくり2026」（ワールド記念ホール 2026年11月21日（土）・22日（日）・23日（月）、国立代々木競技場第一体育館 2026年12月9日（水）・10日（木）・11日（金）、クロコくんホール 2026年12月22日（火）・23日（水）・24日（木））の日程と会場、会場ごとの近い宿と近くの日向坂46の聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の公式発表です。
+description: 日向坂46 ARENA TOUR「ひなくり2026」の日程と会場（2026年 ワールド記念ホール 11/21〜・国立代々木競技場第一体育館 12/9〜・クロコくんホール 12/22〜）、会場から近い宿、近くの日向坂46の聖地をまとめました。2026年12月5日時点の公式発表です。
 group: hinatazaka46
 genre: ライブ
 article_type: tourhub
@@ -139,9 +139,9 @@ thumbnail: /assets/img/posts/hinatazaka46-hinakuri-2026/thumb.webp
   <li class="is-past"><span class="tl-d"><b>12.9</b><small>水</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
   <li class="is-past"><span class="tl-d"><b>12.10</b><small>木</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 16:30／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
   <li class="is-past"><span class="tl-d"><b>12.11</b><small>金</small></span><span class="tl-v"><b>国立代々木競技場第一体育館</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'yoyogi-national-gymnasium' and p.live_end == '2026-12-11' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 国立代々木競技場第一体育館公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.22</b><small>火</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.23</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.24</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.22</b><small>火</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.23</b><small>水</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.24</b><small>木</small></span><span class="tl-v"><b>クロコくんホール</b><small>開場 17:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'hinatazaka46' and p.venue_key == 'nippon-gaishi-hall' and p.live_end == '2026-12-24' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="日向坂46 クロコくんホール公演の参戦ガイド">参戦ガイド</a></li>
 </ol>
 
 <p class="note">日程と時刻はモデルプレスの報道より。12月11日と名古屋の3公演は、7月の発表（開場16:30／開演18:00）のあと、12月4日の報道で開場17:30／開演18:30になっています。行く前に日向坂46の公式サイトで確かめてください。</p>

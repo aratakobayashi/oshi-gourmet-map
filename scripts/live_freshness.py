@@ -18,6 +18,7 @@ import datetime
 import glob
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JST = datetime.timezone(datetime.timedelta(hours=9))
@@ -86,6 +87,22 @@ def main():
     out += [f'- {x[0]} {x[1]}' for x in sorted(setl_rows, reverse=True)] or ['- なし']
     out += ['', f'### 確かめてから{a.stale}日以上たったデータ（{len(stale_rows)}）']
     out += [f'- {x[0]} {x[1]}' for x in sorted(stale_rows)] or ['- なし']
+    # 冒頭の「次の公演」が、終わった公演のままのページ（まだ次の公演があるもの）
+    hero = []
+    for p in sorted(glob.glob(os.path.join(ROOT, '_guides/*-live.html')) + glob.glob(os.path.join(ROOT, '_posts/*.md'))):
+        s = open(p, encoding='utf-8').read()
+        m = re.search(r'class="fl-hero.*?data-e="([\d-]+)"', s, re.S)
+        ends = re.findall(r'data-e="(\d{4}-\d\d-\d\d)"|^live_end: \'?([\d-]+)', s, re.M)
+        if m and m[1] < today.isoformat() and max([x or y for x, y in ends] + ['']) >= today.isoformat():
+            hero.append(os.path.relpath(p, ROOT))
+        elif m and m[1] < today.isoformat() and p.endswith('.html'):
+            hero.append(os.path.relpath(p, ROOT))
+    out += ['', f'### 冒頭の「次の公演」が終わった公演のページ（{len(hero)}。first_live_article.py / tour_hub.py で作り直す。次がなければそのまま）']
+    out += [f'- {x}' for x in hero] or ['- なし']
+    tt = os.path.join(ROOT, 'scripts/timed_text.json')
+    due = [e for e in (J(tt) if os.path.exists(tt) else []) if not e.get('done') and e['due'] <= soon[:10]]
+    out += ['', f'### 日付が来たら書き換える文（{len(due)}。確かめてから timed_text.py --apply <id>）']
+    out += [f'- {e["due"]} {e["id"]}: {e["check"]}' for e in sorted(due, key=lambda e: e['due'])] or ['- なし']
     text = '\n'.join(out) + '\n'
     print(text)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
