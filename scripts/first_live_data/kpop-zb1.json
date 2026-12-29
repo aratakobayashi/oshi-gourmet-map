@@ -1,0 +1,379 @@
+{
+ "slug": "kpop-zb1-first-live",
+ "group": "kpop_zb1",
+ "name": "ZEROBASEONE",
+ "kana": "ゼロベースワン",
+ "aka": "ゼベワン・ZB1",
+ "color": "#60a5fa",
+ "checked_at": "2026-12-29",
+ "title": "ZEROBASEONE（ゼベワン・ZB1）ライブ初参戦ガイド｜電子チケット・ペンライト・応援法・セトリ「INTO THE V」有明アリーナ2027",
+ "description": "ZEROBASEONE（ゼロベースワン・ZB1）の日本のライブにはじめて行く人のために、公式サイトと大手報道で確かめたことをまとめました。『2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN TOKYO』（有明アリーナ 2027年3月12日・13日・14日）の開場・開演、電子チケットと本人確認、席の種類、持ち込みと撮影の決まり、公式ペンライト、公式の応援法の動画、メンバーの読み方、セットリスト、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "有明アリーナ",
+   "title": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] IN TOKYO",
+   "venue_key": "ariake-arena",
+   "dates": [
+    "2027-03-12",
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "open": "18:00",
+   "start": "19:00",
+   "src": "https://zerobaseone.jp/feature/2027zwt_intothev",
+   "src_label": "ZEROBASEONEの日本公式サイト",
+   "time_note": "3月13日は開場17:00・開演18:00、14日は開場15:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-zb1-ariake-arena-2027-03' %}{{ p.url }}{% endif %}{% endfor %}\">ZEROBASEONE（ZB1） 有明アリーナ公演 参戦ガイド</a>",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page_word": "東京公演",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-zb1-ariake-arena-2027-03' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">ZEROBASEONE 有明アリーナ公演の「チケットの受付」</a>",
+ "source_note": "ZEROBASEONEの日本公式サイト（公演の特設ページ・お知らせ・ディスコグラフィ）・公式YouTubeと、大手報道（THE FIRST TIMES・モデルプレス）",
+ "intro": "ZEROBASEONE（ゼロベースワン・ZB1）の日本のライブに、はじめて行く人のためのページです。電子チケットの準備から、本人確認、持ち込みの決まり、ペンライト、公式の応援法、予習の曲、帰りの宿まで、<strong>公式サイトと大手報道で確かめたこと</strong>だけでまとめました",
+ "entry_lead": "チケットは<strong>ローチケ電子チケット（スマートフォンだけ）</strong>です。受け取りは2027年3月5日10:00からの予定で、座席が分かるのは公演の日の予定です（<a href=\"https://zerobaseone.jp/feature/2027zwt_intothev\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+ "three": [
+  [
+   "チケットはスマホのアプリに",
+   "ローチケ電子チケット。同行者には先に分配しておく。同行者も自分の情報の登録がいる。スマホを忘れたり登録が足りなかったりしてチケットを出せないと、入場できない"
+  ],
+  [
+   "顔写真付きの身分証明書を持つ",
+   "本人確認をすることがあり、申し込んだ人も同行者も対象。パスポート・運転免許証・マイナンバーカードなどの現物を1点。コピーと期限切れは使えない"
+  ],
+  [
+   "カメラと大きな荷物は持っていかない",
+   "カメラ・撮影できる双眼鏡・レコーダーは持ち込めない。会場で荷物は預かれないので、スーツケースは駅などのコインロッカーへ"
+  ]
+ ],
+ "three_more": {
+  "q": "学生証は使えますか？",
+  "a": "写真入りの学生証が使えるのは18歳以下だけです。19歳以上の人は、顔写真があっても学生証は使えません。ほかに使えるのは、パスポート、運転免許証・国際運転免許証、写真付きの公的な免許証、身体障害者手帳、在留カード・特別永住者証明書、マイナンバーカード、福祉手帳、療育手帳です（公式の特設ページ）。"
+ },
+ "flow": [
+  [
+   "3月5日から",
+   "電子チケットを受け取る",
+   "アプリで受け取り、同行者に分配する。スマホを持っていない18歳以下の同行者は、申し込んだ人のスマホにまとめて表示して、いっしょに入る"
+  ],
+  [
+   "{open}",
+   "開場（3月12日）",
+   "手荷物の検査がある。13日は17:00、14日は15:00の開場。チケットには来場する人の名前が出る"
+  ],
+  [
+   "{start}",
+   "開演（3月12日）",
+   "13日は18:00、14日は16:00の開演。スマホはマナーモードにして、かばんの中へ。飲み物は水分をとるときだけ"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "会場のまわりに残らず、早めに移動するよう案内されている。終わりの時刻は発表が見つかりませんでした。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "ローチケ電子チケット（スマホ・同行者に分配ずみ）"
+  ],
+  [
+   "id",
+   "顔写真付きの身分証明書（現物）"
+  ],
+  [
+   "battery",
+   "スマホの充電（チケットはスマホだけ）"
+  ],
+  [
+   "light",
+   "公式ペンライト"
+  ],
+  [
+   "cell",
+   "単4のアルカリ電池3本（新しいもの）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（会場で預かりはない）"
+  ]
+ ],
+ "seats_lead": "『INTO THE V』東京公演の席は、次の2種類です（<a href=\"https://zerobaseone.jp/feature/2027zwt_intothev\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "指定席",
+   "ふつうの席。1公演4枚まで。座席は公演の日にアプリで分かる予定"
+  ],
+  [
+   "アップグレードシート",
+   "アリーナ席が約束され、公演前のサウンドチェックを見られる席。指定席に当たったファンクラブの会員から抽選で、同行者も会員であることが条件"
+  ]
+ ],
+ "seats_note": "3歳からチケットが必要です。3歳未満は入れません。",
+ "rules": {
+  "ng_items": [
+   "カメラ・撮影できる双眼鏡・レコーダーなど",
+   "公式グッズではないボードなどの応援グッズ",
+   "お酒",
+   "スーツケースなどの大きな荷物（会場で預かりはない）"
+  ],
+  "ng_acts": [
+   "撮影・録音・録画・配信（スマホもかばんの中へ）",
+   "うちわやペンライトを胸の高さより上にあげる",
+   "席を離れる・前にかけよる・身を乗り出す・席を交換する",
+   "グッズの交換（会場の中も外も）",
+   "公演中の食事（水分をとるのはよい）",
+   "プレゼント・手紙・花を渡す"
+  ],
+  "ok": [
+   "立って見ても、座って見てもよい",
+   "スローガンは、公式うちわの大きさ（およそ縦295×横420mm）までなら、公式グッズでなくても持ち込める",
+   "公式グッズの飾りつけは、その商品の大きさの中ならよい",
+   "車椅子で行く人は、公演の5日前までに公演の問い合わせ先へ連絡する"
+  ],
+  "note": "出典：<a href=\"https://zerobaseone.jp/feature/2027zwt_intothev\" target=\"_blank\" rel=\"noopener\">公式の特設ページ『INTO THE V』（注意事項）</a>。声出しについての決まりは、このページでは見つかりませんでした。公式サイトには応援方法のページがあります（下の「コールと声出し」）。"
+ },
+ "penlight": {
+  "heading": "公式ペンライト（OFFICIAL LIGHT STICK）",
+  "text": "公式ペンライトの名前は<strong>「ZEROBASEONE OFFICIAL LIGHT STICK」</strong>です。前回の日本公演（2026年2月・Kアリーナ横浜）では、<strong>電源を入れるだけで演出に合わせて光る</strong>しくみで、アプリや座席番号の入力はいりませんでした（<a href=\"https://zerobaseone.jp/feature/2026zwt_herenow\" target=\"_blank\" rel=\"noopener\">公式の特設ページ『HERE&amp;NOW』</a>）。2027年の公演の使い方は、まだ案内が見つかりません。前回の決まりは次のとおりです。",
+  "colors": [],
+  "modes": [
+   "電池は単4のアルカリ電池3本。使うたびに3本とも新しいものに",
+   "アプリで色を決めていたり、Bluetoothモード（青い点滅）だったりすると、演出が反映されない",
+   "そのときは、ボタンを3秒以上押して電源を切り、もう一度入れる",
+   "会場で電池は売っていない。電池を入れたままにすると減るので、使わないときは外しておく"
+  ],
+  "note": "出典：<a href=\"https://zerobaseone.jp/feature/2026zwt_herenow\" target=\"_blank\" rel=\"noopener\">公式の特設ページ（2026年2月の公演）</a>。メンバーカラーは、公式・大手報道では見つかりませんでした。"
+ },
+ "members": {
+  "list": [
+   "SUNG HAN BIN",
+   "KIM JI WOONG",
+   "SEOK MATTHEW",
+   "KIM TAE RAE",
+   "PARK GUN WOOK"
+  ],
+  "colors": {},
+  "birth": {
+   "SUNG HAN BIN": "2001年6月13日",
+   "KIM JI WOONG": "1998年12月14日",
+   "SEOK MATTHEW": "2002年5月28日",
+   "KIM TAE RAE": "2002年7月14日",
+   "PARK GUN WOOK": "2005年1月10日"
+  },
+  "note": "いまは5人です（<a href=\"https://zerobaseone.jp/feature/profile\" target=\"_blank\" rel=\"noopener\">公式プロフィール</a>。2026年2月に5人での活動の延長が発表されました＝<a href=\"https://mdpr.jp/k-enta/detail/4729247\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。読みはソン・ハンビン（リーダー）、キム・ジウン、ソク・マシュー、キム・テレ、パク・ゴヌク。読みと生年月日は<a href=\"https://www.thefirsttimes.jp/column/0000597715/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。ファンの呼び名は「ZEROSE（ゼロズ）」です。くわしくは<a href=\"/guide/kpop-zb1-profile/\">ZEROBASEONEのメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "ZEROBASEONEは、<strong>日本の公式YouTubeに日本の曲の応援法の動画</strong>を出していて、公式サイトにも「CALL（応援方法）」のページがあります（いまは「イグジステンス」。<a href=\"https://zerobaseone.jp/news/detail/1194\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。2026年8月のフリーライブでは、前の日に公開された応援法を覚えてきたファンの声が響き、「Firework」では曲名とメンバーの名前を呼ぶ声があがったと報じられています（<a href=\"https://www.thefirsttimes.jp/report/0000868258/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。このサイトでは、コール表や歌詞は載せていません。",
+  "memo": "はじめてなら、日本の曲の「イグジステンス」「ゆらゆら -運命の花-」「NOW OR NEVER」から見るのが近道です。",
+  "channel": "ZEROBASEONE",
+  "videos": [
+   [
+    "Qy9qIqO9DZs",
+    "イグジステンス",
+    "応援法。日本2nd EPのタイトル曲"
+   ],
+   [
+    "OKl0ql_9Qs0",
+    "ゆらゆら -運命の花-",
+    "応援法。日本デビュー曲"
+   ],
+   [
+    "iUXarh_Y9Os",
+    "NOW OR NEVER",
+    "応援法。日本1st EPの曲"
+   ],
+   [
+    "jdSe8bx0P30",
+    "ICONIK (Japanese ver.)",
+    "応援法"
+   ],
+   [
+    "vBl1j18pfBY",
+    "Only One Story",
+    "応援法"
+   ],
+   [
+    "v1a_Oe0beHA",
+    "TOP 5",
+    "応援法（韓国語版の曲）"
+   ],
+   [
+    "1qkhDknbBGA",
+    "V for Vision",
+    "応援法（韓国語版の曲）"
+   ],
+   [
+    "VICsrnGO6b0",
+    "HANA",
+    "2025年 さいたま公演のライブ映像"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のセットリストで、2025年10月のさいたまスーパーアリーナ公演（9人のとき）と、2026年8月の新宿のフリーライブ（いまの5人）を比べました。<strong>両方で歌われたのは3曲</strong>です。フリーライブは全部で6曲の短いステージでした。有明アリーナで同じ曲が歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "さいたま公演とフリーライブの両方で歌われた曲（大手報道から）",
+  "top": [
+   "ゆらゆら -運命の花-",
+   "NOW OR NEVER",
+   "Firework"
+  ],
+  "two": "5人になってからの新しい曲には、「TOP 5」「V for Vision」（ミニアルバム『Ascend-』）と「イグジステンス」（日本2nd EP『回帰LOVE』）があります。",
+  "sets": [
+   {
+    "title": "サプライズフリーライブ（2026年8月20日 新宿・東急歌舞伎町シネシティ広場）",
+    "parts": [
+     [
+      "本編",
+      "TOP 5 (Japanese ver.)／ゆらゆら -運命の花-／NOW OR NEVER／イグジステンス／Firework"
+     ],
+     [
+      "アンコール",
+      "Only One Story"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000868258/",
+     "5人のステージ"
+    ]
+   },
+   {
+    "title": "2025 ZEROBASEONE WORLD TOUR [HERE&NOW]（2025年10月 さいたまスーパーアリーナ）",
+    "parts": [
+     [
+      "セットリスト",
+      "ICONIK (Japanese ver.)／Road Movie／SLAM DUNK／GOOD SO BAD (Japanese ver.)／SWEAT／Lovesick Game／Dear ECLIPSE／Devil Game／CRUSH (Japanese ver.)／Long Way Back／EXTRA／KILL THE ROMEO／New Kidz on the Block／Kidz Zone／Goosebumps／Dumb／I Know U Know／HANA／Here I Am＋Star Eyes／ゆらゆら -運命の花-／NOW OR NEVER／Firework／BLUE (Japanese ver.)"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/news/0000712379/",
+     "9人のときの公演"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた日本でのステージの様子です。",
+ "past": [
+  [
+   "2025年 さいたまスーパーアリーナ（10月29日・30日）",
+   "ワールドツアーの日本公演。2日間で5万4,000人が集まった。全23曲のステージ",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000712379/"
+  ],
+  [
+   "2026年 新宿のフリーライブ（8月20日）",
+   "告知から2時間たらずで約4,000人が集まった。「イグジステンス」を書いたOmoinotakeの藤井怜央が出て、この曲を初めて披露した",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000868258/"
+  ]
+ ],
+ "album": {
+  "title": "回帰LOVE",
+  "text": "2026年8月19日に出た日本2nd EPで、いまの5人が歌う日本の曲が聞けます。タイトル曲「イグジステンス」はOmoinotakeが書き下ろした曲です（<a href=\"https://www.thefirsttimes.jp/report/0000868258/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。収録曲は次の3曲です（<a href=\"https://zerobaseone.jp/discography/detail/22/\" target=\"_blank\" rel=\"noopener\">公式ディスコグラフィ</a>）。",
+  "tracks": [
+   "イグジステンス",
+   "Aphrodite",
+   "TOP 5 (Japanese ver.)"
+  ],
+  "live_songs": [],
+  "note": "「イグジステンス」と「TOP 5 (Japanese ver.)」は、2026年8月の新宿のフリーライブで歌われました（<a href=\"https://www.thefirsttimes.jp/report/0000868258/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。"
+ },
+ "goods": [
+  [
+   "『INTO THE V』のグッズ",
+   "会場での販売も通販も「詳細が決まり次第ご案内」とあります（2026年12月29日時点・<a href=\"https://zerobaseone.jp/feature/2027zwt_intothev\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）"
+  ],
+  [
+   "前回（2026年2月）の買い方",
+   "先に予約して会場で受け取る方法（<a href=\"https://zerobaseone.jp/news/detail/1082\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）と、会場での販売（<a href=\"https://zerobaseone.jp/news/detail/1083\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）がありました。どちらも、その日のチケットがいりました"
+  ]
+ ],
+ "fc_note": "ファンクラブの先行で申し込んだ人は、公演の日まで会員を続けている必要があります（<a href=\"https://zerobaseone.jp/feature/2027zwt_intothev\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+ "official_links": [
+  [
+   "『INTO THE V』東京公演の特設ページ",
+   "https://zerobaseone.jp/feature/2027zwt_intothev",
+   "日程・時刻・チケット・注意事項"
+  ],
+  [
+   "ZEROBASEONE 日本公式サイト",
+   "https://zerobaseone.jp/",
+   "お知らせ・ディスコグラフィ・応援方法"
+  ],
+  [
+   "日本の公式YouTube",
+   "https://www.youtube.com/@ZB1_official1",
+   "応援法・ライブ映像"
+  ]
+ ],
+ "stay_text": "有明アリーナの公演は、3月12日（金）が19:00開演、13日（土）が18:00開演、14日（日）が16:00開演です。終わりの時刻は発表が見つかりませんでした。遠くから行く人や続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "ZEROBASEONE 公式『INTO THE V』東京公演の特設ページ",
+   "https://zerobaseone.jp/feature/2027zwt_intothev"
+  ],
+  [
+   "ZEROBASEONE 公式『HERE&NOW』2026年2月の公演の特設ページ（ペンライトの案内）",
+   "https://zerobaseone.jp/feature/2026zwt_herenow"
+  ],
+  [
+   "ZEROBASEONE 公式プロフィール",
+   "https://zerobaseone.jp/feature/profile"
+  ],
+  [
+   "ZEROBASEONE 公式（応援方法のお知らせ）",
+   "https://zerobaseone.jp/news/detail/1194"
+  ],
+  [
+   "ZEROBASEONE 公式ディスコグラフィ（『回帰LOVE』）",
+   "https://zerobaseone.jp/discography/detail/22/"
+  ],
+  [
+   "THE FIRST TIMES（さいたま公演のライブレポート・セットリスト）",
+   "https://www.thefirsttimes.jp/news/0000712379/"
+  ],
+  [
+   "THE FIRST TIMES（フリーライブのレポート・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000868258/"
+  ],
+  [
+   "THE FIRST TIMES（メンバーの読みと生年月日）",
+   "https://www.thefirsttimes.jp/column/0000597715/"
+  ],
+  [
+   "モデルプレス（5人での活動の延長）",
+   "https://mdpr.jp/k-enta/detail/4729247"
+  ]
+ ],
+ "summary": [
+  "有明アリーナ公演は、2027年3月12日（金）開場18:00・開演19:00、13日（土）開場17:00・開演18:00、14日（日）開場15:00・開演16:00",
+  "チケットはローチケ電子チケット（スマホだけ）。受け取りは3月5日10:00からの予定で、同行者への分配がいる",
+  "本人確認をすることがある。顔写真付きの身分証明書の現物を1点。学生証は18歳以下だけ",
+  "撮影・録音は禁止で、カメラや撮影できる双眼鏡は持ち込めない。立っても座っても見られる",
+  "日本の公式YouTubeに「イグジステンス」「ゆらゆら -運命の花-」などの応援法の動画がある"
+ ],
+ "faq": [
+  [
+   "ZEROBASEONEの有明アリーナ公演は何時からですか？",
+   "2027年3月12日（金）が開場18:00・開演19:00、13日（土）が開場17:00・開演18:00、14日（日）が開場15:00・開演16:00です（公式の特設ページ）。"
+  ],
+  [
+   "ZEROBASEONEの応援法（掛け声）はどこで見られますか？",
+   "日本の公式YouTubeに「イグジステンス」「ゆらゆら -運命の花-」「NOW OR NEVER」などの応援法の動画があります。公式サイトにも応援方法のページがあります。"
+  ],
+  [
+   "ペンライトはアプリの登録がいりますか？",
+   "2026年2月の公演では、電源を入れるだけで演出に合わせて光り、アプリや座席番号の入力はいりませんでした。2027年の公演の案内はまだ見つかりません（2026年12月29日時点）。"
+  ],
+  [
+   "手作りのうちわやスローガンは持ち込めますか？",
+   "公式グッズではないボードなどは持ち込めません。ただし、スローガンは公式うちわの大きさ（およそ縦295×横420mm）までなら持ち込めます。胸の高さより上にあげないようにします（公式の特設ページ）。"
+  ],
+  [
+   "ZEROBASEONEはいま何人ですか？",
+   "5人です。SUNG HAN BIN（ソン・ハンビン）、KIM JI WOONG（キム・ジウン）、SEOK MATTHEW（ソク・マシュー）、KIM TAE RAE（キム・テレ）、PARK GUN WOOK（パク・ゴヌク）です。"
+  ]
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "imp-live-tour-2027-period",
+ "group": "imp",
+ "series": "PERIOD.",
+ "series_long": "IMP. LIVE TOUR 2027 PERIOD.",
+ "title_core": "アリーナツアー2027「PERIOD.」",
+ "title_venues": "神戸・千葉・宮城・福岡・名古屋・札幌",
+ "tag_kind": "アリーナツアー",
+ "lives": [
+  "imp-kobe-world-kinen-hall-2027-01",
+  "imp-lala-arena-tokyo-bay-2027-02",
+  "imp-sekisui-heim-super-arena-2027-02",
+  "imp-marine-messe-fukuoka-2027-03",
+  "imp-nippon-gaishi-hall-2027-03",
+  "imp-makomanai-ice-arena-2027-04"
+ ],
+ "checked_at": "2026-12-29",
+ "lead": "IMP.（アイエムピー）の『IMP. LIVE TOUR 2027 PERIOD.』は、2027年1月23日のワールド記念ホール（神戸）から4月25日の真駒内セキスイハイムアイスアリーナ（札幌）まで、6会場20公演のツアーです（TOBE公式サイト）。2026年12月14日に出たアルバム『PERIOD.』と同じ名前がついています。兵庫・千葉・宮城公演の一般発売は2027年1月9日10時から。全6会場の日程と開演の時刻、チケットの受付、会場ごとの近い宿をこのページにまとめます",
+ "nagoya_note": "開演の時刻はTOBE公式サイトのツアーのページより。開場の時刻は、2026年12月29日時点でまだ載っていません。入場は顔認証で、来る人全員が前もって顔写真を登録しておく必要があります。出演はIMP.のほかに、wink first（TRAINEE）・TRAINEEで、公演によって違います。福岡・愛知・北海道公演の一般発売は、まだ発表されていません。",
+ "goods": [
+  [
+   "会場での販売",
+   "各公演の当日に予定されています。くわしいことは決まり次第、公式から案内があります",
+   "https://tobe-store.jp/blogs/information/117"
+  ],
+  [
+   "事前の通販",
+   "2026年12月18日〜24日で終わりました。届くのは2027年1月18日前後の予定です",
+   "https://tobe-store.jp/blogs/information/117"
+  ],
+  [
+   "ツアーのペンライト",
+   "8色を切り替えられる「[PERIOD.]オリジナルペンライト」。持ち手が同じ形の公式ペンライトがあれば、先の部分だけを付け替えて使えます",
+   "https://tobe-store.jp/products/4570204134789"
+  ]
+ ],
+ "setlists": [],
+ "setlist_pending": "ツアーの初日は2027年1月23日です。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。前回のアリーナツアー『MAGenter』（2026年）は「KISS」で始まり、本編の最後は「ROCKIN' PARTY」でした（THE FIRST TIMES。全曲は、はじめての人へのガイドに載せています）。",
+ "first_live": "imp-first-live",
+ "sources": [
+  [
+   "TOBE公式（IMP. LIVE TOUR 2027 PERIOD. の日程・開演・チケット・顔認証）",
+   "https://tobe-official.jp/artists/imp/concert/497"
+  ],
+  [
+   "TOBE公式（兵庫・千葉・宮城公演の一般発売）",
+   "https://tobe-official.jp/artists/imp/news/2619"
+  ],
+  [
+   "TOBE OFFICIAL STORE（ツアーグッズのお知らせ）",
+   "https://tobe-store.jp/blogs/information/117"
+  ],
+  [
+   "TOBE OFFICIAL STORE（オリジナルペンライト）",
+   "https://tobe-store.jp/products/4570204134789"
+  ],
+  [
+   "TOBE OFFICIAL STORE（アルバム『PERIOD.』）",
+   "https://tobe-store.jp/pages/period"
+  ],
+  [
+   "THE FIRST TIMES（前回のツアー『MAGenter』）",
+   "https://www.thefirsttimes.jp/news/0000789801/"
+  ]
+ ]
+}

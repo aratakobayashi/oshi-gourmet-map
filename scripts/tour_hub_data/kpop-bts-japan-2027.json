@@ -1,0 +1,68 @@
+{
+ "slug": "kpop-bts-japan-2027",
+ "group": "kpop_bts",
+ "series": "ARIRANG IN JAPAN",
+ "series_long": "BTS WORLD TOUR 'ARIRANG' IN JAPAN",
+ "title_core": "日本公演2027「ARIRANG」",
+ "title_venues": "札幌ドーム・国立競技場",
+ "tag_kind": "ワールドツアー",
+ "lives": [
+  "kpop-bts-sapporo-dome-2027-03",
+  "kpop-bts-national-stadium-2027-04"
+ ],
+ "checked_at": "2026-12-29",
+ "lead": "BTSのワールドツアー「ARIRANG」の日本公演が、2027年に2会場9公演、追加で開かれます。3月27日・28日が大和ハウス プレミストドーム（札幌ドーム）、4月8日・10日・11日・24日・25日・27日・28日がMUFGスタジアム（国立競技場）です（HYBE JAPAN公式）。2026年4月17日・18日には、同じツアーで約7年ぶりの日本公演を東京ドームで開き、2日間で11万人が集まりました（Fashionsnap）。日程と時刻、チケットの受付、会場ごとの近い宿、東京ドーム公演のセットリストをこのページにまとめます",
+ "nagoya_note": "日程と時刻はHYBE JAPAN公式の特設ページより。国立競技場は4月28日だけ開演が16:00で、ほかの日は18:00です。チケットは紙で、ローソンかミニストップで発券します。3歳未満は入れず、3歳からチケットが必要です。VVIP席・VIP席は申し込んだ人と同行者の全員、ほかの席は会員の人に、入場のときの本人確認があります（ほかの席は声をかけられた人だけで、同行者も身分証を見せることがあります）。会員の人はONLINE MEMBERSHIP CARDと、顔写真付きの身分証の現物を持っていきます。国立競技場は屋根のない席があり、会場の中で傘は使えません。国立競技場では公演中のジャンプが禁止で、アリーナ席に持ち込める飲み物は水だけです。",
+ "goods": [
+  [
+   "ツアーグッズの事前予約",
+   "Weverse Shopでの予約は、2026年12月16日〜23日で終わりました。3月27日までに届く予定です",
+   "https://bts-official.jp/news/afc18f057ed8"
+  ],
+  [
+   "会場販売・POP-UP",
+   "会場での販売とPOP-UPも予定されています。場所や時間は後日の発表です",
+   "https://bts-official.jp/news/afc18f057ed8"
+  ]
+ ],
+ "setlists": [
+  {
+   "title": "終わった公演：BTS WORLD TOUR 'ARIRANG' IN JAPAN（2026年4月17日 東京ドーム）",
+   "parts": [
+    [
+     "歌われた曲",
+     "Hooligan・Aliens・Run BTS・they don't know 'bout us・Like Animals・FAKE LOVE・SWIM・Merry Go Round・2.0・NORMAL・Not Today・MIC Drop・FYA・Burning Up (FIRE)・Body to Body・IDOL・Come Over・Butter・Dynamite・Save ME・Crystal Snow・Please・Into the Sun"
+    ]
+   ],
+   "src": [
+    "Billboard JAPAN（全23曲）",
+    "https://www.billboard-japan.com/d_news/detail/160734/2"
+   ]
+  }
+ ],
+ "setlist_pending": "2027年の公演のセットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "sources": [
+  [
+   "HYBE JAPAN公式（BTS WORLD TOUR 'ARIRANG' IN JAPAN：日程・時刻・受付・注意事項）",
+   "https://www.hybejapan-concert.com/statics/bts_arirang_in_japan"
+  ],
+  [
+   "BTS日本公式（北海道・東京公演の追加開催の発表 2026-12-14）",
+   "https://bts-official.jp/news/c97a832ac90b"
+  ],
+  [
+   "BTS日本公式（ツアーグッズの事前予約）",
+   "https://bts-official.jp/news/afc18f057ed8"
+  ],
+  [
+   "Billboard JAPAN（2026年4月 東京ドーム公演のライブレポート・セットリスト）",
+   "https://www.billboard-japan.com/d_news/detail/160734/2"
+  ],
+  [
+   "Fashionsnap（2026年4月 東京ドーム公演）",
+   "https://www.fashionsnap.com/article/2026-04-21/bts-tokyodome-stage-costume/"
+  ]
+ ],
+ "first_live": "kpop-bts-first-live",
+ "setlists_prev": true
+}

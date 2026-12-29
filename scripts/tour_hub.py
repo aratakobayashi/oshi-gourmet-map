@@ -65,7 +65,8 @@ def build(name):
     def evs(lv, dt):
         # 構造化データ。1日2回公演は2つのイベントにする（live_article.evs）
         return L.evs(lv['tour'], dt, tstr(lv, dt), lv['venue_key'], lv['official_url'], lv.get('venue_name', ''))
-    n_shows = sum(len(evs(lv, dt)) for lv in lives for dt in lv['dates'])   # 1日2回公演は2つと数える
+    n_shows = d.get('n_shows') or sum(len(evs(lv, dt)) for lv in lives for dt in lv['dates'])   # 1日2回公演は2つと数える（時刻が未発表で数えられないときは n_shows に書く）
+    prev_set = d.get('setlists_prev')   # setlists が全部、前回までの公演のもの（このツアーのセトリはまだ）
     ck = d['checked_at']
     ofc = '発表' if d.get('source_note') else '公式発表'   # 公式サイトを読めないグループは報道の発表
     ckl = f'{ck[:4]}年{int(ck[5:7])}月{int(ck[8:10])}日'
@@ -100,6 +101,13 @@ def build(name):
     title = f'{gl_t} {d.get("title_core") or d["series_long"]}まとめ｜' + _vt + 'の日程・時刻・セトリ・近くのホテル'
     desc = (f'{d["series_long"]}（' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
             f'）の日程と会場、会場ごとの近い宿{"と近くの" + gl + "の聖地" if gix[g].get("u") else ""}、公演のあとのセットリストをまとめました。日程は{ckl}時点の{ofc}です。')
+    if len(desc) > 200:   # 会場の多いツアーは、会場と初日だけの短い説明にする（検索結果で切れるため）
+        def d1(lv):
+            a, z = lv['dates'][0], lv['dates'][-1]
+            return (f'{a[:4]}年' if a[:4] != y else '') + f'{int(a[5:7])}/{int(a[8:10])}' + ('' if a == z else '〜')
+        y = lives[0]['dates'][0][:4]
+        desc = (f'{d["series_long"]}の日程と会場（{y}年 ' + '・'.join(f'{VN(lv)} {d1(lv)}' for lv in lives) +
+                f'）、会場から近い宿{"、近くの" + gl + "の聖地" if gix[g].get("u") else ""}をまとめました。{ckl}時点の{ofc}です。')
     summary = [f'{d["series_long"]}は' + '、'.join(f'{VN(lv)} {L.dlabel(lv["dates"])}' for lv in lives) +
                (f'など、全体で{d["total"]}（{ckl}時点の{ofc}。このページは会場ガイドのある{len(lives)}会場・{n_shows}公演）' if d.get('total') else f'の{len(lives)}会場・{n_shows}公演（{ckl}時点の{ofc}）')]
     tl = [f'{int(dt[5:7])}月{int(dt[8:10])}日は' + tstr(lv, dt).replace('／', '・') for lv in lives for dt in lv['dates'] if tstr(lv, dt)]
@@ -112,7 +120,7 @@ def build(name):
             'a': '、'.join(f'{VN(lv)}（{L.dlabel(lv["dates"])}）' for lv in lives) + f'です。{ckl}時点の{ofc}で、変わることがあります。'}]
     if tl:
         faq.append({'q': '開場・開演の時刻は？', 'a': '、'.join(tl) + 'です' + (f'（{d["nagoya_note"].split("。")[0]}）。' if d.get('nagoya_note') else '（公式発表）。') + f'発表されていない公演の時刻は、{gl}の公式サイトで確かめてください。'})
-    faq.append({'q': 'セットリストは？', 'a': d['setlist_pending'] if not d.get('setlists') else '公演のあと、大手報道のライブレポートに載ったセットリストをこのページの「セットリスト」に出典つきで載せています（ネタバレ注意）。'})
+    faq.append({'q': 'セットリストは？', 'a': d['setlist_pending'] + ('このページの「セットリスト」には、参考に前回の公演のものを載せています（ネタバレ注意）。' if prev_set else '') if prev_set or not d.get('setlists') else '公演のあと、大手報道のライブレポートに載ったセットリストをこのページの「セットリスト」に出典つきで載せています（ネタバレ注意）。'})
     if any(lv.get('tickets') for lv in lives):
         open_now = [f'{VN(lv)}の{t["name"]}（{int(t["end"][5:7])}月{int(t["end"][8:10])}日まで）' for lv in lives for t in lv.get('tickets', [])
                     if t.get('start') and t.get('end') and t['start'][:10] <= TODAY <= t['end'][:10]]
@@ -160,7 +168,7 @@ def build(name):
     b.append('<ol class="tl-sched">\n' + '\n'.join(rows) + '\n</ol>')
     if d.get('nagoya_note'):
         b.append(f'<p class="note">{esc(d["nagoya_note"])}</p>')
-    b.append('<p class="note">日程は' + '・'.join(f'<a href="{esc(lv["official_url"])}" target="_blank" rel="noopener">{esc(VN(lv))}公演の公式発表</a>' for lv in lives)
+    b.append('<p class="note">日程は' + '・'.join(f'<a href="{esc(lv["official_url"])}" target="_blank" rel="noopener">{esc(VN(lv))}公演の{ofc}</a>' for lv in lives)
              + (('、時刻は' + '・'.join(f'<a href="{esc(u)}" target="_blank" rel="noopener">公式のお知らせ</a>' for u in ([d['times_src']] if isinstance(d.get('times_src'), str) else d.get('times_src') or []))) if times and d.get('times_src') else '') + f'より（{ckl}時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>')
 
     if any(lv.get('tickets') for lv in lives):
@@ -202,6 +210,8 @@ def build(name):
         b.append('<div class="fl-goods">' + ''.join(f'<div><b>{esc(t)}</b><span>{esc(x)}（<a href="{esc(u)}" target="_blank" rel="noopener">公式のお知らせ</a>）</span></div>' for t, x, u in d['goods']) + '</div>')
     b.append('<h2 id="setlist">🎵 セットリスト</h2>')
     if d.get('setlists'):
+        if prev_set:
+            b.append(f'<p>{esc(d["setlist_pending"])}参考に、前回の公演のセットリストを載せます。</p>')
         for st in d['setlists']:
             det = [f'  <p><b>{esc(k)}</b>：{esc(v)}</p>' for k, v in st['parts']]
             lab, url = st['src']

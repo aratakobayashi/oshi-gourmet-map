@@ -1,0 +1,435 @@
+{
+ "slug": "kpop-boynextdoor-first-live",
+ "group": "kpop_boynextdoor",
+ "name": "BOYNEXTDOOR",
+ "kana": "ボーイネクストドア",
+ "aka": "ボネクド",
+ "color": "#65a30d",
+ "checked_at": "2026-12-29",
+ "title": "BOYNEXTDOOR（ボネクド）ライブ初参戦ガイド｜本人確認・席の種類・応援法・セトリ「KNOCK ON Vol.2」ZOZOマリン2027",
+ "description": "BOYNEXTDOOR（ボーイネクストドア・ボネクド）の日本のライブにはじめて行く人のために、公演の公式ページと大手報道で確かめたことをまとめました。『BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' ENCORE IN JAPAN』（ZOZOマリンスタジアム 2027年4月17日・18日）の開場・開演、紙のチケットと本人確認、席の種類、持ち込みと撮影の決まり、ペンライト、公式の応援法の動画、メンバーの読み方、セットリスト、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "ZOZOマリンスタジアム",
+   "title": "BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' ENCORE IN JAPAN",
+   "venue_key": "zozo-marine",
+   "dates": [
+    "2027-04-17",
+    "2027-04-18"
+   ],
+   "open": "14:30",
+   "start": "16:30",
+   "src": "https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan",
+   "src_label": "HYBE JAPANの公演ページ",
+   "time_note": "4月18日は開場15:00・開演17:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-boynextdoor-zozo-marine-2027-04' %}{{ p.url }}{% endif %}{% endfor %}\">BOYNEXTDOOR（ボネクド） ZOZOマリンスタジアム公演 参戦ガイド</a>",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page_word": "アンコール公演",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-boynextdoor-zozo-marine-2027-04' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">BOYNEXTDOOR ZOZOマリンスタジアム公演の「チケットの受付」</a>",
+ "source_note": "HYBE JAPANの公演ページ・Weverse Shop・公式YouTubeと、大手報道（THE FIRST TIMES・モデルプレス・BARKS・Real Sound・マイナビニュース）",
+ "intro": "BOYNEXTDOOR（ボーイネクストドア・ボネクド）の日本のライブに、はじめて行く人のためのページです。紙のチケットと本人確認、はじめての人に向けた席、持ち込みの決まり、公式の応援法、予習の曲、帰りの宿まで、<strong>公演の公式ページと大手報道で確かめたこと</strong>だけでまとめました。スタジアムでの単独公演は、BOYNEXTDOORにとって初めてです（<a href=\"https://mdpr.jp/k-enta/detail/4892258\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）",
+ "entry_lead": "チケットは<strong>すべて紙のチケット</strong>で、日本国内のローソン・ミニストップで発券します。会場では、会員の人を選んで本人確認をします。VIP席の人は全員です（<a href=\"https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>）。",
+ "three": [
+  [
+   "紙のチケットを発券しておく",
+   "ローソン・ミニストップで先に発券する。家族や友だちでも、チケットをゆずることは無料でも禁止"
+  ],
+  [
+   "会員は「会員証と身分証」の2つ",
+   "ONLINE MEMBERSHIP CARD（会員証の画面）と、顔写真付きの身分証明書の現物。会員証はスクリーンショットが使えないので、Weverseのアプリで先に保存しておく"
+  ],
+  [
+   "屋根のない球場。荷物は小さく",
+   "会場で荷物は預かれない。天気が悪いときは、中止や変更になることがある。アリーナ席は食べ物を持ち込めず、飲み物はふた付きのペットボトルか水筒だけ"
+  ]
+ ],
+ "three_more": {
+  "q": "本人確認で使える身分証明書は？",
+  "a": "顔写真付きの学生証、パスポート、顔写真付きのマイナンバーカード、運転免許証、顔写真付きのクレジットカード、在留カード、顔写真付きの障害者手帳の7つのうち、どれか1点です。パスポートのほかは日本で発行されたものだけ。コピーや期限切れは使えません（HYBE JAPANの公演ページ）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットを発券、会員証を保存",
+   "紙のチケットはローソン・ミニストップで。会員の人は、Weverseのアプリで会員証の画面を保存しておく（電波がなくても出せるように）"
+  ],
+  [
+   "{open}",
+   "開場（4月17日）",
+   "18日は15:00の開場。手荷物のチェックがある。会員の本人確認も"
+  ],
+  [
+   "{start}",
+   "開演（4月17日）",
+   "18日は17:00の開演。スマホはマナーモードにして、かばんの中へ。声援も、いっしょに歌うのもよい"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "前の千葉の公演は約3時間でした（<a href=\"https://www.thefirsttimes.jp/report/0000897967/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。今回の終わりの時刻は発表が見つかりませんでした。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "紙のチケット（発券ずみ）"
+  ],
+  [
+   "card",
+   "会員証の画面（会員の人。アプリで保存ずみ）"
+  ],
+  [
+   "id",
+   "顔写真付きの身分証明書（現物）"
+  ],
+  [
+   "light",
+   "公式ペンライトと単4のアルカリ電池3本"
+  ],
+  [
+   "rain",
+   "雨や風、寒さの対策（屋根のない球場）"
+  ],
+  [
+   "water",
+   "ふた付きの飲み物（アリーナ席は食べ物を持ち込めない）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（会場で預かりはない）"
+  ]
+ ],
+ "seats_lead": "ZOZOマリンスタジアム公演の席は、次の5種類です（<a href=\"https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "Welcomeシート",
+   "はじめて行く人や、気になっている人に向けた席。スタンドの後ろのほうで、数に限りがある。会員先行では扱わず、くわしくは後日の発表"
+  ],
+  [
+   "アリーナ指定席",
+   "グラウンドの席。食べ物は持ち込めない"
+  ],
+  [
+   "スタンド指定席",
+   "ボックス席やテーブル席などで、ほかの人と相席になることがある"
+  ],
+  [
+   "ステージ体感席",
+   "アリーナより低い席と、ステージのいちばん端の席。見えにくい・見えないことや、音が聞き取りにくいことがある。車椅子のエリアはない"
+  ],
+  [
+   "VIP席",
+   "アリーナ指定席に当たった会員から抽選でアップグレード。前のほうのエリアが約束され、17日は公演後のトークイベント、18日は公演前のサウンドチェックがつく。一般販売はない"
+  ]
+ ],
+ "seats_note": "3歳からチケットが必要です。3歳未満は入れません。",
+ "rules": {
+  "ng_items": [
+   "カメラ・撮影できる双眼鏡・レコーダーなど",
+   "公式グッズではない、光るもの・音が出るもの",
+   "メンバーの写真を使った手作りの応援グッズ、まわりのじゃまになる大きさのもの",
+   "アリーナ席への食べ物（飲み物はふた付きのペットボトル・水筒だけ）",
+   "スーツケースなどの大きな荷物（会場で預かりはない）"
+  ],
+  "ng_acts": [
+   "撮影・録音・録画・配信（スマホもかばんの中へ）",
+   "うちわやペンライトを胸の高さより上にあげる",
+   "チケットをゆずる・転売する（無料でも、家族や友だちでも）",
+   "花や差し入れを渡す",
+   "入り待ち・出待ち"
+  ],
+  "ok": [
+   "マスクなしで、声援を送っても歌ってもよい",
+   "公式のうちわ・ペンライトは、胸の高さで使える",
+   "車椅子で行く人は、公演の1週間前までに公演の問い合わせ先へ連絡する"
+  ],
+  "note": "出典：<a href=\"https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ（注意事項）</a>。2026年8月の横浜公演では、2曲だけ撮影してよい時間がありました（<a href=\"https://news.mynavi.jp/article/20260825-4865658/\" target=\"_blank\" rel=\"noopener\">マイナビニュース</a>）。今回は、会場で案内があるまでは撮影できないと考えてください。"
+ },
+ "penlight": {
+  "heading": "公式ペンライト（OFFICIAL LIGHT STICK）",
+  "text": "公式ペンライトは<strong>「BOYNEXTDOOR OFFICIAL LIGHT STICK」</strong>です。電池は別売りで、単4のアルカリ電池を3本使います。新しい電池で約3時間使えます（<a href=\"https://shop.weverse.io/shop/JPY/artists/112/sales/26369\" target=\"_blank\" rel=\"noopener\">Weverse Shop</a>）。今回の公演で、アプリや座席の登録がいるかは、まだ案内が見つかりません。買えるかどうか（在庫）は変わるので、早めに確かめてください。",
+  "colors": [],
+  "modes": [
+   "使ったことのない電池を3本使う（マンガン電池や使いかけは避ける）",
+   "電池が減ると、色によっては光らないことがある",
+   "使わないときは電池を外しておく",
+   "「So let’s go see the stars」：客席の青い光とスマホのライトで、星空のように（2026年8月 Kアリーナ横浜）"
+  ],
+  "note": "出典：<a href=\"https://shop.weverse.io/shop/JPY/artists/112/sales/26369\" target=\"_blank\" rel=\"noopener\">Weverse Shop（商品の説明）</a>・<a href=\"https://realsound.jp/2026/09/post-2509649.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>。メンバーカラーは、公式・大手報道では見つかりませんでした。"
+ },
+ "members": {
+  "list": [
+   "SUNGHO",
+   "RIWOO",
+   "JAEHYUN",
+   "TAESAN",
+   "LEEHAN",
+   "WOONHAK"
+  ],
+  "colors": {},
+  "birth": {
+   "SUNGHO": "2003年9月4日",
+   "RIWOO": "2003年10月22日",
+   "JAEHYUN": "2003年12月4日",
+   "TAESAN": "2004年8月10日",
+   "LEEHAN": "2004年10月20日",
+   "WOONHAK": "2006年11月29日"
+  },
+  "note": "読みはソンホ、リウ、ジェヒョン（リーダー）、テサン、イハン、ウンハク（WOONHAKは「ウナク」と書く報道もあります）。読みと生年月日は<a href=\"https://www.thefirsttimes.jp/column/0000457257/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。ファンの呼び名は「ONEDOOR（ワンドア）」です。くわしくは<a href=\"/guide/kpop-boynextdoor-profile/\">BOYNEXTDOORのメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "BOYNEXTDOORは、<strong>公式YouTubeに曲ごとの応援法の動画</strong>を出しています。題名の「응원법」は韓国語で「応援法」のことです。今回の公演では、マスクなしで声援を送ったり歌ったりしてよいと案内されています（<a href=\"https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan\" target=\"_blank\" rel=\"noopener\">公演ページ</a>）。2026年12月のファンイベントでは、「Count To Love」が客席のそろったコールで始まり、「ADIOS!」でこの日いちばんのコールが起こったと報じられています（<a href=\"https://mdpr.jp/k-enta/detail/4892258\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。このサイトでは、コール表や歌詞は載せていません。",
+  "memo": "はじめてなら「Count To Love」「ADIOS!」「ANIMAL」から。2026年の日本公演とイベントの両方で歌われた曲です。",
+  "channel": "BOYNEXTDOOR",
+  "videos": [
+   [
+    "N7oKyYF0H0g",
+    "ANIMAL",
+    "応援法。『HOME: DELUXE』の曲"
+   ],
+   [
+    "ccUa1yGtMYI",
+    "ADIOS!",
+    "応援法"
+   ],
+   [
+    "EcxVxPltke0",
+    "Count To Love",
+    "応援法。日本の曲"
+   ],
+   [
+    "w2t4Rd0B7WA",
+    "Boom Boom Boom",
+    "応援法。日本の曲"
+   ],
+   [
+    "ZETcNsOYWUU",
+    "VIRAL",
+    "応援法。『HOME』のタイトル曲"
+   ],
+   [
+    "vA2-XEMC22c",
+    "ddok ddok ddok",
+    "応援法"
+   ],
+   [
+    "DtY-xoudPKk",
+    "ANIMAL（ステージ映像）",
+    "「KNOCK ON Vol.2」日本公演より"
+   ],
+   [
+    "5A3yTrVGQcQ",
+    "Boom Boom Boom（ステージ映像）",
+    "「KNOCK ON Vol.2」日本公演より"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のセットリストで、2026年10月の「KNOCK ON Vol.2」千葉公演と、12月のファンイベント「HOME Party」を比べました。<strong>両方で歌われたのは7曲</strong>です。アンコール公演で同じ曲が歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "千葉公演と「HOME Party」の両方で歌われた曲（大手報道から）",
+  "top": [
+   "06070",
+   "VIRAL",
+   "ddok ddok ddok",
+   "Count To Love",
+   "Boom Boom Boom",
+   "ADIOS!",
+   "ANIMAL"
+  ],
+  "two": "千葉公演では、アンコールが3回ありました。「ANIMAL」は3回目のアンコールで歌われました（THE FIRST TIMES）。",
+  "sets": [
+   {
+    "title": "BOYNEXTDOOR TOUR 'KNOCK ON Vol.2' IN JAPAN（2026年10月 LaLa arena TOKYO-BAY）",
+    "parts": [
+     [
+      "本編",
+      "06070／VIRAL／But Sometimes／I Feel Good／Count To Love／Boom Boom Boom／Live In Paris／Is That True?／So let’s go see the stars／Forever You／Call Me／Hollywood Action／Upside Down／Nice Guy／Earth, Wind & Fire／ddok ddok ddok／One and Only＋JAM!／Bathroom／Dangerous／Gonna Be A Rock／ADIOS!"
+     ],
+     [
+      "アンコール",
+      "SAY CHEESE!／今日だけ I LOVE YOU (Japanese Ver.)／I Wonder"
+     ],
+     [
+      "2回目のアンコール",
+      "GOOD DAY／I Feel Good／ADIOS!"
+     ],
+     [
+      "3回目のアンコール",
+      "ANIMAL"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000897967/",
+     ""
+    ]
+   },
+   {
+    "title": "BOYNEXTDOOR 'HOME Party' in JAPAN（2026年12月10日 立川ステージガーデン）",
+    "parts": [
+     [
+      "本編",
+      "ANIMAL／ddok ddok ddok／06070／CLICHE／Count To Love／400 Years／VIRAL"
+     ],
+     [
+      "アンコール",
+      "Boom Boom Boom／ADIOS!／ANIMAL"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/k-enta/detail/4892258",
+     "ファンイベント"
+    ]
+   }
+  ]
+ },
+ "past_lead": "アンコール公演のもとになったワールドツアー「KNOCK ON Vol.2」の、日本公演の様子です。",
+ "past": [
+  [
+   "6都市13公演で約14万人（2026年8月〜10月）",
+   "神奈川・佐賀・大阪・宮城・長野・千葉をまわった。BOYNEXTDOORにとって初めてのワールドツアー",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000897967/"
+  ],
+  [
+   "横浜（Kアリーナ横浜・8月）",
+   "「06070」と「VIRAL」で始まり、「Count To Love」と「Boom Boom Boom」は撮影してよい時間に。アンコールの前には、客席が歌とコールで盛り上げる「カラオケタイム」もあった",
+   "マイナビニュース",
+   "https://news.mynavi.jp/article/20260825-4865658/"
+  ],
+  [
+   "千葉（LaLa arena TOKYO-BAY・10月10日・11日）",
+   "日本公演の最後の会場。アンコールが3回あり、新曲「ANIMAL」も歌った",
+   "BARKS",
+   "https://barks.jp/news/1093787/"
+  ],
+  [
+   "ZOZOマリンスタジアムの発表（12月10日）",
+   "立川のファンイベントで、アンコール公演の会場が発表された。グループでいちばん大きな規模の公演になる",
+   "モデルプレス",
+   "https://mdpr.jp/k-enta/detail/4892258"
+  ]
+ ],
+ "album": {
+  "title": "HOME",
+  "text": "2026年6月8日に出た、BOYNEXTDOORの初めてのフルアルバムです。「KNOCK ON Vol.2」は、このアルバムを中心にしたライブでした（<a href=\"https://realsound.jp/2026/09/post-2509649.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。収録曲は次の9曲です（<a href=\"https://shop.weverse.io/en/shop/USD/artists/112/sales/62888\" target=\"_blank\" rel=\"noopener\">Weverse Shop</a>）。",
+  "tracks": [
+   "06070",
+   "VIRAL",
+   "ddok ddok ddok",
+   "ADIOS!",
+   "Upside Down",
+   "DIVE",
+   "Forever You",
+   "I Wonder",
+   "I Wonder, Always（CDだけの曲）"
+  ],
+  "live_songs": [
+   "06070",
+   "VIRAL",
+   "ddok ddok ddok",
+   "ADIOS!",
+   "Upside Down",
+   "Forever You",
+   "I Wonder"
+  ],
+  "note": "「ツアーで披露」は、2026年10月の千葉公演で歌われた曲です（<a href=\"https://www.thefirsttimes.jp/report/0000897967/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。9月に出た『HOME: DELUXE』には、「ANIMAL」「CLICHE」「Count To Love (Korean Ver.)」「Boom Boom Boom」「400 Years」の5曲が加わりました（<a href=\"https://mdpr.jp/k-enta/detail/4892258\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。"
+ },
+ "goods": [
+  [
+   "アンコール公演のグッズ",
+   "2026年12月29日時点では、公演ページに販売の案内は見つかりませんでした。<a href=\"https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan\" target=\"_blank\" rel=\"noopener\">HYBE JAPANの公演ページ</a>で確かめてください"
+  ],
+  [
+   "ペンライト",
+   "公式ペンライトは、HYBEの公式の店Weverse Shopの商品です（<a href=\"https://shop.weverse.io/shop/JPY/artists/112/sales/26369\" target=\"_blank\" rel=\"noopener\">商品のページ</a>）。会場の中では、公式でない光るグッズは使えません"
+  ]
+ ],
+ "official_links": [
+  [
+   "『KNOCK ON Vol.2』アンコール公演のページ（HYBE JAPAN）",
+   "https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan",
+   "日程・時刻・席・チケット・注意事項"
+  ],
+  [
+   "公式YouTube（BOYNEXTDOOR）",
+   "https://www.youtube.com/@BOYNEXTDOOR_official",
+   "応援法・ステージ映像"
+  ]
+ ],
+ "stay_text": "ZOZOマリンスタジアムの公演は、4月17日（土）が16:30開演、18日（日）が17:00開演です。2026年10月の千葉公演は約3時間でした。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "HYBE JAPAN『KNOCK ON Vol.2』アンコール公演のページ（日程・席・チケット・注意事項）",
+   "https://www.hybejapan-concert.com/statics/bnd_knock_on_vol2_encore_in_japan"
+  ],
+  [
+   "Weverse Shop（OFFICIAL LIGHT STICK）",
+   "https://shop.weverse.io/shop/JPY/artists/112/sales/26369"
+  ],
+  [
+   "Weverse Shop（『HOME』の収録曲）",
+   "https://shop.weverse.io/en/shop/USD/artists/112/sales/62888"
+  ],
+  [
+   "THE FIRST TIMES（千葉公演のライブレポート・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000897967/"
+  ],
+  [
+   "モデルプレス（「HOME Party」のレポート・セットリスト）",
+   "https://mdpr.jp/k-enta/detail/4892258"
+  ],
+  [
+   "マイナビニュース（横浜公演のライブレポート）",
+   "https://news.mynavi.jp/article/20260825-4865658/"
+  ],
+  [
+   "Real Sound（横浜公演のライブレポート）",
+   "https://realsound.jp/2026/09/post-2509649.html"
+  ],
+  [
+   "BARKS（千葉公演のライブレポート）",
+   "https://barks.jp/news/1093787/"
+  ],
+  [
+   "THE FIRST TIMES（メンバーの読みと生年月日）",
+   "https://www.thefirsttimes.jp/column/0000457257/"
+  ]
+ ],
+ "summary": [
+  "ZOZOマリンスタジアム公演は、2027年4月17日（土）開場14:30・開演16:30、18日（日）開場15:00・開演17:00",
+  "チケットは紙。会員は、会員証の画面と顔写真付きの身分証明書で本人確認をすることがある（VIP席は全員）",
+  "はじめての人に向けた「Welcomeシート」がある。くわしくは後日の発表",
+  "撮影は禁止。声援を送るのも歌うのもよい。アリーナ席は食べ物を持ち込めない",
+  "2026年10月の千葉公演と12月のイベントの両方で歌われた曲は7曲。公式YouTubeに応援法の動画がある"
+ ],
+ "faq": [
+  [
+   "BOYNEXTDOORのZOZOマリンスタジアム公演は何時からですか？",
+   "2027年4月17日（土）が開場14:30・開演16:30、18日（日）が開場15:00・開演17:00です（HYBE JAPANの公演ページ）。"
+  ],
+  [
+   "はじめて行く人に向けた席はありますか？",
+   "「Welcomeシート」があります。はじめて行く人や気になっている人に向けた席で、スタンドの後ろのほうにあり、数に限りがあります。申し込みのくわしい案内は後日の発表です。"
+  ],
+  [
+   "本人確認には何がいりますか？",
+   "会員の人は、ONLINE MEMBERSHIP CARD（会員証の画面）と、顔写真付きの身分証明書の現物です。会員証のスクリーンショットは使えません。"
+  ],
+  [
+   "BOYNEXTDOORの応援法（掛け声）はどこで見られますか？",
+   "公式YouTube「BOYNEXTDOOR」に、「ANIMAL」「ADIOS!」「Count To Love」「VIRAL」などの応援法の動画があります。題名の「응원법」が目印です。"
+  ],
+  [
+   "声を出してもいいですか？",
+   "はい。マスクなしで声援を送っても歌ってもよいと案内されています（HYBE JAPANの公演ページ）。"
+  ],
+  [
+   "雨の日はどうなりますか？",
+   "ZOZOマリンスタジアムは屋根のない球場です。天気が悪いときは中止や変更になることがあると案内されています。公演の日の公式の案内を確かめてください。"
+  ]
+ ]
+}

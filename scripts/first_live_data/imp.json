@@ -83,8 +83,7 @@
    "time_note": "4月25日の開演は13:00"
   }
  ],
- "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'imp-kobe-world-kinen-hall-2027-01' %}{{ p.url }}{% endif %}{% endfor %}\">IMP. ワールド記念ホール公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'imp-lala-arena-tokyo-bay-2027-02' %}{{ p.url }}{% endif %}{% endfor %}\">LaLa arena TOKYO-BAY公演 参戦ガイド</a>",
- "tour_page_label": "近い公演の時刻・座席・行き方・宿は：",
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'imp-live-tour-2027-period' %}{{ p.url }}{% endif %}{% endfor %}\">IMP. ライブツアー2027「PERIOD.」まとめ（日程・チケット・宿）</a>",
  "tour_page_word": "近い公演",
  "intro": "IMP.（アイエムピー）のライブに、はじめて行く人のためのページです。顔認証の入場、本人確認書類、公式ペンライトの色、会場での決まり、定番曲、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。",
  "entry_lead": "入場は<strong>顔認証</strong>です。来る人<strong>全員の顔写真</strong>を、前もって登録しておく必要があります（<a href=\"https://tobe-official.jp/artists/imp/concert/497\" target=\"_blank\" rel=\"noopener\">TOBE公式のツアーのページ</a>）。",

@@ -2,11 +2,11 @@
 layout: post
 title: 櫻坂46 アリーナツアー2027まとめ｜クロコくんホール・大阪城ホール・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館・GMOアリーナさいたまの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-29'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
-description: 櫻坂46 アリーナツアー2027（クロコくんホール 2027年3月10日（水）・11日（木）、大阪城ホール 2027年3月20日（土）・21日（日）、セキスイハイムスーパーアリーナ 2027年4月3日（土）・4日（日）、マリンメッセ福岡A館 2027年4月10日（土）・11日（日）、GMOアリーナさいたま 2027年4月21日（水）・22日（木））の日程と会場、会場ごとの近い宿と近くの櫻坂46の聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の発表です。
+description: 櫻坂46 アリーナツアー2027の日程と会場（2027年 クロコくんホール 3/10〜・大阪城ホール 3/20〜・セキスイハイムスーパーアリーナ 4/3〜・マリンメッセ福岡A館 4/10〜・GMOアリーナさいたま 4/21〜）、会場から近い宿、近くの櫻坂46の聖地をまとめました。2026年12月5日時点の発表です。
 group: sakurazaka46
 genre: ライブ
 article_type: tourhub
@@ -151,7 +151,7 @@ thumbnail: /assets/img/posts/sakurazaka46-arena-tour-2027/thumb.webp
 
 <p class="note">日程はモデルプレスの報道より。開場・開演の時刻とチケットの受付は、2026年12月5日時点で大手報道では見つかりませんでした。櫻坂46の公式の案内で確かめてください。</p>
 
-<p class="note">日程は<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">クロコくんホール公演の公式発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">大阪城ホール公演の公式発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">セキスイハイムスーパーアリーナ公演の公式発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">マリンメッセ福岡A館公演の公式発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">GMOアリーナさいたま公演の公式発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程は<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">クロコくんホール公演の発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">大阪城ホール公演の発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">セキスイハイムスーパーアリーナ公演の発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">マリンメッセ福岡A館公演の発表</a>・<a href="https://mdpr.jp/music/detail/4876813" target="_blank" rel="noopener">GMOアリーナさいたま公演の発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="v-nippon-gaishi-hall">🏟 クロコくんホール（2027年3月10日（水）・11日（木））</h2>
 

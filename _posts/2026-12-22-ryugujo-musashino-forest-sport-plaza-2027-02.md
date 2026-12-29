@@ -2,10 +2,10 @@
 layout: post
 title: 龍宮城（リュウグウジョウ） 京王アリーナTOKYO公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-22'
-last_modified_at: '2026-12-22'
-checked_at: '2026-12-22'
+last_modified_at: '2026-12-29'
+checked_at: '2026-12-29'
 checked_label: 公演の日程と会場のルール
-description: 『龍宮城 ARENA LIVE 2027 -EDGE-』の京王アリーナTOKYO公演（2027年2月20日（土）・21日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月22日時点の公式発表です。
+description: 『龍宮城 ARENA LIVE 2027 -EDGE-』の京王アリーナTOKYO公演（2027年2月20日（土）・21日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月29日時点の公式発表です。
 group: ryugujo
 genre: ライブ
 article_type: live
@@ -31,6 +31,8 @@ sources:
   url: https://www.thefirsttimes.jp/news/0000816902/
 - label: Real Sound（EP『EDGE』・公演タイトル決定・2026年11月29日）
   url: https://realsound.jp/2026/11/post-2598338.html
+- label: SOGO TOKYO（主催者の公演ページ・子どものチケット）
+  url: https://sogotokyo.com/live_information/detail/2917
 - label: 京王アリーナTOKYO公式サイト（アクセス）
   url: https://keio-arena.tokyo/access/
 - label: 電車利用のご案内
@@ -40,16 +42,16 @@ sources:
 shop_ids: []
 faq:
 - q: 龍宮城の京王アリーナTOKYO公演はいつですか？
-  a: 2027年2月20日（土）・21日（日）です（龍宮城 ARENA LIVE 2027 -EDGE-）。2月20日は開場16:00／開演17:00。2月21日は開場15:00／開演16:00。2026年12月22日時点の公式発表で、変わることがあります。最新は龍宮城の公式サイトで確かめてください。
+  a: 2027年2月20日（土）・21日（日）です（龍宮城 ARENA LIVE 2027 -EDGE-）。2月20日は開場16:00／開演17:00。2月21日は開場15:00／開演16:00。2026年12月29日時点の公式発表で、変わることがあります。最新は龍宮城の公式サイトで確かめてください。
 - q: 京王アリーナTOKYOの最寄り駅はどこですか？
   a: 京王線 飛田給駅です（北口・徒歩5分）。西武多摩川線 多磨駅からは東口・徒歩20分。
 - q: 龍宮城の京王アリーナTOKYO公演のチケットの受付は？
-  a: 注釈付き指定席チケット先行（11月6日〜11月30日）があります（2026年12月22日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
+  a: 注釈付き指定席チケット先行（11月6日〜11月30日）、アップグレード受付（「龍宮場」特別アップグレードはFC会員だけ）（12月25日〜1月5日）があります（2026年12月29日時点の公式発表）。くわしい条件と値段は公式のお知らせで確かめてください。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、京王アリーナTOKYOから近い順に宿を載せています（楽天トラベル）。「京王アリーナTOKYO周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『龍宮城 ARENA LIVE 2027 -EDGE-』の京王アリーナTOKYO公演は2027年2月20日（土）・21日（日）（2026年12月22日時点の公式発表）
+- 『龍宮城 ARENA LIVE 2027 -EDGE-』の京王アリーナTOKYO公演は2027年2月20日（土）・21日（日）（2026年12月29日時点の公式発表）
 - 最寄り駅は京王線 飛田給駅（北口・徒歩5分）。西武多摩川線 多磨駅からは東口・徒歩20分
 - 会場の近くのほかの推しの聖地
 events:
@@ -79,7 +81,7 @@ thumbnail: /assets/img/posts/ryugujo-musashino-forest-sport-plaza-2027-02/thumb.
 {% include live-list.html group="ryugujo" title="龍宮城のこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>龍宮城</strong>『龍宮城 ARENA LIVE 2027 -EDGE-』の<strong>京王アリーナTOKYO</strong>公演は、<strong>2027年2月20日（土）・21日（日）</strong>です（<a href="https://ryugujo-official.com/2027arenalive/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月22日時点）。この記事では、京王アリーナTOKYOへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
+<p><strong>龍宮城</strong>『龍宮城 ARENA LIVE 2027 -EDGE-』の<strong>京王アリーナTOKYO</strong>公演は、<strong>2027年2月20日（土）・21日（日）</strong>です（<a href="https://ryugujo-official.com/2027arenalive/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月29日時点）。この記事では、京王アリーナTOKYOへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
 
 <p class="live-cd" data-d="2027-02-20" data-e="2027-02-21"><b>公演日</b>2027年2月20日（土）・21日（日）</p>
 
@@ -95,6 +97,8 @@ thumbnail: /assets/img/posts/ryugujo-musashino-forest-sport-plaza-2027-02/thumb.
   </div>
 </div>
 
+<p class="first-live">はじめて龍宮城のライブに行くなら：<a href="/guide/ryugujo-first-live/">リュウグウジョウのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -106,19 +110,21 @@ thumbnail: /assets/img/posts/ryugujo-musashino-forest-sport-plaza-2027-02/thumb.
 
 <p class="note">撮影・録音・録画はできません。龍宮城の公式商品以外の光や音が出るグッズは使えず、応援ボード・うちわなどの持ち込みも遠慮するよう案内されています。出演者へのプレゼント・花は受け取っていません。会場の内外での座り込みや、泥酔・酒気帯びでの入場もできません。グッズは事前通販（2026年12月10日〜17日）と会場での販売が予定されています。開場・開演の時刻は変わることがあります。</p>
 
-<p class="note">日程・時刻は2026年12月22日時点の<a href="https://ryugujo-official.com/2027arenalive/" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程・時刻は2026年12月29日時点の<a href="https://ryugujo-official.com/2027arenalive/" target="_blank" rel="noopener">公式発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこの記事では扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="tickets">チケットの受付</h2>
 
-<p>京王アリーナTOKYO公演のチケットの受付です（2026年12月22日時点の公式発表）。</p>
+<p>京王アリーナTOKYO公演のチケットの受付です（2026年12月29日時点の公式発表）。</p>
 
-
+<ol class="tk-list">
+  <li class="tk is-open" data-s="2026-12-25T21:00" data-e="2027-01-05T23:59"><span class="tk__st">受付中</span><b class="tk__n">アップグレード受付（「龍宮場」特別アップグレードはFC会員だけ）</b><span class="tk__p">12月25日（金）21:00〜1月5日（火）23:59</span><span class="tk__w">FC先行・プレイガイド先行・来場者特別先行で当選し、支払いが済んでいる人（注釈付き指定席の先行は対象外）・席のアップグレード。「龍宮場」特別アップグレードには公演ごとにデザインのちがうステッカーが付く</span><a class="tk__go" href="https://ryugujo-official.com/2027arenalive/" target="_blank" rel="noopener">公式のお知らせ</a></li>
+</ol>
 <details class="tk-done"><summary>終わった受付（1）</summary>
 <ol class="tk-list">
   <li class="tk is-done" data-s="2026-11-06T18:00" data-e="2026-11-30T23:59"><span class="tk__st">終了</span><b class="tk__n">注釈付き指定席チケット先行</b><span class="tk__p">11月6日（金）18:00〜11月30日（月）23:59</span><span class="tk__w">ローソンチケットで申し込める人・注釈付き指定席・注釈付きスペシャルグッズ付き指定席（ステージ演出の一部・出演者・ステージ後方が見えにくい席）</span><a class="tk__go" href="https://ryugujo-official.com/2027arenalive/" target="_blank" rel="noopener">公式のお知らせ</a></li>
 </ol>
 </details>
-<p class="note">公式ページでは、指定席とスペシャルグッズ付き指定席は SOLD OUT と表示されています（2026年12月22日時点）。チケットはローソンチケットのローチケ電子チケット（スマートフォンだけ）で、発券は各公演の5日前12:00からです。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
+<p class="note">公式ページでは、指定席とスペシャルグッズ付き指定席は SOLD OUT と表示されています（2026年12月29日時点）。チケットはローソンチケットのローチケ電子チケット（スマートフォンだけ）で、発券は各公演の5日前12:00からです。3歳以上はチケットが必要で、3歳未満は大人1人につき1人まで、ひざの上で見られます。 値段や席ごとの条件は公式のお知らせで確かめてください。チケットは公式の受付（公式のリセールがあればそれ）で買い、転売サイトでは買わないようにしましょう。</p>
 
 <h2 id="access">会場への行き方</h2>
 
@@ -190,6 +196,7 @@ thumbnail: /assets/img/posts/ryugujo-musashino-forest-sport-plaza-2027-02/thumb.
 
 <ul>
   <li><a href="/guide/musashino-forest-sport-plaza/">京王アリーナTOKYO ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/ryugujo-first-live/">リュウグウジョウのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
 </ul>
 
 {% include album-buy.html group="ryugujo" %}

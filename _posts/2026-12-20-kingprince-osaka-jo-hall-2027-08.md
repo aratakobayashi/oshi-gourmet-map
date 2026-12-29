@@ -2,10 +2,10 @@
 layout: post
 title: King & Prince（キンプリ） 大阪城ホール公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-20'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-29'
 checked_at: '2026-12-20'
 checked_label: 公演の日程と会場のルール
-description: 『King & Prince LIVE TOUR 2027』の大阪城ホール公演（2027年8月3日（火）・4日（水））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にKing & Princeのメンバーが行ったお店が8軒をまとめました。日程は2026年12月20日時点の公式発表です。
+description: 『King & Prince LIVE TOUR 2027 FUSION』の大阪城ホール公演（2027年8月3日（火）・4日（水））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にKing & Princeのメンバーが行ったお店が8軒をまとめました。日程は2026年12月20日時点の公式発表です。
 group: kingprince
 genre: ライブ
 article_type: live
@@ -17,7 +17,7 @@ live_end: '2027-08-04'
 tags:
 - King & Prince
 - キンプリ
-- King & Prince LIVE TOUR 2027
+- King & Prince LIVE TOUR 2027 FUSION
 - 大阪城ホール
 - ライブ
 - 参戦
@@ -29,6 +29,8 @@ sources:
   url: https://www.osaka-johall.com/event/?ym=202708
 - label: モデルプレス（ツアーの発表）
   url: https://mdpr.jp/music/detail/4867787
+- label: THE FIRST TIMES（ツアーのタイトルと、チケットの申し込みの開始）
+  url: https://www.thefirsttimes.jp/news/0000937303/
 - label: 大阪城ホール公式サイト（交通アクセス）
   url: https://www.osaka-johall.com/access/
 - label: 道順案内（大阪城公園駅〜大阪城ホール）
@@ -46,7 +48,7 @@ shop_ids:
 - kingprince-66d643bc-
 faq:
 - q: King & Princeの大阪城ホール公演はいつですか？
-  a: 2027年8月3日（火）・4日（水）です（King & Prince LIVE TOUR 2027）。8月3日は1回目 開演13:00、2回目 開演18:00。8月4日は開演15:00。2026年12月20日時点の公式発表で、変わることがあります。最新はKing & Princeの公式サイトで確かめてください。
+  a: 2027年8月3日（火）・4日（水）です（King & Prince LIVE TOUR 2027 FUSION）。8月3日は1回目 開演13:00、2回目 開演18:00。8月4日は開演15:00。2026年12月20日時点の公式発表で、変わることがあります。最新はKing & Princeの公式サイトで確かめてください。
 - q: 大阪城ホールの最寄り駅はどこですか？
   a: JR 大阪城公園駅です（徒歩5分）。地下鉄 大阪ビジネスパーク駅からは4番出口・徒歩5分。JR・地下鉄 森ノ宮駅からは徒歩15分。
 - q: 大阪城ホールの近くにKing & Princeの聖地はありますか？
@@ -55,23 +57,23 @@ faq:
   a: この記事の「会場から近い宿」に、大阪城ホールから近い順に宿を載せています（楽天トラベル）。「大阪城ホール周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『King & Prince LIVE TOUR 2027』の大阪城ホール公演は2027年8月3日（火）・4日（水）（2026年12月20日時点の公式発表）
+- 『King & Prince LIVE TOUR 2027 FUSION』の大阪城ホール公演は2027年8月3日（火）・4日（水）（2026年12月20日時点の公式発表）
 - 最寄り駅はJR 大阪城公園駅（徒歩5分）。地下鉄 大阪ビジネスパーク駅からは4番出口・徒歩5分
 - 会場から10km以内にKing & Princeのメンバーが行ったお店が8軒。会場からの近さ順に載せています
 events:
-- name: King & Prince LIVE TOUR 2027
+- name: King & Prince LIVE TOUR 2027 FUSION
   date: '2027-08-03'
   start: '13:00'
   door: ''
   venue_key: osaka-jo-hall
   url: https://www.osaka-johall.com/event/?ym=202708
-- name: King & Prince LIVE TOUR 2027
+- name: King & Prince LIVE TOUR 2027 FUSION
   date: '2027-08-03'
   start: '18:00'
   door: ''
   venue_key: osaka-jo-hall
   url: https://www.osaka-johall.com/event/?ym=202708
-- name: King & Prince LIVE TOUR 2027
+- name: King & Prince LIVE TOUR 2027 FUSION
   date: '2027-08-04'
   start: '15:00'
   door: ''
@@ -88,10 +90,11 @@ thumbnail: /assets/img/posts/kingprince-osaka-jo-hall-2027-08/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kingprince-live-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">キンプリ ライブツアー2027「FUSION」まとめ</a></p>
 {% include live-list.html group="kingprince" title="King &amp; Princeのこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>King & Prince</strong>『King &amp; Prince LIVE TOUR 2027』の<strong>大阪城ホール</strong>公演は、<strong>2027年8月3日（火）・4日（水）</strong>です（<a href="https://www.osaka-johall.com/event/?ym=202708" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月20日時点）。この記事では、大阪城ホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、King & Princeのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>King & Prince</strong>『King &amp; Prince LIVE TOUR 2027 FUSION』の<strong>大阪城ホール</strong>公演は、<strong>2027年8月3日（火）・4日（水）</strong>です（<a href="https://www.osaka-johall.com/event/?ym=202708" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月20日時点）。この記事では、大阪城ホールへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、King & Princeのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-08-03" data-e="2027-08-04"><b>公演日</b>2027年8月3日（火）・4日（水）</p>
 
@@ -109,6 +112,8 @@ thumbnail: /assets/img/posts/kingprince-osaka-jo-hall-2027-08/thumb.webp
 
 <p class="first-live">はじめてKing & Princeのライブに行くなら：<a href="/guide/kingprince-first-live/">キンプリのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kingprince-live-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">キンプリ ライブツアー2027「FUSION」まとめ</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -116,7 +121,7 @@ thumbnail: /assets/img/posts/kingprince-osaka-jo-hall-2027-08/thumb.webp
   <li><b>2027年8月4日（水）</b><span>開演15:00</span></li>
 </ul>
 
-<p>会場：<strong>大阪城ホール</strong>（大阪府）。公演名：King &amp; Prince LIVE TOUR 2027。</p>
+<p>会場：<strong>大阪城ホール</strong>（大阪府）。公演名：King &amp; Prince LIVE TOUR 2027 FUSION。</p>
 
 <p class="note">日程と開演の時刻は大阪城ホールの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
 
@@ -217,6 +222,7 @@ thumbnail: /assets/img/posts/kingprince-osaka-jo-hall-2027-08/thumb.webp
 <ul>
   <li><a href="/guide/osaka-jo-hall/">大阪城ホール ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
   <li><a href="/guide/kingprince-first-live/">キンプリのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'kingprince-live-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">キンプリ ライブツアー2027「FUSION」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.kingprince.u }}">King & Princeのお店一覧</a>（グループのページ）</li>
 </ul>
 

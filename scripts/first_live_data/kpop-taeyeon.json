@@ -1,0 +1,419 @@
+{
+ "slug": "kpop-taeyeon-first-live",
+ "group": "kpop_taeyeon",
+ "name": "TAEYEON",
+ "kana": "テヨン",
+ "aka": "テヨン",
+ "color": "#e11d48",
+ "checked_at": "2026-12-29",
+ "title": "TAEYEON（テヨン）ライブ初参戦ガイド｜電子チケット・ペンライト・予習曲・2027年京王アリーナTOKYO公演",
+ "description": "少女時代のTAEYEON（テヨン）のソロライブにはじめて行く人のために、公式の案内と大手報道で確かめたことをまとめました。2027年4月17日・18日の京王アリーナTOKYO公演「TAEYEON CONCERT – F.L.Y. in Tokyo」の開場・開演、ticket boardの電子チケット、会場の決まり、ペンライト、これまでのライブで歌われた曲、新アルバム『Unspecial』、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "京王アリーナTOKYO",
+   "title": "TAEYEON CONCERT – F.L.Y. in Tokyo",
+   "venue_key": "musashino-forest-sport-plaza",
+   "dates": [
+    "2027-04-17",
+    "2027-04-18"
+   ],
+   "open": "17:00",
+   "start": "18:00",
+   "src": "https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU=",
+   "src_label": "SMTOWN OFFICIAL JAPAN",
+   "time_note": "4月18日は開場15:00・開演16:00"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-taeyeon-musashino-forest-sport-plaza-2027-04' %}{{ p.url }}{% endif %}{% endfor %}\">TAEYEON（テヨン） 京王アリーナTOKYO公演 参戦ガイド</a>",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page_word": "京王アリーナTOKYO公演",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-taeyeon-musashino-forest-sport-plaza-2027-04' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">TAEYEON 京王アリーナTOKYO公演「チケットの受付」</a>",
+ "source_note": "SMTOWN OFFICIAL JAPAN・少女時代の日本公式サイト・公式YouTubeと、大手報道の記事",
+ "intro": "少女時代のTAEYEON（テヨン）のソロライブに、はじめて行く人のためのページです。スマホのチケット、会場の決まり、ペンライト、予習の曲、グッズ、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。「F.L.Y.」は2027年1月15日のソウル公演から始まるツアーです",
+ "entry_lead": "チケットは、<strong>ticket board</strong>の電子チケットだけです。スマートフォンに入れて見せるので、チケット1枚につきスマートフォンかタブレットが1台要ります。いっしょに行く人もticket boardの無料の会員登録をして、チケットを分けてもらいます（<a href=\"https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU=\" target=\"_blank\" rel=\"noopener\">SMTOWN OFFICIAL JAPAN</a>）。",
+ "three": [
+  [
+   "ticket boardに登録する",
+   "電子チケットだけ。いっしょに行く人も無料の会員登録と、自分のスマホが要る"
+  ],
+  [
+   "新しいアルバムを聴いておく",
+   "本人が、次のコンサートは新アルバム『Unspecial』が中心になると話している"
+  ],
+  [
+   "場内では写真を撮らない",
+   "場内での撮影は、自分を撮る写真もだめ。見つかると退場になることがある"
+  ]
+ ],
+ "three_more": {
+  "q": "行けなくなったら、チケットを人にゆずれますか？",
+  "a": "公式の案内では、申し込んだ人か、チケットを分けてもらった本人が来場することになっていて、ほかの人にゆずることはできません。営利目的の転売も禁止です。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "ticket boardの準備",
+   "チケットがスマホで見られるか確かめる。同行者の会員登録と、チケットの分配もすませる"
+  ],
+  [
+   "{open}",
+   "開場",
+   "全員がスマホを1台ずつ持って入る。場内での撮影はできない"
+  ],
+  [
+   "{start}",
+   "開演",
+   "録音・録画は禁止（スマホも使えない）。席によっては、ステージや演出の一部が見えにくい"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。2025年のソウル公演は約2時間半だった。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "phone",
+   "スマートフォン（1人1台・充電）"
+  ],
+  [
+   "tb",
+   "ticket boardの会員登録（同行者も・分配をすませる）"
+  ],
+  [
+   "light",
+   "少女時代の公式ペンライト（持っている人）"
+  ],
+  [
+   "battery",
+   "ペンライトの電池（新しいもの・予備も）"
+  ],
+  [
+   "battery2",
+   "モバイルバッテリー（チケットがスマホに入るため）"
+  ]
+ ],
+ "seats_lead": "2027年4月の公演の席の種類です（<a href=\"https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU=\" target=\"_blank\" rel=\"noopener\">SMTOWN OFFICIAL JAPAN</a>・<a href=\"https://barks.jp/news/1105210/\" target=\"_blank\" rel=\"noopener\">BARKS</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "全席指定",
+   "ふつうの指定席。場所によっては、ステージや演出の一部が見えにくい"
+  ],
+  [
+   "プレミアムシート",
+   "アップグレードの席。SNS先行・SMTOWN先行で当選して入金した人だけが抽選に申し込める。特典と日程は後日発表"
+  ]
+ ],
+ "seats_note": "チケットは1人1公演2枚まで。3歳以上はチケットが必要で、3歳未満は入れません。一般発売の日程は、2026年12月29日時点では見つかりません。",
+ "rules": {
+  "ng_items": [
+   "録音・録画の機材（スマホも公演中は使えない）"
+  ],
+  "ng_acts": [
+   "録音・録画",
+   "場内での撮影（自分を撮る写真も）",
+   "チケットをほかの人にゆずる",
+   "営利目的でチケットを転売する"
+  ],
+  "ok": [
+   "いっしょに行く人にチケットを分けられる（2枚で申し込んだとき）"
+  ],
+  "note": "出典：<a href=\"https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU=\" target=\"_blank\" rel=\"noopener\">SMTOWN OFFICIAL JAPANのお知らせ</a>。飲み物・うちわ・ボード・声出しについての案内は、2026年12月29日時点では見つかりません。公演が近づいたら、公式のお知らせで確かめてください。"
+ },
+ "penlight": {
+  "heading": "ペンライト（少女時代の公式ペンライト）",
+  "text": "テヨンのソロ公演では、少女時代の公式ペンライトが使われてきました。2023年7月の東京体育館公演では、無線で光り方が変わる「少女時代オフィシャルペンライト」を使う演出がありました（<a href=\"https://girls-generation.jp/news/4014\" target=\"_blank\" rel=\"noopener\">少女時代の日本公式サイト</a>）。<strong>2027年の公演で使えるペンライトの案内は、2026年12月29日時点では見つかりません。</strong>",
+  "colors": [],
+  "modes": [
+   "2023年の公演：会場に入ってから電源を入れる。座席の登録は要らない",
+   "2023年の公演：Bluetoothのモードではなく、ふつうに光るモードにする",
+   "2023年の公演：無線に対応していない前の公式ペンライトも使えた",
+   "2023年の公演：公式でないペンライトは使えない",
+   "新しい電池に全部入れかえておく。2023年は会場で電池の販売がなかった"
+  ],
+  "note": "出典：<a href=\"https://girls-generation.jp/news/4014\" target=\"_blank\" rel=\"noopener\">2023年のペンライトのお知らせ</a>・<a href=\"https://girls-generation.jp/news/4206\" target=\"_blank\" rel=\"noopener\">2025年のグッズのお知らせ</a>。どちらも前の案内です。2025年のものは、機材が届かず中止になった4月の有明アリーナ公演（<a href=\"https://girls-generation.jp/news/4211\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）のために出ていた案内で、「Girls’ Generation OFFICIAL FANLIGHT」に電池は付いておらず、入場の前に光るか確かめるよう書かれていました。"
+ },
+ "members": {
+  "list": [],
+  "colors": {},
+  "birth": {},
+  "heading": "テヨン（TAEYEON）はどんな人？",
+  "note": "1989年3月9日生まれ。2007年8月に少女時代のメンバーとして韓国でデビューし、2015年に初めてのソロアルバム『I』を出しました（<a href=\"https://taeyeon.girls-generation.jp/profile/\" target=\"_blank\" rel=\"noopener\">公式プロフィール</a>）。日本のソロのライブは、2018年のショーケースツアー、2019年のツアー「～Signal～」、2023年7月の東京体育館公演「The ODD Of LOVE in JAPAN」などがあります（<a href=\"https://taeyeon.girls-generation.jp/profile/\" target=\"_blank\" rel=\"noopener\">テヨンの公式プロフィール</a>・<a href=\"https://girls-generation.jp/news/3420\" target=\"_blank\" rel=\"noopener\">2019年</a>と<a href=\"https://girls-generation.jp/news/4008\" target=\"_blank\" rel=\"noopener\">2023年</a>の公式のお知らせ）。"
+ },
+ "call": {
+  "text": "K-POPのライブでは、曲に合わせて声を出す<strong>応援法（ファンチャント）</strong>がある曲もあります。テヨンの公式の応援法の案内は、確かめた範囲では<strong>見つかりませんでした</strong>。2025年3月のソウル公演は、生バンドの演奏で歌うステージでした（<a href=\"https://www.koreatimes.co.kr/entertainment/k-pop/20250310/review-taeyeons-the-tense-concert-celebrates-decade-of-solo-success-with-fans\" target=\"_blank\" rel=\"noopener\">The Korea Times</a>）。",
+  "memo": "はじめてなら、新アルバムの「Unspecial」と、2019年の日本ツアーでも2025年のソウル公演でも歌われた「I」「Make Me Love You」から聴くのが近道です。",
+  "channel": "SMTOWN",
+  "videos": [
+   [
+    "facbcD1b2B4",
+    "Unspecial",
+    "公式MV。2026年11月のアルバムの曲"
+   ],
+   [
+    "4OrCA1OInoo",
+    "I",
+    "公式MV。2015年のソロデビュー曲"
+   ],
+   [
+    "TVUqLBRQom8",
+    "Make Me Love You",
+    "公式MV"
+   ],
+   [
+    "AbZH7XWDW_k",
+    "INVU",
+    "公式MV"
+   ],
+   [
+    "5_n6t9G2TUQ",
+    "To. X",
+    "公式MV"
+   ],
+   [
+    "RmuL-BPFi2Q",
+    "Weekend",
+    "公式MV"
+   ],
+   [
+    "WkdtmT8A2iY",
+    "Why",
+    "公式MV"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "「F.L.Y.」は2027年1月にソウルで始まるので、セットリストはまだありません。そこで、2025年3月のソウル公演「The TENSE」の記事に出てくる曲を並べました。全曲とは限らず、歌われた順番とちがうところもあります。<strong>本人は、次のコンサートでは新アルバムの曲を中心に歌うと思うと話しています</strong>（<a href=\"https://www.koreatimes.co.kr/entertainment/k-pop/20261130/taeyeon-finds-meaning-in-ordinary-with-deeply-personal-new-album-unspecial\" target=\"_blank\" rel=\"noopener\">The Korea Times</a>）。",
+  "top_label": "2025年3月のソウル公演の記事に出てくる曲（大手報道から）",
+  "top": [
+   "Fabulous",
+   "I",
+   "Letter to Myself",
+   "Blue Eyes",
+   "Make Me Love You",
+   "Heaven",
+   "Hot Mess",
+   "Cold as Hell",
+   "INVU",
+   "My Tragedy",
+   "Melt Away",
+   "To. X",
+   "What Do I Call You",
+   "Weekend",
+   "Stress",
+   "Why",
+   "Four Seasons",
+   "Disaster",
+   "Ending Credits",
+   "Curtain Call",
+   "U R"
+  ],
+  "two": "このうち「I」「Make Me Love You」「Four Seasons」「Curtain Call」の4曲は、2019年の日本ツアーの東京公演でも歌われました。",
+  "sets": [
+   {
+    "title": "TAEYEON CONCERT「The TENSE」（2025年3月 ソウル）",
+    "parts": [
+     [
+      "記事に出てくる曲",
+      "Fabulous／I／Letter to Myself／Blue Eyes／Make Me Love You／Heaven／Hot Mess／Cold as Hell／INVU／My Tragedy／Melt Away／To. X／What Do I Call You／Weekend／Stress／Why／Four Seasons／Disaster／Ending Credits／Curtain Call／U R"
+     ]
+    ],
+    "src": [
+     "The Korea Times",
+     "https://www.koreatimes.co.kr/entertainment/k-pop/20250310/review-taeyeons-the-tense-concert-celebrates-decade-of-solo-success-with-fans",
+     "「My Tragedy」「U R」はThe Korea Heraldの記事より"
+    ]
+   },
+   {
+    "title": "TAEYEON JAPAN TOUR 2019 ～Signal～（2019年5月31日 東京国際フォーラム ホールA）",
+    "parts": [
+     [
+      "本編",
+      "Make Me Love You／Stay／HORIZON／Baram X 3／I’m OK／I Got Love／TURNT AND BURNT／VOICE／Rescue Me／Sweet Love／I’m The Greatest／Something New／Vanilla／I Found You／Four Seasons／Rain／One Day／11:11／SIGNAL"
+     ],
+     [
+      "アンコール",
+      "Curtain Call／I (Japanese Ver.)"
+     ]
+    ],
+    "src": [
+     "少女時代の日本公式サイト",
+     "https://girls-generation.jp/news/3420",
+     "公式発表のセットリスト"
+    ]
+   }
+  ]
+ },
+ "past_lead": "これまでのライブについて、公式と大手報道で伝えられたことです。",
+ "past": [
+  [
+   "2023年7月は東京体育館",
+   "「The ODD Of LOVE in JAPAN」を7月8日・9日に開いた。日本でのソロ公演は約4年ぶりだった",
+   "少女時代の日本公式サイト",
+   "https://girls-generation.jp/news/4008"
+  ],
+  [
+   "2025年3月のソウルは3日間",
+   "「The TENSE」はソロの10年をふり返る公演で、3日間に3万人をこえる人が集まった",
+   "The Korea Times",
+   "https://www.koreatimes.co.kr/entertainment/k-pop/20250310/review-taeyeons-the-tense-concert-celebrates-decade-of-solo-success-with-fans"
+  ],
+  [
+   "生バンドと約2時間半",
+   "生バンドの演奏に、階段のあるセットや金色の紙吹雪が加わった",
+   "The Korea Times",
+   "https://www.koreatimes.co.kr/entertainment/k-pop/20250310/review-taeyeons-the-tense-concert-celebrates-decade-of-solo-success-with-fans"
+  ],
+  [
+   "今度のツアーはソウルから",
+   "2027年1月15日のソウル公演で始まる。1月17日17:00の公演は、Weverse Concertsで日本語の字幕つきで生配信される",
+   "SMTOWN OFFICIAL JAPAN",
+   "https://smtown-official.jp/news/detail.php?nid=XjnWIolHNSU="
+  ]
+ ],
+ "album": {
+  "title": "Unspecial",
+  "text": "2026年11月30日に配信が始まった4枚目のアルバム『Unspecial』は全12曲です（<a href=\"https://taeyeon.girls-generation.jp/news/unspecial-release/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。本人は、次のコンサートはこのアルバムが中心になり、主に新しい曲を歌うと思うと話しています（<a href=\"https://www.koreatimes.co.kr/entertainment/k-pop/20261130/taeyeon-finds-meaning-in-ordinary-with-deeply-personal-new-album-unspecial\" target=\"_blank\" rel=\"noopener\">The Korea Times</a>）。",
+  "tracks": [
+   "Unspecial",
+   "In My Head",
+   "No Rules",
+   "Only Lover",
+   "Floating",
+   "Taxi",
+   "WDYLM",
+   "Toothache",
+   "Cheers",
+   "Hear Me Out",
+   "Parachute",
+   "Nobody’s Baby"
+  ],
+  "live_songs": [],
+  "note": "曲名は<a href=\"https://www.koreatimes.co.kr/entertainment/k-pop/20261130/taeyeon-finds-meaning-in-ordinary-with-deeply-personal-new-album-unspecial\" target=\"_blank\" rel=\"noopener\">The Korea Times</a>の記事より。記事に出てくる順に並べたので、アルバムの曲順とはちがうことがあります。ツアーはこれからなので、「ツアーで披露」の印は付けていません。",
+  "no_buy": true
+ },
+ "goods": [
+  [
+   "2027年の公演のグッズ",
+   "2026年12月29日に確かめた範囲では、グッズの案内は見つかりませんでした。<a href=\"https://smtown-official.jp/\" target=\"_blank\" rel=\"noopener\">SMTOWN OFFICIAL JAPAN</a>のお知らせで確かめてください"
+  ],
+  [
+   "前の公演での買い方",
+   "2023年の公演では、公式のオンラインストアで先に販売があり、会場ではチケットがない人も買えました（<a href=\"https://girls-generation.jp/news/4012\" target=\"_blank\" rel=\"noopener\">2023年のグッズのお知らせ</a>）"
+  ]
+ ],
+ "official_links": [
+  [
+   "SMTOWN OFFICIAL JAPAN",
+   "https://smtown-official.jp/",
+   "公演・チケットのお知らせ"
+  ],
+  [
+   "TAEYEON日本公式サイト",
+   "https://taeyeon.girls-generation.jp/",
+   "お知らせ・ディスコグラフィ"
+  ],
+  [
+   "少女時代 日本公式サイト",
+   "https://girls-generation.jp/",
+   "これまでのライブ・グッズのお知らせ"
+  ],
+  [
+   "公式YouTube（SMTOWN）",
+   "https://www.youtube.com/@SMTOWN",
+   "MV"
+  ]
+ ],
+ "stay_text": "4月17日は18:00開演、18日は16:00開演です。終演の時刻は発表されていません。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "SMTOWN OFFICIAL JAPAN（F.L.Y. in Tokyo：日程・開場開演・電子チケット・注意事項）",
+   "https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU="
+  ],
+  [
+   "BARKS（日本公演の開催決定・先行受付・プレミアムシート）",
+   "https://barks.jp/news/1105210/"
+  ],
+  [
+   "SMTOWN OFFICIAL JAPAN（ソウル公演の生配信）",
+   "https://smtown-official.jp/news/detail.php?nid=XjnWIolHNSU="
+  ],
+  [
+   "少女時代 日本公式（2023年の日本公演）",
+   "https://girls-generation.jp/news/4008"
+  ],
+  [
+   "少女時代 日本公式（2023年のペンライト）",
+   "https://girls-generation.jp/news/4014"
+  ],
+  [
+   "少女時代 日本公式（2023年のグッズ）",
+   "https://girls-generation.jp/news/4012"
+  ],
+  [
+   "少女時代 日本公式（2025年のグッズ・ペンライト）",
+   "https://girls-generation.jp/news/4206"
+  ],
+  [
+   "少女時代 日本公式（2025年4月の公演中止）",
+   "https://girls-generation.jp/news/4211"
+  ],
+  [
+   "少女時代 日本公式（2019年5月31日のセットリスト）",
+   "https://girls-generation.jp/news/3420"
+  ],
+  [
+   "TAEYEON日本公式（プロフィール）",
+   "https://taeyeon.girls-generation.jp/profile/"
+  ],
+  [
+   "TAEYEON日本公式（アルバム『Unspecial』）",
+   "https://taeyeon.girls-generation.jp/news/unspecial-release/"
+  ],
+  [
+   "The Korea Times（2025年3月 ソウル公演）",
+   "https://www.koreatimes.co.kr/entertainment/k-pop/20250310/review-taeyeons-the-tense-concert-celebrates-decade-of-solo-success-with-fans"
+  ],
+  [
+   "The Korea Herald（2025年3月 ソウル公演）",
+   "https://www.koreaherald.com/article/10437841"
+  ],
+  [
+   "The Korea Times（『Unspecial』の曲と本人の話）",
+   "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/taeyeon-finds-meaning-in-ordinary-with-deeply-personal-new-album-unspecial"
+  ]
+ ],
+ "summary": [
+  "次の日本公演は、2027年4月17日・18日の京王アリーナTOKYO。17日は開場17:00・開演18:00、18日は開場15:00・開演16:00（SMTOWN OFFICIAL JAPAN）",
+  "チケットはticket boardの電子チケットだけ。1人1台のスマホかタブレットと、同行者の会員登録が要る",
+  "場内の撮影は、自分を撮る写真もできない",
+  "2023年の公演では少女時代の公式ペンライトを使った。2027年の案内は12月29日時点で見つからない",
+  "予習は新アルバム『Unspecial』から。本人が、次のコンサートの中心になると話している"
+ ],
+ "faq": [
+  [
+   "TAEYEON（テヨン）の2027年の日本公演はいつ・どこですか？",
+   "2027年4月17日（土）・18日（日）の京王アリーナTOKYO（武蔵野の森総合スポーツプラザ）です。17日は開場17:00・開演18:00、18日は開場15:00・開演16:00です（SMTOWN OFFICIAL JAPAN）。"
+  ],
+  [
+   "チケットは紙ですか？",
+   "ticket boardの電子チケットだけです。チケット1枚につき、スマートフォンかタブレットが1台要ります。"
+  ],
+  [
+   "どのペンライトを持っていけばいいですか？",
+   "2023年の日本公演では、少女時代の公式ペンライトが使えました。2027年の公演の案内はまだ見つからないので、公式のお知らせで確かめてください。"
+  ],
+  [
+   "セットリストは？",
+   "ツアーは2027年1月にソウルで始まるので、まだありません。本人は、新アルバム『Unspecial』の曲を中心に歌うと思うと話しています。"
+  ],
+  [
+   "一般発売はありますか？",
+   "2026年12月29日時点では、一般発売の日程は見つかりません。SMTOWN OFFICIAL JAPANのお知らせで確かめてください。"
+  ],
+  [
+   "小さな子どもも入れますか？",
+   "3歳未満は入れません。3歳以上はチケットが必要です。"
+  ]
+ ]
+}

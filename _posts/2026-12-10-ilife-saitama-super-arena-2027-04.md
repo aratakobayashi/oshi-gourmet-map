@@ -2,10 +2,10 @@
 layout: post
 title: iLiFE!（アイライフ） GMOアリーナさいたま公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-10'
-last_modified_at: '2026-12-20'
-checked_at: '2026-12-10'
+last_modified_at: '2026-12-29'
+checked_at: '2026-12-29'
 checked_label: 公演の日程と会場のルール
-description: 『iLiFE! 全国ツアー「JAPANLiFE!」』のGMOアリーナさいたま公演（2027年4月6日（火））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月10日時点の発表です。
+description: 『iLiFE! 全国ツアー「JAPANLiFE! 2027」』のGMOアリーナさいたま公演（2027年4月6日（火））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場の近くのほかの推しの聖地をまとめました。日程は2026年12月29日時点の発表です。
 group: ilife
 genre: ライブ
 article_type: live
@@ -16,7 +16,7 @@ live_end: '2027-04-06'
 tags:
 - iLiFE!
 - アイライフ
-- iLiFE! 全国ツアー「JAPANLiFE!」
+- iLiFE! 全国ツアー「JAPANLiFE! 2027」
 - GMOアリーナさいたま
 - ライブ
 - 参戦
@@ -26,6 +26,8 @@ tags:
 sources:
 - label: モデルプレス（TGC富山2026で全国ツアーを告知。ファイナルは4月6日のGMOアリーナさいたま 2026-12-01）
   url: https://mdpr.jp/news/detail/4880930
+- label: BARKS（全国ツアー「JAPANLiFE! 2027」の日程と会場 2026-12-11）
+  url: https://barks.jp/news/1109772/
 - label: Real Sound（メジャーデビューと全国ツアー『JAPANLiFE!』開催決定 2026-08-27）
   url: https://realsound.jp/2026/08/post-2504836.html
 - label: GMOアリーナさいたま公式サイト（電車でのご来場）
@@ -37,18 +39,18 @@ sources:
 shop_ids: []
 faq:
 - q: iLiFE!のGMOアリーナさいたま公演はいつですか？
-  a: 2027年4月6日（火）です（iLiFE! 全国ツアー「JAPANLiFE!」）。2026年12月10日時点の発表で、変わることがあります。最新はiLiFE!の公式サイトで確かめてください。
+  a: 2027年4月6日（火）です（iLiFE! 全国ツアー「JAPANLiFE! 2027」）。2026年12月29日時点の発表で、変わることがあります。最新はiLiFE!の公式サイトで確かめてください。
 - q: GMOアリーナさいたまの最寄り駅はどこですか？
   a: JR さいたま新都心駅です（徒歩3分）。JR埼京線 北与野駅からは徒歩7分。
 - q: 会場の近くに泊まる宿はどう探せばいいですか？
   a: この記事の「会場から近い宿」に、GMOアリーナさいたまから近い順に宿を載せています（楽天トラベル）。「GMOアリーナさいたま周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『iLiFE! 全国ツアー「JAPANLiFE!」』のGMOアリーナさいたま公演は2027年4月6日（火）（2026年12月10日時点の発表）
+- 『iLiFE! 全国ツアー「JAPANLiFE! 2027」』のGMOアリーナさいたま公演は2027年4月6日（火）（2026年12月29日時点の発表）
 - 最寄り駅はJR さいたま新都心駅（徒歩3分）。JR埼京線 北与野駅からは徒歩7分
 - 会場の近くのほかの推しの聖地
 events:
-- name: iLiFE! 全国ツアー「JAPANLiFE!」
+- name: iLiFE! 全国ツアー「JAPANLiFE! 2027」
   date: '2027-04-06'
   start: ''
   door: ''
@@ -66,10 +68,11 @@ thumbnail: /assets/img/posts/ilife-saitama-super-arena-2027-04/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'ilife-japanlife-2027' %}{{ p.url }}{% endif %}{% endfor %}">アイライフ 全国ツアー2027「JAPANLiFE!」まとめ</a></p>
 {% include live-list.html group="ilife" title="iLiFE!のこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>iLiFE!</strong>『iLiFE! 全国ツアー「JAPANLiFE!」』の<strong>GMOアリーナさいたま</strong>公演は、<strong>2027年4月6日（火）</strong>です（<a href="https://mdpr.jp/news/detail/4880930" target="_blank" rel="noopener">発表を伝える記事</a>・2026年12月10日時点）。この記事では、GMOアリーナさいたまへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
+<p><strong>iLiFE!</strong>『iLiFE! 全国ツアー「JAPANLiFE! 2027」』の<strong>GMOアリーナさいたま</strong>公演は、<strong>2027年4月6日（火）</strong>です（<a href="https://mdpr.jp/news/detail/4880930" target="_blank" rel="noopener">発表を伝える記事</a>・2026年12月29日時点）。この記事では、GMOアリーナさいたまへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、会場の近くにある推しの聖地をまとめました。</p>
 
 <p class="live-cd" data-d="2027-04-06" data-e="2027-04-06"><b>公演日</b>2027年4月6日（火）</p>
 
@@ -85,19 +88,23 @@ thumbnail: /assets/img/posts/ilife-saitama-super-arena-2027-04/thumb.webp
   </div>
 </div>
 
+<p class="first-live">はじめてiLiFE!のライブに行くなら：<a href="/guide/ilife-first-live/">アイライフのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
+
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'ilife-japanlife-2027' %}{{ p.url }}{% endif %}{% endfor %}">アイライフ 全国ツアー2027「JAPANLiFE!」まとめ</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
   <li><b>2027年4月6日（火）</b></li>
 </ul>
 
-<p>会場：<strong>GMOアリーナさいたま</strong>（埼玉県）。公演名：iLiFE! 全国ツアー「JAPANLiFE!」。</p>
+<p>会場：<strong>GMOアリーナさいたま</strong>（埼玉県）。公演名：iLiFE! 全国ツアー「JAPANLiFE! 2027」。</p>
 
-<p class="note">開場・開演の時刻は、2026年12月10日時点で確かめた発表には載っていません。iLiFE!の公式の案内で確かめてください。</p>
+<p class="note">開場・開演の時刻は、2026年12月29日時点で確かめた発表には載っていません。iLiFE!の公式の案内で確かめてください。</p>
 
-<p class="note">全国ツアー「JAPANLiFE!」のファイナル公演です。ほかの会場・日程、開場・開演の時刻、チケットの受付は、2026年12月10日時点で公式サイトにも大手報道にも見つかりませんでした。公式の発表で確かめてください。</p>
+<p class="note">全国ツアー「JAPANLiFE!」のファイナル公演です。開場・開演の時刻とチケットの受付は、2026年12月29日時点で公式サイトにも大手報道にも見つかりませんでした。公式の発表で確かめてください。</p>
 
-<p class="note">日程・時刻は2026年12月10日時点の<a href="https://mdpr.jp/news/detail/4880930" target="_blank" rel="noopener">発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
+<p class="note">日程・時刻は2026年12月29日時点の<a href="https://mdpr.jp/news/detail/4880930" target="_blank" rel="noopener">発表</a>です。変わることがあるので、行く前に公式サイトで確かめてください。チケットの申し込みや値段はこの記事では扱いません。</p>
 
 <h2 id="access">会場への行き方</h2>
 
@@ -171,6 +178,8 @@ thumbnail: /assets/img/posts/ilife-saitama-super-arena-2027-04/thumb.webp
 
 <ul>
   <li><a href="/guide/saitama-super-arena/">GMOアリーナさいたま ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
+  <li><a href="/guide/ilife-first-live/">アイライフのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'ilife-japanlife-2027' %}{{ p.url }}{% endif %}{% endfor %}">アイライフ 全国ツアー2027「JAPANLiFE!」まとめ</a>（全会場の日程・時刻・セトリ）</li>
 </ul>
 
 {% include album-buy.html group="ilife" %}

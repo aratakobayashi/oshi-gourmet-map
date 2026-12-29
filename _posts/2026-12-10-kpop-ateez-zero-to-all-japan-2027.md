@@ -2,11 +2,11 @@
 layout: post
 title: ATEEZ（エイティーズ） ワールドツアー「ZERO TO ALL」日本公演2027まとめ｜代々木・神戸・東京ドームの日程・時刻・セトリ・近くのホテル
 date: '2026-12-10'
-last_modified_at: '2026-12-27'
+last_modified_at: '2026-12-29'
 checked_at: '2026-12-27'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
-description: 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN（国立代々木競技場第一体育館 2027年2月2日（火）・3日（水）、GLION ARENA KOBE 2027年2月13日（土）・14日（日）、東京ドーム 2027年5月12日（水）・13日（木））の日程と会場、会場ごとの近い宿、公演のあとのセットリストをまとめました。日程は2026年12月27日時点の発表です。
+description: 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPANの日程と会場（2027年 国立代々木競技場第一体育館 2/2〜・GLION ARENA KOBE 2/13〜・東京ドーム 5/12〜）、会場から近い宿をまとめました。2026年12月27日時点の発表です。
 group: kpop_ateez
 genre: ライブ
 article_type: tourhub
@@ -120,7 +120,7 @@ thumbnail: /assets/img/posts/kpop-ateez-zero-to-all-japan-2027/thumb.webp
 
 <p class="note">代々木公演の時刻は国立代々木競技場のイベント情報より。神戸公演と東京ドーム公演の開場・開演の時刻は、2026年12月27日時点で確かめられた発表にはありません。チケットの受付と最新の情報は、ATEEZ公式サイトで確かめてください。</p>
 
-<p class="note">日程は<a href="https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html" target="_blank" rel="noopener">国立代々木競技場第一体育館公演の公式発表</a>・<a href="https://www.thefirsttimes.jp/news/0000929278/" target="_blank" rel="noopener">GLION ARENA KOBE公演の公式発表</a>・<a href="https://www.thefirsttimes.jp/news/0000944685/" target="_blank" rel="noopener">東京ドーム公演の公式発表</a>より（2026年12月27日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程は<a href="https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html" target="_blank" rel="noopener">国立代々木競技場第一体育館公演の発表</a>・<a href="https://www.thefirsttimes.jp/news/0000929278/" target="_blank" rel="noopener">GLION ARENA KOBE公演の発表</a>・<a href="https://www.thefirsttimes.jp/news/0000944685/" target="_blank" rel="noopener">東京ドーム公演の発表</a>より（2026年12月27日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="v-yoyogi-national-gymnasium">🏟 国立代々木競技場第一体育館（2027年2月2日（火）・3日（水））</h2>
 

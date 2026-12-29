@@ -1,0 +1,489 @@
+{
+ "slug": "acees-first-live",
+ "group": "acees",
+ "name": "ACEes",
+ "kana": "エイシーズ",
+ "aka": "エイシーズ",
+ "color": "#be185d",
+ "checked_at": "2026-12-29",
+ "title": "ACEes（エイシーズ）ライブ初参戦ガイド｜ペンライトの色・コールの曲・定番曲・予習のライブ映像・アリーナツアー2027",
+ "description": "ACEes（エイシーズ）のライブにはじめて行く人のために、大手報道・会場の公式サイト・公式YouTubeで確かめたことをまとめました。『ACEes Arena Tour 2027 “Ⅰ”』の宮城・福岡・横浜・大阪の日程と開演時刻、ペンライトのメンバーカラー5色、コールで盛り上がる曲、2つ以上のステージで歌われた定番曲、アリーナ席とスタンド席の楽しみ方、当日の流れ、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "セキスイハイムスーパーアリーナ",
+   "title": "ACEes Arena Tour 2027 “Ⅰ”",
+   "venue_key": "sekisui-heim-super-arena",
+   "dates": [
+    "2027-02-06",
+    "2027-02-07"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1056&target=event",
+   "src_label": "会場（グランディ・21）のイベント情報",
+   "time_note": "2月7日は1日2回公演で、開演は12:30と17:30。開場の時刻は会場のページにない"
+  },
+  {
+   "label": "マリンメッセ福岡A館",
+   "title": "ACEes Arena Tour 2027 “Ⅰ”",
+   "venue_key": "marine-messe-fukuoka",
+   "dates": [
+    "2027-02-26",
+    "2027-02-27"
+   ],
+   "open": "",
+   "start": "18:30",
+   "src": "https://www.marinemesse.or.jp/messe/event/",
+   "src_label": "マリンメッセ福岡のイベント情報",
+   "time_note": "2月27日は1日2回公演で、開演は12:30と17:30。開場の時刻は会場のページにない"
+  },
+  {
+   "label": "横浜アリーナ",
+   "title": "ACEes Arena Tour 2027 “Ⅰ”",
+   "venue_key": "yokohama-arena",
+   "dates": [
+    "2027-03-25",
+    "2027-03-26",
+    "2027-03-27",
+    "2027-03-28"
+   ],
+   "open": "",
+   "start": "12:30／17:30",
+   "src": "https://www.yokohama-arena.co.jp/event/2027-03",
+   "src_label": "横浜アリーナのイベントカレンダー",
+   "time_note": "4日とも1日2回公演で、開演は12:30と17:30。開場の時刻は会場のページにない"
+  },
+  {
+   "label": "大阪城ホール",
+   "title": "ACEes Arena Tour 2027 “Ⅰ”",
+   "venue_key": "osaka-jo-hall",
+   "dates": [
+    "2027-05-04",
+    "2027-05-05"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://www.osaka-johall.com/event/?ym=202705",
+   "src_label": "大阪城ホールのイベント情報",
+   "time_note": "5月5日は1日2回公演で、開演は12:30と17:30。開場の時刻は会場のページにない"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'acees-arena-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}\">ACEes（エイシーズ）アリーナツアー2027「Ⅰ」まとめ（日程・時刻・近くのホテル）</a>",
+ "tour_page_label": "会場ごとの日程・時刻・近い宿は：",
+ "tour_page_word": "アリーナツアー",
+ "intro": "ACEes（エイシーズ）のライブに、はじめて行く人のためのページです。ペンライトの色、コールで盛り上がる曲、予習しておきたい曲、当日の流れ、帰りの宿までを、<strong>大手報道・会場の公式サイト・公式YouTubeで確かめたこと</strong>だけでまとめました。これまでのツアーの会場や見どころは<a href=\"/guide/acees-live/\">ACEesのライブ・ツアーまとめ</a>へ",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と会場での決まりは、<strong>STARTO ENTERTAINMENT・ファミリークラブの公式の案内</strong>で確かめてください。このサイトでは公式サイトの中身を読んでいないため、大手報道と会場の公式サイトで確かめられたことだけを載せています。",
+ "three": [
+  [
+   "自分の回の開演時刻を確かめる",
+   "1日2回の日が多く、開演は12:30と17:30。1回だけの日は、宮城2月6日が18:00、福岡2月26日が18:30、大阪5月4日が18:00（各会場のイベント情報）"
+  ],
+  [
+   "ペンライトは推しの色に",
+   "メンバーカラーは5色。浮所飛貴＝オレンジ、那須雄登＝青、作間龍斗＝紫、深田竜生＝緑、佐藤龍我＝黄色（モデルプレス）"
+  ],
+  [
+   "コールの曲を1つ覚える",
+   "「Say it！えいし～♡」は、グループ名やメンバーの呼び名を客席が声に出す曲。「V」では本編とアンコールの2回歌われた（モデルプレス・Real Sound）"
+  ]
+ ],
+ "three_more": {
+  "q": "先輩の曲を知らなくても楽しめる？",
+  "a": "ACEesのライブは、嵐・timelesz・King & Princeなど先輩グループの曲も多く歌います。「V」のセットリストでは、オリジナル曲と先輩の曲が順番に出てきます。まずはオリジナル曲の「PROLOGUE」「Acing out」「真夜中のZOO」を聴いておくと、始まりと終わりの場面がわかります（曲順はモデルプレスのセットリストより）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "チケットの受け取り方・本人確認・持ち込みの決まりは公式の案内で"
+  ],
+  [
+   "行き",
+   "会場へ",
+   "宮城の会場は、車で行くなら敷地の中の有料駐車場へ。近くのお店の駐車場は使えない。シャトルバス（有料）は公式の案内で（<a href=\"https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1056&target=event\" target=\"_blank\" rel=\"noopener\">会場のイベント情報</a>）"
+  ],
+  [
+   "開場",
+   "入場",
+   "開場の時刻は、2026年12月29日時点で各会場のページに載っていない。公式の案内で確かめる"
+  ],
+  [
+   "{start}",
+   "開演",
+   "「V」では、開演の時刻と同時に映像が流れた（MAQUIA）。席には早めに"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。2025年の「PROLOGUE」は約2時間半と報じられている（モデルプレス）。夜の回のあとは<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "身分証明書（本人確認があるかは公式の案内で）"
+  ],
+  [
+   "light",
+   "ペンライト（オレンジ・青・紫・緑・黄色に光るもの）"
+  ],
+  [
+   "battery",
+   "ペンライトの電池の予備"
+  ],
+  [
+   "phone",
+   "スマホの充電"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "『Ⅰ』の席の種類は、大手報道では見つかりませんでした。大阪城ホールのイベント情報には「会員チケット」とだけ載っています（<a href=\"https://www.osaka-johall.com/event/?ym=202705\" target=\"_blank\" rel=\"noopener\">大阪城ホール</a>）。どの席でも楽しみがあるように、前の2つのツアーで5人が客席の近くに来た場面をまとめました。",
+ "seats": [
+  [
+   "アリーナ席",
+   "「V」では、「希望の丘」で5人がトロッコに乗り、アリーナ席の外側をまわった（MAQUIA）"
+  ],
+  [
+   "スタンド席",
+   "「V」の後半は、5人が左右に分かれてトロッコでスタンド席を一周した（MAQUIA）"
+  ],
+  [
+   "上の階の席",
+   "「PROLOGUE」では「Fab-ism」で、5台のゴンドラが4階席の近くまで上がった（Real Sound）"
+  ],
+  [
+   "ステージのまわり",
+   "2つのツアーとも、メインステージのほかにセンターステージが使われた（MAQUIA・Real Sound）"
+  ]
+ ],
+ "seats_note": "前のツアーの話で、2027年のツアーで同じになるとは限りません。座席のつくりは各会場の会場ガイドで見られます。",
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（各会場の会場ガイドに）"
+  ],
+  "ng_acts": [
+   "宮城の会場：近くの商業施設に車をとめて行くこと",
+   "宮城の会場：路上での送り迎え・待ち合わせ（送迎は第1駐車場で）"
+  ],
+  "ok": [
+   "客席の声：「V」では、メンバーが「声出せてるかい」と呼びかけ、コールやかけ合いで盛り上がった（<a href=\"https://maquia.hpplus.jp/life/news/120608/\" target=\"_blank\" rel=\"noopener\">MAQUIA</a>）",
+   "うちわ：「V」では、メンバーが歌いながらうちわのリクエストにこたえていた（<a href=\"https://maquia.hpplus.jp/life/news/120608/\" target=\"_blank\" rel=\"noopener\">MAQUIA</a>）"
+  ],
+  "note": "『Ⅰ』の持ち込み・撮影・うちわの大きさ・声出しの決まりは、大手報道では見つかりませんでした（2026年12月29日時点）。公式の案内で確かめてください。出典：<a href=\"https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1056&target=event\" target=\"_blank\" rel=\"noopener\">会場（グランディ・21）のイベント情報</a>・<a href=\"https://maquia.hpplus.jp/life/news/120608/\" target=\"_blank\" rel=\"noopener\">MAQUIA</a>。"
+ },
+ "penlight": {
+  "heading": "ペンライト（メンバーカラー5色）",
+  "text": "色は<strong>推しのメンバーカラー</strong>で。5人の色は、2025年3月30日のインスタライブで発表されました（<a href=\"https://mdpr.jp/news/detail/4533717\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。「PROLOGUE」の最後のあいさつでは、浮所飛貴がペンライトをメンバーの色にしてくれることに感謝を伝えています（<a href=\"https://mdpr.jp/music/detail/4543090\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。「V」では、5人が順番に歌うメドレーで、ステージがそのメンバーの色に照らされました（<a href=\"https://mdpr.jp/music/detail/4813003\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "colors": [
+   [
+    "オレンジ（浮所飛貴）",
+    "#f97316"
+   ],
+   [
+    "青（那須雄登）",
+    "#2563eb"
+   ],
+   [
+    "紫（作間龍斗）",
+    "#7c3aed"
+   ],
+   [
+    "緑（深田竜生）",
+    "#16a34a"
+   ],
+   [
+    "黄色（佐藤龍我）",
+    "#eab308"
+   ]
+  ],
+  "modes": [],
+  "note": "色の見本はイメージです。『Ⅰ』の公式ペンライトの発表は、2026年12月29日時点で大手報道では見つかりませんでした。"
+ },
+ "members": {
+  "list": [
+   "浮所飛貴",
+   "那須雄登",
+   "作間龍斗",
+   "深田竜生",
+   "佐藤龍我"
+  ],
+  "colors": {
+   "浮所飛貴": "#f97316",
+   "那須雄登": "#2563eb",
+   "作間龍斗": "#7c3aed",
+   "深田竜生": "#16a34a",
+   "佐藤龍我": "#eab308"
+  },
+  "birth": {
+   "浮所飛貴": "2002年2月27日",
+   "那須雄登": "2002年1月16日",
+   "作間龍斗": "2002年9月30日",
+   "深田竜生": "2002年4月13日",
+   "佐藤龍我": "2002年12月17日"
+  },
+  "note": "5人とも2002年生まれ。読みは、うきしょ・ひだか、なす・ゆうと、さくま・りゅうと、ふかだ・りゅうせい、さとう・りゅうが。ファンの呼び名は「ACEee」（<a href=\"https://mdpr.jp/music/detail/4813003\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。顔がわかる公式動画や一人ずつの歩みは<a href=\"/guide/acees-profile/\">ACEes（エイシーズ）のメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "公式YouTube「ジュニアCHANNEL」の<strong>コールの練習動画は、調べた範囲では見つかりませんでした</strong>（2026年12月29日時点）。報道で客席の声が伝えられているのは2曲です。「Say it！えいし～♡」はグループ名やメンバーの呼び名を声に出す自己紹介の曲（<a href=\"https://realsound.jp/2026/07/post-2461955.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）、King & Princeの「希望の丘」はメンバーと客席のかけ合いがある曲（<a href=\"https://maquia.hpplus.jp/life/news/120608/\" target=\"_blank\" rel=\"noopener\">MAQUIA</a>・<a href=\"https://mdpr.jp/music/detail/4846637\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）です。嵐の「Troublemaker」では、会場全体がジャンプしました（<a href=\"https://maquia.hpplus.jp/life/news/120608/\" target=\"_blank\" rel=\"noopener\">MAQUIA</a>）。",
+  "memo": "はじめてなら、「PROLOGUE」と「真夜中のZOO」のライブ映像から見るのがおすすめです。「V」では、この2曲が本編の最初と最後でした。",
+  "channel": "ジュニアCHANNEL",
+  "videos": [
+   [
+    "MC1i1RuS7IM",
+    "PROLOGUE",
+    "Arena Tour 2025 PROLOGUE より"
+   ],
+   [
+    "TfvYFX06Mes",
+    "真夜中のZOO",
+    "Arena Tour 2026 “V” より"
+   ],
+   [
+    "_tsGqSV1hy8",
+    "P・A・R・A・D・O・X（嵐）",
+    "Arena Tour 2026 “V” より"
+   ],
+   [
+    "wS3WrWIr7Q0",
+    "ダイヤモンドスマイル（なにわ男子）",
+    "Arena Tour 2025 PROLOGUE より"
+   ],
+   [
+    "fQ9jd7nVUmg",
+    "Acing out",
+    "Self-made Music Video"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道で曲がわかる3つのステージ（2026年のツアー「V」・2025年のツアー「PROLOGUE」・2026年9月の東京ガールズコレクション）を比べました。<strong>2つ以上で歌われたのは6曲</strong>。2027年のツアーで歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "3つのステージのうち2つ以上で歌われた曲（大手報道のセットリストとライブレポートから）",
+  "top": [
+   "PROLOGUE",
+   "Acing out",
+   "真夜中のZOO",
+   "Biggest Party",
+   "希望の丘（King & Prince）",
+   "Dangerholic（Snow Man）"
+  ],
+  "two": "「Say it！えいし～♡」は「V」だけですが、本編とアンコールで2回歌われています。「Acing out」は「Acting out」と書いている記事もあります。",
+  "sets": [
+   {
+    "title": "ACEes Arena Tour 2026 “V”（2026年7月12日 12:30公演 有明アリーナ）",
+    "parts": [
+     [
+      "VENTURE",
+      "PROLOGUE／Celebration!（timelesz）／Troublemaker（嵐）／Biggest Party／Acing out"
+     ],
+     [
+      "VERSUS",
+      "magnet（浮所飛貴・那須雄登）／まいったネ 今夜（少年隊）／カラクリだらけのテンダネス（timelesz）／君と… Milky way（timelesz）"
+     ],
+     [
+      "VIRAL",
+      "Say it！えいし～♡／希望の丘（King & Prince）／Good Luck!（SixTONES）"
+     ],
+     [
+      "VEIN",
+      "Let's Go To Earth（2012年帝劇公演より）／A MY GIRL FRIEND（timelesz）／Love Situation（嵐）／BYAKUYA（NEWS）／「生きろ」（NEWS）／光のシグナル（Kis-My-Ft2）／Brother（関西ジュニア）／Prince Princess（Prince）／Bounce To Night（King & Prince）"
+     ],
+     [
+      "VANGARD",
+      "愛を叫べ（嵐）／koi-wazurai（King & Prince）／White Love（Hey! Say! JUMP）／Dear WOMAN（SMAP）"
+     ],
+     [
+      "VORTEX",
+      "P・A・R・A・D・O・X（嵐）／Dangerholic（Snow Man）／BAD BOYS（timelesz）／真夜中のZOO"
+     ],
+     [
+      "アンコール",
+      "言葉より大切なもの（嵐）／Say it！えいし～♡"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4813003",
+     "曲名だけ。演奏・映像のコーナーは省略"
+    ]
+   },
+   {
+    "title": "ACEes Arena Tour 2025 PROLOGUE（2025年4月12日 昼公演 有明アリーナ）",
+    "parts": [
+     [
+      "記事に出てくる曲",
+      "感謝カンゲキ雨嵐（嵐）／Dangerholic（Snow Man）／人生遊戯（timelesz）／SHE! HER! HER!（Kis-My-Ft2）／ダイヤモンドスマイル（なにわ男子）／THE CODE（中島健人）／Black & White（Kis-My-Ft2）／ナイモノネダリ（Hey! Say! JUMP）／Fab-ism（Hey! Say! JUMP）／MU-CHU-DE 恋してる（Kis-My-Ft2）／スキすぎて（timelesz）／Acing out／PROLOGUE／ありがとう（SMAP）"
+     ]
+    ],
+    "src": [
+     "Real Sound",
+     "https://realsound.jp/2025/04/post-1990594.html",
+     "全曲のセットリストではなく、モデルプレスの記事とあわせて出てくる曲"
+    ]
+   },
+   {
+    "title": "マイナビ 東京ガールズコレクション 2026 A/W（2026年9月19日 横浜アリーナ）",
+    "parts": [
+     [
+      "全7曲",
+      "Løve Rainbow（嵐）／真夜中のZOO／希望の丘（King & Prince）／僕がカワイくて君がカワイくて（なにわ男子）／PARTY PEOPLE（SixTONES）／カリスマックス（Snow Man）／Biggest Party"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4846637",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた様子から4つ選びました。会場・日程・ほかの見どころは<a href=\"/guide/acees-live/\">ACEes（エイシーズ）ライブ・ツアーまとめ</a>に。",
+ "past": [
+  [
+   "5人が新しい技に挑戦（「V」2026年）",
+   "佐藤龍我がサックス、浮所飛貴と作間龍斗が空中の布の演技（エアリアル）、深田竜生が和太鼓、那須雄登がブレイキン",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4813003"
+  ],
+  [
+   "ステージが大階段に変わる（「V」）",
+   "「Let's Go To Earth」で、うしろの大きな画面が前に倒れて大階段になった。5人は階段の上から登場",
+   "Real Sound",
+   "https://realsound.jp/2026/07/post-2461955.html"
+  ],
+  [
+   "笑えるコーナーもある（「V」）",
+   "5人とも午年生まれなので、馬のかぶり物で「うましーず」に。この日は作間龍斗と深田竜生が照れたら負けのゲームで対決した",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4813003"
+  ],
+  [
+   "寸劇はメンバーの演出（「PROLOGUE」2025年）",
+   "ドラゴンと勇者が戦う寸劇は作間龍斗の演出。日替わりでメンバーが変身する場面もあった",
+   "MAQUIA",
+   "https://maquia.hpplus.jp/life/matome/106562/"
+  ]
+ ],
+ "goods": [
+  [
+   "『Ⅰ』のグッズ",
+   "2026年12月29日時点では、グッズの発表を伝える大手報道は見つかりませんでした。品物・売る時間・通販は公式の案内で確かめてください"
+  ],
+  [
+   "ペンライトを選ぶなら",
+   "オレンジ・青・紫・緑・黄色の5色が出せるかを確かめておくと、だれのソロでも色を合わせられます"
+  ],
+  [
+   "うちわ",
+   "「V」では、5人がスタンド席をまわりながらうちわのリクエストにこたえる様子が伝えられています（<a href=\"https://maquia.hpplus.jp/life/news/120608/\" target=\"_blank\" rel=\"noopener\">MAQUIA</a>）。持ち込める大きさは公式の案内で"
+  ]
+ ],
+ "official_links": [
+  [
+   "ジュニア公式サイト（ACEes）",
+   "https://jr-official.starto.jp/s/jr/groups/21",
+   "お知らせ・プロフィール"
+  ],
+  [
+   "ジュニアCHANNEL（公式YouTube）",
+   "https://www.youtube.com/@juniorchannel_yt",
+   "ライブ映像・企画動画"
+  ]
+ ],
+ "stay_text": "夜の回は17:30〜18:30の開演です。2025年の「PROLOGUE」は約2時間半と報じられています。このツアーの終演の時刻は発表されていないので、遠くから行く人や、昼と夜・2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "matome_url": "/articles/2026/10/20/acees-gourmet-matome/",
+ "source_note": "大手報道（モデルプレス・Real Sound・MAQUIA）・会場の公式サイト（グランディ・21、マリンメッセ福岡、横浜アリーナ、大阪城ホール）と公式YouTube",
+ "sources": [
+  [
+   "グランディ・21 イベント情報（宮城公演の日程・開演・駐車場）",
+   "https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1056&target=event"
+  ],
+  [
+   "マリンメッセ福岡 イベント情報（福岡公演の日程・開演）",
+   "https://www.marinemesse.or.jp/messe/event/"
+  ],
+  [
+   "横浜アリーナ イベントカレンダー 2027年3月",
+   "https://www.yokohama-arena.co.jp/event/2027-03"
+  ],
+  [
+   "大阪城ホール イベント 2027年5月",
+   "https://www.osaka-johall.com/event/?ym=202705"
+  ],
+  [
+   "モデルプレス（メンバーカラーの発表）",
+   "https://mdpr.jp/news/detail/4533717"
+  ],
+  [
+   "モデルプレス（「V」のレポート・全曲のセットリスト）",
+   "https://mdpr.jp/music/detail/4813003"
+  ],
+  [
+   "Real Sound（「V」のレポート）",
+   "https://realsound.jp/2026/07/post-2461955.html"
+  ],
+  [
+   "MAQUIA（「V」のレポート）",
+   "https://maquia.hpplus.jp/life/news/120608/"
+  ],
+  [
+   "モデルプレス（「PROLOGUE」のレポート）",
+   "https://mdpr.jp/music/detail/4543090"
+  ],
+  [
+   "Real Sound（「PROLOGUE」のレポート）",
+   "https://realsound.jp/2025/04/post-1990594.html"
+  ],
+  [
+   "MAQUIA（「PROLOGUE」のレポート）",
+   "https://maquia.hpplus.jp/life/matome/106562/"
+  ],
+  [
+   "モデルプレス（東京ガールズコレクション・2026年9月19日）",
+   "https://mdpr.jp/music/detail/4846637"
+  ]
+ ],
+ "summary": [
+  "次のツアーは『ACEes Arena Tour 2027 “Ⅰ”』。宮城 2月6日・7日、福岡 2月26日・27日、横浜アリーナ 3月25日〜28日、大阪城ホール 5月4日・5日（会場の公式サイトで確かめた分）",
+  "1日2回の日は12:30と17:30に開演。自分の回をまちがえないように",
+  "ペンライトはメンバーカラーで。浮所飛貴＝オレンジ、那須雄登＝青、作間龍斗＝紫、深田竜生＝緑、佐藤龍我＝黄色",
+  "予習は「PROLOGUE」「Acing out」「真夜中のZOO」「Biggest Party」。コールの曲は「Say it！えいし～♡」",
+  "入場・持ち込み・撮影の決まりは、公式の案内で確かめる"
+ ],
+ "faq": [
+  [
+   "ACEesの2027年のライブはいつ、どこでありますか？",
+   "会場の公式サイトで確かめられたのは、セキスイハイムスーパーアリーナ（2月6日・7日）、マリンメッセ福岡A館（2月26日・27日）、横浜アリーナ（3月25日〜28日）、大阪城ホール（5月4日・5日）です（2026年12月29日時点）。"
+  ],
+  [
+   "ACEesのペンライトは何色にすればいいですか？",
+   "推しのメンバーカラーです。浮所飛貴がオレンジ、那須雄登が青、作間龍斗が紫、深田竜生が緑、佐藤龍我が黄色です（モデルプレス）。"
+  ],
+  [
+   "ACEesのライブにコールはありますか？",
+   "「Say it！えいし～♡」が、グループ名やメンバーの呼び名を客席が声に出す曲です（Real Sound）。公式のコールの練習動画は、このサイトでは見つけられませんでした。"
+  ],
+  [
+   "予習するならどの曲ですか？",
+   "オリジナル曲の「PROLOGUE」「Acing out」「真夜中のZOO」「Biggest Party」です。大手報道で曲がわかる3つのステージのうち、2つ以上で歌われています。"
+  ],
+  [
+   "先輩グループの曲も歌いますか？",
+   "歌います。2026年の「V」では、嵐・timelesz・King & Prince・NEWSなどの曲がセットリストに入っていました（モデルプレス）。"
+  ],
+  [
+   "ライブの長さはどのくらいですか？",
+   "2025年の「PROLOGUE」は約2時間半と報じられています（モデルプレス）。2027年のツアーの終演の時刻は発表されていません。"
+  ],
+  [
+   "チケットや入場の決まりは？",
+   "受付・本人確認・持ち込みの決まりは、大手報道では見つかりませんでした（2026年12月29日時点）。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+  ]
+ ]
+}

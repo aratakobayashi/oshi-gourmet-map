@@ -1,0 +1,51 @@
+{
+ "slug": "buddiis-hall-tour-2027",
+ "group": "buddiis",
+ "series": "LiMiT ／ WiiSH",
+ "series_long": "BUDDiiS vol.12 Hall Tour「LiMiT」と vol.13 Hall Tour「WiiSH」",
+ "title_core": "ホールツアー2027「LiMiT」「WiiSH」",
+ "title_venues": "東京ガーデンシアター・大阪・ぴあアリーナMM",
+ "tag_kind": "ホールツアー",
+ "lives": [
+  "buddiis-tokyo-garden-theater-2027-01",
+  "buddiis-grandcube-osaka-2027-05",
+  "buddiis-pia-arena-mm-2027-06"
+ ],
+ "checked_at": "2026-12-29",
+ "lead": "BUDDiiS（バディーズ）の2027年は、2つのホールツアーが続きます。1つめは2026年10月10日に愛知で始まった『BUDDiiS vol.12 Hall Tour - LiMiT -』で、1月16日・17日の東京ガーデンシアターがツアーファイナルです。2つめは『BUDDiiS vol.13 Hall Tour - WiiSH -』で、4月17日の愛知県芸術劇場 大ホールから6月26日のぴあアリーナMMまで、4都市9公演あります。「WiiSH」には「願い」という意味が込められ、メンバーが考えた名前です（クランクイン！）。日程と時刻、チケットの受付、会場ごとの近い宿をこのページにまとめます",
+ "nagoya_note": "時刻はEBiDAN公式サイトと主催のSOGO TOKYOの発表で、変わることがあります。『WiiSH』は、このページの2会場のほかに、愛知県芸術劇場 大ホール（2027年4月17日 開場16:00／開演17:00、18日は2回公演で 開場12:00／開演13:00 と 開場16:30／開演17:30）と、宮城・仙台サンプラザホール（4月28日 開場18:00／開演19:00、29日は2回公演で 開場12:00／開演13:00 と 開場16:30／開演17:30）でもあります。この2会場は会場ガイドがないため、日程と時刻だけを書いています。『LiMiT』の愛知（2026年10月10日・11日）と大阪（11月5日・6日）の公演は終わりました。",
+ "goods": [
+  [
+   "うちわ・ペンライトの決まり（LiMiT 東京公演）",
+   "公式のうちわ（縦約42cm・横約29.5cm、持ち手も入れて）より大きいうちわ、公式グッズでないペンライトや光る物、メッセージボードは持ち込めません",
+   "https://sogotokyo.com/live_information/detail/2945"
+  ]
+ ],
+ "setlists": [],
+ "setlist_pending": "『LiMiT』の全曲のセットリストは、2026年12月29日時点で大手報道に見つかりませんでした。東京ガーデンシアター公演や『WiiSH』のあと、大手報道のライブレポートに載ったときだけ、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "first_live": "buddiis-first-live",
+ "total": "LiMiTの東京2公演とWiiSHの4都市9公演",
+ "sources": [
+  [
+   "EBiDAN公式（WiiSH の日程・時刻・会員先行）",
+   "https://ebidan.jp/news/detail/21139252"
+  ],
+  [
+   "EBiDAN公式（WiiSH の本人確認書類）",
+   "https://ebidan.jp/news/detail/21138291"
+  ],
+  [
+   "SOGO TOKYO（主催：LiMiT 東京ガーデンシアター公演）",
+   "https://sogotokyo.com/live_information/detail/2945"
+  ],
+  [
+   "クランクイン！（WiiSH の発表・2026年12月21日）",
+   "https://www.crank-in.net/news/196594/1"
+  ],
+  [
+   "THE FIRST TIMES（LiMiT の開幕と全日程）",
+   "https://www.thefirsttimes.jp/news/0000897437/"
+  ]
+ ],
+ "source_note": "EBiDAN公式サイト・主催のSOGO TOKYOの発表と大手報道（クランクイン！・THE FIRST TIMES）"
+}

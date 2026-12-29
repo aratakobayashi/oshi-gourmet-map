@@ -2702,5 +2702,482 @@
   "logo_text": "NCT\nWISH",
   "label": "はじめてのライブ",
   "logo_sub": "FIRST LIVE"
+ },
+ "acees-first-live": {
+  "color": "#be185d",
+  "bg": [
+   "#2a0a1c",
+   "#4a0d2f",
+   "#12040c"
+  ],
+  "lights": [
+   "#f97316",
+   "#2563eb",
+   "#7c3aed",
+   "#16a34a",
+   "#eab308"
+  ],
+  "logo_text": "ACEes",
+  "group": "acees",
+  "label": "はじめてのライブ",
+  "title": "ACEes",
+  "sub": "エイシーズのライブに\nはじめて行く人へ",
+  "chips": [
+   "アリーナツアー2027",
+   "メンバーカラー5色",
+   "コールの曲",
+   "席と持ち物"
+  ],
+  "logo_sub": "FIRST LIVE"
+ },
+ "acees-arena-tour-2027": {
+  "color": "#be185d",
+  "bg": [
+   "#2a0a1c",
+   "#4a0d2f",
+   "#12040c"
+  ],
+  "lights": [
+   "#f97316",
+   "#2563eb",
+   "#7c3aed",
+   "#16a34a",
+   "#eab308"
+  ],
+  "logo_text": "ACEes",
+  "group": "acees",
+  "label": "ツアーまとめ",
+  "title": "ACEes",
+  "sub": "Arena Tour\n2027 “Ⅰ”",
+  "chips": [
+   "宮城 2.6〜",
+   "4会場17公演",
+   "近くの宿"
+  ],
+  "logo_sub": "ARENA TOUR",
+  "out": "assets/img/posts/acees-arena-tour-2027/thumb"
+ },
+ "imp-live-tour-2027-period": {
+  "color": "#0ea5e9",
+  "bg": [
+   "#06142b",
+   "#0b2a4d",
+   "#030817"
+  ],
+  "lights": [
+   "#38bdf8",
+   "#ffffff",
+   "#f87171",
+   "#fcd34d"
+  ],
+  "logo_text": "IMP.",
+  "group": "imp",
+  "label": "ツアーまとめ",
+  "title": "IMP.",
+  "sub": "LIVE TOUR 2027\nPERIOD.",
+  "chips": [
+   "神戸 1.23〜",
+   "6会場20公演",
+   "近くの宿"
+  ],
+  "logo_sub": "LIVE TOUR",
+  "out": "assets/img/posts/imp-live-tour-2027-period/thumb"
+ },
+ "buddiis-hall-tour-2027": {
+  "color": "#4f46e5",
+  "bg": [
+   "#0d0b2e",
+   "#1e1b6b",
+   "#060515"
+  ],
+  "lights": [
+   "#818cf8",
+   "#ffffff",
+   "#f9a8d4",
+   "#a5b4fc"
+  ],
+  "logo_text": "BUDDiiS",
+  "group": "buddiis",
+  "label": "ツアーまとめ",
+  "title": "BUDDiiS",
+  "sub": "ホールツアー2027\nLiMiT・WiiSH",
+  "chips": [
+   "有明 1.16・17",
+   "WiiSH 4都市",
+   "近くの宿"
+  ],
+  "logo_sub": "HALL TOUR",
+  "out": "assets/img/posts/buddiis-hall-tour-2027/thumb"
+ },
+ "nogizaka46-live-2027": {
+  "color": "#7c3aed",
+  "bg": [
+   "#16082e",
+   "#3b1a78",
+   "#0a0416"
+  ],
+  "lights": [
+   "#a78bfa",
+   "#ffffff",
+   "#c4b5fd",
+   "#f0abfc"
+  ],
+  "logo_text": "乃木坂46",
+  "group": "nogizaka46",
+  "label": "ライブ日程",
+  "title": "乃木坂46",
+  "sub": "ライブ日程2027\n15周年・真夏のツアー",
+  "chips": [
+   "有明 2.17〜22",
+   "東京ドーム 5.1・2",
+   "夏ツアー 7月〜",
+   "近くの宿"
+  ],
+  "logo_sub": "LIVE 2027",
+  "out": "assets/img/posts/nogizaka46-live-2027/thumb"
+ },
+ "kingprince-live-tour-2027": {
+  "color": "#f472b6",
+  "bg": [
+   "#2a0a1c",
+   "#4a1236",
+   "#14040e"
+  ],
+  "lights": [
+   "#52525b",
+   "#facc15",
+   "#f472b6",
+   "#ffffff"
+  ],
+  "logo_text": "King & Prince",
+  "group": "kingprince",
+  "label": "ツアーまとめ",
+  "title": "キンプリ",
+  "sub": "LIVE TOUR 2027\nFUSION",
+  "chips": [
+   "エコパ 3月",
+   "横アリ 4月",
+   "ららアリーナ 6月",
+   "大阪城 8月"
+  ],
+  "logo_sub": "FUSION",
+  "out": "assets/img/posts/kingprince-live-tour-2027/thumb"
+ },
+ "kpop-bts-japan-2027": {
+  "color": "#6d28d9",
+  "bg": [
+   "#16082e",
+   "#3b1a78",
+   "#0a0416"
+  ],
+  "lights": [
+   "#a78bfa",
+   "#ffffff",
+   "#c4b5fd",
+   "#f0abfc"
+  ],
+  "logo_text": "BTS",
+  "group": "kpop_bts",
+  "label": "日本公演まとめ",
+  "title": "BTS",
+  "sub": "ARIRANG\nIN JAPAN 2027",
+  "chips": [
+   "札幌ドーム 3.27〜",
+   "国立競技場 7公演",
+   "近くの宿"
+  ],
+  "logo_sub": "IN JAPAN",
+  "out": "assets/img/posts/kpop-bts-japan-2027/thumb"
+ },
+ "kpop-straykids-japan-2027": {
+  "color": "#94a3b8",
+  "bg": [
+   "#0b0f1a",
+   "#1e293b",
+   "#020617"
+  ],
+  "lights": [
+   "#e2e8f0",
+   "#ffffff",
+   "#94a3b8",
+   "#fde68a"
+  ],
+  "logo_text": "SKZ",
+  "group": "kpop_straykids",
+  "label": "日本公演まとめ",
+  "title": "Stray Kids",
+  "sub": "RUN IT\nJAPAN 2027",
+  "chips": [
+   "日産 4.24・25",
+   "長居 5.4・5",
+   "近くの宿"
+  ],
+  "logo_sub": "IN JAPAN",
+  "out": "assets/img/posts/kpop-straykids-japan-2027/thumb"
+ },
+ "ilife-first-live": {
+  "color": "#a855f7",
+  "bg": [
+   "#1f0838",
+   "#4c1d95",
+   "#0d0319"
+  ],
+  "lights": [
+   "#f87171",
+   "#fde047",
+   "#4ade80",
+   "#60a5fa",
+   "#f472b6"
+  ],
+  "logo_text": "iLiFE!",
+  "group": "ilife",
+  "label": "はじめてのライブ",
+  "title": "iLiFE!",
+  "sub": "アイライフのライブに\nはじめて行く人へ",
+  "chips": [
+   "全国ツアー2027",
+   "メンバーカラー9色",
+   "公式コール動画",
+   "定番曲"
+  ],
+  "logo_sub": "FIRST LIVE"
+ },
+ "ilife-japanlife-2027": {
+  "color": "#a855f7",
+  "bg": [
+   "#1f0838",
+   "#4c1d95",
+   "#0d0319"
+  ],
+  "lights": [
+   "#f87171",
+   "#fde047",
+   "#4ade80",
+   "#60a5fa",
+   "#f472b6"
+  ],
+  "logo_text": "iLiFE!",
+  "group": "ilife",
+  "label": "ツアーまとめ",
+  "title": "iLiFE!",
+  "sub": "全国ツアー2027\nJAPANLiFE!",
+  "chips": [
+   "仙台 2.23〜",
+   "さいたま 4.6",
+   "近くの宿"
+  ],
+  "logo_sub": "JAPANLiFE!",
+  "out": "assets/img/posts/ilife-japanlife-2027/thumb"
+ },
+ "sweetsteady-first-live": {
+  "color": "#e8609a",
+  "bg": [
+   "#3a0a22",
+   "#7a1f4b",
+   "#1a0410"
+  ],
+  "lights": [
+   "#f9a8d4",
+   "#ffffff",
+   "#fde68a",
+   "#a5f3fc"
+  ],
+  "logo_text": "SWEET\nSTEADY",
+  "group": "sweetsteady",
+  "label": "はじめてのライブ",
+  "title": "SWEET STEADY",
+  "sub": "すいすてのライブに\nはじめて行く人へ",
+  "chips": [
+   "日本武道館 3.4",
+   "メンバーカラー",
+   "公式コール動画",
+   "本人確認"
+  ],
+  "logo_sub": "FIRST LIVE",
+  "title_size": 78
+ },
+ "ryugujo-first-live": {
+  "color": "#0e7490",
+  "bg": [
+   "#03191f",
+   "#0b4252",
+   "#010a0d"
+  ],
+  "lights": [
+   "#22d3ee",
+   "#ffffff",
+   "#a5f3fc",
+   "#f87171"
+  ],
+  "logo_text": "龍宮城",
+  "group": "ryugujo",
+  "label": "はじめてのライブ",
+  "title": "龍宮城",
+  "sub": "龍宮城のライブに\nはじめて行く人へ",
+  "chips": [
+   "京王アリーナ 2.20・21",
+   "公式ライト",
+   "持ち込みの決まり",
+   "定番曲"
+  ],
+  "logo_sub": "FIRST LIVE"
+ },
+ "psychicfever-first-live": {
+  "color": "#ea580c",
+  "bg": [
+   "#2a0f03",
+   "#6b2408",
+   "#120601"
+  ],
+  "lights": [
+   "#fb923c",
+   "#ffffff",
+   "#fde68a",
+   "#f87171"
+  ],
+  "logo_text": "PSYCHIC\nFEVER",
+  "group": "psychicfever",
+  "label": "はじめてのライブ",
+  "title": "PSYCHIC FEVER",
+  "sub": "サイキックフィーバーの\nライブにはじめて行く人へ",
+  "chips": [
+   "日本武道館 9.23",
+   "フラッグライト10色",
+   "応援の決まり"
+  ],
+  "logo_sub": "FIRST LIVE",
+  "title_size": 72
+ },
+ "kpop-babymonster-first-live": {
+  "color": "#e11d48",
+  "bg": [
+   "#26030d",
+   "#5f0a22",
+   "#0f0105"
+  ],
+  "lights": [
+   "#fb7185",
+   "#ffffff",
+   "#fda4af",
+   "#fde68a"
+  ],
+  "logo_text": "BABY\nMONSTER",
+  "group": "kpop_babymonster",
+  "label": "はじめてのライブ",
+  "title": "BABYMONSTER",
+  "sub": "ベビモンのライブに\nはじめて行く人へ",
+  "chips": [
+   "さいたま 4.24・25",
+   "スマチケと本人確認",
+   "セトリ",
+   "ペンライト"
+  ],
+  "logo_sub": "FIRST LIVE",
+  "title_size": 74
+ },
+ "kpop-taeyeon-first-live": {
+  "color": "#be185d",
+  "bg": [
+   "#2a0518",
+   "#66103a",
+   "#12020a"
+  ],
+  "lights": [
+   "#f9a8d4",
+   "#ffffff",
+   "#fbcfe8",
+   "#c4b5fd"
+  ],
+  "logo_text": "TAEYEON",
+  "group": "kpop_taeyeon",
+  "label": "はじめてのライブ",
+  "title": "TAEYEON",
+  "sub": "テヨンのソロライブに\nはじめて行く人へ",
+  "chips": [
+   "京王アリーナ 4.17・18",
+   "電子チケット",
+   "予習の曲"
+  ],
+  "logo_sub": "FIRST LIVE"
+ },
+ "kpop-ateez-first-live": {
+  "color": "#f97316",
+  "bg": [
+   "#241003",
+   "#5c2706",
+   "#0f0601"
+  ],
+  "lights": [
+   "#fb923c",
+   "#ffffff",
+   "#fdba74",
+   "#fde68a"
+  ],
+  "logo_text": "ATEEZ",
+  "group": "kpop_ateez",
+  "label": "はじめてのライブ",
+  "title": "ATEEZ",
+  "sub": "エイティーズのライブに\nはじめて行く人へ",
+  "chips": [
+   "日本公演2027",
+   "公式の応援法",
+   "ペンライト",
+   "予習の6曲"
+  ],
+  "logo_sub": "FIRST LIVE"
+ },
+ "kpop-zb1-first-live": {
+  "color": "#3b82f6",
+  "bg": [
+   "#04122b",
+   "#12356f",
+   "#020815"
+  ],
+  "lights": [
+   "#60a5fa",
+   "#ffffff",
+   "#93c5fd",
+   "#c4b5fd"
+  ],
+  "logo_text": "ZB1",
+  "group": "kpop_zb1",
+  "label": "はじめてのライブ",
+  "title": "ZEROBASEONE",
+  "sub": "ゼベワンのライブに\nはじめて行く人へ",
+  "chips": [
+   "有明アリーナ 3.12〜14",
+   "電子チケット",
+   "応援法",
+   "ペンライト"
+  ],
+  "logo_sub": "FIRST LIVE",
+  "title_size": 74
+ },
+ "kpop-boynextdoor-first-live": {
+  "color": "#65a30d",
+  "bg": [
+   "#0f1c03",
+   "#2f4d08",
+   "#070d01"
+  ],
+  "lights": [
+   "#a3e635",
+   "#ffffff",
+   "#d9f99d",
+   "#fde68a"
+  ],
+  "logo_text": "BOY\nNEXT\nDOOR",
+  "group": "kpop_boynextdoor",
+  "label": "はじめてのライブ",
+  "title": "BOYNEXTDOOR",
+  "sub": "ボネクドのライブに\nはじめて行く人へ",
+  "chips": [
+   "ZOZOマリン 4.17・18",
+   "Welcomeシート",
+   "本人確認",
+   "応援法"
+  ],
+  "logo_sub": "FIRST LIVE",
+  "title_size": 74
  }
 }

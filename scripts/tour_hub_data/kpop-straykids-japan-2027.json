@@ -1,0 +1,63 @@
+{
+ "slug": "kpop-straykids-japan-2027",
+ "group": "kpop_straykids",
+ "series": "RUN IT JAPAN",
+ "series_long": "Stray Kids World Tour <RUN IT JAPAN>",
+ "title_core": "日本公演2027「RUN IT JAPAN」",
+ "title_venues": "日産スタジアム・ヤンマースタジアム長居",
+ "tag_kind": "スタジアム公演",
+ "lives": [
+  "kpop-straykids-nissan-stadium-2027-04",
+  "kpop-straykids-yanmar-nagai-2027-05"
+ ],
+ "checked_at": "2026-12-29",
+ "lead": "Stray Kids（スキズ）のワールドツアー「RUN IT」の日本公演が、2027年に2会場4公演、追加で開かれます。4月24日・25日が日産スタジアム（神奈川）、5月4日・5日がヤンマースタジアム長居（大阪）で、どちらもStray Kidsが初めてライブをする会場です（THE FIRST TIMES）。2026年は国立競技場・名古屋・大阪・福岡・東京ドームの10公演に、合わせて52万人が集まりました。日程と時刻、チケットの受付、会場ごとの近い宿、2026年11月の東京ドーム公演のセットリストをこのページにまとめます",
+ "nagoya_note": "日程と時刻は公式特設サイトより。公演の時間は約3時間の予定で、終わったあとは順番に外へ出る規制退場があります。雨でも開かれ、荒天のときは中止です。会場の中で傘は使えないので、レインコートを用意してください。会場にロッカーやクロークはなく、一度入ると再入場はできません。アリーナに持ち込める飲み物は水だけです。ヤンマースタジアム長居では、公演中のジャンプが禁止です。",
+ "goods": [
+  [
+   "ツアーのグッズ",
+   "公式特設サイトのグッズの欄は「COMING SOON」です（2026年12月29日時点）。販売の方法と日時は公式特設サイトで確かめてください",
+   "https://www.straykidsjapan.com/runitjapan/"
+  ]
+ ],
+ "setlists": [
+  {
+   "title": "終わった公演：Stray Kids World Tour <RUN IT>（2026年11月8日 東京ドーム 最終日）",
+   "parts": [
+    [
+     "本編",
+     "Hall of Fame／Hellevator／District 9／Side Effects／Double Knot／Back Door／MANIAC／God’s Menu／CREED／SLASH／DIVINE／Thunderous／just a little／Lonely Night／I Do／BLIND SPOT／SUIATSU／Do It／LALALALA／CEREMONY (Hip Hip Version)／Chk Chk Boom -Japanese ver.-／S-Class／RUN IT"
+    ],
+    [
+     "アンコール",
+     "Stray Kids／Phoenix／CASE 143 -Japanese ver.-／宿命／Social Path (feat. LiSA)／MIROH"
+    ],
+    [
+     "ダブルアンコール",
+     "Christmas Love (Party Version)／FAM"
+    ]
+   ],
+   "src": [
+    "Real Sound（2026年11月14日のライブレポート。本文に出てくる順・全31曲）",
+    "https://realsound.jp/2026/11/post-2583012.html"
+   ]
+  }
+ ],
+ "setlist_pending": "2027年の公演のセットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "sources": [
+  [
+   "Stray Kids公式特設サイト（RUN IT JAPAN：日程・時刻・受付・注意事項）",
+   "https://www.straykidsjapan.com/runitjapan/"
+  ],
+  [
+   "THE FIRST TIMES（追加公演の発表・2026年の日本公演の動員）",
+   "https://www.thefirsttimes.jp/news/0000916342/"
+  ],
+  [
+   "Real Sound（Stray Kids World Tour <RUN IT>（2026年11月8日 東京ドーム 最終日）のセットリスト）",
+   "https://realsound.jp/2026/11/post-2583012.html"
+  ]
+ ],
+ "first_live": "kpop-straykids-first-live",
+ "setlists_prev": true
+}

@@ -1,0 +1,463 @@
+{
+ "slug": "sweetsteady-first-live",
+ "group": "sweetsteady",
+ "name": "SWEET STEADY",
+ "kana": "スイートステディ",
+ "aka": "すいすて",
+ "color": "#e8609a",
+ "checked_at": "2026-12-29",
+ "title": "SWEET STEADY（すいすて）ライブ初参戦ガイド｜メンバーカラー・公式コール動画・本人確認・定番曲・日本武道館 2027",
+ "description": "SWEET STEADY（すいすて）のライブにはじめて行く人のために、公式サイトと大手報道で確かめたことをまとめました。初の日本武道館公演（2027年3月4日）の開場・開演の時刻、本人確認や禁止事項などの公式の決まり、メンバーとメンバーカラー、公式のコール動画「Cheering Guide」、大手報道のセットリストから定番曲、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "日本武道館",
+   "title": "SWEET STEADY 3rd ANNIVERSARY LIVE",
+   "venue_key": "nippon-budokan",
+   "dates": [
+    "2027-03-04"
+   ],
+   "open": "17:00",
+   "start": "18:30",
+   "src": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan",
+   "src_label": "SWEET STEADY公式の特設ページ"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'sweetsteady-nippon-budokan-2027-03' %}{{ p.url }}{% endif %}{% endfor %}\">SWEET STEADY 日本武道館公演 参戦ガイド（座席・アクセス・宿）</a>",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page_word": "日本武道館公演",
+ "intro": "SWEET STEADYのライブに、はじめて行く人のためのページです。日程と時刻、本人確認などの決まり、メンバーカラー、公式のコール動画、定番曲、帰りの宿までを、<strong>公式サイトと大手報道で確かめたこと</strong>だけでまとめました",
+ "entry_lead": "2027年3月4日（木）の公演は、SWEET STEADYにとって<strong>はじめての日本武道館</strong>です。チケットは電子チケットで、「プレリザーブ2次」の受付が2026年12月28日18:00から2027年1月12日23:59までと案内されています（<a href=\"https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+ "three": [
+  [
+   "全員が本人確認書類の原本を持つ",
+   "入場のときに、買った人も同伴者も本人確認がある。有効期限内の原本を用意する"
+  ],
+  [
+   "同伴者といっしょに入る",
+   "同伴者は、チケットを買った人といっしょに入場する。待ち合わせは会場に入る前に"
+  ],
+  [
+   "コールは公式の動画で予習",
+   "公式YouTubeに「Cheering Guide」というコール動画がある。笛・口笛や、タイミングを外したコールは禁止"
+  ]
+ ],
+ "three_more": {
+  "q": "使える本人確認書類は？",
+  "a": "運転免許証・パスポート・在留カード・特別永住者証明書・身体障害者手帳・マイナンバーカード（通知カードは不可）・顔写真付きクレジットカード・顔写真付き学生証で、有効期限内の原本です。スマホを持っていない子どもは、本人確認書類と、家族だとわかる公的な書類を持っていきます（公式の特設ページより）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットと身分証",
+   "電子チケットが見られるか、本人確認書類が有効期限内かを、同伴者の分も確かめる"
+  ],
+  [
+   "当日の昼",
+   "グッズ",
+   "武道館公演の販売の時間は、公式の案内を確かめる。買い方の例は<a href=\"#goods\">グッズの買い方</a>に"
+  ],
+  [
+   "{open}",
+   "開場",
+   "同伴者といっしょに入場する。本人確認があり、手荷物の検査をすることがある"
+  ],
+  [
+   "{start}",
+   "開演",
+   "客席での録音・撮影は禁止。一部のパートは、座って見るよう案内がある"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。3月4日は木曜日。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "電子チケットを入れたスマホと充電器"
+  ],
+  [
+   "id",
+   "本人確認書類（有効期限内の原本。同伴者も）"
+  ],
+  [
+   "light",
+   "ペンライト（使えるものは公式の案内で確かめる）"
+  ],
+  [
+   "pay",
+   "グッズの代金（現金かキャッシュレス）"
+  ],
+  [
+   "bag",
+   "ごみを持ち帰る袋。荷物は少なめに"
+  ]
+ ],
+ "seats_lead": "<a href=\"https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>に載っている席は、次のとおりです。",
+ "seats": [
+  [
+   "一般指定席",
+   "6歳以上はチケットが必要。5歳以下で席がいらない子どもは、保護者1人につき1人までひざの上で見られる"
+  ],
+  [
+   "アップグレード",
+   "くわしい案内は後日。アップグレードの席では、ひざの上での観覧はできない"
+  ],
+  [
+   "車椅子の人の場所",
+   "会場の車椅子スペースへの案内。チケットを買ったあと、事前に問い合わせる"
+  ]
+ ],
+ "seats_note": "武道館の1階席・2階席などのつくりは、参戦ガイドと会場ガイドにまとめています。",
+ "rules": {
+  "ng_items": [
+   "アルコール類（飲んでの入場も不可）"
+  ],
+  "ng_acts": [
+   "客席での録音・撮影",
+   "チケットの転売・譲渡、本人確認書類の貸し借り、席の交換",
+   "笛・口笛、タイミングを外したコール、必要以上に大きな声でのコール",
+   "過度なジャンプ",
+   "座り込み・集会・長い時間の滞留、お金のやり取りがある物の受け渡し"
+  ],
+  "ok": [
+   "タイミングを合わせたコール。<a href=\"#call\">公式のコール動画</a>で予習できる",
+   "グッズの交換は、節度を守って",
+   "参考：2026年8月と12月の公演では、アンコールの「ちょーだいHAPPY！」だけ撮影できた（<a href=\"https://realsound.jp/2026/08/post-2504612.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>・<a href=\"https://realsound.jp/2026/12/post-2625985.html\" target=\"_blank\" rel=\"noopener\">12月の記事</a>）。武道館公演は当日の案内で"
+  ],
+  "note": "出典：<a href=\"https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan\" target=\"_blank\" rel=\"noopener\">日本武道館公演の公式の特設ページ</a>。特典会はないと案内されています。ごみは持ち帰り、たばこは決められた場所で。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "2026年4月の幕張メッセ公演で、SWEET STEADYとしてはじめて<strong>無線で色が変わるペンライト</strong>が使われました（<a href=\"https://realsound.jp/2026/04/post-2360498.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。8月のぴあアリーナMMや12月のホールツアーでも、無線のペンライトの演出が伝えられています。<strong>日本武道館公演で使えるペンライトの案内は、2026年12月29日時点の特設ページには見つかりませんでした。</strong>買う前に公式の案内を確かめてください。",
+  "colors": [
+   [
+    "青（奥田彩友）",
+    "#3b82f6"
+   ],
+   [
+    "水色（音井結衣）",
+    "#7dd3fc"
+   ],
+   [
+    "ピンク（栗田なつか）",
+    "#f472b6"
+   ],
+   [
+    "紫（塩川莉世）",
+    "#a855f7"
+   ],
+   [
+    "オレンジ（庄司なぎさ）",
+    "#f97316"
+   ],
+   [
+    "赤（白石まゆみ）",
+    "#ef4444"
+   ],
+   [
+    "黄色（山内咲奈）",
+    "#facc15"
+   ]
+  ],
+  "note": "色の見本はイメージです。メンバーカラーの出典：<a href=\"https://www.thefirsttimes.jp/column/0000670925/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>。"
+ },
+ "members": {
+  "list": [
+   "奥田彩友",
+   "音井結衣",
+   "栗田なつか",
+   "塩川莉世",
+   "庄司なぎさ",
+   "白石まゆみ",
+   "山内咲奈"
+  ],
+  "colors": {
+   "奥田彩友": "#3b82f6",
+   "音井結衣": "#7dd3fc",
+   "栗田なつか": "#f472b6",
+   "塩川莉世": "#a855f7",
+   "庄司なぎさ": "#f97316",
+   "白石まゆみ": "#ef4444",
+   "山内咲奈": "#facc15"
+  },
+  "birth": {
+   "奥田彩友": "2001年1月7日",
+   "音井結衣": "2001年1月9日",
+   "栗田なつか": "2002年7月19日",
+   "塩川莉世": "2000年7月31日",
+   "庄司なぎさ": "2000年10月29日",
+   "白石まゆみ": "2000年12月27日",
+   "山内咲奈": "2004年2月29日"
+  },
+  "note": "2024年3月4日にデビューした、KAWAII LAB.のグループです。ファンの呼び名は「すいでぃー」。生年月日の出典：<a href=\"https://asobisystem.com/talent/sweetsteady/\" target=\"_blank\" rel=\"noopener\">アソビシステム</a>。メンバーの紹介は<a href=\"/guide/sweetsteady-profile/\">SWEET STEADYの紹介ページ</a>に。"
+ },
+ "call": {
+  "text": "公式YouTubeに、曲ごとの<strong>コール動画「Cheering Guide」</strong>があります。「SWEET STEP」「DASH!!!」「Call me, Tell me」「なんてねっ！」「ハートレスキューミー」「SWEET BLOOM」「カワイイコレクション」「すいすてたいむ」などです。幕張メッセ公演では、「いぶいぶっ！」で客席から「かわいい！」のコールが起きたと伝えられています（<a href=\"https://realsound.jp/2026/04/post-2360498.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。",
+  "memo": "公式の決まりでは、タイミングを外したコールや、必要以上に大きな声でのコールは禁止です。まず「SWEET STEP」と「DASH!!!」のコール動画を1回ずつ見ておくのがおすすめです。",
+  "channel": "SWEET STEADY 公式YouTubeチャンネル",
+  "videos": [
+   [
+    "7xITgTpJ4hM",
+    "SWEET STEP",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "gomXHymBcHQ",
+    "DASH!!!",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "J7m_Fxpjn9E",
+    "Call me, Tell me",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "DHLzrUJ8fM4",
+    "なんてねっ！",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "sJ6fqTtwq9w",
+    "SWEET BLOOM",
+    "Cheering Guide（公式のコール動画）"
+   ],
+   [
+    "TOiZaFRz_ow",
+    "Snow Sparkle",
+    "ホールツアー東京公演のライブ映像"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のレポートに出てくる、2026年の2つの単独公演（8月23日のぴあアリーナMM・12月18日のホールツアー最終公演）の曲を比べました。<strong>両方で歌われたのは13曲</strong>です。日本武道館で歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "2つの公演の両方で歌われた曲（大手報道のレポートから）",
+  "top": [
+   "SWEET STEP",
+   "なんてねっ！",
+   "ハートの魔法",
+   "ミチシルベ",
+   "なりたい私",
+   "Sweet Cafe",
+   "ぐっじょぶ！",
+   "Call me, Tell me",
+   "DASH!!!",
+   "とびきりドラマティカ",
+   "気味が悪いんだからねっ",
+   "ちょーだいHAPPY！",
+   "ファンファーレ"
+  ],
+  "two": "このうち「SWEET STEP」「Call me, Tell me」「DASH!!!」「ハートの魔法」は、8月のフェス「LuckyFes'26」でも歌われました。",
+  "sets": [
+   {
+    "title": "ホールツアー 最終公演（2026年12月18日 SGCホール有明）",
+    "parts": [
+     [
+      "本編",
+      "ダイヤモンドデイズ／とびきりドラマティカ／YAKIMOCHI／なんてねっ！／ハートレスキューミー／ハートの魔法／ミチシルベ／気味が悪いんだからねっ／いぶいぶっ！（奥田彩友・栗田なつか・白石まゆみ・山内咲奈）／SWEET BLOOM／なりたい私／Sweet Cafe／SWEET STEP／Call me, Tell me／DASH!!!／ぐっじょぶ！／Snow Sparkle"
+     ],
+     [
+      "アンコール",
+      "ちょーだいHAPPY！／ファンファーレ"
+     ]
+    ],
+    "src": [
+     "Real Sound",
+     "https://realsound.jp/2026/12/post-2625985.html",
+     "レポートに出てくる順"
+    ]
+   },
+   {
+    "title": "ぴあアリーナMM公演（2026年8月23日）",
+    "parts": [
+     [
+      "本編",
+      "すいすてたいむ／ぱじゃまぱーてぃー！／Sweet Cafe／ちょーだいHAPPY！／ぐっじょぶ！／カワイイコレクション／なりたい私／おねがいペンタス／気味が悪いんだからねっ／ガーベラの花のように／ミチシルベ／とびきりドラマティカ／Melodies／新世界クレッシェンド／ファンファーレ／DASH!!!／Call me, Tell me／なんてねっ！／ハートの魔法／SWEET STEP"
+     ],
+     [
+      "アンコール",
+      "ちょーだいHAPPY！／始まりの合図"
+     ]
+    ],
+    "src": [
+     "Real Sound",
+     "https://realsound.jp/2026/08/post-2504612.html",
+     "レポートに出てくる順"
+    ]
+   },
+   {
+    "title": "フェス「LuckyFes'26」（2026年8月8日）",
+    "parts": [
+     [
+      "全曲",
+      "始まりの合図／Call me, Tell me／おねがいペンタス／DASH!!!／YAKIMOCHI／ワガママ／ハートの魔法／SWEET BLOOM／SWEET STEP"
+     ]
+    ],
+    "src": [
+     "BARKS",
+     "https://barks.jp/news/1082027/",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた2026年のライブの様子です。",
+ "past": [
+  [
+   "はじめてのホールツアー（最終公演 2026年12月18日）",
+   "全4公演のツアー。スノードームをテーマにしたセットで、最終公演には質問に答えるコーナーもあった",
+   "Real Sound",
+   "https://realsound.jp/2026/12/post-2625985.html"
+  ],
+  [
+   "ぴあアリーナMM（2026年8月23日）",
+   "はじめての単独アリーナ公演で、約7500人が集まった。トロッコで客席の近くへ。日本武道館公演は、この日にサプライズで発表された",
+   "Real Sound",
+   "https://realsound.jp/2026/08/post-2504612.html"
+  ],
+  [
+   "2周年公演（2026年4月 幕張メッセ）",
+   "本編で、そのときの持ち曲をすべて披露。無線のペンライトを使ったのはこの公演がはじめて",
+   "Real Sound",
+   "https://realsound.jp/2026/04/post-2360498.html"
+  ]
+ ],
+ "album": {
+  "title": "SWEET STEP",
+  "text": "アルバムは、2026年12月29日時点の公式サイトの作品の一覧にはまだありません。予習には、2026年3月25日に出た3枚目のシングル『SWEET STEP』があります（<a href=\"https://sweetsteady.asobisystem.com/discography/detail/7531/\" target=\"_blank\" rel=\"noopener\">公式サイト</a>）。",
+  "tracks": [
+   "SWEET STEP",
+   "カワイイコレクション",
+   "Melodies",
+   "Sweet Cafe（初回限定盤）",
+   "おねがいペンタス（SWEET STEADY盤）",
+   "ハートの魔法（通常盤）"
+  ],
+  "live_songs": [
+   "SWEET STEP",
+   "Sweet Cafe（初回限定盤）",
+   "ハートの魔法（通常盤）"
+  ],
+  "note": "最初の3曲は、どの形態にも入っています。印のついた曲は、2026年12月18日のホールツアー最終公演で歌われた曲です（<a href=\"https://realsound.jp/2026/12/post-2625985.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。"
+ },
+ "goods": [
+  [
+   "日本武道館公演のグッズ",
+   "2026年12月29日時点では案内が見つかりませんでした。公式サイトで確かめてください"
+  ],
+  [
+   "参考：12月18日の公演では",
+   "開場の前に先行販売があり、その時間はチケットがなくても買えた。開場中と終演後も販売。支払いは現金とキャッシュレス（<a href=\"https://sweetsteady.asobisystem.com/news/detail/99141\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ],
+  [
+   "ホールツアーのグッズの通販",
+   "2027年1月3日23:59までの受付。発送は2月上旬〜中旬ごろの予定（<a href=\"https://sweetsteady.asobisystem.com/news/detail/100192\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）"
+  ]
+ ],
+ "fc_note": "公式ファンクラブは「SWEET STEADY OFFICIAL FANCLUB」です。日本武道館公演のファンクラブ先行（受付は終了）は、申し込む人も同行者も会員が必須で、公演日まで会員を続ける必要があります（<a href=\"https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+ "official_links": [
+  [
+   "日本武道館公演の特設ページ",
+   "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan",
+   "日程・受付・注意事項"
+  ],
+  [
+   "チケット情報のまとめ",
+   "https://sweetsteady.asobisystem.com/news/detail/43699",
+   "新しい受付が出たらここで確かめる"
+  ],
+  [
+   "SWEET STEADY公式ショップ",
+   "https://asobisystem.shop/shops/sweet-steady",
+   "グッズの通販"
+  ],
+  [
+   "SWEET STEADY公式YouTube",
+   "https://www.youtube.com/@SWEET_STEADY",
+   "コール動画・ライブ映像"
+  ]
+ ],
+ "stay_text": "日本武道館の公演は2027年3月4日（木）18:30開演です。平日の夜の公演で、終演の時刻は発表されていません。遠くから行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。SWEET STEADYは、KAWAII LAB.のグループが集まる5周年のアリーナツアー（2027年1月から）もありますが、合同の公演のため、ここには載せていません。",
+ "sources": [
+  [
+   "SWEET STEADY公式（3rd ANNIVERSARY LIVE 日本武道館の特設ページ）",
+   "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan"
+  ],
+  [
+   "SWEET STEADY公式（チケット情報のまとめ）",
+   "https://sweetsteady.asobisystem.com/news/detail/43699"
+  ],
+  [
+   "SWEET STEADY公式（12月18日公演のグッズ）",
+   "https://sweetsteady.asobisystem.com/news/detail/99141"
+  ],
+  [
+   "SWEET STEADY公式（ホールツアーのグッズの通販）",
+   "https://sweetsteady.asobisystem.com/news/detail/100192"
+  ],
+  [
+   "SWEET STEADY公式（シングル『SWEET STEP』）",
+   "https://sweetsteady.asobisystem.com/discography/detail/7531/"
+  ],
+  [
+   "アソビシステム（プロフィール）",
+   "https://asobisystem.com/talent/sweetsteady/"
+  ],
+  [
+   "THE FIRST TIMES（メンバーカラー）",
+   "https://www.thefirsttimes.jp/column/0000670925/"
+  ],
+  [
+   "Real Sound（ホールツアー最終公演のレポート）",
+   "https://realsound.jp/2026/12/post-2625985.html"
+  ],
+  [
+   "Real Sound（ぴあアリーナMM公演のレポート）",
+   "https://realsound.jp/2026/08/post-2504612.html"
+  ],
+  [
+   "Real Sound（幕張メッセ公演のレポート）",
+   "https://realsound.jp/2026/04/post-2360498.html"
+  ],
+  [
+   "BARKS（LuckyFes'26のレポート）",
+   "https://barks.jp/news/1082027/"
+  ]
+ ],
+ "summary": [
+  "次の単独公演は、はじめての日本武道館。2027年3月4日（木）17:00開場・18:30開演",
+  "入場のときに全員の本人確認がある。買った人も同伴者も、有効期限内の原本が必要",
+  "客席での録音・撮影、笛・口笛、タイミングを外したコールは禁止",
+  "公式YouTubeに、曲ごとのコール動画「Cheering Guide」がある",
+  "メンバーカラーは 奥田彩友＝青・音井結衣＝水色・栗田なつか＝ピンク・塩川莉世＝紫・庄司なぎさ＝オレンジ・白石まゆみ＝赤・山内咲奈＝黄色",
+  "8月と12月の単独公演の両方で歌われたのは「SWEET STEP」など13曲"
+ ],
+ "faq": [
+  [
+   "SWEET STEADYの日本武道館公演はいつ、何時からですか？",
+   "2027年3月4日（木）、17:00開場・18:30開演です。デビュー3周年の「SWEET STEADY 3rd ANNIVERSARY LIVE」で、はじめての日本武道館公演です。"
+  ],
+  [
+   "本人確認はありますか？",
+   "あります。入場のときに、買った人も同伴者も、有効期限内の本人確認書類の原本が必要です。同伴者は買った人といっしょに入場します。"
+  ],
+  [
+   "すいすてのコールはどこで覚えられますか？",
+   "公式YouTubeに「Cheering Guide」というコール動画があります。「SWEET STEP」「DASH!!!」「Call me, Tell me」「なんてねっ！」などが見られます。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "2026年の公演では無線のペンライトが使われましたが、日本武道館公演で使えるペンライトの案内は、2026年12月29日時点の特設ページには見つかりませんでした。公式の案内を確かめてください。"
+  ],
+  [
+   "子どももチケットが必要ですか？",
+   "6歳以上は必要です。5歳以下で席がいらない子どもは、保護者1人につき1人までひざの上で見られます（アップグレードの席を除く）。"
+  ],
+  [
+   "ライブ中に撮影できますか？",
+   "客席での録音・撮影は禁止です。2026年の公演では、アンコールの「ちょーだいHAPPY！」で撮影できる時間がありました。武道館公演は、当日の案内に従ってください。"
+  ]
+ ],
+ "source_note": "SWEET STEADY公式サイト・公式YouTubeと、大手報道（Real Sound・THE FIRST TIMES・BARKS）"
+}

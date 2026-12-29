@@ -1,0 +1,517 @@
+{
+ "slug": "ilife-first-live",
+ "group": "ilife",
+ "name": "iLiFE!",
+ "kana": "アイライフ",
+ "aka": "あいらいふ",
+ "color": "#a855f7",
+ "checked_at": "2026-12-29",
+ "title": "iLiFE!（アイライフ）ライブ初参戦ガイド｜メンバーカラー・公式コール動画・撮影の決まり・定番曲・全国ツアー2027",
+ "description": "iLiFE!（アイライフ）のライブにはじめて行く人のために、公式サイトと大手報道で確かめたことをまとめました。全国ツアー「JAPANLiFE!」の日程（2027年2月20日〜4月6日）、撮影や本人確認などの公式の決まり、メンバー9人とメンバーカラー、公式のコール動画、大手報道のセットリストから定番曲、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "ゼビオアリーナ仙台",
+   "title": "iLiFE! 全国ツアー「JAPANLiFE! 2027」",
+   "venue_key": "xebio-arena-sendai",
+   "dates": [
+    "2027-02-23"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://barks.jp/news/1109772/",
+   "src_label": "BARKS",
+   "time_note": "開場・開演の時刻の案内は、まだ見つかっていません"
+  },
+  {
+   "label": "IGアリーナ",
+   "title": "iLiFE! 全国ツアー「JAPANLiFE! 2027」",
+   "venue_key": "ig-arena",
+   "dates": [
+    "2027-03-03"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://barks.jp/news/1109772/",
+   "src_label": "BARKS",
+   "time_note": "開場・開演の時刻の案内は、まだ見つかっていません"
+  },
+  {
+   "label": "Zepp Sapporo",
+   "title": "iLiFE! 全国ツアー「JAPANLiFE! 2027」",
+   "venue_key": "zepp-sapporo",
+   "dates": [
+    "2027-03-08",
+    "2027-03-09"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://barks.jp/news/1109772/",
+   "src_label": "BARKS",
+   "time_note": "開場・開演の時刻の案内は、まだ見つかっていません"
+  },
+  {
+   "label": "広島文化学園HBGホール",
+   "title": "iLiFE! 全国ツアー「JAPANLiFE! 2027」",
+   "venue_key": "hbg-hall",
+   "dates": [
+    "2027-03-12"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://barks.jp/news/1109772/",
+   "src_label": "BARKS",
+   "time_note": "開場・開演の時刻の案内は、まだ見つかっていません"
+  },
+  {
+   "label": "Zepp Fukuoka",
+   "title": "iLiFE! 全国ツアー「JAPANLiFE! 2027」",
+   "venue_key": "zepp-fukuoka",
+   "dates": [
+    "2027-03-15",
+    "2027-03-16"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://barks.jp/news/1109772/",
+   "src_label": "BARKS",
+   "time_note": "開場・開演の時刻の案内は、まだ見つかっていません"
+  },
+  {
+   "label": "GMOアリーナさいたま",
+   "title": "iLiFE! 全国ツアー「JAPANLiFE! 2027」ファイナル",
+   "venue_key": "saitama-super-arena",
+   "dates": [
+    "2027-04-06"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://mdpr.jp/news/detail/4880930",
+   "src_label": "モデルプレス",
+   "time_note": "開場・開演の時刻の案内は、まだ見つかっていません"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'ilife-japanlife-2027' %}{{ p.url }}{% endif %}{% endfor %}\">iLiFE! 全国ツアー2027「JAPANLiFE!」まとめ（日程・会場・宿）</a>",
+ "tour_page_word": "GMOアリーナさいたま公演",
+ "intro": "iLiFE!のライブに、はじめて行く人のためのページです。日程、撮影や本人確認などの決まり、メンバーカラー、公式のコール動画、定番曲、帰りの宿までを、<strong>公式サイトと大手報道で確かめたこと</strong>だけでまとめました",
+ "entry_lead": "全国ツアー「JAPANLiFE!」のファイナルは、2027年4月6日（火）のGMOアリーナさいたまです（<a href=\"https://mdpr.jp/news/detail/4880930\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。<strong>この公演の時刻・席・入場の案内は、2026年12月29日時点では見つかりませんでした。</strong>ここでは、iLiFE!が所属するHEROINESの主催公演の決まりと、2026年8月のKアリーナ横浜公演「MEGALiFE!」の公式の案内をもとにまとめています。",
+ "three": [
+  [
+   "写真付きの身分証を持つ",
+   "Kアリーナ横浜公演では、顔写真付きの公的な身分証（原本）を必ず持ってくるよう案内された。最前列などの席は全員が本人確認"
+  ],
+  [
+   "撮れるのは、案内された曲だけ",
+   "主催ライブでは、指定された1曲だけスマホで動画を撮れることがある。写真は不可。ほかの曲は撮影も録音も禁止"
+  ],
+  [
+   "コールは公式の動画で予習",
+   "公式YouTubeに、「会いにKiTE!」と「アイドルライフメガパック」のコール動画がある"
+  ]
+ ],
+ "three_more": {
+  "q": "本人確認で使える身分証は？",
+  "a": "運転免許証・パスポート・マイナンバーカード（通知カードは不可）・在留カード・特別永住者証明書・写真付きの住民基本台帳カードで、有効期限内の原本です。18歳未満で写真付きの身分証がない人は、名前と生年月日が分かる身分証で対応することがあると案内されています（iLiFE!公式サイトの本人確認の案内より）。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "公式の案内を確かめる",
+   "時刻・席・グッズの案内が出たら確かめる。身分証の有効期限も"
+  ],
+  [
+   "当日の昼",
+   "グッズ",
+   "Kアリーナ横浜公演では、時間を決めて買う事前予約制の予定と案内された。今回の買い方は公式の案内で"
+  ],
+  [
+   "{open}",
+   "入場",
+   "時刻の案内はまだ見つからない。Kアリーナ横浜公演では、同行者とそろって入場する決まりだった"
+  ],
+  [
+   "{start}",
+   "開演",
+   "時刻の案内はまだ見つからない。荷物を床や通路に置くのは禁止。撮影は案内があった曲だけ"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "4月6日は火曜日。前のKアリーナ横浜公演は約4時間だった。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "顔写真付きの身分証（有効期限内の原本。同行者も）"
+  ],
+  [
+   "light",
+   "ペンライト（明るすぎる改造品は禁止）"
+  ],
+  [
+   "phone",
+   "スマホの充電（撮影できる曲があるかも）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに。大きな荷物は駅のロッカーなどへ"
+  ]
+ ],
+ "seats_lead": "GMOアリーナさいたま公演の席の種類は、まだ見つかりませんでした。Kアリーナ横浜公演と、公式の本人確認の案内では次のとおりです（参考）。",
+ "seats": [
+  [
+   "SS・Sチケット",
+   "最前列などの席。ファンクラブの会員本人が申し込み、入場のときに全員の本人確認がある"
+  ],
+  [
+   "そのほかの席",
+   "Kアリーナ横浜公演では、場合によって本人確認をすると案内された"
+  ]
+ ],
+ "seats_note": "GMOアリーナさいたま公演の席の種類は、公式の発表を確かめてください。",
+ "rules": {
+  "ng_items": [
+   "市販されていない改造サイリウムなど、光が強すぎるもの",
+   "アルコール類（Kアリーナ横浜公演）",
+   "キャリーケースなどの大きな荷物（控えるよう案内）",
+   "フラワースタンドなどの設置物"
+  ],
+  "ng_acts": [
+   "案内のあった曲以外の撮影と、録音",
+   "お酒を飲みすぎた状態での入場",
+   "会場内での座り込み、荷物を床や通路に置くこと",
+   "チケットの転売・譲渡",
+   "周りの迷惑になる行為や、その場に合わない発言"
+  ],
+  "ok": [
+   "指定された1曲だけの動画の撮影。スマホだけで、外付けレンズ・三脚は使えない。曲がないこともある（<a href=\"https://heroines.jp/news/public/_/3pqu3jhqel5onzqd.html\" target=\"_blank\" rel=\"noopener\">HEROINES公式の撮影の案内</a>）",
+   "撮った動画を、自分で楽しむことと、SNSに投稿すること（公開の日時に指定があることがある）"
+  ],
+  "note": "出典：<a href=\"https://heroines.jp/news/public/_/m5bdsvqgiafcwcfl.html\" target=\"_blank\" rel=\"noopener\">HEROINES主催公演のライブマナー</a>・<a href=\"https://heroines.jp/news/public/_/3pqu3jhqel5onzqd.html\" target=\"_blank\" rel=\"noopener\">撮影の案内</a>・<a href=\"https://ilife-heroines.com/topics/detail/index/1988\" target=\"_blank\" rel=\"noopener\">Kアリーナ横浜公演の案内</a>。飲食物は会場ごとの決まりに従います（Kアリーナ横浜公演では、持ち込みを遠慮するよう案内）。声出しについての案内は見つかりませんでした。"
+ },
+ "penlight": {
+  "heading": "ペンライトとメンバーカラー",
+  "text": "公式のペンライトの案内は、2026年12月29日時点では見つかりませんでした。HEROINESの公演では、<strong>市販されていない改造サイリウムなど、光が強すぎるものは禁止</strong>です（<a href=\"https://heroines.jp/news/public/_/m5bdsvqgiafcwcfl.html\" target=\"_blank\" rel=\"noopener\">公式のライブマナー</a>）。2025年の日本武道館公演では、客席がメンバーカラーのペンライトで染まったと伝えられています（<a href=\"https://www.billboard-japan.com/d_news/detail/153448/2\" target=\"_blank\" rel=\"noopener\">Billboard JAPAN</a>）。",
+  "colors": [
+   [
+    "赤（心花りり）",
+    "#ef4444"
+   ],
+   [
+    "白（あいす）",
+    "#e5e7eb"
+   ],
+   [
+    "黄（福丸うさ）",
+    "#facc15"
+   ],
+   [
+    "緑（若葉のあ）",
+    "#22c55e"
+   ],
+   [
+    "青（空詩かれん）",
+    "#3b82f6"
+   ],
+   [
+    "水色（虹羽みに）",
+    "#7dd3fc"
+   ],
+   [
+    "紫（純嶺みき）",
+    "#a855f7"
+   ],
+   [
+    "オレンジ（小熊まむ）",
+    "#f97316"
+   ],
+   [
+    "ピンク（真守みゅう）",
+    "#f472b6"
+   ]
+  ],
+  "note": "色の見本はイメージです。メンバーカラーの出典：<a href=\"https://ilife-heroines.com/profile/\" target=\"_blank\" rel=\"noopener\">iLiFE!公式サイトのプロフィール</a>。"
+ },
+ "members": {
+  "list": [
+   "心花りり",
+   "あいす",
+   "福丸うさ",
+   "若葉のあ",
+   "空詩かれん",
+   "虹羽みに",
+   "純嶺みき",
+   "小熊まむ",
+   "真守みゅう"
+  ],
+  "colors": {
+   "心花りり": "#ef4444",
+   "あいす": "#e5e7eb",
+   "福丸うさ": "#facc15",
+   "若葉のあ": "#22c55e",
+   "空詩かれん": "#3b82f6",
+   "虹羽みに": "#7dd3fc",
+   "純嶺みき": "#a855f7",
+   "小熊まむ": "#f97316",
+   "真守みゅう": "#f472b6"
+  },
+  "birth": {},
+  "note": "リーダーは空詩かれん。真守みゅうは2026年6月に加入が発表されました。ファンの呼び名は「アイライファー」です。出典：<a href=\"https://ilife-heroines.com/profile/\" target=\"_blank\" rel=\"noopener\">iLiFE!公式サイト</a>。メンバーの紹介は<a href=\"/guide/ilife-profile/\">iLiFE!の紹介ページ</a>に。"
+ },
+ "call": {
+  "text": "公式YouTubeに、メンバーの自己紹介の曲<strong>「会いにKiTE!」</strong>（2026年版）と、<strong>「アイドルライフメガパック」</strong>のコール動画があります。「アイドルライフスターターパック」は、コールが曲の中に入っていて、はじめての人の入口になる曲と紹介されています（<a href=\"https://realsound.jp/2026/10/post-2565371.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>）。",
+  "memo": "まず「会いにKiTE!」のコール動画がおすすめです。9人の自己紹介の曲なので、名前と顔もいっしょに覚えられます。",
+  "channel": "iLiFE!【あいらいふ】（公式YouTubeチャンネル）",
+  "videos": [
+   [
+    "rIlafJkuStk",
+    "会いにKiTE!",
+    "コール動画（2026年版・公式）"
+   ],
+   [
+    "nRsTHcp3EwI",
+    "アイドルライフメガパック",
+    "MVのコール動画（公式）"
+   ],
+   [
+    "py4E3QpkgHM",
+    "アイドルライフメガパック",
+    "Kアリーナ横浜のライブ映像"
+   ],
+   [
+    "OBGA-zDZUG4",
+    "きゃわぽっぴんどぅー",
+    "Kアリーナ横浜のライブ映像"
+   ],
+   [
+    "0YFUVzUTBEo",
+    "#ラブコード",
+    "幕張メッセのライブ映像"
+   ],
+   [
+    "ZOymE4oRy_s",
+    "メロメラ",
+    "ライブ映像"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道に載った2つのセットリスト（2025年8月の日本武道館公演・2026年8月のフェス「LuckyFes'26」）を比べました。<strong>両方で歌われたのは6曲</strong>です。GMOアリーナさいたまで歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "武道館とフェスの両方で歌われた曲（大手報道のセットリストから）",
+  "top": [
+   "会いにKiTE!",
+   "アイドルライフスターターパック",
+   "アイドルライフエクストラパック",
+   "#ラブコード",
+   "サイクロンライフ！",
+   "メッセージ"
+  ],
+  "two": "新しい曲では「きゃわぽっぴんどぅー」が、8月のフェスと11月29日のイベント「GIFT」の両方で歌われています（BARKS・ザテレビジョン）。",
+  "sets": [
+   {
+    "title": "日本武道館公演「ONELiFE!」（2025年8月27日）",
+    "parts": [
+     [
+      "本編",
+      "初恋リバイバル／会いにKiTE!／ころころガール／Dokkoi！ロマンティック／君セン！／キュンとクラフト／ナイナイ恋煩い♡／星色トラベラー／むげんだいすき／アイドルライフスターターパック／#ラブコード／LOML／完全勝利Love＆Good／メッセージ（アレンジver）／くりてぃかる♡ぷりちー／HUNGRY!!!／キスハグ侵略者／青春のパズルは埋まらない／アイドルライフブースターパック／sweet timer／Quest x Quest／ドラマチックミライ／黄昏サイクル／ユメクライミング／ヒラリラリア／サイクロンライフ！／ライフステージ／アイドルライフエクストラパック"
+     ],
+     [
+      "アンコール",
+      "可変三連MIXをおぼえる歌／デリバリサマー／ガンバッテンダー／KiSEK!"
+     ]
+    ],
+    "src": [
+     "Billboard JAPAN",
+     "https://www.billboard-japan.com/d_news/detail/153448/2",
+     "メンバーが今と違うときの公演"
+    ]
+   },
+   {
+    "title": "フェス「LuckyFes'26」（2026年8月10日）",
+    "parts": [
+     [
+      "全曲",
+      "会いにKiTE!／きゃわぽっぴんどぅー／サイクロンライフ！／アイドルライフスターターパック／BRAVE GROOVE／#ラブコード／アイドルライフエクストラパック／メッセージ"
+     ]
+    ],
+    "src": [
+     "BARKS",
+     "https://barks.jp/news/1082428/",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられたこれまでのライブの様子です。",
+ "past": [
+  [
+   "Kアリーナ横浜「MEGALiFE!」（2026年8月26日）",
+   "約2万人の会場で、37曲を約4時間かけて披露。ライブの終盤に、メジャーデビューがサプライズで発表された",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000871734/"
+  ],
+  [
+   "フェス「LuckyFes'26」（2026年8月10日）",
+   "全8曲。「会いにKiTE!」では、観客がメンバーの名前を大きな声で呼び、「#ラブコード」ではメンバーといっしょに跳んだ",
+   "BARKS",
+   "https://barks.jp/news/1082428/"
+  ],
+  [
+   "日本武道館「ONELiFE!」（2025年8月27日）",
+   "約3時間半の公演。生バンドとの場面や、曲の間の「コールチェック」のコーナーもあった",
+   "Billboard JAPAN",
+   "https://www.billboard-japan.com/d_news/detail/153448/2"
+  ]
+ ],
+ "album": {
+  "title": "アイドルライフメガパック",
+  "text": "2027年1月11日に出る予定の、メジャーデビューシングルです（<a href=\"https://barks.jp/news/1109772/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。初回生産限定盤・通常盤と、メンバーごとの盤9種類があります。下は、初回生産限定盤と通常盤に入る3曲です。",
+  "tracks": [
+   "アイドルライフメガパック",
+   "LiMiT STRiKER!",
+   "きゃわぽっぴんどぅー"
+  ],
+  "live_songs": [],
+  "note": "メンバー盤は、はじめの2曲に加えて、メンバーが選んだ曲が1曲ずつ入ります。空詩かれん盤は「メッセージ」、若葉のあ盤は「サイクロンライフ！」、虹羽みに盤は「会いにKiTE! (2026ver.)」です。"
+ },
+ "goods": [
+  [
+   "GMOアリーナさいたま公演のグッズ",
+   "2026年12月29日時点では案内が見つかりませんでした。公式サイトで確かめてください"
+  ],
+  [
+   "参考：Kアリーナ横浜では",
+   "公演の前の日と当日に販売。混雑を減らすため、時間を決めて買う事前予約制の予定と案内された（<a href=\"https://ilife-heroines.com/topics/detail/index/1988\" target=\"_blank\" rel=\"noopener\">公式の案内</a>）"
+  ],
+  [
+   "新しい案内が出るところ",
+   "<a href=\"https://ilife-heroines.com/topics/\" target=\"_blank\" rel=\"noopener\">iLiFE!公式サイトのお知らせ</a>と、<a href=\"https://heroines.jp/\" target=\"_blank\" rel=\"noopener\">HEROINESの公式サイト</a>"
+  ]
+ ],
+ "fc_note": "公式ファンクラブはHEROINESのサイトにあり、「iLiFE!プラン」があります。ファンクラブ先行で当選したら、公演の日まで会員を続ける必要があります（<a href=\"https://heroines.jp/faq\" target=\"_blank\" rel=\"noopener\">HEROINES公式のよくある質問</a>）。",
+ "official_links": [
+  [
+   "iLiFE!公式サイトのお知らせ",
+   "https://ilife-heroines.com/topics/",
+   "公演・グッズの案内が出たらここで確かめる"
+  ],
+  [
+   "チケットの本人確認の案内",
+   "https://ilife-heroines.com/topics/detail/index/1914",
+   "対象の席・使える身分証"
+  ],
+  [
+   "HEROINES主催公演のライブマナー",
+   "https://heroines.jp/news/public/_/m5bdsvqgiafcwcfl.html",
+   "持ち込み・禁止行為"
+  ],
+  [
+   "ライブの撮影の案内",
+   "https://heroines.jp/news/public/_/3pqu3jhqel5onzqd.html",
+   "撮影できる曲の決まり"
+  ],
+  [
+   "iLiFE!公式YouTube",
+   "https://www.youtube.com/@iLiFE_official",
+   "コール動画・ライブ映像"
+  ]
+ ],
+ "stay_text": "平日の公演が多く、開演と終演の時刻はまだ分かりません。遠くから行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。このほか、沖縄（2月20日）と長野（3月25日）でも公演があります（<a href=\"https://barks.jp/news/1109772/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。",
+ "sources": [
+  [
+   "モデルプレス（全国ツアーのファイナルの日程）",
+   "https://mdpr.jp/news/detail/4880930"
+  ],
+  [
+   "BARKS（ツアーの日程・メジャーデビューシングル）",
+   "https://barks.jp/news/1109772/"
+  ],
+  [
+   "ザテレビジョン（Kアリーナ横浜公演とツアーの発表）",
+   "https://thetv.jp/news/detail/1436386/"
+  ],
+  [
+   "ザテレビジョン（「GIFT」のレポート）",
+   "https://thetv.jp/news/detail/1461704/"
+  ],
+  [
+   "THE FIRST TIMES（Kアリーナ横浜公演とメジャーデビュー）",
+   "https://www.thefirsttimes.jp/news/0000871734/"
+  ],
+  [
+   "iLiFE!公式（Kアリーナ横浜公演の案内）",
+   "https://ilife-heroines.com/topics/detail/index/1988"
+  ],
+  [
+   "iLiFE!公式（チケットの本人確認）",
+   "https://ilife-heroines.com/topics/detail/index/1914"
+  ],
+  [
+   "iLiFE!公式（プロフィール）",
+   "https://ilife-heroines.com/profile/"
+  ],
+  [
+   "HEROINES公式（主催公演のライブマナー）",
+   "https://heroines.jp/news/public/_/m5bdsvqgiafcwcfl.html"
+  ],
+  [
+   "HEROINES公式（ライブの撮影）",
+   "https://heroines.jp/news/public/_/3pqu3jhqel5onzqd.html"
+  ],
+  [
+   "HEROINES公式（よくある質問）",
+   "https://heroines.jp/faq"
+  ],
+  [
+   "Billboard JAPAN（日本武道館公演のレポート）",
+   "https://www.billboard-japan.com/d_news/detail/153448/2"
+  ],
+  [
+   "BARKS（LuckyFes'26のレポート）",
+   "https://barks.jp/news/1082428/"
+  ],
+  [
+   "Real Sound（iLiFE!の楽曲の紹介）",
+   "https://realsound.jp/2026/10/post-2565371.html"
+  ]
+ ],
+ "summary": [
+  "全国ツアー「JAPANLiFE! 2027」は、2月・3月に仙台・愛知・札幌・広島・福岡など、4月6日（火）のGMOアリーナさいたまがファイナル。時刻の案内はまだ見つからない（2026年12月29日時点）",
+  "主催ライブで撮影できるのは、案内があった1曲の動画だけ。写真は不可",
+  "光が強すぎる改造サイリウムは禁止。公式のペンライトの案内は見つからない",
+  "公式YouTubeに「会いにKiTE!」と「アイドルライフメガパック」のコール動画がある",
+  "メンバーカラーは 心花りり＝赤・あいす＝白・福丸うさ＝黄・若葉のあ＝緑・空詩かれん＝青・虹羽みに＝水色・純嶺みき＝紫・小熊まむ＝オレンジ・真守みゅう＝ピンク",
+  "2025年の日本武道館と2026年のフェスの両方で歌われたのは「会いにKiTE!」など6曲"
+ ],
+ "faq": [
+  [
+   "iLiFE!の全国ツアー2027の日程は？",
+   "沖縄 2月20日・仙台 2月23日・愛知 3月3日・札幌 3月8日と9日・広島 3月12日・福岡 3月15日と16日・長野 3月25日・さいたま 4月6日（ファイナル）です（BARKSより）。開場・開演の時刻の案内は2026年12月29日時点では見つかりませんでした。"
+  ],
+  [
+   "ライブ中に撮影できますか？",
+   "HEROINESの主催ライブでは、指定された1曲だけ、スマホで動画を撮れることがあります。写真は撮れません。撮影できる曲がない公演もあります。"
+  ],
+  [
+   "iLiFE!のコールはどこで覚えられますか？",
+   "公式YouTubeに「会いにKiTE!」（2026年版）と「アイドルライフメガパック」のコール動画があります。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "公式のペンライトの案内は見つかりませんでした。市販されていない改造サイリウムなど、光が強すぎるものは禁止です。"
+  ],
+  [
+   "本人確認はありますか？",
+   "GMOアリーナさいたま公演の案内はまだ見つかりません。2026年8月のKアリーナ横浜公演では、顔写真付きの公的な身分証を必ず持ってくるよう案内され、SS・Sチケットは全員に本人確認がありました。"
+  ],
+  [
+   "iLiFE!の読み方は？",
+   "「アイライフ」です。メンバーは9人で、ファンは「アイライファー」と呼ばれています。"
+  ]
+ ],
+ "source_note": "iLiFE!公式サイト・HEROINES公式サイト・公式YouTubeと、大手報道（モデルプレス・BARKS・ザテレビジョン・THE FIRST TIMES・Billboard JAPAN・Real Sound）"
+}

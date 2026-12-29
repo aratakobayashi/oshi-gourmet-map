@@ -51,8 +51,7 @@
    "src_label": "EBiDAN公式のお知らせ"
   }
  ],
- "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'buddiis-tokyo-garden-theater-2027-01' %}{{ p.url }}{% endif %}{% endfor %}\">BUDDiiS 東京ガーデンシアター公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'buddiis-grandcube-osaka-2027-05' %}{{ p.url }}{% endif %}{% endfor %}\">グランキューブ大阪公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'buddiis-pia-arena-mm-2027-06' %}{{ p.url }}{% endif %}{% endfor %}\">ぴあアリーナMM公演 参戦ガイド</a>",
- "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'buddiis-hall-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}\">BUDDiiS ホールツアー2027まとめ（日程・時刻・宿）</a>",
  "tour_page_word": "それぞれの公演",
  "intro": "BUDDiiS（バディーズ）のライブに、はじめて行く人のためのページです。本人確認、うちわとペンライトの決まり、公式YouTubeの「コール講座」、報道に出てくる定番曲、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。決まりは、いちばん近い東京ガーデンシアター公演のものを中心に載せています。",
  "entry_lead": "電子チケットです。会場では本人確認がある場合があるので、<strong>全員が本人確認書類の原本</strong>を持っていきます（<a href=\"https://sogotokyo.com/live_information/detail/2945\" target=\"_blank\" rel=\"noopener\">SOGO TOKYO</a>・<a href=\"https://ebidan.jp/news/detail/21138291\" target=\"_blank\" rel=\"noopener\">EBiDAN公式</a>）。",
