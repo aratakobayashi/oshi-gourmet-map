@@ -73,7 +73,7 @@ def hero(d, shows):
         f'<a class="fl-hero__next" href="#stay-{esc(s["venue_key"])}"><small>NEXT</small><b>{esc(s["label"])}</b><span>{jdate(s["dates"])}</span></a>'
         for s in shows[1:])
     return f'''<section class="fl-hero" aria-label="次の大きな公演">
-  <p class="fl-hero__k">NEXT LIVE</p>
+  <p class="fl-hero__k">{"NEXT LIVE" if nxt["dates"][-1] >= TODAY else "これまでの公演"}</p>
   <p class="fl-hero__v">{esc(nxt["label"])}</p>
   <p class="fl-hero__t">{esc(nxt["title"])}</p>
   <div class="fl-hero__days">{days}</div>
@@ -111,7 +111,7 @@ def build(gid):
     b.append('<h2 id="flow">🕓 当日の流れ</h2>')
     flow = []
     for k, t, s in d['flow']:
-        k = k.replace('{open}', nxt.get('open') or '開場').replace('{start}', nxt.get('start') or '開演')
+        k = k.replace('{open}', nxt.get('open') or '入場').replace('{start}', nxt.get('start') or '公演')
         flow.append(f'  <li><i>{esc(k)}</i><b>{esc(t)}</b><span>{s}</span></li>\n')
     b.append('<ol class="fl-flow">\n' + ''.join(flow) + '</ol>')
     b.append('<h3 class="fl-h3">持ち物チェック</h3>')

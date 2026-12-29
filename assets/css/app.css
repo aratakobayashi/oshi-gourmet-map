@@ -1023,8 +1023,8 @@ a.badge { min-height: 32px; }
 .fl-hero__k { font-size: 12px; font-weight: 700; letter-spacing: .2em; opacity: .85; }
 .fl-hero__v { font-family: var(--serif); font-size: 30px; font-weight: 700; line-height: 1.25; }
 .fl-hero__t { font-size: 13px; opacity: .95; }
-.fl-hero__days { display: flex; gap: 10px; margin: 12px 0 8px; }
-.fl-hero__days div { display: flex; align-items: baseline; gap: 4px; padding: 6px 12px; border-radius: var(--r-md); background: rgba(255,255,255,.18); }
+.fl-hero__days { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 8px; }
+.fl-hero__days div { display: flex; align-items: baseline; gap: 4px; white-space: nowrap; padding: 6px 12px; border-radius: var(--r-md); background: rgba(255,255,255,.18); }
 .fl-hero__days b { font-size: 28px; line-height: 1; } .fl-hero__days small { font-size: 13px; }
 .fl-hero__time { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; } .fl-hero__time b { font-size: 18px; }
 .fl-hero .live-cd { margin-top: 10px !important; padding: 8px 12px; border-radius: var(--r-md); background: #fff; color: var(--ink); display: inline-block; }

@@ -2,10 +2,10 @@
 layout: post
 title: ENHYPEN（エンハイフン） BLOOD SAGA IN JAPAN ドームツアー2026-2027まとめ｜東京ドーム・バンテリンドーム ナゴヤ・みずほPayPayドーム福岡・京セラドーム大阪の日程・時刻・セトリ・近くのホテル
 date: '2026-11-23'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-29'
 checked_at: '2026-12-03'
 checked_label: 公演の日程
-description: ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPAN（東京ドーム 2026年12月1日（火）・2日（水）、バンテリンドーム ナゴヤ 2026年12月26日（土）・27日（日）、みずほPayPayドーム福岡 2027年2月6日（土）・7日（日）、京セラドーム大阪 2027年2月19日（金）・20日（土））の日程と会場、会場ごとの近い宿と近くのENHYPENの聖地、公演のあとのセットリストをまとめました。日程は2026年12月3日時点の公式発表です。
+description: ENHYPEN WORLD TOUR 'BLOOD SAGA' IN JAPANの日程と会場（2026年 東京ドーム 12/1〜・バンテリンドーム ナゴヤ 12/26〜・みずほPayPayドーム福岡 2027年2/6〜・京セラドーム大阪 2027年2/19〜）、会場から近い宿、近くのENHYPENの聖地をまとめました。2026年12月3日時点の公式発表です。
 group: kpop_enhypen
 genre: ライブ
 article_type: tourhub
@@ -122,11 +122,11 @@ thumbnail: /assets/img/posts/kpop-enhypen-blood-saga-in-japan-2026/thumb.webp
 <div class="pf fl" style="--pc:#7c3aed">
 
 <section class="fl-hero" aria-label="次の公演">
-  <p class="fl-hero__k">NEXT · バンテリンドーム ナゴヤ</p>
+  <p class="fl-hero__k">NEXT · みずほPayPayドーム福岡</p>
   <p class="fl-hero__v">BLOOD SAGA</p>
   <p class="fl-hero__t">ENHYPEN WORLD TOUR &#x27;BLOOD SAGA&#x27; IN JAPAN　4会場・8公演</p>
-  <div class="fl-hero__days"><div><b>12.26</b><small>土</small></div><div><b>12.27</b><small>日</small></div></div>
-  <p class="live-cd" data-d="2026-12-26" data-e="2026-12-27"><b>公演日</b>2026年12月26日（土）・27日（日）</p>
+  <div class="fl-hero__days"><div><b>2.6</b><small>土</small></div><div><b>2.7</b><small>日</small></div></div>
+  <p class="live-cd" data-d="2027-02-06" data-e="2027-02-07"><b>公演日</b>2027年2月6日（土）・7日（日）</p>
 </section>
 
 <nav class="live-jump" aria-label="この記事の章"><a class="chip chip--area" href="#schedule">📅 日程</a><a class="chip chip--area" href="#tickets">🎫 チケット</a><a class="chip chip--area" href="#v-tokyo-dome">🏟 東京ドーム</a><a class="chip chip--area" href="#v-vantelin-dome-nagoya">🏟 バンテリンドーム ナゴヤ</a><a class="chip chip--area" href="#v-mizuho-paypay-dome">🏟 みずほPayPayドーム福岡</a><a class="chip chip--area" href="#v-kyocera-dome-osaka">🏟 京セラドーム大阪</a><a class="chip chip--area" href="#goods">🛍 グッズ</a><a class="chip chip--area" href="#setlist">🎵 セトリ</a><a class="chip chip--area" href="#prep">🔰 はじめての人へ</a></nav>
@@ -138,8 +138,8 @@ thumbnail: /assets/img/posts/kpop-enhypen-blood-saga-in-japan-2026/thumb.webp
 <ol class="tl-sched">
   <li class="is-past"><span class="tl-d"><b>12.1</b><small>火</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 16:30／開演 18:30</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
   <li class="is-past"><span class="tl-d"><b>12.2</b><small>水</small></span><span class="tl-v"><b>東京ドーム</b><small>開場 14:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'tokyo-dome' and p.live_end == '2026-12-02' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン 東京ドーム公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.26</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-27' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
-  <li><span class="tl-d"><b>12.27</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 14:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-27' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.26</b><small>土</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-27' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
+  <li class="is-past"><span class="tl-d"><b>12.27</b><small>日</small></span><span class="tl-v"><b>バンテリンドーム ナゴヤ</b><small>開場 14:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'vantelin-dome-nagoya' and p.live_end == '2026-12-27' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン バンテリンドーム ナゴヤ公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>2.6</b><small>土</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 15:00／開演 17:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>2.7</b><small>日</small></span><span class="tl-v"><b>みずほPayPayドーム福岡</b><small>開場 14:00／開演 16:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'mizuho-paypay-dome' and p.live_end == '2027-02-07' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン みずほPayPayドーム福岡公演の参戦ガイド">参戦ガイド</a></li>
   <li><span class="tl-d"><b>2.19</b><small>金</small></span><span class="tl-v"><b>京セラドーム大阪</b><small>開場 16:00／開演 18:00</small></span><a class="tl-go" href="{% for p in site.posts %}{% if p.article_type == 'live' and p.group == 'kpop_enhypen' and p.venue_key == 'kyocera-dome-osaka' and p.live_end == '2027-02-20' %}{{ p.url }}{% endif %}{% endfor %}" aria-label="エンハイフン 京セラドーム大阪公演の参戦ガイド">参戦ガイド</a></li>
