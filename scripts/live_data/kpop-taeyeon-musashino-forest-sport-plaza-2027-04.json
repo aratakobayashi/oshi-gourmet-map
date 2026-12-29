@@ -2,7 +2,7 @@
  "slug": "kpop-taeyeon-musashino-forest-sport-plaza-2027-04",
  "group": "kpop_taeyeon",
  "tour": "TAEYEON CONCERT – F.L.Y. in Tokyo",
- "official_url": "https://barks.jp/news/1105210/",
+ "official_url": "https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU=",
  "checked_at": "2026-12-10",
  "sources": [
   {
@@ -38,6 +38,14 @@
    "who": "SMTOWN OFFICIAL JAPAN にログインできる人（同行者は会員でなくてよい）",
    "what": "全席指定。1人1公演1申し込み2枚まで",
    "url": "https://barks.jp/news/1105210/"
+  },
+  {
+   "name": "一般先行受付（抽選）",
+   "start": "2026-12-07T18:00",
+   "end": "2026-12-21T23:59",
+   "who": "だれでも（ticket board への会員登録（無料）が必要。チケットを分けてもらう人も登録する）",
+   "what": "全席指定。1人1公演1申し込み2枚まで。電子チケットだけの受付で、プレミアムシートの対象外",
+   "url": "https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU="
   },
   {
    "name": "プレミアムシート（アップグレード）抽選受付",

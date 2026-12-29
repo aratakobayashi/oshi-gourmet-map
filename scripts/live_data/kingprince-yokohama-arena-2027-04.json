@@ -1,7 +1,7 @@
 {
  "slug": "kingprince-yokohama-arena-2027-04",
  "group": "kingprince",
- "tour": "King & Prince LIVE TOUR 2027",
+ "tour": "King & Prince LIVE TOUR 2027 FUSION",
  "official_url": "https://www.yokohama-arena.co.jp/event/2027-04",
  "checked_at": "2026-12-20",
  "sources": [
@@ -12,6 +12,10 @@
   {
    "label": "モデルプレス（ツアーの発表）",
    "url": "https://mdpr.jp/music/detail/4867787"
+  },
+  {
+   "label": "THE FIRST TIMES（ツアーのタイトルと、チケットの申し込みの開始）",
+   "url": "https://www.thefirsttimes.jp/news/0000937303/"
   }
  ],
  "venue_key": "yokohama-arena",

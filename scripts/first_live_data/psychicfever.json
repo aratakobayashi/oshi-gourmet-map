@@ -1,0 +1,509 @@
+{
+ "slug": "psychicfever-first-live",
+ "group": "psychicfever",
+ "name": "PSYCHIC FEVER",
+ "kana": "サイキックフィーバー",
+ "aka": "サイキックフィーバー",
+ "color": "#ea580c",
+ "checked_at": "2026-12-29",
+ "title": "PSYCHIC FEVER（サイキックフィーバー）ライブ初参戦ガイド｜フラッグライト・応援の決まり・定番曲・席・日本武道館2027",
+ "description": "PSYCHIC FEVER（サイキックフィーバー）のライブにはじめて行く人のために、LDHの公式の案内と大手報道で確かめたことをまとめました。2027年9月23日の日本武道館公演の時刻、席の種類、公式フラッグライトの10色と座席の登録、撮影や手作りグッズの決まり、3つのライブで続けて歌われた曲、予習の動画、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "日本武道館",
+   "title": "PSYCHIC FEVER 5th ANNIVERSARY LIVE 2027 \"MAVERICK\" in 日本武道館",
+   "venue_key": "nippon-budokan",
+   "dates": [
+    "2027-09-23"
+   ],
+   "open": "16:00",
+   "start": "17:00",
+   "src": "https://www.ldh-liveschedule.jp/sys/tour/48195/",
+   "src_label": "LDH LIVE SCHEDULEの公演ページ"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'psychicfever-nippon-budokan-2027-09' %}{{ p.url }}{% endif %}{% endfor %}\">PSYCHIC FEVER 日本武道館公演2027 参戦ガイド（座席・アクセス・宿）</a>",
+ "tour_page_label": "公演の日程・座席・行き方・宿は：",
+ "tour_page_word": "日本武道館公演",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'psychicfever-nippon-budokan-2027-09' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">PSYCHIC FEVER 日本武道館公演の「チケットの受付」</a>",
+ "intro": "PSYCHIC FEVER（サイキックフィーバー）のライブに、はじめて行く人のためのページです。席の種類、応援の決まり、公式フラッグライト、よく歌われる曲、予習の動画、帰りの宿まで、<strong>LDHの公式の案内と大手報道で確かめたこと</strong>だけをまとめました。次の大きなライブは、2027年9月23日（木・祝）の<strong>グループ初の日本武道館公演</strong>です。",
+ "entry_lead": "武道館公演は<strong>16:00開場・17:00開演</strong>です。6歳以上はチケットが必要で、5歳以下は入れません（<a href=\"https://www.ldh-liveschedule.jp/sys/tour/48195/\" target=\"_blank\" rel=\"noopener\">LDHの公演ページ</a>）。",
+ "three": [
+  [
+   "6歳から・1人4枚まで",
+   "6歳以上は有料、5歳以下は入れない。託児所はない。先行の申し込みは4枚まで（LDHの公演ページ）"
+  ],
+  [
+   "撮影・録音はしない",
+   "LDHのライブは、開演前や終演後も会場の中での撮影・録音が禁止。撮ってよい場面は、その場で案内がある（LDHの公式のお知らせ・Real Sound）"
+  ],
+  [
+   "フラッグライトは席を登録",
+   "公式フラッグライトは、アプリに席番号を入れると演出に合わせて光ることがある。登録は公演の前日から（公式アプリの案内）"
+  ]
+ ],
+ "three_more": {
+  "q": "車椅子で行くときは？",
+  "a": "チケットを買ったあと、公演の1週間前までに問い合わせ先（キョードー東京）へ連絡します。介助が必要な人には、付き添いが1人まで一緒に入れます。付き添いの人もチケットが必要です。車椅子のエリアには定員があります（LDHの公演ページ）。"
+ },
+ "flow": [
+  [
+   "2027年2月8日〜",
+   "チケットの先行",
+   "ファンクラブの先行は2月14日まで。そのあとEXILE TRIBEのファンクラブ・ローソンチケットなどの先行が続く。<a href=\"{% for p in site.posts %}{% if p.slug == 'psychicfever-nippon-budokan-2027-09' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">受付の一覧</a>"
+  ],
+  [
+   "前日まで",
+   "アプリと席の登録",
+   "フラッグライトを使うなら専用アプリを入れておく。登録は公演の前日からできる"
+  ],
+  [
+   "{open}",
+   "開場",
+   "開場・開演の時刻は変わることがある。最寄りの九段下駅は混むことがあるので早めに"
+  ],
+  [
+   "{start}",
+   "開演",
+   "胸より高い位置に手作りグッズを上げない。撮影は案内があったときだけ"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は発表されていない。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（またはチケットの入ったスマホ）"
+  ],
+  [
+   "light",
+   "公式フラッグライトとフラッグ"
+  ],
+  [
+   "app",
+   "フラッグライトのアプリ（席の登録）"
+  ],
+  [
+   "battery",
+   "モバイルバッテリー・単4アルカリ電池"
+  ],
+  [
+   "towel",
+   "タオル（「IGNITION」で回す）"
+  ],
+  [
+   "bag",
+   "荷物は少なめに（武道館にコインロッカーはない）"
+  ]
+ ],
+ "seats_lead": "日本武道館公演の席の種類です（<a href=\"https://www.ldh-liveschedule.jp/sys/tour/48195/\" target=\"_blank\" rel=\"noopener\">LDHの公演ページ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "全席指定",
+   "ふつうの指定席。アリーナ席になることもある"
+  ],
+  [
+   "プレミアムチケット",
+   "アリーナ席の保証と、専用の入場レーンつき。ファンクラブの先行で全席指定に当たった人だけが、あとの抽選に申し込める"
+  ],
+  [
+   "プレミアムチケット（グッズ付き）",
+   "上の特典に、オリジナルグッズがつく。当日、専用の入場レーンで受け取る。中身は後日発表"
+  ],
+  [
+   "着席指定席",
+   "入ることがある席。公演のあいだ、必ず座って見る"
+  ]
+ ],
+ "seats_note": "ステージの形やライブの構成によっては、出演者や演出が見えない場合があると案内されています。プレミアムチケットの抽選に外れたときは、当たっている全席指定で見られます。",
+ "rules": {
+  "ng_items": [
+   "ほかの人の迷惑になる大きさの応援グッズ"
+  ],
+  "ng_acts": [
+   "会場の中での撮影・録音（開演前・終演後も）",
+   "撮った物をSNSなどにのせる",
+   "手作りグッズを胸より高く上げる",
+   "まわりの人が見るのをじゃまする",
+   "出待ち・入り待ち"
+  ],
+  "ok": [
+   "手作りの応援グッズを持ちこむ（高さと大きさに気をつける）",
+   "会場で案内があった場面だけの撮影（2026年4月のツアーには、撮影できるコーナーがあった）"
+  ],
+  "note": "出典：<a href=\"https://www.ldh.co.jp/info/notice/detail02.php\" target=\"_blank\" rel=\"noopener\">LDHの公式のお知らせ（応援ルール・マナー）</a>・<a href=\"https://realsound.jp/2026/05/post-2383982.html\" target=\"_blank\" rel=\"noopener\">Real Sound（撮影できたコーナー）</a>。LDHのライブ全体の決まりです。武道館公演だけの注意事項が出たら、そちらを優先してください。"
+ },
+ "penlight": {
+  "heading": "公式フラッグライト（10色）",
+  "text": "公式のライトは「OFFICIAL FLAG LIGHT/PSYCHIC FEVER ver.」。<strong>旗（フラッグ）を付け替えて使うライト</strong>で、2027年1月2日に発売予定です。フラッグは別売り。ボタンを押すたびに下の10色に変わります。公演によっては会場の側で光を動かすので、そのあいだはボタンを押しても色は変わりません。席の登録は<strong>専用アプリ「PSYCHIC FEVER FLAG LIGHT」</strong>で、公演の前日からできます。使えるかどうかは公演ごとの決まりによります。",
+  "colors": [
+   [
+    "WHITE",
+    "#ffffff"
+   ],
+   [
+    "RED",
+    "#ef4444"
+   ],
+   [
+    "GREEN",
+    "#22c55e"
+   ],
+   [
+    "BLUE",
+    "#3b82f6"
+   ],
+   [
+    "YELLOW",
+    "#facc15"
+   ],
+   [
+    "PINK",
+    "#f472b6"
+   ],
+   [
+    "ORANGE",
+    "#f97316"
+   ],
+   [
+    "LIGHT GREEN",
+    "#a3e635"
+   ],
+   [
+    "PURPLE",
+    "#8b5cf6"
+   ],
+   [
+    "LIGHT BLUE",
+    "#38bdf8"
+   ]
+  ],
+  "modes": [],
+  "note": "出典：<a href=\"https://www.exiletribestation.jp/item/detail/1_17_15726100024_1/1141\" target=\"_blank\" rel=\"noopener\">公式ショップ（OFFICIAL FLAG LIGHT）</a>・<a href=\"https://app.pikabon.com/ja/pcf-light\" target=\"_blank\" rel=\"noopener\">公式アプリの使い方</a>。色の見本はイメージです。公式のメンバーカラーの案内は見つかりませんでした。47都道府県ツアー「MAVERICK」では、赤と青に光る<a href=\"https://www.exiletribestation.jp/item/detail/1_17_15727110001_1/9999\" target=\"_blank\" rel=\"noopener\">ライトブレス</a>も売られています。"
+ },
+ "members": {
+  "list": [
+   "剣",
+   "中西椋雅",
+   "渡邉廉",
+   "JIMMY",
+   "小波津志",
+   "半田龍臣",
+   "WEESA"
+  ],
+  "colors": {},
+  "birth": {
+   "剣": "1997年4月9日",
+   "中西椋雅": "1998年6月8日",
+   "渡邉廉": "2000年2月8日",
+   "JIMMY": "2000年2月26日",
+   "小波津志": "2000年11月9日",
+   "半田龍臣": "2001年12月1日",
+   "WEESA": "2004年2月26日"
+  },
+  "note": "生年月日は<a href=\"https://thetv.jp/person/2000064479/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>の人物ページより。メンバーカラーは、公式と大手報道では見つかりませんでした。ファンの呼び名は「ForEVER」。読み方や出身は<a href=\"/guide/psychicfever-profile/\">PSYCHIC FEVERのメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "公式サイトと公式YouTubeでは、<strong>コールの案内やコール表は見つかりませんでした</strong>（2026年12月29日時点）。ライブでは「Just Like Dat」のコール＆レスポンスや大合唱、「IGNITION」のタオル回しが伝えられています（<a href=\"https://realsound.jp/2026/05/post-2383982.html\" target=\"_blank\" rel=\"noopener\">Real Sound</a>・<a href=\"https://realsound.jp/2025/07/post-2074101_2.html\" target=\"_blank\" rel=\"noopener\">Real Sound・2025年</a>）。声出しの決まりは、公演の注意事項が出たら確かめてください。",
+  "memo": "はじめてなら、公式YouTubeのライブ映像で曲の流れを見ておくのが確実です。まずは2026年のツアーのダイジェストから。",
+  "channel": "PSYCHIC FEVER",
+  "videos": [
+   [
+    "UlEgI7f-Q_8",
+    "JAPAN TOUR 2026 “THE ROOTS” ダイジェスト",
+    "Zepp Haneda 公演より"
+   ],
+   [
+    "pWifWVvHPNY",
+    "Temperature",
+    "“THE ROOTS” Zepp Haneda 公演より"
+   ],
+   [
+    "P6ywyg6-emQ",
+    "Pink Lemonade",
+    "Amazon Music Studio Tokyoでのスペシャルライブ"
+   ],
+   [
+    "8wIZekX05PU",
+    "I Got Ways",
+    "Amazon Music Studio Tokyoでのスペシャルライブ"
+   ],
+   [
+    "pnn8AaSPlGk",
+    "Just Like Dat feat. JP THE WAVY",
+    "Official Music Video"
+   ],
+   [
+    "4QhFTHu3N-c",
+    "BAKU BAKU",
+    "Official Music Video"
+   ]
+  ]
+ },
+ "setlist": {
+  "top_label": "2026年の3つのライブの報道すべてに出てくる曲",
+  "intro": "2026年4月15日のZepp Haneda、8月8日のSGCホール有明、12月21日のファンクラブのクリスマスライブ（Zepp DiverCity）のレポートを比べました。<strong>3つすべてに出てくるのは6曲</strong>です。どれも全曲のセットリストではなく、記事に出てくる曲だけです。武道館で歌われるかは分かりませんが、予習の手がかりになります。",
+  "top": [
+   "Just Like Dat feat. JP THE WAVY",
+   "Love Fire",
+   "Up and Down",
+   "IGNITION",
+   "BAKU BAKU",
+   "PROMISE"
+  ],
+  "two": "「PROMISE」は、4月のZepp Hanedaでは本編の最後、8月のSGCホール有明ではアンコールの最後に歌われました。",
+  "sets": [
+   {
+    "title": "JAPAN TOUR 2026 “THE ROOTS”（2026年4月15日 Zepp Haneda）※記事に出てくる曲",
+    "parts": [
+     [
+      "本編",
+      "SWISH DAT／Run It Back／Just Like Dat／Temperature／Pinky Swear／Cold Rain／WARRIORS／Love Fire／Best For You／Gelato／ForEVER／Wonder Woman／Paradise (New Jack Ver.)／PSYCHIC FEVER!!／Choose One／Up and Down／Highlights／Clip that!／IGNITION／BAKU BAKU／PROMISE"
+     ],
+     [
+      "アンコール",
+      "I Got Ways"
+     ]
+    ],
+    "src": [
+     "Real Sound",
+     "https://realsound.jp/2026/05/post-2383982_2.html",
+     "全曲ではありません"
+    ]
+   },
+   {
+    "title": "“THE ROOTS” 追加公演（2026年8月8日 SGCホール有明・全30曲）※記事に出てくる曲",
+    "parts": [
+     [
+      "本編",
+      "SWISH DAT／Run It Back／Just Like Dat feat. JP THE WAVY／Temperature／Pinky Swear／Cold Rain／WARRIORS／Love Fire／What's Happenin'／DOKONI／Gelato (Matcha Remix)／Nice & Slow／ForEVER／Choose One／Bitter Sweet／If You're Mine／Uh Oh／Into You／Pink Lemonade／Masterpiece／Up and Down／Highlights／IGNITION／BAKU BAKU"
+     ],
+     [
+      "アンコール（最後の曲）",
+      "PROMISE"
+     ]
+    ],
+    "src": [
+     "Billboard JAPAN",
+     "https://www.billboard-japan.com/d_news/detail/164400/2",
+     "全曲ではありません"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた2025年と2026年のライブの様子です。",
+ "past": [
+  [
+   "生バンドのツアー “THE ROOTS”（2026年4月〜）",
+   "念願だった生バンドを入れたツアー。いすに座ってしっとり聴かせるコーナーと、撮影できるコーナーがあった",
+   "Real Sound",
+   "https://realsound.jp/2026/05/post-2383982.html"
+  ],
+  [
+   "初の単独ホール公演（2026年8月8日 SGCホール有明）",
+   "全30曲。「Pink Lemonade」では、メンバー全員が1階席を歩いて回った",
+   "Billboard JAPAN",
+   "https://www.billboard-japan.com/d_news/detail/164400/2"
+  ],
+  [
+   "クリスマスライブで武道館を発表（2026年12月21日）",
+   "ファンクラブのイベント。新曲「STAR」を初めて歌い、日本武道館公演を発表した",
+   "Billboard JAPAN",
+   "https://www.billboard-japan.com/d_news/detail/168696/2"
+  ],
+  [
+   "2025年のツアー “EVOLVE”（全国5都市）",
+   "最終日のZepp Osaka Baysideでは全24曲。DJ・ラップ・ビートボックスのソロもあった",
+   "Real Sound",
+   "https://realsound.jp/2025/07/post-2074101.html"
+  ],
+  [
+   "47都道府県ツアー “MAVERICK”（2027年1月9日〜8月15日）",
+   "武道館の前に全国のライブハウスを回る。REDとBLUEの2つの内容を分けて行うのは、グループで初めて",
+   "Real Sound",
+   "https://realsound.jp/2026/10/post-2542862.html"
+  ]
+ ],
+ "album": {
+  "title": "DIFFERENT",
+  "text": "2026年7月10日に出た、4年ぶりのアルバム『DIFFERENT』です（<a href=\"https://www.billboard-japan.com/d_news/detail/161725/2\" target=\"_blank\" rel=\"noopener\">Billboard JAPAN</a>）。8月のSGCホール有明公演の後半は、このアルバムの曲が中心でした。",
+  "tracks": [
+   "If You're Mine",
+   "Masterpiece",
+   "I Got Ways",
+   "Diamond",
+   "Cinderella Pt.2",
+   "Into You",
+   "Dream Flight",
+   "Uh Oh",
+   "Pink Lemonade",
+   "Glowing"
+  ],
+  "live_songs": [
+   "If You're Mine",
+   "Masterpiece",
+   "I Got Ways",
+   "Into You",
+   "Dream Flight",
+   "Uh Oh",
+   "Pink Lemonade"
+  ],
+  "note": "「ツアーで披露」は、2026年の3つのライブと2025年のツアーの報道に出てきた曲です。クリスマスライブで初めて歌った「STAR」は2027年1月29日に出る予定の新曲で、このアルバムには入っていません。"
+ },
+ "goods": [
+  [
+   "武道館公演のグッズ",
+   "まだ発表されていません（2026年12月29日時点）"
+  ],
+  [
+   "参考：ツアー「MAVERICK」では",
+   "<a href=\"https://www.exiletribestation.jp/item?category_ids=1244\" target=\"_blank\" rel=\"noopener\">公式ショップ</a>にTシャツ・タオル・トートバッグ・フォトカード・アクリルスタンド・ライトブレスなどが並んでいます"
+  ],
+  [
+   "通販",
+   "PSYCHIC FEVERの公式グッズは、LDHの公式ショップ「EXILE TRIBE STATION ONLINE STORE」で売られています"
+  ]
+ ],
+ "fc_note": "武道館公演の最初の先行は、「PSYCHIC FEVER OFFICIAL FAN CLUB」と「PSYCHIC FEVER GLOBAL OFFICIAL FAN CLUB」の会員が対象です。申し込みの期間中にファンクラブのサイトへログインできることが条件です（LDHの公演ページ）。",
+ "official_links": [
+  [
+   "日本武道館公演のページ",
+   "https://www.ldh-liveschedule.jp/sys/tour/48195/",
+   "日程・席・チケット・注意事項"
+  ],
+  [
+   "47都道府県ツアー「MAVERICK」",
+   "https://www.ldh-liveschedule.jp/sys/tour/46271/",
+   "会場・日程"
+  ],
+  [
+   "LDH公式プロフィール",
+   "https://www.ldh.co.jp/management/psychic_fever/",
+   "プロフィール"
+  ],
+  [
+   "応援ルール・マナー",
+   "https://www.ldh.co.jp/info/notice/detail02.php",
+   "撮影・手作りグッズなど"
+  ],
+  [
+   "公式ショップ（MAVERICKのグッズ）",
+   "https://www.exiletribestation.jp/item?category_ids=1244",
+   "グッズ・ライトブレス"
+  ],
+  [
+   "フラッグライトのアプリの使い方",
+   "https://app.pikabon.com/ja/pcf-light",
+   "席の登録のしかた"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@PSYCHICFEVER",
+   "MV・ドキュメンタリー"
+  ],
+  [
+   "公式YouTube（世界向け）",
+   "https://www.youtube.com/@PSYCHICFEVER_w",
+   "ライブ映像"
+  ]
+ ],
+ "stay_text": "9月23日は木曜日の祝日で、開演は17:00です。終演の時刻は発表されていません。次の日は平日の金曜日なので、遠くから行く人は、帰りの電車の時間を先に調べるか、会場の近くに宿をとっておくと安心です。",
+ "sources": [
+  [
+   "LDH LIVE SCHEDULE（日本武道館公演：日程・席・チケット・注意事項）",
+   "https://www.ldh-liveschedule.jp/sys/tour/48195/"
+  ],
+  [
+   "LDH LIVE SCHEDULE（47都道府県ツアー「MAVERICK」）",
+   "https://www.ldh-liveschedule.jp/sys/tour/46271/"
+  ],
+  [
+   "LDH公式（応援ルール・マナー）",
+   "https://www.ldh.co.jp/info/notice/detail02.php"
+  ],
+  [
+   "EXILE TRIBE STATION ONLINE STORE（OFFICIAL FLAG LIGHT）",
+   "https://www.exiletribestation.jp/item/detail/1_17_15726100024_1/1141"
+  ],
+  [
+   "EXILE TRIBE STATION ONLINE STORE（MAVERICK ライトブレス）",
+   "https://www.exiletribestation.jp/item/detail/1_17_15727110001_1/9999"
+  ],
+  [
+   "PSYCHIC FEVER FLAG LIGHT アプリの使い方",
+   "https://app.pikabon.com/ja/pcf-light"
+  ],
+  [
+   "Real Sound（2026年4月15日 Zepp Hanedaのレポート）",
+   "https://realsound.jp/2026/05/post-2383982.html"
+  ],
+  [
+   "Billboard JAPAN（2026年8月8日 SGCホール有明のレポート）",
+   "https://www.billboard-japan.com/d_news/detail/164400/2"
+  ],
+  [
+   "Billboard JAPAN（2026年12月21日 クリスマスライブのレポート）",
+   "https://www.billboard-japan.com/d_news/detail/168696/2"
+  ],
+  [
+   "Billboard JAPAN（『DIFFERENT』の収録曲）",
+   "https://www.billboard-japan.com/d_news/detail/161725/2"
+  ],
+  [
+   "Real Sound（2025年ツアー最終日のレポート）",
+   "https://realsound.jp/2025/07/post-2074101.html"
+  ],
+  [
+   "Real Sound（ツアー「MAVERICK」の発表）",
+   "https://realsound.jp/2026/10/post-2542862.html"
+  ],
+  [
+   "ザテレビジョン（メンバーの生年月日）",
+   "https://thetv.jp/person/2000064479/"
+  ]
+ ],
+ "summary": [
+  "次の大きなライブは、2027年9月23日（木・祝）のグループ初の日本武道館公演。16:00開場・17:00開演",
+  "6歳以上はチケットが必要で、5歳以下は入れない。ファンクラブの先行は2027年2月8日〜14日",
+  "会場の中での撮影・録音は、開演前や終演後も禁止。手作りグッズは持ちこめるが、胸より高く上げない",
+  "公式フラッグライトは10色。専用アプリで席を登録すると、会場の演出に合わせて光ることがある",
+  "2026年の3つのライブの報道すべてに出てくる曲は「Just Like Dat」「PROMISE」など6曲。予習はアルバム『DIFFERENT』から"
+ ],
+ "faq": [
+  [
+   "PSYCHIC FEVERの日本武道館公演はいつですか？",
+   "2027年9月23日（木・祝）です。16:00開場・17:00開演で、時刻は変わることがあります（LDHの公演ページ、2026年12月29日確認）。"
+  ],
+  [
+   "チケットはいつから申し込めますか？",
+   "ファンクラブの先行が2027年2月8日15:00〜14日23:00、EXILE TRIBEのファンクラブの先行が2月17日〜21日、ローソンチケットとticketbookの先行が2月24日〜28日、一般発売が6月19日です（LDHの公演ページ）。"
+  ],
+  [
+   "ペンライトは何を持っていけばいいですか？",
+   "公式の「OFFICIAL FLAG LIGHT/PSYCHIC FEVER ver.」です。2027年1月2日に発売予定で、10色に光ります。フラッグは別売りです。使えるかどうかは公演ごとの決まりによります（公式ショップ）。"
+  ],
+  [
+   "メンバーカラーはありますか？",
+   "公式と大手報道では、メンバーカラーの案内は見つかりませんでした（2026年12月29日時点）。"
+  ],
+  [
+   "うちわや手作りのボードは持っていけますか？",
+   "LDHの案内では、手作りの応援グッズの持ちこみは禁止されていません。ただし、胸より高く上げることと、ほかの人の迷惑になる大きさの物を使うことは遠慮するよう案内されています。"
+  ],
+  [
+   "写真や動画は撮れますか？",
+   "会場の中での撮影・録音は、開演前や終演後も禁止です（LDHの公式のお知らせ）。2026年4月のツアーには撮影できるコーナーがありましたが、武道館にあるかは分かりません。"
+  ],
+  [
+   "子どもも入れますか？",
+   "6歳以上はチケットを買えば入れます。5歳以下は入れません。託児所はありません（LDHの公演ページ）。"
+  ],
+  [
+   "予習するならどのアルバム？",
+   "2026年7月10日に出た『DIFFERENT』です。全10曲で、8月の公演の後半はこのアルバムの曲が中心でした（Billboard JAPAN）。"
+  ]
+ ]
+}

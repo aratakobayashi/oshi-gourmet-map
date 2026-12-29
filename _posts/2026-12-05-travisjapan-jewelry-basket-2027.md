@@ -2,11 +2,11 @@
 layout: post
 title: Travis Japan（トラジャ） コンサートツアー2027「Jewelry Basket」まとめ｜横浜アリーナ・セキスイハイムスーパーアリーナ・マリンメッセ福岡A館・Aichi Sky Expo・LaLa arena TOKYO-BAY・真駒内セキスイハイムアイスアリーナ・大阪城ホール・エコパアリーナの日程・時刻・セトリ・近くのホテル
 date: '2026-12-05'
-last_modified_at: '2026-12-19'
+last_modified_at: '2026-12-29'
 checked_at: '2026-12-05'
 checked_label: 公演の日程
 src_kind: 公式発表と大手報道
-description: Travis Japan Concert Tour 2027 Jewelry Basket（横浜アリーナ 2027年1月4日（月）・5日（火）・6日（水）・7日（木）、セキスイハイムスーパーアリーナ 2027年1月16日（土）・17日（日）、マリンメッセ福岡A館 2027年2月13日（土）・14日（日）、Aichi Sky Expo 2027年2月20日（土）・21日（日）、LaLa arena TOKYO-BAY 2027年3月26日（金）・27日（土）・28日（日）、真駒内セキスイハイムアイスアリーナ 2027年4月3日（土）・4日（日）、大阪城ホール 2027年5月1日（土）・2日（日）、エコパアリーナ 2027年5月22日（土）・23日（日））の日程と会場、会場ごとの近い宿と近くのTravis Japanの聖地、公演のあとのセットリストをまとめました。日程は2026年12月5日時点の発表です。
+description: Travis Japan Concert Tour 2027 Jewelry Basketの日程と会場（2027年 横浜アリーナ 1/4〜・セキスイハイムスーパーアリーナ 1/16〜・マリンメッセ福岡A館 2/13〜・Aichi Sky Expo 2/20〜・LaLa arena TOKYO-BAY 3/26〜・真駒内セキスイハイムアイスアリーナ 4/3〜・大阪城ホール 5/1〜・エコパアリーナ 5/22〜）、会場から近い宿、近くのTravis Japanの聖地をまとめました。2026年12月5日時点の発表です。
 group: travisjapan
 genre: ライブ
 article_type: tourhub
@@ -291,7 +291,7 @@ thumbnail: /assets/img/posts/travisjapan-jewelry-basket-2027/thumb.webp
 
 <p class="note">日程と開演の時刻はBARKSの報道（セキスイハイムスーパーアリーナは会場の公式サイト）より。開場の時刻とチケットの受付は、2026年12月5日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
 
-<p class="note">日程は<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">横浜アリーナ公演の公式発表</a>・<a href="https://www.mspf.jp/grande21/index.php?action=event_show_detail&amp;event_id=1053&amp;target=event" target="_blank" rel="noopener">セキスイハイムスーパーアリーナ公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">マリンメッセ福岡A館公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">Aichi Sky Expo公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">LaLa arena TOKYO-BAY公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">真駒内セキスイハイムアイスアリーナ公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">大阪城ホール公演の公式発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">エコパアリーナ公演の公式発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
+<p class="note">日程は<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">横浜アリーナ公演の発表</a>・<a href="https://www.mspf.jp/grande21/index.php?action=event_show_detail&amp;event_id=1053&amp;target=event" target="_blank" rel="noopener">セキスイハイムスーパーアリーナ公演の発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">マリンメッセ福岡A館公演の発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">Aichi Sky Expo公演の発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">LaLa arena TOKYO-BAY公演の発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">真駒内セキスイハイムアイスアリーナ公演の発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">大阪城ホール公演の発表</a>・<a href="https://barks.jp/news/1105186/" target="_blank" rel="noopener">エコパアリーナ公演の発表</a>より（2026年12月5日時点）。変わることがあるので、行く前に公式サイトで確かめてください。チケットの値段はこのページでは扱いません（受付の日程は「チケットの受付」に）。</p>
 
 <h2 id="v-yokohama-arena">🏟 横浜アリーナ（2027年1月4日（月）・5日（火）・6日（水）・7日（木））</h2>
 

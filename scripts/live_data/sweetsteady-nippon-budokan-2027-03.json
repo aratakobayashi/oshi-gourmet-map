@@ -3,7 +3,7 @@
  "group": "sweetsteady",
  "tour": "SWEET STEADY 3rd ANNIVERSARY LIVE",
  "official_url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan",
- "checked_at": "2026-12-22",
+ "checked_at": "2026-12-29",
  "sources": [
   {
    "label": "SWEET STEADY公式（3rd ANNIVERSARY LIVE 日本武道館：日程・開場・開演・受付・注意事項）",
@@ -70,13 +70,21 @@
    "url": "https://w.pia.jp/t/sweetsteady-3rdanniversary/"
   },
   {
+   "name": "プレリザーブ2次（チケットぴあ）",
+   "start": "2026-12-28T18:00",
+   "end": "2027-01-12T23:59",
+   "who": "チケットぴあで申し込める人",
+   "what": "一般指定席（1申込2枚まで・電子チケット）",
+   "url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan"
+  },
+  {
    "name": "一般発売",
    "start": "",
    "end": "",
    "who": "",
    "what": "",
    "url": "https://sweetsteady.asobisystem.com/feature/sweetsteady_3rdanniversarylive_NipponBudokan",
-   "note": "2026年12月22日時点で公式ページに一般発売の案内はありません"
+   "note": "2026年12月29日時点で公式ページに一般発売の案内はありません"
   }
  ],
  "tickets_note": "券種は一般指定席で、1申込2枚まで、電子チケットです。アップグレード座席・VIPアップグレード券の受付は「後日案内」とされています。FC先行で買った人は、公演日までファンクラブの会員を続ける必要があります。入場のときに本人確認があり、購入者本人と同伴者の両方に有効期限内の本人確認書類（原本）が要ります。6歳以上は有料です。",

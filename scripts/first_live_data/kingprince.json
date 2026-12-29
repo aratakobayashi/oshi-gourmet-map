@@ -5,13 +5,13 @@
  "kana": "キング・アンド・プリンス",
  "aka": "キンプリ",
  "color": "#f472b6",
- "checked_at": "2026-12-08",
+ "checked_at": "2026-12-29",
  "title": "King & Prince（キンプリ）ライブ初参戦ガイド｜メンバーカラー・定番曲・予習のライブ映像・アリーナツアー2027",
- "description": "King & Prince（キンプリ）のライブにはじめて行く人のために、大手報道・会場の公式サイト・公式YouTubeで確かめたことをまとめました。『King & Prince LIVE TOUR 2027』のエコパアリーナ公演（2027年3月13日・14日）の開演時刻、メンバーとメンバーカラー、前回のドームツアーのセットリストから定番曲、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
+ "description": "King & Prince（キンプリ）のライブにはじめて行く人のために、大手報道・会場の公式サイト・公式YouTubeで確かめたことをまとめました。『King & Prince LIVE TOUR 2027 FUSION』の日程と開演時刻、メンバーとメンバーカラー、前回のドームツアーのセットリストから定番曲、予習のライブ映像、会場の近くの宿まで。入場やチケットの決まりは公式の案内で確かめてください。",
  "shows": [
   {
    "label": "エコパアリーナ",
-   "title": "King & Prince LIVE TOUR 2027",
+   "title": "King & Prince LIVE TOUR 2027 FUSION",
    "venue_key": "shizuoka-ecopa-arena",
    "dates": [
     "2027-03-13",
@@ -22,9 +22,53 @@
    "src": "https://www.ecopa.jp/event_list/detail/29638",
    "src_label": "エコパアリーナの公式サイト",
    "time_note": "3月14日は2回公演（開演13:00・18:00）"
+  },
+  {
+   "label": "横浜アリーナ",
+   "title": "King & Prince LIVE TOUR 2027 FUSION",
+   "venue_key": "yokohama-arena",
+   "dates": [
+    "2027-04-28",
+    "2027-04-29",
+    "2027-04-30"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://www.yokohama-arena.co.jp/event/2027-04",
+   "src_label": "横浜アリーナの公式サイト",
+   "time_note": "4月29日・30日は2回公演（開演13:00・18:00）"
+  },
+  {
+   "label": "LaLa arena TOKYO-BAY",
+   "title": "King & Prince LIVE TOUR 2027 FUSION",
+   "venue_key": "lala-arena-tokyo-bay",
+   "dates": [
+    "2027-06-25",
+    "2027-06-26",
+    "2027-06-27"
+   ],
+   "open": "",
+   "start": "18:00",
+   "src": "https://lalaarenatokyo-bay.com/event/3553/",
+   "src_label": "LaLa arena TOKYO-BAYの公式サイト",
+   "time_note": "6月26日は2回公演（開演13:00・18:00）、27日は開演15:00"
+  },
+  {
+   "label": "大阪城ホール",
+   "title": "King & Prince LIVE TOUR 2027 FUSION",
+   "venue_key": "osaka-jo-hall",
+   "dates": [
+    "2027-08-03",
+    "2027-08-04"
+   ],
+   "open": "",
+   "start": "13:00",
+   "src": "https://www.osaka-johall.com/event/?ym=202708",
+   "src_label": "大阪城ホールの公式サイト",
+   "time_note": "8月3日は2回公演（開演13:00・18:00）、4日は開演15:00"
   }
  ],
- "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kingprince-shizuoka-ecopa-arena-2027-03' %}{{ p.url }}{% endif %}{% endfor %}\">King & Prince エコパアリーナ公演 参戦ガイド（座席・アクセス・宿）</a>",
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kingprince-live-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}\">キンプリ ライブツアー2027「FUSION」まとめ（日程・時刻・宿）</a>",
  "tour_page_word": "アリーナ公演",
  "intro": "King & Prince（キンプリ）のライブに、はじめて行く人のためのページです。日程と時刻、メンバーとメンバーカラー、定番曲と予習のライブ映像、帰りの宿までを、<strong>大手報道・会場の公式サイト・公式YouTubeで確かめたこと</strong>だけでまとめました。『King & Prince LIVE TOUR 2027』は、約2年ぶりのアリーナツアーです（モデルプレス）。",
  "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>STARTO ENTERTAINMENTの公式の案内</strong>で確かめてください（このサイトでは公式サイトの中身を読んでいないため、大手報道と会場の公式サイトで確かめられたことだけを載せています）。",
@@ -153,7 +197,7 @@
   ]
  },
  "setlist": {
-  "intro": "大手報道のライブレポートに載った、前回のドームツアー『King & Prince DOME TOUR 2026 STARRING』東京ドーム公演（2026年2月18日）のセットリストから、アルバム『STARRING』の曲（下の「予習するなら」に）のほかの20曲を並べました。デビュー曲の「シンデレラガール」や「koi-wazurai」など、これまでの曲です。アリーナツアーで同じ曲が歌われるかは分かりませんが、予習の手がかりになります。ツアーは2027年2月に出る8枚目のアルバムを引っさげて回ります（モデルプレス）。",
+  "intro": "大手報道のライブレポートに載った、前回のドームツアー『King & Prince DOME TOUR 2026 STARRING』東京ドーム公演（2026年2月18日）のセットリストから、アルバム『STARRING』の曲（下の「予習するなら」に）のほかの20曲を並べました。デビュー曲の「シンデレラガール」や「koi-wazurai」など、これまでの曲です。アリーナツアーで同じ曲が歌われるかは分かりませんが、予習の手がかりになります。ツアーは2027年2月24日に出る8枚目のアルバム『FUSION』を引っさげて回ります（モデルプレス）。",
   "top_label": "前回のドームツアーで歌われた、アルバム『STARRING』のほかの曲（大手報道のセットリストから）",
   "top": [
    "Beating Hearts",
@@ -227,7 +271,7 @@
  ],
  "album": {
   "title": "STARRING",
-  "text": "2025年12月24日に出た7枚目のアルバム『STARRING』は、映画をテーマにしたアルバムです（<a href=\"https://barks.jp/news/1029486/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。前回のドームツアーは、このアルバムを引っさげて回りました。収録曲は次の12曲です。2027年2月に出る8枚目のアルバムの詳しい中身は、2026年12月8日時点の報道では分かっていません（<a href=\"https://mdpr.jp/music/detail/4867787\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
+  "text": "2025年12月24日に出た7枚目のアルバム『STARRING』は、映画をテーマにしたアルバムです（<a href=\"https://barks.jp/news/1029486/\" target=\"_blank\" rel=\"noopener\">BARKS</a>）。前回のドームツアーは、このアルバムを引っさげて回りました。収録曲は次の12曲です。2027年2月24日には、8枚目のアルバム『FUSION』が出ます。リード曲は「王道」で、2人のソロ曲も入ります（<a href=\"https://mdpr.jp/music/detail/4901554\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。",
   "tracks": [
    "Theater",
    "Sunset",
@@ -315,11 +359,15 @@
   [
    "BARKS（7thアルバム『STARRING』の収録曲）",
    "https://barks.jp/news/1029486/"
+  ],
+  [
+   "モデルプレス（8thアルバム『FUSION』の収録内容）",
+   "https://mdpr.jp/music/detail/4901554"
   ]
  ],
  "summary": [
-  "エコパアリーナ公演は2027年3月13日（土）開演18:00、14日（日）は2回公演で開演13:00・18:00（エコパアリーナの公式サイト）。開場の時刻は公式の案内で",
-  "『King & Prince LIVE TOUR 2027』は約2年ぶりのアリーナツアー。2027年2月に出る8枚目のアルバムを引っさげて回る（モデルプレス）",
+  "会場の公式サイトで確かめられた公演は、エコパアリーナ（3月13日・14日）・横浜アリーナ（4月28日〜30日）・LaLa arena TOKYO-BAY（6月25日〜27日）・大阪城ホール（8月3日・4日）。開場の時刻は公式の案内で",
+  "『King & Prince LIVE TOUR 2027 FUSION』は約2年ぶりのアリーナツアー。2027年2月24日に出る8枚目のアルバム『FUSION』を引っさげて回る（モデルプレス）",
   "メンバーカラーは 永瀬廉＝漆黒・髙橋海人＝ひまわりイエロー（モデルプレス）",
   "前回のドームツアー『STARRING』東京ドーム公演は全32曲。公式YouTubeにライブ映像",
   "入場・チケット・会場での決まりは、STARTO ENTERTAINMENTの公式の案内で確かめる"
@@ -335,7 +383,7 @@
   ],
   [
    "予習するならどの曲？",
-   "前回のドームツアーは、7枚目のアルバム『STARRING』の12曲をすべて歌いました。デビュー曲の「シンデレラガール」や「koi-wazurai」なども歌われています。今回のツアーは2027年2月に出る8枚目のアルバムを引っさげて回ります（モデルプレス）。"
+   "前回のドームツアーは、7枚目のアルバム『STARRING』の12曲をすべて歌いました。デビュー曲の「シンデレラガール」や「koi-wazurai」なども歌われています。今回のツアーは2027年2月24日に出る8枚目のアルバム『FUSION』を引っさげて回ります（モデルプレス）。"
   ],
   [
    "コールはありますか？",
@@ -343,13 +391,12 @@
   ],
   [
    "ほかの会場の日程は？",
-   "2026年12月8日時点では、ほかの会場の日程は大手報道・会場の公式サイトで確かめられていません。STARTO ENTERTAINMENTの公式の案内で確かめてください。"
+   "横浜アリーナ（2027年4月28日〜30日）・LaLa arena TOKYO-BAY（6月25日〜27日）・大阪城ホール（8月3日・4日）の公演が、会場の公式サイトに載っています。ほかの会場は、2026年12月29日時点で大手報道・会場の公式サイトで確かめられていません。STARTO ENTERTAINMENTの公式の案内で確かめてください。"
   ],
   [
    "チケットや入場の決まりは？",
    "このサイトでは大手報道と会場の公式サイトで確かめられたことだけを載せていて、チケットの受付・入場・持ち込みの決まりは確かめられませんでした（2026年12月8日時点）。STARTO ENTERTAINMENTの公式の案内で確かめてください。"
   ]
  ],
- "source_note": "大手報道（モデルプレス・BARKS）・エコパアリーナの公式サイトと公式YouTube",
- "tour_page_label": "公演の日程・時刻・座席・行き方・宿は："
+ "source_note": "大手報道（モデルプレス・BARKS）・エコパアリーナの公式サイトと公式YouTube"
 }

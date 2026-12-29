@@ -43,10 +43,9 @@
    "time_note": "4月28日は開場13:00・開演16:00"
   }
  ],
- "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-bts-sapporo-dome-2027-03' %}{{ p.url }}{% endif %}{% endfor %}\">BTS 大和ハウス プレミストドーム（札幌ドーム）公演 参戦ガイド</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-bts-national-stadium-2027-04' %}{{ p.url }}{% endif %}{% endfor %}\">BTS MUFGスタジアム（国立競技場）公演 参戦ガイド</a>",
- "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-bts-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}\">BTS 日本公演2027まとめ（札幌ドーム・国立競技場の日程・チケット・宿）</a>",
  "tour_page_word": "公演",
- "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-bts-sapporo-dome-2027-03' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">BTS 札幌ドーム公演の「チケットの受付」</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-bts-national-stadium-2027-04' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">国立競技場公演の「チケットの受付」</a>",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-bts-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">BTS 日本公演2027まとめ「チケットの受付」</a>",
  "matome_url": "/articles/2026/10/18/kpop-bts-gourmet-matome/",
  "source_note": "HYBE JAPANの公演ページ・BTS日本公式サイト・Weverse Shop・公式YouTubeと、大手報道のライブレポート",
  "intro": "BTSの日本のライブに、はじめて行く人のためのページです。チケットの受け取りから入場、本人確認、席の種類、応援グッズの決まり、ペンライト、応援方法、グッズ、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。",

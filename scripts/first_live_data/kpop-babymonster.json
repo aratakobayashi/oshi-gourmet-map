@@ -1,0 +1,435 @@
+{
+ "slug": "kpop-babymonster-first-live",
+ "group": "kpop_babymonster",
+ "name": "BABYMONSTER",
+ "kana": "ベイビーモンスター",
+ "aka": "ベビモン",
+ "color": "#e11d48",
+ "checked_at": "2026-12-29",
+ "title": "BABYMONSTER（ベビモン）ライブ初参戦ガイド｜ペンライト・スマチケ・席の種類・セトリ・2027年さいたま公演",
+ "description": "BABYMONSTER（ベビモン）のライブにはじめて行く人のために、公式の案内と大手報道で確かめたことをまとめました。2027年4月24日・25日のGMOアリーナさいたま公演の開場・開演、スマホのチケットと本人確認、席の種類、会場の決まり、公式ペンライト、2026年の京セラドーム大阪公演のセットリスト、予習の動画、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "GMOアリーナさいたま",
+   "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] ENCORE IN JAPAN",
+   "venue_key": "saitama-super-arena",
+   "dates": [
+    "2027-04-24",
+    "2027-04-25"
+   ],
+   "open": "16:00",
+   "start": "18:00",
+   "src": "https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/",
+   "src_label": "BABYMONSTER日本公式の特設ページ"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-babymonster-saitama-super-arena-2027-04' %}{{ p.url }}{% endif %}{% endfor %}\">BABYMONSTER（ベビモン） GMOアリーナさいたま公演 参戦ガイド</a>",
+ "tour_page_label": "公演の日程・時刻・座席・行き方・宿は：",
+ "tour_page_word": "アリーナ公演",
+ "ticket_link": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-babymonster-saitama-super-arena-2027-04' %}{{ p.url }}{% endif %}{% endfor %}#tickets\">BABYMONSTER GMOアリーナさいたま公演「チケットの受付」</a>",
+ "source_note": "BABYMONSTER日本公式サイト・公式YouTubeと、大手報道の記事",
+ "intro": "BABYMONSTER（ベビモン）のライブに、はじめて行く人のためのページです。スマホのチケットと本人確認、席の種類、会場の決まり、ペンライト、前回のセットリスト、グッズ、帰りの宿まで、<strong>公式の案内と大手報道で確かめたこと</strong>だけをまとめました。次の日本公演は、2026年の日本ツアーのアンコール公演です",
+ "entry_lead": "チケットは、スマートフォンで見せる電子チケット<strong>「スマチケ」</strong>（イープラス）です。申し込みもスマートフォンからだけで、自分の名前のイープラスのアカウントを使います。入場のときと入場のあとに、本人確認をされることがあります（<a href=\"https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>）。",
+ "three": [
+  [
+   "スマチケと身分証を用意",
+   "チケットはスマホの「スマチケ」。本人確認があるので、顔写真付きの身分証の現物も持っていく"
+  ],
+  [
+   "ペンライトは公式のもの",
+   "「OFFICIAL LIGHT STICK」がある。2026年のツアーでは、公式以外の光る応援グッズは禁止だった"
+  ],
+  [
+   "予習は「CHOOM」の曲から",
+   "2026年9月の京セラドーム公演で歌われた曲が、いちばんの手がかりになる"
+  ]
+ ],
+ "three_more": {
+  "q": "本人確認に使える身分証は？",
+  "a": "公式の案内では、顔写真付きの学生証・パスポート・顔写真付きのマイナンバーカード・運転免許証・顔写真付きのクレジットカード・在留カード・写真付きの障害者手帳のうち、どれか1点です。コピーや期限切れのものは使えません。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "スマチケとペンライトの準備",
+   "スマチケがスマホで見られるか、身分証の期限が切れていないかを確かめる。ペンライトの電池も新しいものに"
+  ],
+  [
+   "{open}",
+   "開場",
+   "本人確認は声をかけられた人がその場で受ける。すぐ出せるところに身分証を"
+  ],
+  [
+   "{start}",
+   "開演",
+   "スマホなどでの録音・録画は禁止。応援グッズは胸の高さまで（2026年のツアーの決まり）"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終演の時刻は未発表。前回の京セラドーム公演は約3時間だった。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "phone",
+   "スマートフォン（スマチケ・充電）"
+  ],
+  [
+   "id",
+   "顔写真付きの身分証（現物・期限内）"
+  ],
+  [
+   "light",
+   "公式ペンライト（OFFICIAL LIGHT STICK）"
+  ],
+  [
+   "battery",
+   "ペンライトの電池（新しい単4電池）"
+  ],
+  [
+   "battery2",
+   "モバイルバッテリー（チケットがスマホに入るため）"
+  ]
+ ],
+ "seats_lead": "2027年4月の公演の席の種類です（<a href=\"https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>より。値段はこのページでは扱いません）。",
+ "seats": [
+  [
+   "BABYMON SEAT",
+   "アリーナ前方かステージの近く。2つの会員（MONSTIEZ (JP)・MONSTIEZ MOBILE (JP)）の両方に入っている人だけのアップグレード席で、同行者も同じ条件。入場のときに全員の本人確認がある"
+  ],
+  [
+   "YG FAMILY SEAT",
+   "アリーナ席が約束されるアップグレード席。申し込む人だけが会員ならよい"
+  ],
+  [
+   "一般指定席",
+   "アリーナ後方かスタンドの席"
+  ],
+  [
+   "着席指定席",
+   "スタンド前方の列。公演中はずっと座って見る"
+  ],
+  [
+   "WELCOME SEAT",
+   "はじめて来る人のための席。数に限りがあり、後ろのほうのエリア"
+  ],
+  [
+   "2DAYS TICKET",
+   "2日間の一般指定席。オリジナルグッズつきで、会場で受け取る"
+  ]
+ ],
+ "seats_note": "チケットは1人1公演4枚まで。3歳以上はチケットが必要です。3歳未満は入場できますが、席を使うときはチケットが要ります。アップグレードの受付は、BABYMON SEATが2027年1月中旬、YG FAMILY SEATが2月中旬の予定です。",
+ "rules": {
+  "ng_items": [
+   "録音・録画の機材",
+   "アルコール（2026年のツアー）",
+   "公式以外の光る応援グッズ・電子ボード（2026年のツアー）",
+   "まわりの迷惑になる大きさの応援グッズ（2026年のツアー）",
+   "メンバーの写真を使った手作りのボード・うちわ・スローガン（2026年のツアー）",
+   "プレゼント・花・手紙（2026年のツアー）"
+  ],
+  "ng_acts": [
+   "撮影・録音・録画・配信",
+   "チケットを転売する",
+   "お酒を飲んで入場する（2026年のツアー）",
+   "応援グッズを胸より高く上げる（2026年のツアー）",
+   "出待ち・追いかけ、会場のまわりでの徹夜（2026年のツアー）"
+  ],
+  "ok": [
+   "BABYMON SEATのほかは、会員でない人もいっしょに行ける",
+   "車いすの人は指定のエリアで見られる（先に問い合わせ先へ連絡）"
+  ],
+  "note": "出典：<a href=\"https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/\" target=\"_blank\" rel=\"noopener\">2027年の公演の特設ページ</a>・<a href=\"https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/\" target=\"_blank\" rel=\"noopener\">2026年の日本ツアーの特設ページ</a>（注意事項）。「2026年のツアー」と書いたものは前回の決まりです。2027年の公演のこまかい注意事項は、2026年12月29日時点では見つかりません。大きな髪飾りをつける人は、後ろの人が見えるように気をつけてほしいという案内もありました。"
+ },
+ "penlight": {
+  "heading": "ペンライト（OFFICIAL LIGHT STICK）",
+  "text": "公式のペンライトは「BABYMONSTER OFFICIAL LIGHT STICK」です。指輪の形の「OFFICIAL RING LIGHT」（RED・WHITE・PINK）もあります（<a href=\"https://yg-babymonster-official.jp/news/goods/2305/\" target=\"_blank\" rel=\"noopener\">公式のグッズのお知らせ</a>）。2026年9月の京セラドーム大阪公演では、会場のペンライトの色が無線で自動で変わる演出がありました（<a href=\"https://yg-babymonster-official.jp/news/live-event/2723/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。<strong>2027年の公演でも同じ演出があるかは、2026年12月29日時点では案内が見つかりません。</strong>",
+  "colors": [],
+  "modes": [
+   "京セラドーム公演：アプリ「BABYMONSTER LIGHT STICK」で、その日の座席を登録",
+   "京セラドーム公演：登録は会場に着く前に、家などですませる",
+   "京セラドーム公演：開場から終わりまでは自動で光り、自分では色を変えられない",
+   "電池は新しいアルカリの単4電池を3本。同じブランドでそろえる"
+  ],
+  "note": "出典：<a href=\"https://yg-babymonster-official.jp/news/live-event/2723/\" target=\"_blank\" rel=\"noopener\">2026年9月の無線ペンライトのお知らせ</a>。座席の登録は公演の日ごとにします。2027年の案内が出たら、そちらを見てください。"
+ },
+ "members": {
+  "list": [
+   "RUKA（ルカ）",
+   "PHARITA（パリタ）",
+   "ASA（アサ）",
+   "AHYEON（アヒョン）",
+   "RAMI（ラミ）",
+   "RORA（ローラ）",
+   "CHIQUITA（チキータ）"
+  ],
+  "colors": {},
+  "birth": {
+   "RUKA（ルカ）": "2002年3月20日",
+   "PHARITA（パリタ）": "2005年8月26日",
+   "ASA（アサ）": "2006年4月17日",
+   "AHYEON（アヒョン）": "2007年4月11日",
+   "RAMI（ラミ）": "2007年10月17日",
+   "RORA（ローラ）": "2008年8月14日",
+   "CHIQUITA（チキータ）": "2009年2月17日"
+  },
+  "note": "7人組です（<a href=\"https://yg-babymonster-official.jp/profile/\" target=\"_blank\" rel=\"noopener\">公式プロフィール</a>）。RAMIは2025年に活動を休むことが発表され、同じ年の10月のミニアルバム『WE GO UP』からは6人で活動しています（<a href=\"https://www.thefirsttimes.jp/news/0000685974/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。2026年9月の京セラドーム公演も6人でした。メンバーカラーは、公式サイトと報道では見つかりませんでした。ファンの呼び名は「MONSTIEZ」です（<a href=\"https://www.thefirsttimes.jp/column/0000542208/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。くわしくは<a href=\"/guide/kpop-babymonster-profile/\">BABYMONSTERの紹介ページ</a>へ。"
+ },
+ "call": {
+  "text": "K-POPのライブでは、曲に合わせて声を出す<strong>応援法（ファンチャント）</strong>があります。BABYMONSTERの公式の応援法の動画は、確かめた範囲では<strong>見つかりませんでした</strong>。2026年の京セラドーム公演では「DRIP」「Love In My Heart」を会場のみんなで歌い、「SUGAR HONEY ICE TEA」ではメンバーのかけ声に客席が答えました（<a href=\"https://www.thefirsttimes.jp/report/0000887601/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>・<a href=\"https://thetv.jp/news/detail/1443346/\" target=\"_blank\" rel=\"noopener\">ザテレビジョン</a>）。",
+  "memo": "はじめてなら、会場で歌ったり声を出したりした「DRIP」「SUGAR HONEY ICE TEA」「Love In My Heart」の3曲を先に聴いておくと、いっしょに楽しみやすいです。",
+  "channel": "BABYMONSTER",
+  "videos": [
+   [
+    "cxhqqpVk65Q",
+    "DRIP",
+    "公式のパフォーマンス映像。前回は会場で大合唱"
+   ],
+   [
+    "SsuCimm5BIU",
+    "SUGAR HONEY ICE TEA",
+    "公式のパフォーマンス映像。前回はかけ声のやりとり"
+   ],
+   [
+    "1kXLsrun51s",
+    "Love In My Heart",
+    "公式MV。前回はアンコールで大合唱"
+   ],
+   [
+    "wqSHogLRtJI",
+    "CHOOM",
+    "ツアーの名前になった曲のパフォーマンス映像"
+   ],
+   [
+    "o9V8HrgJgIg",
+    "WE GO UP",
+    "前回の1曲目"
+   ],
+   [
+    "FinTVHCeYBo",
+    "BATTER UP",
+    "スタジアムで歌うパフォーマンス映像"
+   ],
+   [
+    "aG9S0sRfO18",
+    "Really Like You",
+    "ライブ「LOVE MONSTERS」のステージ"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "同じツアーの日本公演、2026年9月23日の京セラドーム大阪で歌われた曲です（ザテレビジョンのセットリストから。ソロとメドレー、リミックスは下の一覧に）。2027年4月のアンコール公演で同じ曲になるとは限りません。",
+  "top_label": "2026年9月の京セラドーム大阪公演で歌われた曲（大手報道から）",
+  "top": [
+   "WE GO UP",
+   "CHOOM",
+   "BATTER UP",
+   "DRIP",
+   "MOON",
+   "CLIK CLAK",
+   "SHEESH",
+   "PSYCHO",
+   "LOCKED IN",
+   "Really Like You",
+   "BILLIONAIRE",
+   "FOREVER",
+   "WILD",
+   "I LIKE IT",
+   "HOT SAUCE",
+   "SUGAR HONEY ICE TEA",
+   "SUPA DUPA LUV",
+   "Ghost",
+   "Love In My Heart"
+  ],
+  "two": "このほかに6人それぞれのソロがありました。「WE GO UP」「FOREVER」「HOT SAUCE」は、この日のダブルアンコールでもう一度歌われています。",
+  "sets": [
+   {
+    "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN（2026年9月23日 京セラドーム大阪）",
+    "parts": [
+     [
+      "本編",
+      "WE GO UP／CHOOM／BATTER UP／DRIP／MOON／CLIK CLAK／SHEESH／PSYCHO／HAVANA（RORA）／TEMPLE（ASA）／SUPER BASS（PHARITA）／BUTTONS + WORTH IT（CHIQUITA）／RATATA（RUKA）／PROBLEM（AHYEON）／Stuck In The Middle + Love, Maybe + DREAM／LOCKED IN／Really Like You／BILLIONAIRE／FOREVER／WILD／I LIKE IT／HOT SAUCE／SUGAR HONEY ICE TEA"
+     ],
+     [
+      "アンコール",
+      "SUPA DUPA LUV／Ghost／Love In My Heart／BATTER UP (Remix)／SHEESH (Remix)／SUGAR HONEY ICE TEA (Remix)"
+     ],
+     [
+      "ダブルアンコール",
+      "WE GO UP／FOREVER／HOT SAUCE"
+     ]
+    ],
+    "src": [
+     "ザテレビジョン",
+     "https://thetv.jp/news/detail/1443346/p3/",
+     ""
+    ]
+   }
+  ]
+ },
+ "past_lead": "2026年の日本ツアーと、最後の京セラドーム大阪公演について、大手報道で伝えられたことです。",
+ "past": [
+  [
+   "6都市11公演で約20万人",
+   "2026年7月8日のGLION ARENA KOBEから、9月23日の京セラドーム大阪まで。京セラドームは初めてのドーム公演で、2日間で9万人が集まった",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000887601/"
+  ],
+  [
+   "ペンライトが曲に合わせて光る",
+   "「BATTER UP」では、会場のペンライトが無線でそろって光った",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000887601/"
+  ],
+  [
+   "6人のソロコーナー",
+   "RORA・ASA・PHARITA・CHIQUITA・RUKA・AHYEONが、1人ずつステージに立った",
+   "ザテレビジョン",
+   "https://thetv.jp/news/detail/1443346/"
+  ],
+  [
+   "トロッコで客席の近くへ",
+   "コンテナの形のトロッコで会場をまわり、サインボールを届けた。最後はドーム公演だけのダブルアンコール",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000887601/"
+  ]
+ ],
+ "album": {
+  "title": "CHOOM",
+  "text": "2026年5月5日に出た3枚目のミニアルバム『춤 (CHOOM)』は全4曲で、ツアーの名前にもなっています（<a href=\"https://yg-babymonster-official.jp/discography/album/choom/\" target=\"_blank\" rel=\"noopener\">公式のディスコグラフィ</a>）。4曲とも、2026年9月の京セラドーム公演で歌われました。12月23日には、2026年の日本ツアーのライブアルバムとBlu-rayも出ています。",
+  "tracks": [
+   "MOON",
+   "춤 (CHOOM)",
+   "I LIKE IT",
+   "LOCKED IN"
+  ],
+  "live_songs": [
+   "MOON",
+   "춤 (CHOOM)",
+   "I LIKE IT",
+   "LOCKED IN"
+  ],
+  "note": "曲名は公式のディスコグラフィより。「ツアーで披露」の印は、<a href=\"https://thetv.jp/news/detail/1443346/p3/\" target=\"_blank\" rel=\"noopener\">ザテレビジョンのセットリスト</a>（2026年9月23日）で確かめた曲です。"
+ },
+ "goods": [
+  [
+   "2027年の公演のグッズ",
+   "2026年12月29日に確かめた範囲では、グッズの案内は見つかりませんでした。<a href=\"https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/\" target=\"_blank\" rel=\"noopener\">公式の特設ページ</a>で確かめてください"
+  ],
+  [
+   "前回の会場での買い方",
+   "チケットがない人も買えました。土日祝は朝9:00、平日は10:00から始まり、終演のあともしばらく開いていました。現金のほか、カード・電子マネー・QR決済が使えました（<a href=\"https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/\" target=\"_blank\" rel=\"noopener\">2026年のツアーの特設ページ</a>）"
+  ],
+  [
+   "前回はオンラインで先に買えた",
+   "公式の「BABYMONSTER ONLINE SHOP」で、会場より先に販売がありました（<a href=\"https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/\" target=\"_blank\" rel=\"noopener\">2026年のツアーの特設ページ</a>）"
+  ]
+ ],
+ "fc_note": "公式の会員は、ファンクラブ「MONSTIEZ (JP)」と、モバイルの「MONSTIEZ MOBILE (JP)」の2つです。オフィシャル先行（2026年12月28日〜2027年1月11日）は、会員でない人も申し込めます（<a href=\"https://yg-babymonster-official.jp/news/live-event/2957/\" target=\"_blank\" rel=\"noopener\">公式のお知らせ</a>）。",
+ "official_links": [
+  [
+   "BABYMONSTER日本公式サイト",
+   "https://yg-babymonster-official.jp/",
+   "お知らせ・ライブ・ディスコグラフィ"
+  ],
+  [
+   "2027年の公演の特設ページ",
+   "https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/",
+   "日程・席の種類・受付・注意事項"
+  ],
+  [
+   "公式YouTube",
+   "https://www.youtube.com/@BABYMONSTER",
+   "MV・パフォーマンス映像"
+  ]
+ ],
+ "stay_text": "2日間とも18:00開演です。終演の時刻は発表されていませんが、前回の京セラドーム公演は約3時間でした。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "BABYMONSTER日本公式（ENCORE IN JAPAN：日程・席の種類・受付・本人確認）",
+   "https://yg-babymonster-official.jp/live/2027_worldtour_in_japan/"
+  ],
+  [
+   "BABYMONSTER日本公式（オフィシャル先行）",
+   "https://yg-babymonster-official.jp/news/live-event/2957/"
+  ],
+  [
+   "BABYMONSTER日本公式（2026年の日本ツアー：注意事項・グッズ）",
+   "https://yg-babymonster-official.jp/live/2026-2027_worldtour_in_japan/"
+  ],
+  [
+   "BABYMONSTER日本公式（無線ペンライトのお知らせ）",
+   "https://yg-babymonster-official.jp/news/live-event/2723/"
+  ],
+  [
+   "BABYMONSTER日本公式（ペンライトなどのグッズ）",
+   "https://yg-babymonster-official.jp/news/goods/2305/"
+  ],
+  [
+   "BABYMONSTER日本公式（プロフィール）",
+   "https://yg-babymonster-official.jp/profile/"
+  ],
+  [
+   "BABYMONSTER日本公式（ミニアルバム『춤 (CHOOM)』）",
+   "https://yg-babymonster-official.jp/discography/album/choom/"
+  ],
+  [
+   "THE FIRST TIMES（2026年9月 京セラドーム大阪公演）",
+   "https://www.thefirsttimes.jp/report/0000887601/"
+  ],
+  [
+   "ザテレビジョン（2026年9月23日 京セラドーム大阪公演）",
+   "https://thetv.jp/news/detail/1443346/"
+  ],
+  [
+   "ザテレビジョン（同・セットリスト）",
+   "https://thetv.jp/news/detail/1443346/p3/"
+  ],
+  [
+   "THE FIRST TIMES（『WE GO UP』・6人での活動）",
+   "https://www.thefirsttimes.jp/news/0000685974/"
+  ],
+  [
+   "THE FIRST TIMES（ファンの呼び名）",
+   "https://www.thefirsttimes.jp/column/0000542208/"
+  ]
+ ],
+ "summary": [
+  "次の日本公演は、2027年4月24日・25日のGMOアリーナさいたま。両日とも開場16:00・開演18:00（公式）",
+  "チケットはスマホの「スマチケ」。本人確認があるので、顔写真付きの身分証の現物を持っていく",
+  "オフィシャル先行は2027年1月11日23:59まで。会員でない人も申し込める",
+  "公式ペンライトは「OFFICIAL LIGHT STICK」。2026年の京セラドームでは無線で色が変わった。2027年の案内は12月29日時点で見つからない",
+  "予習は、2026年9月の京セラドーム公演のセットリストとミニアルバム『CHOOM』から"
+ ],
+ "faq": [
+  [
+   "BABYMONSTERの2027年の日本公演はいつ・どこですか？",
+   "2027年4月24日（土）・25日（日）のGMOアリーナさいたま（さいたまスーパーアリーナ）です。両日とも開場16:00・開演18:00です（公式サイト）。"
+  ],
+  [
+   "チケットは紙ですか？",
+   "スマートフォンで見せる電子チケット「スマチケ」です。申し込みもスマートフォンからだけです。"
+  ],
+  [
+   "ファンクラブに入っていなくても申し込めますか？",
+   "はい。オフィシャル先行（2026年12月28日18:00〜2027年1月11日23:59・抽選）は、会員でない人も申し込めます。"
+  ],
+  [
+   "WELCOME SEATはどんな席ですか？",
+   "はじめてライブに来る人のための席です。数に限りがあり、後ろのほうのエリアです。"
+  ],
+  [
+   "ペンライトは必要ですか？",
+   "必ず要るという案内は見つかりません。公式のペンライトは「BABYMONSTER OFFICIAL LIGHT STICK」です。2026年のツアーでは、公式以外の光る応援グッズは使えませんでした。"
+  ],
+  [
+   "BABYMONSTERの応援法（ファンチャント）は？",
+   "公式の応援法の動画は、確かめた範囲では見つかりませんでした。前回は「DRIP」「Love In My Heart」を会場のみんなで歌いました。"
+  ],
+  [
+   "小さな子どもも入れますか？",
+   "3歳以上はチケットが必要です。3歳未満は入場できますが、席を使うときはチケットが要ります。"
+  ]
+ ]
+}

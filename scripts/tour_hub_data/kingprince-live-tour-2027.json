@@ -1,0 +1,79 @@
+{
+ "slug": "kingprince-live-tour-2027",
+ "group": "kingprince",
+ "series": "LIVE TOUR 2027 FUSION",
+ "series_long": "King & Prince LIVE TOUR 2027 FUSION",
+ "title_core": "ライブツアー2027「FUSION」",
+ "title_venues": "静岡・横浜・千葉・大阪",
+ "tag_kind": "アリーナツアー",
+ "lives": [
+  "kingprince-shizuoka-ecopa-arena-2027-03",
+  "kingprince-yokohama-arena-2027-04",
+  "kingprince-lala-arena-tokyo-bay-2027-06",
+  "kingprince-osaka-jo-hall-2027-08"
+ ],
+ "checked_at": "2026-12-29",
+ "first_live": "kingprince-first-live",
+ "lead": "King & Prince（永瀬廉・髙橋海人）の2027年のツアーは『King & Prince LIVE TOUR 2027 FUSION』です。約2年ぶりに全国のアリーナを回ります（THE FIRST TIMES）。ツアーと同じ名前の8枚目のアルバム『FUSION』は2027年2月24日に出ます。会場の公式サイトで日程と開演の時刻を確かめられた、エコパアリーナ（3月）・横浜アリーナ（4月）・LaLa arena TOKYO-BAY（6月）・大阪城ホール（8月）の4会場を、近い宿や近くの聖地といっしょにまとめます",
+ "nagoya_note": "開演の時刻は各会場の公式サイトのイベント情報より。開場の時刻は載っていません。3月14日・4月29日・30日・6月26日・8月3日は1日2回公演です。全国を回るツアーですが、2026年12月29日時点で大手報道と会場の公式サイトで日程を確かめられたのは、この4会場だけです。ほかの会場は確かめられしだい足します。チケットは2026年12月14日の時点で申し込みを受け付けていると報じられました（THE FIRST TIMES）。受付の期間は報道に載っていないので、ファミリークラブの公式の案内で確かめてください。",
+ "setlists": [
+  {
+   "title": "【前回のツアー】King & Prince DOME TOUR 2026 STARRING（2026年2月18日 東京ドーム）",
+   "parts": [
+    [
+     "本編",
+     "Stereo Love／Theater／I Know／Beating Hearts／Moon Lover／koi-wazurai／＆LOVE／Don't Grow Up／What We Got ～奇跡はきみと～／Sunset／Darling（永瀬廉 ソロ）／marble／LIFE is FUSHIGI／Harajuku／Waltz for Lily／希望の丘／Amazing Romance／this time（髙橋海人 ソロ）／だんだん／Bounce／TraceTrace／HEART／Super Duper Crazy／Oh My Girl／ゴールデンアワー／シンデレラガール／moooove!!／Magic Touch／MEET CUTE"
+    ],
+    [
+     "アンコール",
+     "なにもの／4月1日／WOW"
+    ]
+   ],
+   "src": [
+    "モデルプレス",
+    "https://mdpr.jp/music/detail/4732980"
+   ]
+  }
+ ],
+ "setlist_pending": "このページの会場では、2027年3月13日のエコパアリーナがいちばん早い公演です。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "sources": [
+  [
+   "エコパ公式サイト（日程・開演）",
+   "https://www.ecopa.jp/event_list/detail/29638"
+  ],
+  [
+   "横浜アリーナ公式サイト（2027年4月の日程・開演）",
+   "https://www.yokohama-arena.co.jp/event/2027-04"
+  ],
+  [
+   "LaLa arena TOKYO-BAY公式サイト（日程・開演）",
+   "https://lalaarenatokyo-bay.com/event/3553/"
+  ],
+  [
+   "大阪城ホール公式サイト（2027年8月の日程・開演）",
+   "https://www.osaka-johall.com/event/?ym=202708"
+  ],
+  [
+   "THE FIRST TIMES（アルバム『FUSION』とアリーナツアー）",
+   "https://www.thefirsttimes.jp/news/0000937303/"
+  ],
+  [
+   "Real Sound（アルバム『FUSION』とツアー）",
+   "https://realsound.jp/2026/12/post-2613037.html"
+  ],
+  [
+   "モデルプレス（『FUSION』の収録内容）",
+   "https://mdpr.jp/music/detail/4901554"
+  ],
+  [
+   "モデルプレス（ツアーの発表）",
+   "https://mdpr.jp/music/detail/4867787"
+  ],
+  [
+   "モデルプレス（前回のドームツアーのレポート・セットリスト）",
+   "https://mdpr.jp/music/detail/4732980"
+  ]
+ ],
+ "source_note": "会場の公式サイトと大手報道（THE FIRST TIMES・Real Sound・モデルプレス）",
+ "setlists_prev": true
+}

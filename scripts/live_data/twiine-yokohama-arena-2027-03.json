@@ -3,7 +3,7 @@
  "group": "twiine",
  "tour": "TWiiNE Greeting Event「ViViD」",
  "official_url": "https://thetv.jp/news/detail/1471875/",
- "checked_at": "2026-12-24",
+ "checked_at": "2026-12-29",
  "sources": [
   {
    "label": "ザテレビジョン（TWiiNEの結成とイベントの日程）",
@@ -12,6 +12,10 @@
   {
    "label": "モデルプレス（TWiiNE結成の発表）",
    "url": "https://mdpr.jp/news/detail/4899751"
+  },
+  {
+   "label": "横浜アリーナ イベントカレンダー 2027年3月（日程・開演）",
+   "url": "https://www.yokohama-arena.co.jp/event/2027-03"
   }
  ],
  "venue_key": "yokohama-arena",
@@ -21,6 +25,9 @@
   "2027-03-30",
   "2027-03-31"
  ],
- "times": {},
- "public_note": "藤井流星さんと小瀧望さんの新ユニットTWiiNEの、結成後初めてのイベントです。開場・開演の時刻とチケットの受付は、2026年12月24日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
+ "times": {
+  "2027-03-30": "開演18:00",
+  "2027-03-31": "開演18:00"
+ },
+ "public_note": "藤井流星さんと小瀧望さんの新ユニットTWiiNEの、結成後初めてのイベントです。日程と開演の時刻は横浜アリーナの公式サイトより。開場の時刻とチケットの受付は、2026年12月29日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。"
 }

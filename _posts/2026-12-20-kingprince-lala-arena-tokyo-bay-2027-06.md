@@ -2,10 +2,10 @@
 layout: post
 title: King & Prince（キンプリ） LaLa arena TOKYO-BAY公演2027 参戦ガイド｜座席・アクセス・持ち込み・近くのホテル・聖地
 date: '2026-12-20'
-last_modified_at: '2026-12-20'
+last_modified_at: '2026-12-29'
 checked_at: '2026-12-20'
 checked_label: 公演の日程と会場のルール
-description: 『King & Prince LIVE TOUR 2027』のLaLa arena TOKYO-BAY公演（2027年6月25日（金）・26日（土）・27日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にKing & Princeのメンバーが行ったお店が3軒をまとめました。日程は2026年12月20日時点の公式発表です。
+description: 『King & Prince LIVE TOUR 2027 FUSION』のLaLa arena TOKYO-BAY公演（2027年6月25日（金）・26日（土）・27日（日））に行く人へ。最寄り駅と行き方、座席のつくり、持ち込めないもの、当日の準備、会場の近くに泊まる宿の探し方、会場から10km以内にKing & Princeのメンバーが行ったお店が3軒をまとめました。日程は2026年12月20日時点の公式発表です。
 group: kingprince
 genre: ライブ
 article_type: live
@@ -18,7 +18,7 @@ live_end: '2027-06-27'
 tags:
 - King & Prince
 - キンプリ
-- King & Prince LIVE TOUR 2027
+- King & Prince LIVE TOUR 2027 FUSION
 - LaLa arena TOKYO-BAY
 - ライブ
 - 参戦
@@ -30,6 +30,8 @@ sources:
   url: https://lalaarenatokyo-bay.com/event/3553/
 - label: モデルプレス（ツアーの発表）
   url: https://mdpr.jp/music/detail/4867787
+- label: THE FIRST TIMES（ツアーのタイトルと、チケットの申し込みの開始）
+  url: https://www.thefirsttimes.jp/news/0000937303/
 - label: LaLa arena TOKYO-BAY公式サイト（アクセス）
   url: https://lalaarenatokyo-bay.com/access/
 - label: 座席情報
@@ -42,7 +44,7 @@ shop_ids:
 - kingprince-729d85c4-
 faq:
 - q: King & PrinceのLaLa arena TOKYO-BAY公演はいつですか？
-  a: 2027年6月25日（金）・26日（土）・27日（日）です（King & Prince LIVE TOUR 2027）。6月25日は開演18:00。6月26日は1回目 開演13:00、2回目 開演18:00。6月27日は開演15:00。2026年12月20日時点の公式発表で、変わることがあります。最新はKing & Princeの公式サイトで確かめてください。
+  a: 2027年6月25日（金）・26日（土）・27日（日）です（King & Prince LIVE TOUR 2027 FUSION）。6月25日は開演18:00。6月26日は1回目 開演13:00、2回目 開演18:00。6月27日は開演15:00。2026年12月20日時点の公式発表で、変わることがあります。最新はKing & Princeの公式サイトで確かめてください。
 - q: LaLa arena TOKYO-BAYの最寄り駅はどこですか？
   a: JR 南船橋駅です（南口・徒歩6分）。京成 船橋競馬場駅からは南口・徒歩16分。
 - q: LaLa arena TOKYO-BAYの近くにKing & Princeの聖地はありますか？
@@ -51,29 +53,29 @@ faq:
   a: この記事の「会場から近い宿」に、LaLa arena TOKYO-BAYから近い順に宿を載せています（楽天トラベル）。「LaLa arena TOKYO-BAY周辺に泊まる」から、じゃらん・楽天トラベルで検索もできます。終演後の駅は混み合うので、移動の少ない宿を早めに探しておくと安心です。
 pr: true
 summary:
-- 『King & Prince LIVE TOUR 2027』のLaLa arena TOKYO-BAY公演は2027年6月25日（金）・26日（土）・27日（日）（2026年12月20日時点の公式発表）
+- 『King & Prince LIVE TOUR 2027 FUSION』のLaLa arena TOKYO-BAY公演は2027年6月25日（金）・26日（土）・27日（日）（2026年12月20日時点の公式発表）
 - 最寄り駅はJR 南船橋駅（南口・徒歩6分）。京成 船橋競馬場駅からは南口・徒歩16分
 - 会場から10km以内にKing & Princeのメンバーが行ったお店が3軒。会場からの近さ順に載せています
 events:
-- name: King & Prince LIVE TOUR 2027
+- name: King & Prince LIVE TOUR 2027 FUSION
   date: '2027-06-25'
   start: '18:00'
   door: ''
   venue_key: lala-arena-tokyo-bay
   url: https://lalaarenatokyo-bay.com/event/3553/
-- name: King & Prince LIVE TOUR 2027
+- name: King & Prince LIVE TOUR 2027 FUSION
   date: '2027-06-26'
   start: '13:00'
   door: ''
   venue_key: lala-arena-tokyo-bay
   url: https://lalaarenatokyo-bay.com/event/3553/
-- name: King & Prince LIVE TOUR 2027
+- name: King & Prince LIVE TOUR 2027 FUSION
   date: '2027-06-26'
   start: '18:00'
   door: ''
   venue_key: lala-arena-tokyo-bay
   url: https://lalaarenatokyo-bay.com/event/3553/
-- name: King & Prince LIVE TOUR 2027
+- name: King & Prince LIVE TOUR 2027 FUSION
   date: '2027-06-27'
   start: '15:00'
   door: ''
@@ -90,10 +92,11 @@ thumbnail: /assets/img/posts/kingprince-lala-arena-tokyo-bay-2027-06/thumb.webp
 {% if _today > page.live_end %}<section class="after-show" id="after">
 <h2>🎵 公演のあと（セトリ・次の公演）</h2>
 <p>セットリストは、大手報道のライブレポートに載ったら、出典つき・ネタバレ注意の閉じた形でここに載せます。</p>
+<p class="first-live">ほかの会場の日程・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kingprince-live-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">キンプリ ライブツアー2027「FUSION」まとめ</a></p>
 {% include live-list.html group="kingprince" title="King &amp; Princeのこれからの公演" %}
 </section>{% endif %}
 
-<p><strong>King & Prince</strong>『King &amp; Prince LIVE TOUR 2027』の<strong>LaLa arena TOKYO-BAY</strong>公演は、<strong>2027年6月25日（金）・26日（土）・27日（日）</strong>です（<a href="https://lalaarenatokyo-bay.com/event/3553/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月20日時点）。この記事では、LaLa arena TOKYO-BAYへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、King & Princeのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
+<p><strong>King & Prince</strong>『King &amp; Prince LIVE TOUR 2027 FUSION』の<strong>LaLa arena TOKYO-BAY</strong>公演は、<strong>2027年6月25日（金）・26日（土）・27日（日）</strong>です（<a href="https://lalaarenatokyo-bay.com/event/3553/" target="_blank" rel="noopener">公式の公演情報</a>・2026年12月20日時点）。この記事では、LaLa arena TOKYO-BAYへの行き方・座席のつくり・持ち込めないもの・当日の準備と、会場の近くに泊まる宿の探し方、King & Princeのメンバーが番組やYouTubeで訪れたお店をまとめました。</p>
 
 <p class="live-cd" data-d="2027-06-25" data-e="2027-06-27"><b>公演日</b>2027年6月25日（金）・26日（土）・27日（日）</p>
 
@@ -111,6 +114,8 @@ thumbnail: /assets/img/posts/kingprince-lala-arena-tokyo-bay-2027-06/thumb.webp
 
 <p class="first-live">はじめてKing & Princeのライブに行くなら：<a href="/guide/kingprince-first-live/">キンプリのライブ初参戦ガイド（ペンライトの色・コール・定番曲・入場）</a></p>
 
+<p class="first-live">ほかの会場の日程・時刻・セトリは：<a href="{% for p in site.posts %}{% if p.slug == 'kingprince-live-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">キンプリ ライブツアー2027「FUSION」まとめ</a></p>
+
 <h2 id="date">公演の日程</h2>
 
 <ul class="live-dates">
@@ -119,7 +124,7 @@ thumbnail: /assets/img/posts/kingprince-lala-arena-tokyo-bay-2027-06/thumb.webp
   <li><b>2027年6月27日（日）</b><span>開演15:00</span></li>
 </ul>
 
-<p>会場：<strong>LaLa arena TOKYO-BAY</strong>（千葉県）。公演名：King &amp; Prince LIVE TOUR 2027。</p>
+<p>会場：<strong>LaLa arena TOKYO-BAY</strong>（千葉県）。公演名：King &amp; Prince LIVE TOUR 2027 FUSION。</p>
 
 <p class="note">日程と開演の時刻はLaLa arena TOKYO-BAYの公式サイトより。開場の時刻とチケットの受付は、2026年12月20日時点で確かめられませんでした。STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。</p>
 
@@ -209,6 +214,7 @@ thumbnail: /assets/img/posts/kingprince-lala-arena-tokyo-bay-2027-06/thumb.webp
 <ul>
   <li><a href="/guide/lala-arena-tokyo-bay/">LaLa arena TOKYO-BAY ライブ参戦ガイド</a>（基本情報・ゲート・お金と荷物）</li>
   <li><a href="/guide/kingprince-first-live/">キンプリのライブ初参戦ガイド</a>（ペンライトの色・コール・定番曲・入場・グッズ）</li>
+  <li><a href="{% for p in site.posts %}{% if p.slug == 'kingprince-live-tour-2027' %}{{ p.url }}{% endif %}{% endfor %}">キンプリ ライブツアー2027「FUSION」まとめ</a>（全会場の日程・時刻・セトリ）</li>
   <li><a href="{{ site.data.group_ix.kingprince.u }}">King & Princeのお店一覧</a>（グループのページ）</li>
 </ul>
 

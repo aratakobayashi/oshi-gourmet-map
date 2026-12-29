@@ -1,0 +1,43 @@
+{
+ "slug": "ilife-japanlife-2027",
+ "group": "ilife",
+ "series": "JAPANLiFE! 2027",
+ "series_long": "iLiFE! 全国ツアー「JAPANLiFE! 2027」",
+ "title_core": "全国ツアー2027「JAPANLiFE!」",
+ "title_venues": "仙台・愛知・札幌・広島・福岡・さいたま",
+ "tag_kind": "全国ツアー",
+ "lives": [
+  "ilife-xebio-arena-sendai-2027-02",
+  "ilife-ig-arena-2027-03",
+  "ilife-zepp-sapporo-2027-03",
+  "ilife-hbg-hall-2027-03",
+  "ilife-zepp-fukuoka-2027-03",
+  "ilife-saitama-super-arena-2027-04"
+ ],
+ "checked_at": "2026-12-29",
+ "first_live": "ilife-first-live",
+ "source_note": "大手報道（BARKS・モデルプレス・Real Sound）",
+ "lead": "iLiFE!（アイライフ）の全国ツアー『JAPANLiFE! 2027』は、2027年4月6日のGMOアリーナさいたまがファイナルです（<a href=\"https://barks.jp/news/1109772/\" target=\"_blank\" rel=\"noopener\">BARKS</a>・<a href=\"https://mdpr.jp/news/detail/4880930\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。2027年1月11日のメジャーデビューのあとに回るツアーです。このサイトに会場ガイドがあるのは、ゼビオアリーナ仙台（2月23日）・IGアリーナ（3月3日）・Zepp Sapporo（3月8日・9日）・広島文化学園HBGホール（3月12日）・Zepp Fukuoka（3月15日・16日）・GMOアリーナさいたま（4月6日）の6会場で、このページではこの6会場の日程と近い宿、近くの聖地をまとめます。ほかに、沖縄コンベンションセンター 劇場棟（2月20日）と長野のホクト文化ホール（3月25日）の公演が伝えられています",
+ "nagoya_note": "2026年8月の発表では「神戸から始まる9都市11公演」と伝えられていました（ザテレビジョン）が、12月のBARKSの日程表に神戸の公演はありません。最新の日程は公式の発表で確かめてください。開場・開演の時刻とチケットの受付は、2026年12月29日時点で見つかっていません。発表されたらこのページに足します。",
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。",
+ "sources": [
+  [
+   "BARKS（全国ツアー「JAPANLiFE! 2027」の日程と会場 2026-12-11）",
+   "https://barks.jp/news/1109772/"
+  ],
+  [
+   "モデルプレス（ツアーのファイナルはGMOアリーナさいたま 2026-12-01）",
+   "https://mdpr.jp/news/detail/4880930"
+  ],
+  [
+   "ザテレビジョン（2026年8月のツアー発表）",
+   "https://thetv.jp/news/detail/1436386/"
+  ],
+  [
+   "Real Sound（メジャーデビューと全国ツアー『JAPANLiFE!』開催決定 2026-08-27）",
+   "https://realsound.jp/2026/08/post-2504836.html"
+  ]
+ ]
+}

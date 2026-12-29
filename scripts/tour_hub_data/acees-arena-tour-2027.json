@@ -1,0 +1,49 @@
+{
+ "slug": "acees-arena-tour-2027",
+ "group": "acees",
+ "series": "“Ⅰ”",
+ "series_long": "ACEes Arena Tour 2027 “Ⅰ”",
+ "title_core": "アリーナツアー2027「Ⅰ」",
+ "title_venues": "宮城・福岡・横浜アリーナ・大阪城ホール",
+ "tag_kind": "アリーナツアー",
+ "lives": [
+  "acees-sekisui-heim-super-arena-2027-02",
+  "acees-marine-messe-fukuoka-2027-02",
+  "acees-yokohama-arena-2027-03",
+  "acees-osaka-jo-hall-2027-05"
+ ],
+ "checked_at": "2026-12-29",
+ "lead": "ACEes（エイシーズ）の『ACEes Arena Tour 2027 “Ⅰ”』は、2025年の「PROLOGUE」、2026年の「V」に続くアリーナツアーです。会場の公式サイトで確かめられたのは、2027年2月6日のセキスイハイムスーパーアリーナ（宮城）から5月5日の大阪城ホールまで、4会場17公演です。1日2回の日が多く、横浜アリーナは4日間で8公演あります。日程と開演の時刻、会場ごとの近い宿と近くの聖地をこのページにまとめます",
+ "nagoya_note": "開演の時刻は、各会場の公式サイトのイベント情報より。開場の時刻は、2026年12月29日時点で会場のページに載っていません。チケットの受付も、大手報道と会場の公式サイトでは確かめられませんでした。大阪城ホールのイベント情報には「会員チケット」、主催はファミリークラブとあります。ここに載せた4会場のほかにも公演があるかもしれないので、全日程とチケットは、STARTO ENTERTAINMENT・ファミリークラブの公式の案内で確かめてください。",
+ "goods": [],
+ "setlists": [],
+ "setlist_pending": "ツアーの初日は2027年2月6日です。セットリストは公演のあと、大手報道のライブレポートに載ったものだけを、出典つき・ネタバレ注意の閉じた形で載せます。前回のツアー「V」は「PROLOGUE」で始まり、本編の最後は「真夜中のZOO」でした（モデルプレス。全曲は、はじめての人へのガイドに載せています）。",
+ "first_live": "acees-first-live",
+ "sources": [
+  [
+   "グランディ・21（セキスイハイムスーパーアリーナ）イベント情報",
+   "https://www.mspf.jp/grande21/index.php?action=event_show_detail&event_id=1056&target=event"
+  ],
+  [
+   "マリンメッセ福岡 イベント情報",
+   "https://www.marinemesse.or.jp/messe/event/"
+  ],
+  [
+   "横浜アリーナ イベントカレンダー 2027年3月",
+   "https://www.yokohama-arena.co.jp/event/2027-03"
+  ],
+  [
+   "大阪城ホール イベント 2027年5月",
+   "https://www.osaka-johall.com/event/?ym=202705"
+  ],
+  [
+   "モデルプレス（前回のツアー「V」のレポート・セットリスト）",
+   "https://mdpr.jp/music/detail/4813003"
+  ],
+  [
+   "モデルプレス（初のツアー「PROLOGUE」のレポート）",
+   "https://mdpr.jp/music/detail/4543090"
+  ]
+ ],
+ "source_note": "会場の公式サイト（グランディ・21、マリンメッセ福岡、横浜アリーナ、大阪城ホール）と大手報道（モデルプレス・Real Sound・MAQUIA）"
+}

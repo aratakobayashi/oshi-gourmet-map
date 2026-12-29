@@ -112,8 +112,7 @@
    "time_note": "開場・開演の時刻は、大手報道では見つかりませんでした"
   }
  ],
- "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'nogizaka46-ariake-arena-2027-02' %}{{ p.url }}{% endif %}{% endfor %}\">乃木坂46 有明アリーナ公演 参戦ガイド（座席・アクセス・宿）</a>・<a href=\"{% for p in site.posts %}{% if p.slug == 'nogizaka46-tokyo-dome-2027-05' %}{{ p.url }}{% endif %}{% endfor %}\">乃木坂46 東京ドーム公演 参戦ガイド</a>",
- "tour_page_label": "公演の日程・座席・行き方・宿は：",
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'nogizaka46-live-2027' %}{{ p.url }}{% endif %}{% endfor %}\">乃木坂46 ライブ日程2027まとめ（15周年ライブ・真夏の全国ツアー・宿）</a>",
  "tour_page_word": "有明アリーナ公演",
  "intro": "乃木坂46のライブに、はじめて行く人のためのページです。日程、チーム分け、ペンライトの色、定番曲、帰りの宿までを、<strong>大手報道と公式YouTubeで確かめたこと</strong>だけでまとめました",
  "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と、会場での決まりは、<strong>乃木坂46の公式サイトの案内</strong>で確かめてください（このサイトでは公式サイトの中身を読んでいないため、大手報道で確かめられたことだけを載せています）。",

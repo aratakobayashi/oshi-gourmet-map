@@ -1,0 +1,396 @@
+{
+ "slug": "kpop-ateez-first-live",
+ "group": "kpop_ateez",
+ "name": "ATEEZ",
+ "kana": "エイティーズ",
+ "aka": "エイティーズ",
+ "color": "#f97316",
+ "checked_at": "2026-12-29",
+ "title": "ATEEZ（エイティーズ）ライブ初参戦ガイド｜公式の応援法・ペンライト・予習の曲・セトリ「ZERO TO ALL」日本公演2027",
+ "description": "ATEEZ（エイティーズ）の日本のライブにはじめて行く人のために、大手報道と会場の公式サイト、公式YouTubeで確かめたことをまとめました。『2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN』（代々木第一体育館 2027年2月2日・3日、GLION ARENA KOBE 2月13日・14日、東京ドーム 5月12日・13日）の日程と時刻、公式の応援法の動画、公式ペンライト「ライティニ」、メンバーの読み方、予習の曲とセットリスト、会場の近くの宿まで。",
+ "shows": [
+  {
+   "label": "代々木第一体育館",
+   "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN",
+   "venue_key": "yoyogi-national-gymnasium",
+   "dates": [
+    "2027-02-02",
+    "2027-02-03"
+   ],
+   "open": "17:30",
+   "start": "18:30",
+   "src": "https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html",
+   "src_label": "国立代々木競技場のイベント情報"
+  },
+  {
+   "label": "GLION ARENA KOBE",
+   "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN",
+   "venue_key": "glion-arena-kobe",
+   "dates": [
+    "2027-02-13",
+    "2027-02-14"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://www.thefirsttimes.jp/news/0000929278/",
+   "src_label": "THE FIRST TIMES",
+   "time_note": "開場・開演の時刻は、大手報道では見つかりませんでした（2026年12月29日時点）"
+  },
+  {
+   "label": "東京ドーム",
+   "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN",
+   "venue_key": "tokyo-dome",
+   "dates": [
+    "2027-05-12",
+    "2027-05-13"
+   ],
+   "open": "",
+   "start": "",
+   "src": "https://www.thefirsttimes.jp/news/0000944685/",
+   "src_label": "THE FIRST TIMES",
+   "time_note": "追加公演。開場・開演の時刻は、大手報道では見つかりませんでした（2026年12月29日時点）"
+  }
+ ],
+ "tour_page": "<a href=\"{% for p in site.posts %}{% if p.slug == 'kpop-ateez-zero-to-all-japan-2027' %}{{ p.url }}{% endif %}{% endfor %}\">ATEEZ 日本公演2027「ZERO TO ALL」まとめ（日程・時刻・会場の宿）</a>",
+ "tour_page_word": "日本公演",
+ "source_note": "大手報道（THE FIRST TIMES・モデルプレス・RBB TODAY）、国立代々木競技場のイベント情報、公式YouTube",
+ "intro": "ATEEZ（エイティーズ）のライブに、はじめて行く人のためのページです。日程と時刻、公式の応援法、公式ペンライト、メンバーの読み方、予習の曲、帰りの宿までを、<strong>大手報道・会場の公式サイト・公式YouTubeで確かめたこと</strong>だけでまとめました",
+ "entry_lead": "入場のしかた（チケットの受け取り・本人確認など）と会場での決まりは、<strong><a href=\"https://ateez-official.jp/\" target=\"_blank\" rel=\"noopener\">ATEEZの日本公式サイト</a>の案内</strong>で確かめてください（このサイトでは公式サイトの中身を読めていないため、大手報道と会場の公式サイトで確かめられたことだけを載せています）。",
+ "three": [
+  [
+   "公式の応援法を見ておく",
+   "公式YouTubeに、曲ごとの掛け声が分かる応援法の動画がそろっている。最新のリード曲「UP」、日本の曲「Ash」もある"
+  ],
+  [
+   "ペンライトは「ライティニ」",
+   "ATEEZの公式ペンライト。過去の公演では、客席が青や白にそろう場面が報じられている。使い方は商品の説明書と公式の案内で"
+  ],
+  [
+   "ライブは約3時間",
+   "2024年のさいたま公演は約3時間、2025年のさいたま公演は2時間45分。代々木は平日の18:30開演なので、帰りの電車か宿を先に決めておく"
+  ]
+ ],
+ "three_more": {
+  "q": "チケットはこれから取れますか？",
+  "a": "代々木と神戸は、ファンクラブ先行とWOWOW先行だけの販売と報じられています。東京ドームのチケットのくわしい案内はまだで、これからファンクラブに入る人もファンクラブ先行に申し込めると伝えられています（どちらもTHE FIRST TIMES）。受付の期間と条件は公式サイトで確かめてください。"
+ },
+ "flow": [
+  [
+   "前日まで",
+   "チケットと決まりを確かめる",
+   "チケットの受け取り方・本人確認・持ち込み・撮影の決まりは公式の案内で。会場までの行き方は、このページの下の会場ガイドにあります"
+  ],
+  [
+   "{open}",
+   "開場",
+   "代々木第一体育館は両日とも開場17:30（<a href=\"https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html\" target=\"_blank\" rel=\"noopener\">会場のイベント情報</a>）。神戸と東京ドームの時刻は公式の案内で"
+  ],
+  [
+   "{start}",
+   "開演",
+   "代々木は両日とも18:30。はじめの曲から大きな掛け声が起こったと報じられているので、応援法の動画は先に見ておくと安心です"
+  ],
+  [
+   "終演後",
+   "帰る・泊まる",
+   "終わりの時刻は発表が見つかりませんでした。これまでのさいたま公演は2時間45分〜約3時間。遠くから行く人は<a href=\"#stay\">会場の近くの宿</a>も早めに"
+  ]
+ ],
+ "check": [
+  [
+   "ticket",
+   "チケット（受け取り方は公式の案内で）"
+  ],
+  [
+   "id",
+   "身分証明書（本人確認があるかは公式の案内で）"
+  ],
+  [
+   "battery",
+   "スマホの充電"
+  ],
+  [
+   "light",
+   "公式ペンライト「ライティニ」と、新しい電池"
+  ],
+  [
+   "bag",
+   "荷物は少なめに"
+  ]
+ ],
+ "rules": {
+  "ng_items": [
+   "会場のルールで持ち込めないもの（各会場の会場ガイドに）"
+  ],
+  "ng_acts": [
+   "公演ごとの決まり（撮影・録音・応援グッズの大きさなど）は、公式の案内で確かめる"
+  ],
+  "ok": [
+   "掛け声：2025年のさいたま公演では、1曲目の「BOUNCY (K-HOT CHILLI PEPPERS)」から客席の大きな掛け声があがったと報じられています（<a href=\"https://mdpr.jp/music/detail/4666760\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）",
+   "いっしょに歌う・ジャンプする：同じ公演の「멋 (The Real)」では、メンバーが客席にジャンプを求めました（同）"
+  ],
+  "note": "今回の公演の持ち込み・撮影・声出しの決まりは、大手報道では見つかりませんでした（2026年12月29日時点）。過去の公演でよかったことが今回もよいとは限らないので、公式の案内を先に見てください。"
+ },
+ "penlight": {
+  "heading": "公式ペンライト「ライティニ」",
+  "text": "ATEEZの<strong>公式ペンライトは「ライティニ」</strong>です（<a href=\"https://www.thefirsttimes.jp/report/0000382836/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。大手報道のライブレポートには、客席のペンライトの光がそろって変わる場面が出てきます。つなぎ方（アプリや座席の登録がいるか）は、大手報道では確かめられませんでした。公式の案内と、商品の説明書を見てください。",
+  "colors": [],
+  "modes": [
+   "アンコールの前：白く光るライティニが、客席の後ろから前へ流れていく（2024年 さいたまスーパーアリーナ）",
+   "ユニットの曲のあとの映像：ライティニが消えて、会場がまっ暗に（2024年 さいたまスーパーアリーナ）",
+   "オープニング：客席が青に（2026年8月 Kアリーナ横浜のファンミーティング）"
+  ],
+  "note": "出典：<a href=\"https://www.thefirsttimes.jp/report/0000382836/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES（2024年 さいたま公演）</a>・<a href=\"https://www.thefirsttimes.jp/?p=860293\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES（2026年 ファンミーティング）</a>。メンバーカラーは、公式・大手報道では見つかりませんでした。"
+ },
+ "members": {
+  "list": [
+   "HONGJOONG",
+   "SEONGHWA",
+   "YUNHO",
+   "YEOSANG",
+   "SAN",
+   "MINGI",
+   "WOOYOUNG",
+   "JONGHO"
+  ],
+  "colors": {},
+  "birth": {
+   "HONGJOONG": "1998年11月7日",
+   "SEONGHWA": "1998年4月3日",
+   "YUNHO": "1999年3月23日",
+   "YEOSANG": "1999年6月15日",
+   "SAN": "1999年7月10日",
+   "MINGI": "1999年8月9日",
+   "WOOYOUNG": "1999年11月26日",
+   "JONGHO": "2000年10月12日"
+  },
+  "note": "読みはホンジュン（キャプテン）、ソンファ、ユンホ、ヨサン、サン、ミンギ、ウヨン、ジョンホ。読みと生年月日は<a href=\"https://www.thefirsttimes.jp/column/0000517855/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>より。あいさつは「8 makes 1 team」。ファンの呼び名は「ATINY（エイティニー）」です。くわしくは<a href=\"/guide/kpop-ateez-profile/\">ATEEZのメンバー紹介</a>へ。"
+ },
+ "call": {
+  "text": "ATEEZは、<strong>公式YouTubeに曲ごとの応援法の動画</strong>を出しています。掛け声の場所が画面で分かるので、はじめての人はこれで予習できます。題名の「응원법」は韓国語で「応援法」のことです。2025年のさいたま公演では、「Guerrilla」で客席の力強い掛け声が、「Ice On My Teeth」でこの日いちばんの掛け声が起こったと報じられています（<a href=\"https://mdpr.jp/music/detail/4666760\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。このサイトでは、コール表や歌詞は載せていません。",
+  "memo": "全部を覚えなくても大丈夫です。時間がなければ、最新の「UP」と、何度も歌われている「BOUNCY」「Guerrilla」から見るのが近道です。",
+  "channel": "ATEEZ",
+  "videos": [
+   [
+    "zWD7sADRN64",
+    "UP",
+    "応援法。『GOLDEN HOUR : Part.6』のリード曲"
+   ],
+   [
+    "XtqPt-4GSdE",
+    "Ash",
+    "応援法（Cheering Guide）。日本のアルバムのタイトル曲"
+   ],
+   [
+    "HPNnU_si6sk",
+    "BOUNCY (K-HOT CHILLI PEPPERS)",
+    "応援法。2025年のさいたま公演の1曲目"
+   ],
+   [
+    "tGbbh2FTGAg",
+    "Guerrilla",
+    "応援法。客席の掛け声が大きい曲"
+   ],
+   [
+    "a0k8eWdHhmE",
+    "Ice On My Teeth",
+    "応援法"
+   ],
+   [
+    "cSwxQupCwRI",
+    "BAD",
+    "応援法。『GOLDEN HOUR : Part.5』のタイトル曲"
+   ],
+   [
+    "Ji2bTtVdSEw",
+    "Drip",
+    "応援法。『GOLDEN HOUR : Part.6』の先行公開曲"
+   ],
+   [
+    "Rx0DXz7VRZo",
+    "IN YOUR FANTASY IN JAPAN（Blu-ray・DVDの予告）",
+    "前回の日本ツアーの雰囲気が分かる映像"
+   ]
+  ]
+ },
+ "setlist": {
+  "intro": "大手報道のライブレポートから、2024年2月と2025年9月のさいたまスーパーアリーナ公演を比べました。<strong>両方で歌われたのは6曲</strong>（2024年はメドレーの中の曲もふくみます）。2027年の公演で同じ曲が歌われるかは分かりませんが、予習の手がかりになります。",
+  "top_label": "2024年と2025年のさいたま公演の両方で歌われた曲（大手報道から）",
+  "top": [
+   "BOUNCY (K-HOT CHILLI PEPPERS)",
+   "Fireworks (I’m The One)",
+   "Say My Name",
+   "Guerrilla",
+   "夜間飛行 (Turbulence) (Japanese Ver.)",
+   "멋 (The Real)"
+  ],
+  "two": "『ZERO TO ALL』の前に、15枚目のミニアルバム『GOLDEN HOUR : Part.6』（リード曲「UP」）が出ていて、2027年2月10日には日本のシングル「AIM FOR MORE」も出る予定です（THE FIRST TIMES）。",
+  "sets": [
+   {
+    "title": "ATEEZ 2025 WORLD TOUR [IN YOUR FANTASY] IN JAPAN（2025年9月15日 さいたまスーパーアリーナ）",
+    "parts": [
+     [
+      "本編",
+      "BOUNCY (K-HOT CHILLI PEPPERS)／Fireworks (I’m The One)／Blind／Man on Fire／Slide to me（YUNHOのソロ）／Skin（SEONGHWAのソロ）／WE KNOW／Legacy（YEOSANGのソロ）／Guerrilla／Sagittarius（WOOYOUNGのソロ）／To be your light（JONGHOのソロ）／夜間飛行 (Turbulence) (Japanese Ver.)／Lemon Drop／Shaboom／Creep（SANのソロ）／Outlaw／NO1（HONGJOONGのソロ）／AUTOBAHN・ROAR（MINGIのソロ）／Ash／Ice On My Teeth／In Your Fantasy"
+     ],
+     [
+      "アンコール",
+      "メドレー（Say My Name・THANXX・TO THE BEAT・Good Lil Boy・WORK）／Now this house ain’t a home／Crescendo／멋 (The Real) (흥 : 興 Ver.)"
+     ]
+    ],
+    "src": [
+     "モデルプレス",
+     "https://mdpr.jp/music/detail/4666760",
+     "ライブレポートに出てくる順に並べたもの"
+    ]
+   },
+   {
+    "title": "2024 ATEEZ WORLD TOUR [TOWARDS THE LIGHT : WILL TO POWER] IN JAPAN（2024年2月 さいたまスーパーアリーナ）",
+    "parts": [
+     [
+      "セットリスト",
+      "Crazy Form／Say My Name／WIN／This World＋Wake Up／Guerrilla (Flag Ver.)／Cyberpunk (Japanese Ver.)／Deja Vu／IT’s You／Youth／Everything／Silver Light／Crescent pt2. WAVE／Dancing Like Butterfly Wings／MATZ／ARRIBA／DJANGO／BOUNCY (K-HOT CHILLI PEPPERS)／WONDERLAND (Symphony No.9 “From The Wonderland”)／Dreamy Day／メドレー（Eternal Sunshine・Fireworks (I’m the One)・The Real）／夜間飛行 (Turbulence) (Japanese Ver.)／UTOPIA (Japanese Ver.)"
+     ]
+    ],
+    "src": [
+     "THE FIRST TIMES",
+     "https://www.thefirsttimes.jp/report/0000382836/",
+     "2月3日・4日の公演のライブレポートより"
+    ]
+   }
+  ]
+ },
+ "past_lead": "どんなライブなのか、大手報道で伝えられた日本公演の様子です。",
+ "past": [
+  [
+   "2025年 さいたまスーパーアリーナ（9月13日〜15日）",
+   "日本のツアーでは初めての生バンドで、2時間45分のステージ。メンバー8人のソロ曲も、このツアーで初めてセットリストに入った。発売前の「Ash」「Crescendo」も歌った",
+   "モデルプレス",
+   "https://mdpr.jp/music/detail/4666760"
+  ],
+  [
+   "2024年 さいたまスーパーアリーナ（2月3日・4日）",
+   "この会場での初めてのワンマンで、2日間に3万4,000人。ステージの中央に大きなタワーが立ち、約3時間歌った",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/report/0000382836/"
+  ],
+  [
+   "2026年 Kアリーナ横浜のファンミーティング（8月4日〜6日）",
+   "「ホラー」「怪談」がテーマ。ゲームやユニットのカバー曲のあと、「BAD」などを歌った。JONGHOの呼びかけで、客席とのコール＆レスポンスも",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/?p=860293"
+  ],
+  [
+   "2027年 東京ドームの追加公演",
+   "東京ドームはデビューのころからの目標の会場。代々木と神戸の4公演のあとに、追加公演として発表された",
+   "THE FIRST TIMES",
+   "https://www.thefirsttimes.jp/news/0000944685/"
+  ]
+ ],
+ "album": {
+  "title": "Ashes to Light",
+  "text": "2025年9月17日に出た、日本で2枚目のフルアルバムです。これまでの日本のシングルの曲と新しい5曲が入っていて、日本公演の予習に向いています。収録曲は次の9曲です（<a href=\"https://www.thefirsttimes.jp/news/0000667986/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。",
+  "tracks": [
+   "Ash",
+   "12 Midnight",
+   "Tippy Toes",
+   "FACE",
+   "Crescendo",
+   "NOT OKAY",
+   "Days",
+   "Birthday",
+   "Forevermore"
+  ],
+  "live_songs": [
+   "Ash",
+   "Crescendo"
+  ],
+  "note": "「ツアーで披露」は、2025年9月15日のさいたま公演で歌われた曲です（<a href=\"https://mdpr.jp/music/detail/4666760\" target=\"_blank\" rel=\"noopener\">モデルプレス</a>）。新しい曲を聞くなら、2026年11月18日に日本で出た『GOLDEN HOUR : Part.6』も（<a href=\"https://www.thefirsttimes.jp/news/0000929278/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。"
+ },
+ "goods": [
+  [
+   "ツアーのグッズ",
+   "2026年12月29日時点では、販売の方法や日時を伝える大手報道は見つかりませんでした。<a href=\"https://ateez-official.jp/\" target=\"_blank\" rel=\"noopener\">公式サイト</a>で確かめてください"
+  ],
+  [
+   "前回のツアーの映像",
+   "『ATEEZ 2025 WORLD TOUR [IN YOUR FANTASY] IN JAPAN』のBlu-ray・DVDが2026年12月2日に発売（<a href=\"https://www.thefirsttimes.jp/news/0000929278/\" target=\"_blank\" rel=\"noopener\">THE FIRST TIMES</a>）。予告の映像は上の「予習の動画」に"
+  ]
+ ],
+ "official_links": [
+  [
+   "ATEEZ 日本公式サイト",
+   "https://ateez-official.jp/",
+   "お知らせ・公演・ファンクラブ"
+  ],
+  [
+   "公式YouTube（ATEEZ）",
+   "https://www.youtube.com/@ATEEZofficial",
+   "応援法の動画・ステージ映像"
+  ]
+ ],
+ "stay_text": "代々木第一体育館は2月2日（火）・3日（水）で、どちらも平日の18:30開演です。GLION ARENA KOBEは2月13日（土）・14日（日）、東京ドームは5月12日（水）・13日（木）の平日です。終わりの時刻は発表が見つかりませんでした。遠くから行く人や2日続けて行く人は、会場の近くに宿をとっておくと帰りの電車を気にせずに済みます。",
+ "sources": [
+  [
+   "国立代々木競技場（第一体育館のイベント情報・時刻）",
+   "https://www.jpnsport.go.jp/yoyogi/event/1st_202702.html"
+  ],
+  [
+   "THE FIRST TIMES（日本公演の日程・チケット）",
+   "https://www.thefirsttimes.jp/news/0000929278/"
+  ],
+  [
+   "THE FIRST TIMES（東京ドームの追加公演）",
+   "https://www.thefirsttimes.jp/news/0000944685/"
+  ],
+  [
+   "モデルプレス（2025年 さいたま公演のライブレポート）",
+   "https://mdpr.jp/music/detail/4666760"
+  ],
+  [
+   "THE FIRST TIMES（2024年 さいたま公演のライブレポート・セットリスト）",
+   "https://www.thefirsttimes.jp/report/0000382836/"
+  ],
+  [
+   "THE FIRST TIMES（2026年 ファンミーティングのレポート）",
+   "https://www.thefirsttimes.jp/?p=860293"
+  ],
+  [
+   "THE FIRST TIMES（メンバーの読みと生年月日）",
+   "https://www.thefirsttimes.jp/column/0000517855/"
+  ],
+  [
+   "THE FIRST TIMES（『Ashes to Light』の収録曲）",
+   "https://www.thefirsttimes.jp/news/0000667986/"
+  ]
+ ],
+ "summary": [
+  "2027年の日本公演は、代々木第一体育館 2月2日・3日（開場17:30・開演18:30）、GLION ARENA KOBE 2月13日・14日、東京ドーム 5月12日・13日の3会場6公演。神戸と東京ドームの時刻はまだ見つからない",
+  "公式YouTubeに、曲ごとの応援法（掛け声）の動画がある。「UP」「Ash」「BOUNCY」「Guerrilla」など",
+  "公式ペンライトは「ライティニ」。過去の公演では、客席が白や青にそろう場面が報じられている",
+  "2024年と2025年のさいたま公演の両方で歌われた曲は6曲。公演時間は2時間45分〜約3時間",
+  "チケットの受け取り方・本人確認・持ち込み・撮影の決まりは、公式サイトの案内で確かめる"
+ ],
+ "faq": [
+  [
+   "ATEEZの2027年の日本公演は、いつ・どこでありますか？",
+   "代々木第一体育館が2027年2月2日・3日、GLION ARENA KOBEが2月13日・14日、追加公演の東京ドームが5月12日・13日です。代々木は両日とも開場17:30・開演18:30です（国立代々木競技場のイベント情報）。"
+  ],
+  [
+   "ATEEZの応援法（掛け声）はどこで見られますか？",
+   "公式YouTube「ATEEZ」に、曲ごとの応援法の動画があります。題名の「응원법」が目印で、「UP」「BAD」「BOUNCY」「Guerrilla」、日本の曲「Ash」などが見られます。"
+  ],
+  [
+   "ATEEZのペンライトの名前は？",
+   "公式ペンライトは「ライティニ」です（THE FIRST TIMES）。つなぎ方や使い方は、公式の案内と商品の説明書で確かめてください。"
+  ],
+  [
+   "ATEEZのライブは何時間くらいですか？",
+   "2024年2月のさいたまスーパーアリーナ公演は約3時間、2025年9月の公演は2時間45分と報じられています。2027年の公演の終わりの時刻は、発表が見つかりませんでした。"
+  ],
+  [
+   "ファンの呼び名は？",
+   "「ATINY（エイティニー）」です。"
+  ]
+ ]
+}
