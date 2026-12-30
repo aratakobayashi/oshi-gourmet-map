@@ -1,0 +1,25 @@
+{%- comment -%}
+  高速バス・夜行バスで行く・帰る人向けの箱（楽天トラベルの高速バス。成果は利用金額の1%。申し込みは楽天アフィリエイトのまま）。
+  使い方: {% include travel-bus.html key="会場キー" %}（travel-pack.html の最後から呼ぶ＝ホテルのページ・会場ガイド・参戦ガイド。ツアーまとめには出さない）
+  行き先は _data/bus_pref.json（会場の住所の都道府県 → 楽天の路線一覧の名前。2026-12-30 に開けることを確かめた）。
+  空の県では出さない（鹿児島・沖縄は路線が0、北海道は道内の路線だけ）。会場に停まるとは書かない（停留所は路線ごとに違う）。値段・時刻は書かない。
+{%- endcomment -%}
+{%- assign _bv = site.data.venues[include.key] -%}
+{%- assign _bk = '' -%}{%- assign _bn = '' -%}
+{%- for _b in site.data.bus_pref -%}
+  {%- if _bv.address contains _b[0] -%}{%- assign _bn = _b[0] -%}{%- assign _bk = _b[1] -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- if _bk != '' %}
+<div class="stay-in pack bus">
+  <p class="stay-in__h"><span aria-hidden="true">🚌</span> 高速バス・夜行バスで行く<small class="stay-in__pr">PR</small></p>
+  <p class="pack__n">{{ _bn }}に着く路線と、{{ _bn }}から帰る路線を一覧で見られます。降りる場所から会場までの行き方と、終演に間に合う便かどうかは、予約の前に確かめてください。</p>
+  <div class="btn-row">
+    {%- capture _bi %}https://travel.rakuten.co.jp/bus/a_route_list/a_{{ _bk }}/{% endcapture %}
+    {%- capture _bo %}https://travel.rakuten.co.jp/bus/d_route_list/d_{{ _bk }}/{% endcapture %}
+    {%- capture _l1 %}行き：{{ _bn }}着{% endcapture %}
+    {%- capture _l2 %}帰り：{{ _bn }}発{% endcapture %}
+    {% include affiliate-link.html url=_bi label=_l1 class="btn" service="rakuten" %}
+    {% include affiliate-link.html url=_bo label=_l2 class="btn" service="rakuten" %}
+  </div>
+</div>
+{%- endif %}
