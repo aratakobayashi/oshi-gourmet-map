@@ -14,7 +14,7 @@
   {% include header.html %}
 
   <main id="main">
-    {% if _rm and _rm != '' %}{% assign _ra = _rk.id | append: '/?pc=' %}{% assign _rb = _rk.id | append: '/' | append: _rm | append: '?pc=' %}{% capture _rc %}data-rm="{{ _rm }}" data-rid="{% endcapture %}{{ content | replace: _ra, _rb | replace: 'data-rid="', _rc }}{% else %}{{ content }}{% endif %}
+    {% if _rm and _rm != '' %}{% assign _ra = _rk.id | append: '/?pc=' %}{% assign _rb = _rk.id | append: '/' | append: _rm | append: '?pc=' %}{% assign _rd = _rk.car | append: '/?pc=' %}{% assign _re = _rk.car | append: '/' | append: _rm | append: '?pc=' %}{% capture _rc %}data-rm="{{ _rm }}" data-rid="{% endcapture %}{{ content | replace: _ra, _rb | replace: _rd, _re | replace: 'data-rid="', _rc }}{% else %}{{ content }}{% endif %}
   </main>
 
   {% include footer.html %}
