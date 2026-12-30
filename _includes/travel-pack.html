@@ -21,5 +21,5 @@
   </div>
 </div>
 {%- endif %}
-{%- comment -%} 高速バス。ツアーまとめは会場の数だけ並んで長くなるので出さない（各公演の参戦ガイドにある） {%- endcomment -%}
-{%- unless page.article_type == 'tourhub' %}{% include travel-bus.html key=include.key %}{% endunless -%}
+{%- comment -%} 高速バスとレンタカー。ツアーまとめは会場の数だけ並んで長くなるので出さない（各公演の参戦ガイドにある） {%- endcomment -%}
+{%- unless page.article_type == 'tourhub' %}{% include travel-bus.html key=include.key %}{% include travel-car.html key=include.key %}{% endunless -%}
